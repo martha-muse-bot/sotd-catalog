@@ -228,6 +228,7 @@ cross-brand set-exclusion note in the knowledge base; Cerberus entries
 REVISED to label/retail-brand primary — DG×HoM / NO×HoM with HoM as scent
 creator — same day after EdP label photos showed DG-only branding).
 **Status:** STANDING.
+**Revision 2026-11-19 (user ruling, Reading B):** for Phase-2 DG-made aftershaves (mid-Aug 2020–Jan 2026, DG the sole provider of Chatillon Lux fragrances in shaving product bases), a joint-credit soap and its joint-credit aftershave ARE a same-maker set and may set-cross-validate. The exclusion survives for (a) a fragrance-house-alone fragrance unlocking a joint-credit entry, and (b) Phase-1 cross-brand pairs. The 2026-10-23 validator-worker note barring soap→aftershave cross-validation for Confluence is superseded for this direction; the 2026-10-24 rollback's standing lesson (fragrance→joint barred) stands. Consequence: the nine standing joint DG×CL aftershaves stand as-is, and Q001418 (Confluence aftershave) promotes via its verified soap sibling.
 
 ---
 
@@ -444,6 +445,12 @@ below verified and alongside attested/corroborated, above unverified.
 **Matcher implication:** NONE needed for the harvest — but the tier limit is load-bearing: `BRUSH_INDEX` (tier-1) covers brush/handle/knot, while `BRUSH_MID_INDEX` and `BRUSH_UV_INDEX` cover category `brush` ONLY, and the tier-2/3 fallbacks in `match_brush` return complete brushes only. So a handle entry matches ONLY at tier-1 (verified). An attested/corroborated handle entry would never match any string. Any future proposal to make tier-2 handle/knot entries match needs a matcher change (widen the mid/UV brush indexes and the fallback kinds) with its own A/B — it is not part of P-26.
 **Status:** STANDING.
 **Applied:** 2026-11-18 — handle category created; verified entries: `handle/dogwood-handcrafts-hybrid`, `handle/dogwood-handcrafts-acrylic`, `handle/dogwood-handcrafts-cast-object`, `handle/maggard-razors-sky-blue-base`, `handle/maggard-razors-sandy-pearl-base`, `handle/timeless-trbr-adjustable-aluminum-shaving-brush-handle`.
+
+## P-27 — Non-shaving routine products get their own `skincare` category
+**Statement:** A product posters log in a shaving field that is not a shaving product (moisturizer/SPF, cleanser, bath/hand soap, similar routine items) is a catalog entry in the `skincare` category, under the same primary-evidence standard as shaving entries. It exists so matches confirm, composites resolve, and validators stop rechecking known non-shaving products — without polluting shaving categories, rankings, or the encyclopedia, from which the category is excluded. Matcher-visible in the fields it appears in (aftershave, soap). Bath soap remains not-a-shaving-soap; this gives it a truthful home instead of no entry or a false one. Alum (P-24) is unchanged by this ruling.
+**Established by:** User ruling 2026-12-05 (tap "Separate non-shaving category"), on Olay Complete (~2,441 bare-segment uses, moisturizer with SPF).
+**Status:** STANDING. Implemented 2026-12-05: `skincare` shard in sotd_db MERGED_CATEGORIES; match_all FIELD_CATS adds the category to aftershave/soap indexes.
+**Applied:** 2026-12-05 — `skincare/olay-complete` verified on maker-page evidence, moved out of aftershave same day.
 
 ---
 

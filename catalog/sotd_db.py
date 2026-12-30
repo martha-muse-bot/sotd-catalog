@@ -313,7 +313,7 @@ def _atomic_write_json(path, obj):
 # ---------------------------------------------------------------- merged catalog shards
 
 MERGED_CATEGORIES = ('aftershave', 'blade', 'brush', 'fragrance',
-                     'handle', 'knot', 'razor', 'soap')
+                     'handle', 'knot', 'skincare', 'razor', 'soap')
 MERGED_SHARD_DIRNAME = 'catalog_merged'
 
 

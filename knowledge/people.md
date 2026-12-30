@@ -187,6 +187,33 @@ prolific posters whose shorthand the community adopts.)
   tried): USPTO trademark record for WhollyKaw, or a New Jersey
   business-entity search — both need a live lookup. Until one
   lands, cite the founder as "Sri" only.
+  **ADDENDUM 2026-11-19 — handle CONFIRMED; surname routes EXHAUSTED,
+  still a lead:** **u/whollykaw IS the maker's r/Wetshaving handle
+  (established, dataset):** 54 rows authored BY 'whollykaw' (29 in
+  2016, 22 in 2017, 2 in 2019, 1 in 2021 — the early rows are ordinary
+  SOTD posts using OTHER makers' soaps, the maker posting as a
+  community member); 92 @whollykaw/u/whollykaw mentions from 51
+  distinct authors with direct-interaction contexts ("After some
+  excellent advice from /u/whollykaw", "WhollyKaw sent a while ago").
+  **Surname "Vetanala" — both named routes now tried, both NEGATIVE:**
+  (a) USPTO — WHOLLY KAW trademark Reg. No. 5804654, filed
+  2018-11-28, registered 2019-07-16, owner Whollykaw, LLC, first use
+  in commerce 2014, correspondent attorney Liel Hollander (Justia
+  mirror read 2026-11-19) — no person named; (b) OpenCorporates NJ
+  entity record (live-browser read 2026-11-19): WHOLLYKAW LLC,
+  company no. 0450188267, Foreign LLC branch, registered address
+  "MARLTON" only, NO agent, NO officers/members/directors section, NO
+  person named anywhere; officers search "Vetanala" = 0, companies
+  search = 0; exact-phrase web search "Sri Vetanala" minus kosmosman.gr
+  still returns ONLY kosmosman.gr pages. **Corporate cross-reference
+  (same live-browser read, lead-grade):** a Wyoming company
+  WhollyKaw, Inc (us_wy/2017-000754485, Active, Profit Corporation,
+  previous name WhollyKaw LLC, registered address 2885 Route 206 S,
+  Flex2, Columbus, NJ 08022; agent Registered Agents Inc, Sheridan
+  WY; 2 officers, names login-gated) — the Columbus NJ address is the
+  only business-address pin found. The surname stays a LEAD; "cite as
+  Sri only" stands. Remaining route: the two login-gated Wyoming
+  officers' names — do NOT sign in to corporate databases for this.
   musician + ad copywriter, self-taught perfumer; brand founded 2015,
   named for explorer/trapper Henri Chatillon). Posts as himself:
   **@ChatillonLux** on Damn Fine Shave (explained the DG production
@@ -688,6 +715,106 @@ prolific posters whose shorthand the community adopts.)
   as himself 2018–2023. His real name is unpinned. Source: dataset
   notes mining sotd_2018–2023_full.json. Learned 2026-11-03. Established
   (maker identity + handle); name = lead. [catalog]
+- **ADDENDUM 2026-12-15 — Kyle + April, Kearney, educators [catalog]:**
+  the "real name unpinned" line above is SUPERSEDED — **Kyle** is
+  maker-attested (his own Damn Fine Shave intro post, Nov 2018: "My
+  name is Kyle. I, along with my wife, make up Summer Break Soaps. We
+  both work in and are passionate about education"); wife = **April**,
+  base = Kearney, Nebraska (djudge.me Lather Games 2025: "a husband
+  (Kyle) and wife (April) duo making solid shaving products out of
+  Kearney, Nebraska"). Opened March 1, 2018; launch scents Teacher's
+  Pet, History 101, Brain Break, Shh!; still active Dec 2026 (maker
+  site live, 66 products). Collab: twelve virtue-named RDC × SBS brush
+  handles, Sept 2025, for r/Wetshaving's 4th Annual Shave Against
+  Suicide (JED Foundation). See lineages.md Summer Break Soaps
+  addenda; evidence note knowledge/work/c796_sbs_rdc_collab_2026-12-15.txt.
+  Established (founders + base + launch set, maker-attested).
+- **ADDENDUM 2026-12-18 — Kyle's grad school + handle namings [catalog]:**
+  Kyle's grad-school alma mater is the **University of Nebraska at
+  Kearney** — maker-attested on the SBS "Loper (26mm)" product page
+  (Wayback snapshot 2021-03-05): "Loper is the shortened nickname of
+  the mascot of my grad school alma mater the University of Nebraska
+  Kearney" (UNK teams = the Lopers, pronghorn antelope). He named his
+  own purple DeMaranville handle (DG B15) after his favorite high
+  school teacher, "a large part of why I am in education," deceased
+  by Jul 2022 (his own 2022-07-31 SOTD note); the teacher's first name
+  is unpinned, and Kyle's high school is unpinned — do not link the
+  Gering DeMaranvilles without evidence. His "GP" brush (B11, 181 rows,
+  maker accounts only) has no maker gloss anywhere; "GP = GrandPa" is
+  circumstantial only. He inherited his grandpa's shaving gear
+  (Father's Day posts 2017–2026). See lineages.md Run 2026-12-18
+  ~01:06; evidence note knowledge/work/c800_sbs_derivations_2026-12-18.txt.
+  Established (grad school + teacher naming, maker-attested).
+- **ADDENDUM 2026-12-19 — Kyle's brother-in-law is the Lentfer maker [catalog]:**
+  The hand-turned Lentfer Custom Woodworks brushes SBS sold from late
+  2018 were made by Kyle's **brother-in-law** (his own 2018-03-14 SOTD
+  note, firsthand: "My woodworking brother-in-law turned this brush to
+  get my feedback"). The maker's Instagram is **@lentfer_woodworks**
+  (tagged in Kyle's 2018-03-14 post; business account, 258 followers);
+  his site lentfercustomwoodworks.com is DNS-dead with zero Wayback
+  snapshots (checked 2026-12-19). His first name and location are still
+  unpinned — "Austin Lentfer" (Kearney, UNK Industrial Distribution
+  2011, Carr-Trumbull Lumber) is a lead only, with no tie to Kyle/April
+  or to the brushes; do not cite it as the maker. 163 dataset rows, all
+  Kyle's own, 2018–2026. See lineages.md Run 2026-12-19 ~09:06; evidence
+  note knowledge/work/c943_lentfer_2026-12-19/c943_lentfer_2026-12-19_evidence.txt.
+  Established (relationship + IG handle, maker-attested).
+- **jwoods23 (u/jwoods23) — Lather Games 2021 Rookie of the Year
+  winner.** Won ROTY in his first Lather Games (2021); the prize was
+  a custom Summer Break Soaps soap + EdP in a scent he chose from
+  ~140 fragrance oils with rocketk455's help (Cedar Wood, Rosemary,
+  Bergamot, Galbanum — "clean woody"). Only 4 tubs of the 2021 soap
+  were made (his own 2025-06-07 note). Prolific SOTD poster 2021–
+  2026; also the source of the 7-bottle Ausflug EdP run-size claim
+  (single source, lead (280)). Learned 2026-11-21. Established
+  (winner + scent + run size, all firsthand notes). [catalog]
+- **steelersroc86 (u/steelersroc86) — presenter of the Lather Games
+  ROTY prize soap, 2020 + 2021 + 2022** (named on the 2020/2021 tub lids: "PRESENTED
+  BY u/steelersroc86 & SUMMER BREAK SOAPS"; jwoods23's 2021 tub
+  holder j33pguy13 "got [his] from steelersroc"). 2022 pinned 2026-11-21
+  by convergence, not a lid read: J33pGuy13 ("ROTY was founded and lead
+  by /u/steelersroc86 for 3 years. I took over for the 4th annual
+  happening") + rocketk455 ([PIF] ROTY Anthology 2024-05-31: wyze0ne and
+  j33pguy13 "acquired the first 3 versions from u/steelersroc86"); the
+  one legible 2022 lid photo hides the presenter name behind a razor.
+  Role beyond presenting unpinned. Learned 2026-11-21. Established (presenter
+  role, tub-lid evidence 2020/2021; convergence 2022). [catalog]
+- **coco_for_cocoapuffs (u/coco_for_cocoapuffs) — Lather Games 2025
+  Rookie of the Year winner.** Won ROTY in his first Lather Games
+  (2025); prize = a custom Summer Break Soaps soap in a scent he
+  chose (partial profile firsthand from a second user: raspberry
+  subtle + woody + clean/cologne-like). Generous smush-sender in the
+  community (multiple thank-yous, 2025–2026). Creator of the **Arctic
+  August** cold-shave challenge = LEAD (single source: loudmusicboy
+  2026-07-28 addresses him as "the mad scientist behind Arctic
+  August"). Learned 2026-11-21. Established (winner); Arctic August
+  creator = lead. [catalog]
+- **K1986 (u/K1986) — Lather Games 2020 Rookie of the Year winner.**
+  Full 55-post rookie run in LG 2020 (June–July 2020); earliest
+  non-maker ROTY 2020 soap+EdT user (2020-09-24, "the EdT that I got
+  along in the package"); the only other ROTY-2020 authors are the
+  maker, the label designer and a 2025 user — elimination leaves him
+  the only plausible winner. Scent: passion fruit / green tea /
+  oakmoss / cedar (his firsthand 2020-09-24 note). Caveat: no explicit
+  "I won" statement found; re-open only on an awards post. Prolific
+  poster 2019–2023 (559 rows). Learned 2026-11-21. Established
+  (winner, elimination + first receipt). [catalog]
+- **str8_razor (u/str8_razor) — Lather Games 2022 Rookie of the Year
+  winner.** J33pGuy13's 2022-09-18 dedication, firsthand: "who won
+  ROTY this year for the Lather Games." He has zero ROTY rows himself
+  — he gave his soap away (sent J33pGuy13 the sample with a Rubberset
+  handle proxy-ship). ROTY 2022 scent profile unpinned (lead (292)).
+  Learned 2026-11-21. Established (winner, explicit dedication).
+  [catalog]
+- **BossHoggins10 (u/BossHoggins10) — Lather Games 2024 Rookie of the
+  Year winner.** The scent-picker = the winner: brokenjaw622
+  2024-09-20 ("the scent notes that u/BossHoggins10 picked out");
+  his own 2025-06-07 note ("my scent profile was chose[n] last year
+  and that I was going to be receiving a tub of ROTY 2024"). Scent:
+  lemon / lavender / cardamom / vetiver; only **6 tubs** ever made
+  (his leaked-R&D note, same post). Presenter was J33pGuy13.
+  Prolific poster 2023–2026 (1,074 rows). Learned 2026-11-21.
+  Established (winner + scent + run size, firsthand notes). [catalog]
 - **Angelo Marin, aka "Haza@ilRasoio" — maker of Quattroquarti razors
   (Italian artisan).** Identity established 2026-11-03 from ischiapp's own
   dataset string "Quattroquarti by Angelo Marin (aka Haza@ilRasoio)"
@@ -767,6 +894,7 @@ prolific posters whose shorthand the community adopts.)
   [catalog] — APR is a closed brand; 2021+ dataset uses are destash.
 
 - **pridetwo** (u/pridetwo) — fragrance maker behind **GLHF Workshop** (one-maker EdP/EdT line: Atriox, London Fog, Oud Mukhallat, Key Lime Pie V1, Polyphemus); distributed as Lather Games prizes/samples in 2025 (glink48: "Big thanks to u/pridetwo for the frag! ... Take a look at his prize announcement posts"). Prolific SOTD poster 2023–2026 (403 rows; ROTY frontrunner 2023 per Marquis90/tsrblke notes), went near-silent after June 2025 (only 4 posts in the 16 months to Oct 2026). **"RIP" notes — DEATH CLAIM CONTRADICTED:** snoo-ting 2026-10-26 ("made by u/pridetwo (RIP, gone but not forgotten 🙏)") and tomorrows_LG_today 2026-10-29 ("u/pridetwo (RIP)") both mark him dead — but **he posted himself on 2026-10-31** (B&M Season of the Witch), after both notes. Do NOT record a death; the elegies read as Graveyard-season mourning for a long-absent maker / the end of his fragrance-making, or a false rumor. First name unpinned. Learned 2026-11-05. Established: maker identity (dataset-attested) + posting arc; LEAD: first name, GLHF line status. [catalog] — GLHF Workshop fragrance entries owed; see lineages.md.
+  **ADDENDUM 2026-11-21 — Lather Games 2023 ROTY winner [catalog]:** pridetwo IS the 2023 winner (resolved (c4-narrow-288)): earliest ROTY 2023 soap use 2023-10-29 (a day before the maker); "my roty release had something like 5 tubs made" (2025-06-07); Jul 29, 2023 prediction naming him with tsrblke second; his review thread treats the scent as made custom for him and tsrblke concedes "why I lost" (live-browser read, browser-task d7066f55) — pridetwo never says "I won" in the post, so the verdict rests on the convergence. Scent, maker-corrected: smoke / dirt / bourbon / oakmoss / hops (rocketk455 in the review comments); pridetwo's own "green tea" list is wrong — the green tea is the SBS base. See lineages.md ROTY addendum.
 
 - **Lee Tyau — Wet Shaving Products (WSP)** (founder, Chandler, AZ).
   Founded WSP in 2011 (started in his garage, after sharpening/
@@ -876,3 +1004,260 @@ prolific posters whose shorthand the community adopts.)
   **ADDENDUM 2026-11-18 ~03:06 (learner run; backlog (c4-narrow-198)) — manufacturing location CONFLICT, not established:** the maker's own live product-page footer says "All of our products are made in our own manufacturing facility in Colorado," but every other source says Michigan — Pomade.com founder copy ("operate out of our own kitchen here in Owosso Michigan"), SWAGGER Magazine Sep 2026 ("Michigan-based grooming and fragrance business"; "Production has since moved to a warehouse," no state given), Durand MI retailer-copy address (8755 Monroe Rd). Web search finds zero Colorado corroboration. Do NOT record a move; do NOT cite Colorado. Route: the maker's about page or a dated statement.
   **RESOLUTION ADDENDUM 2026-11-18 ~09:06 (learner run; backlog (c4-narrow-198) RESOLVED) [catalog]: the "conflict" is a RELOCATION — Michigan is the founding era, Colorado is current.** The maker's own live site (fetched 2026-11-18) says it twice over: homepage "Handcrafted in our own manufacturing facility in Colorado. Not some third-party lab." and "Every tube of Gritty Paste is hand crafted in our own facility in Longmont, Colorado"; the about page's contact block gives the current address **1710 Skyway Dr., Suite D, Longmont, CO 80504**, and the store's Shopify timezone is America/Denver. The Michigan record stands as history: founded 2013 in Owosso/Flint, MI (Pomade.com founder copy; Pomades Blog interview — Nichole: "We live in Mid Michigan... Owosso"; the about page's own origin story — Steve's barber in downtown Flint, MI, Etsy start). The 8755 Monroe Rd Durand MI address belongs to the Michigan era. The 03:06 "do NOT record a move" instruction is SUPERSEDED — record the move, era-tagged. TENSION (unresolved, do not smooth over): SWAGGER's Sep 2026 profile still calls the company "Michigan-based," while the live site (Nov 2026) is Longmont — the move may be recent (fall 2026?) or SWAGGER may be stale; the move DATE is unpinned → new narrow lead (c4-narrow-207): Wayback the about/contact page for the first Longmont appearance, or a dated move announcement.
 - **Hal Carius dedication cross-ref:** the Lockhart's × B&M product pages (Reborn soap, Behold the Aftershave!) carry "Dedicated to the memory Will's dad, Hal, from Barrister And Mann" — consistent with the established Dec 21, 2024 death date (people.md Will Carius entry). The collab's first products are memorial products in that sense; do not cite the dedication as a launch-date source (the listing dates pin the launch). Learned 2026-11-18. Established (maker copy).
+
+## Run 2026-11-26 ~21:06 CST — Michele Boellis (Mastro Miche; Panama 1924)
+
+**Michele Boellis [catalog]:** founder of the Mastro Miche shaving-soap brand (TESC "About Mastro Miche": "an artisanal shaving brand founded by Italian craftsman Michele Boellis") and of the **Panama 1924** fragrance house (founded late 1990s as a tribute to his grandfather Antonio Boellis, Naples barber since 1924; third generation of the Boellis barber family — Glowpedia / Fendrihan / Parfumerie d'Aquitaine). EU trademark BOELLIS (EUTM 019207551, filed 2025-06-25) lists Antonio / Michele / Mariaelena Boellis, Napoli 80135. His Mastro Miche soaps are manufactured by Tcheon Fung Sing (Turin) — Kaldane, B&B 568241 p.4012: Code 24-11 was "specifically requested by Mastro Michè to his manufacturer when he turned 60" and released on his birthday, Nov 24 (year unpinned; lead 457). Do not confuse the Mastro Miche soap brand with Panama 1924 (fragrance house) — same founder, separate brands. Birth year unpinned; do not guess.
+
+## Run 2026-12-04 ~09:06 CST — EldrormR (MM24 creator)
+- **u/EldrormR** — r/Wetshaving poster and maker of the MM24 Frankenrazor (1924 Shovelhead head on Micromatic handle, first use 2021-11-09; 24 units in the world by 2022-12-05 per his own count), plus FW24, MM14 (2026), MMFBT/MMTech leads. "EldrormR Industries" / "GEM Division" / "DE Division" are his tongue-in-cheek maker labels, copied by owners (2,090 razor-field rows / 58 authors carry the Industries string). Established from dataset notes (creator + owners), learned 2026-12-04. [catalog] Brand of record for MM24 strings is EldrormR Industries per verified `razor/eldrormr-industries-mm24`.
+
+## Run 2026-12-04 ~13:06 CST — hugbckt (Whole Hog Shaving Co.)
+- **u/hugbckt** — r/Wetshaving poster turned soap maker; Whole Hog Shaving Co. is his own endeavor (test batches 3.0–5.1 through 2026, tester samples to community members, Thorn and Hummingbird + Unscented Tonic headed to online sale per his 2026-11-23 note). 29 of 77 Whole Hog field rows are his own posts. Established from dataset notes, learned 2026-12-04. [catalog] See lineages.md Run 2026-12-04 ~13:06.
+
+## Run 2026-12-04 ~17:06 CST — Glenn Loveless (Bartigan & Stark)
+- **Glenn Loveless** — founder of Bartigan & Stark (Calgary, Alberta); respiratory therapist with Alberta Health Services, which inspired the unscented Nil line (2021) for scent-free healthcare workplaces. Brand began in beard/moustache and hair care; first shaving soap (Timberyard) launched 2020. Source: Kent of Inglewood interview published 2021-02-04 (https://www.kentofinglewood.com/blogs/news/bartigan-stark-nil-unscented-shaving-soap-made-by-a-healthcare-worker). Established, learned 2026-12-04. [catalog] See lineages.md Run 2026-12-04 ~17:06 section.
+
+## Run 2026-12-04 ~19:06 CST — Kim (Wild Fox Rituals)
+- **Kim** — founder/maker of Wild Fox Rituals (Calgary, Alberta); vegan shave-cream + aftershave-gel artisan, active ~1 year as of May 2026, limited editions with launch giveaways (Santa's Snack, Ethereal Spring, Arctic Fox). Surname unpinned. Source: Shave Dad review published 2026-05-29 (https://shavedad.com/wild-fox-rituals-ethereal-spring-shaving-karve-bison-al/). Established, learned 2026-12-04. [catalog] See lineages.md Run 2026-12-04 ~19:06 section.
+
+## Run 2026-12-04 ~21:06 CST — arcaderehab (Scipio Soap)
+- **u/arcaderehab** — r/Wetshaving poster turned soap maker; Scipio Soap is his own brand (samples/pre-release tubs to community members from Aug 2026, retail launch imminent per Gerry7070 2026-11-10). 34 of 56 Scipio field rows are his own posts. Established from dataset notes, learned 2026-12-04. [catalog] See lineages.md Run 2026-12-04 ~21:06.
+
+## Run 2026-12-04 ~23:06 CST — ashbeowulf_returns (Little Sugar Soap Co.)
+- **u/ashbeowulf_returns** ("Ash") — r/Wetshaving poster turned soap maker; Little Sugar Soap Co. (abbreviated LSSC by coco_for_cocoapuffs) is his brand, retail via Etsy shop LittleSugarSoapCo by Nov 2026. Scents: Shady Holler (first), Fougère aux Arcs (second, Dec 2026); Sep 2026 Barbershop was a beta pre-blend base test. Established from dataset notes (brokenjaw622, partyman97_3, coco_for_cocoapuffs, Confident_Media_4304), learned 2026-12-04. [catalog] See lineages.md Run 2026-12-04 ~23:06.
+
+## Run 2026-12-05 ~01:06 CST — Joseph K. (Black Mountain Shaving)
+- **Joseph K.** — the person behind Black Mountain Shaving; signs the Pisgah maker copy ("-Joseph K. / Black Mountain Shaving") on Murphy and McNeil's Pisgah soap/splash pages (read 2026-12-05). Black Mountain collaborates with Murphy & McNeil (Nantahala, Pisgah, Valle Crucis, Vernal Equinox, The Abbey, DFS Horizons in catalog) and with First Line Shave (Sutton Distilled, Crossroads). Surname unpinned. Established from maker copy, learned 2026-12-05. [catalog] See lineages.md Run 2026-12-05 ~01:06.
+
+## Run 2026-12-05 ~03:06 CST — James & Donna Showers (Bomb Drop Body Care)
+- **James Showers** (founder per The Razor Company brand page, read 2026-12-05) and **Donna Showers** — the two-person Bomb Drop Body Care, Emporia, Kansas; former soap reviewers turned makers ("two scent junkies who reviewed everybody else's soap until they started making their own", maker site /pages/the-wasteland). Made-to-order, 162 scents. Established, learned 2026-12-05. [catalog] See lineages.md Run 2026-12-05 ~03:06.
+
+## Run 2026-12-05 ~07:06 CST — Joe Dean (Subtle Art Soap Co.)
+- **Joe Dean** — maker behind Subtle Art Soap Co. LLC (Rotterdam, NY; husband-and-wife veteran-owned, maker homepage read 2026-12-05). Named in dataset notes (jrhunter25 2023-03-19 "soap from Joe Dean at Subtle Art Soap Co"; gcgallant 2025-10-28 shoulder-injury support shave) and by Bricktown Grooming (mailed him the Irish Brigade oils). **Sadie** is thanked alongside Joe as the other half of the business (Shave Dad Blizzard Battles, 2026-07; surname/role split unpinned — lead). Joe is an avid mountain biker; Whispering Woods + Send It are his mountain-bike-inspired scents (Shave Dad, read 2026-12-05). Straight-razor user. Established unless noted, learned 2026-12-05.
+
+## Run 2026-12-05 ~09:06 CST — Tiago Sousa (Westman Shaving)
+- **Tiago Sousa** — maker/perfumer behind Westman Shaving (Portugal); handcrafts the products in his own laboratory (Kosmosman retailer copy, read 2026-12-05), writes the maker blog in first person (HALO launch post 2024-09-05), and is credited by HAGS Artisan as fragrance creator for the O Último Elétrico collaboration lotion. Interviewed as "Tiago from Westman Shaving, a soap artisan from Portugal" on The Retro Wet Shaving Podcast E44 (2024-07-30, via Shave Dad listing). Established, learned 2026-12-05. [catalog] See lineages.md Run 2026-12-05 ~09:06.
+
+## Run 2026-12-05 ~13:06 CST — Brian Hoffman / Randy (First Canadian Shave)
+- **Brian Hoffman** — founder of First Canadian Shave Soap Co., Barrie, Ontario (Wet The Face, Apr 2016; Sharpologist, 2015-12-23). Sold via Etsy/Facebook/Maggard in the early years; tallow-lanolin-silk base. **Randy** (surname unpinned) took over by Aug 2018, reworked base + labeling, added aftershaves (Thirsty Badger, 2018-08-14). Established unless noted, learned 2026-12-05. [catalog] See lineages.md Run 2026-12-05 ~13:06.
+
+## Run 2026-12-05 ~15:06 CST — Dawid (Nord Razors)
+- **Dawid** (surname unpinned) — designer behind Nord Razors (Åkarp, Sweden) and its Freyja DE razor; ran community prototype testing (seven plastic versions) before Kickstarter production (B&B tester thread, published 2025-10-15, read 2026-12-05). Lead-grade identity until surname/company record pinned (570). [catalog] See hardware_lore.md Run 2026-12-05 ~15:06.
+
+## Run 2026-12-05 ~17:06 CST — Carry (OUMO / Urkunet)
+- **Carry** (surname unpinned) — voice/designer behind OUMO shaving brushes and its Urkunet razor line; writes the shared "Carry Says" blog on both oumoshavingbrush.com and urkunetrazor.com in first person (3D-models handles himself; Assassin Razor + Master Edition posts 2025-10-18→2026-11-16, read 2026-12-05). Lead-grade identity until surname pinned (573). [catalog] See hardware_lore.md Run 2026-12-05 ~17:06.
+
+## Run 2026-12-05 ~19:06 CST — Manuel of Eufros/JabonMan [catalog]
+- **Manuel [catalog] — established, learned 2026-12-05:** Spanish soapmaker behind JabonMan/Eufros; sold direct by email from Spain in the early 2010s with no homepage, sending scent lists on request (Badger & Blade 2012, https://www.badgerandblade.com/forum/threads/jabonman-soap-review.315731/), and still took direct orders alongside West Coast Shaving retail by ~2018 (https://www.badgerandblade.com/forum/threads/used-eufros-for-the-first-time-this-morning-and-it-meets-the-hype.541526/). Surname and city unpinned this run (Barcelona guess in one forum post is lead only — do not assert). Known for strong, complex scents and matching balms; no samples historically (lead).
+
+## Run 2026-12-05 ~21:06 CST — Donato Ciniello of Extrò Cosmesi [catalog]
+- **Donato Ciniello [catalog] — established, learned 2026-12-05:** founder/maker of Extrò Cosmesi, Settimo Torinese, Italy; 30+ years in cosmetics before traditional shaving (mijnbaard.nl retailer copy, live read 2026-12-06 03:07 UTC, URL in lineages.md this run). "Del Don" / "Don Donato" product strings (dataset: Extro "Del Don", Extro' Don Donato - Pirata) reference him — Del Don is a scent line, not a separate brand. Parfumo Freddo review (search read 2026-12-05) adds he runs a barber shop in Settimo Torinese — lead-grade until a primary source confirms (577).
+
+## Run 2026-12-05 ~23:06 CST — Augustin Durdan / Chloé (Atelier Durdan) [catalog]
+- **Augustin Durdan [catalog] — established, learned 2026-12-05:** founder/craftsman of Atelier Durdan, Saint-Affrique, France; sole trader per maker terms (https://atelierdurdan.com/en/policies/terms-of-sale, live 2026-12-06 05:07 UTC); designing/making safety razors since 2022, first model Le Maurice named for his grandfather. Also maker/contact for sister brand Rasoir Nadur (rasoir-nadur.com). **Chloé** (surname unpinned) joined early 2023, finishes expertise; workshop is the two of them (maker posts, URLs in hardware_lore.md this run).
+
+## Run 2026-12-06 ~01:06 CST — Paul / TheStallionPartThree (Fanzine Saponifications) [catalog]
+- **Paul [catalog] — established, learned 2026-12-06:** maker behind Fanzine Saponifications, posting as u/TheStallionPartThree (Etsy shop FanzineSapone owner name "Paul", live read 2026-12-06 07:07 UTC, https://www.etsy.com/shop/FanzineSapone; surname/location unpinned — 581). Soft-announced the brand 2025-02-20 with free-ish Issue #0 samples, seeded Lather Games 2025 with smooshes; his own 45 dataset rows are maker-as-poster strings. Shop copy points to "Ray Moonie's pod" for coverage (lead).
+
+## Run 2026-12-06 ~03:06 CST — Michelle Bibby (One Blessed Acre Farm) [catalog]
+- **Michelle Bibby [catalog] — established, learned 2026-12-06:** owner/maker of One Blessed Acre Farm, Ferndale CA (maker about page https://oneblessedacre.com/about/ live 2026-12-06; surname + Air Force-retirement return + Fernbridge store via Humboldt Made 2026-10-28 https://www.humboldtmade.com/blog/2026/10/28/one-blessed-acre-farm-from-homestead-to-handcrafted-skincare). Husband Mike. No evidence she posts in r/Wetshaving; dataset presence is via B_S80 (51/52 rows) + snoo-ting. See lineages.md this run.
+
+## Run 2026-12-06 ~05:06 CST — Thorsten Klein (Design94) [catalog]
+- **Thorsten Klein [catalog] — established, learned 2026-12-06:** founder of Design94 (Germany, 2021); trained industrial clerk, studied materials engineering in Dortmund, product-design/manufacturing adviser since 2006; developed his razor after bought razors gave him burn/cuts, still runs Design94 as a small family business alongside his main job (written interview 2026-10-03, https://shavinguniverse.com/interviews-visits-reviews/design94-interview/). City of the company unpinned — do not assert Dortmund as the company seat from his studies alone (585). See hardware_lore.md this run.
+
+## Run 2026-12-06 ~07:06 CST — Robert "Rob" Glenn (Maxwell June) [catalog]
+- **Robert Glenn [catalog] — established, learned 2026-12-06:** founder of Maxwell June; Chicago product-design/engineering firm Rute Design is his main business, Maxwell June the second (Modern Machine Shop ~2022-04, https://www.mmsonline.com/articles/using-and-scaling-fdm-3d-printing-for-production-2). ~30 years prototyping/3D-printing experience; personally answers customer email and ships replacements (B&B thread excerpts + Shared Bits, read 2026-12-06 — service anecdotes lead-grade). See hardware_lore.md this run.
+
+## Run 2026-12-06 ~09:06 CST — Kaleb Aylsworth
+- **Kaleb Aylsworth** — founder/designer of Aylsworth Razors (Canadian-designed DE razors: Drakkant, Kopparkant, APEX family, Atelier AC; Altare brush handle; Northman collab with MacDuff's). Background in 3D user-experience design (maker homepage two-person-team account + TRC brand page, live 2026-12-06). Community-accessible (B&B posters report fast email replies; Canadian wet-shaving community regular per B&B Apex thread). Established, learned 2026-12-06. [catalog]
+
+## Run 2026-12-06 ~15:06 CST — Maria (?) of KaliFlower Organics [catalog]
+- **Maria [catalog] — lead, learned 2026-12-06:** Badger & Blade posters describe KaliFlower as "made by a nice lady, Maria, somewhere in the Swedish countryside" / "nice lady making soaps on a farm in the middle of nowhere" (https://www.badgerandblade.com/forum/threads/other-brands-to-try.638269/ and https://www.badgerandblade.com/forum/threads/tallow-alternatives-in-soap-making.646161/, read via search 2026-12-06). Surname, farm-vs-Arvika-workshop relation, and founder status unpinned — community lead only, do not assert (595). See lineages.md this run.
+
+## Run 2026-12-06 ~17:06 CST — Chris (?) of Soapy Bathman [catalog]
+- **Chris [catalog] — established first name, learned 2026-12-06:** maker behind Soapy Bathman (Lower Mainland, BC; closed fall 2019), named by retailer Stone Field Shaving ("working with Chris since the beginning when I opened my store", https://stonefieldshave.com/blogs/news/seasonal-transitions). Surname, founding year unpinned (597). No evidence he posts in SOTD threads; 2026 dataset presence is Kelvinator_61 using old stock.
+
+## Run 2026-12-06 ~19:06 CST — Claude Pilon / Jean-Mathieu Leblanc (Henri et Victoria) [catalog]
+- **Claude Pilon [catalog] — established, learned 2026-12-06:** originating founder of Henri et Victoria (Gatineau, QC); biochemistry background, soap-chemistry/manufacturing focus (maker About https://henrietvictoria.com/pages/about-us, live 2026-12-07 01:08 UTC). Retailer lore adds: inspired by an artisanal soap received for his wedding anniversary; charitable giving (Movember, Children's Hospital of Eastern Ontario) — South Trail Crossing/Fendrihan retailer copy, lead-grade detail. **Jean-Mathieu Leblanc** joined as co-owner 2016 (master's in administration; structure/expansion role, maker About). No evidence either posts in SOTD threads; dataset presence is via 191 authors, heaviest recent set-users FireDragonMonkey / Impressive_Donut114.
+
+## Run 2026-12-06 ~23:06 CST — Alpha people [catalog]
+- **Steven "Steve" Tinter [catalog] — established, learned 2026-12-06:** Alpha Shaving Works, Hong Kong; author of maker blog posts (alphashaving.com, byline Steven Tinter); previously known here only as "Steve" (AlphaGress). Designs brushes/handles, contracts Hong Kong machining for razors; long-running Executive Shaving partnership (Brian Mulreany). Sources: maker blog live 2026-12-07; B&B Claymore Evolution thread.
+- **John Venturino [catalog] — lead:** Stubble Meets Steel (YouTube); Guido razor collaborator with Alpha (ShaveChat review, single source).
+
+## Run 2026-12-07 ~01:06 CST — Victor Mendoza (Viking Revolution) [catalog]
+- **Victor Mendoza [catalog] — established, learned 2026-12-07:** founder of Viking Revolution (founded 2016, Clearwater FL), quoted as founder in company releases 2026-01-20 and 2026-10-01 (BusinessWire via search 2026-12-07). Maker lore says the brand began as a hobby between "two bearded friends" (maker Oath page) — co-founder unnamed in sources read; identity is lead (605).
+
+## Run 2026-12-07 ~07:06 CST — Mary and Chris Troniak (Highland Springs Soap Co.)
+- **Mary and Chris Troniak** — Cranbrook, BC makers behind Highland Springs Soap Co. (HSSC); Mary is a qualified chemist (Stone Field retailer brand copy, read 2026-12-07). Established. [catalog] See lineages.md Run 2026-12-07 ~07:06.
+
+## Run 2026-12-07 ~11:06 CST — Ochoa family (OliWorks) [catalog]
+- **Jorge Ochoa Jr.** — driving force behind OliWorks razors (Mesa, Arizona family CNC shop); electrical-engineering master's student at Arizona State at profile time; father **Jorge Ochoa Sr.** ran contract machine shops 20+ years (originally Calima, Mexico), mother **Sofie/Sofia**, brother **Leo** (Alliance for American Manufacturing profile, live 2026-12-07, https://www.americanmanufacturing.org/blog/taking-a-slice-of-the-shaving-market-one-arizona-made-razor-at-a-time/). Established. No evidence any of them posts in SOTD threads. [catalog] See hardware_lore.md Run 2026-12-07 ~11:06.
+
+## Run 2026-12-07 ~15:06 CST — Rodrigo (Paragon Shaving) [catalog]
+- **Rodrigo** — maker behind Paragon Shaving, White Rock, British Columbia; family-owned wooden-handle brush maker (Stone Field Shaving guide, read live 2026-12-07, https://stonefieldshave.com/blogs/news/your-gift-guide-is-here; Fendrihan 2018-06-29, https://blog.fendrihan.com/2018/06/o-canada/). Surname unpinned — do not assert. Established as maker, learned 2026-12-07. [catalog] See lineages.md/hardware_lore.md this run.
+
+## Run 2026-12-07 ~17:06 CST — Alejandro "Alejo" Balbis (Ale Razors) [catalog]
+- **Alejandro "Alejo" Balbis** — custom straight-razor maker behind Ale Razors; taking custom orders by 2021 (occasional ~$200 pieces, B&B) and still fulfilling direct orders in Dec 2024 (8/8, 12k Naniwa edge, B&B owner report). Location unpinned; NOT the Uruguayan singer Alejandro Ernesto Balbis. Established as maker, learned 2026-12-07. [catalog] See lineages.md/hardware_lore.md this run.
+
+## Run 2026-12-07 ~21:06 CST — Roman Kamlash (Raido Star Blades) [catalog]
+- **Roman Kamlash** — custom straight-razor maker behind Raido Star / Raido Star Blades; dataset rows under both names 2022–2026, B&B custom-order reports with Nakayama-Jnat-finished shave-ready edges; location and current status unpinned (lead 624). Sources: dataset notes (whosgotthepudding 2023-11-03), https://www.badgerandblade.com/forum/threads/why-are-half-hollows-so-unpopular.604354/
+
+## Run 2026-12-07 ~23:06 CST — EldrormR [catalog]
+- **EldrormR [catalog] — established, learned 2026-12-07:** r/Wetshaving poster (141 MM24 rows of his own, posting since at least 2018 in dataset) and maker of the MM24 hybrid razor under the "EldrormR Industries" name; his spelling is **EldrormR** — "EldormR" (65 rows, tsrblke 49) and "EldromR" (54 rows) are poster misspellings, never separate makers. Real name/location unpinned; do not assert.
+
+## Run 2026-12-08 ~01:06 CST — Craig Budgeon (Opus Brushworks) [catalog]
+- **Craig Budgeon** — founder/maker of Opus Brushworks (est. 2019); began with antique pool-ball brush handles, now lathe + CNC work in resin/bone/horn/ebonite/fordite/wood/metal; location unpinned. Source: maker about page read live 2026-12-08, https://opusbrushworks.squarespace.com [catalog]
+
+## Run 2026-12-08 ~13:06 CST — David Young (Soap Palooza) [catalog]
+- **David Young [catalog] — established, learned 2026-12-08:** maker behind Soap Palooza (tallow shave soaps/splashes/EdP, soappalooza.store); named by Shave Dad 2026-05-28 (https://shavedad.com/texas-trail-soap-palooza-review/), made Texas Trail for the Great Texas Wet Shavers Meetup 2026-06-06, built Tonsorial Green with Bary Bedford (2026-10-02). Location/founding unpinned; no evidence he posts in SOTD threads. See lineages.md this run.
+
+## Run 2026-12-08 ~15:06 CST — Georgios Mentis (KEPKINH/KERKINH) [catalog]
+- **Georgios Mentis [catalog] — lead, learned 2026-12-08:** named as the soap manufacturer behind Greek brand KEPKINH/KERKINH in a ShavingUniverse review (2019-08-11, reporting an early-2018 consultation; ~3 years soapmaking and ~20 recipe iterations at that point, buffalo-milk focus). Single community source; location/current status unpinned, no maker page found this run (643). Source: https://shavinguniverse.com/community/threads/kepkinh-shaving-soap.2096/ See lineages.md this run.
+
+## Run 2026-12-08 ~17:06 CST — Jeremy (Mountain Hare Shaving) [catalog]
+- **Jeremy [catalog] — established (dataset testimony), learned 2026-12-08:** maker behind Mountain Hare Shaving (~2020, brushes + prototype soaps SHEBAWA/Crackalackin, soap line scrapped before retail scale); fellow Shave Dad member, friend of luvmy07subie who deliberately withheld his surname — do not attempt to de-anonymize. Handle/location/current status unpinned (644). Sources: luvmy07subie notes 2021-06-23 + 2022-06-22 (sotd_2021/2022_full.json). See lineages.md this run.
+
+## Run 2026-12-08 ~23:06 CST — Andrew (Siliski Soaps) [catalog]
+- **Andrew [catalog] — established, learned 2026-12-08:** maker/owner behind Siliski Soaps (vegan shaving soaps, later Simple Skincare face cream); answered customer email personally in 2018, part-time artisan with a full-time occupation per B&B. Surname/location unpinned; do not assert (651). Source: https://www.badgerandblade.com/forum/threads/siliski-soaps.547717/page-2 See lineages.md this run.
+
+## Run 2026-12-09 ~01:06 CST — Josh Meyer / Ashod Simonian (Imaginary Authors) [catalog]
+- **Josh Meyer [catalog] — established, learned 2026-12-09:** perfumer/founder of Imaginary Authors (Portland, launched Sep 2012); self-taught, ex-real-estate, reached perfume through samples slipped into shaving-equipment orders and Badger & Blade fragrance discussion. **Ashod Simonian** — co-founder/creative director (words/images). Sources: https://lechercheurdeparfum.com/en/imaginary-authors/ ; https://nosenotes.com/pages/brand/imaginary-authors See lineages.md this run.
+
+## Run 2026-12-09 ~03:06 CST — Oswald Paré (Motif Olfactif) [catalog]
+- **Oswald Paré [catalog] — established, learned 2026-12-09:** founder/perfumer of Motif Olfactif (2019), born in Burkina Faso, university in Minnesota, US-based; reviewed fragrance publicly on the MrOz YouTube channel before launching his own house, and does formulation, packaging design, and marketing himself. Sources: https://cafleurebon.com/cafleurebon-profiles-in-american-perfumery-oswald-pare-of-motif-olfactif-a-matter-of-perspective-draw/ ; https://thissideofperfume.com/2020/06/17/brand-spotlight-motif-olfactif/ (read via search 2026-12-09). Not to be confused with Shawn Maher of Maher Olfactive / Chatillon Lux — see product_aliases.md this run.
+
+## Run 2026-12-09 ~05:06 CST — Nate / u/Priusaurus (Rad Dinosaur Creations) [catalog]
+- **Nate [catalog] — established, learned 2026-12-09:** maker behind Rad Dinosaur Creations; posts as u/Priusaurus (dataset/Lather Games testimony: "u/Priusaurus, the creative behind Rad Dinosaur Creations", sahenders 2025-06-01; brokenjaw622 asked Priusaurus to make his Blue Skys handle). Two-time Lather Games champion before branching into lathework (socialkittielynx 2025-06-01, lead-grade chronology); Ray Moonie podcast guest as "Nate from Rad Dinosaur Creations". Surname/location unpinned — Whitinsville, MA appears only via Fanzine Etsy partner listing (657). Sources: https://www.djudge.me/post/160/25 ; https://www.listennotes.com/my/podcasts/ray-moonies-wild-world-of-wet-shaving-ray-sR_UJXWTo3L/ ; https://www.etsy.com/shop/RadDinosaurCreations
+
+
+## Run 2026-12-09 ~07:06 CST — Griffith Shaving Goods deep-dive [catalog]
+- **Matt & Allyson Wojtaszek [catalog] — established, learned 2026-12-09:** operators of Griffith Shaving Goods (western Rhode Island, since 2010); Matt is the honer/restorer the community cites for edges ("Matt's edges are very good", B&B) and posts on B&B as Matt_GriffithShavingGoods. "Matt Griffith" in forum posts is a misnomer — surname is Wojtaszek. Sources: https://www.griffithshavinggoods.com/pages/griffith-story ; https://www.badgerandblade.com/forum/threads/considering-a-switch.658775/
+
+## Run 2026-12-09 ~11:06 CST — Larry Andro (Whipped Dog) [catalog]
+- **Larry Andro [catalog] — established, learned 2026-12-09:** founder/operator of Whipped Dog (whippeddog.com), named in full by Sharpologist's 2020 industry analysis; community shorthand is simply "Larry at Whipped Dog" / "Larry @ WD" across a decade of B&B threads. Known for sight-unseen shave-ready vintage straights, poor-man's strop kits, and budget assembled badger brushes with personal order advice by email. Location/current status unpinned (663). Sources: https://sharpologist.com/analyzing-the-traditional-wet-shaving-industry-in-2020/ ; https://www.badgerandblade.com/forum/threads/whipped-dog-customer-service.443833/
+
+## Run 2026-12-09 ~13:06 CST — Chris Kerrigan & Cynthia Wirjono (Oaken Lab) [catalog]
+- **Chris (Christopher) Kerrigan & Cynthia Wirjono [catalog] — established, learned 2026-12-09:** co-founders of Oaken Lab (Jakarta, 2018). Chris, Chicago/Oak Park-born former commercial photographer, is the in-house perfumer/formulator (self-taught via short courses + experimentation per his Fragrantica interview); Cynthia, Indonesian, ex-retail/fashion/art management, is co-founder. They previously ran The Good Dept, left it to partners in 2018, and have lived in Indonesia since 2006. Dataset notes name "Chris over at Oaken Lab" directly (vicissidude_ 2020-06-08, Sanctum pre-release). Sources: https://manual.co.id/article/catch-a-whiff-of-oaken-lab/ ; https://www.fragrantica.com/news/Stories-of-roads-less-traveled-the-artisanal-brand-OAKEN-LAB-from-paradise-island-18526.html
+
+## Run 2026-12-09 ~17:06 CST — Will & Sarah (Hearth and Altar) [catalog]
+- **Will and Sarah [catalog] — established, learned 2026-12-09:** couple behind Hearth and Altar (2026 artisan grooming); Sarah is the named maker contact in reviews ("Sarah of Hearth and Altar", process-order changes discussed), Will co-creator on fragrance/collabs. Post as u/HearthAndAltar in SOTD threads (2026-04-03). Surnames/location unpinned — do not assert (669). Sources: https://shavedad.com/xenios-hearth-and-altar-deacon-shaves-a-texan-shaves/ ; https://shavedad.com/eternal-lavender-thank-you-a-texan-shaves/
+
+## Run 2026-12-09 ~19:06 CST — Leavitt & Peirce people [catalog]
+- **Paul J. Macdonald [catalog] — established, learned 2026-12-09:** current owner of Leavitt & Peirce (signed on maker About page, crawled 2026-12-10 UTC); family line: Paul Macdonald Sr. managed from 1973 under Ehrlich ownership, Paul Jr. owner from 2001. Founders Fred H. Leavitt + Wallace W. Peirce (1883); "Waldo Peirce" founder caption on maker site conflicts with histories (lead 671). Sources in lineages.md this run.
+
+## Run 2026-12-09 ~21:06 CST — David Raccuglia (American Crew) [catalog]
+- **David Raccuglia [catalog] — established, learned 2026-12-09:** Chicago stylist/salon owner/photographer who launched American Crew in 1994; still brand-side as Creative Director + Global Head of Education and campaign photographer per 2022 Revlon/American Crew release (not day-to-day operator; brand owned by Revlon since 2013 Colomer acquisition). Source: https://www.valueresearchonline.com/stories/bda35d380083aad16367c996550a41b1/news-announcement/ See lineages.md this run.
+
+## Run 2026-12-09 ~23:06 CST — Amanda & Randy Hamrick (Back to Basics Log Cabin) [catalog]
+- **Amanda and Randy Hamrick [catalog] — established, learned 2026-12-09:** husband-and-wife owners of Back to Basics Log Cabin, Belpre, Ohio. Amanda is resident herbalist and maker of the soaps (incl. the Glycerin Shave Soap the dataset attests 266 times via one author), lotions, salves, teas and mineral makeup, and authors the maker site's blog; Randy is beekeeper (honey/beeswax) and built the cabin store. Sources: https://clutchmov.com/return-natural-living/ ; https://backtobasicslogcabin.com/blogs/italy-series/part-1-looking-beyond-the-label
+
+## Run 2026-12-10 ~03:06 CST — Alison Goodger & Simon O'Connor (Sukin) [catalog]
+- **Founders [catalog] — established, learned 2026-12-10:** Melbourne siblings Alison Goodger and Simon O'Connor founded Sukin in 2007 (father Peter named alongside them in some bios); Alison was co-founder/CEO. They sold to contract manufacturer BWX in June 2015 under a three-year non-compete, then re-entered natural skincare with Alkira Skincare — Alkira is a separate later brand by the same founders, never a Sukin alias or successor line. Sources: https://bondibeauty.com.au/beauty/they-sold-sukin-for-53-million-now-this-is-their-new-natural-beauty-brand-alkira/ ; https://sambag.com.au/blogs/in-her-shoes/in-her-shoes-alison-goodger ; https://collectivehub.com/2015/05/behind-the-scenes-at-sukin/
+
+## Run 2026-12-10 ~05:06 CST — Jonathan Steinfeld (Stone Field) [catalog]
+- **Jonathan Steinfeld [catalog] — established, learned 2026-12-10:** Winnipeg airline pilot (30+ years, major Canadian airline) and owner of Stone Field Shaving Company Ltd. (name = Steinfeld translated); wife Stav credited with keeping the store going through its closure/reopening. Maker FAQ https://stonefieldshave.com/pages/faqs ; first name via Thirsty Badger vendor archive + https://fly49.com/2025/04/02/beyond-the-flight-deck/
+- **Linda (Purely Skinful) [catalog] — established role:** Linda of Purely Skinful Handmade Essentials supplied the soft tallow base Stone Field moved its in-house soaps to (except Sippin' by the Fire); manufacture attribute, not brand of record. https://stonefieldshave.com/blogs/news/turn-up-the-base
+
+## Run 2026-12-10 ~07:06 CST — Melody & Zachary Kent (Moon Soaps) [catalog]
+- **Founders [catalog] — established, learned 2026-12-10:** Melody Kent founded Moon Soaps in 2008 (cold-process bath/body, to stay home with their kids); husband Zachary (Zach) Kent, meat cutter and screen-printer/graphic designer, joined ~2017, rendered tallow from rib-fat trimmings at his shop, and created Old School, the first Moon shave soap. Both design scents/labels; Zachary hand-turns brush handles. Corralitos/Aptos, Santa Cruz County, California. Sources: https://www.moonsoaps.com/about-us ; https://shavesplash.com/post/the-light-of-moon-soaps-crafting-joy-with-melody-zach-kent ; https://www.badgerandblade.com/forum/threads/moon-soaps-amaretto-speciale.561622/
+
+## Run 2026-12-10 ~09:06 CST — Henry Thayer / John Gehr (Thayers) [catalog]
+- **Dr Henry Thayer [catalog] — established, learned 2026-12-10:** born 1823, Boston Medical School/chemistry, founded Henry Thayer & Co. Cambridge MA 1847 (maker history https://www.thayers.com/doctor-founded ). **John Gehr** was Henry Thayer Company owner/CEO for 17 years until L'Oréal acquisition signed 2020-06-18 (L'Oréal release, lineages.md this run). No evidence either posts in SOTD threads; dataset presence is via 478 authors using the toners post-shave.
+
+## Run 2026-12-10 ~11:06 CST — Miquel Solé Ricou (Myrsol) [catalog]
+- **Founder [catalog] — established, learned 2026-12-10:** Miquel Solé Ricou (also rendered Ricou Solé), Barcelona barber turned self-taught cosmetic chemist; founded Myrsol in the 1940s, name an acronym of his own with Y for I; designed the grooved glass bottle in the early years; reputedly shaved with the Emulsion himself. Sources: https://blog.fendrihan.com/category/brands-products/brand-profiles/page/7/ ; https://www.sensabien.com/blog/myrsol-vs-proraso-preshave-verde-y-blanco ; B&B https://www.badgerandblade.com/forum/threads/myrsol-aftershaves.333499/page-2
+- **Family succession [catalog] — lead:** a Dec 2014 B&B post quoted from "Myrsol labs" names "Mr Miquel, Carles, Manel, and Encarna" sending Christmas wishes, suggesting family still ran the lab then; current ownership/generation unpinned (687). https://www.badgerandblade.com/forum/threads/announcing-b-bs-newest-club-myrsol-aftershaves-devotees-or-madmen.362276/page-18
+
+## Run 2026-12-10 ~13:06 CST — Eric Hebert (The Cajun Blade) [catalog]
+- **Maker [catalog] — established, learned 2026-12-10:** Eric Hebert, owner/maker of The Cajun Blade Store (Southwest Louisiana, founded 2024); makes, tests, packs and ships himself, wife and daughters help behind the scenes; oldest daughter Emily helps develop Parish Reserve fragrances. Surname from two independent community sources (ShaveSplash GOAT review 2026-05-09 https://shavesplash.com/post/the-cajun-blade-s-goat-is-the-stuff-of-myth ; Shave Dad AC-blade roundup https://shavedad.com/kai-captain-sharp-vs-feather-schick-ac-blades/ ); first name + family structure from maker About/Parish Reserve pages https://thecajunbladestore.com/pages/about-us . Background in agriculture/oilfields and Mamou Prairie family roots since late 1760s are lead-grade (single community profile, The Lather Ledger 2026-11-10 https://thelatherledger.com/2026/11/10/2026-in-wet-shaving-the-year-in-review/ ).
+
+## Run 2026-12-10 ~15:06 CST — Heidi & Orville Thompson; Kara Egan & Colette Gunnell (Scentsy) [catalog]
+- **People [catalog] — established, learned 2026-12-10:** Scentsy was founded 2003 by Kara Egan + sister-in-law Colette Gunnell (Salt Lake City); Heidi + Orville Thompson bought it in 2004, relaunched 2004-07-01 in Meridian, Idaho, and remain co-owners/co-CEOs (maker about/blog, lineages.md this run). No evidence any of them post in SOTD threads; dataset presence is one author (scribe__) using his wife's Scentsy tubes as brushless quick-shave creams.
+
+## Run 2026-12-10 ~17:06 CST — Manuel Cross (Rogue Perfumery) [catalog]
+- **Maker [catalog] — established, learned 2026-12-10:** Manuel Cross, founder/perfumer of Rogue Perfumery (2017); ~25-30 years as a professional chef (incl. alongside Wolfgang Puck per secondary bios) before perfumery; formal training under Dawn Spencer Hurwitz (DSH Perfumes) from 2011 per ÇaFleureBon interview relayed in directories. Sole nose behind Chypre-Siam, Mousse Illuminee, Bon Monsieur and the Zingari Man collab scents. Sources: https://www.fragrantica.com/news/Rogue-Perfumery-Bestsellers-One-Chypre-and-Two-Fougeres-22540.html ; https://cafleurebon.com/rogue-perfumery-fiesole-1908-reserve-manuel-cross-2026-plus-under-the-tuscan-sun-giveaway/ . Chef/training details beyond founder-perfumer are lead-grade directory copy (693).
+
+## Run 2026-12-10 ~19:06 CST — Francis J. Townsend; George Avery Bunting; Elizabeth Buck (Noxzema) [catalog]
+- **People [catalog] — established, learned 2026-12-10:** Dr Francis J. Townsend (Maryland physician/druggist, Snow Hill/Berlin/Ocean City) is credited with the original sunburn-cream formula, passed to Baltimore druggist George Avery Bunting (1870-1959), who commercialized it c.1917 and built Noxzema Chemical Co./Noxell; Bunting reportedly denied the Townsend transaction for years (lead-grade detail). Elizabeth Buck mixed/heated/poured with Bunting for the first three years. Sources: https://en.wikipedia.org/wiki/Noxzema ; https://preservationmaryland.org/made-in-maryland-noxzema/ . No dataset poster connection; names matter only for lineage attribution — never brand entries as Townsend/Bunting products.
+
+## Run 2026-12-10 ~21:06 CST — 18.21 Man Made founders [catalog]
+- **Aston LaFon, Angel del Solar, David del Solar [catalog] — established, learned 2026-12-10:** co-founders of 18.21 Man Made (Texas, launched May 2014 per LaFon); professional haircare backgrounds (salon owner/manufacturer/importer/distributor between them), met around Enjoy, ran Credible Culture distribution/education before 18.21; stayed on after New World Natural Brands acquisition (announced Nov 2019). Sources: https://voyagedallas.com/interview/meet-aston-lafon-18-21-man-made-euless/ ; https://beautymatter.com/articles/new-world-natural-brands-acquires-18-21-man-made . No dataset poster is a founder — Kelvinator_61 (Glide) and EldrormR (Sweet Tobacco) are users, never maker-attributed.
+
+## Run 2026-12-10 ~23:06 CST — David Altshuler (Brousseau & Dov) [catalog]
+- **Founder [catalog] — established, learned 2026-12-10:** David Altshuler, founder of Brousseau & Dov (porcelain shaving bowls, launched Sep 2025); background in hand-thrown pottery, worked full-time elsewhere while developing the bowl from ~2018, now full-time on B&D; named the house for his great-grandmother Brousseau and great-grandfather Dov. Meets the community in person (Great Mid-Atlantic Wet Shavers Meetup, Philadelphia, Oct 2026; Phoenix meetup per Bricktown Grooming copy). Sources: https://shavesplash.com/post/the-gentleman-s-shaving-bowl-inside-brousseau-dov-with-david-altshuler ; https://brousseauanddov.com/about-us/ ; https://sharpologist.com/brousseau-dov-lathering-bowl-review/ . Dataset author geneaut is a user, never maker-attributed. Collaborators credited by maker: Artur Tanasiichuk (brand design), Sergiy Loskutov (3D), Laurent Trelaun (illustrations), Dave Johanson (potter, production guidance) — credits, not co-founders.
+
+## Run 2026-12-11 ~03:06 CST — Jeff Peters; Chris Moss / Sara Bonnyman [catalog]
+- **Jeff Peters [catalog] — established, learned 2026-12-11:** founder of Georgetown Pottery (1972, Georgetown, Maine; California ceramics student, arrived 1971, log-cabin studio origin). Dataset authors (merikus dominant) are users, never maker-attributed. Sources: https://doczz.net/doc/5164725/handcrafting-fine-porcelain-since-1972 ; https://newengland.com/travel/maine/maine-peninsulas-a-world-of-their-own/
+- **Dr. Chris Moss / Sara Bonnyman [catalog] — established:** the modern reservoir "Moss scuttle" type Georgetown makes was inspired by Dr. Chris Moss and first made by Sara Bonnyman Pottery; Georgetown is a later maker of the type, not its inventor — never credit Georgetown with the Moss design or Bonnyman scuttles to Georgetown. Source: https://sharpologist.com/shaving-mugs-bowls-scuttles/
+
+## Run 2026-12-11 ~05:06 CST — Scott Brennecke (Captain's Choice) [catalog]
+- **Founder/maker [catalog] — established, learned 2026-12-11:** Scott Brennecke, founder of Captain's Choice Products, Inc.; posts on Badger & Blade as "Captain Pre-Capsize" (vendor-store proprietor listing; still answering bowl questions there in 2024-2026 threads). Previously sold popcorn for a living (Sharpologist interview). Family-owned business; charity partner Midwest Shelter for Homeless Veterans ("based right here in our home town" — town itself unpinned this run, do not guess). Sources: https://sharpologist.com/interview-update-captains-choice/ ; https://www.prweb.com/releases/luxury_barber_proudly_carries_captain_s_choice_aftershaves/prweb11956482.htm ; https://www.badgerandblade.com/forum/forums/b-b-vendor-stores.174/page-3
+
+## Run 2026-12-11 ~07:06 CST — Dennis (Spearhead); Ben Esposito / Vida / Shawn Maher (Seaforth!) [catalog]
+- **People [catalog] — established, learned 2026-12-11:** Dennis of Spearhead Shaving (posts as u/Ironbeard_SYS, surname unpinned) revived Seaforth! in 2019 and stepped away at the end of 2025; Ben Esposito (House of Mammoth founder) took the brand over for 2026, announced 2025-12-13 (https://shavesplash.com/post/house-of-mammoth-acquires-the-seaforth-brand). Continuity people across both eras: perfumer Shawn Maher (all Seaforth! fragrances, incl. Épée) and Vida of Chicago Grooming Co (soap/product manufacture). Alfred McKelvy is the 1940s original founder — attribution only, never a modern entry brand. Dennis was a Lather Games software sponsor and known for experimental-tub giveaways to newbies (poster accounts, lead-grade color).
+
+## Run 2026-12-11 ~09:06 CST — Reggie's Razors founder [catalog]
+- **Founder [catalog] — lead, learned 2026-12-11:** engineer-led Wiltshire machine shop, 16+ years machining, company registered 2023 (maker story copy via search). Name "Jonathan Kempen of Reggie's Razors & CNC WORX Ltd" appears in one SEO-content blog only — lead, unpinned; no evidence of SOTD posting. Dataset presence is 3 authors, heaviest Glass_Procedure7497 (Jupiter).
+
+## Run 2026-12-11 ~11:06 CST — Bill (Shore Shave) [catalog]
+- **Maker [catalog] — lead, learned 2026-12-11:** Shore Shave's maker is "Bill" per sahenders' 2021-12-12 SOTD notes ("Bill's creations"); surname, location and any SOTD handle unpinned. Dataset presence is owners, not the maker: PhilosphicalZombie, scribe__, RedMosquitoMM, sahenders carry most of the 660 brush rows. Do not merge with William Barber (Roseville lathe master, d. 2016) — different person, no Shore Shave link (710).
+
+## Run 2026-12-11 ~13:06 CST — u/TheBunnynator1001 (Aurora Grooming) [catalog]
+- **Maker [catalog] — established, learned 2026-12-11:** posts as u/TheBunnynator1001; self-deprecating sponsor posts June 2024 ("Fuck that guy u/TheBunnynator1001 and his sub-par work. Don't buy it."); sent color options for LG24, fitted buyer-sent knots, gave/thanked-for brushes in-thread. Dataset presence ends 2024-09-12. Real name/location unpinned — do not assert (712). Sources: https://www.djudge.me/post/105/14 ; dataset census 2026-12-11.
+
+## Run 2026-12-11 ~15:06 CST — Alex Marshall (Marshall Made Woodshop) [catalog]
+- **Maker [catalog] — established, learned 2026-12-11:** Alex Marshall, grew up small-town Indiana, Tennessee Army National Guard / active-duty Army officer since 2012 (ShaveSplash 2025: 13 years Guard service; Woodcraft 2026: "U.S. Army 2012–Present"); daily shaver, Shave Dad (Facebook) community member, mentored in woodworking by Dean Bardonner. No SOTD poster is the maker — igord and Impressive_Donut114 are owners (igord met him in person 2026-04-01). Sources: https://shavesplash.com/post/a-soldier-s-story-how-a-brush-making-guardsman-supports-his-brothers-in-arms ; https://www.woodcraft.com/blogs/small-projects/10-inspiring-woodworking-projects-made-by-veterans
+
+## Run 2026-12-11 ~23:06 CST — Alfred C. Fuller [catalog]
+- **Alfred Carl Fuller (1885–1973) [catalog] — established, learned 2026-12-11:** Nova Scotia-born founder of the Fuller Brush Company (Hartford, 1906), originator of the door-to-door Fuller Brush Man salesforce; sons Howard (president 1943–1959) and Avard (1959–1969) succeeded him before the 1968 Sara Lee acquisition (https://horatioalger.org/members/detail/alfred-c-fuller/ ; https://en.wikipedia.org/wiki/Fuller_Brush_Company ). Frank Stanley Beveridge, his ex-sales VP, founded rival Stanley Home Products. No SOTD posting connection; dataset presence is restored vintage handles.
+
+## Run 2026-12-12 ~01:06 CST — Paolo / Eleven [catalog]
+- **Paolo (surname unpinned) [catalog] — established, learned 2026-12-12:** founder of Sapone di Paolo (Charleston SC, 2015) → Eleven Shaving; interviewed by Sharpologist under both names (~2017, 2019-08-05). Maker store elevenshaving.com live Dec 2026; Lather Games software sponsor 2024 (dataset sponsor tags), apparently not 2025 (lead). Do not assert surname or current town (725).
+- **Chad Willingham [catalog] — established:** "Chad Makes Wet Shaving" (YouTube), Grand Isle, Louisiana; Cajun Blade Barataria Bay Rum collab partner (maker page, releases 2026-12-12).
+
+## Run 2026-12-12 ~03:06 CST — Jérôme Epinette (Old Navy Beauty Co. nose) [catalog]
+- **Jérôme Epinette [catalog] — established, learned 2026-12-12:** French perfumer (Robertet-trained) behind Byredo Gypsy Water and Bal d'Afrique, Vilhelm Parfumerie and Liis; composed all seven Old Navy Beauty Co. scents (Fashionista; Page Six 2026-09-08). No SOTD posting connection — his relevance here is provenance only: the 2026 Beauty Co. line is a named-perfumer line, unlike the anonymous 2016 Kindred Goods and 2018 ON lines (no perfumer credited for either). Do not attribute Kindred Goods or ON scents to Epinette.
+
+## Run 2026-12-12 ~05:06 CST — Carry (OUMO founder) + OUMO team [catalog]
+- **Carry [catalog] — established, learned 2026-12-12:** founder of OUMO (Oumo Brush), first name only (surname unpinned — 729). Former client director at a 4A advertising agency (brand strategy + UI design); "arguably the world's most knowledgeable expert in badger hair today" per the maker's own Team Introduction page (https://oumoshavingbrush.com/pages/team-introduction); drives 20,000+ km a year sourcing badger hair in the mountains (maker's "Odyssey of Badger Hair", 2025-06-26). In the early days nearly all OUMO products were handmade by him; he taught himself UG/Mastercam and became machine operator for the Urkunet razor project (maker's "About 'Razor' Part-Two", 2025-08-13). Signs all maker blog posts "Carry, OUMO Founder". No SOTD posting handle identified — do not attribute dataset rows to him.
+- **OUMO team [catalog] — established (maker's Team Introduction page, read 2026-12-12):** Master **Wang** (joined 2018, founding member); Master **Xing** (joined 2021, one of four master artisans); Master **Zihan** (28 years old, joined ~2022); Master **Zhang** (knot master, behind-the-scenes). Surnames unpinned for all four — first names only in the maker source.
+
+## Run 2026-12-12 ~11:06 CST — Andrej (RigaRazor) [catalog]
+- **Andrej [catalog] — established, learned 2026-12-12:** custom straight-razor maker in Riga, Latvia; first name only established ("Andrej" per direct B&B contact Dec 2022; "Andrejs" Latvian spelling in B&B 643324). Sells new razors via eBay, shave-ready, heavy grinds (near wedge/quarter hollow), 7/8–8/8+. Active by May 2019, current Dec 2026. Surname unpinned (see lineages.md trap — do not use "Martinovs" without a second source). Possible second person "Sergej" (lead 734). Sources: B&B 569616, 607086, 633961, 643324; dataset census 2026-12-12.
+
+## Run 2026-12-12 ~13:06 CST — Trotter Handcrafts [catalog]
+- **Trotter Handcrafts / Paul Trotter [catalog] — established, learned 2026-12-12:** Bellingham WA is LEAD only (single B&B post, 568241 p.1844 — needs a second source). Wetshaver since 2013; Christmas 2018 Jet mini lathe from his father (high-school shop teacher, fine woodworker); first handles ~late 2019/2020; 22 years as a CAD/Digital Twin/3D-laser-scanning contractor for a London-based energy operator; amateur luthier; brushmaking a side business. **Best Brushmaker, Third Annual Lather Talk Awards** (~Dec 2025 episode — year lead-grade). Maker site trotterhandcrafts.com (Big Cartel, live Dec 2026); retailer The Shave Supply, Thousand Oaks CA.
+- **New leads:** (736) silhouettes #8/#9 pin; (737) start-date pin + Bellingham corroboration (Latherhog interview).
+
+## Run 2026-12-14 ~21:06 CST — Juliano (Touque and Toucan) [catalog]
+- **Juliano [catalog] — established, learned 2026-12-14:** founder/maker of Touque and Toucan, first name only (surname unpinned — do not assert). Moved to Canada from Brazil "a few years back"; makes shaving soaps and aftershaves by hand in Quebec, one batch at a time, from "raw Amazon botanicals and traditional animal fats" (retailer "About Touque and Toucan" copy, Stone Field Shaving Company). No maker-owned site or social handle surfaced in search (2026-12-14); no SOTD posting handle identified — Kelvinator_61 is an owner/first user (2026-12-03), not the maker. Sources: stonefieldshave.com product listings (live 2026-12-14); dataset census 242,734 rows.
+
+## Run 2026-12-14 ~23:06 CST — Juliano (Touque and Toucan): maker site + socials found [catalog]
+- **Juliano [catalog] — addendum, learned 2026-12-14:** the maker-owned channel EXISTS — **touqueandtoucan.com** (live, WordPress/WooCommerce; .ca redirects to .com), Instagram **instagram.com/touqueandtoucan**, Facebook profile id **61582224730111**. This SUPERSEDES the 21:06 run's "no maker-owned site or social handle surfaced" line. Site built Jun–Sep 2026 (products created 2026-06-30–08-11, logo 2026/09); ships to the US (free >$150). Surname still unpinned — do not assert. No SOTD posting handle identified. Sources: touqueandtoucan.com homepage + WP REST product feed (live 2026-12-14).
+
+## Run 2026-12-15 ~09:06 CST — Derek Wheeler (Wild West Brushworks) [catalog]
+- **Addendum 2026-12-22 ~20:06 (1031) [catalog]:** the "WWBW" expansion is PINNED — WWBW = Wild West Brushworks, established by four firsthand dataset links (CosmoBarber 2019-10-05, sahenders 2022-06-02, PigeonMuffin 2021 Etsy-linked Kokopelli, assistantpigkeeper 2019-12-23); the "expansion unpinned" line above is superseded. Footprint corrected: 2,541 genuine brush rows / 90 authors, 2017-06-01 → 2026-11-25 (the 18:06 "6 rows" counted only the abbreviation). He is NOT closed — brushes stay in daily rotation through Nov 2026 (FredBikes9876 "PBJ" daily driver; gcgallant "Blue Space"); Etsy shop liveness unpinned from the sandbox (403), live-browser check open as (1038). The B&B 580993 "(hopefully recovers soon)" line is the Dec 2019 fire recovery, not a health wobble. House knot "Sweet Spot" badger is lead-grade pending maker confirmation (1040). See hardware_lore.md Run 2026-12-22 ~20:06.
+- **Addendum 2026-12-23 ~00:06 (1040) [catalog]:** "Sweet Spot" is ESTABLISHED as Derek's house badger knot — 115 brush-field rows / 6 authors, all WWBW, all 26mm, 2021-02-07 → 2026-01-01, plus firsthand purchase/ownership notes naming it as his knot (Aresmsu bought it from him, Aug 2021; RedMosquitoMM owns two, "Derek's Sweet Spot knots are a terrific value"). The 20:06 "lead-grade" line is superseded. Grade "2-band" is owner impression only (Aresmsu vs Maggard HD); maker-listing confirmation still open as narrow lead (1047, live-browser Etsy check, folds into 1038). A knot-category entry is owed. See hardware_lore.md Run 2026-12-23 ~00:06.
+- **Addendum 2026-12-23 ~04:06 (1049) [catalog]:** Derek's "Blemish" seconds practice is ESTABLISHED from his own Etsy listing language — a "Slimer - BLEMISH" handle (listing 1520518590, listed 2023-07-31, Wayback capture 2024-06-03) carries a pinhead micro-bubble, disclosed in the listing and marked down because "I am somewhat of a perfectionist." "Blemish" is his seconds grade, not a model name; the "Dewey" handle (27 brush rows / 2 authors, all silvertip) is lead-grade as a handle name — colourway-vs-shape and what it names are unpinned (new lead 1051). See hardware_lore.md Run 2026-12-23 ~04:06.
+- **Addendum 2026-12-23 ~16:06 (1042)/(1045)/(1038) [catalog]:** SHOP OPENING DATE PINNED — "On February 22, 2017, I opened shop" (his own Feb 2020 SOTD Monthly Magazine letter, p.16, read live); the 2021 Anniversary Special Creamsicle is the 4th-anniversary re-pour, and no other anniversary-labeled drop exists in the dataset. BASE CORRECTED — Florence, AZ, not Chandler (his own Etsy shop-member bio: "living in the Wild West of Florence, Arizona, since 2009"; Chandler was the Big Shave Southwest event location). MOVED OFF ETSY — shop page (read live 2026-12-23): "taking a short break"; owner note Aug 17, 2026: "I have moved away from Etsy and now operate on my own. The shop is not closed. I continue to make brushes and run the business." Sales 3,493; 5.0 (1,207 reviews); reviews through Aug 19, 2026. Etsy is no longer the live WWBW evidence route — his own-site URL is the new lead (1067). See hardware_lore.md Run 2026-12-23 ~16:06.
+
+## Run 2026-12-17 ~15:06 CST — Anjali Vandemark (Anjali Perfumes) [catalog]
+- **Anjali Vandemark [catalog] — established, learned 2026-12-17:** self-taught independent perfumer and olfactory artist; founder/owner/nose/bottler of Anjali Perfumes (Bainbridge Island, WA, founded 2021). Born and raised in Nagpur, India ("Orange Town" — jasmine sambac + sweet orange in Tiger Bright honor it); childhood filled with attars, incense, resins, and spices; learned perfumery independently. Handcrafts, fills, and packages every fragrance in small batches in her own Bainbridge Island lab; each scent paired with an original artwork (Under the Mango Tree: Jessica Flores; Iconic Island: Chris Loud). Also makes olfactory art installations (Olfactory Art Keller Gallery NYC, JG Art Gallery WA, Bainbridge Island Land Trust). Dataset presence is fragrance-only, via two authors (wallygator88, RedMosquitoMM). Sources: maker About Me page (anjaliperfumes.com/pages/about-me, live 2026-12-17); isniffbeforeisleep.com/anjali-perfumes; thefandomentals.com Feb 2021 review. See lineages.md Run 2026-12-17 ~15:06.
+
+## Run 2026-12-17 ~21:06 CST — expoqeteer + Red (Lather Games co-posters) [catalog]
+- **expoqeteer [catalog] — established, learned 2026-12-17:** prolific SOTD poster (451 dataset rows); a GEM devotee (Micromatic Open Comb / Bullet Tip / Featherweight + Accutec Pro, long blade-use runs); 3D-printing hobbyist who designed and printed his own collapsible travel brush "The Traveler" (22 iterations, quarter-turn deploy, full-size 26/28 mm knots) and built a second travel brush "On the Road Again" from his childhood LEGO wheels; signs his private maker marks BM3DC (Jul 2026) then RSC (Oct 2026) — neither expands anywhere text-reachable. Co-posts Lather Games 2026 with Red (Oct 31, 2026, "our first Later Games"). Sources: dataset census (full corpus, 242,870 rows) + Oct 31, 2026 post notes, thread 1xk2iar. See hardware_lore.md Run 2026-12-17 ~21:06.
+- **Red (lead) [catalog]:** co-author of expoqeteer's Oct 31, 2026 Lather Games post ("~ Red & Expoqeteer"); inspired the LEGO brush directly; the notes' "might make him happy to be home again" wording suggests a recent return home. Relationship to expoqeteer unpinned (likely family — do not assert son/brother). No dataset rows under the name Red alone. Lead-grade only.
+
+## Run 2026-12-20 ~20:06 EST — Pierpaolo Cantone (ischiapp) identity resolved [catalog]
+- **Pierpaolo Cantone [catalog] — established, learned 2026-12-20:** the prolific SOTD poster/blogger **ischiapp / IschiaPP** (see the ischiapp entry above) is **Pierpaolo Cantone** of Forio d'Ischia, Italy. Evidence: his own sign-off in a Sharp Razor Palace SOTD thread (2021-04-25, post #11): "Greeting from Ischia. Pierpaolo @ ischiapp.blogspot.com" — first name tied to the handle/blog by the man himself; plus the "© Pierpaolo Cantone" photo credit on his SOTD blog photos (photo read 2026-12-20 ~18:06). Blog: "IschiaPP Shave" (ischiapp.blogspot.com); ilRasoio member; active on Sharp Razor Palace and r/Wetshaving. Caution: a Pierpaolo Cantone also appears in viticulture research (CREA, Udine) — same name, no link established to the shaver; do not conflate. Sources: sharprazorpalace.com SOTD thread 2021-04-25; ischiapp.blogspot.com/2023/12/sotd-20231202.html. See lineages.md Run 2026-12-20 ~20:06.
+
+## Run 2026-12-21 ~14:06 EST — Robert (American Vintage Soap Co.) [catalog]
+- **Robert [catalog] — established (first name only), learned 2026-12-21:** founder/sole operator of **American Vintage Soap Co.** (avsoapco.com). Tallow-base artisan; does not publish scent notes (deliberate cold-sniff policy per Shave Dad, John Bonham, 2026-06-29: "Robert wants you to sniff it cold and just go, 'I love this.'"). Founded the brand November 2021; announced its closure on the maker homepage (read live 2026-12-21) — liquidation, storefront to close ~August 2027 or sooner. Surname, location, and the pre-May-2026 sales channel are all unpinned (new lead 997). Shave Dad (June 2026) calls the operation "just starting out" and "genuinely underrated" — a traction reading, not a founding date; do not cite June 2026 as the launch. See lineages.md + product_lines.md this run.
+- **Addendum 2026-12-21 ~18:06 (surname hunt + farewell narrow) [catalog]:** SURNAME STILL UNPINNED. Exhausted this run: Etsy shop-about (JS/Cloudflare-blocked from sandbox), YouTube /about (404 in text fetch AND live browser — channel @avsoapco exists, only /about 404s), web search (Shave Dad only, first-name-only). Instagram @avsoapco still unchecked (login-walled; live-browser route). New route: Arkansas SOS registered-agent lookup (live-browser job; LLC member info is confidential per Act 865 of 2007, so it only pays off if Robert is his own agent). FAREWELL DATE narrowed to (2026-11-24, 2026-12-21] — the announcement advertises the Codex bar (published Nov 24, 2026) as now available; exact date still unpinned (homepage section, not a dated page). See lineages.md this run.
+
+## Run 2026-12-23 ~18:06 EST — Derek Wheeler own site found (wildwestbrushworks.com) [catalog]
+- **Derek Wheeler [catalog] — addendum, learned 2026-12-23:** his own storefront is **wildwestbrushworks.com** (Shopify, live since ~Aug 12, 2026; 118 products at first read, only 3 available — the rest sold out). Homepage copy in his own voice confirms the identity (started 2017; 2019 fire; "more than 3,500" brushes sent out; "Now I'm proud to have my own storefront"). The Aug 17, 2026 Etsy note ("I have moved away from Etsy and now operate on my own") brackets the move to ~Aug 12–17, 2026. **This site is now the WWBW evidence route** (listings, Blemish grades, knot confirmation); Etsy is retired as a live route. His knot guide names his signature knot "Sweet Spot Xtra Dense" ("my signature knots, built to my specifications") and lists the full knot menu: badger — Sweet Spot Xtra Dense, Silvertip, 2-Band Badger Bulb; synthetic — Adobe, Boss, Bullseye, Cashmere, Panda, Plissoft, Timberwolf, Tuxedo. All 118 product titles are colourway/pour names — he sells named pours, not named shapes. Base stays Florence, AZ (since 2009). See hardware_lore.md Run 2026-12-23 ~18:06.
+
+## Run 2026-12-29 ~03:06 CST — Carry (OUMO founder) — age + other companies [catalog]
+- **Carry [catalog] — addenda, learned 2026-12-29:** age 39, per his own signed bio on the maker Chronicles page (oumoshavingbrush.com/pages/oumo-chronicles, read in full 2026-12-29 09:14 UTC). The maker's Team Introduction page states he "is the founder of two other companies" — names unpinned, LEAD (new narrow lead 1241); his focus on OUMO has "somewhat reduced" in recent years per the same page. Surname still unpinned.
