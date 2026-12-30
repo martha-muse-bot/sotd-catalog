@@ -1,0 +1,45 @@
+raw rows: 241528 max thread_date: 2026-11-20
+arthur rows (raw only): 43
+--- TBS-related (bane/choice/cacks/black stuff) ---
+2025-06-07 SamIAmShepard {'notes': 'Lather Games Day 7 - Small Business Saturday**\n[Sub Exclusive Leather Lather](https://i.imgur.com/1pz6su2.jpeg)**\nDAILY THEME JUSTIFICATION:**\nProduct must be a small production run product, preferably the smallest batch product you own.\nNote: Think limited editions, sub or site exclusives.”\nSpearhead Seaforth’s Leather is, of course, a special release for r/wetshaving. A sub exclusive. It’s fantastic, and a shame more people don’t have the chance to snag it.\nRELEVANT\nSpearhead Seaforth’s Leather.\nRELEVANT\nHouse of Mammoth’s Damocles. While Seaforth Leather is Arthur Fonzerelli, Damocles is Mad Max, Rick Deckard, The Hound. The frag takes the leather into a darker, moodier, more dangerous place.\nDAILY CHALLENGE**\nI almost exclusively scoop and bowl lather. But it was refreshing to tub load and face lather today, especially with a base as luxurious as Highland. I would probably face lather more, except I have this notion that scooping rather than tub loading is somehow preserving the scent in all of my shave soaps. Maybe it does maybe it doesn’t? 🤷♂️. Who knows.  But I really enjoyed today’s face lather. When I bowl lather, I do have that opportunity to really dial in each soap base in my captain’s choice copper shaving bowl. Building a lather on my face, while enjoyable, is not quite as easy to achieve that perfect yogurt-like lather. I just need more practice.'}
+tbs-related count: 1
+--- distinct field strings containing 'arthur' ---
+5 "Gentleman's Nod - Sir Arthur - Soap"
+4 "Gentleman's Nod - Sir Arthur - Aftershave"
+2 'Sunday 4 October 2026 - LG Day 4: [Rasatura senza specchio](https://i.imgur.com/EeiVrLy.jpeg)\nShave without a mirror? Are you guys nuts?!  I told him it was a
+1 "___\nResults for Maggard Mecredi:**\nParticipants: 47\nEligible for 30/30: 40\nMost popular\nsoaps:\nLondon Barbershop\nNorthern Moss\n___\n[Arthur Fonzarelli'
+1 "June Challenge, Shave # 23 of 30, Soap # 23.**\n[SOTN](http://imgur.com/a/5MjR5)\n&nbsp;\nChallenge: Leathursday, Day 23,\nI know lots of you will use Roam tod
+1 "Videos in this thread: [Watch Playlist &#9654;](http://subtletv.com/_r4s9v7z?feature=playlist)\nVIDEO|COMMENT\n-|-\n[The Bangles - Manic Monday](https://youtub
+1 'Sept. 13, 2018 - Theme Thursday**\n-\n-\n-\n-\n-\n-\n-\nIn line with today’s theme of most expensive or free shave setups, today’s shave was from all items I’v
+1 '[New to Me](https://i.imgur.com/3RWfceB.jpg)\nMusic: [Arthur\'s Theme by Christopher Cross](https://youtu.be/ljt5-wY1cOU)\nBack when I got a Secret Santa soap 
+1 '[June 20, 2019 - The Testimony of Wyatt Earp - 1881](https://imgur.com/a/kYMkNYY)\n*\n*\n*\n*\n*\n*\nKey characters:\nWyatt Earp and brothers - American Lawmen
+1 '4/20 – [Hybrid Tech Time!](https://imgur.com/a/7faYS4J)\n-\n-\n-\n-\n-\n-\nAlright – for those of you that have been helping me along with my quest to obtain w
+1 "2020-04-30 SOTD: Theme Thursday**\n-\n-\n-\n-\n-\nThoughts:**\nDespite suggesting today's theme, I don't actually have any products featuring jazz cigarettes. 
+1 '[June 6, 2020 - Lather Games Day 6: D-Day Shave](https://i.imgur.com/b8m56mX.jpg)**\nThe Shave**\nThis is more of a realistic lime. It’s got more of the deep l
+1 '[**June 19, 2020 - SOTD - /r/curatedshaveforum Day**](https://i.imgur.com/qXP1YGV.jpg)\nYesterday really started well, but turned to complete rubbish rather qu
+1 '[Lather Games Day 22: Emeffing Monday](https://imgur.com/rBU3exw)\nI don\'t hate Sherlock Holmes or Arthur Conan Doyle.\nI don\'t hate the scent.\nI don\'t hat
+1 '[**June 25, 2020 - Christmas in July…but in June**](https://i.imgur.com/AMRciXZ.jpg)\nAs in theater, life often happens in three acts. [My first act](https://w
+1 "October 27 2020 SOTD\nJOKE OF THE DAY: who designed King Arthur's round table? Sir cumference.\nYESTERDAYS RETROSPECTIVE: Good shave. No nicks, no cuts, no wee
+1 'SOTD - 10.30.2020\nI took a chance on ordering a set of Sir Winston which was made exclusively for Bullgoose Shaving by Gentleman\'s Nod. The scent doesn\'t wo
+1 "Gentleman's Nod - Sir Arthur - After Shave | Dapper Dragon - Unscented Sensitive - Scale Polish"
+1 "SotD - 11.18.2020\nFirst use of Sir Arthur and I must say, I'm a big fan of this scent. My only issue is that I think the soap and splash need to be about 50% 
+1 "Gentleman's Nod Sir Arthur"
+1 "Gentleman's Nod Sir Arthur Aftershave"
+1 "Jan. 3, 2021 - SotD rdr2 1899 edition**\nI played Red Dead Redemption 2 all day yesterday. I was in Saint Denis (new Orleans type area) for a good two and a ha
+1 'Feb. 4, 2021 - Featured Tub Kill: Bison Trismegistus**\nArthur never could get the hang of Thursdays.'
+1 'Wednesday, 3rd March 2021** - *Post-Atlas Blues*\n*\n*\n*\n*\n*\n*\nWell, after the Atlas Shaves of February were done, I kinda got "Post-Competition Blues". I
+1 'March 11, 2021**\nThis Theme Thursday is a bit of a stretch since I only have the 42 EdT, but here goes:\nThe Drunken Goat’s stout note is for the time that Ar
+1 "[June 9, 2021 - XWMBO](https://i.imgur.com/fXWh1OD.jpg)**\n[A gift to all of my IRC friendships.](https://i.imgur.com/3WKrLT9.jpg)\n[More sub-specific.](https:
+1 '[**June 29, 2021 - RIP Day**](https://i.imgur.com/rRa1mOm.jpg)\nEdit: formatting\n/#photocontest\nRIP Day\nAlright, you chemists. [What the hell just happened 
+1 '[June 12, 2022 – Smell like a Golden Girl Day](https://imgur.com/a/Y4cyr9y)\nSo, the LG organizers say rose is one of the hardest notes to build a perfume arou
+1 "[June 30, 2022 – Fall out of Lather Games](https://imgur.com/a/ctRFtyX)\n[Don’t cry because it’s over… Smile because it happened.](https://www.youtube.com/watc
+1 'SOTD – Slate Saturday, August 18th, 2022**\nPrep**:\t\tWarm Water Wash\nPreshave**:\tPhoenix Artisan Acc. - Phoenix Artisan Cube 2.0 (1)\nBrush**:\t\tMühle - C
+1 'SOTD 20230524 PPostions by IschiaPP @ Forio**\n*\n*\nFull size: 900x1200px\n[https://imgur.com/Qb9wP9t](https://imgur.com/Qb9wP9t)\nSoundtrack: James Arthur - 
+1 'SOTD – Vetyver Friday – March 22nd, 2024**\nBeardGrowth**: 46 hours\nPreparation**: Warm Shower with [Zwitsal Soap Bar]()\nPreparation**: Warm Water Wash befor
+1 'SOTD – Cypress Saturday – April 13th, 2024**\nBeardGrowth**: 70 hours\nPreparation**: Warm Water Wash before every pass\nPreShave**: [Proraso - Cypress & Vetyv
+1 "SOTD February 6th,2025\nBrush- Shore shave synthetic knot 26mm (I forget the exact knot in it)\nRazor- My trusty ol dependable Merkur 47C with barber pole hand
+1 "I'm rebooting my [tobacco shave of two Mondays ago](https://sub.wetshaving.social/post/2384399/3946020) for Sir Arthur Conan Doyle day. Connecticut Shade is re
+1 'Sir Arthur Conan Doyle Day**\nSadly, I killed my samples of Sherlock, but that really kills as an aftershave. Maybe I’ll add it to a future order.\nAnyway, I’v
+1 'Smoking!**\nI imagine him wearing a leather jacket in modern times instead of a military style jacket….\nExcerpt From:A Study in Scarlet\nAuthor: Sir Arthur Co
+1 'May 22, 2025**\nI went all tobacco themed in honor of Sherlock Holmes. When I was younger, I read all of Arthur Conan Doyle’s Sherlock Holmes stories and novel
+1 'Lather Games Day 7 - Small Business Saturday**\n[Sub Exclusive Leather Lather](https://i.imgur.com/1pz6su2.jpeg)**\nDAILY THEME JUSTIFICATION:**\nProduct must 

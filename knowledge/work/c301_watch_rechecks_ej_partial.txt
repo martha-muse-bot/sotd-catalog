@@ -1,0 +1,20 @@
+B&M hand-body-soap-fougere-gothique: SOLD OUT
+B&M hand-body-soap-le-grand-chypre: SOLD OUT
+B&M fougere-gothique-aftershave-splash: avail
+B&M lavanille-tallow-shaving-soap-essential-oil-fragrance-oil: avail
+B&M lavanille-aftershave: avail
+B&M lavanille-eau-de-toilette-50-ml: SOLD OUT
+B&M hand-body-soap-lavanille: SOLD OUT
+B&M total: 86 avail: 42
+B&M deo/lip handles: []
+B&M FMM handles: []
+B&M lavanille balm: [('lavanille-aftershave-balm', False)]
+HoM sonder-soap: avail published=2026-11-21T16:56:12-05:00
+HoM sonder-splash: ABSENT
+HoM sonder-aftershave-balm-with-pump: ABSENT
+HoM total: 70 avail: 66
+HoM seaforth: []
+CL total: 12 TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued'] all avail: True
+BlackShip total: 62 avail: 53
+BattleBros total: 11 avail: 10 | Non US: [('double-edge-razor-blades', True, '16.20')] | sisters: []
+SKIPPED this run: Maggard (WAF 403), NA (p6/p7 WAF 403)

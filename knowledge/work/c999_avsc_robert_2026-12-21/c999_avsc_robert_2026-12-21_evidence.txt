@@ -1,0 +1,115 @@
+Run 2026-12-21 ~18:06 EST — (998) AVSC Robert surname hunt + (999) farewell date
+  narrow + (1000) Finale XL bar + watches
+Learner run. Live avsoapco.com homepage + products.json + sitemaps (curl),
+Wayback CDX (web.archive.org), Etsy shop page (curl), web search (Shave Dad,
+Arkansas SOS guides), live-browser read of youtube.com/@avsoapco/about
+(browser-task 29c6a0e1, 18:11–18:12 EST — 404). Watch feeds vs 16:06 run (c998).
+
+=== (999) FAREWELL ANNOUNCEMENT — TEXT CAPTURED, DATE NARROWED TO (2026-11-24, 2026-12-21] ===
+- The live homepage (avsoapco.com, fetched 2026-12-21 ~18:06 EST, avsc_home.html)
+  carries the FULL farewell announcement as a homepage section, signed "Robert".
+  Operative lines (verbatim, maker copy): "this will be AVSC's last year in
+  operation"; "Starting in November of 2021, I knew that it was incredibly
+  unlikely that AVSC would be meaningfully profitable"; "The storefront will
+  close most likely in August of 2027 or sooner depending on the state of
+  liquidation." Paraphrase of the rest: costs too high to price feasibly;
+  liquidating everything one final time, replenishing from on-hand raw materials
+  until depleted, then no more inventory; proceeds fund bare-minimum operations
+  and AVSC debts; no more automatic replacements for shipping damage (refunds
+  instead, first-come-first-served); a final thank-you email is planned toward
+  the very end. The announcement ALSO advertises "NOW AVAILABLE FINALE BAR SOAP
+  & CODEX BAR SOAP" — see (1000).
+- DATE NARROWING: the announcement advertises the CODEX bar as now available;
+  Codex XL Soap Bar was created 2026-10-07 and PUBLISHED 2026-11-24 (live
+  products.json, avsc_products.json). So the announcement is >= 2026-11-24.
+  "The last 5 years" from a Nov 2021 start also fits late 2026. New bracket:
+  (2026-11-24, 2026-12-21]. Old bracket (2026-03-05, 2026-12-21] SUPERSEDED.
+- Exact date STILL unpinned: the farewell is a homepage SECTION, not a dated
+  page — sitemap_pages_1.xml lists exactly ONE page (get-in-touch, lastmod
+  2025-09-11); no farewell/blog page exists to date. Wayback homepage captures
+  end 2026-03-05 (c998). Remaining routes: maker socials (IG/YT post) or the
+  farewell email — see new lead (1001).
+- CAUTION: do not cite the farewell as "announced December 2026" without the
+  exact date; cite the bracket. The Aug 2027 closure is the maker's own
+  "most likely" estimate, not a firm date.
+
+=== (998) ROBERT SURNAME — STILL UNPINNED; THREE ROUTES EXHAUSTED, ONE REMAINS ===
+- Etsy shop about: EXHAUSTED from sandbox — americanvintagesoap.etsy.com returns
+  a 787-byte Cloudflare JS-challenge page ("Please enable JS and disable any ad
+  blocker"); no shop content readable. Live-browser route only.
+- YouTube About: EXHAUSTED — youtube.com/@avsoapco/about returns YouTube's own
+  404 in BOTH text fetch and the live browser (browser-task 29c6a0e1, Dec 21
+  18:11–18:12 EST, loaded twice). No description, no name, no email, no counts.
+  NOTE: the channel itself exists (linked from the Mar 5, 2026 homepage snapshot
+  as youtube.com/@avsoapco); only the /about sub-URL 404s.
+- Instagram: UNCHECKED — handle is @avsoapco (Mar 2026 snapshot; the Dec 2022
+  snapshot linked @americanvintagesoapcompany). Profile pages are login-walled
+  for text fetch; live-browser route only.
+- Web search: NEGATIVE — "avsoapco Robert" / "American Vintage Soap Robert
+  Fayetteville" return only Shave Dad's Citadel review (John Bonham, 2026-06-29),
+  which uses "Robert" throughout and never a surname. No other source names him.
+- Arkansas SOS: NOT YET TRIED — official portal is portal.arkansas.gov/service/
+  ar-entity-search/ (JS app; live-browser job). CAVEAT: per Arkansas Act 865 of
+  2007, LLC MEMBER information is confidential and never shown in SOS results —
+  even a successful lookup would NOT name Robert as a member. The REGISTERED
+  AGENT name is public, so the route only pays off if Robert is his own agent.
+  Also possible AVSC is an unregistered sole proprietorship with no SOS record
+  at all. New narrow lead: live-browser SOS agent lookup.
+- Zero "Robert" hits in the Dec 2022 homepage, Mar 2026 homepage, Nov 2024
+  product page (c998) — the farewell signature is the ONLY maker-side use of
+  the name, and it is first-name only.
+
+=== (1000) FINALE XL SOAP BAR — A REAL PRODUCT, GHOST IN THE FEED [catalog] ===
+- The live homepage advertises "NOW AVAILABLE FINALE BAR SOAP & CODEX BAR SOAP"
+  with a link to /products/finale-xl-soap-bar. But: the product page 404s
+  (curl, 172,741-byte Shopify 404); the handle is ABSENT from the live
+  products.json (39 products) AND from sitemap_products_1.xml (39 URLs);
+  Wayback CDX has ZERO captures of the finale product URL (and zero of the
+  Codex product URL either). Its created/published dates are unknowable from
+  current sources.
+- By analogy with Codex (XL soap bar, $5 sale / $10 compare, bath-bar format
+  per the 14:06 run) the Finale XL bar is presumably the same XL bath-bar
+  format — LEAD-grade analogy only, unverified (no page, no feed entry, no
+  price seen). It is NOT a shaving soap and NOT a scent entry; if dataset
+  strings ever name it, P-27 bath-soap clause → skincare, not soap/.
+- CONSEQUENCE FOR THE (996) FOLD: the May 21, 2026 igord "American Vintage
+  Finale" row STILL folds to The Final Shaving Soap at lead grade. The Finale
+  XL bar is attested only on the current homepage, in the farewell section
+  (Nov 24+ window); there is no evidence it existed on May 21, 2026, and it is
+  a bath bar, not the shaving-soap-field string igord logged. REVISIT only if
+  the bar's launch ever dates to <= 2026-05-21.
+- Feed note: ALL 39 products share one updated_at (2026-12-21T17:09:13-06:00)
+  — a Shopify bulk touch ~1h before this run, not individual edits; do not
+  cite it as a farewell-posting signal. Sitemap products lastmod identical.
+
+=== AVSC LIVE FEED SNAPSHOT 2026-12-21 ~18:06 EST ===
+- 39 products, same lineup as 14:06 (11 scents; 9 shaving soaps, 9 aftershaves,
+  9 EDTs, 8 deodorants, 3 XL bars incl. Codex). Tonstrina soap still absent
+  (delist bracket stands). Prices unchanged from the 16:06 read (liquidation:
+  soap $10/$20, AS $10/$17, EDT $25/$32, deo $5/$10, XL bar $5/$10).
+
+=== WATCHES [catalog] ===
+- (478) B&M NO CHANGE (90 products, any-avail 45, all-avail 43, zero flips;
+  Spice splash AVAILABLE $24.99, Seville splash sold out, Ubrique AVAILABLE
+  $24.99). NOTE: the first diff run of this session misloaded OLD as zero
+  (sed renamed the _16 suffix in the OLD globs); the corrected rerun above is
+  the citable one — the bad run's output file was overwritten.
+- (756) Stirling ONE PARTIAL FLIP — Sandpiper shave soap Sample Puck 1.0oz
+  True→False ($4.50); any-avail 820→820, all-avail 812→811; no added/removed.
+  Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold out; BF2026 baths
+  5 out (Liguria, Goron Spice, Yue, Rejuvenation, Senescence) / 4 in (Verbena,
+  Peffercorn, Mellon, Brutish); discontinued-tag set stable at 8.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true).
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted (MISSING from feed).
+- (840) Northumbria/Lampasas still ABSENT. (846) Scent Descriptions visible
+  text byte-identical (45,281 chars; page 301s to www — curl needs -L).
+- (919)/(925) TFS La Barberia unchanged (5.11 soap OutOfStock / AS InStock;
+  75th soap InStock / AS OutOfStock). (961) Gatsby shaving page byte-identical
+  (sha256 f4a7e7b5ec70, 31,841 bytes).
+
+Raw files in this dir: avsc_home.html, avsc_about.html (404 page), avsc_products.json,
+avsc_sitemap.xml, avsc_sitemap_pages.xml, avsc_sitemap_products.xml,
+finale_product.html (404), etsy_shop.html (JS challenge), cdx_finale.json,
+cdx_codex.json, c999_watchdiff_2026-12-21.py/.txt, watches/* (bm/cl/st_p1-4
+products 2026-12-21_18, scent_desc.html, tfs511/tfs75 soap+as, gatsby).

@@ -1,0 +1,123 @@
+# Evidence note — (c4-narrow-386) Stirling Jul 2026 balm/oil re-publish
+Run 2026-11-24 ~19:06 CST. Question: all 54 live Stirling aftershave balms
+carry published_at Jul–Nov 2026 (35 on 2026-07-08) — reformulation, relaunch,
+or bulk re-listing?
+
+## What the Jul 8, 2026 event was
+- Live catalog census (stirling_products_2026-11-24ec_p1..p4.json, 823
+  products, fetched 2026-11-24 ~11:10 CST): 60 products published
+  2026-07-08 — 35 aftershave/post-shave balms + 25 beard & pre-shave oils.
+  No other product type was touched that day (Jul 2026 total = 64).
+- The 54 aftershave balms: created 2018-01 → 2025-10; published Jul 2026
+  (35), Aug (4), Sep (6), Oct (6), Nov (3). The 35 on Jul 8 are the core
+  line; the rest are seasonal re-publishes (Christmas Eve/Gingerbread Man/
+  Candy Cane Nov 1; Autumn Glory/Pumpkin Spice/Alighieri/Oud Sigma Sep 4;
+  Gatlinburg/British Leather/Bonafide/Evergreen Forest Oct 1).
+
+## Balm: NO reformulation — relabel + price rise only
+- Executive Man balm, same handle, pre vs post:
+  - PRE (Wayback 2025-06-20 snapshot, c386/execman_balm_20250620.html):
+    "Distilled Water, Witch Hazel, Aloe, Emulsifying Wax, Meadowfoam Seed
+    Oil, Glycerin, Myristyl Myristate (Co-Emulsifier), Grapeseed Oil,
+    Refined Shea Butter, Fragrance Oil, Vitamin E, Optiphen Plus, Stearic
+    Acid, Coconut Oil, Allantoin" (15 items). Price $9.45 (own ld+json
+    offer, InStock, priceValidUntil 2025-06-30). Bottle Size ~4.0oz.
+  - POST (live ec catalog): "Aqua (Distilled Water), Hamamelis Virginiana
+    (Witch Hazel), Aloe Barbadensis (Aloe) Leaf Juice, Cetearyl Alcohol,
+    Cetyl Stearyl Alcohol & Polysorbate 60 (Emulsifying Wax), [Parfum],
+    Limnanthes Alba (Meadowfoam) Seed Oil, (Vegetable) Glycerin, Myristyl
+    Myristate (Co-Emulsifier), Vitis Vinifera (Grape) Seed Oil,
+    Butyrospermum Parkii (Shea Butter), Phenoxyethanol & Caprylyl Glycol &
+    Sorbic Acid (Optiphen Plus), Tocopheryl Acetate (Vitamin E), Stearic
+    Acid, Cocos Nucifera (Coconut) Oil, Allantoin." Price $9.95 (all 54
+    balms). Bottle Size 4.0oz.
+  - Same ingredient SET, same order (modulo Parfum placement, which varies
+    by scent: Executive Man #6, Barbershop #10 — listing inconsistency,
+    not a formula signal). The only structural change is "Emulsifying Wax"
+    split into its two INCI components (Cetearyl Alcohol + Cetyl Stearyl
+    Alcohol & Polysorbate 60). Plain-English names rewritten as INCI names.
+- VERDICT: balm = one continuous product. Jul 2026 is a listing era only
+  (INCI relabel + $0.50 price rise). Never split balm entries on it.
+
+## Oil: REAL reformulation + resize + price rise
+- Executive Man beard & pre-shave oil, same handle, pre vs post:
+  - PRE (Wayback 2025-07-26 snapshot, c386/execman_oil_20250726.html;
+    page carried BOTH a plain list and an INCI list):
+    Plain: Castor Oil, Jojoba Oil, Almond Oil, Meadowfoam Seed Oil, Olive
+    Oil, Sunflower Oil, Grapeseed Oil, Babassu Oil, Fragrance Oil, Soy
+    Lecithin, Vitamin E, Panthenol, Silk Protein, Optiphen. (14 items)
+    INCI: Ricinus Communis (Castor) Seed Oil, Simmondsia Chinensis
+    (Jojoba) Seed Oil, Prunus Amygdalus Dulcis (Sweet Almond) Oil,
+    Limnanthes Alba (Meadowfoam) Seed Oil, Pomace Olive (Olea Europaea
+    Husk) Oil, Helianthus Annuus (Sunflower) Seed Oil, Vitis Vinifera
+    (Grape) Seed Oil, Orbignya Oleifera (Babassu) Seed Oil, Parfum
+    (Fragrance), Lecithin (Soy), DL-Alpha Tocopheryl Acetate, Panthenol
+    (Pro-Vitamin B5), Silk Amino Acids, Phenoxyethanol & Caprylyl Glycol &
+    Sorbic Acid (Optiphen Plus).
+    Sizes: 1oz sample $6.30 / 3oz full-size $13.95 regular ($12.55 sale;
+    both OutOfStock at capture; ld+json offers).
+  - POST (live ec catalog, published 2026-07-08): INCI only —
+    "Ricinus Communis (Castor) Seed Oil, Argania Spinosa (Argan) Kernel
+    Oil, Vitis Vinifera (Grapeseed) Seed Oil, Simmondsia Chinensis
+    (Jojoba) Seed Oil, Limnanthes Alba (Meadowfoam) Seed Oil, Olea
+    Europaea (Olive) Fruit Oil, Cucurbita Pepo (Pumpkin) Seed Oil,
+    Helianthus Annuus (Sunflower) Seed Oil, Prunus Amygdalus Dulcis
+    (Sweet Almond) Oil, Parfum (Fragrance), Tocopheryl Acetate
+    (Vitamin E)." (11 items) Single variant $14.95. Bottle Size: 2oz.
+  - DELTA: ADDED Argan Kernel Oil (#2 in the list) + Pumpkin Seed Oil.
+    DROPPED Babassu Oil, Soy Lecithin, Panthenol, Silk Protein, Optiphen.
+    Olive pomace (husk) oil → olive FRUIT oil (grade change). Plain-
+    English list dropped entirely.
+- Line-wide: the identical new 11-ingredient list appears on every
+  later-published oil checked (Christmas Eve 2026-11-01, Sandalwood
+  2026-08-27, British Leather 2026-10-01) and on the other Jul-08 oil
+  sampled (Clubman). The 14 oils not republished Jul 8 were all
+  published Aug–Nov 2026 (seasonal waves / later-created) — all carry
+  the new formula.
+- VERDICT: oil = TWO formula eras. Era boundary = Jul 8, 2026 (store-wide
+  copy flip; the formula changeover itself sits in the bracket
+  2025-07-26 → 2026-07-08). Pre-Jul-2026 oils = old blend; Jul-2026+ =
+  new blend. Also a resize: 3oz (+1oz sample) → single 2oz bottle;
+  price $13.95 → $14.95.
+
+## Announcement check
+- Web search (two queries: balm reformulation Jul 2026; beard oil argan/
+  pumpkin seed 2026) found NO maker announcement of either change —
+  only retailer copies (The Razor Company) carrying the current formula.
+  No Stirling blog/news post surfaced. The change was made silently in
+  the store copy.
+- FALSE FRIEND: Sharp Dressed Man balm + oil both carry "Please Note:
+  This scent was reformulated in late 2025. It is now closer to the
+  actual Green Irish Tweed..." — that is a SCENT reformulation (one
+  scent only), unrelated to the Jul 2026 base-formula event. Do not cite
+  it as the oil/balm reformulation announcement.
+
+## Catalog guidance [catalog]
+- Stirling post-shave balm: ONE entry per scent; Jul 2026 changes nothing
+  but the label text and the price ($9.45 → $9.95).
+- Stirling beard & pre-shave oil: TWO formula eras per scent — old blend
+  (pre-Jul 2026: Babassu/Lecithin/Panthenol/Silk/Optiphen, 3oz) vs new
+  blend (Jul 2026+: Argan #2 + Pumpkin Seed, no Babassu/Lecithin/
+  Panthenol/Silk/Optiphen, 2oz, $14.95). Era = attribute; do not create
+  duplicate scent entries — the scent is the same, the base changed.
+- published_at 2026-07-08 on a Stirling balm/oil = the relabel/reform
+  event, never a launch date.
+
+## (c4-narrow-387) TBS Deck the Balls — CORRECTION
+- The line DOES have a shaving soap and a recovery splash:
+  `shaving-soap-deck-the-balls` + `aftershave-recovery-splash-deck-the-balls`,
+  both created 2025-11-17, published 2025-12-07, available:true in the
+  17:06 and 19:06 fetches. The 17:06 run's "no shaving soap yet" premise
+  was wrong — it read only the 2026-created/published wave.
+- 2026 wave (published 2026-11-24): deodorant, reed diffuser, EdP, beard
+  butter, beard oil. Deodorant flipped False→True (restock) between the
+  17:06 and 19:06 fetches. TBS 214/159 (was 214/158).
+- Mystery gift still listed+avail; beard-butter-cure still avail;
+  Frankensoap editions still body-soap only.
+
+## Files
+- c386/cdx_execman_balm.json (14 captures, latest 2025-06-20)
+- c386/execman_balm_20250620.html (488 KB snapshot)
+- c386/cdx_execman_oil.json (17 captures, latest 2025-07-26)
+- c386/execman_oil_20250726.html (514 KB snapshot)
+- c304_tbs_products_2026-11-24_eh.json (TBS live, 214/159)

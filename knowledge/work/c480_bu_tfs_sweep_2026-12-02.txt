@@ -1,0 +1,58 @@
+Evidence note — Run 2026-12-02 ~03:06 CST (learner, suffix fo)
+Thread: (c4-narrow-480) Barbieri Uniti TFS catalogue sweep for owed entries
+PLUS: standing watch cycle fn -> fo; rechecks (478)/(471)/(374); notes-mining
+
+== (480) RESOLVED — BU TFS catalogue (40) vs catalog vs dataset [catalog] ==
+Source: https://www.barbieriuniti.com/category/brands/t-f-s-torino/
+(live 2026-12-02, browser.open; BU = TFS worldwide exclusive distributor).
+Composition: 18 soap/cream + 16 aftershave + 6 other.
+- Soap/cream: classic almond 125ml, almond 1kg bar, 5/11, 80th Anniversary,
+  Calypso, Vecchia Torino, Stupefacente, Kathmandu, Soap Opera Credenal
+  [sic; image alt "credental"], Yolo, Domino P-671, Barbose Mattino,
+  V P-671, Barbose Pomeriggio, Barbose Sera, 75th Witch Hazel & Oak,
+  Forti Sensazioni (out), Annuendo (out).
+- Aftershave 100ml: 5/11, Vecchia Torino, Calypso, 80th, Stupefacente,
+  Kathmandu, V P-671, Domino P-671, Yolo, Barbose Sera, Soap Opera,
+  Forti Sensazioni, Barbose Mattino, Barbose Pomeriggio, 75th (out),
+  N.A.S.A Saturno (out).
+- Other: Vecchia Torino EdP, Vecchia Torino cologne (out), Soap Opera
+  travel kit, witch hazel astringent 250ml (out), Vecchia Torino hand
+  soap (out), Vecchia Torino beard shampoo mousse (out).
+
+Catalog state (catalog.db, 2026-12-02): only SIX verified TFS entries, all
+soap — Crema Purissima per Barba, Farinik, Kathmandu, Rasozero Pelli
+Delicate, Tabacco Verde, Yolo. Zero verified TFS aftershaves. Farinik /
+Rasozero Pelli Delicate / Tabacco Verde / Crema Purissima are NOT in BU's
+current 40 (older/other lines); Kathmandu + Yolo are the verified overlap.
+
+Dataset TFS-context census (241,760 rows, max 2026-11-25): soap 242 rows /
+50 authors; aftershave 30 / 6; fragrance 3 / 2. Most BU scents have ZERO
+dataset strings (5/11, Calypso soap, Stupefacente, Soap Opera, Domino, V,
+Barbose x3, Annuendo, Saturno, and nearly all AS counterparts) — owed
+harvest entries only, low priority under the N-uses bar; do not re-derive.
+
+Promotable now (BU distributor evidence + existing strings/clusters):
+- TFS Witch Hazel aftershave: 18 rows / 2 authors (Teufelskraft 11,
+  djundjila 7), cluster unverified/aftershave/tfs-witch-hazel. BU product
+  page https://www.barbieriuniti.com/products/tfs-witch-hazel-astringent-helps-soothe-skin-250ml/
+  — pure Hamamelis virginiana distillate, alcohol-free astringent lotion /
+  toner, 250ml, EUR7, out of stock. CATEGORY CAVEAT: it is a witch-hazel
+  astringent, not a scented AS splash (cf. P-24 alum reasoning) — validators
+  decide category; identity itself is settled. Lead (482).
+- Vecchia Torino soap: 2 rows / 2 authors, unverified cluster
+  unverified/soap/vecchia-torino-by-tcheon-fung-sing; BU soap+AS+EdP+cologne
+  all listed; fragrance cluster (EdP sample) also exists. Set cross-validation.
+- Kathmandu aftershave: 1 row / 1 author; BU AS listed; verified soap sibling.
+- Forti Sensazioni soap: 1 row / 1 author; BU soap (out) + AS listed.
+- Almond/Red soap family: 41 rows / 11 authors (TFS Red, TFS Almond,
+  original) vs BU classic almond 125ml cream + 1kg bar — which format(s)
+  the strings mean is UNRESOLVED; do not fold blindly. Lead (483).
+
+Spelling flag: BU title "Soap Opera Credenal" vs image alt "credental" —
+record both; canonical spelling unpinned.
+
+== Rechecks / notes-mining ==
+(471) zero TFS 80th aftershave rows. (374) field-scoped \bAH\b = 0.
+Dataset unchanged 241,760, max 2026-11-25; notes slice >=2026-11-25:
+44 rows, 0 pattern hits. Next slice >= 2026-11-25.
+(389)/(468) not rechecked this run (no new route; 389 CDX unchanged pattern).

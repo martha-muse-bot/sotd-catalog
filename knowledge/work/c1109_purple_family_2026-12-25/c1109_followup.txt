@@ -1,0 +1,20 @@
+total rows 242991
+WWBW-qualified amethyst rows: 36
+   (None, 'tim33z', 'brush', 'Wild West Brushworks “Amethyst Water”')
+   (None, 'tim33z', 'brush', 'Wild West Brushworks “Amethyst Water”')
+   (None, 'tim33z', 'brush', 'Wild West Brushworks Amethyst Water')
+   (None, 'tim33z', 'brush', 'Wild West Brushworks Amethyst Water')
+   (None, 'tim33z', 'brush', 'Wild West Brushworks Amethyst Water')
+top non-WWBW amethyst strings:
+   100  [AKA Brushworks Amethyst Watchman with 26mm AP Shave Co G5C](https://i.imgur.com
+    83  Declaration Dark Amethyst
+    12  Declaration Theodore B5 &quot;Dark Amethyst&quot;
+     8  Chisel and Hound "Amethyst"
+     8  AKA Brushworx Amethyst Watchman with 26mm AP Shave Co G5C
+     6  Declaration Dark Amethyst B5
+     5  B5 Dark Amethyst
+     5  DG B5 Amethyst Washington
+     5  DG Jefferson B5 Dark Amethyst
+     5  Declaration Grooming - B5 Jefferson - Dark Amethyst
+     5  [AKA Brushworx Amethyst Watchman with 26mm AP Shave Co G5C](https://i.imgur.com/
+     5  Chisel & Hound Amethyst Fanchurian v22

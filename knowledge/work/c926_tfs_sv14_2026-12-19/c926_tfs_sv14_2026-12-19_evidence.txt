@@ -1,0 +1,173 @@
+Evidence note — (926) ScentVerdict 14 format audit + (923) Vecchia Torino EDP + (927) Marte AS retail afterlife
+Run 2026-12-19 ~01:06 CST (learner run)
+
+THREAD: backlog (926) — which of ScentVerdict's 14 TFS rows are aftershave
+splashes vs true EdP/EdC? — plus (923) the Vecchia Torino EDP row, (927)
+Marte AS retail afterlife, and standing store watches (478)/(756)/(e)
+plus rechecks (919) 5.11 sell-through and (925) 75th AS.
+
+SOURCES: jadof.com TFS brand page + Mattino/Sera/Vecchia Torino
+Colonia/Vecchia Torino Dopobarba entries (text fetch, 2026-12-19
+07:08–07:09 UTC); Parfumo TFS brand page (53 perfumes) + Kathmandu
+(Eau de Parfume) + Vecchia Torino Dopobarba pages (text fetch same
+morning); ScentVerdict TFS brand page (text fetch — brand overview
+only; the 14-perfume list is JS-rendered, no titles in text);
+La Barbería TFS search + Kathmandu AS (id 1502) + Kathmandu cream
+(id 1516) + 5.11 pair + 75th AS product pages (curl, browser UA);
+live-browser task browser-task:defce744-d99b-5f6b-81ea-4a956fa7d358
+for the ScentVerdict Vecchia Torino EDP + Kathmandu perfume pages
+(result pending at note time — see addendum); dataset full-corpus
+census (242,884 rows, 2026 file 18,884 rows, max 2026-12-17 — no new
+pull); live B&M/CL/Stirling products.json (curl, browser UA,
+2026-12-19 ~01:11 CST; diff script c926_watchdiff_2026-12-19.py).
+
+BOTTLE-PHOTO READS (all downloaded to this folder, read directly):
+- Parfumo Kathmandu (Eau de Parfume): bottle label reads "eau de
+  parfume" (TFS's own spelling) on a small silver-aluminium spray
+  bottle, ornate black label, "Kathmandu". TRUE EdP — established.
+  File: parfumo_kathmandu_edp.jpg.
+- jadof Mattino: bottle reads "MATTINO", "TFS dopobarba", "Nuovo
+  profumo". AFTERSHAVE, filed as a perfume by jadof. File:
+  jadof_mattino.jpg.
+- jadof Sera: bottle reads "SERA", "TFS dopobarba", "Nuovo profumo".
+  AFTERSHAVE. File: jadof_sera.jpg.
+- jadof Vecchia Torino Acqua di Colonia: bottle reads "TFS /
+  Vecchia Torino / acqua di colonia", 200 ml, vintage-car label.
+  TRUE EdC. File: jadof_vecchia_colonia.jpg.
+- jadof Vecchia Torino Dopobarba: bottle reads "TFS / Vecchia Torino
+  / dopobarba", 200 ml, same vintage-car label. AFTERSHAVE. File:
+  jadof_vecchia_dopobarba.jpg.
+
+PARFUMO CROSS-CHECK (brand page: 53 TFS perfumes known):
+- Kathmandu is the ONLY one of the 14 ScentVerdict rows Parfumo
+  titles as an Eau de Parfum ("Kathmandu (Eau de Parfume)", 5
+  ratings, 7.1; reviewers: "Old school aftershave", "EUR 16.95
+  bargain", "It smells like soap" — the AS character shows through
+  the EdP label, but the bottle photo settles the format).
+- Parfumo lists NO entries for Domino P-671, Stupefacente, Calypso,
+  Yolo, 5.11, 80 Anniversario, or any Vecchia Torino EdP — zero
+  EdP/EdC trace for those seven outside ScentVerdict.
+- Parfumo's Vecchia Torino Dopobarba page has a "Variant of the
+  fragrance concentration" section whose linked variant is the Acqua
+  di Colonia — exactly two concentrations, no EdP variant.
+
+KATHMANDU NAME COLLISION — TWO DIFFERENT SCENTS, ONE NAME [catalog]:
+- EdP Kathmandu (Parfumo): tobacco flower, carnation, frankincense,
+  oud, coffee. Reviewers 5–6 years ago (~2019–2021); discontinued.
+- Shaving-line Kathmandu (La Barbería AS id 1502 + cream id 1516):
+  bergamot, galbanum, cloves → orange blossom, hawthorn, heliotrope,
+  cumin, pepper → woods, amber, musk, cloves. AS first listed at
+  La Barbería 2024-07-25 (qty 2, in stock), cream 2024-09-06
+  (qty 1); EANs AS 8004214002647 / cream 8004214002630.
+- The pyramids share ZERO notes: different scents, not one scent in
+  two formats. Never fold Kathmandu EdP strings into the shaving-line
+  entries or vice versa.
+- CORRECTION to the run's early framing: the shaving-line Kathmandu
+  does NOT date to 2024 — the 2024 dates are La Barbería first
+  listings only. Dataset attests the soap from 2021-10-26 (hugbckt,
+  TTS collection 2595 link) and the AS splash from 2023-07-01
+  (Dry_Fly3965). TTS collection 2595 read FAILED this run
+  (browser.open: no extractable content; TTS cert-broken per backlog)
+  — left as a narrow lead, not re-attempted from the text sandbox.
+
+KATHMANDU DATASET CENSUS (full corpus, script
+c926_kathmandu_census_2026-12-19.py):
+- 10 genuine product rows, 4 authors: soap 9 (hugbckt 7, Dry_Fly3965
+  1, tsrblke 1), AS 1 (Dry_Fly3965 2023-07-01 "Tcheon Fung Sing
+  Kathmandu Aftershave Splash"), plus ginopono's 2026-10-16 notes
+  mention ("After using u/hugbckt's Kathmandu the other day" —
+  borrowed use, second-author attestation of hugbckt's soap).
+- ZERO fragrance-field Kathmandu rows: the EdP has no dataset
+  presence. All rows are the shaving line. First row 2021-10-26,
+  last 2026-10-16.
+
+AUDIT TABLE (14 ScentVerdict rows; format verdicts):
+1. 5/11 — AFTERSHAVE (established 2026-12-18 (913); La Barbería AS
+   id 1786, first listed 2026-11-20; no EdP/EdC trace).
+2. 80 Anniversario — AFTERSHAVE (La Barbería "TFS 80th Anniversary
+   Aftershave Lotion" ref TFS-80-AFS €19.90; kosmosman.gr same;
+   no EdP trace on Parfumo/Fragrantica/jadof/retail).
+3. Barbose Mattino — AFTERSHAVE (bottle photo: "TFS dopobarba").
+4. Barbose Sera — AFTERSHAVE (bottle photo: "TFS dopobarba").
+5. Calypso — AFTERSHAVE (La Barbería AS, first listed 2026-06-27;
+   no EdP/EdC trace).
+6. Domino P-671 — AFTERSHAVE (La Barbería AS; no EdP/EdC trace).
+7. Kathmandu — TRUE EAU DE PARFUM (Parfumo bottle photo: "eau de
+   parfume"; pyramid tobacco flower/carnation/frankincense/oud/
+   coffee — a different scent from the shaving-line Kathmandu).
+   ScentVerdict row = the EdP, pending the live-browser page read
+   (addendum).
+8. N.A.S.A. Saturno — AFTERSHAVE (established 2026-12-18 (924);
+   bottle photo "TFS AFTERSHAVE SATURNO 100 ML").
+9. Stupefacente — AFTERSHAVE (La Barbería AS ref TFS-02661;
+   no EdP/EdC trace).
+10. Torino Forti Sensazioni — AFTERSHAVE (La Barbería AS; no
+    EdP/EdC trace). NOTE: Parfumo's "Torino Forti Sensazioni -
+    Corte Sabauda" / "- Sotto la Mole" are separate Parfumo entries
+    (variants/flankers, not the AS) — do not conflate with the
+    ScentVerdict row.
+11. Vecchia Torino EDC — TRUE EAU DE COLOGNE (bottle photo: "acqua
+    di colonia", 200 ml; Parfumo Acqua di Colonia LE, 2018,
+    discontinued).
+12. Vecchia Torino EDP — PENDING live-browser read (addendum).
+    No Parfumo/Fragrantica/jadof/retailer trace of a Vecchia Torino
+    EdP anywhere; Parfumo lists exactly two concentrations.
+13. Vecchia Torino (plain) — AFTERSHAVE (bottle photo: "dopobarba",
+    200 ml; Parfumo Dopobarba, 2018, discontinued).
+14. Yolo — AFTERSHAVE (La Barbería AS; no EdP/EdC trace).
+
+HEADLINE: of the 14, only TWO are true wearable fragrances on the
+evidence so far — Kathmandu (EdP) and Vecchia Torino EDC (EdC) —
+plus the unresolved Vecchia Torino EDP row. The other 11 are
+aftershave splashes filed as perfumes. ScentVerdict's brand-page
+claim ("Concentrations offered: Eau de Cologne, Eau de Parfum")
+describes the two true wearables, not the list as a whole.
+
+(927) MARTE AS RETAIL AFTERLIFE — RESOLVED (negative) [catalog]:
+- No Marte AS listing found anywhere: absent from La Barbería,
+  BU's 40, RG (2026-12-18 (924)), TESC TFS brand page (checked
+  this run — 13–16 items, soaps only, no Marte AS), and no dambiro
+  trace in two search rounds (dambiro.de "Tcheon Fung Sing" Marte
+  returns no product page; the shop itself surfaces only via its
+  LinkedIn/Trustpilot pages). Dambiro's own site search was not
+  directly read (no product URL surfaced) — residual caveat.
+- Marte AS = delisted/discontinued at retail; the verified Marte AS
+  entry's evidence route is bottle photos + dataset rows (7 rows,
+  1 author), not a live retailer. Saturno AS remains the (484)
+  harvest item (BU + bottle photo).
+
+(919) RECHECKED — NO CHANGE: 5.11 soap (id 1785) still qty 0,
+Out of Stock, date_upd 2026-12-11; AS (id 1786) still qty 1,
+In Stock, date_upd 2026-12-17.
+(925) RECHECKED — NO CHANGE: 75th AS (id 1133) still qty 0,
+Out of Stock, date_upd 2026-08-13; soap qty 3 (per 2026-12-18
+run; not re-fetched this run).
+
+WATCHES (vs 2026-12-18 ~23:06 feeds):
+- (478) B&M NO CHANGE — 90 products / 45 any-avail, zero flips;
+  Ubrique Aftershave Splash AVAILABLE $24.99; Spice + Seville
+  splashes sold out; Lavanille sample available:true.
+- (756) Stirling NO CHANGE — 850 products / 823 any-avail, zero
+  flips; Goron Spice bath + Rejuvenation bath still sold out;
+  Liguria bath still out; Peffercorn all in stock.
+- (e) CL NO CHANGE — 12 products, same four "To Be Discontinued"
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true; stall ~8+ weeks.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17).
+
+ADDENDUM — live-browser handoff (Vecchia Torino EDP + Kathmandu
+ScentVerdict pages): FAILED — Cloudflare Turnstile blocked the
+ScentVerdict list page in two sessions (task
+browser-task:defce744-d99b-5f6b-81ea-4a956fa7d358, 2026-12-19
+01:10–01:15 CST; checkbox clicks never verified, Ray IDs
+a6c496858e420cbd / a6c49ca34c930cbd). The list page never loaded, so
+the 14-title roster could not be re-verified and neither page's
+concentration, pyramid, bottle image, nor URL was observed. (923)
+stays open; next route is a later retry from a different
+session/network or an in-person Turnstile solve — do NOT retry the
+same browser approach immediately. The Kathmandu ScentVerdict-row
+identity is likewise unconfirmed by direct read; it is PRESUMED
+the EdP on Parfumo cross-evidence (Parfumo's Kathmandu IS the EdP
+and ScentVerdict's row carries the same title), but that is an
+inference, not an observation — record as lead (929), not fact.

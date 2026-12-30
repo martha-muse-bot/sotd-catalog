@@ -1,0 +1,121 @@
+# Evidence note — (c4-narrow-380) BigCommerce death date + (c4-narrow-381) Jan 2018 aftershave line
+Learner run 2026-11-24 ~17:06 CST. Sources: Wayback CDX + snapshots; Stirling live catalog
+suffix ec (stirling_products_2026-11-24ec_p1..p4.json, 823 products, fetched 2026-11-24 ~11:10);
+dataset census over sotd_2016–2026_full.json (241,660 rows, max thread_date 2026-11-23).
+
+## (380) BigCommerce death date — RESOLVED, with a CORRECTION to (377)
+
+CORRECTION: the (377) "migration pinned Jul 23, 2017" conclusion is WRONG. Jul 23, 2017 is
+when the Shopify catalog was first SEEDED (first products created that day), NOT when the
+storefront moved. The public storefront stayed on BigCommerce for at least 3 more months.
+
+Direct snapshot reads (platform markers):
+- Homepage 2017-06-03 (home_20170603213652.html, 55,509 bytes): BigCommerce —
+  0 "shopify" lines, 63 "bigcommerce" lines (cdn3/cdn4.bigcommerce.com assets).
+- Homepage 2017-11-01 (home_20171101095747.html, 52,892 bytes): STILL BigCommerce —
+  0 "shopify", 60 "bigcommerce" lines; flat /<slug>/ product URLs
+  (frozen-tundra-shave/, nag-champa-100ml-aftershave-splash/, eucalyptus-mint-shave/);
+  "© 2017 Stirling Soap Company"; BigCommerce Jirafe beacon.
+- Homepage 2018-03-04 (home_20180304025337.html, 93,672 bytes): Shopify —
+  131 "shopify" lines, 0 "bigcommerce".
+
+CDX (all HTTP 200, control ben-franklin-witch-hazel-aloe healthy: 3 captures 2024–2025):
+- shave-soap category: 41 captures, last 2017-04-13 00:30:42 (crawl sparsity, NOT death —
+  homepage proves the store lived 7 months longer).
+- aftershave-splash category: 28 captures, last 2016-03-18 05:53:16.
+- bath-soap, aftershave-balm, beard-oil, shaving-brush, safety-razor, pre-shave categories:
+  ZERO captures ever (wrong slugs or never crawled — no inference).
+- Homepage captures 2016–2018: 14 rows; gap Nov 1, 2017 → Mar 4, 2018 (no captures in between).
+- Frozen Tundra flat product page: last capture 2016-05-06 (sparsity); Shopify
+  frozen-tundra-shave-soap: first capture 2019-10-16 (sparsity) — neither narrows the cutover.
+
+(364) bracket REVISED: BigCommerce death Nov 1, 2017 → Mar 4, 2018 (was Apr 2017 → Jul 23, 2017).
+Parallel-running window: Shopify seeded Jul 23, 2017 while BigCommerce served the public
+storefront through at least Nov 1, 2017; the Jan 4–27, 2018 staged port (190 products) falls
+inside the cutover window and is now the best migration marker. Exact cutover day unpinned
+(no captures Nov 2017–Mar 2018).
+
+FAILED queries logged, not cited: domain-wide flat-URL sweep — curl attempt (bad URL escaping),
+CDX 400 (matchType=domain + /* path), CDX 500 (domain sweep + urlkey regex filter, too heavy),
+2017-02-28 homepage fetch ×2 (curl exit 52, empty reply). The 2017-02-28 content is unneeded
+(Jun + Nov 2017 BC reads bracket it).
+
+## (381) Jan 2018 aftershave line — RESOLVED: mostly ported, 2 splash debuts
+
+Jan 5, 2018 wave = 55 products: 28 splashes + 23 balms + DE razor + 3 starter kits.
+(24 of 61 live splashes carry published_at 2018-01; 30 of 61 created Jan 2018.)
+
+SPLASHES — 25 of 28 PORTED from BigCommerce, 2 Shopify-era format debuts:
+- 16 in the Mar 18, 2016 BC aftershave-splash category listing (snapshot
+  bc_splash_cat_20160318.html, 63,117 bytes, 0 shopify / 54 bigcommerce):
+  Barbershop, Bergamot Lavender, Black Cherry, Coniferous, Executive Man, Gatlinburg,
+  Glacial Lemon Chill, Margaritas in the Arctic, Mountain Man, Ozark Mountain,
+  Sandalwood, Sharp Dressed Man, Stirling Spice, Texas on Fire, Unscented,
+  Vanilla Sandalwood.
+- 9 more proven BC by later evidence: Eucalyptus Mint (Nov 1, 2017 BC homepage link
+  eucalyptus-mint-100ml-aftershave-splash — DESPITE zero dataset AS uses until 2020-09-07,
+  a poster-adoption gap, not a product absence) + 8 with pre-Jan-2018 dataset AS uses:
+  Almond Creme (first AS 2017-11-01), Arkadia (2016-10-28), Autumn Glory (2016-09-26),
+  Baker Street (2017-01-12), British Leather (2017-10-02), Piacenza (2016-06-23),
+  Sandpiper (2016-10-14), Stirling Gentleman (2016-07-02).
+- 2 Shopify-era splash debuts (scent is BC-era, splash format is new; NO BC splash evidence
+  anywhere — absent from Mar 2016 category + Nov 2017 homepage + zero pre-port dataset AS uses,
+  brand-free census confirmed): Electric Sheep (created 2018-01-05, first AS use 2018-05-14,
+  TTS-linked) and Scots Pine (created 2018-01-05, first AS use 2019-07-15).
+- Sample pack excluded: aftershave-splash-sample-pack-5ml published 2020-04-18; BC sold a
+  4-pack (Mar 2016 listing) — different product.
+
+BALMS — partial answer only: Eucalyptus Mint + Tea Tree post-shave balms existed on BC
+(Nov 1, 2017 homepage links). Tea Tree balm is ABSENT from the live Shopify catalog
+(dropped at migration or later). Eucalyptus Mint balm created 2018-01-05, published
+2026-07-08. Whether the other 22 Jan 5 balms were BC lines is UNPINNED (no BC balm
+category snapshot found; dataset balm-field census not run) — do not cite the Jan 5
+balm wave as all-new or all-ported.
+
+DROPPED SPLASHES (BC-era, no live Shopify splash): Ben Franklin, Black Ice, Frozen Tundra,
+Gin Tonic, Grapefruit, Pharaoh's Dreamsicle, Red Delicious, Rosemary Mint, Stirling Green,
+Tuscany. Survivors in other formats: Ben Franklin (witch hazel), Black Ice (soap + witch
+hazel), Gin Tonic (witch hazel), Rosemary Mint (bath/shampoo/conditioner), Stirling Green
+(EdT + solid cologne). Fully gone as a scent (zero live products): Frozen Tundra, Grapefruit,
+Pharaoh's Dreamsicle, Red Delicious, Tuscany. Later returns: Bay Rum splash created
+2018-03-05 (published 2023-12-27); Orange Chill splash created 2018-02-22 (published
+2018-01-05 — published predates created, a re-created record); Pumpkin Spice splash created
+2018-09-01; Stirling Clubman splash created 2025-02-28 (full-format return, cf. (384)).
+
+PUBLISHED_AT CAVEAT (new): published_at is NOT a launch date for this catalog. 21 of 61 live
+splashes carry 2026 published_at (seasonal re-publishing: Christmas Eve/Gingerbread Man/
+Candy Cane/Ski Lodge/Frankincense & Myrrh all 2026-11-01; Autumn Glory/Pumpkin Spice/
+Alighieri/Oud Sigma 2026-09-04; Gatlinburg/British Leather/Bonafide/Evergreen Forest
+2026-10-01). British Leather splash created 2018-01-05 but published 2026-10-01 — the
+2017 dataset AS uses prove it sold on BC; the 2026 date is a re-publish, never a launch.
+ALL 54 live balms carry published_at Jul–Nov 2026 (35 in Jul 2026 alone) — the whole balm
+line was re-published in 2026; see new lead (386).
+
+## Watches / rechecks (suffix eg — see learning_log entry for the diff)
+## Dataset flags
+- Recount 241,660 rows reproduces prior runs (max thread_date 2026-11-23).
+- Notes-mining slice >= 2026-11-23: 49 rows, 0 pattern hits. Next slice >= 2026-11-23.
+- (374) AH re-launch watch: any-field census still 9 AH rows (latest 2020-06-12), 24 Sweet
+  Stuff rows — zero AH uses since the Oct 2025 re-launch. Field-only census (soap/AS/razor/
+  blade/brush/fragrance) gives AH 3 / SS 6 — NOT comparable; always use any-field for these.
+
+## Watches / rechecks (suffix eg, 2026-11-24 ~17:06 run)
+- Watch fetch: knowledge/work/fetch_watches_eg.sh — all 26 files HTTP 200 first attempt, ZERO 429s.
+  (Maggard p14 + NA p7 are 15-byte `{"products":[]}` empty last pages — legit.)
+- Diff ef→eg (knowledge/work/watch_diff_ef_eg.py): TWO flips only — NA Edwin Jagger double-wire
+  razor stand True→False; Maggard Leaf base stand (Twig/Thorn, black) True→False. Rest NO CHANGE:
+  B&M 86/42 (bulk updated_at 2026-11-24T18:10:31-05:00); CL 12/TBD 4 $70 (Confluence $75,
+  La Petite Prairie $75); BlackShip 60/51; BattleBros 11/10, Non US $16.20, zero BattleSisters;
+  HoM 70/66, Tusk 19 ALL avail, Indigo $6.00; NA 1,302 avail 632→631; Maggard 3,151 avail 2,501→2,500.
+- Rechecks (knowledge/work/c301_watch_rechecks_eg.py): (220) FG+LGC HB sold out; (235) Lavanille
+  soap/splash avail, EdT/balm/HB out; (239) FG splash avail, FMM HB sold out
+  (hand-body-soap-the-full-measure-of-man False), NA Figarose splash avail / soap sold out;
+  (259) LAV HB False; (303) Sonder soap avail (published 2026-11-21), splash/balm absent;
+  (274) 46C absent; (260) TTS cert STILL BROKEN (000, exit 52); (181) Seaforth zero in HoM eg;
+  (152) deo/lip zero in B&M eg; (359) Black Ship NO CHANGE.
+- TBS (knowledge/work/c304_tbs_products_2026-11-24.json): first fetch 403 (WAF block, 7,767 bytes —
+  failed, not data); retry HTTP 200, 214/158 (was 208/153 at 09:06). 7 products published
+  2026-11-24 (5 Deck the Balls at 18:31 UTC + EdP The Cure + black-friday-mystery-gift 13:48 UTC).
+- Relic: homepage 200 (69,811 bytes raw), sitemap 200 (41 URLs, zero /apache*) — still waitlist-only.
+  Visible-text char count (31,529 by tag-strip) NOT comparable to the prior 9,646 figure
+  (different extraction method) — no change claimed.

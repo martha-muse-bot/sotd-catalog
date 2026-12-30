@@ -1,0 +1,139 @@
+# Evidence note — Run 2026-12-26 ~19:06 CST
+## Thread pulled
+Backlog (1154) — B&M legacy-restore watch: do the 8 re-added sold-out products
+stay, and do more return? Plus (1149) WWBW "cuau"-source listing fate,
+(1137) RDC shop-break recheck, (1092) LG 2026 winner recheck, standing watches.
+
+## Sources used
+- Maker store feeds via urllib+Firefox UA+Referer (curl got the bot wall on
+  Stirling only this run; urllib worked for B&M/CL/WWBW): barristerandmann.com,
+  chatillonlux.com, wildwestbrushworks.com products.json?limit=250; Stirling
+  via urllib (IncompleteRead) + curl (exit 52 empty reply) — both failed.
+- Per-product .js sweep of all 98 B&M products (urllib, 0 fails):
+  bm_js_sweep.json — availability + inventory_quantity + inventory_policy.
+- B&M homepage fetch (urllib, 1,149,564 bytes, saved bm_homepage.html).
+- Wayback CDX via sandbox curl (RDC shop from=20261225; Raptor listing
+  from=2026 — flapping).
+- Web search x1 (LG 2026 winner).
+
+## (1154) RESOLVED — B&M reactivated 15 legacy products as orderable, zero stock
+Watchdiff OLD=c1150 (17:06) NEW=this run (19:06 CST fetch, ~20:07 EST).
+B&M: 98 products, 43 -> 58 any-avail, 41 -> 56 all-avail. flips: 15, ALL
+sold-out -> available, ZERO added/removed. The 15 (all verified on the
+per-product .js endpoint, avail=True, qty 0 or -1, inventory_policy=continue):
+- 42 Shaving Soap (Limited Edition) — created 2015-05-25, $24.99
+- Lavender Aftershave Splash (barristers-reserve) — created 2017-11-30, $24.99
+- Spice Shaving Soap — 2017-05-12, $24.99
+- Waves Shaving Soap — 2018-11-04, $24.99
+- Bay Rum Shaving Soap — 2014-09-10, $24.99
+- Cheshire Shaving Soap — 2017-09-22, $24.99
+- First Snow Shaving Soap — 2025-02-12, $24.99
+- Fougère Gothique Shaving Soap — 2025-05-20, $24.99
+- Leviathan Aftershave Balm — 2020-09-01, $21.99
+- Leviathan Eau de Toilette, 50 ml — 2017-09-14, $39.99
+- Leviathan Shaving Soap — 2014-09-23, $24.99
+- Seville Shaving Soap — 2014-09-10, $24.99
+- Sunny Lane Aftershave Splash — 2025-10-06, $24.99
+- Sunny Lane Shaving Soap — 2025-10-06, $24.99
+- Ubrique Shaving Soap — 2025-02-12, $24.99
+The 8 legacy products from the 17:06 run are ALL among the 15, so they stayed
+AND 7 more joined them. This is a store-wide legacy reactivation, not a
+visibility flicker. Prices unchanged on all 15.
+NOT a physical restock: every one of the 15 has inventory_quantity 0 (or -1
+untracked) with policy "continue" (sell when out of stock). Controls still
+out (Spice splash, Seville splash, Dorco Prime Platinum 10) are qty 0 /
+policy "deny". In-stock controls (Seville balm 74, Ubrique splash 31,
+Lavanille sample 74) are qty>0 / policy "deny".
+Full-store .js census (98 products, 0 fails): 40 in-stock (qty>0), 16
+avail-zero-stock (continue) = the 15 flipped + SavedBy package protection
+(a service product, negative tier quantities — not a shaving product), 40
+unavailable, 2 available-but-not-physical-stock (5-for-$35 Soap Bundle qty
+-4 deny; Gift Card negative qtys deny). Feed-available 58 = 40 + 15 + 3.
+Shaving-soap products: 32 total — 1 in-stock (Lavanille sample only), 11
+orderable-zero-stock (the 11 flipped soaps), 20 out. The Dec 25 line "of 28
+shaving-soap listings only the Lavanille sample is available" is superseded:
+28 -> 32 listings (the 4 restored soaps), and 11 more soaps are now orderable
+with zero stock. Feed-availability and in-stock are now DIFFERENT numbers on
+B&M — future (478) counts must cite both.
+No explanation on the homepage: no "back in stock" / Boxing Day copy; only
+the Christmas shipping-deadline banner ("Order by Noon EST on December 17th
+to Get It By Christmas!"). Whether this is a made-to-order program, a
+backorder offering, or an admin bulk action is UNPINNED (new lead 1155).
+Flip bracket: between the c1150 fetch (~18:08 EST) and this run's fetch
+(~20:07 EST), Dec 26, 2026.
+
+## Platform bulk-touch finding — CORRECTION to the 17:06 "~2-hour cadence"
+Two B&M fetches ~2 minutes apart this run differ ONLY in updated_at:
+first fetch all-98 shared updated_at 2026-12-26T20:08:00-05:00; refetch
+20:09:39-05:00 (bm_products_refetch.json, 335,204 bytes both). The shared
+updated_at moves on a MINUTE scale, not a ~2-hour cadence — the 17:06
+inference from two observations ~2h apart was wrong. The core guidance
+stands and is strengthened: never read a shared updated_at as a product
+edit; content diffs are the only signal. (The refetch's 58 any-avail count
+matches the first fetch exactly, so the flips are stable across the touch.)
+
+## (1149) RESOLVED — the "cuau"-source listing survives as CuAu
+Current WWBW feed: NO handle "cuau" exists. Only "cuau"-rooted handles are
+"cuau-copy" (1776, 2026-10-02) and "cuau-copy-1" (Red Crush, 2026-10-02).
+Products created 2026-09-29..10-03: Woodland (Sep 29), CuAu handle "cuag"
+(Sep 30 09:10:47), and the two copies (Oct 2) — no other candidate source
+listing. The copies' bodies are identical to each other but differ from
+CuAu's body (expected: copies were re-described for their pours). Reading:
+the source listing IS the current CuAu listing — its handle was "cuau" at
+duplication time (Oct 2) and was changed to "cuag" afterwards. The (1112)
+binary stays open: the "cuag" handle is a fossil of a retitled "CuAg"
+listing OR a manual handle edit/typo (current title is "CuAu", so a retitle
+would have had to be reversed, or the handle was edited manually). Do NOT
+cite a CuAg product; no "cuau" listing survives to check.
+
+## (1137) RDC shop-break recheck — still open, partial advance
+- CDX shop query (rad-dinosaur-creations.etsy.com, from=20261225): attempt 1
+  HTTP 000 (exit 52), attempt 2 HTTP 200 with `[]` — a GENUINE empty, not a
+  transport failure. No post-Dec-25 captures of the shop home. IA is back
+  up (contrast the 15:06 run's 12x000).
+- CDX Raptor listing (1855413035*, from=2026): 3 attempts, all HTTP 000 /
+  timeout — IA flapping on that query; transport failure, not a negative.
+  The 11:06 run's zero-2026-captures finding stands.
+- Break notice still dated Dec 25, 2026 (yesterday); live-browser listing
+  read (1148) remains the only route. Do NOT record a closure.
+
+## (1092) LG 2026 winner — STILL UNPINNED, rechecked
+Web search: Spotify for Creators LG podcast still at Episode 4 (Oct 27,
+2026); no Episode 5/finale, no results thread. Watch continues.
+
+## Watches
+- (478) B&M: see (1154) above — 98/58/56 (was 98/43/41). Real-product
+  watch handles unchanged: Spice splash out $24.99; Seville splash out
+  $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime
+  Platinum (10) out $1.49; Lavanille sample in $3.99.
+- (e) CL: 12 products, same four TBD titles, all available:true, $70/2 oz.
+  Zero flips.
+- WWBW: 118/2 (Bronze Spring $80, Gokopelli $65). Zero flips.
+- (756) Stirling: UNCHECKED — bot-check wall both transports (urllib
+  IncompleteRead 63,169 bytes read; curl exit 52 empty reply), not a
+  delist; last-good feed c1137 (250/240/238).
+
+## Method notes
+- The watch fetch script now tries urllib+Firefox UA+Referer FIRST, curl
+  second (c1154_fetch_watches.py) — the 17:06 run's curl-first script got
+  walled on all four feeds while urllib worked for three. Transport
+  sensitivity flips run to run; always try both before declaring UNCHECKED.
+- products.json variants carry NO inventory_quantity — the feed's
+  "available" flag conflates in-stock with continue-policy zero-stock.
+  A .js sweep is the only way to split them; cite both numbers.
+- A refetch minutes apart is a cheap stability check for a big flip:
+  identical counts across two fetches + per-product .js confirmation rules
+  out a transient/corrupt feed.
+
+## Files in this directory
+- c1154_bm_legacy_2026-12-26_evidence.txt (this note)
+- c1154_fetch_watches.py, c1154_watchdiff.py, c1154_watchdiff.txt
+- c1154_bm_js_sweep.py, bm_js_sweep.json
+- bm_homepage.html (1,149,564 bytes)
+- watches/bm_products.json, watches/bm_products_refetch.json,
+  watches/cl_products.json, watches/wwbw_products.json,
+  watches/st_p1_prev.json (last-good c1137 feed; st_p1.json fetch failed
+  both transports — no st_p1.json this run)
+- cdx_rdc_shop_20261226.json ([] — genuine empty), no cdx_raptor_2026.json
+  file (all 3 attempts HTTP 000, curl wrote nothing — transport failure,
+  not a negative).

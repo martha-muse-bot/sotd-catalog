@@ -1,0 +1,18 @@
+deep-blue-sea-beard-balm-1-2oz: FAILED {'error': '<html><head><meta charset="UTF-8"><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margi'}
+deep-blue-sea-beard-balm-2oz: FAILED {'error': ''}
+margaritas-in-the-arctic-beard-balm-1-2oz: FAILED {'error': ''}
+margaritas-in-the-arctic-beard-balm-2oz: FAILED {'error': ''}
+sandpiper-beard-balm-1-2oz: FAILED {'error': ''}
+sandpiper-beard-balm-2oz: FAILED {'error': ''}
+campania-beard-balm-1-2oz: FAILED {'error': ''}
+campania-beard-balm-2oz: FAILED {'error': '<html><head><meta charset="UTF-8"><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margi'}
+christmas-eve-beard-balm-1-2oz: 1 captures, first 20231209174743, last 20231209174743
+christmas-eve-beard-balm-2oz: 1 captures, first 20231209184126, last 20231209184126
+oro-valley-beard-balm-1-2oz: FAILED {'error': ''}
+oro-valley-beard-balm-2oz: FAILED {'error': ''}
+sandalwood-beard-balm-1-2oz: 5 captures, first 20231130013911, last 20250323212934
+sandalwood-beard-balm-2oz: 4 captures, first 20231130005955, last 20250119131307
+evergreen-forest-aftershave-splash-2oz: FAILED {'error': ''}
+evergreen-forest-100ml-aftershave-splash: FAILED {'error': ''}
+candy-cane-100ml-aftershave-splash: 2 captures, first 20211128195632, last 20221126113809
+saved c888_cdx_2026-12-18.json

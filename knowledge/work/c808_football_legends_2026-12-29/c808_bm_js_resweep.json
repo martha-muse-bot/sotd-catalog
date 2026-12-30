@@ -1,0 +1,280 @@
+{
+ "sunny-lane-aftershave-splash": [
+  [
+   "Default Title",
+   true,
+   -2,
+   "continue"
+  ]
+ ],
+ "sunny-lane-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -11,
+   "continue"
+  ]
+ ],
+ "ubrique-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -16,
+   "continue"
+  ]
+ ],
+ "barristers-reserve-lavender-aftershave-splash": [
+  [
+   "Default Title",
+   true,
+   0,
+   "continue"
+  ]
+ ],
+ "42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil": [
+  [
+   "Default Title",
+   false,
+   -12,
+   "deny"
+  ]
+ ],
+ "first-snow-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -29,
+   "continue"
+  ]
+ ],
+ "leviathan-eau-de-toilette-30-ml": [
+  [
+   "Default Title",
+   true,
+   -3,
+   "continue"
+  ]
+ ],
+ "leviathan-aftershave-balm-seasonal": [
+  [
+   "Default Title",
+   true,
+   -6,
+   "continue"
+  ]
+ ],
+ "savedby-package-protection": [
+  [
+   "Tier 1",
+   true,
+   -580,
+   "continue"
+  ],
+  [
+   "Tier 2",
+   true,
+   -1669,
+   "continue"
+  ],
+  [
+   "Tier 3",
+   true,
+   -1179,
+   "continue"
+  ],
+  [
+   "Tier 4",
+   true,
+   -825,
+   "continue"
+  ],
+  [
+   "Tier 5",
+   true,
+   -377,
+   "continue"
+  ],
+  [
+   "Tier 6",
+   true,
+   -83,
+   "continue"
+  ],
+  [
+   "Tier 7",
+   true,
+   -23,
+   "continue"
+  ],
+  [
+   "Tier 8",
+   true,
+   -10,
+   "continue"
+  ],
+  [
+   "Tier 9",
+   true,
+   -8,
+   "continue"
+  ],
+  [
+   "Tier 10",
+   true,
+   -1,
+   "continue"
+  ],
+  [
+   "Tier 11",
+   true,
+   -1,
+   "continue"
+  ],
+  [
+   "Tier 12",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 13",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 14",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 15",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 16",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 17",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 18",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 19",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 20",
+   true,
+   -1,
+   "continue"
+  ],
+  [
+   "Tier 21",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 22",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 23",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 24",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 25",
+   true,
+   0,
+   "continue"
+  ],
+  [
+   "Tier 26",
+   true,
+   0,
+   "continue"
+  ]
+ ],
+ "fougere-gothique-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -40,
+   "continue"
+  ]
+ ],
+ "barristers-reserve-waves-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -18,
+   "continue"
+  ]
+ ],
+ "cheshire-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -21,
+   "continue"
+  ]
+ ],
+ "barristers-reserve-spice-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -29,
+   "continue"
+  ]
+ ],
+ "leviathan-shaving-soap-fragrance-oil": [
+  [
+   "Default Title",
+   true,
+   -23,
+   "continue"
+  ]
+ ],
+ "seville-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -72,
+   "continue"
+  ]
+ ],
+ "bay-rum-shaving-soap-essential-oil-fragrance-oil": [
+  [
+   "Default Title",
+   true,
+   -17,
+   "continue"
+  ]
+ ]
+}

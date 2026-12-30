@@ -1,0 +1,132 @@
+stirling+oil rows total: 7028
+Island Man oil rows: 68
+   OnaBlueCloud 2016-05-12 |  | 
+   OnaBlueCloud 2016-09-09 |  | 
+   OnaBlueCloud 2016-09-13 |  | 
+   Huckleberryking 2017-05-17 | Shower, Chatillon Lux Pre Shave | 
+   Huckleberryking 2017-05-29 | Shower, Chatillon Lux Pre Shave | 
+   Ridgeback_Dad 2017-08-07 |  | 
+   TheRealSheikYerbouti 2017-09-27 | glycerin soap, DIY preshave oil | 
+   Beezmeister 2017-12-17 | warm water splash + Stirling Island Man beard/preshave oil | 
+   MyFreakyThrowaway 2018-05-02 | Chatillion Lux Preshave Butter (unscented) | 
+   silentchief7 2018-05-24 | Shower | Stirling unscented pre shave soap | 
+   silentchief7 2018-06-02 | Stirling Unscented Preshave Soap | 
+   Huckleberryking 2018-07-12 |  | 
+   Nocturnx 2019-04-22 |  | 
+   Aresmsu 2019-06-22 | Shea Moisture Preshave Oil | 
+   Aresmsu 2019-08-19 | Shea Moisture Preshave Oil | 
+   MadDingersYo 2019-11-06 | Stirling Soap Co. - Sheep soap | 
+   MyShavingAccount 2020-05-20 | Stirling Unscented Preshave bar | 
+   MyShavingAccount 2020-05-26 | Stirling Unscented Preshave bar | 
+   chefkoolaid 2020-06-09 | Hot Shower | 
+   RedMosquitoMM 2020-06-09 | Coffee and Cold Water Rinse | 
+   Aresmsu 2020-06-27 | shower; Grooming Dept - Eucalyptus and Spearmint - Preshave Oil | 
+   colt_45s_with_lando 2020-07-06 | Hot shower | 
+   n1cho7as 2020-07-16 | PAA cube 2.0 menthol | 
+   n1cho7as 2020-07-21 | PAA cube 2.0 menthol | 
+   n1cho7as 2020-07-21 | PAA cube 2.0 menthol | 
+   pencilneckgeekster 2020-07-30 | Stirling - Mentholated Pre-Shave Soap | 
+   WheezySoul 2021-03-30 | Stirling Island Man pre shave oil | 
+   WheezySoul 2021-04-27 | Stirling Island Man pre shave oil | 
+   WheezySoul 2021-05-02 | Stirling Island Man pre shave oil | 
+   jgraybill 2021-06-15 |  | 
+   WheezySoul 2021-06-21 | Stirling Soap Co. - Island Man - Pre Shave Oil | 
+   BZ-Brewing 2021-06-21 | Splash of water | 
+   redwingzfandave 2021-07-04 | Taconic Pre Shave Oil Unscented | {'Alum': ['RazoRock Alum Stick'], 'Towel': ['Lancaster Razor Works Black Sheep C
+   FlanFan76 2021-07-29 | Warm water | 
+   WheezySoul 2021-07-31 | Stirling Soap Co. - Island Man pre shave oil | 
+   metallikat21 2021-08-18 | Hot shower, Taconic pre-shave oil | 
+   redwingzfandave 2021-08-24 | Taconic Pre Shave Oil Unscented | {'Alum': ['RazoRock Alum Stick'], 'Towel': ['Lancaster Razor Works Black Sheep C
+   Lambaar12 2021-09-24 | Proraso pre-shave cream | 
+   Lambaar12 2021-10-08 | Proraso pre-shave cream | 
+   RedMosquitoMM 2022-04-28 |  | {'Passes': ['WTG, XTG'], 'Coffee': ['Rwanda. Rutsiro - v: Bourbon - p: Fully Was
+   Specialist-Quiet-833 2022-06-05 | Phoenix Artisan Accoutrements - The Cube 2.0 - preshave | 
+   guy___________ 2023-01-23 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-01-26 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-01-29 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-01-30 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-01-31 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-02-01 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-02-02 | Balea Men - Bartöl - Preshave | 
+   guy___________ 2023-02-03 | Balea Men - Bartöl - Preshave | 
+   bmac92 2023-04-09 | Stirling Mentholated Pre-Shave Soap | 
+   hugbckt 2024-06-01 |  | 
+   AdWorried2804 2024-12-06 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2024-12-07 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2024-12-08 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2024-12-09 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-02-22 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-02-23 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-04-06 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-04-16 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-04-17 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-04-18 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-05-30 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2025-05-31 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord']}
+   AdWorried2804 2026-02-01 | Stirling Soap Co. - Unscented Preshave Soap | {'Tags': ['$Discord $ASS']}
+   JoelB 2026-05-17 |  | {'Beard Oil': ['Stirling - Island Man']}
+   JoelB 2026-05-17 |  | {'Beard Oil': ['Stirling - Island Man']}
+   seventiesfro 2026-06-28 |  | 
+   JoelB 2026-10-19 |  | {'Tags': ['$ROTY $FOF $Discord']}
+
+distinct Stirling preshave-field oil strings: 479
+  421x  Stirling Soap Co. - Unscented Preshave Soap
+  154x  Face Wash w/ Stirling Soap Co. - Unscented - Preshave Soap
+  129x  Hot Shower, Stirling Activated Charcoal Pre-Shave Soap
+  113x  Stirling unscented pre shave
+  96x  Stirling Unscented Beard & Pre-Shave Oil
+  93x  Face Wash w/ Stirling Soap Co. Unscented Preshave Soap
+  68x  Stirling Soap Co. - Haverford Pre-shave Oil
+  61x  Stirling menthol preshave soap
+  55x  Hot Shower, Stirling Pre-Shave Soap
+  40x  Stirling Bergamot Lavender oil.
+  35x  Stirling Ben Franklin oil.
+  35x  Stirling Ozark Mountain oil.
+  33x  Stirling Stirling Gentleman oil.
+  33x  Stirling Deep Blue Sea oil
+  32x  Stirling Hipster oil
+  31x  Stirling Ramblin&#39; Man oil
+  31x  Stirling Agar oil
+  31x  Hot shower, Stirling Pre-Shave Soap, Stirling Christmas Eve (Shampoo & Bath bars)
+  29x  Stirling Unscented Beard &amp; Pre-Shave Oil
+  28x  Stirling Arkadia oil.
+  27x  Stirling Mountain Man oil.
+  26x  Stirling Bay Rum oil.
+  25x  Stirling Mentholated Pre-Shave Soap
+  25x  Stirling Sandpiper oil
+  25x  Hot shower, Stirling Pre-Shave Soap, Gatlinburg (bath bar), Tea Tree (shampoo)
+  24x  Shower, Stirling pre shave soap
+  24x  Stirling mentholated preshave soap
+  23x  Hot shower, Stirling Unscented Pre-Shave Soap & MLS Sandalwood Pre-Shave Butter
+  22x  Stirling Executive Man oil.
+  20x  Stirling - menthol preshave soap
+  18x  Hot Shower & Stirling Pre-Shave Oil - Weekend in Malibu
+  17x  Stirling Sharp Dressed Man oil.
+  17x  Hot shower, Stirling Pre-Shave (Unscented) & Bath Soap (Tea Tree), Sudsy Soapery Shampoo & Conditioner Bars
+  16x  Stirling Sharp Dressed Man oil
+  16x  Stirling unscented pre-shave soap
+  14x  Stirling unscented preshave soap
+  14x  Stirling - I, Rich Moose - Preshave
+  12x  Stirling - Mentholated Pre-Shave Soap
+  12x  Cold Water and Stirling pre shave bar soap
+  12x  Stirling spice preshave oil
+  11x  Hot Shower, Stirling Pre-Shave Soap, Proraso Red Pre-Shave
+  10x  Stirling Arkadia oil
+  9x  Stirling Dunshire Preshave Oil
+  9x  Stirling mentholated pre-shave soap
+  9x  Hot shower, Stirling Pre-Shave Soap, Stirling Shampoo Bar (Tea Tree)
+  9x  Neutrogena Hydro Boost Cleanser & Stirling Mentholated Pre-Shave Soap
+  8x  Hot shower, Stirling Unscented Pre-Shave Soap
+  8x  Stirling Executive Man oil
+  8x  Stirling Unscented Pre-Shave Soap
+  8x  Stirling Pre-Shave Soap - Unscented
+  8x  Shave in the shower, Stirling pre-shave soap
+  8x  Cold Water and Stirling preshave bar soap
+  8x  Hot shower, Stirling Pre-Shave Soap, Stirling Bath & Shampoo Bars (Tea Tree)
+  8x  Stirling Mentholated Pre Shave Soap
+  8x  Stirling Soap Co. - Unscented Pre-shave Soap - Preshave
+  7x  Stirling mentholated preshave soap, hot towel
+  7x  hot shower, Harry's face wash, Stirling mentholated pre-shave soap
+  7x  Stirling Unscented Preshave bar
+  6x  Hot shower & Stirling Unscented Pre-Shave Soap
+  6x  Hot shower, Stirling Unscented Pre-Shave Soap, and MLS Sandalwood Preshave

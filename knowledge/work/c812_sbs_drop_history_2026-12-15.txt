@@ -1,0 +1,152 @@
+# (812) SBS drop history 2021+ batches — evidence note
+Run 2026-12-15 ~23:06 CST (learner). Thread: backlog (812) — SBS drop
+history 2021+ batches via later Wayback collection snapshots (continuation
+of (802), which covered 2019-04-25 / 2020-11-12 / 2021-01-29).
+
+## Wayback CDX — summerbreaksoaps.com/collections/shaving-brushes
+Full CDX 2021-01-01 → 2023-12-31, statuscode 200, uncollapsed: exactly TWO
+captures — 2021-01-29 (already read in (802)) and 2023-08-12. No 2021–2022
+snapshot exists; the 2021→2023 gap is a Wayback gap, not a no-batch gap.
+Collapsed CDX 2021→2024 adds 2024-09-13 and 2024-12-01.
+Files: knowledge/work/sbs_brushes_cdx_2021_2024.json,
+sbs_brushes_cdx_full_2021_2023.json.
+Snapshots read: sbs_brushes_collection_20230812.html (70,003 B),
+sbs_brushes_collection_20240913.html (108,088 B),
+sbs_brushes_collection_20241201.html (104,064 B).
+Note: first id_ fetch of the 2023 snapshot returned 0 bytes; plain
+web.archive.org/web/<ts>/<url> retry worked — IA flakiness, not absence.
+
+## 2023 batch (snapshot 2023-08-12) — FOUR handles, all $50.00
+- Mitchell 26mm — sold out (image 20230721_184829, product id 7725458456775)
+- Oxford 28mm — sold out (image 20230721_184944)
+- Shickley 26mm — AVAILABLE (image 20230721_184853, id 7725456130247)
+- Tobias 28mm — sold out (image 20230721_184911, id 7725459308743)
+Batch photographed 2023-07-21 (all four image filenames 20230721_*).
+Price: $50.00 flat (up from $45 in the 2020/2021 batches).
+Municipality check (Wikipedia List of municipalities in Nebraska, read
+2026-12-15): Mitchell = City, Scotts Bluff Co. (pop. 1,513); Oxford =
+Village, Furnas Co. (pop. 701); Shickley = Village, Fillmore Co. (pop.
+340); Tobias = Village, Saline Co. (pop. 115). All four are Nebraska
+municipalities — the town-naming pattern holds for this batch.
+
+## 2024 batch (snapshots 2024-09-13 + 2024-12-01) — NINE handles
+Images dated 2024-08-17 (IMG_20240817_*) — batch photographed Aug 17, 2024.
+- Belden 26mm — $60.00, sold out by 2024-09-13
+- Bellevue 26mm — $60.00, sold out by 2024-09-13 (see mislabel note below)
+- Elyria 28mm — $54.00, AVAILABLE 2024-09-13, sold out by 2024-12-01
+- Gresham 28mm — $54.00, sold out by 2024-09-13
+- Nemaha 28mm — $60.00, sold out by 2024-09-13
+- Ord 26mm — $54.00, AVAILABLE 2024-09-13, sold out by 2024-12-01
+- Royal 26mm — $60.00, sold out by 2024-09-13
+- Solich 28mm — $60.00, sold out by 2024-09-13
+- Union 26mm — $60.00, sold out by 2024-09-13
+Prices split $54/$60 (Elyria, Gresham, Ord at $54; the other six at $60).
+No clean price rule pinned — NOT knot size alone (Elyria 28mm $54 vs
+Nemaha 28mm $60; Ord 26mm $54 vs Belden 26mm $60). Lead (816).
+Sell-through: 7 of 9 sold out by 2024-09-13 (Elyria + Ord still available);
+ALL 9 sold out by 2024-12-01.
+Municipality check: Belden = Village, Cedar Co. (pop. 111); Bellevue =
+City, Sarpy Co. (pop. 64,863); Elyria = Village, Valley Co. (pop. 50);
+Gresham = Village, York Co. (pop. 225); Nemaha = Village, Nemaha Co.
+(pop. 112); Ord = City, Valley Co. (pop. 2,121); Royal = Village,
+Antelope Co. (pop. 55); Union = Village, Cass Co. (pop. 200).
+Solich = NOT a Nebraska place: zero hits on the 528-municipality list
+(browser.find, read 2026-12-15) AND zero hits on the unincorporated-
+communities list (read 2026-12-15). See Solich lead below.
+MISLABEL (lead (814)): the product at handle `union-26mm` carries image
+alt "Bellevue (26mm)", while `union-26mm-1` carries "Union (26mm)". One
+of the two listings is mislabeled maker-side (slug/alt mismatch from a
+duplicated product). Do NOT assert which handle is Bellevue vs Union
+from the snapshot alone; the $60 price is the same either way.
+
+## Dataset census — 13 batch names (script z_sbs_812_batch_census_2026-12-15.py)
+SBS brush-field rows (summer break|SBS tokens), full corpus
+sotd_*_full.json, 3,975 rows total; output
+z_sbs_812_batch_census_2026-12-15.{txt,json}.
+- 2023 batch: ALL FOUR ZERO rows — Mitchell 0, Oxford 0, Shickley 0,
+  Tobias 0. All-field cross-check (brush field, any brand): Mitchell 0,
+  Oxford 0, Shickley 0; Tobias 73 rows but ALL are "Declaration Grooming
+  Jefferson Tobias B9A" (nickasimpson, 2020) — DG handle, NOT SBS.
+  Other-field hits for Mitchell/Oxford are Mitchell's Wool Fat and
+  Czech & Speake Oxford & Cambridge — unrelated.
+- 2024 batch: Belden 0, Bellevue 0, Royal 0, Solich 0, Union 0 (all-field:
+  Union's 1 brush row = "Unknown CCCP Badger Hair Brush (Soviet Union)",
+  2018 — unrelated; Royal's 81 brush rows = Grizzly Bay "Max Royal" etc.
+  — unrelated). Elyria 64/1 (snoo-ting, TNS v9 28mm, 2024-12-03 →
+  2026-12-12 — first row AFTER the all-sold-out Dec 1 snapshot);
+  Gresham 1/1 (souleater7173, 2025-06-14, 28mm Maggard Mixed — matches
+  the 28mm listing); Nemaha 29/1 (2SaintsDude, 2024-11-26 → 2026-04-08,
+  28mm — matches); Ord 104/1 (BossHoggins10, 2024-10-12 → 2026-07-11 —
+  matches the 26mm listing; count corrected from (796)'s 94).
+- NO new H1 multi-author candidates from either batch: every attested
+  2023/2024-batch name is 0 or 1 author. H1 list stands (Crofton,
+  Naponee, Geneva, Steinauer, Barada, Seneca, Elsie, Zuma Tower, Blair,
+  Mountain Laurel, Brewster, Berwyn).
+- WAYBACK-ONLY NAME COUNT: 12 (2020/2021 eight: Elba, Hendley,
+  Hitchcock, Edgar, Loper, Meadow Grove, Osceola, Wynot) + 2023 four
+  (Mitchell, Oxford, Shickley, Tobias) = 12; plus 2024 five zero-row
+  (Belden, Bellevue, Royal, Solich, Union) = 17 maker-listed SBS handle
+  names with zero SBS dataset rows. Known SBS handle names now ~110
+  dataset-attested + 17 Wayback-only = ~127.
+- COUNT CORRECTIONS to the (796) addendum: Ord 94/1 → 104/1; Elyria
+  59/1 → 64/1 (corrected census counts; same authors, same windows).
+
+## Solich — football-legend lead (not a place)
+"Solich" is not a Nebraska municipality or unincorporated community
+(both Wikipedia lists checked 2026-12-15). The name is Frank Solich —
+Nebraska fullback, assistant under Tom Osborne, head coach 1998–2003,
+College Football Hall of Fame class of 2024 (huskers.com 2024-12-10;
+northplattepost.com). This is the THIRD football-legend handle name
+after Devaney (Bob Devaney, head coach 1962–72) and Rimington (Dave
+Rimington, center 1979–82) — the pattern now has three members, all
+Nebraska football figures, all in the same handle line. LEAD (strong
+inference), not established: no maker statement attesting any of the
+three readings. Joins lead (808) — maker attestation wanted for all
+three. Do NOT create entries (Solich handle has zero dataset rows).
+
+## Tobias trap [catalog]
+Bare "Tobias" in the brush field = DG Jefferson Tobias (73 rows, all
+nickasimpson, 2020, "Declaration Grooming Jefferson Tobias B9A") — never
+fold into the SBS Tobias handle (2023 batch, zero rows). The DG handle
+name is a first name (Jefferson model + Tobias colorway? — DG Jefferson
+handles are named; Tobias is the handle name within the Jefferson model).
+Validators: any future "SBS Tobias" string (with SBS brand tokens) is the
+SBS handle; bare "Tobias" without SBS tokens is DG.
+
+## Price ladder [catalog]
+SBS own-handle price: $45 (2020–2021 batches) → $50 (2023 batch) →
+$54/$60 (2024 batch). The 2024 split has no pinned rule (not knot size
+alone). Lead (816): pin the $54 vs $60 rule (knot type? resin cost?
+two drop dates inside the batch?).
+
+## Watches (this run, ~23:10 CST)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail / 44 all-avail, zero
+  flips vs 21:06; Ubrique splash AVAILABLE $24.99; bulk updated_at
+  2026-12-16T00:07:28-05:00 (Shopify bulk touch).
+- (756) Stirling: ONE flip — Senescence Bath Soap sold out
+  (True→False); any-avail 804→803, all-avail 784→783; 851 products.
+  Goron Spice shave soap + splash + EdT ALL STILL IN STOCK
+  ($10.15 / $10.15 / $25.15); Goron bath soap still sold out.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD
+  titles, all available:true, $70/2 oz; stall ~8 weeks.
+- (769) TTS STILL OPEN: trythatsoap.com resolves to 198.18.208.129
+  (sandbox DNS sinkhole; IP shifted again); curl http/https both 000.
+  Still uncheckable — DNS failure, not a negative. Live-browser only.
+- Dataset: no new pull (max 2026-12-14). (776)/(777)/(754)/(755)/(757)/
+  (758)/(471)/(479)/(389) not rechecked — no new data for them.
+Raw feeds: knowledge/work/*_products.json_limit_250_2026-12-15_23.json
+(B&M, CL, Stirling p1–p4). Diff via inline python (same logic as
+watch_diff_11_13.py).
+
+## Backlog changes
+- (812) RESOLVED (this run).
+- New leads: (813) SBS 2025+ drop history — CDX shows no 2025 captures
+  of the Shaving Brushes collection; post-2024 batches (if any) need a
+  2025 CDX recheck or the live collection (currently collab-only);
+  (814) Union/Bellevue slug-vs-alt mislabel — which listing is which
+  (maker product-page read or a buyer photo); (815) 2023 batch sold
+  (3 of 4 sold out by Aug 2023) yet ZERO dataset rows ever — sold via
+  which channel / to non-r/Wetshaving buyers? (low priority);
+  (816) 2024 $54 vs $60 price rule.
+- (808) extended: maker attestation now wanted for THREE football-legend
+  readings (Devaney, Rimington, Solich).

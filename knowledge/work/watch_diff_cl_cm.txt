@@ -1,0 +1,10 @@
+B&M: 86 -> 86 products, avail 44 -> 45
+   FLIP: ('cheshire-eau-de-toilette-50-ml', 'AVAIL False->True', True)
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 67 -> 67 products, avail 64 -> 64
+NA: 1302 -> 1302 products, avail 647 -> 647
+Maggard: 3159 -> 3158 products, avail 2534 -> 2533
+   FLIP: ('merkur-46c-travel-set-matte-finish-handle-with-chrome-two-piece-head-closed-comb-de-safety-razor-with-leather-case', 'DELISTED', True)
+HoM seaforth hits: []

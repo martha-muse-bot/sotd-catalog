@@ -1,0 +1,161 @@
+=== aftershave/speick-men-active | verified | Speick | Men Active
+  aliases: ["Speick – Men Active", "Speick Men Active", "Speick Men Active After Shave Lotion"]
+  evidence: photo | https://sub.wetshaving.social/pictrs/image/ba7e7654-856c-4d7c-b3ee-0e0e4dca5300.webp | bottle reads 'SPEICK MEN ACTIVE AFTER SHAVE LOTION'
+  decisions: ["promoted from unverified 2026-10-28: photo evidence — bottle reads 'SPEICK MEN ACTIVE AFTER SHAVE LOTION' (source post https://www.reddit.com/r/wetshaving/comments/1kj3cgm/x/mrn1hxj/)"]
+  match_notes: 
+  attestation: {"uses": 26, "distinct_authors": 1, "years": [2022, 2024, 2025], "examples": [{"thread_id": "1braoox", "thread_date": "2024-03-30", "author": "djundjila"}, {"thread_id": "1bs3b0y", "thread_date": "2024-03-31", "author": "djundjila"}, {"thread_id": "1kj3cgm", "thread_date": "2025-05-10", "author": "djundjila"}]}
+
+=== aftershave/speick-men-active-aftershave | verified | Speick | Men Active Aftershave
+  aliases: ["Speick", "Speick - Aftershave", "[Speick - Aftershave - Splash](https://trythatsoap.com/collection/1995/?product_type=splash)", "Speick Balm", "Speick Splash."]
+  evidence: set-cross-validation | https://www.speickshop.de/Speick-Men-Active-Shaving-Cream-75ml | same maker+scent validated via sibling soap/speick-men-active-shaving-cream; maker's Shaving Care category lists a Men Active aftershave alongside the cream
+  decisions: ["set cross-validation via soap/speick-men-active-shaving-cream — form-variant collapse of 5 aftershave clusters 2026-10-21; attestation uses summed (10), distinct_authors=max of clusters (1)"]
+  match_notes: {'form_variant_collapse': ['unverified/aftershave/speick (2u)', 'unverified/aftershave/speick-aftershave (1u)', 'unverified/aftershave/speick-aftershave-splash (1u)', 'unverified/aftershave/speick-balm (5u)', 'unverified/aftershave/speick-splash (1u)']}
+  attestation: {"uses": 10, "distinct_authors": 1, "years": [2022, 2025, 2026], "examples": [{"thread_id": "1nbfvh8", "thread_date": "2025-09-08", "author": "Lob-Star"}, {"thread_id": "1wy103j", "thread_date": "2026-10-05", "author": "rodjak"}, {"thread_id": "v3sr4i", "thread_date": "2022-06-03", "author": "jgraybill"}, {"thread_id": "s6rbrd", "thread_date": "2022-01-18", "author": "Vegasman20002"}, {"thread_id": "v1jhxy", "thread_date": "2022-05-31", "author": "spazztik88"}]}
+
+=== soap/speick-men-active | verified | Speick | Men Active
+  aliases: ["Speick - Men Active - shaving soap", "Speick - Men Active - Soap", "[Speick - Men Active - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)", "Speick – Men Active Rasierseife"]
+  evidence: set-cross-validation | https://sub.wetshaving.social/pictrs/image/ba7e7654-856c-4d7c-b3ee-0e0e4dca5300.webp | same maker+scent validated via sibling aftershave/speick-men-active (photo evidence)
+  decisions: ["set cross-validation via aftershave/speick-men-active — corroboration pass 2026-10-28", "merged unverified/soap/speick-men-active-rasierseife (Q039481; uses 1, 1 author(s)) 2026-11-09: L1 candidate jaccard 0.75, target verified, no group conflict; 'Rasierseife' = shaving soap (German); target aliases already carry 'Speick - Men Active - shaving soap'; below-bar family but verified-target candidate proposal is a real hint, so the cheap merge runs"]
+  match_notes: 
+  attestation: {"uses": 5, "distinct_authors": 1, "years": [2022, 2024, 2025], "examples": [{"thread_id": "v4ii5e", "thread_date": "2022-06-04", "author": "sahenders"}, {"thread_id": "1d8itoh", "thread_date": "2024-06-05", "author": "sahenders"}, {"thread_id": "1leb5y2", "thread_date": "2025-06-18", "author": "sahenders"}, {"thread_id": "1leb5y2", "thread_date": "2025-06-18", "author": "djundjila"}]}
+
+=== soap/speick-men-active-shaving-cream | verified | Speick | Men Active Shaving Cream
+  aliases: ["Speick Men Active Shaving Cream"]
+  evidence: maker | https://www.speickshop.de/Speick-Men-Active-Shaving-Cream-75ml | Speick Men Active Shaving Cream (75ml) — official Speick shop product page; manufacturer info: Speick Naturkosmetik GmbH & Co. KG, Leinfelden-Echterdingen
+  decisions: ["promoted from attested 2026-10-21: official Speick shop product page; name confirmed as 'Men Active Shaving Cream' (75ml). Validates the brand 'Speick' (registry upgraded). 6 same-category form-variant clusters folded in (aliases merged).", "merged form-variant cluster unverified/soap/speick-men-active-shaving-cream 2026-10-25 (Q039482): cluster string already an alias of the target (maker-page verified); attestation now uses 31, authors 6", "2026-10-30: merged unverified/soap/speick-rasiercreme (Q003697; 9 uses, 2 authors) as proven duplicate — 'Rasiercreme' = Speick's shaving cream = Men Active line (maker evidence on target); event-hook:c58769c5-f7dc-456d-95fc-7ab6ecf65020", "2026-11-03: merged unverified/soap/speick-shave-cream-tube (Q013754; 3 uses, 1 author) as proven duplicate — Speick sells one shaving cream, the 75ml tube Men Active Shaving Cream (maker page evidence on target); 'tube' is a form descriptor, not a product split. L1 candidate jaccard 0.75, target verified on live re-fetch, group_conflict=0; event-hook:ff8c2f69", "2026-11-03: merged unverified/soap/speick-cream-tube (Q039479; 1 use, 1 author) — same set_key /speick tube, same category, same author family as
+  match_notes: Men Active cream only (Art. 390). Bare Speick cream strings live on unverified/soap/speick-shave-cream (P-11).
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2026]}
+
+=== soap/speick-men-shaving-cream | verified | Speick | Men Shaving Cream
+  aliases: ["Speick Men Shaving Cream", "Speick Men Rasiercreme"]
+  evidence: maker | https://www.speickshop.de/mediafiles/Sonstiges/Prod_EN/ProdInfo_170_0216_EN.pdf | Maker product-info leaflet: "Speick Men Shaving Cream" — "A classic, natural shaving cream... Premium lavender oil... contains real beeswax" — No. 170, 02/16
+  evidence: store | https://das.medpex.de/catalog/leaflets/03197380-beipackzettel.pdf | Maker product information: "Speick Men Rasiercreme, 75g, Art.-Nr. 170" — natural shaving care, Speick plant extract
+  evidence: store | https://www.violey.com/en/speick_m_162.html?filter_id=50 | Retailer lists "Speick Men Shaving Cream" and "Speick Men Active Shaving Cream" as separate products
+  decisions: ["User ruled 2026-11-09: approve the split — classic entry + pull bare aliases out. Speick sells TWO shaving creams: classic Men Rasiercreme (Art. 170, 75ml, lavender oil + beeswax) and Men Active Rasiercreme (Art. 390, vegan reed-extract), listed side by side on the maker order form. Bare \"Rasiercreme\"/\"Shave Cream\" strings are ambiguous between the two (P-11); only \"Active\"-discriminated aliases stay on the Active entry. Teufelskraft pin (P-21, recorded for the future author-pin matcher): his 2022-11-24 \"Speick Original\" string pins his other bare rows to this classic entry."]
+  match_notes: Classic Speick cream. Distinct from Men Active (Art. 390). Bare Speick cream strings live on unverified/soap/speick-shave-cream (P-11), not here.
+
+=== soap/speick-shaving-stick | verified | Speick | Shaving Stick
+  aliases: ["Speick -  - Stick", "Speick - stick", "Speick Stick", "Speick -  - Stick", "Speick stick", "Speick shave stick.", "Speick  Shave Stick", "Speick Shaving Stick", "Speick shaving stick", "Speick - Shaving Stick - Stick", "Speick Stick (grated)", "Speick stick grated", "Speick- Original shave stick.", "Speick shave stick- $6", "Speick shave stick, Germany."]
+  evidence: sotd-post | https://www.reddit.com/r/wetshaving/comments/wjvjo8/x/ijkpslo/ | Speick Stick
+  evidence: sotd-post | https://www.reddit.com/r/wetshaving/comments/1dx9klz/x/lc0vcwk/ | Speick stick
+  evidence: sotd-post | https://www.reddit.com/r/wetshaving/comments/1kebzpv/x/mqk7vsw/ | Speick -  - Stick
+  evidence: photo | https://i.imgur.com/I99E5WS.jpeg | product box reads 'Speick Men — Shaving Stick' beside the stick
+  decisions: ["attested 2026-10-21: existence established by 5 distinct authors; 3 posts tracked as evidence", "promoted from unverified 2026-10-21: photo evidence — product box reads 'Speick Men — Shaving Stick' beside the stick (source post https://www.reddit.com/r/wetshaving/comments/1wjhy3o/x/pambw7n/)", "2026-11-02: merged unverified cluster unverified/soap/speick-stick-grated (Q005035) as form variant — \"grated\" is a usage descriptor; the product is the Speick Shaving Stick. Aliases folded in.", "2026-11-03: merged unverified cluster Q013753 (Speick- Original shave stick.; 3 uses, 1 author) as form variant; L1 candidate jaccard 0.75", "2026-11-09: merged unverified cluster unverified/soap/speick-shave-stick-6 (Q039489; 1 use, 1 author Allisnotwellin) — \"Speick shave stick- $6\" is the Speick Shaving Stick with a price annotation; L1 candidate jaccard 0.75 to verified target, group_conflict=0; same fold family as Q005035/Q013753 on this entry.", "2026-11-09: merged unverified cluster unverified/soap/speick-shave-stick-germany (Q039490; 1 use, 1 author Gerry7070) — \"Speick shave stick, Germany.\" is the Speick Shaving Stick with a country-of-origin annotation; L1 candidate jaccard 0.75 
+  match_notes: 
+  attestation: {"uses": 30, "distinct_authors": 5, "years": [2022, 2024, 2025, 2026], "examples": [{"thread_id": "wjvjo8", "thread_date": "2022-08-09", "author": "redwingzfandave"}, {"thread_id": "zc22y4", "thread_date": "2022-12-04", "author": "redwingzfandave"}, {"thread_id": "1dx9klz", "thread_date": "2024-07-07", "author": "Old_Hiker"}]}
+
+=== unverified/aftershave/speick-active-asl | unverified | None | None
+  aliases: ["Speick Active ASL"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 2, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "s2t6du", "thread_date": "2022-01-13", "author": "jfim88"}, {"thread_id": "sg2di6", "thread_date": "2022-01-30", "author": "jfim88"}]}
+
+=== unverified/aftershave/speick-men-after-shave-lotion | unverified | None | None
+  aliases: ["Speick - Men After Shave Lotion"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "zba73n", "thread_date": "2022-12-03", "author": "Emmenias"}]}
+
+=== unverified/aftershave/speick-men-after-shave-lotion-it-s-actually-a-splash-though | unverified | None | None
+  aliases: ["Speick - Men - After Shave Lotion (it’s actually a splash though)"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "v3sr4i", "thread_date": "2022-06-03", "author": "spazztik88"}]}
+
+=== unverified/aftershave/speick-men-aftershave-tfs-witch-hazel | unverified | None | None
+  aliases: ["Speick Men Aftershave + TFS Witch Hazel"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "two2dx", "thread_date": "2022-04-05", "author": "Teufelskraft"}]}
+
+=== unverified/aftershave/speick-naturkosmetik-gmbh-co-speick-men-aftershave-splash | unverified | None | None
+  aliases: ["Speick Naturkosmetik GmbH & Co. - Speick Men (Aftershave Splash)"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2025], "examples": [{"thread_id": "1iszhyt", "thread_date": "2025-02-19", "author": "PhilosphicalZombie"}]}
+
+=== unverified/aftershave/speick-speick-men-aftershave | unverified | None | None
+  aliases: ["Speick - *Speick Men* - Aftershave"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 2, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "vvjzz2", "thread_date": "2022-07-10", "author": "Teufelskraft"}, {"thread_id": "w3eq8l", "thread_date": "2022-07-20", "author": "Teufelskraft"}]}
+
+=== unverified/aftershave/speick-speick-men-aftershave-splash | unverified | None | None
+  aliases: ["Speick - Speick Men - aftershave splash"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 2, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "ujgsnp", "thread_date": "2022-05-06", "author": "Teufelskraft"}, {"thread_id": "uv3xpr", "thread_date": "2022-05-22", "author": "Teufelskraft"}]}
+
+=== unverified/fragrance/spearhead-shaving-company-seaforth-3-scots-speick-has-a-similar-folklore-as-absi | unverified | Spearhead Shaving Company | None
+  aliases: ["Spearhead Shaving Company – Seaforth! 3 Scots | Speick has a similar folklore as absinthe, centring around exaggerated properties ascribed to a mountain herb, and 3 Scots makes me think of William Wallace and his fight for freedom (I know that it's the name of a British regiment, the irony isn't lost on me)."]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2025], "examples": [{"thread_id": "1lf3cyr", "thread_date": "2025-06-19", "author": "djundjila"}]}
+
+=== unverified/fragrance/speick-eau-de-cologne | unverified | Speick | None
+  aliases: ["Speick - eau de Cologne"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2020], "examples": [{"thread_id": "hij05n", "thread_date": "2020-06-30", "author": "Tonality"}]}
+
+=== unverified/soap/speick-foam | unverified | None | None
+  aliases: ["Speick Foam"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2024], "examples": [{"thread_id": "1cglm0o", "thread_date": "2024-04-30", "author": "redwingzfandave"}]}
+
+=== unverified/soap/speick-men | corroborated | Speick | Shave Cream
+  aliases: ["Speick – Men", "[Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)"]
+  evidence: external-catalog | None | None
+  decisions: ["corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)", "L0 pre-validation collapse 2026-10-28: folded duplicate cluster unverified/soap/speick-men-soap into this entry"]
+  match_notes: 
+  attestation: {"uses": 11, "distinct_authors": 2, "years": [2022, 2024, 2025], "examples": [{"thread_id": "1foxkx0", "thread_date": "2024-09-25", "author": "djundjila"}, {"thread_id": "1fv12z6", "thread_date": "2024-10-03", "author": "partyman97_3"}, {"thread_id": "1ggyuhj", "thread_date": "2024-11-01", "author": "partyman97_3"}]}
+
+=== unverified/soap/speick-men-rasiercreme-german | unverified | None | None
+  aliases: ["Speick - Men - Rasiercreme (German)"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "v3sr4i", "thread_date": "2022-06-03", "author": "spazztik88"}]}
+
+=== unverified/soap/speick-original-soap | unverified | None | None
+  aliases: ["Speick - Original - Soap"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 2, "distinct_authors": 1, "years": [2024], "examples": [{"thread_id": "1e8fiyl", "thread_date": "2024-07-21", "author": "igord"}, {"thread_id": "1haw2xa", "thread_date": "2024-12-10", "author": "igord"}]}
+
+=== unverified/soap/speick-sanfte-rasur-cream | unverified | None | None
+  aliases: ["Speick - Sanfte Rasur - Cream"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2026], "examples": [{"thread_id": "1wx873v", "thread_date": "2026-10-04", "author": "arcaderehab"}]}
+
+=== unverified/soap/speick-shave-cream | unverified | Speick | Shaving Cream (unresolved)
+  aliases: ["Speick cream", "Speick Cream", "Speick - cream", "Speick - Cream", "Speick", "Speick (5/10)", "[Speick - Shave Cream](<https://wetshavingdatabase.com/software/speick-shave-cream-soap/>)", "Speick Shave Cream", "Speick – Shave Cream", "SPEICK Shave Cream", "Speick - Shave Cream", "[Speick - Shave Cream - Cream](https://trythatsoap.com/collection/1598/?product_type=cream)", "Speick - Shave Cream - Cream", "Speick - Shave Cream - Soap", "Speick Shaving Cream", "Speick - shaving cream", "Speick -  - Soap", "Speick - Speick - Cream", "Speick - Speick - shaving cream", "Speick - Rasiercreme", "SPEICK Rasiercreme", "SPEICK Shave Cream Tube", "Speick Shave Cream Tube", "SPEICK Cream Tube", "Speick Rasiercream", "Speick Rasiercreme Original"]
+  decisions: ["User ruled 2026-11-09: approve the split — classic entry + pull bare aliases out. Bare \"Rasiercreme\"/\"Shave Cream\"/\"Speick\" strings pulled out of verified soap/speick-men-active-shaving-cream: the 2026-10-30/11-03 folds rested on the disproved premise \"Speick sells one shaving cream\". Two creams exist (classic Art. 170 vs Active Art. 390); bare strings are ambiguous (P-11, P-15 boundary). Includes \"Speick Rasiercreme Original\" (anchovie7468, 2025-06-10): the \"Original\" pin is unpinned (no label read; photo route exhausted 2026-11-09), so it stays ambiguous. Also includes \"Speick - Soap\"/\"Speick -  - Soap\" (ambiguous cream-vs-soap as well)."]
+  match_notes: P-11 unresolved: bare Speick cream strings, ambiguous between classic Men Shaving Cream (Art. 170) and Men Active (Art. 390). Attestation is a 2026-11-09 dataset recount over these aliases (exact soap-field match).
+  attestation: {"uses": 228, "distinct_authors": 52, "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]}
+
+=== unverified/soap/speick-speick-men-rasiercreme-shaving-cream | unverified | None | None
+  aliases: ["Speick - *Speick Men Rasiercreme* - shaving cream"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "v5w16h", "thread_date": "2022-06-06", "author": "Teufelskraft"}]}
+
+=== unverified/soap/speick-speick-original-shaving-cream-basically-i-wanted-to-see-if-i-can-use-it-w | unverified | None | None
+  aliases: ["Speick - *Speick Original* - shaving cream | basically I wanted to see if I can use it well enough without a brush if I am in a hurry."]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2022], "examples": [{"thread_id": "z3d1i5", "thread_date": "2022-11-24", "author": "Teufelskraft"}]}
+
+=== unverified/soap/speickaso-green-speick | unverified | None | None
+  aliases: ["Speickaso - Green Speick"]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2025], "examples": [{"thread_id": "1lmfkxs", "thread_date": "2025-06-28", "author": "kitaecw"}]}
+
+=== unverified/soap/the-black-stuff-dublin-rose-speick-shave-stick | unverified | None | None
+  aliases: ["The Black Stuff - Dublin Rose & Speick shave stick."]
+  decisions: []
+  match_notes: 
+  attestation: {"uses": 1, "distinct_authors": 1, "years": [2026], "examples": [{"thread_id": "1tz2us3", "thread_date": "2026-06-07", "author": "Gerry7070"}]}
+

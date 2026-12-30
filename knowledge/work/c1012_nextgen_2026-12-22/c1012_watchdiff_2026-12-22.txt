@@ -1,0 +1,18 @@
+B&M: total 90->90 any-avail 45->45 all-avail 43->43
+CL: total 12->12 any-avail 12->12 all-avail 12->12
+Stirling p1: total 250->250 any-avail 240->240 all-avail 239->239
+Stirling p2: total 250->250 any-avail 244->244 all-avail 242->242
+Stirling p3: total 250->250 any-avail 236->236 all-avail 232->232
+Stirling p4: total 100->100 any-avail 98->98 all-avail 95->95
+StoneField p1: total 250->250 any-avail 208->208 all-avail 205->205
+StoneField p2: total 126->126 any-avail 103->103 all-avail 101->101
+Touque OLD: total 12 instock 0 names=['Caprificus Aftershave Splash', 'Taiga Aftershave Splash', 'Plume Noire Aftershave Splash', 'Meridian Aftershave Splash', 'Limoeiro Aftershave Splash', 'Brûlé Aftershave Splash', 'Caprificus Shaving Soap', 'Plume Noire Shaving Soap', 'Meridian Shaving Soap', 'Limoeiro Shaving Soap', 'Taiga Shaving Soap', 'Brûlé Shaving Soap']
+Touque NEW: total 12 instock 0 names=['Caprificus Aftershave Splash', 'Taiga Aftershave Splash', 'Plume Noire Aftershave Splash', 'Meridian Aftershave Splash', 'Limoeiro Aftershave Splash', 'Brûlé Aftershave Splash', 'Caprificus Shaving Soap', 'Plume Noire Shaving Soap', 'Meridian Shaving Soap', 'Limoeiro Shaving Soap', 'Taiga Shaving Soap', 'Brûlé Shaving Soap']
+TFS75 soap OLD: availability=https://schema.org/InStock prices=['15.9']
+TFS75 soap NEW: availability=https://schema.org/InStock prices=['15.9']
+TFS75 AS OLD: availability=https://schema.org/OutOfStock prices=['15.25']
+TFS75 AS NEW: availability=https://schema.org/OutOfStock prices=['15.25']
+TFS511 soap OLD: availability=https://schema.org/OutOfStock prices=['15.9']
+TFS511 soap NEW: availability=https://schema.org/OutOfStock prices=['15.9']
+TFS511 AS OLD: availability=https://schema.org/InStock prices=['19.9']
+TFS511 AS NEW: availability=https://schema.org/InStock prices=['19.9']

@@ -1,0 +1,37 @@
+Run 2026-12-21 ~06:06 EST — (986) Barbon foam size question RESOLVED (deck error, not a size change)
+Thread: backlog (986) — Barbon shaving foam 85 ml (2021 HEPA Balkan deck) → 200 ml (2026 HEPA Office deck): when did the size change?
+Also: (959)/(962) barristermann.com / barristerandmann.com RDAP rechecks; standing store watches.
+
+(986) VERDICT: NO SIZE CHANGE. The 2021 deck's "85 ml" is a copy error.
+Evidence (all maker-side except the deck itself):
+1. Barbon borotvahab aerosol SDS v4.0, dated 2019-10-24 (colibri90.hu/adatlapok/Barbon_borotvahab_BTA_4.0.pdf):
+   §1.1 "Termékazonosító: Barbon borotvahab aeroszol / Kiszerelés: 200 ml" — read verbatim via search this run.
+2. Same SDS v5.0, dated 2020-10-08 (coop.hu/wp-content/uploads/2021/06/barbon-borotvahab-biztonsagi-tajekoztato-5.0.pdf):
+   §1.1 "Kiszerelés: 200 ml" — read verbatim via search this run.
+3. Maker live site today (caola.hu/termekkategoria/ferfi-arcapolasi-termekek/, fetched 2026-12-21 ~06:15 EST, caola_men.html):
+   "Barbon Classic Borotvahab 200 ml" / "Barbon Classic Habzó Borotvakrém 85ml" / "Barbon Sport Borotvahab 300 ml".
+4. 2026 HEPA Office deck (hepaoffice.gr Caola-HU_product-range_2026.pdf): "Barbon Classic shaving foam 200 ml".
+5. Negative checks: two search rounds (HU "Barbon borotvahab 85 ml" / '"Barbon" borotvahab 85ml hab' / SDS v3.0 hunt) surface NO retailer, listing, or document showing an 85 ml foam anywhere; every "85 ml" hit is the CREAM (tube) or the 2021 deck itself. A third search round drifted to Barbasol (irrelevant, no Barbon hits).
+6. Wayback CDX this run: caola.hu/*barbon* → HTTP 503 "Temporarily Offline" (IA flapping again, as on 2026-12-20); hepabalkan.com/*caola* → HTTP 200, [] (no captures of the 2021 deck); hepaoffice.gr/*caola* → 504 gateway timeout (query still running at write time — moot, the deck is live-readable and the SDS evidence decides it).
+
+Reasoning: the foam was already 200 ml in Oct 2019 and Oct 2020 per the maker's own regulatory documents — BEFORE the 2021 deck that says 85 ml. A size change 85→200 between 2021 and 2026 is therefore refuted; the deck line is a copy error (the cream's 85 ml pasted onto the foam line — the deck lists the cream at 85 ml directly alongside). The "Barbon Sport shaving foam 300 ml" in the 2026 deck is a different product (Sport line, added end 2024), not a size change of Classic.
+Caveat (kept, low weight): an 85 ml foam SKU in some other market/era cannot be disproven absolutely, but no evidence for one exists anywhere after 4+ search rounds; do not cite an 85 ml foam without a pack photo or listing. The (986) premise line in lineages.md (2026-12-21 04:06 run) is SUPERSEDED.
+Catalog: no entry change — the foam has no dataset rows and no catalog entry; the verified Barbon cream/aftershave entries are unaffected. Record the foam as 200 ml (Classic) / 300 ml (Sport) wherever the line is described.
+
+(959) barristermann.com — STILL clientHold, NO RETURN: Google DNS A/NS both NXDOMAIN (Status 3) rechecked this run; RDAP (rdap.org, 200) confirms status ['client delete prohibited', 'client hold', 'client transfer prohibited'], last changed 2026-05-07T07:56:54Z (unchanged), NS NS-CLOUD-B1..B4.GOOGLEDOMAINS.COM. Hold cause/date still unpinned; remaining route WHOIS history or future RDAP recheck. (rdap_barristermann.json)
+(962) barristerandmann.com last-changed 2026-12-14 — NARROWED, still open: RDAP last changed still 2026-12-14T06:18:24Z, status ['client transfer prohibited'] only, registrar NameCheap; current DNS baseline recorded this run (Google DNS): A 23.227.38.32 (Shopify), NS pdns1/pdns2.registrar-servers.com (Namecheap). The Dec 14 change is CONSISTENT with a DNS cutover (nameservers → Namecheap, A → Shopify) six days before the barristermann.com alias died (Dec 20), but RDAP gives no change detail, so the cutover reading stays an inference, not established. Baseline saved for future comparison. (rdap_barristerandmann.json)
+
+Watches (watchdiff c987_watchdiff_2026-12-21.py/.txt vs c962 2026-12-20 10:06 feeds):
+- (478) B&M: 90 products, any-avail 45→44; ONE flip: Derby Professional Barber Blades 100ct True→False (routine sell-out). Ubrique splash AVAILABLE $24.99; Spice + Seville splashes still sold out.
+- (e) CL Parfums: NO CHANGE (12 products, same four TBD titles, all available:true; stall ~8+ weeks).
+- (756) Stirling: 850 products, any-avail 819→817; TWO flips: Bay Rum shampoo bar True→False, Unrefined Shea Butter True→False (routine sell-outs). Goron Spice soap/splash/balm/EdT IN STOCK, bath sold out. BF2026 baths 5 out / 4 in (unchanged). Discontinued tag set stable at 8 (incl. agar; Eggnog splash+soap still tagged but AVAILABLE).
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash still delisted (MISSING).
+- (840) Northumbria/Lampasas still ABSENT.
+- (846) Scent Descriptions visible text byte-identical (45,281 chars; identical=True).
+- (919) 5.11 soap OutOfStock / AS InStock; (925) 75th soap InStock / AS OutOfStock — all unchanged (La Barberia canonical URLs labarberiashop.com; note: labarberia.it slugs 404/connection-fail — use labarberiashop.com).
+
+Dataset: no new pull (sotd_2026_full.json 18,884 rows, mtime 2026-12-20 14:27; max thread_date 2026-12-17 per prior runs; Dec 18/19 threads still absent from archive ingest — keeper retries). (754) TroyCraft / (755) 2023 Hybrid / (757)/(758) Stirling BF2026 Liguria+Peffercorn dataset watches not rechecked — no new data.
+Wayback: IA flapping again this run (CDX 503 on caola.hu, 504 on hepaoffice.gr) — transport, not evidence.
+
+Files: this evidence note; c987_watchdiff_2026-12-21.py/.txt; watches/ (bm/cl/st_p1-4_products_2026-12-21_06.json, scent_desc.html, tfs511_soap/as.html, tfs75_soap/as.html); cdx_caola_barbon.json, cdx_hepa.json, cdx_hepaoffice.json; rdap_barristermann.json, rdap_barristerandmann.json; caola_home.html, caola_men.html.

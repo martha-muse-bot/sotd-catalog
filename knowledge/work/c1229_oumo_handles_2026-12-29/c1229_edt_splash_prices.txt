@@ -1,0 +1,32 @@
+products old 98 new 98
+== EdT products ==
+  'Bay Rum Eau de Toilette, 50 ml' handle=bay-rum-eau-de-toilette-50-ml $49.99(False) -> $49.99(False)
+  'Cheshire Eau de Toilette, 50 ml' handle=cheshire-eau-de-toilette-50-ml $49.99(False) -> $49.99(False)
+  'Lavanille Eau de Toilette, 50 ml' handle=lavanille-eau-de-toilette-50-ml $49.99(False) -> $49.99(False)
+  'Le Grand Chypre Eau de Toilette, 50 ml' handle=le-grand-chypre-eau-de-toilette-50-ml $49.99(False) -> $49.99(False)
+  'Leviathan Eau de Toilette, 50 ml' handle=leviathan-eau-de-toilette-30-ml $59.99(True) -> $59.99(True)
+  'Mûir(e) Wood Eau de Toilette, 50 ml' handle=muire-wood-eau-de-toilette-50-ml $49.99(True) -> $49.99(True)
+  'Seville Eau de Toilette, 50 ml' handle=seville-eau-de-toilette-50-ml $49.99(True) -> $49.99(True)
+  'Spice Eau de Toilette, 50 ml' handle=spice-eau-de-toilette-50-ml $49.99(True) -> $49.99(True)
+  'Waves Eau de Toilette, 50 ml' handle=waves-eau-de-toilette-50-ml $49.99(False) -> $49.99(False)
+== Splash products ==
+  'Bay Rum Aftershave Splash' handle=bay-rum-aftershave $24.99(True) -> $24.99(True)
+  'Cheshire Aftershave Splash' handle=cheshire-aftershave $24.99(True) -> $24.99(True)
+  'First Snow Aftershave Splash' handle=first-snow-aftershave-splash $24.99(True) -> $24.99(True)
+  'Fougère Gothique Aftershave Splash' handle=fougere-gothique-aftershave-splash $24.99(True) -> $24.99(True)
+  'Lavanille Aftershave Splash' handle=lavanille-aftershave $24.99(True) -> $24.99(True)
+  'Lavender Aftershave Splash' handle=barristers-reserve-lavender-aftershave-splash $24.99(True) -> $24.99(True)
+  'Le Grand Chypre Aftershave Splash' handle=le-grand-chypre-limited-edition-alcohol-aftershave-splash $24.99(True) -> $24.99(True)
+  'Leviathan Aftershave Splash' handle=leviathan-alcohol-aftershave-splash $24.99(True) -> $24.99(True)
+  'Mûir(e) Wood Aftershave Splash' handle=muire-wood-aftershave-splash $24.99(True) -> $24.99(True)
+  'Sessions Series Aftershave Splash: Kanno' handle=sessions-series-aftershave-splash-kanno $24.99(False) -> $24.99(False)
+  'Sessions Series Aftershave Splash: King' handle=sessions-series-aftershave-splash-king $24.99(True) -> $24.99(True)
+  'Sessions Series Aftershave Splash: Two Walters' handle=sessions-series-aftershave-splash-two-walters $24.99(True) -> $24.99(True)
+  'Sessions Series Aftershave Splash: Waits' handle=sessions-series-aftershave-splash-waits $24.99(True) -> $24.99(True)
+  'Seville Aftershave Splash' handle=seville-aftershave $24.99(False) -> $24.99(False)
+  'Spice Aftershave Splash' handle=barristers-reserve-spice-aftershave-splash $24.99(False) -> $24.99(False)
+  'Sunny Lane Aftershave Splash' handle=sunny-lane-aftershave-splash $24.99(True) -> $24.99(True)
+  'Ubrique Aftershave Splash' handle=ubrique-aftershave-splash $24.99(True) -> $24.99(True)
+  'Waves Aftershave Splash' handle=barristers-reserve-waves-aftershave-splash $24.99(True) -> $24.99(True)
+== ALL store-wide price changes (any variant) ==
+  total variant price changes: 0

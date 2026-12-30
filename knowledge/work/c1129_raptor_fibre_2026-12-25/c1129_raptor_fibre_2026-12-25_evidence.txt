@@ -1,0 +1,108 @@
+# (1129) Raptor fibre source — evidence note
+Run 2026-12-25 ~23:06 CST. Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20.
+Scripts: c1129_census.py/.txt (full-corpus Raptor census + notes-field sourcing grep);
+c1129_fetch_watches.py, c1129_watchdiff.py/.txt, watches/bm_products.json +
+cl_products.json + wwbw_products.json + st_p1.json. Photo: raptor_knot_photo.jpg
+(listing main image il_fullxfull.6552150468_q1qt.jpg, Etsy CDN, fetched this run).
+
+## Maker copy — READ VERBATIM via live browser (Dec 25, 2026 ~23:09 CST)
+Live Etsy listing https://www.etsy.com/listing/1855413035/26mm-raptor-synthetic-knot
+loaded normally (no block/challenge/removal). Current state: $16.00, 5.0 stars,
+2 reviews, seller Nate of RadDinosaurCreations (Whitinsville, MA; 94 sales);
+shop currently "taking a short break" (no Add to Cart — "Email me when they're
+back"). Etsy displays "listed Oct 1, 2026" — INCONSISTENT with the Jan 12, 2025
+Wayback snapshot carrying the same listing, so treat Oct 1, 2026 as a
+relist/renewal date, NOT creation.
+
+Description, paraphrased with short quoted fragments only (full text held in
+the browser handoff, not reproduced here): Nate calls it "my favorite synthetic
+knot" and "my goldilocks knot" — "just right", "very, very soft", "a perfect
+balance of splay, backbone, and convenience", his go-to for samples/unfamiliar
+soaps/quick shaves. Feel comparison, his words: "somewhere between cashmere
+knot and a tuxedo". Sourcing, his words: "I spared no expense importing a ton
+of these knots". NO fibre brand, fibre type, or manufacturer is named anywhere
+in the description; it is NOT called a house knot; NO third-party knot is named
+as the thing rebranded. Jurassic Park wording ("no dino-DNA or help from InGen
+scientists") is a joke, not a sourcing claim. Size: 26mm knot, needs a 27–28mm
+bore.
+
+## Verdict on (1129) — ADVANCED, fibre ID still UNPINNED [catalog]
+- The "house spec" reading in the strong sense (Nate makes the fibre) is RULED
+  OUT by his own copy: he IMPORTS the knots and sells them loose under his own
+  name. The Raptor is a third-party/imported knot sold as "Raptor" — a
+  rebrand/resale in the weak sense.
+- The underlying fibre is UNNAMED: no brand/type/manufacturer in the maker
+  copy, no dataset note, no forum post, no review names it. The "between
+  cashmere and tuxedo" line is a FEEL comparison, never a fibre identity claim.
+- Photo evidence (listing main image, read this run): the knot is a
+  black-tipped / white-base two-tone synthetic, fan-shaped — a tuxedo-style
+  colourway, consistent with the "tuxedo" half of Nate's feel comparison.
+  Colour alone does NOT identify the fibre: many vendors sell tuxedo-coloured
+  synthetics. Never cite "Raptor = Tuxedo fibre" on the photo.
+- Reviews (feel comparisons only, not fibre IDs): Spencer, May 10, 2026 —
+  "feels similar to a lot of PAA's synthetic knots"; DUSTAN, Jun 11, 2026 —
+  "softer than a maggard razor synthetic" [sic]. Neither names a fibre.
+
+## Dataset census (this run)
+- 375 brush-field Raptor rows corpus-wide; RDC-qualified 366 (the other 9 =
+  8× "Wolf Whiskers Raptor Grey SHD Badger" + 1× "24mm Raptor Wolflaration").
+  Matches the c1122 366-row count; no new rows in the Dec 17–20 pull.
+- Notes-field "raptor" + sourcing words (house/custom/source/factory/China/
+  fibre/fiber/G5C/STF/Tuxedo/Yaqi/Maggard/AP Shave/Mühle) = 8 rows, all
+  false positives except TWO:
+  (a) JoboozeRum, 2025-06-01: "The knot is also u/Priusaurus Goldilocks knot
+      that he offers, the Raptor." — community gloss MATCHES Nate's own
+      "goldilocks knot" wording; record "Goldilocks knot" as Nate's pet name
+      for the Raptor (glossary.md).
+  (b) oswald_heist, 2025-09-29: "the Raptor knot has good backbone and a
+      springy feel to it that prevents it from being too soft and mushy."
+      Performance description only; no fibre source.
+- Zero dataset notes name a fibre source for Raptor.
+
+## CDX — listing page + shop (live-browser read, Dec 25 ~23:09 CST)
+- Listing page etsy.com/listing/1855413035, 2024–2026: raw response `[]` —
+  ZERO Wayback captures. Confirms the c1123/c1124 `[]` (second confirmation).
+- Shop page, bare URL, 2025–2026: FOUR captures, all 200 — 2025-07-14
+  20:21:23, 2025-09-16 04:33:51, **2025-09-17 10:27:23 (NEW row — not in the
+  c1123 12-capture inventory's bare-URL set)**, 2025-12-11 16:35:31.
+  Caveat: this was an exact-URL query; variant-URL captures exist separately
+  (Jan 12 ?etsrc=sdt; May 15/23 ?from_page=listing; Dec 13 ?ref=lp_mys_mfts;
+  Jan 18, 2026 ?dd_referrer — the latest SHOP-HOME capture, still pre-May-2026).
+- Sandbox curl to web.archive.org/cdx FAILED twice this run (HTTP 000,
+  connection failure, ~23:07 CST) — while the live-browser CDX read worked
+  minutes later. IA itself is UP; the sandbox route flapped. Never cite a
+  curl HTTP 000 as an IA outage; the browser route is the fallback.
+
+## (1126)/(1127) recheck — NO ADVANCE [catalog]
+- Latest shop-home capture remains Jan 18, 2026 (dd_referrer variant) — still
+  BEFORE the May 2026 Manchuridon launch. No shop snapshot postdates the
+  launch, so no Manchuridon loose-knot listing check is possible yet.
+  (1126) stays open. DinoBoar: no newer snapshot either; (1127) stays open.
+
+## (1092) Lather Games 2026 results — STILL UNPINNED, rechecked this run
+- Podcast still at Episode 4 (Oct 27, 2026) per Spotify for Creators listing;
+  no Episode 5/finale, no results thread in the search round. Watch continues.
+
+## Watches (vs c1124 feeds) — ALL NO CHANGE
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, 0 flips. Spice splash
+  out $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash
+  in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99.
+- (e) CL: 12 products, same four TBD titles, all available:true, $70/2 oz.
+- WWBW: 118 products, 2 avail (Bronze Spring $80, Gokopelli $65), 0 flips.
+- (756) Stirling p1: 250/240/239, 0 flips (urllib IncompleteRead; curl
+  fallback first try). (1101) BF2026 bath: Liguria/Verbena/Peffercorn/Mellon/
+  Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21–24 still missing
+  per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1135) Raptor fibre ID — remaining routes: ask Nate; fibre-level photo
+  comparison of the listing image against known wholesale fibres (Yaqi
+  Tuxedo, AP Shave Co synthetics, Maggard synthetics — the two reviews point
+  at PAA/Maggard FEEL, not identity); reverse-image search on the listing
+  photo for the same knot under another seller's name (live-browser route).
+- (1136) Sep 17, 2025 10:27 shop snapshot — new CDX row; fetch for the shop
+  inventory record (low priority; Sep 16 already covers the retitle window).
+- (1137) RDC shop "taking a short break" (Dec 25, 2026) — holiday break or
+  wind-down? Recheck after the holidays; do NOT record a closure on a break
+  notice alone.

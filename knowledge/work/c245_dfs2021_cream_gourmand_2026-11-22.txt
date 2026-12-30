@@ -1,0 +1,126 @@
+c245 — DFS 2021 cream scent: "gourmand tag set" second source
+Run 2026-11-22 ~05:06 CST. Evidence note.
+
+QUESTION (backlog c4-narrow-245, from the 2026-11-19 ~21:06 run): the La
+Supérieure DFS 2021 cream's maker product-page tags read family:gourmand
+with notes artemisia / blood orange / patchouli / peach / sugar / vanilla,
+while the DFS 2021 soap is tagged family:woody. Second source wanted for
+the gourmand tag set (label photo or retailer copy).
+
+VERDICT: RESOLVED — the gourmand tag set is a maker-STORE tagging
+artifact, NOT the cream's scent. The 21:06 "cream gourmand vs soap woody"
+gloss is RETRACTED. The cream is the SAME fragrance as the soap
+(tobacco-citrus-spice-amber, classic-aromatic, woody amber base).
+
+EVIDENCE (all live 2026-11-22 ~05:10–05:20 CST):
+
+1. Maker products.json (whollykaw.com/products.json?limit=250, HTTP 200,
+   saved c245_wk_products_2026-11-22.json, 1,318,289 B):
+   - La Supérieure DFS 2021 Shaving Cream, handle
+     la-superieure-dfs-2021-shave-cream, $21.99, available:true.
+     tags: attr:antioxidants, base:cream, base:vegan, family:gourmand,
+     note:artemisia, note:blood orange, note:patchouli, note:peach,
+     note:sugar, note:vanilla.
+   - La Supérieure Peach Karma Shaving Cream tags: attr:antioxidants,
+     base:cream, base:vegan, family:gourmand, family:woody,
+     note:artemisia, note:blood orange, note:patchouli, note:peach,
+     note:raspberry, note:sandalwood, note:sugar, note:vanilla,
+     note:vetiver.
+   - PROGRAMMATIC CHECK: every DFS 2021 cream tag appears in Peach
+     Karma's tag list (set-subset True; DFS-only tags: NONE). The
+     "gourmand" set is a strict subset of Peach Karma's tags.
+   - Dulci Tobacco cream tags are a DISTINCT set (cacao, cashmeran,
+     dragons blood, ginger, leather, makandi root, nutmeg, plum,
+     sandalwood, tobacco, tonka bean, woody notes) — the artifact is
+     specific to the DFS 2021 cream, not line-wide.
+   - DFS 2021 cream BODY copy is the soap's body copy verbatim except
+     one word: cream "The fragrance for DFS2021 is aromatic and
+     sensual... bitter spicy note... tobacco... woody amber background";
+     soap "The fragrance for DFS2021 Movember is aromatic and sensual..."
+     — identical prose, tobacco/woody-amber, zero peach/sugar.
+   - DFS 2021 / Tobaccowala Shaving Soap tags: base:tallow,
+     family:woody, line:dfs-2021, note:amber, note:ginger,
+     note:makandi root, note:oud, note:patchouli, note:tobacco,
+     note:tonka bean, note:vanilla. Variant "Crème Fraîche" $26.99.
+
+2. Maker blog, whollykaw.com/learn/la-superieure-shave-cream (Sri,
+   May 15, 2026, updated Oct 8, 2026 — read verbatim via browser.open
+   2026-11-22 11:07 UTC):
+   - DFS 2021 section: "A tobacco-citrus-spice-amber composition.
+     Opens bitter-spicy with citrus, then tobacco threads through from
+     start to finish. Ginger spice in the background adds warmth. The
+     base is a woody amber that holds the structure together... The
+     cream version is the lighter-weight format of the same fragrance
+     available in the soap line."
+   - FAQ: "Same fragrance, different format. Both DFS 2021 and Dulci
+     Tobacco exist in both soap and cream form, same scent composition,
+     but the cream is pre-hydrated and lathers faster while the soap
+     is denser and lasts longer. Pick by lather preference and
+     time-per-shave, not by fragrance."
+   - Dulci Tobacco contrast: "A sweeter tobacco take than DFS 2021...
+     giving it a comforting, dessert-adjacent character rather than
+     the classic-aromatic register of DFS 2021." The dessert-adjacent /
+     gourmand character belongs to Dulci Tobacco, NOT to DFS 2021.
+
+3. Maker comparison page, whollykaw.com/learn/best-shaving-cream
+   (prices/ingredients read Sep 20, 2026): "Scents: Dulci Tobacco
+   (tonka bean, plum, sandalwood, cashmeran), Peach Karma (peach),
+   DFS 2021 (aromatic, opening on a bitter spicy note)." Again the
+   cream described by the soap's aromatic register, not gourmand.
+
+4. Retailer route EXHAUSTED (negative):
+   - Maggard de snapshot (2026-11-22 ~03:06): 119 Wholly Kaw
+     products, ZERO DFS 2021 in any format, ZERO La Supérieure
+     creams of any scent. Maggard does not carry the cream line.
+   - Web searches (retailer-angled + review-angled, 2026-11-22):
+     zero retailer listings, zero firsthand DFS 2021 cream reviews.
+     Only maker pages surface. Sharpologist's one La Supérieure
+     review is Dulci Tobacco (2021-04-16), not DFS 2021.
+   - The creams are maker-direct only as far as any source shows.
+
+5. Dataset (full corpus, 241,528 rows, max thread_date 2026-11-20):
+   - Exactly 11 DFS 2021 soap-field rows total; ZERO name a cream;
+     ZERO any-field rows contain both "superieure" and "dfs".
+     No poster attestation for the cream exists at all.
+
+6. Corroborating drift note (method): the maker's DFS 2021 note lists
+   themselves drift — the 2024 Lather Games poster quotes an
+   11-note marketing list (ginger, osmanthus, bergamot, lemon, lime,
+   artemisia, tobacco, patchouli, guaiac wood, vetiver, vanilla;
+   djudge.me/post/125/14) vs the current 8-note tag list. Artemisia /
+   patchouli / vanilla are shared legitimately; peach / sugar / blood
+   orange appear in NO DFS 2021 source except the cream's tags.
+   Peach Karma's own body copy is the source of those three notes
+   ("peach and blood orange with red ripe raspberries and just a hint
+   of Artemisia, Vanilla and woody notes" — quoted verbatim by a
+   poster, djudge.me/sotd/226/28).
+
+7. Wayback CDX for the cream handle: HTTP 000 from this sandbox
+   (web.archive.org unreachable this run) — inconclusive, not a
+   negative; verdict does not depend on it. A capture read could date
+   when the gourmand tags appeared, low priority.
+
+CATALOG GUIDANCE [catalog]:
+- The DFS 2021 cream entry = the same scent as the DFS 2021 soap
+  (woody; tobacco-citrus-spice-amber; bitter-spicy opening, tobacco
+  throughout, ginger background, woody amber base). Never describe
+  it as gourmand and never cite peach / sugar / blood orange as its
+  notes — those are Peach Karma's notes, carried into the DFS 2021
+  cream's store tags by copy/paste.
+- WK store tags are metadata, not scent authority: when a product's
+  tags conflict with the maker's own prose (blog + body copy), the
+  prose governs. Tag-subset test (this run) is a reusable check:
+  a product whose whole tag set is a strict subset of a sibling's
+  tags is a copy/paste suspect.
+- The 21:06 run's "maker tags: cream gourmand vs soap woody" line is
+  superseded by this verdict; the underlying entries (cream listed
+  $21.99 available, zero poster strings, NOT the Tobaccowala scent
+  in the sense of a distinct composition — it IS the same scent)
+  stand otherwise.
+- No new catalog entry follows: the cream entry already exists as
+  owed; this only corrects its scent description.
+
+NEW NARROW LEAD spun off: (c4-narrow-309) — run the tag-subset test
+across the full Wholly Kaw maker catalog: any other product whose
+whole tag set is a strict subset of a sibling scent's tags (same
+copy/paste artifact pattern)?

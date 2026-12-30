@@ -1,0 +1,143 @@
+Anjali Perfumes deep-dive — learner run 2026-12-17 ~15:06 CST
+Thread pulled: fresh Dec-16 row (RedMosquitoMM, "Anjali Perfumes - Flame of the Forest");
+zero prior knowledge hits for the brand.
+
+MAKER (established, maker-primary):
+- Anjali Perfumes, independent artisan fragrance house founded 2021 by
+  self-taught perfumer Anjali Vandemark. Maker About Me page (live
+  2026-12-17): "I am Anjali Vandemark. I am an artisanal perfumer and make
+  handcrafted perfumes in small batches from my studio on Bainbridge Island,
+  WA U.S. I was born and raised in India..." Nagpur, India is her hometown
+  (maker Inspirations page: Tiger Bright honors the Pench/Tadoba/Navegaon
+  tiger reserves near Nagpur).
+- Every scent is extrait strength (30% extrait/parfum, 30 ml; most also
+  10 ml), $115 / 30 ml, $45 / 10 ml; each scent paired with an original
+  artwork. Maker site anjaliperfumes.com (Shopify). Holiday notice live
+  2026-12-17: orders placed from Dec 20 ship week of Dec 28 — house is
+  ACTIVE, one-woman operation.
+- Maker nav groups scents: Gourmands & Florals (Mantra, Jaya, Chai Chai
+  Chai, Classic Kaapi, Starlight Sesame), Woody & Spicy (Tiger Bright,
+  Flame of the Forest), Fresh & Cool (Himalayan Dawn, Iconic Island,
+  Sea Glass); Best Sellers (Chai Chai Chai, Monsoon Madness, Under the
+  Mango Tree, Jaya, Iconic Island).
+
+ROSTER + DATES (established, maker products.json live 2026-12-17,
+knowledge/work/c871_anjali_products_2026-12-17.json; 13 products = 12
+fragrances + Discovery Set). created_at/published_at are listing dates,
+not necessarily first sale — the Feb 1, 2021 store opening is the public
+launch (Fandomentals, contemporary Feb 2021 review):
+- Debut trio, listings published 2020-12-01/08, store opened Feb 1, 2021:
+  Tiger Bright, Monsoon Madness, Himalayan Dawn (all extrait, $97 at
+  launch per Fandomentals, now $115). Himalayan Dawn is the ONLY fragrance
+  currently sold out (both variants unavailable:false).
+- Mantra + Jaya: created 2022-03-06 (Mantra published 2022-03-07; Jaya
+  published 2022-11-29).
+- Flame of the Forest + Under the Mango Tree: created 2023-04-26/27,
+  published 2023-04-27 ("this summer's release" per maker Inspirations
+  page). Under the Mango Tree = tart green mango skin / tomato leaf /
+  grapefruit / rose water / fir balsam; artwork Jessica Flores.
+- Sea Glass + Iconic Island: created 2024-08-04, published 2024-08-16.
+  Iconic Island was created for the JG Art Gallery "Iconic Bainbridge"
+  exhibit (July 5, 2024) and was ORIGINALLY NAMED "Iconic Bainbridge"
+  — maker page anjaliperfumes.com/pages/iconic-bainbridge: "Iconic
+  Bainbridge (now called Iconic Island)". Notes: lavender, fresh cut
+  grass, grapefruit, fir needle / rose, juniper berry, fir balsam,
+  violets / atlas cedarwood, ambergris, oakmoss, musk. Artwork Chris Loud.
+- Classic Kaapi: created 2025-10-13, published 2025-10-29. Chai Chai
+  Chai: created/published 2025-10-29.
+- Starlight Sesame: created/published 2026-02-16, $85 / 30 ml only
+  (cheaper than the $115 line). Maker nav lists it under BOTH
+  "Gourmands & Florals" AND "Collaborations" — consistent with
+  ScentVerdict's "created for the curated house Scent Trunk" (lead-grade,
+  second source wanted before citing the commission).
+- Discovery Set: created 2022-03-13; 9/7/5-sample sets available
+  ($65/$55/$45), "All Samples" $80 sold out.
+
+DATASET (full corpus sotd_2016-2026_full.json, 242,870 rows, max 2026-12-16):
+- Genuine Anjali Perfumes fragrance rows: 27, 2 authors, 2023-01-23 ->
+  2026-12-16, ALL in the fragrance field. Under the Mango Tree 12,
+  Tiger Bright 11, Iconic Island 1, Chai Chai Chai 1, Flame of the
+  Forest 1, "Chris Rusak Caji + Anjali Under the Mango Tree" 1 (layered
+  two-fragrance string — P-25 composite territory, not a product).
+- Authors: wallygator88 (Tiger Bright + "Anjali Fragrances" variants),
+  RedMosquitoMM (Under the Mango Tree + the three Dec 2026 first-uses).
+- First uses: Tiger Bright 2023-01-23 (wallygator88); Under the Mango
+  Tree 2023-06-29 (RedMosquitoMM); Iconic Island 2026-12-12, Chai Chai
+  Chai 2026-12-14, Flame of the Forest 2026-12-16 (all RedMosquitoMM —
+  late adoption, ~2-3 years after launch).
+- FALSE POSITIVES: every "anjali" regex hit outside the 27 rows is
+  Patanjali (the Indian Ayurved brand — "Patanjali" CONTAINS "anjali"):
+  enormoshob 2017, Murky_Strike 2021, Ok-Yak-3950 2025-2026 (Patanjali
+  Gel / Herbal Shave Gel). There is NO pre-2021 Anjali Perfumes dataset
+  presence; the house launched 2021. Never count Patanjali rows as Anjali.
+- "Anjali Fragrances" is a POSTER VARIANT, not the house name: 5 rows,
+  ALL wallygator88 (2024-07-17 -> 2025-12-21); every other author and
+  the maker site + bottle label say "Anjali Perfumes".
+
+CATALOG STATE (catalog.db, 2026-12-17) [catalog]:
+- ONE entry only: fragrance/anjali-fragrances-under-the-mango-tree
+  (verified, brand "Anjali Fragrances", brand_group "anjali-fragrances").
+  Its OWN photo evidence reads "ANJALI PERFUMES UNDER THE MANGO TREE"
+  (imgur XFGVAJE, wallygator88 2024-09-01) — the entry's brand
+  contradicts its own primary evidence. CORRECTION OWED: brand ->
+  "Anjali Perfumes", brand_group -> "anjali-perfumes"; "Anjali
+  Fragrances" stays as a brand alias (wallygator88 variant). Attestation
+  at promotion (2026-10-28) said 8 uses / 1 author; full corpus now
+  12 rows / 2 authors.
+- Tiger Bright has NO entry: two parked queue clusters, Q012791
+  ("anjali-fragrances-tiger-bright", family_uses 3) + Q028856
+  ("anjali-perfumes-tiger-bright", family_uses 1), both bulk-parked
+  2026-10-29 under the N-uses bar per-cluster. Combined family = 11
+  rows / 2 authors, 2023-2026 — clears the bar in aggregate; maker
+  site is live primary evidence (products.json). Promotion owed.
+- No entries for Monsoon Madness, Himalayan Dawn, Mantra, Jaya, Flame
+  of the Forest, Sea Glass, Iconic Island, Classic Kaapi, Chai Chai
+  Chai, Starlight Sesame — and NO dataset rows for any of them except
+  the three Dec 2026 singletons above. Entries owed only where rows
+  exist (Tiger Bright now; Iconic Island / Chai Chai Chai / Flame of
+  the Forest are single-row leads — watch for a second row/author).
+- Q029558 "chris-rusak-caji-anjali-under-the-mango-tree" (parked, 1
+  use): layered-fragrance string, never a product entry.
+- NAME COLLISION: bare "Mantra" is ambiguous — BBS Soaps Mantra
+  (soap, corroborated unverified/soap/bbs-mantra) vs Anjali Mantra
+  (fragrance, 2022). Brand decides; never fold across brands.
+- "Anjali" alone in a string is NOT the house: Patanjali false
+  positives (see above).
+
+SOURCES:
+- Maker: anjaliperfumes.com/products.json (live 2026-12-17, saved
+  knowledge/work/c871_anjali_products_2026-12-17.json); /pages/about-me
+  (saved knowledge/work/c871_anjali_about_me_2026-12-17.html);
+  /blogs/inspirations (fetched via browser.open 2026-12-17);
+  /pages/iconic-bainbridge (via search result 9).
+- Secondary: isniffbeforeisleep.com/anjali-perfumes (founder bio,
+  Nagpur -> Bainbridge, small-batch lab, 30% extrait 30 ml);
+  thefandomentals.com/tiger-bright-winning-start-for-anjali-perfumes
+  (Feb 2021 contemporary: store opens Feb 1, first three offerings,
+  extrait strength, $97 bottle, $6 sample); scentverdict.com brand +
+  perfumer pages (12-scent roster, launch years, Starlight Sesame /
+  Scent Trunk claim — lead-grade); silloria.com Tiger Bright page
+  (2021 launch trio); fragrantica.com Iconic Island (2024);
+  cafleurebon.com Iconic Island review (Sep 2025; JG Art Gallery
+  exhibit origin, artwork credit).
+- Dataset: full-corpus census 2026-12-17 (242,870 rows); catalog.db
+  entries + queue reads same day.
+
+LEADS SPUN OFF:
+(871) Anjali catalog cleanup — brand correction (Anjali Fragrances ->
+  Anjali Perfumes on the verified Under the Mango Tree entry) + promote
+  Tiger Bright from Q012791/Q028856 on maker evidence + watch the three
+  Dec 2026 singletons for second rows.
+(872) "Under the Mango Tree named among the best niche and indie
+  perfumes of 2023 by a fragrance magazine" — ScentVerdict claim only,
+  magazine unnamed; pin the magazine/article before citing.
+(873) Starlight Sesame / Scent Trunk commission — confirm from a second
+  source (Scent Trunk listing or maker statement) before citing; maker
+  nav "Collaborations" placement is corroborating, not confirming.
+
+WATCH RECHECK (e) CL Parfums wind-down 2026-12-17 ~15:06 CST:
+chatillonlux.com/products.json live read — NO CHANGE: 12 products, same
+four "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+Sunrise on LaSalle), all variants available:true, $70/2 oz; Confluence
+$75/60 mL, La Petite Prairie $75. Stall ~8+ weeks. Raw feed saved
+knowledge/work/cl_products_2026-12-17_15.json.

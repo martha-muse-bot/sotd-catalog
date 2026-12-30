@@ -1,0 +1,74 @@
+Evidence note — Run 2026-12-25 ~04:06 EST — (784) Stirling alphanumeric scent codes re-verification
+Thread: backlog (784) — Stirling SB/D series: what the letters mean; full list.
+Prior work this re-verifies: Dec 16 runs (11:06 partial resolution, 13:06 (832)/(833)/(834),
+17:06 (836)/(837), 19:06 (835 narrowed), 21:06 (843 exhausted), 23:06 (841)).
+
+SOURCES USED
+- Full-corpus census via c1114_census.py/.txt (sotd_2016–2026_full.json, 242,991 rows,
+  max 2026-12-20): Stirling-qualified SB/D codes in soap/aftershave/fragrance fields.
+- thirstybadger.ca/shaving-fragrance-homage/ (read live 2026-12-25; 2,667 lines):
+  browser.find for "SB-" (1 hit) and "Stirling Soap Co | D" / "| Stirling Soap Co | S".
+- Maker store: stirlingsoap.com/products.json (4 pages, 850 products, live 2026-12-25);
+  SB-129 EdT page (browser.open, crawled 2026-12-23 00:14 UTC).
+- Wayback CDX: stirlingsoap.com/products/d-503-shave-soap (worked);
+  stirlingsoap.com/products/sb-129* (Internet Archive "Temporarily Offline" — flapping).
+- Web searches: "Stirling SB-129 OR D-503 soap code meaning sample";
+  "D-503 Stirling soap Montblanc Legend dupe" (This DiSH sponsor-read hits);
+  badgerandblade Stirling "D-503" (GRUME Dec 2022 threads); "SB-129 Stirling soap
+  trythatsoap" (no TTS hit).
+- Catalog check: catalog_merged soap/aftershave/fragrance.json (verified entries exist
+  for both D-503 and SB-129 in all three categories; two unverified P-25 composite
+  clusters mention D-503 in their labels — not entries).
+- YouTube: https://www.youtube.com/watch?v=5Pk51EkYHbE = "SB-129 Full Episode |
+  SpongeBob SquarePants" (the link USS-SpongeBob embeds in his SB-129 rows).
+
+FINDINGS
+- Full list RE-VERIFIED, unchanged: the only genuine Stirling codes in the corpus are
+  D-503 (285 field matches + 9 "D503"), D-505 (1 row), SB-129 (36 field matches).
+  Row counts: D-503 = 211 rows hyphen-required / 219 hyphen-optional, 33 authors
+  (Dec 16's 214 stands — the 3-row gap is a same-field-'Stirling' qualifier difference,
+  not data); SB-129 = 29 rows / 6 authors (unchanged). No new rows for either code in
+  the Dec 16–20 pull — latest 2026 D-503 row is still 2026-10-25 (AdWorried2804,
+  destash tail); per-year D-503 rows 2019:22, 2020:52, 2021:38, 2022:15, 2023:62,
+  2024:13, 2025:11, 2026:6.
+- SB-68 = ZERO genuine Stirling-field rows (the earlier 4-hit count was razor-field
+  pollution: Timeless/ATT SB base plates in rows that also mention Stirling elsewhere).
+  "S-3" = 1 false positive (bloodcrab 2023, "Men's 3-in-1" in a Scarn AS field).
+  All other SB-/D- hits in Stirling rows are razor codes (ATT SB90, Timeless SB38,
+  Feather AS-D2, Blackland SB1). There is NO SB/D "series" — two one-off coded names.
+- SB-129 = Azzaro Chrome homage, SB = SpongeBob (already established Dec 16; re-verified
+  against the live maker EdT page: "In the future, everything is Chrome...Azzaro
+  Chrome", $27.95/50ml, InStock, published 2026-02-20 re-list). The YouTube link in
+  USS-SpongeBob's rows is the SpongeBob episode itself.
+- D-503 = Montblanc Legend homage, re-verified three ways: thirstybadger table
+  (Mont Blanc Legend | Stirling Soap Co | D-503), Stirling's own sponsor copy
+  ("an intensely masculine scent inspired by Legend by Mont Blanc", This DiSH ad
+  read), and a poster gloss (AdWorried2804: "(Mont Blanc Legend dupe)").
+  Thirstybadger's table holds EXACTLY TWO Stirling code rows (SB-129, D-503).
+- "D" letter: NO new gloss this run — two search rounds returned usage only
+  (B&B GRUME threads, den-cleaning listings). The Zamyatin strong lead (832)/(835)/
+  (843) stands unchanged; (784) stays PARTIALLY RESOLVED.
+- D-503 CDX re-check: last Wayback capture of d-503-shave-soap still 2024-10-14
+  (captures 2021-09-21, 2022-01-26, 2022-09-29, 2023-02-01, 2023-09-27, 2023-11-25,
+  2024-10-14); absent from the live 850-product store. The (2026-04-29, 2026-12-16]
+  full-line delist bracket from Dec 16 stands; no new delist evidence.
+- NEW: "Sterling D-503" — B&B posters spell it "Sterling" (Dec 2022 GRUME threads,
+  pp. 29/35: "Sterling D-503 Shave Soap / Aftershave"); ZERO dataset rows with that
+  spelling. Forum-only misspelling, not a dataset alias. New narrow lead (1114).
+- Catalog: verified entries already exist for D-503 and SB-129 (soap, aftershave,
+  fragrance) — no catalog gap from this thread.
+
+WATCHES (vs c1112 02:06 feeds, all NO CHANGE)
+- (478) B&M 90/43, zero flips (Spice splash out $24.99; Seville splash out / balm in
+  $21.99; Ubrique splash in $24.99; Lavanille sample in $3.99; Dorco Prime Platinum
+  (10) out $1.49).
+- (e) CL 12 products, same four TBD titles, all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240, zero flips; (1101) BF2026 bath: Liguria/Verbena/
+  Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+  Method note: Stirling urllib IncompleteRead (known) — curl fallback worked.
+
+FILES
+- c1114_census.py/.txt (full-list census + per-year counts + SB-68 check)
+- c1114_fetch_watches.py, c1114_watchdiff.py/.txt, watches/bm_products.json +
+  cl_products.json + wwbw_products.json + st_p1.json

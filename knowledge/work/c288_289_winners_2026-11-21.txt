@@ -1,0 +1,43 @@
+=== ROTY 2020: 36 rows ===
+  first: 2020-09-08 rocketk455 | soap: [Australian Private Reserve/Storybook Soapworks - Fresca Intensa - Soap](https://trythatsoap.com/collection/1157/?product_type=soap) | frag: SBS ROTY 2020 EdP
+  first: 2021-08-09 K1986 | soap: Summer Break Soaps - ROTY 2020 - Soap | frag: Summer Break Soaps - ROTY 2020 - EdT
+  first: 2023-02-11 wyze0ne | soap: Summer Break Soaps Lather Games ROTY 2020 | frag: None
+  first: 2025-06-25 chronnoisseur42O | soap: Summer Break Soaps – ROTY 2020 | frag: Summer Break Soaps – Daydream
+  authors: [('rocketk455', '2020-09-08'), ('K1986', '2021-08-09'), ('wyze0ne', '2023-02-11'), ('chronnoisseur42O', '2025-06-25')]
+=== ROTY 2022: 21 rows ===
+  first: 2022-09-03 wyze0ne | soap: Spearhead Shaving - *Fleur de France* \- Soap | frag: Summer Break Soaps - *ROTY 2022* \- EdP
+  first: 2022-09-06 rocketk455 | soap: Summer Break Soaps - ROTY 2022 | frag: Summer Break Soaps - ROTY 2022 EdP
+  first: 2022-09-18 J33pGuy13 | soap: Summer Break Soaps - ROTY 2022 - Soap | frag: None
+  first: 2025-05-21 oswald_heist | soap: Summer Break Soaps - ROTY 2022 | frag: Declaration Grooming - Dirtyver
+  authors: [('wyze0ne', '2022-09-03'), ('rocketk455', '2022-09-06'), ('J33pGuy13', '2022-09-18'), ('oswald_heist', '2025-05-21')]
+=== ROTY 2023: 16 rows ===
+  first: 2023-10-29 pridetwo | soap: Summer Break Soaps - Rookie of the Year 2023 | frag: Summer Break Soaps - Rookie of the Year 2023
+  first: 2023-10-30 rocketk455 | soap: Summer Break Soaps ROTY 2023. | frag: Summer Break Soaps ROTY 2023
+  first: 2023-11-01 wyze0ne | soap: Summer Break Soaps *LG ROTY 2023 | frag: Summer Break Soaps *LG ROTY 2023* EdP
+  first: 2024-03-11 J33pGuy13 | soap: Summer Break Soaps - ROTY 2023 - Soap | frag: Summer Break Soaps - ROTY 2023 - EdP
+  first: 2024-06-06 TheStallionPartThree | soap: Summer Break Soaps – ROTY 2023 | frag: None
+  first: 2025-03-19 cowzilla3 | soap: Summer Break Soaps - ROTY 2023 | frag: None
+  first: 2026-03-26 oswald_heist | soap: Summer Break - ROTY 2023 | frag: Cerberus
+  authors: [('pridetwo', '2023-10-29'), ('rocketk455', '2023-10-30'), ('wyze0ne', '2023-11-01'), ('J33pGuy13', '2024-03-11'), ('TheStallionPartThree', '2024-06-06'), ('cowzilla3', '2025-03-19'), ('oswald_heist', '2026-03-26')]
+=== ROTY 2024: 25 rows ===
+  first: 2024-09-01 rocketk455 | soap: Summer Break Soaps - ROTY 2024 | frag: Summer Break Soaps - ROTY 2024
+  first: 2024-09-20 BossHoggins10 | soap: Summer Break Soaps - ROTY 2024 | frag: Summer Break Soaps - ROTY 2024
+  first: 2024-09-20 brokenjaw622 | soap: Summer Break Soaps - ROTY 2024 - Soap | frag: None
+  first: 2024-09-21 wyze0ne | soap: Summer Break Soaps *Lather Games ROTY 2024 | frag: Guerlain *Vetiver* EdT
+  first: 2024-09-24 bmac92 | soap: Summer Break Soaps – Lather Games Rookie of the Year 2024 | frag: Summer Break Soaps – Lather Games Rookie of the Year 2024
+  first: 2024-11-10 InfernalInternal | soap: SBS - ROTY 2024 - Soap | frag: None
+  first: 2025-07-18 oswald_heist | soap: Summer Break Soaps - ROTY 2024 | frag: None
+  first: 2025-09-01 hugbckt | soap: Summer Break Soaps – ROTY 2024 | frag: None
+  authors: [('rocketk455', '2024-09-01'), ('BossHoggins10', '2024-09-20'), ('brokenjaw622', '2024-09-20'), ('wyze0ne', '2024-09-21'), ('bmac92', '2024-09-24'), ('InfernalInternal', '2024-11-10'), ('oswald_heist', '2025-07-18'), ('hugbckt', '2025-09-01')]
+
+=== pridetwo: 3 ROTY rows ===
+  2023-10-29 | soap: Summer Break Soaps - Rookie of the Year 2023 | frag: Summer Break Soaps - Rookie of the Year 2023
+    note: [For my thoughts on today's shave, check out my review here](https://www.reddit.com/r/Wetshaving/comments/17jaunr/review_summer_break_soaps_rookie_of_the_year_2023/?)
+  2024-03-11 | soap: Summer Break Soaps Rookie of the Year 2023 | frag: Summer Break Soaps Rookie of the Year 2023
+    note: After using this soap a second time, I'm starting to think it may not be a green tea scent
+  2025-06-07 | soap: Summer Break Soaps - Rookie of the Year 2023 | frag: Summer Break Soaps - Rookie of the Year 2023
+    note: Daily Theme: my roty release had something like 5 tubs made which is fewer than any other super limited release that I own like Marbles Challenge: Software connection: SBS limited releases yo $selfcare
+
+=== tsrblke: 0 ROTY rows ===
+
+=== str8_razor: 0 ROTY rows ===

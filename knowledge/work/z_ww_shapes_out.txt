@@ -1,0 +1,173 @@
+rows: 242734 max: 2026-12-13
+--- Bob: brush-field rows=210 authors=['2SaintsDude', 'OnaBlueCloud', 'TheCleanShaver', 'a_lfredus', 'djundjila', 'jpq3366'] | all-field rows=491
+     2016-11-28 TheCleanShaver | Bob Farvour Buffalo Horn 2-Band Badger
+     2016-12-05 TheCleanShaver | Bob Farvour Buffalo Horn 2-band Badger
+     2016-12-18 TheCleanShaver | Bob Farvour 2-Band Buffalo Horn Badger
+     2017-04-07 a_lfredus | Tony Forsyth Platypus Prototype Bob Quinn Manchurian
+     2017-04-19 a_lfredus | Tony Forsyth Platypus Prototype Bob Quinn Manchurian
+     2017-05-04 a_lfredus | Tony Forsyth Platypus Prototype Bob Quinn Manchurian
+     2017-05-20 a_lfredus | Tony Forsyth Platypus Prototype Bob Quinn Manchurian
+     2017-06-05 a_lfredus | Tony Forsyth Platypus Prototype Bob Quinn Manchurian
+--- TSE: brush-field rows=1 authors=['HammurabisTooth'] | all-field rows=3
+     2019-02-26 HammurabisTooth | WW TSE with 25mm Timberwolf
+--- DWW-3: brush-field rows=19 authors=['Garewolf', 'J33pGuy13', 'SamIAmShepard', 'ShavingInCT', 'Steves_Shaves'] | all-field rows=20
+     2017-07-14 Garewolf | Wolf Whiskers 24mm Black Wolf RCE#28 DWW-3
+     2020-04-14 Steves_Shaves | Wolf Whiskers DWW-3 + TGN 24mm Silvertip
+     2020-04-20 Steves_Shaves | Wolf Whiskers DWW-3 Burnt Oak Whiskey + TGN 24mm Silvertip
+     2022-10-14 ShavingInCT | [WW Coffee & Cream DWW-3 B1](https://imgur.com/W6hldau.mp4)
+     2024-06-03 J33pGuy13 | WW DWW-3 with Rhodium HT knot #FRAKENBRUSH #SHD
+     2024-06-28 SamIAmShepard | Wolf Whiskers DWW-3 DG B7 30mm
+     2024-06-29 SamIAmShepard | Wolf Whiskers DWW-3 DG B7 30mm
+     2024-07-01 SamIAmShepard | Wolf Whiskers DWW-3 DG B7 30mm
+--- Julie: brush-field rows=6 authors=['Aresmsu', 'Environmental-Gap380'] | all-field rows=15
+     2019-08-31 Aresmsu | Wolf Whiskers 'Julie' handle - vertical colors on top and 'Rite of Spring' theme on bottom, 28mm Maggard SHD 2
+     2019-09-12 Aresmsu | Wolf Whiskers "Julie" cranberry and gold handle with Maggard 28mm SHD Badger Fan Knot,
+     2019-10-07 Aresmsu | Wolf Whiskers “Julie” handle in multicolor with 28mm SHD Maggard 2 band badger fan knot
+     2019-11-09 Aresmsu | Wolf Whiskers and Maggard collaboration - Julie shapes handle with RCE top and swirl on bottom; Maggard 28mm S
+     2025-04-28 Environmental-Gap380 | Wolf Whiskers Ginny’s Joy in Julie shape 25mm Black Wolf bulb
+     2025-06-17 Environmental-Gap380 | Wolf Whiskers Ginny’s Joy Julie 25mm Black Wolf
+--- Bishop: brush-field rows=48 authors=['Aresmsu', 'Asafiev', 'BVsaPike', 'Devilsmaycry1974', 'DoctorRotor', 'St_Hobbes', 'assistantpigkeeper', 'freshvintage', 'mrjoshuawsmith', 'terroreyesed'] | all-field rows=264
+     2017-04-24 Devilsmaycry1974 | WW Bishop shape with a 25mm synthetic
+     2017-11-18 Devilsmaycry1974 | Wolf Whiskers Bishop shape 30mm With a TGN Grade A knot  tranquility color theme
+     2017-11-20 mrjoshuawsmith | Wolf Whiskers Bishop
+     2017-11-21 mrjoshuawsmith | Wolf Whiskers Bishop
+     2017-11-28 mrjoshuawsmith | Wolf Whiskers Bishop
+     2019-06-06 freshvintage | Wolf Whiskers Poseidon Bishop
+     2019-06-08 assistantpigkeeper | Wolf Whisker RCE#8 Bishop w/TGN Silvertip | 8/30
+     2019-06-12 terroreyesed | Wolf Whiskers "Bishop" 26mm SHD Badger
+--- Pi Day: brush-field rows=8 authors=['lakluster'] | all-field rows=26
+     2016-05-31 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-04 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-08 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-12 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-16 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-20 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-24 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-29 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+--- Raptor: brush-field rows=373 authors=['Crossan1983', 'JoboozeRum', 'Lathered_Yeti', 'Priusaurus', 'TheStallionPartThree', 'anchovie7468', 'bmac92', 'brokenjaw622', 'hugbckt', 'johnnyxcupcake', 'oswald_heist', 'partyman97_3', 'sahenders', 'tim33z', 'tsrblke', 'whiskyey'] | all-field rows=414
+     2017-09-14 whiskyey | 24mm Raptor Wolflaration
+     2023-01-05 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-01-07 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-01-09 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-04-19 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-04-20 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-05-10 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-06-08 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+--- WWL7: brush-field rows=0 authors=[] | all-field rows=0
+--- WW-PJ: brush-field rows=0 authors=[] | all-field rows=0
+--- Odyssey: brush-field rows=57 authors=['35048467', 'Aresmsu', 'MalthusTheShaver', 'Ramjet615', 'myersb68', 'robemtnez', 'wetshaver007'] | all-field rows=148
+     2017-06-09 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-06-12 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-06-26 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-07-10 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-10-06 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-12-05 myersb68 | Wolf Whiskers Odyssey RCE40 w/25mm Batch 1 Black Wolf Fan
+     2018-10-02 MalthusTheShaver | Simpson Colonel 22mm Best | Nostalgic odyssey! My first good badger (Parker and Whipped Dog being first badger
+     2019-04-17 robemtnez | Wolf Whiskers - Declaration Grooming Odyssey B7 26mm
+--- WW-Eagle: brush-field rows=297 authors=['BVsaPike', 'J33pGuy13', 'Jgalaxy', 'Mr_OneMoreTime', 'SoullessSingularity', 'SuperLuck5116', 'TheDarkArtofSculling', 'UbaldJr', 'VisceralWatch', '_walden_', 'assistantpigkeeper', 'astrablue22', 'eaterofworld', 'el_charminman', 'fuckchalzone', 'hubcitysoapcompany', 'iampermabanned', 'iceblock4ever', 'ilkeronur', 'jpq3366', 'mammothben', 'pppork', 'robemtnez', 'sapat1', 'snizzlegout', 'spazztik88', 'thebruhestmoments', 'twagshot'] | all-field rows=388
+     2016-10-08 eaterofworld | L&L Grooming 28mm War Eagle custom
+     2016-11-13 eaterofworld | L&L Grooming "War Eagle"
+     2016-11-15 eaterofworld | L&L Grooming "War Eagle"
+     2016-11-26 eaterofworld | L&amp;L 28mm "War Eagle" custom
+     2016-12-12 eaterofworld | L&L "War Eagle" 28mm Finest
+     2016-12-15 eaterofworld | L&L "War Eagle" 28mm
+     2016-12-31 eaterofworld | L&L "War Eagle" 28mm
+     2017-01-01 eaterofworld | L&L "War Eagle" 28mm
+--- WW Roman Vase: brush-field rows=0 authors=[] | all-field rows=0
+--- PJ2: brush-field rows=4 authors=['NoFrackingWay0720'] | all-field rows=4
+     2020-02-08 NoFrackingWay0720 | Simpson PJ2 Super
+     2020-02-09 NoFrackingWay0720 | Simpson PJ2 Super
+     2020-02-28 NoFrackingWay0720 | Simpson PJ2 Super
+     2020-03-02 NoFrackingWay0720 | Simpson PJ2 Super
+--- WW-Chubby: brush-field rows=1809 authors=['1Raizen', '4_is_5_letters', '73rasty', 'Ali4451', 'Aresmsu', 'BadlanderOneThree', 'BourbonInExile', 'Carpenter909', 'ChangoBat', 'ConquerorChromatic', 'CosmoBarber', 'Crossan1983', 'DamnitGoose', 'Devilsmaycry1974', 'Dganjo', 'ET_Torment', 'Efficient-Donkey-163', 'EldrormR', 'Gaidin23', 'GeordieGoodfella', 'HerculesRockefeIIer', 'Huckleberryking', 'Hyvasuomi79', 'InfernalInternal', 'J33pGuy13', 'JFG3', 'Just_Bit2698', 'KerblimeySkal', 'Khanair', 'LOCO_X', 'La_Yerba_Mate', 'LathaLife', 'MBHockey', 'MalthusTheShaver', 'Mentioned_Videos', 'MikeFightsBears', 'Mlb0926ad', 'MorrRedd', 'MrGreatKing', 'MrTooNiceGuy', 'Mr_OneMoreTime', 'MudAccording', 'Newtothethis', 'Nocturnx', 'OBeardWanKenobe', 'Ok-Bid-5732', 'OnaBlueCloud', 'OutlawDan86', 'PromNightDingoBaby', 'Quadricwan', 'Rdthedo', 'RuggerRigger', 'SSG-M', 'Screamapillar614', 'SeeREd23', 'SoullessSingularity', 'Specialist-Quiet-833', 'SuperLuck5116', 'Tdmsu1', 'TheStallionPartThree', 'TiPereBBQ', 'Tonality', 'UbaldJr', 'VisceralWatch', 'Wee_Tick_Scot', 'West_Coast_Shaving', '[deleted]', 'a_casserole', 'a_lfredus', 'antigravityy', 'arcticTaco', 'bishbashbosh13', 'cahensolo', 'chill31613', 'chrismcshaves', 'dean_peltons_sister', 'djundjila', 'dmbtech', 'duffmanasu', 'f1gnuts', 'falcons1583', 'fshklr1', 'fuckchalzone', 'gcgallant', 'ginopono', 'hairykopite', 'hbccam', 'hubcitysoapcompany', 'iamsms', 'iaregerard', 'iceblock4ever', 'igord', 'ischiapp', 'jgraybill', 'jrhunter25', 'kaesees', 'kctrem', 'lboothby', 'llee89x', 'ntownuser', 'ohm_mho', 'paperclipzzz', 'partyman97_3', 'pds_king21', 'pppork', 'praise_the_fireborn', 'prankpaddy', 'psychonaut7343', 'purple_ombudsman', 'rChewbacca', 'red2wedge', 'reguyw_nothingtolose', 'relided', 'rickulous', 'sandmanct1', 'sapat1', 'seanpjohns', 'sgrdddy', 'simon_zzz', 'smallbag', 'snowbalz', 'socialkittielynx', 'spazztik88', 'squidz13', 'stanislawski', 'starvinghippo', 'swagadillo2113', 'swagapotomus', 'teachem4', 'temnomenos', 'texh89', 'thegateceo', 'themoonman', 'throwa-waaaay', 'timeclo', 'truebill47', 'uncle_dubya', 'vigilantesd', 'wallygator88', 'whiskyey', 'wyze0ne'] | all-field rows=2018
+     2016-05-01 praise_the_fireborn | Cobalt Chubby 2 Manchurian
+     2016-05-02 MrTooNiceGuy | Simpson's Briar Chubby 3 Manchurian
+     2016-05-03 bishbashbosh13 | Simpson Chubby 2 best
+     2016-05-05 bishbashbosh13 | Simpson Chubby 2 best
+     2016-05-05 fuckchalzone | Simpsons Chubby 2 Super
+     2016-05-07 bishbashbosh13 | Simpson Chubby 2 best
+     2016-05-09 bishbashbosh13 | Simpson Chubby 2 best
+     2016-05-10 praise_the_fireborn | Cobalt Chubby 2 Manchurian
+--- Tuxedo: brush-field rows=9452 authors=['2SaintsDude', '97runner', '999forever', 'AdWorried2804', 'Aken42', 'Aresmsu', 'Assface_McGraw', 'Awww_Yee', 'BDR_MPB', 'BTJ540', 'BVsaPike', 'B_S80', 'Birdflieshigh1920', 'BourbonInExile', 'Bruggs22', 'BurtRuckus', 'CAMEL_HUMPer', 'CHR-Enthusiast', 'Cadinsor', 'Carpenter909', 'ChangoBat', 'Charlie_Bronson123', 'ChrisVanMeer', 'ClassroomText', 'Clip_Clops', 'Confident_Media_4304', 'CosmoBarber', 'CraftedByCody', 'Crisp_Mango', 'Crossan1983', 'Dank_McDankerson', 'Danny007dan', 'DickNoseBooger', 'DickNoseSnotRocket', 'DracoJon', 'Dvd0wns', 'EH52', 'ET_Torment', 'Eagle_Runner', 'EavestheGiant', 'Eddymayonnaise', 'EldrormR', 'Environmental-Gap380', 'Eructate', 'FMKJuli', 'FW_Aaron', 'Global_Cellist_5656', 'Gozzy8', 'HSLuckyOwl', 'Historical_Acadia666', 'Hyvasuomi79', 'INAppraiser', 'I_Like_a_Clean_Bowl', 'Icoorsv', 'Impax', 'Impressive_Donut114', 'InfernalInternal', 'Intentional-', 'Ironbeard_SYS', 'Jgalaxy', 'JoboozeRum', 'JoelB', 'JoelsWords', 'JohnB413', 'Johnnedefrakroen', 'JustAMollusk', 'Justin_Heras', 'Jwisin', 'K1986', 'Kammander-Kim', 'Kelvinator_61', 'KerblimeySkal', 'King_Kizou', 'Kispian', 'Krasimir_', 'LOCO_X', 'La_Yerba_Mate', 'LathaLife', 'Lathered_Yeti', 'MMCZ86', 'Made-upDreams', 'MalbecApologist', 'MalthusTheShaver', 'Maru1021', 'Matuhg', 'Mentioned_Videos', 'MikesMustache', 'Mister_Steve_820', 'Mochee38', 'MorrRedd', 'MountainForest', 'MrScentPoet', 'MrTangerinesky', 'MyShavingAccount', 'NingenShikkaku000', 'NoBudsChill', 'NoLogonServAvailable', 'NoPantsJake', 'NotHockeyPads', 'OBeardWanKenobe', 'Old_Hiker', 'Olle952', 'OllieCMK', 'OrganMeat', 'PACoug', 'Picklemasseuse', 'PlanObvious', 'Poolos', 'Praxidik3', 'Priusaurus', 'PromNightDingoBaby', 'Quadricwan', 'Ramjet615', 'Raskolnikovsrevenge', 'RealRichieP22', 'RedMosquitoMM', 'Reddshit_', 'Rexmund1', 'Ridgeback_Dad', 'Rotpure', 'RuggerRigger', 'SLAMpert', 'SSG-M', 'SamIAmShepard', 'SardineCop', 'Scorpio93x', 'Seraph_VI', 'ShavingAccount', 'SirKravsALot', 'SkyWarrior21', 'Sledhead75', 'Specialist-Quiet-833', 'St_Hobbes', 'Steverus07', 'StraightShaverSix', 'SwellyJelly', 'TXDan', 'Tauggles_the_lazy', 'Tetriside', 'Teufelskraft', 'TheBoed9000', 'TheBunnynator1001', 'TheManWhoDoneIt', 'TheWellGroomedDad', 'Tonality', 'TorontoShaver', 'Turdie12', 'USS-SpongeBob', 'UsernamesAreHardOk', 'WiReY_GuY', 'Worjester', 'Ythin', 'Zimora', 'Zosomeone', '[deleted]', '_walden_', 'absolut247', 'ahjoyc2', 'airbornesimian', 'akokandy86', 'anchovie7468', 'andrewpalombo', 'andrewvanbo', 'arcaderehab', 'ashbeowulf', 'aspirinlol', 'assistantpigkeeper', 'aymanem', 'azphatman', 'bananatee1', 'berniens', 'bicep123', 'big-daddy-j', 'bigfoothuntsman', 'bigwalleye', 'bloodcrab', 'boreonthefloor', 'broala', 'brokenjaw622', 'captainridculous1', 'charlesolivierwm', 'choadercycle', 'chrismcshaves', 'chunkylover5E', 'civiltiger', 'ckisgen', 'clothing_throwaway', 'colt_45s_with_lando', 'cowzilla3', 'cryptos9099', 'datomas', 'did_not_read_it', 'djmikeyswag', 'djundjila', 'dmitrypolo', 'drivenlegend', 'duffmanasu', 'eaterofworld', 'flipito', 'foxontherun', 'frankieIVfingers', 'fyzbyt', 'galanothmvp', 'gcgallant', 'geekyoldrob', 'gfdoto', 'ginopono', 'glink48', 'gorgbob', 'grindermonk', 'hairykopite', 'iamhonestlylying', 'iamsms', 'iaregerard', 'ilovetofaceswap', 'jadedfaith7', 'jamiethemime', 'jdubba', 'jeffm54321', 'jfim88', 'jimmyg813', 'jmoney_84', 'josiguuh', 'jrhunter25', 'jwoods23', 'k33lBo55a', 'kakapoopoopipishire', 'kidkaos76', 'killerfrenzi', 'kind_simian', 'kyo_ny', 'ldiotechnical', 'leiaw', 'livebrains', 'llee89x', 'loudmusicboy', 'mammothben', 'masonsjax', 'matty21wtx', 'mitosismonkey', 'mjanth', 'moebimoebi', 'mpontiff', 'nameisjoey', 'nick7790', 'np_mathew', 'nstro_', 'olBillyBaroo', 'oscarb04', 'partyman97_3', 'pds_king21', 'pencilneckgeekster', 'phasetophase', 'pietroconti', 'pilgrim32', 'privremen', 'psychonaut7343', 'purple_ombudsman', 'putneycj', 'rChewbacca', 'randyranderson5044', 'raymoonie', 'redcowboy93', 'reddeckwinning', 'reguyw_nothingtolose', 'relided', 'relytneom', 'reverseness', 'rhconway', 'sahenders', 'scarpux', 'scribe__', 'seanpjohns', 'seventiesfro', 'sgrdddy', 'shadowman-12', 'shave-as', 'shaveSymptomatic', 'shiroe314', 'shredsofmetal', 'silentisdeath', 'snoo-ting', 'souleater7173', 'spacetiger110', 'spazztik88', 'squidz13', 'staniswav', 'starlightjude', 'stavros79', 'steelersroc86', 'stunnar', 'swagadillo2113', 'tanman170', 'tcainerr', 'terroreyesed', 'thecarbohydratedone', 'thechort5', 'tim33z', 'timeclo', 'truck_nuts', 'tsrblke', 'twagshot', 'uselessgreggy', 'verdadkc', 'vicissidude_', 'w3strnwrld', 'whiskyey', 'whosgotthepudding', 'worbx', 'wyze0ne', 'yamad', 'youarebreakingthings', 'zesty_calco'] | all-field rows=10023
+     2016-08-02 andrewpalombo | Tuxedo Synthetic
+     2016-08-14 andrewpalombo | Tuxedo Synthetic
+     2016-09-02 andrewpalombo | Tuxedo Synth
+     2016-09-04 llee89x | AP Shave Co Tuxedo Synthetic
+     2016-09-05 llee89x | AP Shave Co Tuxedo Synthetic
+     2016-09-07 andrewpalombo | Tuxedo Synth
+     2016-09-07 llee89x | AP Shave Co Tuxedo
+     2016-09-08 llee89x | AP Shave Co Tuxedo
+--- Illiad: brush-field rows=84 authors=['Steves_Shaves', 'adoreyou', 'justasapling', 'shadowman-12', 'terroreyesed'] | all-field rows=97
+     2016-08-26 justasapling | [Wolf Whiskers Illiad w/ Black Wolf 25mm fan](http://imgur.com/a/hhiXK)
+     2016-08-28 justasapling | Wolf Whiskers Illiad w/ Black Wolf 25mm fan
+     2016-08-31 justasapling | Wolf Whiskers Illiad w/ Black Wolf 25mm fan
+     2016-09-21 justasapling | Wolf Whiskers Illiad w Black Wolf fan
+     2016-11-11 justasapling | Wolf Whiskers Illiad w Black Wolf synth
+     2016-12-03 justasapling | Wolf Whiskers Illiad w Black Wolf synth
+     2016-12-09 justasapling | Wolf Whiskers Illiad w Black Wolf synth
+     2016-12-30 justasapling | Wolf Whiskers Illiad w Black Wolf synth
+--- LJ / Little Jonny: brush-field rows=55 authors=['ChangoBat', 'InfernalInternal'] | all-field rows=56
+     2021-06-19 ChangoBat | Wolf Whiskers LJ TGN Finest
+     2022-05-10 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-05-13 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-05-19 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-05-29 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-05-30 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-06-13 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-07-01 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+--- DWW-NG: brush-field rows=0 authors=[] | all-field rows=0
+--- WW Beehive: brush-field rows=851 authors=['Ali4451', 'Allisnotwellin', 'Aresmsu', 'BDR_MPB', 'Crisp_Mango', 'Devilsmaycry1974', 'EldrormR', 'Eric--M', 'Eructate', 'Garewolf', 'Huckleberryking', 'I_Like_a_Clean_Bowl', 'ItchyPooter', 'J33pGuy13', 'Jgalaxy', 'JoboozeRum', 'JohnB413', 'KerblimeySkal', 'La_Yerba_Mate', 'MalthusTheShaver', 'Mentioned_Videos', 'NoPantsJake', 'RedditLikeItsMyJob', 'RuggerRigger', 'ShaveDaStubble', 'ShavingInCT', 'Steves_Shaves', 'Teufelskraft', 'absolut247', 'ahjoyc2', 'airbornesimian', 'anchovie7468', 'assistantpigkeeper', 'bigwalleye', 'bishbashbosh13', 'brokenjaw622', 'domjcroce', 'eaterofworld', 'el_charminman', 'falcons1583', 'guy___________', 'iamsms', 'ischiapp', 'jadedfaith7', 'jdubba', 'jeffm54321', 'jesseix', 'mcqueen4', 'oswald_heist', 'ovrundr', 'parotian', 'pppork', 'praise_the_fireborn', 'purple_ombudsman', 'rickulous', 'shadowman-12', 'socialkittielynx', 'stanislawski', 'starvinghippo', 'stirlingsoap', 'sunderka1987', 'uncle_dubya', 'uselessgreggy', 'vigilantesd', 'zzforsheezy'] | all-field rows=912
+     2016-05-04 Huckleberryking | Ruby Vey Beehive
+     2016-05-04 bishbashbosh13 | Rooney Beehive 1
+     2016-05-10 bishbashbosh13 | Rooney Beehive 1
+     2016-05-13 Huckleberryking | Rudy Vey Malachite Beehive 28mm Romera
+     2016-05-14 Huckleberryking | Rudy Vey Malachite Beehive
+     2016-05-15 Huckleberryking | Rudy Vey Beehive
+     2016-05-18 bishbashbosh13 | Rooney Beehive 1
+     2016-05-18 Huckleberryking | Rudy Vey Beehive 28mm Romera Manchurian
+--- WW Tyrion: brush-field rows=8 authors=['reguyw_nothingtolose'] | all-field rows=11
+     2019-04-13 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-04-16 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-05-11 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-06-23 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-06-29 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-07-19 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-08-17 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-09-01 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+--- WW 1301: brush-field rows=61 authors=['shawnengland', 'wyze0ne'] | all-field rows=72
+     2016-07-03 shawnengland | Wolf Whiskers oversized WW 1301 w/ Nathan Clark Envy White 26mm
+     2016-07-05 shawnengland | Wolf Whiskers oversized WW 1301 w/ Nathan Clark Envy White 26mm
+     2019-03-01 wyze0ne | [Wolf Whiskers 1301 / Declaration B7](https://imgur.com/a/Nzy3yYg)
+     2019-04-11 wyze0ne | Wolf Whiskers 1301 / 26mm B7
+     2019-04-18 wyze0ne | WolfWhiskers &quot;1301&quot; / Declaration 26mm B7
+     2019-04-26 wyze0ne | WolfWhiskers &quot;1301&quot; / Declaration 26mm B7
+     2019-05-10 wyze0ne | Wolf Whiskers &quot;1301&quot; / Declaration 26mm B7
+     2019-06-02 wyze0ne | Wolf Whiskers &quot;1301&quot; one off / Declaration 26mm B7
+--- Scorpion: brush-field rows=27 authors=['J33pGuy13', 'NickelCity_716', 'chrismcshaves', 'shadowman-12'] | all-field rows=38
+     2018-03-05 chrismcshaves | Wolf Whiskers “Scorpion” Creamicle pour with 25mm super plush fan
+     2018-04-10 chrismcshaves | Wolf Whiskers “Scorpion”
+     2020-01-28 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard SHD 28mm Fan
+     2020-01-29 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard SHD 28mm Fan
+     2020-02-06 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard 28mm SHD Fan
+     2020-02-17 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard 28mm SHD Fan
+     2020-02-20 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard 28mm SHD Fan
+     2020-03-05 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard SHD 28mm Fan
+=== (778c) TSE all-field detail ===
+TSE all-field rows: 3
+    2017-06-06 Aken42 soap | TSE - Neg Champa
+    2019-02-26 HammurabisTooth brush | WW TSE with 25mm Timberwolf
+    2021-03-13 luvmy07subie soap | TSE Sandalwood and Vanilla
+matched_2016.json {'tse': 86, '1301': 7, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 0, 'tyrion': 0, 'illiad': 8}
+matched_2017.json {'tse': 155, '1301': 12, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 0, 'tyrion': 0, 'illiad': 2}
+matched_2018.json {'tse': 152, '1301': 5, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 4, 'tyrion': 0, 'illiad': 0}
+matched_2019.json {'tse': 325, '1301': 102, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 0, 'tyrion': 11, 'illiad': 20}
+matched_2020.json {'tse': 485, '1301': 19, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 19, 'tyrion': 0, 'illiad': 0}
+matched_2021.json {'tse': 435, '1301': 9, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 2, 'tyrion': 0, 'illiad': 0}
+matched_2022.json {'tse': 401, '1301': 24, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 9, 'tyrion': 0, 'illiad': 0}
+matched_2022_llm.json {'tse': 402, '1301': 24, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 9, 'tyrion': 0, 'illiad': 0}
+matched_2022_llm_v2.json {'tse': 402, '1301': 24, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 9, 'tyrion': 0, 'illiad': 0}
+matched_2022_llm_v3.json {'tse': 402, '1301': 24, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 9, 'tyrion': 0, 'illiad': 0}
+matched_2023.json {'tse': 283, '1301': 25, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 10, 'tyrion': 0, 'illiad': 0}
+matched_2024.json {'tse': 225, '1301': 26, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 3, 'tyrion': 0, 'illiad': 0}
+matched_2025.json {'tse': 230, '1301': 31, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 8, 'tyrion': 0, 'illiad': 0}
+matched_2026.json {'tse': 163, '1301': 9, 'wwl7': 0, 'dww-ng': 0, 'scorpion': 3, 'tyrion': 0, 'illiad': 3}

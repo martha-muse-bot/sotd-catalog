@@ -1,0 +1,27 @@
+Watch diff — ff (2026-11-26 ~19:06) -> fg (2026-11-26 ~21:06)
+All stores ff -> fg (both full sets, 2026-11-26).
+
+== B&M (ff->fg) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ff->fg) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ff->fg) ==  old 74/66 avail  ->  new 74/66 avail
+  NO CHANGE
+
+== Battle Brothers (ff->fg) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ff->fg) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ff->fg) ==  old 218/164 avail  ->  new 218/164 avail
+  NO CHANGE
+
+== Naked Armor (ff->fg) ==  old 1302/627 avail  ->  new 1302/627 avail
+  PRICE CHANGES: barrister-and-mann-muire-wood-hand-body-soap: 11.00 -> 8.25; barrister-and-mann-cheshire-hand-body-soap: 11.00 -> 8.25; taylor-of-old-bond-street-contemporary-imitation-ivory-super-badger-shaving-brush-medium: 139.00 -> 104.25; barrister-and-mann-waves-hand-and-body-soap-vegan: 11.00 -> 8.25; barrister-and-mann-cologne-russe-hand-and-body-soap-vegan: 11.00 -> 8.25; barrister-and-mann-le-grand-chypre-hand-and-body-soap-vegan: 11.00 -> 8.25; taylor-of-old-bond-street-vase-imitation-ivory-super-badger-shaving-brush-extra-large: 200.00 -> 150.00; taylor-of-old-bond-street-vase-imitation-ivory-super-badger-shaving-brush-small: 109.00 -> 81.75; taylor-of-old-bond-street-traditional-imitation-ivory-pure-badger-shaving-brush-medium: 120.00 -> 90.00; taylor-of-old-bond-street-traditional-black-imitation-ivory-super-badger-shaving-brush-medium: 120.00 -> 90.00; taylor-of-old-bond-street-vase-imitation-ivory-pure-badger-shaving-brush-medium: 109.00 -> 81.75; barrister-and-mann-fougere-gothique-hand-and-body-soap-vegan: 11.00 -> 8.25; dovo-primo-i-synthetic-silvertip-shaving-brush-safety-razor-set: 129.00 -> 96.75; dovo-shave-ritual-daylight-shaving-bowl-set: 121.00 -> 90.75; dovo-primo-polished-chrome-synthetic-silvertip-shaving-brush: 71.97 -> 53.98; dovo-cream-acrylic-synthetic-pure-badger-shaving-brush: 79.31 -> 59.48; dovo-ebony-synthetic-silvertip-shaving-brush: 91.51 -> 68.63; dovo-black-acrylic-synthetic-pure-badger-shaving-brush: 79.31 -> 59.48; dovo-primo-i-chrome-closed-comb-double-edge-safety-razor: 61.37 -> 46.03; barrister-and-mann-bay-rum-hand-and-body-soap-vegan: 11.00 -> 8.25; dovo-hi-brush-black-acrylic-synthetic-shaving-brush: 135.00 -> 101.25; taylor-of-old-bond-street-imitation-ivory-starter-pure-badger-shaving-brush-1714844657941: 47.80 -> 35.85; taylor-of-old-bond-street-classic-super-badger-shaving-brush-extra-large-1714844657941: 326.00 -> 244.50; barrister-and-mann-lavanille-hand-and-body-soap-vegan: 11.00 -> 8.25; barrister-and-mann-spice-hand-and-body-soap-vegan: 11.00 -> 8.25; barrister-and-mann-seville-hand-and-body-soap-vegan: 11.00 -> 8.25; taylor-of-old-bond-street-classic-pure-badger-shaving-brush-extra-large-1714844657941: 196.00 -> 147.00; barrister-and-mann-lavender-hand-and-body-soap-vegan: 11.00 -> 8.25; dovo-nail-clippers-standard-size-1728013439889: 45.13 -> 33.85; taylor-of-old-bond-street-vase-pure-badger-shaving-brush-small-1728013439888: 109.00 -> 81.75; dovo-aluminum-shavette: 65.38 -> 49.04; dovo-shavette: 70.51 -> 52.88; dovo-olive-wood-shavette: 115.00 -> 86.25
+
+== Maggard (ff->fg) ==  old 3132/2475 avail  ->  new 3132/2475 avail
+  NO CHANGE
+

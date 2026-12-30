@@ -1,0 +1,144 @@
+# Evidence note — learner run 2026-12-22 ~02:06 EST (c1012)
+## Thread: backlog (1008) Figaro NextGen catalog check + Classic-replacement question
+## Plus standing watches (478)/(756)/(e)/(844)/(849)/(846)/(840)/(919)/(925)/(961)/(1006)
+
+## 1. Catalog check (catalog/catalog_merged/*.json, read 2026-12-22)
+- Figaro entries in the catalog: verified `soap/caola-figaro-foaming-shaving-cream`
+  (brand Figaró, Foaming Shaving Cream; CAOLA Hungarian); verified
+  `soap/p-160-tipo-morbido` (P.160 Tipo Morbido); verified B&M Figarose
+  soap + aftershave; unverified Figaro aftershave clusters
+  (figaro-bluice-aftershave, figaro-gold-asl, figaro-monsieur-aftershave,
+  figaro-monsieur-bluice-blue-asl, figaro-monsieur-splash,
+  figaro-monsieur-tobacco-woods-aftershave, figaro-tobacco-woods);
+  unverified `soap/figaro-red` (aliases Figaro / TFS Figaro / TFS figaro).
+- NO entry for Figaro NextGen in any shard. NO entry for ANY MilMil76
+  Figaro aerosol foam (Classic, Argan, Menthol, Sensitive also absent).
+
+## 2. Dataset census — field-scoped "nextgen"/"next gen", full corpus sotd_2016–2026
+- soap/aftershave/preshave/razor/blade/brush/fragrance fields: 9 hits, ALL
+  merikus 2023-02-07..23 "GEM - OCMMOC: The Next Generation" / "Ock Mock:
+  The Next Generation" razor strings (a joke name, not a Figaro product).
+- ZERO genuine Figaro NextGen strings in any field, any year.
+- Field-scoped Figaro-foam census (soap/aftershave/preshave, figaro +
+  foam/schiuma/classic/nextgen/menthol/sensitive/argan): exactly 2 rows —
+  76vibrochamp 2019-11-24 "Figaro Red (TFS Barbe Rosse; same as Razorock
+  Classic)" (soap, not a foam) and Teufelskraft 2021-12-20 Figaro Monsieur
+  Tobacco Woods aftershave splash. NO MilMil76 foam strings at all.
+
+## 3. Retailer reads (verbatim, 2026-12-22)
+### 3a. cuchilleriamoreno.com — Figaro NextGen Shaving Foam 400ml
+URL: https://cuchilleriamoreno.com/en/product/figaro-nextgen-shaving-foam-400ml
+(brower.open, crawled 2026-12-22 07:08 UTC; search index "Last Updated:
+213 days ago" = ~2026-05-23)
+- "Figaro NextGen shaving foam is the new generation of Figaro's classic
+  formula, reformulated with triple action..." 3-in-1: protection /
+  efficacy / softness; shea butter key ingredient; all skin types;
+  Made in Italy; 400 ml aerosol. Price 5.90 EUR, InStock.
+- INCI: Aqua, Triethanolamine, Palmitic Acid, Stearic Acid, Butane,
+  Glycerin, Laureth-23, Propane, Isobutane, Parfum, Sodium Silicate,
+  Sodium Lauryl Sulfate, Methylparaben, Butyrospermum Parkii Butter,
+  Limonene, Citrus Aurantium Peel Oil.
+- Same page in ES + FR (identical INCI; FR translates ingredient names).
+### 3b. cuchilleriamoreno.com — Figaro Classic Shaving Foam 400ml
+URL: https://cuchilleriamoreno.com/en/product/Figaro-Classic-shaving-foam-400ml
+(brower.open, crawled 2026-12-22 07:08 UTC; "Last Updated: 64 days ago")
+- "Figaro Classic Shaving Foam ... specially designed for sensitive skin.
+  With a 3-in-1 formula..." Same 400 ml aerosol, same 5.90 EUR, InStock.
+  NO INCI listed on the Classic page.
+- COEXISTENCE PROOF: Classic and NextGen both listed + in stock at the
+  same retailer at the same price — NextGen does NOT replace Classic.
+### 3c. Moreno foam lineup (search results, 2026-12-22)
+- NextGen 400ml €5.90 InStock; Classic 400ml €5.90 InStock; Menthol 400ml
+  €5.90 InStock; Sensitive 400ml €5.90 InStock; Argan Oil 400ml €5.90
+  OutOfStock ("Last Updated: 306 days ago").
+### 3d. wiki-brand.com/cosmetics/figaro (browser.open, crawled 2026-12-22 07:10 UTC)
+- "FIGARO is an Italian brand ... part of Mirato S.p.A."; "FIGARO was
+  founded in 1997"; foam variants: "Classic, Aloe Vera, Next Gen and a
+  version for sensitive skin". AI-directory grade (low reliability):
+  the "1997" matches the ESTABLISHED Elberel→MilMil76 brand-transfer
+  year (Nov 25 run), not a brand founding — do not cite as founding.
+  Aloe Vera variant attested ONLY here — lead-grade.
+### 3e. makeup.es brand page (browser.open; crawled 2026-03-13 17:38 UTC)
+- URL: https://www.makeup.es/brand/1371677/ — exactly 1 Figaro product:
+  "Espuma de afeitar con manteca de karité / Figaro Shaving Foam Regular
+  Shave", 2.89 €. Shea-butter foam = very likely NextGen under Makeup's
+  generic "Regular Shave" label; would put first retail listing ≤ Mar 2026.
+  NOT proven: product page link not exposed in the fetch; confirm via
+  product-page INCI/EAN (new lead 1012).
+### 3f. vicofoodbox.com brand page (search result; crawled ~2026-12-11)
+- "Figaro Shaving Foam - 400 ml", HH001, €2.69, 3-in-1 copy. Ambiguous:
+  Classic and NextGen share the 3-in-1 claim — cannot tell which foam
+  without an INCI/EAN. Not counted as a NextGen attestation.
+### 3g. spesasicura.com (search result)
+- Lists figaro schiuma argan / classica / mentolo / sensitive — NO NextGen.
+  Distribution is thin: NextGen confirmed at Moreno only (+ makeup.es lead).
+
+## 4. Formula comparison (established base)
+- 2016 GeekHub Argan foam INCI (firsthand review, 2016-03-19): Aqua,
+  Stearic Acid, Triethanolamine, Palmitic Acid, Glycerin, Laureth-23,
+  Butane, Propane, Isobutane, Parfum, Sodium Lauryl Sulphate,
+  Methylparaben, Sodium Silicate, Argania Spinosa Kernel Oil.
+- NextGen INCI = the same house foam skeleton (triethanolamine /
+  palmitic / stearic, SLS, methylparaben, same propellants) with
+  Butyrospermum Parkii Butter + Limonene + Citrus Aurantium Peel Oil
+  in place of Argania Spinosa Kernel Oil. NextGen is a variant on the
+  house base (shea instead of argan), not a new base.
+
+## 5. Mirato corroboration (NOT new — re-verification of Nov 25 (410))
+- GeekHub Figaro Monsieur "Gold" review (firsthand, ~2015): "Mil Mil 76,
+  a company belonging to the Mirato cosmetics group"; TFS makes the
+  Monsieur soap on commission for Mil Mil 76.
+- PitchBook Mirato profile: affiliates include "Mil Mil 76 — Landiona,
+  Italy — founded 1976"; Mirato founded 1960, HQ Landiona, acquired
+  31-Dec-2012 (Preqin: Bravo Invest, 2013).
+- These corroborate the Nov 25 (410) resolution (subsidiary since Dec
+  2002, 75% €6.6m, 100% by 2008). No change to the catalog consequence:
+  brand of record stays MilMil76; Mirato is parent-group attribute only.
+- NOTE: PitchBook's "founded 1960" vs BeBeez's "1962" is the ALREADY
+  RESOLVED (422) one-year conflict — cite per the (422) rule.
+
+## 6. Watches (feeds in watches/; diff c1012_watchdiff_2026-12-22.py/.txt)
+- (478) B&M: 90 products, any-avail 45, all-avail 43 — ZERO flips.
+  Spice splash AVAILABLE $24.99, Seville sold out, Ubrique AVAILABLE
+  $24.99 (unchanged from c1008; zero flips = unchanged).
+- (756) Stirling: 850 products (250/250/250/100), any-avail 818
+  (240+244+236+98), all-avail unchanged — ZERO flips. Goron Spice
+  soap/splash/balm/EdT in, bath out; Liguria bath OUT, Peffercorn all 5
+  in; Eggnog avail; SB-129 EdT live, soap/splash delisted;
+  Northumbria/Lampasas absent; BF2026 baths 5 out / 4 in;
+  discontinued-tag set stable at 2 (per prior runs).
+- (e) CL: 12 products, all variants available:true — NO CHANGE. Four
+  TBD titles still listed, all $70/2 oz: Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle; Confluence $75, La Petite Prairie $75.
+- (846) Scent Descriptions: visible text identical, 45,281 chars both
+  runs (same method as c1008; the 45,204 in the Dec 21 20:06 run was a
+  method difference, not a page change).
+- (919)/(925) TFS La Barbería: NO CHANGE — 75th soap InStock €15.90;
+  75th AS OutOfStock €15.25; 5.11 soap OutOfStock €15.90; 5.11 AS
+  InStock €19.90.
+- (961) Gatsby: new URL https://www.gatsby.sg/product/facecare/shaving/
+  byte-identical to c1008 (sha256 f4a7e7b5ec70980a...); old /shaving/
+  still 404. (Note: the first fetch of this run used the WRONG guessed
+  URL /products/face-care/shaving → 404; the correct URL is
+  /product/facecare/shaving/ — recorded so future runs don't repeat it.)
+- (1006) Stone Field: 376 products (250+126), any-avail 311, NO CHANGE;
+  still exactly 6 Touque SKUs, availability unchanged.
+- Touque maker site (WP REST wc/store/v1/products): 12 products, all
+  is_in_stock True + is_purchasable True, prices unchanged ($30 CAD
+  soap / $26 CAD splash). NOTE: my watchdiff read `stock_status`
+  (absent in the Store API — returned 0 instock); the correct field is
+  `is_in_stock`. Future diffs use is_in_stock.
+
+## 7. Dataset state
+- No new pull. 2026 file 18,991 rows, max 2026-12-20 (per c1008).
+
+## 8. New narrow leads
+- (1012) makeup.es shea-butter Figaro foam — confirm it IS NextGen via
+  the product page's INCI/EAN (would also firm the ≤Mar 2026 listing
+  bracket).
+- (1013) Figaro Aloe Vera foam — second retailer attestation (only
+  wiki-brand so far; Moreno/spesasicura/makeup don't list it).
+- (1014) MilMil76 own-site Figaro range check (milmil76.com/.it
+  unreachable from this sandbox — curl 000; live-browser route).
+- (1015) Figaro foam variant EANs (NextGen/Classic/Argan/Menthol/
+  Sensitive) for catalog entries when strings land.

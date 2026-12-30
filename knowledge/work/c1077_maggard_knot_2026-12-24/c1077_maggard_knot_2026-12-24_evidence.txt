@@ -1,0 +1,72 @@
+# Evidence note — Run 2026-12-24 ~00:06 EST — (1077) Maggard loose synthetic-knot listing title
+
+## Thread
+Backlog (1077), spun off the 2026-12-23 ~22:06 (1073) "Black Mag" resolution: read
+maggardrazors.com's synthetic-knot product page to pin the maker title ("Synthetic Shaving
+Brush Knot" only, or a "Black" qualifier?) and the 22–30mm size list, so the owed
+`knot/maggard-razors-synthetic-knot` entry cites maker copy.
+
+## Sources
+- maggardrazors.com/products.json, full sweep, pages 1–13 (3,131 products, 70 "knot" titles),
+  read live 2026-12-24 ~00:06 EST (script inline; page-1 snapshot maggard_p1.json kept here).
+- Product pages (.js) read live: maggard-razors-shaving-brush-knot-{20,22,24,28,30}mm-synthetic,
+  maggard-razors-shaving-brush-knot-22mm-black-fiber-synthetic, brush-knot-options-variable.
+- Maker product photos read visually: maggard_24mm_synth.jpg (24mm Synthetic, Mar 2021 image),
+  maggard_22mm_synth.jpg (22mm Synthetic, Nov 2025 re-shot), maggard_22mm_blackfiber.jpg
+  (22mm Black Fiber Synthetic, Nov 2025 image).
+- Catalog check: ~/workspace/sotd/catalog/catalog_merged/knot.json (47 entries).
+
+## Findings (established unless noted)
+1. Maker title: "Maggard Razors Shaving Brush Knot {size} Synthetic" — NO "Black" qualifier
+   in the title, the body copy, or the tags (tags: hair:Synthetic, parts:Synthetic Knots,
+   country:China, Knot Only). Body copy is generic ("The Maggard line of Synthetic Shaving
+   brushes are sure to be a favorite among beginners and veterans alike..."), no color word.
+2. Size list, all available 2026-12-24: 20mm $7.95 (MAG-KNOT-20), 22mm $8.95 (MAG-KNOT-22),
+   24mm $9.95 (MAG-KNOT-24), 26mm $9.95 (MAG-KNOT-26), 28mm $11.95 (MAG-KNOT-28),
+   30mm $12.95 (MAG-KNOT-30). Total heights from maker copy: 24mm knot = 68mm; 28mm = 70mm.
+   All six listings created 2021-03-22 / published 2021-03-16 (Shopify migration dates, not
+   launch dates). Dogwood's "Basic Synthetic 22–30mm" range is consistent (20mm is the only
+   size Dogwood's page didn't name).
+3. Maker-internal name: "Standard Synthetic" — the hidden "Brush Knot Options (Variable)"
+   (Build-a-Brush) product lists 'Standard Synthetic 22mm/24mm/26mm' at exactly the plain
+   listings' prices ($8.95/$9.95/$9.95). wonkynonce's 2020 "Standard Black Maggard Synthetic"
+   is the poster's full form of the same name.
+4. PHOTO FINDING — the plain Synthetic fiber as sold today is TWO-TONE, not solid black:
+   dark grey-brown tips over a cream base, read from the maker's own photos (24mm Mar 2021
+   image AND the 22mm Nov 2025 re-shot show the same fiber). This refines the 22:06 (1073)
+   gloss "black-dyed fiber": geekhub's 2016 "black-dyed" is compatible as a description of
+   the dark tips (or an era fiber); the poster's "Black" in "Black Mag" reads the dark tips.
+   The (1073) identification itself STANDS — dataset Black Mag sizes 24/26/28/30mm exist
+   only on the plain line.
+5. SEPARATE listing: "Maggard Razors Shaving Brush Knot 22mm Black Fiber Synthetic"
+   (SKU MAG-KNOT-BLACK-22, $9.95, available) — solid black fiber top-to-base on the maker's
+   own photo, 22mm ONLY, $1 more than the plain 22mm ($8.95), not offered in the variable
+   product. A confound ONLY for 22mm Black Mag rows. greatblackowl's 2017-11-10 22mm loose-knot
+   purchase predates the listing's known existence (published 2021-03-16 migration) — pre-2021
+   existence unpinned (new lead 1078).
+6. Catalog gap CONFIRMED: knot.json has 47 entries; Maggard entries cover B&W Synthetic,
+   G5C, G5A, SHD, 2-band, silvertip, premium boar — NO plain basic synthetic knot entry.
+   `knot/maggard-razors-synthetic-knot` is still OWED.
+
+## Watches (OLD = c1069 20:06 feeds; script c1077_watchdiff.py/.txt; raw feeds watches/)
+- WWBW own site: ONE FLIP — 'Orange Damascus' sold out (any-avail 3→2; total still 118).
+  Still available: Bronze Spring $80, Gokopelli $65. products.json 636,518 bytes (was 636,517).
+- B&M NO CHANGE (90/43, zero flips; Spice splash out $24.99, Seville splash out / balm in $21.99,
+  Ubrique avail $24.99, Lavanille sample avail $3.99, Dorco Prime Platinum $1.49 still out).
+- CL NO CHANGE (12, same four TBD titles, all available:true, $70/2 oz; Confluence $75/60 mL,
+  La Petite Prairie $75).
+- SBS NO CHANGE (66/46). Stirling NO CHANGE (850 total, any-avail 821 — the corrected count
+  from the 20:06 run — zero flips across all 4 pages). gatsby.sg byte-identical (31,841 bytes,
+  sha f4a7e7b5ec70). Scent Descriptions visible text NO CHANGE (45,281 chars). TFS NO CHANGE
+  (5.11 soap out / AS in; 75th soap in / AS out). Stone Field NO EXPANSION (376, 6 Touque SKUs).
+  Touque maker site NO CHANGE (12 products, all in). AVSC NO CHANGE (39 products, 34 any-avail).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing per the Dec 22
+keeper ruling (wait for the keeper run; Martha recommended a browser pull Dec 23, ruling pending).
+
+## Backlog changes
+- (1077) RESOLVED. New narrow lead (1078): Black Fiber Synthetic line history — did the
+  22mm Black Fiber listing exist before the 2021 Shopify migration, and in what sizes?
+  (Wayback on the old maggardrazors.com knot pages.) Decides whether any 22mm Black Mag row
+  could be the Black Fiber knot rather than the plain knot.

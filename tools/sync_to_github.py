@@ -102,6 +102,7 @@ import shutil
 import sqlite3
 import sys
 import tempfile
+import time
 import unicodedata
 import urllib.error
 import urllib.request
@@ -227,6 +228,48 @@ def _call_long(method, url, payload=None, timeout=600):
         except Exception:
             parsed = {"raw": body}
         return e.code, parsed
+
+
+def _create_blob(repo, content, encoding, tries=4):
+    """POST one blob, retrying transient failures (5xx, 429, rate-limit
+    403s, timeouts/connection errors) with backoff. A 4xx other than
+    429/rate-limit is a real error and fails fast. Returns the blob sha.
+    (2026-12-29: an unretried blob POST was the single point of failure
+    that killed an hour-long incremental push on one transient error,
+    then discarded the work in a full-tree fallback. Blob creation is
+    idempotent -- same content, same sha -- so retrying is safe.)"""
+    last = None
+    for attempt in range(tries):
+        try:
+            status, out = gh.call(
+                "POST", f"{API}/repos/{OWNER}/{repo}/git/blobs",
+                {"content": content, "encoding": encoding})
+        except Exception as e:  # timeout / connection error
+            last = e
+            if attempt < tries - 1:
+                time.sleep(2 * (attempt + 1))
+                continue
+            print(f"ERROR blob POST failed after {tries} attempts: {e}",
+                  file=sys.stderr)
+            raise SystemExit(1)
+        if status == 201:
+            return out["sha"]
+        msg = ""
+        if isinstance(out, dict):
+            msg = str(out.get("message", ""))
+        transient = (status is not None and
+                     (status >= 500 or status == 429 or
+                      (status == 403 and "rate limit" in msg.lower())))
+        if not transient:
+            print(f"ERROR blob POST -> {status}: {json.dumps(out)[:300]}",
+                  file=sys.stderr)
+            raise SystemExit(1)
+        last = (status, msg)
+        if attempt < tries - 1:
+            time.sleep(2 * (attempt + 1))
+    print(f"ERROR blob POST failed after {tries} attempts: {last}",
+          file=sys.stderr)
+    raise SystemExit(1)
 
 
 def _contents_put(repo, branch, rel, raw, message):
@@ -690,9 +733,7 @@ def push_tree(source, branch, message, repo=REPO):
         rel = str(p.relative_to(source))
         if p.is_symlink():
             raw = p.readlink().encode()
-            out = call("POST", f"{API}/repos/{OWNER}/{repo}/git/blobs",
-                       {"content": raw.decode("utf-8"), "encoding": "utf-8"})
-            return rel, out["sha"], "120000"
+            return rel, _create_blob(repo, raw.decode("utf-8"), "utf-8"), "120000"
         st = p.stat()
         mode = "100755" if (st.st_mode & 0o111) else "100644"
         if st.st_size > BLOB_SIZE_LIMIT:
@@ -705,9 +746,7 @@ def push_tree(source, branch, message, repo=REPO):
             content, encoding = raw.decode("utf-8"), "utf-8"
         except UnicodeDecodeError:
             content, encoding = base64.b64encode(raw).decode(), "base64"
-        out = call("POST", f"{API}/repos/{OWNER}/{repo}/git/blobs",
-                   {"content": content, "encoding": encoding})
-        return rel, out["sha"], mode
+        return rel, _create_blob(repo, content, encoding), mode
 
     entries = []
     with ThreadPoolExecutor(max_workers=8) as ex:
@@ -794,8 +833,9 @@ def push_tree_incremental(source, branch, message, repo=REPO):
         return
 
     tree_entries = []
-    for rel in sorted(changed):
-        sha, mode, raw = changed[rel]
+
+    def upload_one(item):
+        rel, (sha, mode, raw) = item
         if len(raw) > BLOB_SIZE_LIMIT:
             # Cannot happen in a single run: the helper above uploaded
             # this file via the Contents API and the diff then sees it
@@ -810,12 +850,22 @@ def push_tree_incremental(source, branch, message, repo=REPO):
                 content, encoding = raw.decode("utf-8"), "utf-8"
             except UnicodeDecodeError:
                 content, encoding = base64.b64encode(raw).decode(), "base64"
-        blob = call("POST", f"{API}/repos/{OWNER}/{repo}/git/blobs",
-                    {"content": content, "encoding": encoding})
-        if blob["sha"] != sha:
+        blob_sha = _create_blob(repo, content, encoding)
+        if blob_sha != sha:
             raise RuntimeError(f"blob sha mismatch for {rel}")
-        tree_entries.append({"path": rel, "mode": mode,
-                             "type": "blob", "sha": blob["sha"]})
+        return rel, mode, blob_sha
+
+    # Parallel upload (2026-12-29): the old sequential loop took ~1h
+    # for a 5-week backlog and died on the first transient error.
+    # ex.map preserves input order, so tree_entries stays sorted.
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        for i, (rel, mode, blob_sha) in enumerate(
+                ex.map(upload_one, sorted(changed.items()))):
+            tree_entries.append({"path": rel, "mode": mode,
+                                 "type": "blob", "sha": blob_sha})
+            if (i + 1) % 200 == 0:
+                print(f"  blobs: {i + 1}/{len(changed)}")
+    print(f"blobs done: {len(tree_entries)}")
     for rel in deleted:
         tree_entries.append({"path": rel, "mode": remote[rel][1],
                              "type": "blob", "sha": None})

@@ -1,0 +1,56 @@
+# Evidence note — Run 2026-12-29 ~11:06 CST
+## Thread: (1252) "Coin Number" (2/4/5) on Cerberus variants; (1254) Chimera pre-Sep-2026 traces; (1251) Cerberus missing piece numbers; standing watches
+
+## Sources
+- Live Oumo store feed, fetched 2026-12-29 ~11:10 CST: oumoshavingbrush.com/products.json p1–p4 (591 products; c1252_fetch.py).
+- Live store feeds for watches: barristerandmann.com, chatillonlux.com, wildwestbrushworks.com, stirlingsoap.com p1–p4 products.json (same fetch).
+- B&M .js re-sweep (c1252_bm_js_resweep_curl.py/.json/.txt; 16 targets, 0 fails) + EdT/splash price census (c1252_edt_splash_prices.py).
+- Web search ×2: "Oumo Chimera shaving brush triple knot" (2026-12-29) and "Lather Games 2026 winner announcement" (2026-12-29).
+- CDX probe: curl web.archive.org/cdx (HTTP 000 — down again).
+- Dataset: no new pull (242,991 rows, max 2026-12-20).
+
+## (1252) RESOLVED — "Coin Number" = number of decorative coins set into the bottom of the handle [catalog]
+- Full-feed census (c1252_coin.py/.txt, c1252_coin2.txt, c1252_coin3.txt): 238 of 591 listings carry a coin option.
+- Maker-side definition — Warhammer listing body copy (verbatim): "The bottom of the brush handle doesn't have coins by default because it's already very pretty. But if you need them, you can tell us in Inbox." Coins are a bottom-of-handle decorative inlay, optional, count selectable.
+- Standard values 1–5. Option-name variants feed-wide: "Coins" 125 listings, "Coin Number" 96, "Coins (Need coins, please contact us in the Inbox)" 15 (ebonite limited-custom handles; single value "Default None"), "Base and Coins（ Other bases and Coins, please contact us in the Inbox）" 2 (Exceed-2/Exceed-3; single value "Desert Ironwood and Coin No.1（Default）"), typo "Conis" 3 (Venus Brilliant / Classic Black / Ivory White).
+- Earliest coin-option listing: 2022-10-18 ("Coins" 1–5; New Chubby Classic Black + Ding-1 Classic Black, both created that day). "Coin Number" spelling first appears 2023-03-08 (Metal Warhammer Black General / Defender).
+- ARNO collab exception (9 listings, 2026-04-16): "Coin Number" values ['R', 'Deer'] — coin DESIGN, not count. "Coin Number" is therefore ambiguous on ARNO metal handles: design, not count. Only non-numeric coin values in the feed.
+- Cerberus: values 2/4/5 only on all 29 listings — the ONLY numeric restriction in the feed. Control group: every Dec 22, 2026 Christmas-update handle (Climber/Compass/Destiny/Ding/Pandora/Venus) is full 1–5. Cerberus body copy never mentions coins: the only "coin" substring in the Cerberus body is "coincides" ("If your order coincides with the Chinese New Year holiday") — a false positive. Why 2/4/5 (never created vs deleted sold-out variants) is unpinned — new lead (1255).
+- Catalog: "Coin Number" / "Coins" is a handle OPTION (count of bottom inlays), never product identity; a "Coin Number N" string is an attribute on the handle entry. Never fold a bare coin-count string into a knot/handle entry as identity. ARNO "R"/"Deer" are coin designs (attributes).
+
+## (1254) RESOLVED — no pre-Sep-2026 trace of Chimera outside Oumo's own telling [catalog]
+- Web search returns exactly two Oumo sources and nothing else: (1) the Sep 15, 2026 Cerberus blog ("Years ago, I initiated a special project named Chimera... revived" as Cerberus); (2) the 2026 Roadmap blog, published 2026-01-12 ("OUMO 2026 Roadmap – Cerberus Handle, ST-3 Knot, SE Razor & Full Custom Service"), which already names the series "Cerberus" ("tentatively named 'Cerberus'") — no "Chimera" in the roadmap text returned.
+- Verdict: the public name was always Cerberus from the Jan 12, 2026 roadmap; Chimera is the maker's internal project name, "years ago", with zero independent attestation (no B&B/forum trace). Do NOT create a Chimera product; "Chimera" in Oumo context is a pre-launch project name only.
+- Roadmap side finds (lead 1256/1257): the roadmap also promises an "SE Newcomer" razor for 2026 and ST-3 (BASF fiber). Feed check: ZERO razor/Assassin/Urkunet hits anywhere in the live feed (title/tags/body, all 591 products) — no SE razor listing, and the Urkunet Assassin razor itself is absent from products.json. Product types present: '', Pre-shave oil, shaving brush handle, shaving cream, shaving knot, shaving tools. The razor line is either delisted or sold through another channel — check Oumo blog/IG or a second storefront.
+
+## (1251) ADVANCED, still open — Cerberus missing piece numbers
+- Feed still 29 Cerberus listings; missing numbers unchanged (Beacon Tower #3/#9/#11; Sovereign's Staff #1/#3/#4/#10/#11/#16). No reappearance, no new sold-out variant: the only unavailable variant remains Sovereign's Staff #14 "Manchuria / Fan / 2" ($250.76). Watch continues.
+
+## ST-3 side find — SHD present from listing creation (corrects the Oct-2026 framing) [catalog]
+- ST-3 listing 'super-fiber-st-3-shaving-brush-knot', created 2026-07-24: ONE listing, options Density SHD/EX × Shape Bulb/Fan × Knot size 23/25/27/29mm, $25–$47. All 16 variants share created_at 2026-07-24T00:57:25 — SHD was a density option from launch day, not a later variant. The Oct 2026 Update Log entry was an announcement/feature, not a launch. Availability: 23mm SHD sold out in both shapes; EX 23mm available.
+- CORRECTION to hardware_lore.md's Dec 12 Super Fiber entry ("ST-3 ... launched Oct 2026; dataset debut 2026-10-03, RenegadeLamp"): launch = Jul 24, 2026 (listing created); dataset debut = 2026-09-08 (Just_Bit2698) per the Dec 28 11:06 run. Oct 2026 = SHD-variant announcement only (and the SHD density was already in the listing).
+
+## Watches [catalog]
+- (478) B&M 98/55, zero flips, shared updated_at 2026-12-29T12:07:31-05:00 (another Shopify bulk touch).
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring, Gokopelli).
+- (756) Stirling 850, TWO restock flips: Christmas Eve Body Butter False→True ($11.95); Unscented Post-Shave Balm False→True ($9.95). No new sellout.
+- (1155) B&M .js re-sweep 16 targets, 0 fails: deltas vs 09:06 — Spice soap −25→−26, Fougère Gothique −37→−38, Leviathan balm −4→−6, Leviathan soap −20→−22, package-protection Tiers 2/3/4 −1 each; Seville holds at −65 (fully stalled); none qty>0.
+- (1223) zero store-wide price changes (0 variant price changes); Leviathan EdT holds $59.99 — still a single-product rise ~31h on.
+- (1220) rush at a trickle (~1 order per product per ~2h window, Seville now zero).
+- (1224) orderable-zero-stock still 14 (no policy flips).
+- (1215) no new Stirling sellout (two restocks instead).
+- (1234) Oumo feed 591 → 591, zero churn, zero flips.
+- (1092) LG 2026 winner still unpinned (podcast still Episode 4, Oct 27, 2026; search returned no winner announcement).
+- (1230)/(1232) CDX still blocked (HTTP 000; probe curl wrote no file).
+- (1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull — Epoch/Elixir/Zhuque/Kirin-2/Golden Tip/Origin/Cerberus still zero strings.
+- 2026-knot state: Elixir-1 avail True; Epoch-2 avail False; Golden Tip avail True; ZhuQue (Pre-Order) avail True — all updated 2026-12-29T09:07:17–19-08:00 (feed touch, not content change).
+
+## Backlog changes
+- 2 resolved: (1252), (1254). 1 advanced: (1251). 2 new narrow leads: (1255) Cerberus Coin Number 2/4/5 only — why no 1/3 (photo read of a Cerberus listing / Oumo statement; re-open only on maker-side evidence); (1256) 2026 Roadmap "SE Newcomer" razor — did it ship? No live feed listing; check Oumo blog/IG; (1257) Urkunet Assassin absent from the live feed — delisted vs separate channel (check blog/IG/second storefront). Note: (1256)/(1257) are two leads, so 3 new leads total counting (1255).
+
+## Files in this run's work dir
+- c1252_fetch.py (fetch script), oumo_products_p1..p4.json, oumo_sitemap.xml, sitemap_*.xml (404s), carry_says_atom.xml, update_log_atom.xml (404), watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json … st_p4.json
+- c1252_coin.py/.txt (coin census), c1252_coin2.txt (option-name + Cerberus sections), c1252_coin3.txt (earliest/latest + ARNO + typo + control group)
+- c1252_watchdiff.py/.txt, c1252_bm_js_resweep_curl.py/.json/.txt, c1252_edt_splash_prices.py/.txt, c1252_cdx_probe.txt (missing — curl HTTP 000, no file written)
+- c1252_coin_number_2026-12-29_evidence.txt (this file)

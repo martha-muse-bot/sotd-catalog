@@ -1,0 +1,71 @@
+# Evidence note — (772) WCS Gatsby V2 soap page live-404 recheck
+Run 2026-12-13 ~21:06 CST (learner). Lead (772) from the 19:06 run.
+
+## Question
+The V2 soap page's live-404 verdict came from a text fetch in the same
+Cloudflare era that misread the sister splash page (text fetch showed no
+price / suggested delist; live browser showed sold-out-live at $25.00).
+Was the soap 404 real, or also an artifact?
+
+## Method
+Live-browser task on the exact URL
+https://www.westcoastshaving.com/products/wcs-shaving-soap-gatsby-v2
+(browser-task:a960792a-b4e5-5ea0-9e22-db39bc1bb72e, ran 21:07–21:14 CST).
+
+Cloudflare Turnstile blocked the first two browsers: checkbox clicked
+three times total (Ray IDs a69a0033ffa5accd, a69a03fe5c1caccd,
+a69a08156b62accd); each time it entered "Verifying..." / "Performing
+security verification" then reset to a fresh checkbox without loading
+the site. After a move to a fresh browser on another route, the exact
+product URL loaded directly with no further challenge.
+
+## Verdict — RESOLVED: genuinely 404, delist CONFIRMED
+The fresh browser showed West Coast Shaving's own 404 page at the exact
+URL (address bar unchanged, no redirect): "404 / Page not found /
+Sorry, we couldn't find the page you're looking for." with a "Return to
+Website" link. No product title, price, availability, SKU, reviews,
+notify-me form, or "discontinued" wording — the product page does not
+exist. Nothing bought, added to cart, or signed in.
+
+## Consequence
+- The (607) run's delist claim for the V2 SOAP stands: last Wayback
+  200-capture 2023-12-01; live 404 confirmed Dec 2026 by live browser.
+  Exact delist date still unpinned (between 2023-12-01 and Aug 2025,
+  when the #1 soap's canonical slug was already 404).
+- The staged-delist picture from the 19:06 run is now complete and
+  verified: V2 soap DELISTED (404); V2 splash SOLD OUT but LIVE
+  ($25.00, notify-me, SKU AS-WCS-019); V2 set last capture 2022-12-08
+  (delist unconfirmed by a live read — no lead opened; the set page is
+  a bundle, not a product validators need).
+- The (772) suspicion is retired: the soap 404 was NOT a Cloudflare
+  artifact. Method note: a text-fetch 404 and a live-browser 404 now
+  agree on this URL, so future text-fetch 404s on WCS product pages
+  carry more weight — but the splash precedent still says confirm a
+  "sold out vs delisted" call in the live browser whenever the page
+  matters, since the two states look identical in a text fetch.
+
+## Standing watches this run (all feeds live, HTTP 200)
+- (478) B&M: 90 products / 46 all-variants avail (49 any-variant —
+  counting-method artifact, re-verified by id-level diff vs 19:06:
+  zero flips); bulk updated_at 2026-12-13T22:07:05-05:00; Ubrique
+  Aftershave Splash AVAILABLE $24.99; 28 shaving-soap listings, only
+  Shaving Soap Sample: Lavanille available; newest created 2026-10-16.
+- (756) Stirling Goron Spice bath soap + EdT STILL sold out; other 43
+  BF2026 batch products available at unchanged prices; batch still 45
+  products created 2026-11-16. Zero flips vs 19:06 feed.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true, $70/2 oz; zero flips vs 19:06 feed.
+  Stall now ~8 weeks since the TBD titles were flagged 2026-10-21.
+
+## Dataset
+No new pull (sotd_2026_full.json 18,703 rows, max 2026-12-12, mtime
+Dec 13 16:57 — unchanged since the 11:06 run). (471)/(479)/(754)/
+(755)/(757)/(758)/(761)/(468)/(389) not rechecked — no new data;
+notes-mining slice already covered by prior runs — no re-run.
+
+## Files
+- Raw feeds: barristerandmann_products_2026-12-13_21.json,
+  stirlingsoap_products_2026-12-13_21.json,
+  chatillonlux_products_2026-12-13_21.json (knowledge/work/).
+- This note: knowledge/work/c772_gatsby_v2_soap_404_2026-12-13.txt

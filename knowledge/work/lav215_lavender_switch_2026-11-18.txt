@@ -1,0 +1,100 @@
+# (c4-narrow-215) Lavender Hand & Body goat→coconut switch — RESOLVED as bracket
+Run 2026-11-18 ~21:06 CST. Evidence note.
+
+## Finding (established)
+The live maker Lavender Hand & Body page (barristerandmann.com/products/hand-body-soap-barristers-reserve-lavender,
+fetched 2026-11-18 ~21:20 CST via curl -L, saved to goal hidden_files/cdx/lav215_live2.html, 947 KB, HTTP 200)
+carries the COCONUT-MILK INCI in its own Ingredients accordion and ZERO "Goat Milk Powder" hits anywhere
+in the whole page:
+
+  "Responsibly-Sourced Palm Oil, Aqua, Coconut Oil, Olive Oil Pomace, Sodium Hydroxide*, Avocado Oil,
+   Glycerin, Castor Oil, Cupuaçu Butter, Sodium Lactate, Fragrance, Saccharide Isomerate, Coconut Milk
+   *None remains in final product"
+
+Price $9.99, SKU BS-Lavender, body "Net Wt. 4.75 oz, Made in USA". Lavender HAS switched to the
+coconut-milk (vegan) formula. Switch bracket: (2025-08-15, 2026-11-18] — last goat-milk evidence is the
+2025-08-15 Wayback capture (hand-body INCI still Goat Milk Powder, per the 17:06 run); live coconut
+2026-11-18. Exact date unpinnable from text routes (see below).
+
+## METHOD FINDING [catalog] — the Hand & Body INCIs live in a product METAFIELD, not body_html
+The Lavender INCI on the live page is rendered from a `metafield-rich_text_field` inside an
+"Ingredients" accordion (`<div class="metafield-rich_text_field"><p>Responsibly-Sourced Palm Oil, ...`).
+The products.json body_html for Lavender is 301 bytes — scent copy + "Net Wt. 4.75 oz" only, NO
+ingredients section (verified in the bq snapshot and again in br). That is why the 17:06 run reported
+"the live maker body carries NO INCI section at all for Lavender" — a products.json artifact, NOT a
+page fact. Consequence: the watch snapshots (products.json) can NEVER show a Hand & Body INCI;
+formula checks must read the live HTML page's Ingredients accordion. The 17:06 run's "maker live bodies
+are inconsistent" note is partly explained: Bay Rum / Seville / Lavender bodies lack an INCI section
+because their INCIs live in the metafield, while Cologne Russe / Lavanille / LGC / Fougère Gothique
+carry it in body_html too.
+Corroboration: the live page's embedded related-products JSON shows the SAME coconut INCI tail for
+every current hand-body listing (Bay Rum, Lavanille, LGC, Fougère Gothique, Oh Scrap bulk, Aleppo is
+a different formula) — consistent with the 17:06 brackets, but those are embedded copies, not the
+scents' own accordion reads.
+
+## Why the exact date stays unpinned
+- Wayback CDX re-check this run (exact-URL, collapse=digest, 2025-08-16 → 2026-11-18, validated by a
+  same-batch control returning the known 2025-08-15 capture): ZERO new captures. Saved to
+  goal hidden_files/cdx/lav215_cdx.json.
+- The product's products.json `updated_at` is useless: it bumps ~every 2 hours in lockstep with the
+  watch fetches across the whole store (verified across all 60+ saved B&M snapshots Nov 12–18:
+  Lavender updated_at tracks the fetch time, e.g. 2026-11-18T22:09:06-05:00 in br) — a bulk-update
+  artifact, not an edit signal. Never date a metafield edit from updated_at.
+- Remaining routes for an exact date: a label photo of a Lavender bar bought inside the bracket, or a
+  maker statement. Spun off as (c4-narrow-217).
+
+## Catalog consequence
+Era handling for Hand & Body entries can now CLOSE Lavender: tallow era → vegetable+goat era → coconut
+(vegan) era, with the vegan-era start in (2025-08-15, 2026-11-18]. The goat→coconut map is now complete
+for all six scents (Bay Rum, Cologne Russe, Lavanille, LGC, Seville pinned 17:06; Lavender this run).
+The 17:06 run's "leave Lavender's vegan-era start open-ended" instruction is SUPERSEDED by this
+bracket.
+
+## (c4-narrow-172) retry — Aug 23, 2025 HoM Indigo EdP snapshot READ this run
+Wayback `id_` curl read SUCCEEDED (HTTP 200, 183 KB, saved to goal hidden_files/cdx/indigo172_edp_20250823.html)
+— the 19:06 run's archive.org 429 has cleared. Verbatim JSON-LD offers: 48ml $81.95 OutOfStock,
+2ml $5.95 InStock; ZERO "discontinu*" hits in the whole 183 KB capture. Confirms the 2026-11-07 read
+(48ml clearance-priced + sold out, 2ml still in stock, no discontinuation text on the page).
+CDX re-verified: exactly ONE 200-capture of the EdP page in all of 2025 (2025-08-23 11:14:34);
+collection page June 2025: zero captures; homepage June 2025: two captures (Jun 22, Jun 29).
+Jun 22 homepage read (218 KB, saved to goal hidden_files/cdx/indigo172_home_20250622.html): Indigo
+collection tile still present, ZERO "discontinu* / goodbye / farewell / last chance / retiring" hits —
+no announcement banner on the homepage by Jun 22. (c4-narrow-172) stays open on newsletter/IG only;
+the Aug 23 snapshot retry is DONE.
+
+## (c4-narrow-207) Lockhart's move — Wayback routes EXHAUSTED, bracket stands (2025-01-17, 2025-02-06]
+- pages/* gap census (2025-01-17 → 2025-02-06, collapse=urlkey): 26 rows, ALL on the two endpoints
+  (Jan 17 or Feb 6) — no page captured mid-gap. Saved to goal hidden_files/cdx/lockhart207_pages_gap.json.
+- Domain-wide gap census (2025-01-18 → 2025-02-05, text/html, collapse=urlkey; first attempt 503
+  "Temporarily Offline", retried with a same-batch positive control): exactly ONE in-gap capture —
+  2025-02-01 09:25:35 /collections/hair/products/goon-grease. Saved to
+  goal hidden_files/cdx/lockhart207_domain_gap.json.
+- That Feb 1 capture (179 KB, saved to goal hidden_files/cdx/lockhart207_goon_20250201.html) is a
+  PARTIAL capture: zero "footer" hits, zero Michigan/Colorado/Longmont/Owosso/Flint/Skyway hits,
+  binary-garbage tail — the page chrome never rendered. No location evidence; cannot narrow the bracket.
+- Contact page: real handle is `contact-us-please-use-our-online-chat-message-system` (one capture,
+  2024-12-11, pre-gap); plain `contact-us` has zero 200-captures Nov 2024 → Mar 2025 (validated empty:
+  same-batch queries returned real rows). Saved to goal hidden_files/cdx/lockhart207_contact_wild.json.
+- (c4-narrow-209) exact move day: still maker socials / live-browser only. No new route attempted.
+
+## (c4-narrow-173) RESOLVED as NEGATIVE — B&B 600350 full text, no balm mention
+B&B thread 600350 "New soaps for Christmas" (https://www.badgerandblade.com/forum/threads/new-soaps-for-christmas.600350/,
+published 2020-12-25) read in full via browser.open (crawled 2026-11-18 15:55 UTC, 41 lines): a SoftHeart
+Roam soap review + SoftHeart vs Excelsior face-off. The word "balm" appears ZERO times. Soap-only;
+no movement to the Roam balm first in-hands date (Dec 26, 2020, Racquet #11 in 599988 stands).
+Caveat: the crawl captured a single post; if the thread has replies they were not in the fetch.
+
+## Watches (bq → br, programmatic diff, suffix br)
+B&M 86/62, CL 12/12 (TBD 4, $70), BlackShip 66/55, BattleBros 11/10 (Non US $16.20 listed, zero
+BattleSisters), HoM 67/64 (Mull all sold out, Sonder/K2 shaving formats absent, Tusk 19 variants,
+Snippid 0, no Seaforth), NA 1,302/652 (Figarose splash $27 avail / soap sold out, Samhain splash sold
+out, B&M Hand & Body 11), Maggard 3,167, avail 2,539 → 2,537 — TWO routine sell-outs, both
+non-catalog (Rex Supply Co Deluxe Gold razor stand; Suavecito beard brush). B&M balm census 10,
+8 avail (Bay Rum, Cheshire, Fougère Gothique, Lavanille, Seville, Spice, Unscented, Waves); Sessions
+soaps all sold out, Kanno splash sold out, other 3 splashes avail; Hua 12; newest created 2026-10-16.
+Maggard p14 dropped from the fetch loop (25 files, not 26) — re-fetched by hand, 0 products, empty
+page as in bp/bq. NA p7 15 bytes = empty page, normal.
+(c4-narrow-152) still unlaunched: zero deodorant/lip-balm handles in B&M br. (c4-narrow-181) Seaforth:
+zero hits in HoM br. v32 / Black Tide beard not re-run (dataset unchanged, prior counts stand).
+Notes-mining slice ≥ 2026-11-17: dataset unchanged (241,408 rows, max thread_date 2026-11-17), 44 rows,
+0 pattern hits. Next slice ≥ 2026-11-17.

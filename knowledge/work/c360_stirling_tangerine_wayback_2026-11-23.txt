@@ -1,0 +1,76 @@
+# (c4-narrow-360)/(c4-narrow-361) Stirling Tangerine — Wayback retry + 2015-batch vs 2021-burst — evidence note, 2026-11-23 ~21:06–22:00 CST
+
+## Questions
+- (360) Wayback CDX retry for the Tangerine delist bracket (IA was flapping at the 19:06 run).
+- (361) Tangerine 2015-batch vs 2021-burst — one-off batch + ~late-2020/early-2021 return?
+
+## CDX health — HEALTHY again (control proves it)
+- Homepage query: HTTP 200, real rows back to 2012.
+- Control, CORRECT handle `ben-franklin-witch-hazel-aloe`: 3 captures
+  (2024-04-17, 2024-07-23, 2025-05-21). The 19:06 run's control failure
+  was a WRONG HANDLE (`...-tonic` suffix), not endpoint degradation.
+- Control, Executive Man soap (`executive-man-shave-soap`): 3 captures
+  Oct–Dec 2019. Shopify product pages ARE archived — so empty Tangerine
+  product-page results are meaningful negatives, not crawl gaps.
+- Transient 000s still occur (exact-handle query once, page-4 fetch once)
+  — retry once; a 200 `[]` after a retry is a real empty.
+
+## (360) — RETRY DONE; delist bracket NOT narrowed
+- Shopify handles, all HTTP 200 `[]`: `tangerine-shave-soap`,
+  `tangerine-aftershave-splash`, bare `tangerine`, prefix
+  `products/tangerine*`, wildcard `*tangerine*`; availability API for the
+  soap: `{"archived_snapshots": {}}`.
+- BigCommerce handles (the 2015-era URL space — see below), HTTP 200 `[]`:
+  `tangerine-shave/`, `tangerine-100ml-aftershave-splash/`.
+- Collection page-4 CDX 2022–2024: ZERO captures — no Wayback route to
+  bracket the delist. The (358) bracket stands: live Sep 2021 → absent
+  Nov 2026; modal delist guess 2022–2023, lead-grade.
+
+## (361) — RESOLVED: 2015 batch was a one-off, never retailed; retail return Oct 2020 → Jan 2021 [catalog]
+- KEY FIND: the 2015-era Stirling site was BIGCOMMERCE, not Shopify —
+  category `/shave-soap/`, product URLs `<scent>-shave/` (e.g.
+  `ben-franklin-shave/`). The 19:06 run's Shopify-handle CDX queries
+  searched the wrong URL space for the 2015 era.
+- Aug 2015 (snapshot 2015-08-11, one month after the Jul 2015 B&B batch
+  post): shave-soap category = FULL single-page listing, 33 SKUs,
+  ZERO Tangerine. Homepage same date: 0 hits.
+- Feb 2016 (snapshot 2016-02-08): 40 SKUs, ZERO Tangerine. Mar 2016
+  (snapshot 2016-03-18): 36 SKUs, ZERO Tangerine. No pagination markers
+  on any of the three pages — the SKU lists are complete.
+- Aftershave-splash category Aug 2015 (snapshot 2015-08-11): 0 Tangerine
+  hits — no splash either.
+- Vanilla Tangerine is ALSO absent from all three 2015–2016 lineups —
+  consistent with the B&B post (Tangerine made to REPLACE it); the
+  replacement never reached retail.
+- Shopify era: collection page 4, Oct 22, 2020 snapshot — 18 soap
+  handles (S–W range), ZERO Tangerine. Collection page 4, Aug 5, 2021
+  snapshot — `tangerine-shave-soap` PRESENT (13 hits, 21 handles).
+- RETURN BRACKET: **Oct 22, 2020 → Jan 21, 2021** (maker snapshot absent
+  Oct 2020; first dataset use Jan 21, 2021 seventiesfro; listed by
+  Aug 5, 2021). The five-year zero-use gap (2016–2020) is a genuine
+  retail absence, not a data error. The 2021 burst (47 soap rows) is
+  the retail (re-)launch.
+- Dataset first-use Jan 21, 2021 + TTS collection 2335 existing by
+  Jan 23, 2021 (per (358)) are consistent with a Jan 2021 launch;
+  the exact launch day stays unpinned.
+
+## Method notes
+- (1) When a maker's platform changed, CDX queries must use the ERA's
+  URL space — a Shopify-handle empty proves nothing about the
+  BigCommerce era. Check the platform from a homepage snapshot first.
+- (2) A CDX `[]` is only meaningful with a WORKING CONTROL on the same
+  endpoint in the same run — here Ben Franklin + Executive Man.
+- (3) Shopify collection pages paginate alphabetically; a scent's page
+  is determined by its letter (T = page 4 in 2020–2021). Fetch the
+  right page, not page 1.
+- (4) Nearest-capture timestamp requests silently resolve to older
+  snapshots — always read the `final=` URL / timestamp, never assume
+  the requested date.
+
+## Snapshots saved
+- knowledge/work/c360/stirling_cat_20150815000000.html (33 SKUs, no Tangerine)
+- knowledge/work/c360/stirling_cat_20160115000000.html (40 SKUs, no Tangerine)
+- knowledge/work/c360/stirling_cat_20160701000000.html (36 SKUs, no Tangerine)
+- knowledge/work/c360/stirling_shopify_p4_20201022.html (18 handles, no Tangerine)
+- knowledge/work/c360/stirling_shopify_p4_20210805112516.html (Tangerine present, 13 hits)
+- knowledge/work/c360/stirling_shopify_coll_20201003.html (page 1, A–E, no Tangerine — pagination note)

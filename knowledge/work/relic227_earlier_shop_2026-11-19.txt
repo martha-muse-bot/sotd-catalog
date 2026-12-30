@@ -1,0 +1,110 @@
+# Run 2026-11-19 ~05:06 CST — (c4-narrow-227) Relic's "earlier shop" — form unpinned, Etsy ruled out; Norse Viking bar names mapped; watches (bv)
+Evidence note — learner run, knowledge/work/relic227_earlier_shop_2026-11-19.txt
+
+## (c4-narrow-227) Relic's "earlier shop" — PARTIALLY RESOLVED (form unpinned)
+Thread: the 03:06 run's Relic mapping left open what the "earlier shop" was
+("Re-angled from older essays as we sunset our earlier shop" — dispatches
+intro, relic225_dispatches.html). This run chased it through every text route.
+
+Sources (all fetched this run, saved in knowledge/work/):
+- relic227_dispatches/ (23 files) — every dispatch essay, live curl 2026-11-19
+- relic227_faq.html, relic227_contact.html, relic227_sitemap.xml — live site
+- relic227_reviews.html — /reviews page, live (20 reviews, JSON-LD dated)
+- relic227_norse_*.html (6 files) — the six Norse Viking bar pages, live
+- Wayback CDX: etsy.com/shop/RelicSoaps* → [] ; relicsoaps.etsy.com* → []
+  (second query flapped once with "Temporarily Offline", retried clean)
+- Web searches: "Relic Soaps" Etsy / Halliday / merchantgenius / WI LTD — no hits
+
+ESTABLISHED facts (maker site, live 2026-11-19):
+- Legal name "Relic Soaps LTD", foundingDate "2019" (JSON-LD on homepage +
+  FAQ + Aleppo page — maker-stated, still single-source); street address
+  2809 E. Hamilton Ave #140, Eau Claire, WI 54701; Shopify store id
+  66818474279. "We've done this since 2019 and refunded eleven people,
+  mostly by accident" (homepage promise + FAQ verbatim).
+- The current site carries 23 dispatch essays with JSON-LD datePublished
+  Sept 2025 – Mar 2026 (workshop notes Nº 01–13, Sept–Nov 2025; field notes
+  through Mar 2026) and 20 customer reviews dated 2025-07-28 → 2026-05-13
+  (Marlo 2025-07-28 earliest; Brennan 2026-05-13 latest) — ALL pre-dating
+  the June 2026 site relaunch. The Oct 27, 2025 essay "living-with-natural-
+  soap" says "We get an email roughly twice a week from somebody who has
+  just received their first Aleppo bar" and "condensed from about a hundred
+  customer notes" — maker-side evidence the brand was shipping Aleppo bars
+  to real customers through 2025, i.e. an operating pre-relaunch shop.
+- NO dispatch essay names the earlier shop, an Etsy shop, a market stall,
+  or a start date (full-text grep of all 23 articleBody texts). FAQ and
+  contact pages add nothing (no public email address exposed; contact form
+  only). Sitemap adds the six Norse Viking bar pages + /resources +
+  /field-notes + /reviews (no dates).
+
+NEGATIVES (verified this run):
+- NO Etsy shop: Wayback CDX [] for both etsy.com/shop/RelicSoaps* and
+  relicsoaps.etsy.com*; web search for "Relic Soaps" + Etsy returns only
+  unrelated shops. Etsy as the earlier shop is RULED OUT on current evidence.
+- NO pre-June-2026 web trace of "Relic Soaps" anywhere: searches for the
+  brand + Halliday / Eau Claire / Wisconsin / merchantgenius / "LTD" return
+  nothing (one unrelated UK "Relic Parfum Limited" Companies House filing).
+  The brand's entire public footprint begins with its own June 2026 site.
+- The carried-over review set is MIXED-PROVENANCE — do NOT cite review
+  dates as established: WL (2025-12-04) prices in STERLING ("I remember
+  when it cost £6 a bar... now at £9 a bar" — a US Eau Claire shop does
+  not price in £); Suzette E. (2025-08-04) "I follow a man on instagram,
+  Niall, and he recommended it" (no Niall anywhere on relicsoaps.com).
+  Counter-note: bryan S. (2025-11-18) "we set up a subscription to receive
+  the Aleppo soap monthly" IS consistent — the live Aleppo page carries
+  subscribe/subscription copy (4+1 hits). At least two of the twenty
+  reviews read as imported from another Aleppo seller's reviews; the set
+  as a whole is maker-curated, not independently established.
+
+VERDICT: the earlier shop EXISTED as a selling operation through 2025
+(essays + reviews, maker-side), but its FORM is still UNPINNED — no
+evidence names it Etsy (ruled out), another domain, a marketplace, social/
+DM sales, or market stalls; and the 2019 founding stays maker-stated only.
+Remaining routes are live-browser only: WI DFI corporate lookup for
+"Relic Soaps LTD" (formation date would corroborate or falsify 2019) and
+Instagram @relicsoaps earliest-post/account-age check. (227) is closed as
+"form unpinned" with residual leads (230)/(231) below; re-open only on a
+WI DFI record, an IG post, or a pre-2026 third-party mention.
+
+## Norse Viking bar-name map — ESTABLISHED (maker site, live 2026-11-19)
+Feeds (c4-narrow-228): the six bars' Norse names ↔ berries, from the six
+bar pages (sitemap-listed, all live):
+- Loke's Trickster = Crowberry (green mint + ylang-ylang)
+- Tyr's Warrior = Lingonberry (lemon + May Chang)
+- Balder's Blue Eyes = Blueberry (lavender + peppermint)
+- Freya's Bliss = Cloudberry (bergamot + lemon)
+- Eir's Healing Hands = Angelica (scots pine + rosemary; broadleaf plantain)
+- Thor's Battle = Juniper (boiled juniper shoots; juniper berries + rosemary)
+All: olive/coconut/almond oils, shea + cocoa butter, Vesterålen berries/
+botanicals, rosemary extract. SOTD strings will likely use the Norse name,
+the berry, or both — validators match on either. (228) stays open as the
+first-SOTD watch; dataset unchanged this run so no re-census was needed.
+
+## Watches (suffix bv, bu→bv programmatic diff)
+- ONE FLIP: B&M 'oh-scrap-bulk-bath-soap' avail True→False (all three
+  variants — Cheshire, Lavender, Waves — sold out). B&M 86/56 (was 57).
+  Routine churn; Oh Scrap is a bulk bath-soap offcut product, not a
+  catalog shaving product.
+- Otherwise ZERO flips: CL 12/12 (same four TBD titles, all variants
+  available:true, $70/2 oz, samples $4; bulk updated_at 2026-11-19T05:07:32-
+  06:00 — Shopify bulk touch, not edits), Black Ship 66/55 (latest created
+  2026-06-14), Battle Brothers 11/10 (Non US $16.20 listed, zero
+  BattleSisters), HoM 67/64 (Tusk 19 variants, Mull all sold out,
+  Sonder/K2 absent, Snippid 0), NA 1,302/652 (Figarose splash $27 avail /
+  soap sold out, Samhain splash sold out, B&M Hand & Body (NA vegan) 11),
+  Maggard 3,167/2,536. B&M balm census 10, 8 avail (Bay Rum, Cheshire,
+  Fougère Gothique, Lavanille, Seville, Spice, Unscented, Waves); Sessions
+  soaps all sold out, Kanno splash sold out, other 3 splashes avail; Hua 12;
+  newest created 2026-10-16. B&M Aleppo still avail:true, $10.99.
+- (c4-narrow-220): FG + LGC Hand & Body STILL sold out in bv (both False;
+  handles hand-body-soap-fougere-gothique / hand-body-soap-le-grand-chypre)
+  — out since the Nov 18 ~23:06 run; one-week test not yet met. Watch
+  continues. (Also sold out: Lavanille + Muire Wood Hand & Body — not part
+  of the 220 test.)
+- (c4-narrow-181): zero "seaforth" hits in HoM bv (67 products).
+- (c4-narrow-152): zero deodorant/lip-balm handles in B&M bv (86 products).
+- All 26 bv files verified present, all HTTP 200, no 429s on the fetch
+  (15s spacing; Maggard pages slow, ~17s each).
+
+## Notes-mining slice ≥ 2026-11-17
+- Dataset unchanged (241,408 rows, max thread_date 2026-11-17); slice
+  identical to prior runs (44 rows, 0 pattern hits). Next slice ≥ 2026-11-17.

@@ -1,0 +1,139 @@
+# (c4-narrow-278) HoM "Ausflug" custom project — evidence note, 2026-11-20 ~23:06 run
+
+## Census (CORRECTED — supersedes the (278) item's "170 field hits")
+Full corpus sotd_2016–2026_full.json (241,497 rows, max thread_date 2026-11-19):
+substring "ausflug" case-insensitive across 7 fields (soap/aftershave/fragrance/
+razor/blade/brush/other):
+- 241 field hits / 219 distinct rows / 22 authors / 2024-04-20 → 2026-11-09
+- by field: soap 102, aftershave 83, fragrance 45, brush 11
+- top authors: OnionMiasma 47, Crisp_Mango 43, InfernalInternal 36, jwoods23 22,
+  brokenjaw622 18, Tetriside 17, Environmental-Gap380 10, tsrblke 9
+
+## Commissioner — ESTABLISHED: u/OnionMiasma, Lather Games 2023 prize
+- tsrblke, djudge Lather Games 2024 thread, 2024-06-24: "As everyone is aware it
+  was Onion's LG prize for last year."
+- tsrblke, djudge 2025-06-19: "u/onionmiasma had created [Ausflug] to
+  commemorate a day of celebrating freedom from responsibility."
+- OnionMiasma, 2025-06-19 (own note): "the scent that was developed for me had
+  Freedom as its theme."
+- OnionMiasma, 2026-10-04 (own note): "Using Ausflug, which is German. It means
+  a little break, and it was named after an annual event from the college I went
+  to."
+- Tetriside, 2026-10-04 (own note): "Ausflug - German: a trip, excursion, or
+  outing."
+- Placement within LG 2023 (overall winner? category?) UNPINNED — lead (282).
+- Label design: u/raymoonie (OnionMiasma 2024-05-10: "Thanks to u/grindermonk
+  and u/enndeegee for the soap, and u/raymoonie for the label design.").
+  grindermonk + enndeegee roles UNPINNED — lead (283).
+
+## Scent notes — maker descriptions page (live)
+"Ausflug (custom project, no longer available). Ausflug opens with a punchy
+citrus accord with lemongrass and grapefruit. It is dramatic and vibrant, with
+aldehydic accents. The heart is beautifully green, with wormwood, rosemary, and
+chrysanthemum. The drydown features cedar, tonka, patchouli, and oakmoss for a
+classic refined outdoorsy base."
+- Poster paraphrase (tsrblke, djudge 2024-06-24): "meant to be reminiscent of
+  playing frisbee in the college quad."
+- Poster first impression (resolutewhatever, 2024-06-26): "mostly bright
+  grapefruit and warm, spicy cedar."
+
+## Heading-addition bracket — descriptions page (Wayback)
+- 2024-03-03 capture (20240303164214): ZERO "ausflug" (read, id_ form).
+- 2024-06-21 capture (20240621052802): heading + full description present.
+- Bracket (2024-03-03, 2024-06-21] — consistent with the April 2024 launch
+  (first dataset use 2024-04-20, Maggard Meet).
+- No HoM store URL containing "ausflug" was EVER captured (CDX domain filter,
+  matchType=domain, filter original:.*[Aa]usflug.* → empty). The Ausflug brush
+  listing handle likewise carries no "ausflug" (cf. the Kryptonite long-slug
+  pattern, 2026-11-12 audit).
+
+## Formats shipped — soap, splash, BALM, EdP, brush
+- Soap: verified soap/house-of-mammoth-ausflug. Base UNPINNED in writing —
+  era-standard Tusk presumed; needs a tub-label photo (lead 281). One "Croap"
+  string (brokenjaw622, 2026-06-30) suggests a soft texture.
+- Aftershave splash: verified aftershave/house-of-mammoth-ausflug.
+- BALM — ATTESTED, 4 authors, 2024-07-02 → 2025-11-26:
+  brokenjaw622 2024-07-02 ("the standout is the Splash and Balm"),
+  2024-11-25, 2024-12-16 ("The only saving grace was the Ausflug Balm");
+  Crossan1983 2024-07-03 ("House of Mammoth - Ausflug Balm");
+  AdWorried2804 "Ausflug AS Balm (1)/(2)/(3)" 2024-10-07 / 2025-07-28 /
+  2025-11-26; socialkittielynx 2025-09-10 ("Ausflug Balm.").
+  NO balm entry exists in the catalog. [catalog] Balm entry owed —
+  set-cross-validation candidate from the verified soap sibling (B&M balm
+  precedent: balm = own entry, not a splash fold).
+- EdP: verified fragrance/house-of-mammoth-ausflug. Run size LEAD: 7 bottles
+  (jwoods23 fragrance-field paste, 2025-06-07: "my fragrance is 1/7 bottles")
+  — single source, needs a second attestation (lead 280).
+- Brush: Chisel & Hound × HoM "Ausflug" 26mm v24 Fanchurian, 9 units
+  (4861–4869), captured 2024-06-21 — ESTABLISHED 2026-11-12 audit.
+  Corroborated catalog brush entry exists; knot v24 verified.
+
+## The drop — a retail sale existed, channel unpinned (lead 279)
+- Tetriside, 2024-07-03 (own note): "I forgot about the Ausflug drop and missed
+  out on the frags. Apparently, people who tried to buy it right when it was
+  available missed out, too."
+- So the EdP ("frags") was sold in a drop that sold out immediately. No HoM
+  store page was ever archived and no ausflug handle appears in any watch
+  snapshot — the channel (Instagram/Discord DM drop? Maggard Meet table? a
+  Shopify link never crawled?) is UNPINNED.
+
+## TRAPS AVOIDED this run
+- jwoods23's "4 tubs" (2025-06-07 note: "there were only 4 tubs of it made
+  IIRC... Yes I know it might feel like cheating since it was a Lather Games
+  prize") is the SUMMER BREAK SOAPS "Lather Games ROTY 2021" soap (that row's
+  soap field), NOT Ausflug. The same row's fragrance-field paste ("soap is 1/4
+  tubs made") is the same Summer Break soap. Do NOT cite a 4-tub Ausflug run.
+- "Ausflug AS Balm (1)/(2)/(3)" are use-count annotations on the one balm,
+  not variants.
+- The "alcohol free toner formula that was never released" in the same paste
+  is the row's aftershave field (HoM Restore Toner), not an Ausflug toner.
+
+## Catalog state (live shards, 2026-11-20)
+- soap/house-of-mammoth-ausflug VERIFIED (maker evidence: descriptions page +
+  imgur tub-lid photo zZiSuZw.jpeg; set_key house-of-mammoth/ausflug).
+- aftershave/house-of-mammoth-ausflug VERIFIED (set-cross-validation from soap).
+- fragrance/house-of-mammoth-ausflug VERIFIED (set-cross-validation from soap).
+- unverified/brush/chisel-hound-ausflug-26mm-v24-badger CORROBORATED.
+- knot/chisel-and-hound-fanchurian-v24 VERIFIED.
+- NO aftershave-balm entry. Owed per the balm finding above.
+
+## New narrow leads spun off
+- (279) Ausflug EdP drop channel (see above).
+- (280) 7-bottle EdP run — second attestation wanted.
+- (281) Ausflug soap base — Tusk presumed, tub-label photo wanted.
+- (282) OnionMiasma's LG 2023 placement — which prize/placement earned the
+  custom scent.
+- (283) grindermonk + enndeegee roles (2024-05-10 thanks "for the soap").
+- (284) OnionMiasma's college + its annual "Ausflug" event (name origin).
+- (285) Summer Break Soaps "Lather Games ROTY 2021" — 4 tubs, LG prize soap
+  (jwoods23 2025-06-07); separate product thread, catalog entry?
+- (286) OnionMiasma 2024-06-14: "Happy Birthday to me! Ausflug came in today."
+  What arrived? (First use was 2024-04-20 at the Maggard Meet; full set?
+  brush? EdP restock?) Contents unpinned.
+
+## Watches this run (suffix cq, cp→cq)
+- ONE flip: B&M cheshire-eau-de-toilette-50-ml True→False (avail 45→44).
+  Rest NO CHANGE (CL 12/TBD 4 $70; Black Ship 66/55; Battle Brothers Non US
+  $16.20, zero BattleSisters; HoM 69/66, Tusk 19, Mull sold out, Sonder/K2
+  absent, Snippid 0; NA 1,302/648; Maggard 3,158/2,531).
+- 26 files, all HTTP 200 + valid JSON, validate EXIT 0. ZERO 429s, all 26 on
+  attempt 1 (third clean run in a row).
+
+## Rechecks this run
+- (220) FG + LGC Hand & Body STILL sold out in cq (~50 h from Nov 18 ~23:10
+  anchor; one-week test not met).
+- (235) LAV balm/EdT/HB out; soap (lavanille-tallow-shaving-soap-essential-oil-
+  fragrance-oil)/splash (lavanille-aftershave)/sample avail — no change.
+  (First guessed handles were wrong; correct handles confirmed.)
+- (239) FG splash avail; FMM HB still out.
+- (259) LAV HB True in 0 of 88 B&M snapshots.
+- (229) Relic STILL DNS-dead per curl ×4 (HTTP 000); live-browser confirmation
+  LANDED 23:18 CST (browser-task 9accecb8: "relicshaving.com's DNS address could
+  not be found", reload same) — second confirmation, same verdict. Apache still
+  uncheckable.
+- (228) Dataset unchanged (241,497 rows, max 2026-11-19); zero Norse Viking /
+  Relic strings stand.
+- (274) Merkur 46C still absent from Maggard cq.
+- (260) TTS cert STILL BROKEN (https + http both HTTP 000).
+- (181) Seaforth zero hits in HoM cq. (152) Zero deo/lip handles in B&M cq.
+- Notes-mining slice ≥2026-11-19: 38 rows, 0 pattern hits. Next slice ≥2026-11-19.

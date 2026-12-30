@@ -1,0 +1,160 @@
+# Wholly Kaw — surname check + WCS exclusives — evidence note, 2026-11-19
+
+Thread: backlog WK follow-ups (1) founder surname "Vetanala", (2) u/whollykaw
+handle, (3) WK collabs / retailer exclusives. Run 2026-11-19 ~17:06 CST.
+
+## (1) Surname "Vetanala" — BOTH named routes tried, still sole-source
+
+- USPTO (Justia mirror, read 2026-11-19): WHOLLY KAW, serial 88208345,
+  Reg. No. 5804654, filed 2018-11-28, registered 2019-07-16, owner
+  Whollykaw, LLC (Legal Entity Type 16 = LLC), first use anywhere /
+  first use in commerce 2014-00-00, correspondent LIEL HOLLANDER
+  (attorney). Owner address login-gated. Second filing same date,
+  serial 88208346. No person named anywhere on the record.
+  URL: https://trademarks.justia.com/882/08/wholly-88208345.html
+- OpenCorporates (live-browser read 2026-11-19 ~17:11-17:14 CST,
+  task browser-task:0433dee0-0832-5f41-9ac9-136bc56ea4d3):
+  - NJ record https://opencorporates.com/companies/us_nj/0450188267 :
+    WHOLLYKAW LLC, company no. 0450188267, Foreign Limited Liability
+    Company, branch of an out-of-jurisdiction company, registered
+    address "MARLTON" only (no street/ZIP), NO status field, NO
+    registered agent, NO officers/members/directors section, NO person
+    named anywhere (full page read). Formation date login-gated.
+  - WY cross-reference https://opencorporates.com/companies/us_wy/2017-000754485 :
+    WhollyKaw, Inc, Status Active, Profit Corporation, Previous Names:
+    WhollyKaw LLC, registered address 2885 Route 206 S, Flex2,
+    Columbus, NJ 08022, USA; Agent: Registered Agents Inc, 30 N Gould
+    St Ste R, Sheridan, WY 82801. "2 officers available, please log in"
+    — names NOT visible without sign-in (not attempted).
+    Trademark table: WHOLLY KAW USPTO class 3, registration 2019-07-16
+    (matches Justia), plus a second WHOLLY KAW entry dated 2019-06-25.
+  - Officers search "Vetanala": 0 officers. Companies search
+    "Vetanala": 0 companies.
+  - Search note: exact "Wholly Kaw" (with space) returned 0 companies;
+    "Whollykaw" (one word) returned 2. OpenCorporates initially showed
+    a browser-verification check, cleared by the browser task.
+- Exact-phrase web search "Sri Vetanala" excluding kosmosman.gr: still
+  ONLY kosmosman.gr product pages (same templated boilerplate).
+- Dataset: zero "Vetanala"/"Vitthanala"/"Vittanala" hits in the full
+  corpus (241,459 rows).
+- VERDICT: surname stays a LEAD. "Cite as Sri only" rule stands.
+  Remaining route: the two login-gated Wyoming officers' names
+  (do NOT sign in to corporate databases for this).
+
+## (2) u/whollykaw handle — CONFIRMED (dataset)
+
+- Full-corpus census: 54 rows authored BY 'whollykaw' (29 in 2016,
+  22 in 2017, 2 in 2019, 1 in 2021); early rows are ordinary SOTD
+  posts using OTHER makers' soaps (Tabula Rasa, C&E, MdC, TFS, SV,
+  Meissner Tremonia) — the maker posting as a community member.
+- 92 @whollykaw / u/whollykaw mentions from 51 distinct authors.
+  Contexts: "After some excellent advice from /u/whollykaw"
+  (purplegiraffe_ 2016-07-07); "WhollyKaw sent a while ago"
+  (Banes_Pubes 2016-10-11); "/u/whollykaw really knows how to make a
+  damn good shave soap" (Huckleberryking 2016-07-06); "So after trying
+  out the 'scent 43 v3.0' sample WhollyKaw sent" (ibid).
+- Record as ESTABLISHED: u/whollykaw = the maker's r/Wetshaving handle.
+
+## (3) WK collabs / retailer exclusives — West Coast Shaving
+
+(a) WCS-only Siero drop, ~July 2020 (B&B thread 586094 p.2 #26, single
+    community source): "Received an email from West Coast Shaving this
+    week.. Looks like they are going to have a West Coast only drop of
+    Wholly Kaw Siero base sometime before the end of the month."
+    Scent unnamed; profile quoted: "gourmand and leathery fragrance
+    with almond and amaretto notes with tiny bits of spicines.
+    Almond, sage, Lavender, cashmeran, leather, raspberry, mandarin,
+    neroli, cardamon, nutmeg, hay, sandalwood and woody notes."
+(b) Drop-scent identification = VOR V, LEAD-GRADE only (not established):
+    - Best note-match in the full current maker catalog
+      (whollykaw.com/products.json, live 2026-11-19, 250 products p1):
+      Vor V notes = geranium, raspberry, nutmeg, saffron, oud, black
+      tea, cashmeran, musk, leather, amber, vanilla — shares
+      raspberry/nutmeg/cashmeran/leather (4/14) with the B&B list;
+      no other current listing scores higher (max 5/14 incl. the
+      deodorant's extra words).
+    - Timing fits: first genuine Vor V product-field use 2020-10-28
+      (Aresmsu, vegan soap + toner); Sharpologist Nov 2020
+      "most popular by sales" lists Vor V #10 at WCS; Fragrantica
+      calls Vor V "one of the best raspberry forward scents".
+    - AGAINST: the maker note list differs on 10 of the B&B list's
+      14 notes (no almond/amaretto/lavender/mandarin/neroli/hay/
+      sandalwood in Vor V; no geranium/saffron/oud/black tea/musk/
+      amber/vanilla in the B&B list) — WCS copy may be a paraphrase,
+      or the scent was reformulated/renamed.
+    - RETRACTED first draft: Italian Holiday (leather/raspberry
+      overlap) — first dataset use 2018-12-29, predates the drop by
+      19 months. Do NOT cite it.
+    - METHOD TRAP logged: the 2020-06-27 "Vor V" hit is a FALSE
+      POSITIVE — substring "vor v" inside "flavor very" in a coffee
+      note (Not_a_robot_101). Always require a product-field match.
+    - Confirm route: a WCS Vor V listing capture or a Jul–Oct 2020
+      buyer post naming WCS as the source.
+(c) La Supérieure line — WK-made, WCS-fronted:
+    - "La Supérieure Dulci Tobacco Shaving Cream" IS listed on the
+      maker site (whollykaw.com/products.json, live 2026-11-19).
+      Sharpologist review 2021-04-16 ("available on their website").
+      Dataset: "dulci tobacco" 66 rows, first 2021-04-14 (luvmy07subie).
+    - "La Superieur Lavender Shaving Soap" (B&B 635190, Jan 2023):
+      front label names ONLY "La Superieure Lavender" + "West Coast
+      Shaving"; WK is the ONLY manufacturer/address cited, on the side
+      panel; indicated vegan. Poster inference "made for WCS by WK"
+      (firsthand label read).
+    - Dataset "la superieure" rows: exactly 2 — OnionMiasma
+      2022-06-27 (Dulci Tobacco cream) + HitHardTactics 2022-11-30
+      ("Wholly Kaw La Superieure Dulci Tobacco").
+    - Record: La Supérieure = a WK line (cream format on maker site);
+      the Lavender soap is WCS-front-labeled with WK as manufacturer
+      (lead-grade on the exclusivity: is the Lavender soap WCS-only,
+      or also sold by WK? maker site currently lists zero Lavender
+      soap — check p2 of products.json / WCS listing).
+(d) Denarius = WK's Mousse de Saxe interpretation (B&B 586094 #29):
+    Sri's notes: Leather, Vanilla, Clary Sage, Geranium, Patchouli,
+    Ionone Woods, Anise. Poster note: B&M was first with MdS
+    interpretations (Vespers, Lavanille, Beaudelaire); WK's Denarius
+    is "wholly MdS and nothing else" per the poster. Dataset first
+    Denarius Siero use 2020-07-23 ("This is WK's version of Mousse
+    De Saxe...").
+(e) WCS products.json is Cloudflare-blocked (403 "Just a moment",
+    2026-11-19) — blocked route, not a negative. Maker products.json
+    p1 = 250 products; p2 not fetched (whether more exist unpinned).
+
+## Watches this run (suffix cb, ca -> cb programmatic diff)
+
+- B&M 86 -> 86, avail 49 -> 46. FLIPS True->False:
+  fougere-gothique-aftershave-balm, hand-body-soap-the-full-measure-of-man
+  (FMM Hand & Body), unscented-shaving-soap-vegan.
+- CL 12/12, BlackShip 66/55, BattleBros 11/10, HoM 67/64, NA 1302,
+  avail 652 -> 651 (Edwin Jagger alum block sold out), Maggard 3165,
+  avail 2538 -> 2538. No new/gone/price changes.
+- (c4-narrow-220): FG + LGC Hand & Body STILL sold out in cb (~44 h
+  since Nov 18 ~23:06; one-week test not met). FG line now nearly
+  fully out (soap, balm, sample, EdP out; splash still avail). FMM
+  Hand & Body newly out — the FG/FMM/LGC hand-body cluster is
+  selling through; watch whether restock or retirement follows.
+- (c4-narrow-235): Lavanille unchanged — balm/EdT/HB out;
+  soap (lavanille-tallow-shaving-soap-essential-oil-fragrance-oil) /
+  splash (lavanille-aftershave) / sample (shaving-soap-sample-lavanille)
+  still avail.
+- (c4-narrow-229): Relic homepage visible text byte-identical to
+  relic237; sitemap byte-identical (41 URLs, zero /apache*). Apache
+  still waitlist-only.
+- (c4-narrow-228): dataset unchanged (241,459 rows, max 2026-11-18);
+  field census: norse viking 0, halliday 0, relic 1 (chrismcshaves
+  false positive), apache 8 (all Personna blade).
+- (c4-narrow-181): Seaforth zero hits in HoM cb. (c4-narrow-152):
+  zero deodorant/lip-balm handles in B&M cb.
+- Notes-mining slice >= 2026-11-18: 51 rows, 0 pattern hits.
+  Next slice >= 2026-11-18.
+
+## New narrow leads
+
+- (c4-narrow-236) WCS Vor V drop confirmation (WCS listing capture
+  or Jul-Oct 2020 buyer post naming WCS as source).
+- (c4-narrow-237) La Supérieure Lavender soap: WCS-only or also
+  maker-sold? (maker products.json p2 + WCS listing); full line list.
+- (c4-narrow-238) WhollyKaw, Inc Wyoming officers (2, login-gated) —
+  surname route only if a public filing names them; do not sign in.
+- (c4-narrow-239) B&M FG/FMM sell-out cluster watch — if FG splash +
+  FMM soap follow out with no restock, retirement signal; churn if
+  restock.

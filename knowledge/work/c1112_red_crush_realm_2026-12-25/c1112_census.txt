@@ -1,0 +1,19 @@
+rows: 242991 max: 2026-12-20
+any-field "red crush" rows: 1
+     1  [notes] [LG SOTD Jun 14 2024 - EYES EYES BABY](https://imgur.com/a/FtThStj)
+Theme:** Eyes (Eyes in
+--- authors of any-field hits: Counter({'MudAccording': 1})
+brush-field "crush" rows: 10
+   2016-11-11 MrAdamLerner | Custom L&L Grooming 30mm WD synthetic | Wolf Whiskers THBS Cranberry Crush TGN Silvertip Grade A
+   2017-01-16 MrAdamLerner | Wolf Whiskers THBS cranberry crush TGN grade A silvertip
+   2017-02-17 MrAdamLerner | Declaration Brushworks Jefferson #18 | Wolf Whiskers THBS Cranberry Crush TGN Grade A Silvertip
+   2017-02-20 MrAdamLerner | Wolf Whiskers THBS Cranberry Crush TGN Grade A Silvertip
+   2017-03-05 MrAdamLerner | Declaration Brushworks Star Spangled Blue Washington #8 | Declaration Brushworks Franklin #1 | Wolf Whiskers T
+   2020-06-18 BVsaPike | Wolf Whiskers Cranberry Crush Bishop 28mm SHD
+   2025-05-30 brokenjaw622 | Trotter Handcrafts  Emerald Crush Archer 26mm Pure Bliss
+   2025-05-31 brokenjaw622 | Trotter Handcrafts  Emerald Crush Archer 26mm Pure Bliss
+   2025-07-07 brokenjaw622 | Trotter Handcrafts  Emerald Crush Archer 26mm Pure Bliss
+   2026-11-21 brokenjaw622 | Trotter Handcrafts  Emerald Crush Archer 26mm Pure Bliss
+blue\s*crush -> 0 rows
+\bcuau\b -> 0 rows
+\bcuag\b -> 0 rows

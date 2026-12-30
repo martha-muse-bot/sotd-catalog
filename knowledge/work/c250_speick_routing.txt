@@ -1,0 +1,24 @@
+[aftershave] 'Speick': {'aftershave/speick-men-active-aftershave': 44}
+[aftershave] 'Speick - Active': {'aftershave/speick-men-active-aftershave': 5}
+[aftershave] 'Speick - Aftershave': {'aftershave/speick-men-active-aftershave': 2}
+[aftershave] 'Speick AS': {'aftershave/speick-men-active-aftershave': 15}
+[aftershave] 'Speick AS lotion': {'aftershave/speick-men-active-aftershave': 22}
+[aftershave] 'Speick Active': {'aftershave/speick-men-active-aftershave': 9}
+[aftershave] 'Speick Balm': {'aftershave/speick-men-active-aftershave': 21}
+[aftershave] 'Speick Balsam Sensitiv': {'aftershave/speick-men-active-aftershave': 3}
+[aftershave] 'Speick Men Active After Shave Lotion': {'aftershave/speick-men-active': 11}
+[aftershave] 'Speick splash': {'aftershave/speick-men-active-aftershave': 50}
+[fragrance] 'Speick - eau de Cologne': {'unverified/fragrance/speick-eau-de-cologne': 1}
+[fragrance] 'Speick EdT': {'unverified/fragrance/edt': 2}
+[soap] 'Speick': {'unverified/soap/speick-shave-cream': 34}
+[soap] 'Speick - Men Active - Soap': {'soap/speick-men-active': 3}
+[soap] 'Speick - Shave Cream': {'unverified/soap/speick-men': 2}
+[soap] 'Speick - cream': {'soap/speick-men-shaving-cream': 30}
+[soap] 'Speick Cream': {'soap/speick-men-shaving-cream': 42}
+[soap] 'Speick Foam': {'unverified/soap/speick-foam': 1}
+[soap] 'Speick Men Active shaving soap': {'soap/speick-men-active': 4}
+[soap] 'Speick Shaving Stick': {'soap/speick-shaving-stick': 10}
+[soap] 'Speick Stick': {'soap/speick-shaving-stick': 20}
+[soap] 'Speick cream': {'soap/speick-men-shaving-cream': 81}
+[soap] 'Speick stick': {'soap/speick-shaving-stick': 11}
+---- UNMATCHED ----

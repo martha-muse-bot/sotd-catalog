@@ -1,0 +1,148 @@
+# (c4-narrow-244) Bulk-harvest audit beyond WK — soap/cream mis-harvest
+## Run 2026-11-19 ~23:06 CST — thread (c4-narrow-244) RESOLVED (audit complete)
+
+Source: live catalog.db (NOT the 2026-10-21 shard — the shard is stale; the
+DB already carries the 243 alias-hygiene decision on the Dulci Tobacco entry).
+Method: audit2 groups soap-category entries by (brand_group, scent key) after
+stripping format words; flags verified/corroborated soap-form entries carrying
+cream-format aliases (TTS product_type=cream, or alias text naming a cream).
+Census v2 counts ONLY poster strings that literally say 'cream'/'crema'
+(exact normalized match on the soap field, sotd_2016–2026_full.json, 241,459 rows).
+
+## Headline numbers
+- 140 verified/corroborated soap-form entries carry cream aliases.
+- ZERO of them has a cream-form sibling entry (contrast WK, where the cream
+  entry existed and the soap entry still carried cream aliases).
+- 3,223 literal-'cream' poster strings route to those 140 entries (row counts;
+  duplicate rows inflate counts the same way prior runs reported them).
+- Of those, ~549 are genuine mis-attribution (Class B below). The rest are
+  Class A (the entry IS the cream — correct) or Class C (TTS-classification
+  artifact / poster shorthand for a soap-only maker — routing correct).
+
+## Class B — genuine WK-pattern mis-harvest (validator calls)
+1. PALMOLIVE CLASSIC — 245 cream strings on the STICK entry
+   `soap/palmolive-classic-shaving-stick` (evidence = the 50g stick). The cream
+   entry EXISTS and is verified: `soap/palmolive-classic` (evidence: Classic
+   Shaving Cream 100ml retailer page). Move the cream aliases to it. Biggest
+   single find of this audit (245 rows vs WK Dulci's 10).
+2. D.R. HARRIS — 107 cream strings across 5 soap entries, all with soap evidence:
+   Arlington 57 (evidence = SOTD posts; DRH sells Arlington soap AND cream),
+   Windsor 39 (evidence = TTS soap links + 'Windsor - Soap' posts),
+   Sandalwood 5 (evidence = 'Sandalwood - Soap'), Almond 3 (evidence = soap
+   bowl), Marlborough 3 (evidence = soap bowl). Cream entries OWED (none exist
+   for these five scents). Arlington has a promotable unverified cluster:
+   `unverified/soap/d-r-harris-co-arlington-shave-cream`. PRECEDENT: DRH
+   Lavender and Rose are ALREADY properly split (soap entry + verified cream
+   entry each) — the five above are the same split, un-done.
+3. TABAC ORIGINAL — 39 'Tabac Shaving Cream' strings on `soap/maurer-and-wirtz-tabac-original`
+   (evidence = 'Shaving Soap with Bowl'). Tabac shaving cream (tube) is a
+   separate current product. No Tabac cream entry exists (verified or
+   unverified). Cream entry OWED.
+4. SIR IRISCH MOOS — 32 'Cream' strings on `soap/sir-irisch-moos-sir-irisch-moos`
+   (evidence = stick photo, tube reads 'Rasierseife'). The entry's OWN
+   attestation examples are cream posts (jwoods23, 2024) — same signature as
+   the WK Dulci case. M&W sells Irisch Moos shaving cream in a tube (current).
+   No cream entry exists. Cream entry OWED.
+5. NIVEA SENSITIVE (cross-product) — 59 'NIVEA Sensitive Shaving Cream' strings
+   on `soap/nivea-sensitive-post-shave-balm` (a BALM entry in the soap category;
+   evidence = set-cross-validation from the aftershave sibling). A verified
+   cream entry EXISTS: `soap/nivea-men-sensitive-cream` (photo tube reads
+   'NIVEA MEN SENSITIVE CREAM', 1 attestation). Move the aliases there AFTER
+   confirming that tube is the shaving cream, not the moisturizer (caveat:
+   the evidence summary does not say 'shaving').
+6. BARBASOL 1919 (cross-product) — 9 'Barbasol 1919 Shaving Cream' strings on
+   `soap/barbasol-1919-after-shave-balm` (attestation = 3 posts, 1 author,
+   RAZR-540 2026). The cream entry EXISTS and is verified:
+   `soap/barbasol-1919-classic-shaving-cream`. Move the aliases to it.
+7. ART OF SHAVING LAVENDER (cross-product) — 12 'Lavender - Cream' strings on
+   `soap/the-art-of-shaving-lavender-after-shave-balm` (evidence = set-cross-
+   validation from the aftershave sibling). AoS sells a Lavender shaving cream.
+   NO cream entry exists. Cream entry OWED.
+8. WSP OLYMPUS — 27 'Olympus Shave Cream' strings on `soap/wet-shaving-products-olympus`,
+   whose evidence cites BOTH maker pages ('Olympus Shaving Cream' AND 'Olympus
+   Formula T Shaving Soap'). The entry conflates two maker SKUs. Split OWED.
+9. PRORASO SENSITIVE BOWL — 3 explicit tube-cream strings ('Shaving Cream Tube:
+   Sensitive Skin', KerblimeySkal/RedMosquitoMM) on
+   `soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml` (evidence =
+   the bowl soap). Minor; note as a split candidate.
+10. MUSGO REAL CLASSIC SCENT (5) + CRABTREE WEST INDIAN LIME (3) — each entry's
+    evidence cites BOTH the cream and the soap formats. Minor conflation flags.
+11. LIDER CLASSIC (cross-product) — 8 'Lider- Classic shave cream.' strings
+    (Gerry7070, 2026, 1 author) on `soap/lider-classic-aftershave-lotion` (an
+    aftershave-lotion entry in the soap category). Minor; cream entry owed if a
+    second author appears.
+
+## Class C — TTS-classification artifact / poster shorthand (routing CORRECT, no action)
+TryThatSoap lists soft artisan soaps under product_type=cream; posters paste the
+TTS cream link for the SOAP, and the catalog entry is the soap. The '- Cream'
+suffix is TTS's, not a second product. Makers in this class sell soap only:
+- Declaration Grooming Albizia (66 strings — TTS cream link is the entry's own
+  evidence; DG sells soap only).
+- Catie's Bubbles, 15 entries (~250 strings: 322, Blugère, Dusk, Ménage à
+  Lavande, Dirty Prose, Literal Lilac, Colonia, Confiant, Eau de Thé, Greek
+  Fire, Cape Cod Cranberry, Verdigris + 3 more). Maker-side: soap-only
+  (Sharpologist reviews + maker interview talk only of soaps; Maggard listing
+  'Premium Shaving Soap'). Catie's direct products.json fetch failed from this
+  sandbox (HTTP 000) — the soap-only basis is the search record, not a live
+  maker read; re-verify if a validator doubts it.
+- Stirling (I Rich Moose 19, Cool Blue 12, Scots Pine Sheep 2), Noble Otter
+  (Barrbarr 4, Orbit 2, Hamam 2), Chicago Grooming Co. (Shiloh 9, Susurro 5,
+  Smoke on the Water 3), Barrister and Mann (Seville 11, Samhain 2),
+  Ariana & Evans (Agarwood 12, 60's 6+3, Sandalwood 2), Spearhead/Seaforth
+  Black Watch (3), Captain's Choice (North 4, 45th Parallel 16, Sandalwood 2),
+  Taconic Urban Woods (5), The Holy Black Gunpowder Spice (36 — TTS cream link;
+  THB product is the soap).
+- Tcheon Fung Sing YOLO (5, 1 author Tondere) — LEAD-grade only: TFS sells
+  several scents in both soap and cream; whether YOLO has a cream is unpinned.
+
+## Class A — the entry IS the cream (correct, no action)
+The bulk of the 140: TOBS (11 scents — evidence = cream listings; TOBS soaps
+have no separate entries), Geo. F. Trumper Limes, D.R. Harris Twenty Nine,
+Gillette Pure/Foamy, Cella (Buongiorno, Extra Bio, Aloe Vera), Cremo (5),
+Barbasol creams, Wars, Barbus, Coate's, Cyril R. Salter, Extró Cosmesi,
+Mondial, Executive Shaving Natural, Edwin Jagger, St. James of London,
+Art of Shaving Sandalwood/Oud, Ach. Brito Lavanda, Old Spice Original,
+Fitjar Havn, D'Amaris, Palmolive Sensitive/Menthol, Proraso Green/Red/White
+(see Proraso note), etc.
+- PRORASO NOTE: Green (375) / Red (718) / White (3) cream strings route to
+  entries whose evidence is the 150ml tub marketed as 'Shaving Soap'. Proraso
+  sells a tube cream as a separate SKU, but community convention is that
+  'Proraso green/red cream' means the tub — the tub is the default product
+  and the strings are correctly routed in practice. No split recommended on
+  strings alone; a tube-vs-tub distinction would need poster-side evidence
+  (e.g. an explicit 'tube' string like the Sensitive-bowl case).
+- TOBS REVERSE NOTE: the TOBS entries are the creams; the TOBS soap (refill
+  puck) has no entries. If TOBS soap strings exist they currently route to
+  the cream entries — the mirror image of this audit, left as a narrow lead.
+
+## Reverse direction (minor)
+7 cream-form entries carry soap-format TTS aliases: Speick Men, Catie's
+Revolution Luxury Cream ('[Revolution - Soap](...product_type=soap)'),
+Moon Soaps Amaretto Speciale + Tobacco Flower, Oatcake Almond Cream, Nuavia
+Pannacrema Verde + Rossa. Check whether those soap aliases match real soap
+strings (same census method, reversed) before moving anything.
+
+## Method notes
+(1) Use catalog.db, not the 2026-10-21 shard — the shard predates the 243 fix
+    (the DB's Dulci entry already records the alias move in its decisions).
+(2) A TTS product_type=cream alias is NOT by itself a cream string: bare-name
+    strings match through the TTS URL (census v1 counted 1,300-alias noise;
+    census v2's literal-'cream' filter is what separates real cream strings
+    from TTS-label noise). Always census before citing an entry's counts.
+(3) The entry's own evidence decides its format — 'evidence: TOBS Royal
+    Forest' (SOTD posts only) is format-ambiguous; 'evidence: Shaving Soap
+    with Bowl' is not.
+(4) Cross-category contamination is a second pattern beyond soap/cream:
+    balm entries in the soap category (Nivea Sensitive, Barbasol 1919, AoS
+    Lavender, Lider) carry shaving-cream aliases — the soap category holds
+    balm entries whose aliases leak across formats.
+(5) Duplicate dataset rows inflate string counts (e.g. vigilantesd ×4
+    identical) — report row counts as 'strings' per prior-run convention,
+    never as distinct posts.
+
+## Files
+- knowledge/work/c244_audit.py (shard scan — superseded by audit2)
+- knowledge/work/c244_audit2.py (DB scan; 140 hits) + c244_soap_cream_aliases.json
+- knowledge/work/c244_census.py + c244_census.json (v1, includes TTS-URL matches)
+- knowledge/work/c244_census2.py + c244_census2.json + c244_census2_out.txt (v2,
+  literal-'cream' only; 3,223 strings across the 140 entries)

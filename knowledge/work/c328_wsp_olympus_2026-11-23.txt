@@ -1,0 +1,135 @@
+WSP Olympus three-format split design — (c4-narrow-328)
+Learner run 2026-11-23 ~15:06 CST. Evidence note.
+
+QUESTION (from (c4-narrow-321)): the verified soap/wet-shaving-products-olympus
+entry cites BOTH maker pages (cream + Formula T soap); split owed. Design
+question: cream entry + which soap entry is the verified one (Formula T vs
+Rustic)?
+
+MAKER SIDE — wetshavingproducts.com/products.json, live read 2026-11-23
+(saved knowledge/work/c328/wsp_products_2026-11-23.json — file 3dc97e00.json,
+228 products). Olympus line, all listed and available:true:
+- Olympus Formula T Shaving Soap – Tallow Shave Soap with Rich Cushion
+  handle olympus-formula-t-shaving-soap; created 2018-06-12, published
+  2026-01-07 (republish); $24.99. Tallow + shea, hard-cured puck.
+  Maker copy: "Where Rustic is known for speed, Formula T is known for
+  protection: a dense, yogurt-like lather..."
+- Olympus Rustic Shaving Soap – Vegan Shave Soap with Ultra-Slick Lather
+  handle rustic-shaving-soap-olympus; created 2025-12-08, published
+  2025-12-08; $24.99. Vegan, hard-cured puck, shea + glycerin.
+  Maker copy: "Rustic is the formula that helped put WSP on the map."
+- Olympus Shaving Cream, handle olympus-shaving-cream; created
+  2025-12-09, published 2025-12-09; $29.99, 7.44 oz jar. Plant-based
+  (vegan), brush-optional. Ingredients: Water, Stearic Acid, Glycerin,
+  KOH, NaOH, Castor Oil, Coconut Oil, Shea Butter, Argan Oil,
+  Preservative, Salt, Fragrance, Aloe.
+- Also live: Aftershave Splash ($29.99), Cooling Aftershave Splash
+  (created 2026-04-26, $34.99), Cooling Aftershave Balm ($29.99),
+  Eau de Parfum ($64.99/$89.99), Pre-Shave Oil, Beard Oil, Beard Balm,
+  Mustache Wax (all created Dec 2025 except splash/balm/EdP).
+- Store-wide: 10 Formula T titles, 8 Rustic titles, 7 cream titles
+  (Barbershop, Tobacco, Gaelic Tweed, Black Amber, Olympus + Travel
+  + Top 5 collection). All cream/Rustic handles created 2025-12-08/09
+  within minutes = store re-platform/re-list event, NOT launch dates.
+
+BASE SYSTEM — maker's own explainer, "Rustic vs. Formula T vs. Shaving
+Cream", wetshavingproducts.com/blogs/articles/rustic-vs-formula-t-vs-shaving-cream,
+dated December 21, 2018 (search excerpt, verbatim):
+- Rustic: VEGAN, 7 ingredients (stearic acid, water, coconut oil, KOH,
+  glycerin, shea butter, fragrance). "available in more fragrances."
+- Formula T: T = tallow, NOT vegan, 9 ingredients (Rustic list + tallow
+  + sodium hydroxide). "the more popular formula... only available in
+  our most popular fragrances."
+- Shaving Cream: 13 ingredients, plastic tub, brush or brushless.
+  "What's The 'T'" blog: "The only difference is in the T. Both shaving
+  soaps contain the same ingredients, however, Formula-T contains tallow,
+  and the rustic soap is 100% Vegan."
+
+OLYMPUS LAUNCH — June 2018, BOTH bases from day one:
+- Maker blog "2018: A Year in Review" (Dec 31, 2018): "Formula T
+  (Olympus): This fragrance was introduced in June of this year";
+  "relaunched our shaving cream in a brand-new formula" (2018).
+- Maker blog "September Update and Top 5 Must-Haves" (Sep 28, 2018):
+  "We offer the Olympus in Formula T AND Rustic Formulas."
+- B&B thread 545771 "WSP Olympus" (published 2018-06-15): firsthand
+  "I received my rustic Olympus soap today. Total homerun."
+  So Olympus Rustic is NOT a Dec 2025 launch — the 2025-12-08 created_at
+  is the re-list. Rustic Olympus has existed since June 2018.
+- Sharpologist "WSP Shaving Cream" review: WSP introduced shaving creams
+  "in late 2018"; Olympus cream reviewed (Aventus-inspired, pineapple/
+  apple/bergamot/blackcurrant → birch/juniper/jasmine → vanilla/oakmoss/
+  musk/sandalwood/ambergris). "2 years of research & development."
+- Scent: Aventus-inspired fruity chypre (maker copy, all three formats).
+
+DATASET CENSUS — full corpus sotd_2016–2026_full.json, 242,020 rows,
+max thread_date 2026-11-22 (grew +410 rows since the 13:06 run):
+- WSP Olympus soap-field strings: 72 total.
+  - Cream: 28 rows / 2 authors — 2021 x1 (RedMosquitoMM 2021-06-10,
+    'WSP - Olympus - Shaving Cream'), 2024 x27 (jrhunter25, Apr 2024 run,
+    'WSP Olympus Shave Cream' x26 + 1 more). The 27/28 single-author
+    concentration is a usage spike, not weak evidence: the maker page
+    establishes the product (same logic as (321) method note 4).
+  - Formula T: 22 rows / 3 authors — 2020 x1 (RedMosquitoMM, TTS link),
+    2021 x4 (glink48), 2022 x15 (glink48 TTS links), 2023 x1, 2025 x1.
+  - Bare 'Wet Shaving Products - Olympus': 22 rows / 3 authors —
+    glink48 x18 (2023–2025), ginopono x3 (2023, 2026 x2), partyman97_3 x1.
+  - Rustic: ZERO strings. No 'Rustic' tag on any Olympus soap string.
+- Author pins (P-21): glink48's 4 FT-tagged rows (2021) pin his 18 bare
+  rows to Formula T. ginopono's 2026-02-28 bare row links the Formula T
+  product page in its note (old handle:
+  /products/formula-t-shaving-soap-4-7-oz-shea-butter-tallow-olympus) —
+  pinned FT. partyman97_3's single 2023 bare row is unpinned.
+  => Bare -> Formula T is the LOOSE default (21/22 pinned or consistent,
+  1 unpinned), never certain per-row.
+- Aftershave field: 30 Olympus strings total; WSP: tonic sample 2018,
+  Balm 2018 + 2022, Cooling Balm x4 (redwingzfandave 2022–2025),
+  'WSP Cooling Balm Olympus' 2023, 'WSP Cooling Olympus Balm' 2024,
+  'Wet Shaving Products - Olympus Aftershave' 2025-06-09 (sandmanct1 —
+  the splash; matches the verified splash entry's 1-use attestation).
+  Cooling Splash (created 2026-04-26): ZERO dataset strings.
+  'Stirling - Olympus' x2 (glink48, Apr 2025) — separate unverified
+  cluster, not WSP.
+
+CATALOG STATE (catalog/catalog_merged/soap.json + aftershave.json):
+- soap/wet-shaving-products-olympus, VERIFIED: evidence = cream page +
+  Formula T page; aliases = 'WSP Olympus Shave Cream' + 'WSP - Olympus -
+  Formula T Shaving Soap' + TTS FT link + bare + typo 'Wet Shaping
+  Products - Olympus'. Attestation 43 uses / 2 authors / 2022, 2024, 2025
+  (matcher count; raw-string census differs — see above).
+- aftershave/wet-shaving-products-olympus, VERIFIED (splash evidence);
+  aftershave/wet-shaving-products-olympus-cooling, VERIFIED (balm evidence).
+
+DESIGN ANSWER [catalog]:
+1. The verified entry stays the FORMULA T soap: keep the Formula T
+   evidence + FT aliases + bare aliases (bare = loose FT default per
+   author pins above). STRIP the cream evidence ('olympus-shaving-cream'
+   page) and the 'WSP Olympus Shave Cream' alias off it.
+2. CREATE soap/wet-shaving-products-olympus-shaving-cream on maker-page
+   evidence (live, $29.99, 7.44 oz) + 28 rows / 2 authors. Move the
+   cream alias there. (Same TOBS/Musgo pattern as (321)/(344).)
+3. NO Rustic entry owed yet: product real since June 2018 and live, but
+   ZERO dataset strings — no attestation to attach. WATCH for the first
+   Rustic-tagged Olympus string (new lead 355).
+4. TRAP for validators: bare "Olympus" soap strings post-2018 are
+   ambiguous in principle (two $24.99 soaps, tallow vs vegan) — the
+   FT default rests on the author pins + FT being "the more popular
+   formula" (maker, 2018) + zero Rustic strings, NOT on Rustic
+   non-existence. Never cite the Dec 2025 created_at as a Rustic
+   launch date.
+5. Aftershave side: no change owed. Cooling Splash (Apr 2026) has no
+   strings; watch (new lead 356). 'Stirling - Olympus' is a separate
+   cluster (new lead 357).
+
+WAYBACK: CDX wildcard queries for wetshavingproducts.com/products/
+*olympus* and *rustic* both returned clean [] (HTTP 200, 3 bytes) —
+INCONCLUSIVE (IA wildcard/collapse quirk suspected; the (321) run saw
+IA flapping). Not needed: maker blog + B&B firsthand settle the
+June-2018 Rustic existence.
+
+WATCH FETCH dt: script fetch_watches_dt.sh started ~15:20 CST (26 files,
+suffix dt); result pending at note time — diff vs ds to be recorded in
+learning_log + backlog run line when it lands.
+
+NOTES-MINING slice >= 2026-11-22: 410 new rows, 0 pattern hits.
+Next slice >= 2026-11-22 (dataset max still 2026-11-22; the +410 rows
+are backfill within existing dates — re-slice on max date, not row count).

@@ -1,0 +1,1275 @@
+{
+ "rows": 3606,
+ "authors": 83,
+ "quoted": {
+  "Kindergarden": {
+   "rows": 2,
+   "authors": [
+    "Ythin"
+   ],
+   "first": "2020-10-15",
+   "last": "2020-10-16"
+  },
+  "Seneca": {
+   "rows": 6,
+   "authors": [
+    "wyze0ne"
+   ],
+   "first": "2021-05-12",
+   "last": "2021-05-25"
+  },
+  "Tilden": {
+   "rows": 1,
+   "authors": [
+    "Dbc00per"
+   ],
+   "first": "2021-06-03",
+   "last": "2021-06-03"
+  },
+  "Crofton": {
+   "rows": 4,
+   "authors": [
+    "wyze0ne"
+   ],
+   "first": "2022-09-02",
+   "last": "2022-09-05"
+  },
+  "Elkhorn": {
+   "rows": 1,
+   "authors": [
+    "Ramjet615"
+   ],
+   "first": "2022-11-06",
+   "last": "2022-11-06"
+  },
+  "Tekamah": {
+   "rows": 81,
+   "authors": [
+    "wyze0ne"
+   ],
+   "first": "2022-11-15",
+   "last": "2025-09-12"
+  },
+  "Knox": {
+   "rows": 1,
+   "authors": [
+    "Zosomeone"
+   ],
+   "first": "2023-01-20",
+   "last": "2023-01-20"
+  },
+  "Geneva": {
+   "rows": 7,
+   "authors": [
+    "OnionMiasma"
+   ],
+   "first": "2023-09-02",
+   "last": "2023-09-16"
+  },
+  "Mood Indigo": {
+   "rows": 13,
+   "authors": [
+    "OnionMiasma"
+   ],
+   "first": "2023-10-04",
+   "last": "2024-02-27"
+  },
+  "Naponee": {
+   "rows": 14,
+   "authors": [
+    "OnionMiasma",
+    "SamIAmShepard"
+   ],
+   "first": "2023-10-18",
+   "last": "2024-02-28"
+  },
+  "Council Bluffs": {
+   "rows": 2,
+   "authors": [
+    "OnionMiasma"
+   ],
+   "first": "2023-12-01",
+   "last": "2023-12-02"
+  },
+  "Devaney": {
+   "rows": 1,
+   "authors": [
+    "BVsaPike"
+   ],
+   "first": "2024-06-03",
+   "last": "2024-06-03"
+  },
+  "Burton": {
+   "rows": 54,
+   "authors": [
+    "wyze0ne"
+   ],
+   "first": "2024-08-01",
+   "last": "2025-09-03"
+  },
+  "Elyria": {
+   "rows": 59,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2024-12-29",
+   "last": "2026-12-12"
+  },
+  "Verdel": {
+   "rows": 32,
+   "authors": [
+    "KerblimeySkal"
+   ],
+   "first": "2025-08-01",
+   "last": "2025-09-01"
+  },
+  "Resilience": {
+   "rows": 5,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-06-07",
+   "last": "2026-11-23"
+  }
+ },
+ "dash": {
+  "Field Day": {
+   "rows": 1,
+   "authors": [
+    "Mentioned_Videos"
+   ],
+   "first": "2020-06-01",
+   "last": "2020-06-01"
+  },
+  "Hastings": {
+   "rows": 3,
+   "authors": [
+    "chrismcshaves"
+   ],
+   "first": "2020-08-11",
+   "last": "2020-10-05"
+  },
+  "Ponca B11": {
+   "rows": 1,
+   "authors": [
+    "iaregerard"
+   ],
+   "first": "2021-03-06",
+   "last": "2021-03-06"
+  },
+  "Mountain Laurel Handle, synthetic": {
+   "rows": 3,
+   "authors": [
+    "PhilosphicalZombie"
+   ],
+   "first": "2021-06-02",
+   "last": "2022-01-25"
+  },
+  "Seneca": {
+   "rows": 19,
+   "authors": [
+    "ChangoBat"
+   ],
+   "first": "2021-06-03",
+   "last": "2024-03-11"
+  },
+  "Declaration Grooming": {
+   "rows": 1,
+   "authors": [
+    "DoctorRotor"
+   ],
+   "first": "2021-06-08",
+   "last": "2021-06-08"
+  },
+  "Rimington / Declaration Grooming": {
+   "rows": 1,
+   "authors": [
+    "Ramjet615"
+   ],
+   "first": "2021-06-21",
+   "last": "2021-06-21"
+  },
+  "Purple Gold": {
+   "rows": 1,
+   "authors": [
+    "DoctorRotor"
+   ],
+   "first": "2021-06-23",
+   "last": "2021-06-23"
+  },
+  "Cushing": {
+   "rows": 1,
+   "authors": [
+    "purple_ombudsman"
+   ],
+   "first": "2021-07-31",
+   "last": "2021-07-31"
+  },
+  "Synthetic": {
+   "rows": 10,
+   "authors": [
+    "Degensfromupcountry"
+   ],
+   "first": "2021-10-31",
+   "last": "2023-07-27"
+  },
+  "Declaration Grooming B11": {
+   "rows": 1,
+   "authors": [
+    "imblasted"
+   ],
+   "first": "2022-06-06",
+   "last": "2022-06-06"
+  },
+  "Elsie Handle / Declaration Grooming": {
+   "rows": 1,
+   "authors": [
+    "imblasted"
+   ],
+   "first": "2022-06-11",
+   "last": "2022-06-11"
+  },
+  "Elsie Handle": {
+   "rows": 2,
+   "authors": [
+    "imblasted"
+   ],
+   "first": "2022-06-19",
+   "last": "2022-06-28"
+  },
+  "Berwyn": {
+   "rows": 1,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2023-07-02",
+   "last": "2023-07-02"
+  },
+  "Custom": {
+   "rows": 3,
+   "authors": [
+    "ginopono"
+   ],
+   "first": "2023-07-10",
+   "last": "2023-07-18"
+  },
+  "Boti NC": {
+   "rows": 2,
+   "authors": [
+    "Crossan1983"
+   ],
+   "first": "2023-11-17",
+   "last": "2024-03-11"
+  },
+  "Knight Knot": {
+   "rows": 1,
+   "authors": [
+    "brokenjaw622"
+   ],
+   "first": "2024-05-14",
+   "last": "2024-05-14"
+  },
+  "Blue Swirled Without Name,": {
+   "rows": 1,
+   "authors": [
+    "PhilosphicalZombie"
+   ],
+   "first": "2024-06-11",
+   "last": "2024-06-11"
+  },
+  "Berwyn Handle": {
+   "rows": 2,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-06-12",
+   "last": "2025-06-06"
+  },
+  "Boti NC #FRANKENBRUSH #SHD": {
+   "rows": 1,
+   "authors": [
+    "Crossan1983"
+   ],
+   "first": "2024-06-14",
+   "last": "2024-06-14"
+  },
+  "Lucas": {
+   "rows": 1,
+   "authors": [
+    "Str8_Razor"
+   ],
+   "first": "2024-06-14",
+   "last": "2024-06-14"
+  },
+  "Memphis,": {
+   "rows": 17,
+   "authors": [
+    "PhilosphicalZombie"
+   ],
+   "first": "2024-07-04",
+   "last": "2026-06-04"
+  },
+  "Loan,": {
+   "rows": 2,
+   "authors": [
+    "PhilosphicalZombie"
+   ],
+   "first": "2024-07-29",
+   "last": "2024-07-30"
+  },
+  "Ohio~wa~": {
+   "rows": 2,
+   "authors": [
+    "Impressive_Donut114"
+   ],
+   "first": "2024-09-05",
+   "last": "2024-09-13"
+  },
+  "Nemaha (Custom Resin Handle": {
+   "rows": 27,
+   "authors": [
+    "2SaintsDude"
+   ],
+   "first": "2024-11-26",
+   "last": "2026-04-08"
+  },
+  "Knight Synthetic Knot on loan from u/brok": {
+   "rows": 1,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-26",
+   "last": "2024-12-26"
+  },
+  "Knight Synthetic knot": {
+   "rows": 1,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-30",
+   "last": "2024-12-30"
+  },
+  "B11": {
+   "rows": 4,
+   "authors": [
+    "raymoonie"
+   ],
+   "first": "2025-05-24",
+   "last": "2025-06-20"
+  },
+  "Nemaha": {
+   "rows": 1,
+   "authors": [
+    "2SaintsDude"
+   ],
+   "first": "2025-06-02",
+   "last": "2025-06-02"
+  },
+  "Nemaha Custom Resin Handle": {
+   "rows": 1,
+   "authors": [
+    "2SaintsDude"
+   ],
+   "first": "2025-06-27",
+   "last": "2025-06-27"
+  },
+  "Joy": {
+   "rows": 19,
+   "authors": [
+    "lakes1964"
+   ],
+   "first": "2025-09-25",
+   "last": "2026-01-13"
+  },
+  "Optimism Brush": {
+   "rows": 1,
+   "authors": [
+    "Admirable-Nobody-946"
+   ],
+   "first": "2025-10-03",
+   "last": "2025-10-03"
+  },
+  "APSCO Pure Bliss": {
+   "rows": 1,
+   "authors": [
+    "Specialist-Quiet-833"
+   ],
+   "first": "2025-10-16",
+   "last": "2025-10-16"
+  },
+  "Unbleached Zenith": {
+   "rows": 27,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2026-01-14",
+   "last": "2026-11-22"
+  },
+  "unknown handle / 28 mm TurnNShave Tip Fan": {
+   "rows": 6,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-06-01",
+   "last": "2026-06-07"
+  },
+  "Courage": {
+   "rows": 7,
+   "authors": [
+    "AdWorried2804"
+   ],
+   "first": "2026-07-06",
+   "last": "2026-11-06"
+  },
+  "Confidence B9a": {
+   "rows": 2,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2026-09-09",
+   "last": "2026-09-19"
+  },
+  "DeMaranville B15": {
+   "rows": 6,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2026-09-15",
+   "last": "2026-11-19"
+  },
+  "GP B11": {
+   "rows": 7,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2026-09-29",
+   "last": "2026-12-08"
+  },
+  "Kearney B10": {
+   "rows": 6,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2026-09-30",
+   "last": "2026-12-11"
+  },
+  "Authenticity": {
+   "rows": 1,
+   "authors": [
+    "Specialist-Break-495"
+   ],
+   "first": "2026-10-01",
+   "last": "2026-10-01"
+  },
+  "Dundy Boar": {
+   "rows": 1,
+   "authors": [
+    "Just_Bit2698"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-10-14"
+  }
+ },
+ "strings": [
+  [
+   "Summer Break Soaps Maize 26mm Timberwolf",
+   317
+  ],
+  [
+   "Summer Break Kearney B10",
+   165
+  ],
+  [
+   "Summer Break Confidence B9a",
+   163
+  ],
+  [
+   "Summer Break GP B11",
+   139
+  ],
+  [
+   "Summer Break Alvo 26mm Maggards Mixed",
+   107
+  ],
+  [
+   "Summer Break DeMaranville B15",
+   101
+  ],
+  [
+   "Summer Break Soaps - *Ord* w/ TnS Quartermoon Synthetic",
+   58
+  ],
+  [
+   "Summer Break Sheridan w/ 26 mm Synbad",
+   53
+  ],
+  [
+   "Summer Break Soaps B9A",
+   50
+  ],
+  [
+   "Summer Break Soaps *Grant* W/Maggard Boar",
+   50
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard knot](https://i.imgur.com/Zk63C7Z.jpg) (from London Razors Mountain Laurel release PIF)",
+   49
+  ],
+  [
+   "Summer Break Soaps *\"Tekamah\"* / 26mm AP Shave Co. G5C",
+   46
+  ],
+  [
+   "Summer Break Soaps \"Elyria\" - TurnNShave v9 Tip 28mm Badger",
+   44
+  ],
+  [
+   "Summer Break DeMaranville B15.",
+   42
+  ],
+  [
+   "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb",
+   41
+  ],
+  [
+   "Summer Break Confidence B9a.",
+   41
+  ],
+  [
+   "Summer Break Soaps handle, 28mm Declaration Grooming B11",
+   40
+  ],
+  [
+   "Summer Break Soaps 26mm APSC Synbad Fan",
+   35
+  ],
+  [
+   "Summer Break GP B11.",
+   34
+  ],
+  [
+   "Summer Break Soaps \u201cDundy\u201d Maggard Boar 26mm",
+   34
+  ],
+  [
+   "Summer Break Soaps &quot;Kindergarden&quot; / Declaration Grooming 26mm B10",
+   33
+  ],
+  [
+   "Summer Break Soaps 28mm Synthetic",
+   33
+  ],
+  [
+   "Summer Break Soaps \u201cStanton\u201d w/ V8 Tip",
+   33
+  ],
+  [
+   "Summer Break Soaps Handle w/ 26mm Quartermoon Synthetic",
+   33
+  ],
+  [
+   "Summer Break Soaps *Grant* w/Maggard 26mm Boar",
+   32
+  ],
+  [
+   "Summer Break \u201cRosalie\u201d w/ 28mm TnS Tip V8",
+   32
+  ],
+  [
+   "Summer Break Steinauer 26mm Zenith Boar",
+   32
+  ],
+  [
+   "Summer Break Soaps \"Verdel\" w/ TurnNShave Shoat fan 26mm",
+   32
+  ],
+  [
+   "Summer Break ***Albion*** | Turn n Shave ***Quarter Moon*** 26mm Synthetic",
+   31
+  ],
+  [
+   "Summer Break Soaps *\"Tekamah\"* / 26mm G5C",
+   31
+  ],
+  [
+   "Summer Break Soaps Sprague 28mm Griffith High Mountain HD Fan",
+   31
+  ],
+  [
+   "Summer Break DG B11",
+   30
+  ],
+  [
+   "Summer Break Kearney B10.",
+   30
+  ],
+  [
+   "Summer Break Soaps 'Geneva' 28mm B16",
+   29
+  ],
+  [
+   "Summer Break Soaps / Maggard SHD",
+   28
+  ],
+  [
+   "Summer Break Soaps 'Mood Indigo' / Maggard Synthetic 28mm",
+   28
+  ],
+  [
+   "Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)",
+   27
+  ],
+  [
+   "Summer Break Soaps - Unbleached Zenith 28mm Boar",
+   27
+  ],
+  [
+   "Summer Break Soaps\u00a0*\"Burton\"*\u00a0/ Omega Pro 49 boar",
+   26
+  ],
+  [
+   "Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot",
+   26
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg) (from SBS/London Razors tie-in PIF)",
+   24
+  ],
+  [
+   "Summer Break Soaps 'Geneva' B16  28mm",
+   24
+  ],
+  [
+   "Summer Break Soaps Ord w/ TnS Quartermoon",
+   24
+  ],
+  [
+   "Summer Break Soaps w/Maggard 28mm Silvertip Badger",
+   23
+  ],
+  [
+   "Summer Break Soaps Pierce w/ Maggard 26mm Boar",
+   21
+  ],
+  [
+   "Summer Break Soaps Crofton 26mm AP MiG",
+   18
+  ],
+  [
+   "Summer Break Soaps \u201cTommy\u201d 28mm V8 Badger Badger",
+   18
+  ],
+  [
+   "Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger",
+   18
+  ],
+  [
+   "Summer Break Soaps handle with 28mm boar",
+   17
+  ],
+  [
+   "Summer Break Soaps Elk Horn 28mm Boar",
+   17
+  ],
+  [
+   "Summer Break Soaps DG B11 Declaration Grooming B11 Badger",
+   16
+  ],
+  [
+   "SummerBreak 26m SHD",
+   15
+  ],
+  [
+   "Summer Break 28mm Knight Knot",
+   15
+  ],
+  [
+   "Summer Break Soaps &quot;Archie&quot; with 26mm Big Cypress silvertip badger bulb",
+   14
+  ],
+  [
+   "Summer Break Soaps",
+   14
+  ],
+  [
+   "Declaration Bxx 26mm in Summer Break Soaps handle",
+   14
+  ],
+  [
+   "Summer Break Crofton w/ 26mm G5C 52mm loft",
+   14
+  ],
+  [
+   "Summer Break Soaps 26mm TnS TIP V9 Fan",
+   14
+  ],
+  [
+   "Summer Break \u201cRosalie\u201d w/ 28 mm TNS Tip V8",
+   14
+  ],
+  [
+   "Summer Break 26m SHD",
+   13
+  ],
+  [
+   "Summer Break Soaps \"Mood Indigo\" 28mm Maggard Synthetic",
+   13
+  ],
+  [
+   "Summer Break Soaps \"Naponee\" 26mm B3",
+   13
+  ],
+  [
+   "Summer Break Soaps  Otoe  Badger",
+   13
+  ],
+  [
+   "Summer Break Soaps Red",
+   13
+  ],
+  [
+   "Summer Break Soaps \"Elyria\" - TurnNShave v9 28mm badger",
+   13
+  ],
+  [
+   "Summer Break Soaps Springview Maggards G5A 28mm",
+   12
+  ],
+  [
+   "Summer Break Soaps 28mm DG B11",
+   12
+  ],
+  [
+   "Summer Break Garland W/28mm Elite High Mountain White Badger Badger",
+   12
+  ],
+  [
+   "Summer Break Soaps Murdock v25 Fanchurian Badger",
+   12
+  ],
+  [
+   "Summer Break Soaps Seneca 2BED",
+   11
+  ],
+  [
+   "[Summer Break Soaps Zuma Tower B10 28mm](https://i.imgur.com/eXTH5xu.jpg)",
+   11
+  ],
+  [
+   "Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot",
+   11
+  ],
+  [
+   "Summer Break Soaps Declaration Grooming B13  Badger",
+   11
+  ],
+  [
+   "Summer Break Soaps Springview 28mm Zenith Bleached",
+   11
+  ],
+  [
+   "Summer Break Soaps Barada 26mm 2-Band Fan",
+   11
+  ],
+  [
+   "Summer Break Soaps - Seneca - Synbad",
+   10
+  ],
+  [
+   "Summer Break Soaps 28mm Declaration B11",
+   10
+  ],
+  [
+   "Summer Break Soaps 26mm TnS TIP V9",
+   10
+  ],
+  [
+   "Summer Break Soaps *\"Burton\"* / 26mm G5 Fan Synthetic",
+   10
+  ],
+  [
+   "Summer Break soaps - Synthetic 26mm",
+   9
+  ],
+  [
+   "Summer Break Soap w/ Declaration Grooming B11",
+   9
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg)",
+   9
+  ],
+  [
+   "Summer Break handle w/ 28mm DG B11",
+   9
+  ],
+  [
+   "Summer Break Soaps Naper SHD  Badger",
+   9
+  ],
+  [
+   "Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot",
+   9
+  ],
+  [
+   "Summer Break Soaps *\"Burton\"* / Omega Pro 49 boar",
+   9
+  ],
+  [
+   "Summer Break  28mm DG B3 Badger",
+   9
+  ],
+  [
+   "Summer Break Soaps Cowles Boar/Badger",
+   9
+  ],
+  [
+   "Summer Break Soaps handle, 28mm Declaration Grooming",
+   9
+  ],
+  [
+   "Summer Breaks/Rad Dinosaur  \u201cHonesty\u201d 26mm High Mountain Rex Badger",
+   9
+  ],
+  [
+   "Summerbreak Soaps 26m SHD",
+   8
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard knot](https://i.imgur.com/Zk63C7Z.jpg) (from Mountain Laurel release PIF)",
+   8
+  ],
+  [
+   "Summer Break Soaps Rimmington  Badger",
+   8
+  ],
+  [
+   "Summer Break Soaps Handle w/ 28mm AP Shave Co Silksmoke Synthetic",
+   8
+  ],
+  [
+   "Summer Break Soaps 'Geneva' B16 28mm",
+   8
+  ],
+  [
+   "Summer Break Soaps Sheridan APShaveCo Synbad 26 mm",
+   8
+  ],
+  [
+   "Summer Break Soaps Kimball Synthetic",
+   8
+  ],
+  [
+   "Summer Break Soaps [Mountain Laurel](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)",
+   7
+  ],
+  [
+   "Summer Breaks Soaps SpringView G5A 28mm",
+   7
+  ],
+  [
+   "Summer Break Soaps &quot;Sabbatical&quot; Timberwolf",
+   7
+  ],
+  [
+   "Summer Break  Declaration Grooming B11 Badger",
+   7
+  ],
+  [
+   "Summer Break Soaps Elk horn",
+   7
+  ],
+  [
+   "Summer Break Soap \u201cDundy\u201d 26mm Motherlode",
+   7
+  ],
+  [
+   "Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot",
+   7
+  ],
+  [
+   "Summer Break Soaps 28mm Maggard Premium Boar",
+   7
+  ],
+  [
+   "Summer Break Soaps Crofton w/26mm TnS Tip V9 Badger",
+   7
+  ],
+  [
+   "Summer Break - GP B11",
+   7
+  ],
+  [
+   "Summer Break Soaps V3 28mm Odin&#39;s Beard",
+   6
+  ],
+  [
+   "Summer Break Soaps [Mountain Laurel (PIF)](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)",
+   6
+  ],
+  [
+   "Summer Break custom - Synthetic 24mm",
+   6
+  ],
+  [
+   "Summer Break Soaps Crofton 26mm G5C",
+   6
+  ],
+  [
+   "Summer Break Soaps Crofton 26mm AP MiG Hybrid",
+   6
+  ],
+  [
+   "Summer Break Soaps Barada 26mm Maggard 2-band Fan",
+   6
+  ],
+  [
+   "Summer Break Soaps \"Geneva\" 28mm B16",
+   6
+  ],
+  [
+   "Summer Break handle w/ 26mm AP Shave Co MiG",
+   6
+  ],
+  [
+   "Summer Break Soaps *\"Burton\"* / 26mm G5 fan synthetic",
+   6
+  ],
+  [
+   "Summer Break Soaps  Naper Maggard Badger SHD Badger",
+   6
+  ],
+  [
+   "Summer Break Soaps 28mm Griffith High Mountain HD Fan",
+   6
+  ],
+  [
+   "Summer Break Soaps Otoe 26mm SHD Badger",
+   6
+  ],
+  [
+   "Summer Break Soaps - unknown handle / 28 mm TurnNShave Tip Fan v9",
+   6
+  ],
+  [
+   "Summer Break - DeMaranville B15",
+   6
+  ],
+  [
+   "Summer Break - Kearney B10",
+   6
+  ],
+  [
+   "Summer Break Soaps &quot;Ogallala&quot; with 28mm B10",
+   5
+  ],
+  [
+   "Summer Break Soaps B11 26mm",
+   5
+  ],
+  [
+   "Summer Break *\"Seneca\"* \\- 26mm V10 Fanchurian",
+   5
+  ],
+  [
+   "Summer Break Soaps - Seneca - 2BED",
+   5
+  ],
+  [
+   "Summer Break soaps Custom - 26mm Maggard Synthetic knot",
+   5
+  ],
+  [
+   "Summer Break",
+   5
+  ],
+  [
+   "Summer Break Soaps  Badger",
+   5
+  ],
+  [
+   "Summer Break Soaps Decatur 28mm Maggard Premium Boar",
+   5
+  ],
+  [
+   "Summer Break Soaps w/ Maggard Mixed Badger/Boar",
+   5
+  ],
+  [
+   "Summer Break Soaps Decatur 26mm APSC Synbad Fan",
+   5
+  ],
+  [
+   "Summer Break Soaps 26mm Maggard 2-Band Fan",
+   5
+  ],
+  [
+   "Summer Break Soaps Ord w/ TNS Quartermoon",
+   5
+  ],
+  [
+   "Rad Dinosaur Creations x Summer Break Soaps - Courage - Resin Handle w/ Rad Dinosaur Creations - High Mountain Rex - 26mm Three-Band Badger Knot",
+   5
+  ],
+  [
+   "Summer Break Soaps [Mountain Laurel SBS/ London Razor (PIF)](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)",
+   4
+  ],
+  [
+   "[Summer Break Soaps McConaughy 26mm B11](https://imgur.com/a/KCeEeXK)",
+   4
+  ],
+  [
+   "Summer Break Soaps &quot;Cushing&quot; 24mm B3",
+   4
+  ],
+  [
+   "Summer Break Soaps *\"Crofton\"* / 26mm G5C",
+   4
+  ],
+  [
+   "Summer Break Soaps 26mm APSC MiG knot",
+   4
+  ],
+  [
+   "Summer Break Soaps \u2013 Seneca \u2013 Synbad",
+   4
+  ],
+  [
+   "AP Shave Co MiG Synthetic, Summer Break Soaps handle, borrowed from u/InfernalInternal",
+   4
+  ],
+  [
+   "Summer Break Soaps Napier 28mm Maggard Badger",
+   4
+  ],
+  [
+   "Summer Break Garland W/28mm Maggard G5 Synthetic",
+   4
+  ],
+  [
+   "Summer Break Soaps Hardy with 28mm Turn n Shave Shoat",
+   4
+  ],
+  [
+   "Summer Break Soaps Boyd DG B13 DG B13 Badger",
+   4
+  ],
+  [
+   "Summer Break Soaps Zuma Tower B10 28mm",
+   3
+  ],
+  [
+   "[Summer Break Soaps w 28mm B11](https://i.imgur.com/ad60ron.jpg)",
+   3
+  ],
+  [
+   "Summer Break B9A",
+   3
+  ],
+  [
+   "Summer Break Soaps 28mm B10",
+   3
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot (from SBS/London Razors tie-in PIF)](https://i.imgur.com/Zk63C7Z.jpg)",
+   3
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm](https://i.imgur.com/Zk63C7Z.jpg) Maggard B&W knot (from SBS/London Razors tie-in PIF)",
+   3
+  ],
+  [
+   "Summer Break Soaps &quot;SpringView&quot; 28mm G5A from u/wallygator88",
+   3
+  ],
+  [
+   "Summer Break Synthetic",
+   3
+  ],
+  [
+   "28mm B9A+ Summer Break Soaps &quot;Knox&quot;",
+   3
+  ],
+  [
+   "Summer Break Soaps &quot;Berwyn&quot; with Cashmere knot",
+   3
+  ],
+  [
+   "AMACK 26mm Big Cypress badger in Summer Break handle",
+   3
+  ],
+  [
+   "24mm Cashmere - Summer Break Soaps Cass",
+   3
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg)",
+   3
+  ],
+  [
+   "Summer Break Soaps &quot;Naponee&quot; x Declaration Grooming B3 26mm",
+   3
+  ],
+  [
+   "Summer Break Soaps handle + 24mm G5C",
+   3
+  ],
+  [
+   "Custom Summer Break Soaps Timberwolf",
+   3
+  ],
+  [
+   "Summer Break Soaps 26mm 2-Band Fan",
+   3
+  ],
+  [
+   "Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Badger Knot",
+   3
+  ],
+  [
+   "Summer Break Soaps w/ DG B3",
+   3
+  ],
+  [
+   "Summer Break Steinauer W/ BOTI 26mm Sweet Grape",
+   3
+  ],
+  [
+   "Summer Break Soaps - *Ord* w/ TnS Quartermoon",
+   3
+  ],
+  [
+   "Summer Break Soaps - B11 28mm Badger",
+   3
+  ],
+  [
+   "Summer Break Soaps - w/Maggard Silvertip 28mm Badger",
+   3
+  ],
+  [
+   "Summer Break Soaps  Elkhorn",
+   3
+  ],
+  [
+   "Rad Dino Creations x Summer Break Soaps - \"Resilience\" w/ RDC High Mountain Rex Silvertip Badger",
+   3
+  ],
+  [
+   "Summer Break Soaps \"Kindergarden\" / Declaration Grooming 26mm B10",
+   2
+  ],
+  [
+   "Summer Break Soaps &quot;Rimington&quot; 28mm / DG B11",
+   2
+  ],
+  [
+   "Summer Break Tilden (aka Hubble) w/ DG B11",
+   2
+  ],
+  [
+   "Summer Break Soaps V3 28mm Odin's Beard",
+   2
+  ],
+  [
+   "Summer Break Soaps Rimington / Declaration Grooming B11 28mm",
+   2
+  ],
+  [
+   "B10 Summer Break",
+   2
+  ],
+  [
+   "Summer Break Soaps - Mountain Laurel Handle, synthetic 26mm Maggard B&W knot (from SBS/London Razors tie-in PIF)",
+   2
+  ],
+  [
+   "Summer Break 26mm synthetic",
+   2
+  ],
+  [
+   "Summer Break Soaps &quot;Sabbatical&quot; 26mm Timberwolf",
+   2
+  ],
+  [
+   "Summer Break Soaps Boyd / Declaration Grooming B13 28mm",
+   2
+  ],
+  [
+   "Summer Break Soaps &quot;Boyd&quot; / Declaration Grooming B13 28mm",
+   2
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm](https://i.imgur.com/Zk63C7Z.jpg)",
+   2
+  ],
+  [
+   "Summer Break Soaps &quot;Springview&quot; 28mm G5 #TRICOLOR",
+   2
+  ],
+  [
+   "Summer Break Synthetic 26mm",
+   2
+  ],
+  [
+   "Summer Break Soaps w/ B10",
+   2
+  ],
+  [
+   "Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg) (from SBS/London Razors tie-in PIF)",
+   2
+  ],
+  [
+   "Summer Break Soaps Dustin w/ 27mm Oumo Tyrant T-3 XD",
+   2
+  ],
+  [
+   "Summer Break Soaps *Hopper* 28mm Boti SMF SHD Knot",
+   2
+  ],
+  [
+   "Declaration Bxx 26mm in Summer Break handle",
+   2
+  ],
+  [
+   "Summer Break Soaps Declaration grooming B10  Badger",
+   2
+  ],
+  [
+   "Summer Break Soaps DG B9A #SHD",
+   2
+  ],
+  [
+   "Summer Break Soaps - Custom",
+   2
+  ],
+  [
+   "Summer Break Badger B11",
+   2
+  ],
+  [
+   "Summer Break Soaps \u201cMood Indigo\u201d 28mm Synthetic",
+   2
+  ],
+  [
+   "Summer Break Soaps Barada 26mm 2-Band",
+   2
+  ],
+  [
+   "Summer Break Soaps ? / 26mm AP Shave Co. MiG synthetic",
+   2
+  ],
+  [
+   "Summer Break Soaps 26mm 2 band",
+   2
+  ],
+  [
+   "Summer Break Soaps - Boti NC",
+   2
+  ],
+  [
+   "Summer Break Soaps \"Council Bluffs\" 26mm AP Shave Co MiG",
+   2
+  ]
+ ]
+}

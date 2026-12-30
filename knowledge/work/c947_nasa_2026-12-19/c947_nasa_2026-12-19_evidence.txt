@@ -1,0 +1,126 @@
+Run 2026-12-19 ~15:06 CST — (928) N.A.S.A. line scope RESOLVED; watches
+=====================================================================
+Thread pulled: backlog (928) — TFS N.A.S.A. line scope: only Marte +
+Saturno, or more planets planned? (jadof lists exactly two; 2019 launch
+context unpinned). Plus standing store watches (478)/(756)/(e) and
+sub-watches (844)/(849)/(846), and rechecks (919)/(925).
+
+SOURCES USED
+- jadof TFS brand page (browser.open text fetch, crawled 2026-12-19
+  21:12 UTC): 16 fragrances listed; exactly TWO N.A.S.A. — Saturno and
+  Marte, both 2019. https://jadof.com/en/brand/tcheon-fung-sing
+- Parfumo 53-TFS audit pages (saved copy c931, re-read this run):
+  exactly two N.A.S.A. entries — New_Age_Shaving_Action__Marte.html and
+  New_Age_Shaving_Action__Saturno.html. Both: "released in 2019",
+  submitted by WiB, updated 2020-02-22, no ratings, no reviews.
+  Parfumo "still in production" is its default flag, not evidence.
+- ScentVerdict 14 (established c922/c926): only Saturno among the 14;
+  Marte absent (selection is partial, not a line roster).
+- Web search rounds: EN "TFS New Age Shaving Action Marte Saturno";
+  IT "Tcheon Fung Sing N.A.S.A. Venere Giove Luna dopobarba"; EN
+  "TFS Marte Saturno aftershave 2019 launch New Age shaving";
+  EN "New Age Shaving Action TFS shaving soap Marte Saturno line";
+  EN razorock "TFS Marte Saturno New Age Shaving Action". Zero trace
+  of any third planet (Venere/Giove/Luna/Mercurio/Terra/Urano/Nettuno/
+  Plutone) anywhere; RazoRock carries no N.A.S.A. products (its
+  Saturnia soap is a different product — established c924).
+- La Barbería (labarberiashop.com): 5.11 + 75th product pages (curl,
+  browser UA, HTTP 200) for the (919)/(925) rechecks; site search for
+  "nasa"/"marte"/"saturno" via the iqitsearch module returns a
+  JS-rendered shell with zero product titles in the text fetch —
+  NOT a negative, route incomplete; the three enumerations above
+  carry the verdict. labarberia.es is unreachable from this sandbox
+  (curl 000); the working domain is labarberiashop.com.
+- Dataset census, full corpus sotd_2016–2026_full.json (242,884 rows;
+  2026 file 18,884 rows, max 2026-12-17 — no new pull):
+  script output knowledge/work/c947_nasa_2026-12-19/nasa_census.txt.
+- Catalog shards (catalog/catalog_merged/*.json) for the Marte entries
+  + Barbose gap check.
+- Live B&M/CL/Stirling products.json (curl, browser UA, 2026-12-19
+  ~15:10 CST, all HTTP 200); diff script
+  c947_watchdiff_2026-12-19.py vs the 13:06 feeds; Stirling Scent
+  Descriptions page (curl -L, 615,187 bytes).
+
+FINDINGS (established unless noted)
+- (928) RESOLVED [catalog]: the N.A.S.A. line is TWO scents only —
+  Marte + Saturno, both launched 2019. Three independent enumerations
+  agree (jadof brand page: exactly 2 of 16; Parfumo 53: exactly 2 of
+  53; ScentVerdict 14: Saturno only, selection partial) and five
+  search rounds (EN + IT, planet names, RazoRock, launch context)
+  surface no third planet, no "planned" announcement, no maker
+  statement about the line's future. The "more planets planned?"
+  question is answered NEGATIVE on the available evidence: no third
+  planet exists or was ever announced. Re-open ONLY on a
+  retailer/fragrance-database listing naming another N.A.S.A. planet.
+  2019 launch context: pinned to the year only (jadof + Parfumo both
+  2019; WiB submitted both to Parfumo 2020-02-22). No launch
+  announcement, month, or maker statement surfaced — the exact
+  2019 month stays unpinned; low priority.
+- Line roster, formats [catalog]: Marte = soap + AS splash (both
+  VERIFIED catalog entries: soap/tcheon-fung-sing-nasa-marte,
+  aftershave/tcheon-fung-sing-nasa-marte; the soap entry's own
+  evidence note already records "Nasa is the TFS planetary line
+  (Marte/Saturno)"). Saturno = AS splash ONLY (no soap attested
+  anywhere; stays owed in the (484) harvest on bottle-photo evidence,
+  zero dataset rows, low priority). Neither is a wearable fragrance.
+- Dataset [catalog]: exactly 7 genuine N.A.S.A. rows, ALL Marte AS,
+  ALL one author (Environmental-Gap380, 2023-07-30 → 2024-10-02);
+  ZERO Saturno rows corpus-wide. The 33 notes-field "nasa" hits are
+  the space agency (YouTube links etc.); the only "Marte" notes hits
+  are Sensitive-Jump-3041's "Marte Monday" themed days (R.E.M.),
+  NOT the product. A bare "NASA" in a product field is the TFS line
+  (fold rule already in place via the Marte entries); a bare "NASA"
+  in notes is the agency unless a TFS product is named.
+- (919) RECHECKED — NO CHANGE [catalog]: 5.11 soap still Out of
+  Stock (schema.org OutOfStock; date_upd 2026-12-11 19:06:52
+  unchanged; qty field absent = 0); AS still In Stock (schema.org
+  InStock, qty 1, date_upd 2026-12-17 06:30:52 unchanged). Watch
+  continues. NOTE: the "out-of-stock" string in page HTML is CSS
+  noise — use the schema.org availability + the decoded
+  "quantity":N in the embedded product JSON, not a raw substring
+  search.
+- (925) RECHECKED — NO CHANGE [catalog]: 75th soap In Stock (qty 3,
+  date_upd 2026-10-01 17:14:52 unchanged); 75th AS Out of Stock
+  (qty 0, date_upd 2026-08-13 06:33:21 unchanged). Sold-out vs
+  delisted still unpinned; watch continues.
+- Watches [catalog]: (478) B&M NO CHANGE (90/45, zero flips; Ubrique
+  splash AVAILABLE $24.99; Spice + Seville splashes sold out).
+  (756) Stirling NO CHANGE (850/822, zero flips; Goron Spice bath
+  still sold out; Liguria + Rejuvenation baths still out; Peffercorn
+  all in stock; Discontinued tag set stable at 7). (e) CL NO CHANGE
+  (12 products, same four TBD titles, all available:true; stall ~8+
+  weeks). (844) Eggnog splash + soap still AVAILABLE on the bare
+  handles. (849) SB-129 EdT live + available; soap + splash still
+  delisted. (846) Scent Descriptions page NO CHANGE (615,187 bytes;
+  still "Last Updated: 11/14/2025").
+- Dataset: no new pull (max 2026-12-17). TFS first-use watches
+  (471)/(479) stand on the Dec 18 census — still ZERO genuine TFS
+  80th/75th aftershave rows; no recheck run.
+
+SIDE FINDING — new lead (947): the Barbose time-of-day TRIO [catalog]
+- La Barbería's TFS aftershave listing + the search-engine crawl show
+  a THIRD Barbose scent the (926) audit never covered: "TFS Barbosè
+  Pomeriggio After Shave 100 ml" (afternoon), alongside Mattino
+  (morning) and Sera (evening). jadof lists all three as separate
+  2019 entries (Mattino / Pomeriggio / Sera — filed under bare names,
+  no "Barbose" in the title; the line name comes from retailer copy).
+- Dataset: exactly ONE genuine Barbose row ever — "TFS - Mattino"
+  soap, Leccinum-scabrum, 2021-07-23. ZERO Sera rows, ZERO
+  Pomeriggio rows. ("Barbossa" hits are Grooming Cult, unrelated.)
+- Catalog: ZERO Barbose entries in any shard (no Mattino/Sera/
+  Pomeriggio in soap/aftershave/fragrance). Under the N-uses bar, no
+  entry is owed on dataset presence alone; Mattino is a 1-row watch
+  item, Sera/Pomeriggio are zero-row watch items. New lead (947):
+  Barbose trio catalog status — confirm the Pomeriggio bottle/label
+  (dopobarba wording) and whether the (484) TFS harvest queue
+  already covers Mattino/Sera; do NOT create entries on the
+  retailer listing alone.
+
+BACKLOG CHANGES: 1 resolved ((928)); 1 new lead (947). (919)/(925)
+rechecked, no change. (478)/(479)/(484)/(471)/(389) still open, plus
+the standing open list minus (928), plus (947); (761) parked,
+(778b) still open.
+REPORTING: Routine learning — no report (a two-scent line-scope
+resolution + no-change watches is catalog guidance recorded in the
+knowledge files, not a lineage/merge emergency, brand closure, or
+named-mystery solution beyond the already-flagged (928) thread).

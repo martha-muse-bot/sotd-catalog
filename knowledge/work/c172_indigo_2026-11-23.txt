@@ -1,0 +1,55 @@
+Evidence note — (c4-narrow-172) Indigo discontinuation announcement date
+Run 2026-11-23 ~09:06 CST (learner run; lineages.md Run 2026-11-23 ~09:06 section)
+
+QUESTION: exact date Ben / House of Mammoth announced Indigo's discontinuation.
+PRIOR STATE (2026-11-17 21:06 run, confirmed 2026-11-20 09:06): bracket
+(2025-06-04, 2025-06-05]; remaining routes = live-browser IG read (post
+unidentified) or the inbox-only email notice. Text routes IG-search and
+newsletter-search already closed 11-20.
+
+THIS RUN — independent re-derivation (scripts saved alongside):
+- c172_indigo_announce_2026-11-23.py — Apr 1–Jul 31, 2025, Indigo rows,
+  discontinuation/announcement patterns: 8 candidate rows, the same 7
+  discontinuation-relevant rows the 11-17 run found (Jun 5 B_S80 first
+  mention; Jun 9 ChrisDaBombz meme; Jun 11 partyman97_3; Jun 14 raymoonie;
+  Jun 16 tsrblke; Jun 25 raymoonie; Jun 30 Tetriside) + expoqeteer Jul 2.
+- c172_indigo_widen_2026-11-23.py — Mar–Apr 2025 widen: 0 rows; B_S80
+  May 20–Jun 15: Jun 4 (Indigo AS, no mention) + Jun 5 (the notice note).
+- c172_indigo_june4-6.py — ALL Indigo rows Jun 3–6, 2025: exactly 3.
+  Jun 4: B_S80 (Osma; HoM Indigo AS; Proraso Sensitive balm) and
+  throwa-waaaay (Indigo soap + Blugere, no discontinuation language) —
+  zero awareness. Jun 5: B_S80 "I'm still bitter about HoM sending out
+  notice that ~mood~ Indigo will be discontinued."
+  => bracket (2025-06-04, 2025-06-05] CONFIRMED, not narrowed further.
+- Fragrantica HoM Indigo page read live 2026-11-23:
+  https://www.fragrantica.com/perfume/House-of-Mammoth/Indigo-100433.html
+  Single review: Mikeltee 07/03/25 05:02 — "Its a crying shame that this
+  fragrance was recently discontinued... Indigo immediately sold out when
+  it was announced that it was going to be discontinued." Verbatim
+  confirmation of the 11-17 citation; no date pin.
+- HoM blog sitemap: https://houseofmammoth.com/sitemap_blogs_1.xml holds
+  exactly ONE URL (https://houseofmammoth.com/blogs/news, the index) —
+  no maker-blog announcement route exists. NEW route closure.
+- Wayback CDX for instagram.com/houseofmammoth* (2025-05-01–2025-07-01):
+  HTTP 503 "Temporarily Offline" this run — IG-profile CDX route blocked,
+  transient, NOT a closure; retry on a later run.
+- Web searches (IG post / meme / B&B / Sharpologist June 2025): noise only.
+
+CLARIFICATIONS (record in the open):
+- Tetriside Jun 30 ("I wish Instagram wasn't the default for wetshaving
+  news") is a GENERAL complaint, NOT evidence the announcement was on
+  Instagram — do not cite IG as the channel. (Flagged 11-17; re-affirmed
+  this run after I briefly read it as channel evidence.)
+- The descriptions-page "(discontinued)" tag bracket (2024-09-12,
+  2025-01-21] (Damocles run (266), 11-20) PREDATES the public notice:
+  the decision was made by Jan 2025 at the latest; the Jun 4–5, 2025
+  notice was the public announcement / last-chance. Never cite the tag
+  date as the announcement date.
+- B_S80's wording "sending out notice" suggests an email/newsletter
+  notice, but no archive copy surfaced (11-20 newsletter search +
+  this run's blog-sitemap check); the channel stays unpinned.
+
+VERDICT: (172) stays open on live-browser IG read (post unidentified;
+IG login wall likely) or the inbox-only email notice ONLY. All text-web
+routes exhausted. Do NOT re-run the dataset census — it has now been
+run three times (11-17, 11-20, 11-23) with the same result.

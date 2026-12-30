@@ -1,0 +1,108 @@
+ROTY winners 2020/2022/2023/2024 — evidence note, learner run 2026-11-21 ~05:06 CST
+Backlog: (c4-narrow-288) ROTY 2023 winner; (c4-narrow-289) ROTY 2020 winner.
+Bonus pins this run: ROTY 2022 winner (str8_razor), ROTY 2024 winner (BossHoggins10).
+
+CORPUS: sotd_2016–2026_full.json, 241,497 rows, max thread_date 2026-11-19 (unchanged).
+CATALOG: live catalog_merged shards read 2026-11-21 (verified ROTY soap entries exist for
+2020/2021/2022/2023/2024; ROTY 2025 entry owed; ROTY 2021 EdP entry owed).
+
+=== (288) ROTY 2023 winner = u/pridetwo — RESOLVED, ESTABLISHED ===
+Chain (four converging lines; no single line is an explicit "I won" from pridetwo):
+(a) EARLIEST USE: pridetwo first used the ROTY 2023 soap+EdP 2023-10-29 — one day BEFORE
+    the maker rocketk455 (2023-10-30) and before wyze0ne (label, 2023-11-01). The winner
+    gets the first tub; the maker keeps one and the label designer gets one.
+(b) POSSESSIVE: pridetwo 2025-06-07: "my roty release had something like 5 tubs made"
+    — "MY roty release", run size ~5 tubs.
+(c) PREDICTION: loudmusicboy, djudge LG Jul 29, 2023 thread: "Rookie of the year:
+    u/pridetwo will probably make it with u/tsrblke second place."
+(d) REVIEW (live-browser read, browser-task d7066f55, 2026-11-21 05:08–05:13 CST):
+    pridetwo's own review post (reddit 17jaunr, 2023-10-29) never says "I won" — his
+    disclosure says only that he spent ~$300 "to ensure my... posts would keep me in
+    contention for the ROTY prize". BUT the thread treats the scent as made custom FOR
+    him (jwoods23: "have a scent made custom for you! ... ROTY++"; rocketk455: "incredibly
+    happy that you and Mrs. Two enjoy it"). And the rival concedes: tsrblke, in the same
+    thread: "Ah I see now why I lost because I spent like $70, maybe 100". cowzilla3
+    jokes pridetwo "truly won this prize". Keyword searches (won/win/winner/prize/ROTY/tubs)
+    across all 58 comments: no "win"/"winner" hit from pridetwo himself; no tub count
+    anywhere in the thread.
+(e) J33pGuy13 (the other ROTY-2023-soap photographer, 2024-03-11) is NOT the winner:
+    his note says nothing about winning, and his use is 4.5 months after pridetwo's —
+    secondhand (PIF/smoosh) is the established channel for non-winner tubs
+    (Environmental-Gap380 2023-07-01: "Didn't get RoTY, but I did get a previous RoTY
+    soap in a PIF").
+SCENT (maker-corrected — pridetwo's own list is WRONG, do not cite it): rocketk455 in
+the review comments, in order of concentration: smoke, dirt, bourbon, oakmoss, hops.
+"The green tea is just the base, which is also in all SBS soaps." chronnoisseur42O:
+"no green tea whatsoever". pridetwo's listed "Green Tea, other Green Tea, maybe cream"
+is his unreliable nose — the maker correction outranks it.
+RUN SIZE: ~5 tubs (pridetwo 2025-06-07, "something like 5 tubs" — hedged, keep the hedge).
+
+=== (289) ROTY 2020 winner = u/K1986 — RESOLVED, ESTABLISHED (elimination + first receipt) ===
+(a) FULL ROOKIE RUN: K1986 posted 55 SOTDs in the LG 2020 window (2020-06-01 → 2020-07-30)
+    — he was a competing rookie, not a bystander.
+(b) EARLIEST NON-MAKER RECIPIENT: first ROTY 2020 soap+EdT use 2020-09-24 (scent notes
+    firsthand: passion fruit / green tea / oakmoss / cedar; "Really enjoy the EdT that I
+    got along in the package" — prize-package language). Only rocketk455 (maker, EdP
+    2020-09-08) precedes him. 9 ROTY 2020 rows total, heaviest user.
+(c) ELIMINATION: the ROTY 2020 soap's only other authors are rocketk455 (maker),
+    wyze0ne (label designer, first use 2023-02-11) and chronnoisseur42O (2025-06-25) —
+    none is a plausible winner. K1986 is the only rookie among the recipients.
+CAVEAT (stated, not hidden): no explicit "I won" statement from K1986 was found in his
+notes, and no LG 2020 awards announcement surfaced in web search (Sharpologist LG page
+notes the 2020 edition had 174 participants / 3,722 SOTDs / 63 prize winners, but names
+no ROTY winner). Re-open only on an awards post naming the winner.
+SCENT: passion fruit / green tea / oakmoss / cedar (K1986 2020-09-24 firsthand; EdT dries
+down to cedar + oakmoss). Tub lid: "ROOKIE OF THE YEAR / LATHER GAMES 2020 / PRESENTED
+BY u/steelersroc86 & SUMMER BREAK SOAPS" (catalog evidence, imgur VHKrI1r, source post
+reddit j60ntk, K1986 2020-10-06).
+
+=== BONUS: ROTY 2022 winner = u/str8_razor — ESTABLISHED (explicit dedication) ===
+J33pGuy13 2022-09-18, firsthand: "This shave is dedicated to /u/str8_razor who won ROTY
+this year for the Lather Games." str8_razor himself has ZERO ROTY rows in the corpus —
+he gave his soap away (he sent J33pGuy13 the sample with a Rubberset handle proxy-ship).
+TRAP: the same note calls the sample "some NOS soap that is basically scentless" — that
+line describes the sample str8_razor sent, and sits oddly against a scented SBS soap;
+the winner claim is in a separate, unambiguous sentence and stands. The ROTY 2022 scent
+profile itself is UNPINNED (new narrow lead (292)).
+First ROTY 2022 users: wyze0ne 2022-09-03 (EdP only), rocketk455 2022-09-06,
+J33pGuy13 2022-09-18 (soap, from str8_razor), oswald_heist 2025-05-21.
+
+=== BONUS: ROTY 2024 winner = u/BossHoggins10 — ESTABLISHED (scent-picker = winner) ===
+(a) brokenjaw622 2024-09-20, firsthand: "I'm one of the lucky few to receive a ROTY 2024
+    Soap... The scent notes that u/BossHoggins10 picked out really play nice with each
+    other." The winner chooses the scent (established annual pattern).
+(b) BossHoggins10's OWN words, 2025-06-07: "I was super excited last year to learn that
+    my scent profile was chose[n] last year and that I was going to be receiving a tub
+    of ROTY 2024." + "HOW ABOUT ONLY SIX TUBS EVER MADE???" (leaked R&D files) —
+    ROTY 2024 run size = 6 tubs.
+(c) SCENT: lemon, lavender, cardamom, vetiver (BossHoggins10 2025-06-07; bmac92
+    2024-09-24 independently: "lavender is the first note I get, with the vetiver...").
+    Closest match per BossHoggins10: Catie's Bubbles V EdP (same lavender/cardamom/vetiver).
+(d) Presenter = J33pGuy13 (2024 tub lid: "Presented by u/J33pGuy13"; BossHoggins10
+    2024-09-20: "thank you u/J33pGuy13 for putting this altogether"; brokenjaw622 same).
+(e) NEGATIVE: Bacconchop — the Jun 29, 2024 djudge-thread prediction ("ROTY: Bacconchop",
+    MudAccording) — has ZERO dataset rows. Prediction-only name; retired as a candidate.
+    The other Jun 29 ROTY-tag completers (bmac92, BossHoggins10, brokenjaw622) are the
+    real contenders, and the scent-picker settles it.
+
+=== WINNER TABLE (all years now pinned) ===
+2020 K1986 (passion fruit/green tea/oakmoss/cedar; presenter steelersroc86)
+2021 jwoods23 (cedar/rosemary/bergamot/galbanum; 4 tubs; presenter steelersroc86)
+2022 str8_razor (scent unpinned; presenter unpinned)
+2023 pridetwo (smoke/dirt/bourbon/oakmoss/hops; ~5 tubs; presenter unpinned)
+2024 BossHoggins10 (lemon/lavender/cardamom/vetiver; 6 tubs; presenter J33pGuy13)
+2025 coco_for_cocoapuffs (scent PARTIAL: raspberry subtle + woody + clean; presenter unpinned)
+Catalog: verified soap entries exist for 2020–2024; EdP entries: 2021 owed, 2025 owed.
+Presenters: steelersroc86 (2020, 2021), J33pGuy13 (2024). 2022/2023/2025 presenters unpinned.
+
+=== METHOD NOTES ===
+(1) The winner-chooses-the-scent pattern is the identification key: when a poster is
+named as the scent-picker ("picked out", "my scent profile was chosen"), that IS the
+winner — as strong as an explicit "I won" (BossHoggins10 2024 proves the pattern
+against his own words). (2) A review post's disclosure ("in contention for the prize")
+is not a win claim — read the whole thread: the rival's concession (tsrblke "why I lost")
+and the maker's "made custom for you" carry the verdict. (3) A prediction naming a
+non-poster (Bacconchop, zero corpus rows) is noise — check the name in the dataset
+before treating a prediction as a candidate. (4) A poster's own scent-note list can be
+wrong — when the maker corrects it in the comments, the maker wins (pridetwo green tea
+vs rocketk455 smoke/dirt/bourbon/oakmoss/hops).

@@ -1,0 +1,13 @@
+total rows: 241497 | max thread_date: 2026-11-19
+
+== dammusi == field_hits=840 distinct_rows=598 authors=41 years=['2023', '2024', '2025', '2026'] last=2026-11-16
+  by field: {'fragrance': 298, 'soap': 312, 'aftershave': 212, 'brush': 18}
+  top strings: [('House of Mammoth – Dammusi', 259), ('House of Mammoth - Dammusi - Eau de Parfum', 148), ('House of Mammoth - Dammusi', 113), ('House of Mammoth  - Dammusi', 101), ('House of Mammoth - Dammusi - Soap', 23), ('House of Mammoth - Dammusi - Aftershave', 15), ('House Of Mammoth - Dammusi - Soap', 13), ('House of Mammoth Dammusi', 11), ('House Of Mammoth - Dammusi - Aftershave', 11), ('Houe of Mammoth Dammusi', 10), ('Chisel & Hound HoM Dammusi 26mm V19 Fanchurian', 9), ('House of Mammoth - Dammusi Splash', 7)]
+
+== smash == field_hits=1016 distinct_rows=748 authors=78 years=['2022', '2023', '2024', '2025', '2026'] last=2026-11-16
+  by field: {'soap': 389, 'aftershave': 392, 'fragrance': 130, 'brush': 105}
+  top strings: [('House of Mammoth - Smash', 315), ('House of Mammoth – Smash', 120), ('Mammoth x Voigt & Cop Smash 28mm VC01 Super Badger', 94), ('House of Mammoth - Smash Splash', 69), ('House of Mammoth – Smash (Splash) | House of Mammoth – Smash (Balm)', 31), ('House of Mammoth/Barrister and Mann - Smash', 26), ('House of Mammoth  –  Smash', 24), ('House of Mammoth - Smash Splash | House of Mammoth - Smash Balm', 16), ('House of Mammoth - Smash - Soap', 13), ('House of Mammoth Smash', 13), ('House Of Mammoth x Barrister And Mann - Smash - Aftershave', 10), ('House of Mammoth - Smash Splash | House of Mammoth - Smash balm', 9)]
+
+== uitwaaien == field_hits=257 distinct_rows=166 authors=30 years=['2023', '2024', '2025', '2026'] last=2026-10-28
+  by field: {'fragrance': 61, 'soap': 91, 'aftershave': 104, 'brush': 1}
+  top strings: [('House of Mammoth - Uitwaaien', 109), ('House of Mammoth – [Uitwaaien](https://imgur.com/guFVZ84)', 43), ('House of Mammoth – [Uitwaaien](https://imgur.com/347Cbxb)  (Splash)', 42), ('House of Mammoth - Uitwaaien - Soap', 7), ('House of Mammoth - Uitwaaien - Splash', 6), ('House of Mammoth – Uitwaaien', 6), ('HoM Uitwaaien', 3), ('House of Mammoth Uitwaaien', 3), ('House of Mammoth - Uitwaaien - Shaving Soap', 3), ("House of Mammoth - Uitwaaien A/S | Thayer's Concoction | Cold River Soapworks - ", 2), ('House Of Mammoth - Uitwaaien - Soap', 2), ('House Of Mammoth - Uitwaaien', 2)]

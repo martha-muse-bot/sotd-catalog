@@ -1,0 +1,120 @@
+== Bonafide / Oud Sigma handle presence ==
+  bonafide-50ml-eau-de-toilette: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  bonafide-5ml-eau-de-toilette-sample-cologne: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  bonafide-aftershave-splash: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-aftershave-splash-2oz: 2023-08-10 -> 2023-08-10 n=1
+     2023-08-10
+  bonafide-bath-soap: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-beard-balm: 2025-10-22 -> 2026-03-02 n=4
+     2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-beard-balm-1-2oz: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  bonafide-beard-balm-2oz: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  bonafide-beard-pre-shave-oil: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-body-lotion: 2025-10-22 -> 2026-03-02 n=4
+     2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-candle: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-conditioner-bar: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-eau-de-toilette: 2025-10-22 -> 2026-03-02 n=4
+     2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-post-shave-balm: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-shampoo-bar: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-shave-soap: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-shave-soap-3oz: 2023-08-10 -> 2023-08-10 n=1
+     2023-08-10
+  bonafide-solid-cologne: 2024-11-08 -> 2026-03-02 n=6
+     2024-11-08,2025-08-18,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  bonafide-solid-cologne-jar: 2026-01-23 -> 2026-03-02 n=2
+     2026-01-23,2026-03-02
+  bonafide-wax-melt: 2023-08-10 -> 2026-03-02 n=6
+     2023-08-10,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-50ml-eau-de-toilette: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  oud-sigma-5ml-eau-de-toilette-sample-cologne: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  oud-sigma-aftershave-splash: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-aftershave-splash-2oz: 2023-08-10 -> 2023-08-10 n=1
+     2023-08-10
+  oud-sigma-bath-soap: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-beard-balm: 2025-10-22 -> 2026-03-02 n=4
+     2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-beard-balm-1-2oz: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  oud-sigma-beard-balm-2oz: 2024-11-08 -> 2024-11-08 n=1
+     2024-11-08
+  oud-sigma-beard-pre-shave-oil: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-candle: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-conditioner-bar: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-eau-de-toilette: 2025-07-04 -> 2026-03-02 n=6
+     2025-07-04,2025-08-18,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-post-shave-balm: 2024-11-08 -> 2026-01-23 n=4
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23
+  oud-sigma-shampoo-bar: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-shave-soap: 2024-11-08 -> 2026-03-02 n=5
+     2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  oud-sigma-solid-cologne: 2024-11-08 -> 2026-01-23 n=5
+     2024-11-08,2025-08-18,2025-10-22,2025-12-06,2026-01-23
+  oud-sigma-solid-cologne-jar: 2026-01-23 -> 2026-03-02 n=2
+     2026-01-23,2026-03-02
+  oud-sigma-wax-melt: 2023-08-10 -> 2026-03-02 n=6
+     2023-08-10,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+
+== D-503 in live feed? == []
+== SB-129 in live feed? == [('sb-129-eau-de-toilette', '2022-11-22', '2026-02-20')]
+
+== WEAK-scent sibling live records (created/published) ==
+  arance-mandarini: 2 live
+     ('arance-mandarini-eau-de-toilette-cologne', '2023-11-21', '2026-03-20', True)
+     ('arance-mandarini-solid-cologne-jar', '2026-01-16', '2026-09-17', True)
+  banana-taffy: 0 live
+  ben-franklin: 1 live
+     ('ben-franklin-witch-hazel-aloe', '2017-07-26', '2026-06-16', True)
+  coconut-lime: 0 live
+  dunshire: 1 live
+     ('dunshire-eau-de-toilette', '2018-10-18', '2025-08-25', True)
+  glacial-wintergreen: 1 live
+     ('glacial-wintergreen-witch-hazel-aloe', '2017-07-27', '2022-04-29', True)
+  hipster: 1 live
+     ('hipster-eau-de-toilette', '2019-02-10', '2025-08-25', True)
+  island-man: 3 live
+     ('island-man-beard-balm', '2024-03-13', '2026-03-20', True)
+     ('island-man-eau-de-toilette', '2018-09-14', '2026-03-20', True)
+     ('island-man-solid-cologne-jar', '2026-01-16', '2026-03-20', True)
+  lime: 1 live
+     ('lime-witch-hazel-aloe', '2024-06-27', '2024-06-27', True)
+  outdoor-man: 3 live
+     ('outdoor-man-beard-balm', '2026-09-17', '2026-09-18', True)
+     ('outdoor-man-eau-de-toilette-cologne', '2023-11-21', '2025-08-05', True)
+     ('outdoor-man-solid-cologne-jar', '2026-01-16', '2026-01-16', True)
+  saguaro-blossom: 0 live
+  scarn: 2 live
+     ('scarn-eau-de-toilette', '2020-11-25', '2025-08-25', True)
+     ('scarn-solid-cologne-jar', '2026-01-16', '2026-01-16', True)
+
+== Scent Descriptions: new norm 45281 chars, old norm 45202 chars, identical=False
+  Bonafide: present at 23026
+     ...he scent. Fragrance Oil - Seasonal-Fall Shop Autumn Glory + Bonafide If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme...
+  Oud Sigma: present at 26524
+     ...y Tom Ford's Ombre Leather. Fragrance Oil Shop Oro Valley + Oud Sigma You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Fragrance Oil Shop Our Sigma + Outdoor Man Our latest in the "Man" line of scents based on pop...
+  Cool Blue: ABSENT
+  D-503: present at 24723
+     ...grance/Essential Oil - Seasonal-Winter Shop Christmas Eve + D-503 With a fresh blend of citrus and lavender, followed by a mixture of floral/earthy notes in the middle like geranium, rose, dried fruit, and oakmoss. The base of this is woody with a blend of sandalwood, evernyl, and tonka. It's a very instensely masculine cologne scent inspired by Legend by Mo...
+  SB-129: ABSENT
+saved c862_scent_desc_text.txt

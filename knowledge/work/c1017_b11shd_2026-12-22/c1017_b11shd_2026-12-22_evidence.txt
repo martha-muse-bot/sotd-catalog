@@ -1,0 +1,151 @@
+# (1016) "B11 SHD" — RESOLVED 2026-12-22 ~06:06 EST
+Learner run 2026-12-22 ~06:06 EST. Census scripts:
+knowledge/work/c1017_b11shd_2026-12-22/c1017_b11_census.py (+ .txt),
+c1017_b11shd_target.py (+ .txt), c1017_rimington_count.py (+ .txt).
+Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20 (no new pull).
+
+## Verdict (both halves of (1016) resolved)
+1. **"B11 SHD" is NOT a distinct knot, and the gloss is NOT single-poster.**
+   SHD on a DG B-batch knot is a poster-applied density descriptor
+   (Super High Density, borrowed from the Maggard SHD knot line), never
+   a DG product or batch variant. Catalog: fold "B11 SHD" strings into
+   the B11 knot; never create a "B11 SHD" knot entry.
+2. **Ramjet615's handle-less B11 strings ARE his Rimington written
+   short** (author-scoped fold). His Elkhorn is ruled out — it is a
+   boar brush (28mm Maggard Boar), never B11.
+
+## Census 1 — B11+SHD in the brush field: 12 rows / 6 authors
+- Ramjet615 7: "Declaration Grooming Never Say Dye B11 SHD Badger" x4
+  (2024-04-17, 2024-04-22, 2024-06-20 x2); "Declaration Grooming Never
+  Say Dye B11 #SHD" x1 (2022-06-16); "Summer Break Soaps B11 SHD
+  Badger" x1 (2025-06-06); "Summer Break Soaps Rimmington B11 SHD
+  Badger" x1 (2025-11-05).
+- Scorpio93x 1: "Declaration grooming B11 28mm Snowblivion #FAN #SHD
+  #TWOBAND". OBeardWanKenobe 1: "Declaration Grooming B11 Blood of
+  Kings #FAN #SHD #TWOBAND". raymoonie 1: "Summer Break Soaps handle
+  with DG B11 Knot #FRANKENBRUSH #SHD". ChrisDaBombz 1: "Dogwood
+  Handcrafts w/ Declaration Grooming B11 Knot #SHD #FRANKENBRUSH"
+  (djudge LG2024, 2024-06-25). jwoods23 1: "Dogwood W/28mm DG B11
+  Badger $SHD $RESIN $FRANKENBRUSH".
+- Years: 2022: 3, 2024: 6, 2025: 3. The c1016 "single-poster" premise
+  is refuted — 6 authors, and the non-Ramjet615 uses are all
+  hashtag/$-tag forms.
+
+## Why SHD is a descriptor, not a variant (five legs)
+(a) SAME-BRUSH evidence: Ramjet615 writes his NSD Jefferson brush as
+plain "B11" (10+ rows, 2021) AND as "B11 #SHD" (2022-06-16) AND as
+"B11 SHD Badger" (2024). His 2022-06-16 note: "B11 is an under rated
+batch, IMHO" + "Broosh = $405" — B11 is a batch; SHD is a tag he
+added later to the same brush.
+(b) HASHTAG FORMS: #SHD / $SHD cluster with #FAN #TWOBAND
+#FRANKENBRUSH / $Silvertip $RESIN — My Shave Den app metadata tags
+(shape + density + hair type + handle provenance), not product names.
+djudge LG2025 shows the same $ pattern on another batch: "Declaration
+Grooming Washington Blood of Kings B3 $Silvertip $SHD".
+(c) NOT B11-SPECIFIC: posters gloss other DG batches the same way —
+"Declaration Grooming B14 Washington 'Envy' SHD Badger" x14,
+"B15 'Artisan's Choice' SHD Badger" x9, "DG B3 SHD Badger" (Heritage
+Ever-Ready 500e, x11). SHD travels across batches = generic density
+descriptor.
+(d) MAKER-SIDE: DG batches are B# only — B&B 636334: "Scott at
+Declaration Grooming gives each batch a B#, and they are only
+available until the batch runs out"; B&B 583361 (2021): "B11 was just
+released this past week... B11 has a nice amount of gel". No DG "SHD"
+product exists anywhere in search. Dogwood's knot menu lists "SHD
+Badger" as a Maggard-sourced ready-made knot ($40-$80 by size),
+separate from "Declaration Grooming Badger" — in the trade, SHD is
+the Maggard line; posters borrow the term.
+(e) SHD = Super High Density is already established in glossary.md
+(Maggard; also Oumo's maker-confirmed SHD as a density grade, 2026-12-12).
+
+## Census 2 — Rimington family: 25 rows, ALL Ramjet615, 2021-02-20 -> 2025-11-05
+- Spellings: Rimington (single m) 13, Rimmington (double m) 11,
+  Remington 1. Maker spelling is single-m "Rimington" (Wayback
+  2020-11-12 first batch list); Ramjet615's double-m is his own
+  variant. The (805) "11 rows" counted single-m only — superseded.
+- 17 rows name the B11 knot; 8 are "Rimmington Badger" with no knot
+  named (the knot-less form is double-m in all 8).
+- Ramjet615 SBS+B11 rows: 22 total = 17 named Rimington + 5
+  handle-less (2021-10-31 "Summer Break Soaps 28mm / Declaration
+  Grooming B11"; 2022-03-31 "Summer Break Soaps / Declaration
+  Grooming B11"; 2022-09-20 same with 28mm; 2025-05-02 "Summer Break
+  Soaps DG B11 Badger"; 2025-06-06 "Summer Break Soaps B11 SHD
+  Badger"). His ONLY SBS handle carrying a B11 knot is the Rimington
+  (17/17 named-handle B11 rows).
+- PARALLEL (same author, same habit): his Boyd takes B13/B14 — 11
+  handle-less "Summer Break Soaps Declaration Grooming B13 Badger"
+  rows + 1 "DG B13 Badger", all Boyd when named. Handle-less =
+  his shorthand for a known handle, twice over.
+- ELKHORN RULED OUT: 29 Elkhorn rows, ALL boar — "Elk Horn 28mm
+  Boar" x17, "Elk horn" x7, "Elkhorn" x3, '"Elkhorn" / 28mm Maggard
+  Boar' x2. Zero B11. The 2025-06-06 handle-less B11 string shares
+  the exact "B11 SHD Badger" gloss with the 2025-11-05 "Rimmington
+  B11 SHD Badger" row — same brush, five months apart.
+- Residual: a second unnamed SBS/B11 handle of his has zero positive
+  evidence; the fold is author-scoped, high confidence, not certain.
+
+## Census 3 — DG batch table tail (bonus, spins lead (1018))
+- B16: 756 rows (Dogwood/DG B16 26mm dominant). B17: 42 rows
+  ("Declaration Grooming B17" x7, "DG B17" x4, "DG Vaster w/ B17"
+  x7). B18: 255 rows ("Declaration Grooming LG 2024 Prize B18" x71,
+  Dogwood hybrid / DG B18 28mm x89). The damnfineshave B2-B17 batch
+  list is corroborated; batches run to at least B18. The
+  hardware_lore.md batch table (ends B11 2021) wants a B12-B18
+  extension pass — lead (1018), not done this run.
+
+## Web sources used
+- B&B 583361 "Declaration Grooming Knot Differences?" (B11 release
+  week 2021; B9A/B10/B11 gel comparison; "b mean batch").
+- B&B 636334 "Declaration Grooming Knot/Brush Reviews" (B# = batch,
+  runs out; Scott signs batch number on handle base; B11 "untreated
+  badger at its best"; B14/B16 comparisons).
+- damnfineshave "UPDATED: B17 Declaration Grooming Vis-a-vis B2-16
+  Releases" (batch list B2-B17; B11 in the legendary set).
+- djudge.me LG2024 post 124/14 (ChrisDaBombz B11 #SHD #FRANKENBRUSH)
+  and LG2024 post 118/14 (Ramjet615 NSD B11 SHD Badger, 2024-06-20)
+  and LG2025 post 165/25 (Ramjet615 SBS B11 SHD Badger, 2025-06-06;
+  also B3 $Silvertip $SHD).
+- Dogwood Handcrafts brushes page (SHD Badger = Maggard ready-made
+  knot, priced by size; DG Badger = separate knotting-service option).
+- "Rimington Nebraska town" search: no such municipality — the only
+  Nebraska Rimington is Dave Rimington the person (Huskers.com,
+  Rimington Trophy; already recorded in hardware_lore.md (805) as
+  LEAD-strong; this run adds nothing new except confirming the
+  town-negative still holds and that "Redington, Nebraska" (Morrill
+  County) is a different place — never conflate).
+
+## Watches (live feeds 2026-12-22 ~06:06 EST, diffed vs 04:06 feeds)
+- (478) B&M: NO CHANGE — 90 products / 45 avail, zero flips. Spice
+  splash avail $24.99; Seville splash OUT (handle seville-aftershave);
+  Ubrique splash avail $24.99; Lavanille sample avail
+  (shaving-soap-sample-lavanille — the only soap sample in).
+- (756) Stirling: NO CHANGE — 850 / 818, zero flips. Goron Spice
+  soap/splash/balm/EdT in, bath out; Liguria all 5 in except bath out;
+  Peffercorn all 5 in; Rejuvenation soap in, bath out; SB-129 EdT
+  live (handle sb-129-eau-de-toilette).
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, all avail; same
+  four TBD titles (admiral / envoi / can't-stand-the-rain /
+  sunrise-on-lasalle, handles *-eau-de-toilette) still listed, all
+  available:true.
+- SBS: NO CHANGE — 66 / 46.
+- (961) gatsby.sg shaving page: 31,841 bytes, byte-identical to Dec
+  20/21; gel still prints 185g.
+- Method note: the 04:06 feeds live in c1016_gp_2026-12-22/watches/,
+  not work/ root — the first watchdiff run failed on the wrong path
+  and was fixed; also the show() handles in prior runs differ
+  (seville-aftershave, shaving-soap-sample-lavanille,
+  sb-129-eau-de-toilette, *-eau-de-toilette) — use the real handles
+  from the feed, not the guessed ones.
+
+## Dataset
+No new pull (max thread_date 2026-12-20; 2026 file 18,991 rows).
+Notes-mining slice: not run this run (no new rows to mine).
+
+## New narrow leads
+- (1017) Ramjet615's "Summer Break Soaps SHD Badger" (1 row, no knot
+  or handle named) — which of his Maggard-SHD handles (Naper? Otoe?
+  Blue?) — likely unresolvable; record as ambiguous, never fold.
+- (1018) DG batch table extension: B12–B18 dates/notes — the
+  hardware_lore.md batch table ends at B11 (2021); dataset has B16
+  756 rows, B17 42, B18 255 (incl. LG 2024 Prize B18). Worth a
+  batch-dating pass before validators meet bare "B18" strings.

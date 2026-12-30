@@ -1,0 +1,19 @@
+total rows: 241497 | max thread_date: 2026-11-19
+Branch: field_hits=18 distinct_rows=14 authors=6 years=['2018', '2019', '2020', '2023', '2024', '2026'] last=2026-11-03
+by field: {'soap': 6, 'aftershave': 4, 'brush': 1, 'fragrance': 1, 'razor': 6}
+top strings:
+  4x 'PAA Olive Branch'
+  1x 'PAA Olive Branch AS'
+  1x 'Crown King Olive Branch | 21'
+  1x 'Olive Branch AS'
+  1x 'PAA Olive Branch | PAA Olive Branch'
+  1x 'PAA Olive Branch (for science) | 5/29.'
+  1x 'Rubberset 153 / Maggard&#39;s Synthetic 22mm | This was my first PIF win.  [It was from Feb 2017](ht'
+  1x 'Lush - The Olive Branch Shower Gel'
+  1x 'Kenneth Cole – Mankind Rise EdT | Eucalyptus in everything. Bonus Eucalyptus fun fact: Eucalyptus is'
+  1x 'Leaf - The Branch Single-Edge'
+  1x 'Leaf - The Branch Single Edge Razor'
+  1x 'Leaf - Branch Single-Edge Safety Razor'
+  1x 'Leaf - The Branch'
+  1x 'Leaf- Branch'
+  1x 'Leaf - Branch'

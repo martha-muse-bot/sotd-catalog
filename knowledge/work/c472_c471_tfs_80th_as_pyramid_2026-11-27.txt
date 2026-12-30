@@ -1,0 +1,26 @@
+# Evidence note — (c4-narrow-472) TFS 80th aftershave scent-pyramid discrepancy; (471) dataset watch
+Run 2026-11-27 ~05:06 CST. Files: this note; page captures via browser.open (La Barbería 80th aftershave re-read live 2026-11-27; mijnbaard.nl 80th aftershave page live 2026-11-27); census in-run (no file saved — rerun is one command).
+
+## (472) RESOLVED — the aftershave shares the SOAP's scent pyramid; the La Barbería bullet list is the outlier [catalog]
+
+The discrepancy (from the 03:06 run): La Barbería's 80th aftershave page carries TWO different pyramids —
+- short "Pirámide olfativa" bullets: top "cítricos frescos, bergamota"; heart "lavanda, especias suaves, flores blancas"; base "maderas nobles, ámbar, almizcle".
+- prose ("Fragancia:"): top orange + bergamot; heart vanilla + iris + anise + ylang-ylang + rose; base oakmoss + cedarwood (= the soap pyramid verbatim).
+
+Second source found: mijnbaard.nl lists the TFS Aftershave 80 Anniversary 100 ml as its OWN product (not just a mention on the soap page):
+- URL: https://www.mijnbaard.nl/scheren/aftershave/tfs-aftershave-80-anniversary-100ml.html?v=6583
+- €19.95, InStock (La Barbería €19.90 — same price band, two live listings).
+- Prose + structured "Geurprofiel" BOTH give: Topnoten Sinaasappel (orange) + Bergamot; Hartnoten Vanille, Iris, Anijs, Ylang-ylang, Roos; Basisnoten Eikenmos (oakmoss) + Cederhout (cedarwood).
+
+VERDICT: the aftershave's pyramid IS the soap's pyramid (orange/bergamot; vanilla/iris/anise/ylang-ylang/rose; oakmoss/cedarwood) — corroborated by two independent retailers (La Barbería prose + mijnbaard prose AND structured list) and the SSR soap page. The La Barbería bullet list (lavender/soft spices/white flowers; noble woods/amber/musk) is corroborated NOWHERE — retailer filler copy, never cite it for the 80th scent. Note the bullets' "amber/musk" base also echoes the SV 80th base (ambergris/vanilla) — the bullet writer may have been looking at the wrong 80th; do not assert that mechanism, just the non-corroboration.
+
+Catalog guidance: the owed aftershave entry (466) carries the soap pyramid; record the La Barbería bullet variant as a retailer-copy trap, not a second scent. The mijnbaard listing is a SECOND live retail source for the entry (stronger than the 03:06 "La Barbería + mijnbaard mention" footing). Side corroboration: mijnbaard's page also says "Italiaans vakmanschap sinds 1945" — one more 1945 voice.
+
+INGREDIENTS still open: mijnbaard lists NO ingredients, so the La Barbería aftershave-page INCI (= the soap's INCI verbatim) remains uncited — still do not cite it as the aftershave's formula.
+
+Negative checks that failed to find a second listing (why it took a targeted query): exact-phrase web searches return only the Saponificio Varesino 80th aftershave (a real, different product); Barbieri Uniti (TFS's worldwide distributor) has no 80th aftershave page surfaced by search (products.json 404 — not Shopify; their 5/11 aftershave page shows they DO publish full pyramids, so a BU 80th page would have settled it — none found); SSR carries the 80th soap only (no aftershave page found). Method note: the mijnbaard listing surfaced only on an Italian-language query ("TFS 80 anniversario aftershave 100 ml lavanda muschio ambra") — the Dutch listing is indexed under Italian search terms; try the retailer's own language AND the product's home language.
+
+## (471) RECHECKED — still ZERO TFS 80th aftershave rows
+- Full-corpus census (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25): 34 "80"+TFS/anniversary hits — 22 Saponificio Varesino 80th + TFS 80th soap still exactly 1 row (geneaut 2026-08-07). ZERO TFS 80th aftershave rows. Watch continues.
+
+## (468) Credenal — NOT touched this run (live-browser Wayback routes only; per charter, logged, not attempted)

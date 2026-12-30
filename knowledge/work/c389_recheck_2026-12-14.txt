@@ -1,0 +1,64 @@
+Evidence note — (c4-narrow-389) Stirling balm/oil price-change timing, CDX recheck
+Run 2026-12-14 ~07:06 CST (learner run)
+
+QUESTION: pin the Stirling balm/oil price-change timing with a Wayback
+snapshot between Jul 8 and Dec 2026 (bracket 2025-06-20 -> 2026-12-14;
+Jul 8, 2026 bulk re-publish is the working attribution). Last rechecked
+2026-11-27 (window Jul 8 -> Nov 27 empty for both Executive Man handles;
+balm_window needed a retry). Captures can land late, so re-check.
+
+METHOD: Wayback CDX exact-handle queries, window 2026-07-08 -> 2026-12-14:
+- stirlingsoap.com/products/executive-man-beard-pre-shave-oil -> []
+- stirlingsoap.com/products/executive-man-post-shave-balm -> []
+WIDENED NET this run (new): a second scent pair, same window:
+- stirlingsoap.com/products/sandalwood-beard-pre-shave-oil -> []
+- stirlingsoap.com/products/sandalwood-post-shave-balm -> []
+All-time controls (Executive Man pair): oil 17 captures, latest
+2025-07-26; balm 14 captures, latest 2025-06-20 — unchanged since the
+(386) run. CDX itself is healthy (exact-handle queries returned HTTP 200
+with real data), so the empty windows are real, not query artifacts.
+A wildcard CDX query (stirlingsoap.com/products/* filtered to
+beard-pre-shave-oil|post-shave-balm, same window) hit Internet Archive
+"Temporarily Offline" — transient IA outage for the heavy query, NOT
+evidence; the exact-handle queries that worked are the verdict basis.
+Retry the wildcard once IA is back (lead 774).
+
+VERDICT (389): STILL OPEN, no new evidence — no intermediate snapshot
+exists for any of the four handles checked in the Jul 8 -> Dec 14, 2026
+window. Bracket stands (2025-06-20 -> 2026-12-14); Jul 8 remains the
+working attribution for the balm relabel/price rise ($9.45 -> $9.95)
+and the oil reformulation/resize/price rise.
+
+WATCHES (live products.json fetches, 2026-12-14 ~07:07 CST, all HTTP 200):
+- (478) B&M — NO CHANGE: 90 products / 46 all-variants avail / 49
+  any-variant; zero flips vs the 05:06 feed by id-level diff; Ubrique
+  Aftershave Splash AVAILABLE $24.99; 28 shaving-soap listings, only
+  shaving-soap-sample-lavanille available; newest created 2026-10-16.
+  Bulk updated_at 2026-12-14T08:07:17-05:00 — the recurring Shopify
+  bulk touch (~1h after each run's fetch, same pattern as prior runs),
+  not a store event.
+- (756) Stirling BF2026 batch — NO CHANGE: 45 products created
+  2026-11-16, 43 available; Goron Spice bath soap + EdT STILL sold
+  out; other 43 at unchanged prices. Zero flips vs the 05:06 feed
+  (page-1 250-product fetch both runs, batch fully inside page 1).
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz; zero
+  flips vs the 05:06 feed; stall now ~8 weeks.
+
+DATASET: no new pull — sotd_2026_full.json still 18,703 rows, max
+2026-12-12; Dec 13 pull due 09:15 CST. (471)/(479)/(754)/(755)/(757)/
+(758)/(761)/(468) not rechecked — no new data; notes-mining slice
+already covered by prior runs — no re-run.
+
+FILES:
+- knowledge/work/c389_recheck_2026-12-14/c389_executive-man-beard-pre-shave-oil_window.json
+- knowledge/work/c389_recheck_2026-12-14/c389_executive-man-post-shave-balm_window.json
+- knowledge/work/c389_recheck_2026-12-14/c389_sandalwood-beard-pre-shave-oil_window.json
+- knowledge/work/c389_recheck_2026-12-14/c389_sandalwood-post-shave-balm_window.json
+- knowledge/work/c389_recheck_2026-12-14/c389_oil_all_2026-12-14.json
+- knowledge/work/c389_recheck_2026-12-14/c389_balm_all_2026-12-14.json
+- knowledge/work/c389_recheck_2026-12-14/c389_wildcard_window.json (IA "Temporarily Offline" HTML, not data)
+- knowledge/work/barristerandmann_products_2026-12-14_07.json
+- knowledge/work/stirlingsoap_products_2026-12-14_07.json
+- knowledge/work/chatillonlux_products_2026-12-14_07.json

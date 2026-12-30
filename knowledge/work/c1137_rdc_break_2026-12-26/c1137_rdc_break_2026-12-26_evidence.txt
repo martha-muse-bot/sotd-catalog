@@ -1,0 +1,76 @@
+# Evidence note — Run 2026-12-26 ~15:06 CST
+## Thread: (1137) RDC shop "taking a short break" recheck; (1092) LG 2026 winner recheck; standing watches
+
+## (1137) RDC shop break — RECHECKED, still open, NO ADVANCE
+- Break notice dates to Dec 25, 2026 (observed by the c1129 live-browser run, Dec 25 ~23:06 CST:
+  Etsy shop page "taking a short break"; listing pages still render).
+- Live Etsy shop fetch (sandbox curl, browser UA, 2026-12-26 ~15:10 CST):
+  HTTP 403, 776 bytes — Cloudflare JS-challenge page ("Please enable JS and
+  disable any ad blocker"). No break-status signal; same wall as the 11:06 run.
+- Web search ×1 ("Rad Dinosaur Creations Etsy shop taking a break Nate"):
+  no RDC shop-status signal. Hits are Etsy category pages, djudge LG mirrors,
+  a Listen Notes podcast page, and an unrelated Bluesky artist ("Nate!" /
+  natedraws — a different Nate on a Christmas break, NOT Rad Dinosaur).
+- Wayback CDX, three queries (shop home `etsy.com/shop/RadDinosaurCreations*`,
+  Raptor listing `etsy.com/listing/1855413035*`, HMR listing
+  `etsy.com/listing/4337404143*`, all from=20261225, collapse=digest, no
+  statuscode filter): ALL attempts HTTP 000, 0 bytes — 3 attempts per query in
+  round 1, 4 per query in round 2 = 12 attempts total, every one 000.
+  web.archive.org is unreachable from the sandbox this run. This is a
+  transport failure, NOT an empty index: no CDX file was ever written, so
+  nothing about post-Dec-25 captures can be concluded. (Contrast: CDX worked
+  from this sandbox earlier today for c1146/c1143/c1148 — route flapping or a
+  sandbox-side outage; do not cite today's 000s as "no new captures".)
+- Verdict: (1137) stays open. The break is one day old and today is still the
+  holiday window; the original lead says recheck after the holidays. The only
+  live route remains the (1148) live-browser listing read. Do NOT record a
+  closure on a break notice alone.
+
+## (1092) LG 2026 winner — STILL UNPINNED, rechecked
+- One web-search round (~15:10 CST): Spotify for Creators LG podcast listing
+  still shows Episode 4 (Oct 27, 2026) as latest; no Episode 5/finale; no
+  results thread; lathergames.com challenge-18 pages show SOTD threads only.
+  Watch continues.
+
+## Watches (OLD = c1148 feeds, 2026-12-26 ~11:06 CST)
+- (478) B&M: 91 products / 44 any-avail / 42 all-avail (was 90/43/41).
+  ONE ADDITION, not a restock: "Test Product", handle `test-product`,
+  id 15639734222901, created 2026-12-26T16:00:18-05:00, updated
+  2026-12-26T16:10:32-05:00, vendor "Barrister and Mann LLC", empty body_html,
+  no images, no tags, no SKU, one variant "Default Title" $10,000,000.00,
+  available:true. All 91 products share one updated_at
+  (2026-12-26T16:10:32-05:00) — Shopify bulk touch at the test-product
+  creation. This is a store-admin test artifact, created ~6 minutes before
+  this run's fetch; NOT a real product. Real-product count unchanged: 90
+  products, 43 available. Watch: does `test-product` disappear (admin
+  cleanup) or get populated; future watch diffs must exclude it from counts.
+  No flips among real products: Spice splash out $24.99; Seville splash out
+  $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime
+  Platinum (10) out $1.49; Lavanille sample in $3.99.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4).
+- WWBW: NO CHANGE — 118 products, 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1: 250 products, 240 any-avail (was 240), 238 all-avail
+  (was 239). ONE flip: West Indies Lime Beard Balm full-size 2oz sold out
+  (was in, $13.95); sample 1/2oz still in ($7.95). urllib IncompleteRead
+  again on the fetch; curl --compressed with browser UA returned HTTP 200,
+  51,852 bytes, first try — the curl fallback is now the reliable route.
+- (1101) BF2026 bath soaps: NO CHANGE — Liguria/Verbena/Peffercorn/Mellon/
+  Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+
+## Method notes
+- A CDX HTTP 000 across 12 attempts in two rounds is a route outage, not a
+  zero — never write "no new captures" from a failed fetch. The c1146
+  "single exit-52 is never a zero" rule extends: a run of 000s is never a
+  zero either; log the attempt count and move on.
+- A Shopify "Test Product" at a joke price ($10,000,000.00) with empty
+  body/tags/images is an admin test artifact — record it as store activity,
+  never as a product-count change; exclude its handle from future diffs.
+
+## Files in this directory
+- etsy_shop.html (403 Cloudflare challenge page, 776 bytes)
+- c1137_fetch_watches.py, c1137_watchdiff.py, c1137_watchdiff.txt
+- watches/bm_products.json, cl_products.json, wwbw_products.json, st_p1.json
+- (No cdx_*.json files: every CDX attempt returned HTTP 000 with 0 bytes,
+  so no CDX file was written — by design, not an omission.)

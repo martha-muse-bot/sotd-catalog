@@ -1,0 +1,94 @@
+(1020) "Semogue B15" — evidence note, run 2026-12-22 ~10:06 EST
+================================================================
+
+QUESTION: "Semogue B15" x2 in the dataset — what product is that
+(Semogue model? poster shorthand?).
+
+DATASET CENSUS (full corpus sotd_2016-2026_full.json, 242,991 rows,
+max 2026-12-20; script c1020_b15_census.py/.txt):
+- Exactly 2 rows, both author Tetriside, both brush field, bare string
+  "Semogue B15":
+  - 2024-12-06, thread 1h7vmtz (Fri SOTD), Schick Injector Type N1 /
+    Dr. Bronner's Peppermint. Note is a long rant about the Bronner's
+    gel; brush not described. No photo link.
+  - 2024-12-11, thread 1hbnv12 (Wed SOTD), Fatip lo Storto / Wizamet /
+    Catie's Bubbles Menage a Lavande. Notes bare dashes. No photo link.
+- Tetriside's own rotation around them (Dec 2024): Chisel & Hound Mint
+  Smoke/Fanchurian V20 (Dec 1, 5, 13), "Semogue B15" (Dec 6, 11),
+  ShoreShave T4 Fan (Dec 15), Rubberset 200-N (Dec 17), Munnin G5C
+  (Dec 21), Semogue Owner's Club (Dec 30).
+- Tetriside is a HEAVY Zenith B15 user: 50 rows "Zenith B15"
+  2023-08-01 (daily run Aug 1-31, 2023) through 2026-10-16. The two
+  "Semogue B15" rows sit in a gap in that sequence: last Zenith B15
+  2024-07-30, next 2025-03-03.
+- Tetriside is also a heavy Semogue user: 610 x49 (2020-2024), SOC
+  boar/mistura ~90, Torga C5 x24, 830 x~50 — so the "Semogue" brand
+  token was constantly in his fingers/template.
+- His re-knot strings are ALWAYS explicit ("Whipped Dog handle with
+  24mm Shave Forge boar knot", "Fuller handle with Zenith boar knot",
+  "Ever-Ready 200 Green Marbled w/24mm Oumo fan") — a silent
+  Semogue-handle + B15-knot reading has no support in his style.
+
+WEB (3 search rounds, 2026-12-22 ~10:06 EST):
+- "Semogue B15" exact-phrase + "Semogue B15 shaving brush": ZERO
+  attestation of any such product (results are generic Semogue guides).
+- Semogue model lineup is all-numeric (B&B 393370 boar chart, verbatim):
+  610, 620, 820, 830, 1250, 1305, 1460, 1470, 1520, 1800, 2000, 2030B,
+  SOC, Torga C5. No B-series, no letter-prefixed model.
+- "Semogue 815" (typo hypothesis): ZERO hits; no such model.
+- B15 namespace (from the 08:06 run): DG batch B15 (first use
+  2022-03-20), Zenith B15 = MPN B506 olive wood 27.5mm boar (verified
+  catalog entry brush/zenith-b15, evidence The Gentle Shave Zenith
+  code cross-reference), SBS handle B15s (DeMaranville etc.). Bare B15
+  is a three-way collision; brand token decides.
+
+CATALOG (catalog/catalog_merged/brush.json, read 2026-12-22):
+- brush/zenith-b15 VERIFIED (aliases incl. "Zenith B15", "Zenith B15
+  (506 U/L) 27.5mm Boar"; specs boar / 27.5mm / 57mm loft).
+- unverified/brush/semogue-b15 exists with exactly the 2 Tetriside
+  rows, status unverified, evidence [], brand_group semogue — a
+  matcher-created cluster for a non-product. Matched_2024.json Dec 11
+  row shows brush match "complete" -> unverified/brush/semogue-b15.
+
+VERDICT (1020) RESOLVED [catalog]:
+- No Semogue B15 product exists (established: negative web check +
+  full model-list evidence). The string is Tetriside's brand-token
+  slip for his Zenith B15 — same author, same B15 token, 50 genuine
+  Zenith B15 rows bracketing the two Semogue rows, heavy Semogue use
+  in the same window, no photo/note contradicting.
+- Catalog guidance: fold both rows into verified brush/zenith-b15 as
+  an AUTHOR-SCOPED alias ("Semogue B15" -> Zenith B15, Tetriside
+  only). Never a general alias — bare B15 is a three-way collision
+  and "Semogue B15" must not become a route into the Zenith entry
+  for other authors. Retire/delete unverified/brush/semogue-b15 (it
+  credits a non-product); do NOT promote it.
+- Residual lead (1023): a Semogue-handle re-knotted with a Zenith B15
+  knot remains a logically possible reading but has ZERO evidence
+  (no note, no photo, contradicts his explicit re-knot style) — do
+  not cite; reopen only on a photo/note naming a Semogue handle +
+  B15 knot, or a second author using "Semogue B15" (which would
+  reopen the whole question).
+
+WATCHES (live feeds via curl, 2026-12-22 ~10:06 EST; diff vs 08:06
+feeds; watchdiff c1020_watchdiff.py/.txt; raw feeds watches/):
+- (478) B&M: 90 products / 43 avail (was 45) — TWO FLIPS, both to
+  sold out: Spice Aftershave Splash ($24.99, was avail at 08:06) and
+  Dorco Prime Platinum DE Blades (10) ($1.49). Seville still out,
+  Ubrique avail $24.99, Lavanille sample avail $3.99. Spice has now
+  flipped avail->out three times in Dec (Dec 15 out, Dec 21 back,
+  Dec 22 out) — a restock/sell-through churn pattern, not a delist.
+- (756) Stirling: NO CHANGE (850/818, zero flips; Goron Spice bath
+  out, rest in; Liguria bath out; Peffercorn all in; Rejuvenation
+  bath out; SB-129 EdT live — real handle sb-129-eau-de-toilette,
+  both variants available).
+- (e) CL: NO CHANGE (12 products, same four TBD titles, all
+  available:true, $70/2 oz).
+- SBS: NO CHANGE (66/46).
+- (961) gatsby.sg: byte-identical to 08:06 (31,841 bytes); gel still
+  prints 185g. NOTE: my first fetch used the wrong URL
+  (gatsby.sg/shaving/ -> 404, 355 bytes) — the real page is
+  https://gatsby.sg/product/facecare/shaving/ ; the 404 was my error,
+  not a site change. Recorded so the next run doesn't misread it.
+- Method note: the show() handle list in c1020_watchdiff.py still
+  carried the wrong sb-129 handle ("-cologne") — real handle is
+  sb-129-eau-de-toilette. Always read handles off the feed.

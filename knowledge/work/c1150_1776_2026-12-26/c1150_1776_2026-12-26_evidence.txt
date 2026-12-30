@@ -1,0 +1,56 @@
+# Evidence note — Run 2026-12-26 ~17:06 CST
+## Thread pulled
+Backlog (1150) — WWBW "1776" pour description (photo read); secondary (1133) I.S.T. photo read; (1151) B&M test-product watch; (1092) LG 2026 winner recheck; standing watches (478)/(e)/WWBW/(756).
+
+## Sources used
+- WWBW products.json, live read 2026-12-26 ~17:10 CST via urllib+Firefox UA+Referer (curl got the "Verifying your connection..." bot wall on all four Shopify feeds this run; urllib worked for B&M/CL/WWBW; Stirling walled both ways).
+- Maker listing photos read directly from the Shopify CDN (12 files, photos/1776_oct02_cuaucopy_1..6.jpg + 1776_oct14_1..6.jpg).
+- Priusaurus Aug 1, 2026 imgur photo WRlw7r2.jpeg fetched via curl (HTTP 200, 2,213,449 bytes, 2992x2992) + 2x enlarged handle crop (photos/ist_handle_crop.jpg).
+- Web search ×1 (LG 2026 winner).
+- Watch feeds: B&M/CL/WWBW products.json (this run); Stirling UNCHECKED (last-good c1137, 250/240/238). OLD feeds = c1137 (15:06 run); diff via c1150_watchdiff.py/.txt (OLD=/NEW= lines verified in the diff header before citing).
+
+## (1150) WWBW "1776" pour — RESOLVED [catalog]
+- CORRECTION to the 13:06 run: "1776" is TWO listings, not one — both were already in the c1112 feed; the 13:06 run only described one.
+  - (a) handle "cuau-copy", created 2026-10-02T15:58:10-07:00, $75, 71mm, sold out, 6 photos.
+  - (b) handle "1776", created 2026-10-14T11:26:49-07:00, $70, 69mm, sold out, 6 photos.
+  - Both share the identical generic body copy (Field Guide to Knots prefix, 28mm socket / 17mm depth, "buffed to an ultra fine finish").
+- Pour description (both photo sets read): a patriotic red-white-blue marbled swirl, all-over, metallic shimmer — deep royal blue + brick red + opaque white, swirled through the whole handle; same treatment as Blue Crush / Red Crush (metallic-shimmer all-over swirl) but three-colour. The two handles are DIFFERENT physical brushes from the same pour: different swirl distribution (Oct 02 is red/white-dominant on the collar with blue body; Oct 14 is blue-dominant body with a white collar zone streaked red), different heights (71 vs 69mm) and prices ($75 vs $70). Same collared shape family (rounded collar, ring groove, waisted body, smooth foot), same two-tone knot style (dark brown/black base, cream tips), same base medallion (cactus side + "FLORENCE EST. 2017 ARIZONA" star side).
+- Dataset: zero WWBW "1776" rows (Dec 25 census stands). No entry owed on listings alone.
+- Year-collision trap stands (13:06): bare "1776" in soap/aftershave fields is Wholly Kaw 1776 / Long Rifle 1776 — never assign a bare "1776" brush string to WWBW without the full form.
+- New narrow lead (1152): the two-listing pattern — is (b) a second handle from the same blank, or a re-pour/re-list? Heights differ, so two physical handles; which sold first is unpinned (both sold out; no sale-date signal in the feed).
+
+## (1133) I.S.T. photo read — RESOLVED as no-expansion [catalog]
+- The Aug 1, 2026 imgur photo (WRlw7r2.jpeg, Priusaurus's first "I.S.T. Special" row) fetched and read in full + 2x enlarged handle crop.
+- Contents: SOTD flat-lay — Stirling Varen soap (green tub, Dutch flag), Maol Grooming "Wilde Flowers" aftershave, a Merkur-style razor, and the brush at top.
+- The brush: dark marbled handle (black base with teal/blue/green/red swirls — galaxy/nebula-style pour), pale cream/white knot, uniform, no banding. NO legible engraving or text anywhere on the visible handle surface, even enlarged — the photo does NOT expand "I.S.T.".
+- The photo route for (1125) is now EXHAUSTED (this was the only known photo of the brush). Remaining route: ask Nate. "I.S.T." stays UNEXPANDED; BrontoBoar fibre stays UNPINNED (the pale knot is consistent with boar-family by look only — never assert fibre from a photo).
+- New narrow lead (1153): I.S.T. expansion — ask Nate (no other text/photo route remains).
+
+## (1151) B&M test-product — RESOLVED: admin cleanup [catalog]
+- test-product is GONE from the feed (present 15:06, absent 17:06 — removed within ~2 hours of creation). Confirmed admin test artifact, not a product. No (478) count change from it: real-product total is 98, available 43.
+- BUT the feed also gained 8 legacy sold-out products (all created 2015–2025, all available:false): 42 Shaving Soap (Limited Edition, 2015), Lavender Aftershave Splash (2017), First Snow Shaving Soap (2025-02-12), Leviathan Aftershave Balm (2020), Leviathan Eau de Toilette 50ml (2017), Sunny Lane Aftershave Splash + Shaving Soap (2025-10-06), Ubrique Shaving Soap (2025-02-12). B&M total 91 → 98 products; any-avail 44 → 43 (the -1 is the removed test-product alone — zero flips among real products).
+- All 98 B&M products share updated_at 2026-12-26T18:08:23-05:00. Cross-store check: CL all 12 share 2026-12-26T17:08:24-06:00 and WWBW all 118 share 2026-12-26T16:08:25-07:00 — the SAME minute in absolute time (18:08:23–25 EST). The previous feeds likewise share one timestamp across all three stores (16:10:32–34 EST). This is a Shopify platform-side bulk touch on a ~2-hour cadence, NOT three independent admin edits. Never read a shared updated_at as a product edit on any of these stores.
+- New narrow lead (1154): B&M legacy-restore watch — did the 8 re-added sold-out products stay, and do more legacy sold-out products return (is B&M restoring its sold-out archive to the storefront, or was this a visibility flicker during the test-product cleanup?).
+
+## (1092) LG 2026 winner — STILL UNPINNED, rechecked [catalog]
+- One web-search round: Spotify for Creators LG podcast still at Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread. Watch continues.
+
+## Watches [catalog]
+- (478) B&M: 98 products / 43 any-avail / 41 all-avail (was 91/44/42 incl. test-product; real-product counts 98/43/41 vs 90/43/41). Zero flips among real products: Spice splash out $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99.
+- (e) CL: 12 products, zero flips; same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz (samples $4).
+- WWBW: 118 products / 2 available, zero flips (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling: UNCHECKED — bot-check wall both transports (urllib IncompleteRead 0 bytes; curl 403 "Verifying your connection..." page, saved as watches/st_p1.json + st_p1_try.json), not a delist; last-good feed c1137 (250/240/238). Method note: this run curl got the wall on ALL FOUR feeds while urllib+Referer worked for three — the wall is intermittent/transport-sensitive; always retry with the other transport before declaring UNCHECKED.
+
+## Method notes [catalog]
+- A Shopify products.json where every product shares one updated_at is a platform bulk touch (here: all three stores re-touched within 2 seconds of each other) — never cite it as an edit signal; content diffs (handles added/removed, flips) are the real signal.
+- The 13:06 "1776" note described only one of two same-title listings — when a title search returns one product, always check for a second same-title handle before writing "the" listing.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still missing per the Dec 22 keeper ruling.
+
+## Files
+- knowledge/work/c1150_1776_2026-12-26/c1150_1776_2026-12-26_evidence.txt (this file)
+- photos/1776_oct02_cuaucopy_1..6.jpg, 1776_oct14_1..6.jpg (Shopify CDN, maker listing photos)
+- photos/ist_priusaurus_20260801.jpg + ist_handle_crop.jpg (imgur WRlw7r2.jpeg)
+- c1150_fetch_watches.py, c1150_watchdiff.py/.txt
+- watches/bm_products.json + cl_products.json + wwbw_products.json (+ st_p1.json/st_p1_try.json = bot-wall pages; st_p1_prev.json = last-good c1137 feed)

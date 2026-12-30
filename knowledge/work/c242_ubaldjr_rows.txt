@@ -1,0 +1,165 @@
+hits: 8
+--- sotd_2016_full.json 2016-10-02 | eaterofworld
+    author = eaterofworld
+    created_utc = 1475443653
+    thread_id = 55heun
+    thread_title = Sunday SOTD Thread - Oct 02, 2016
+    thread_date = 2016-10-02
+    razor = Gillette NEW LC
+    blade = GSB
+    blade_uses = 1
+    brush = G_Huck 24mm custom
+    soap = Wholly Kaw Dark Vetiver prototype
+    preshave = Cold shower
+    aftershave = Extra lather and freezing towel | MLS Reunion
+    notes = SOTD: 10/2/16**
+-
+-
+-
+-
+-
+-
+First try with this sample! It was mentioned to me that a tweak was made to the prototype before it was sent to me so I know it's not exactly the same as what's eventually going to make it to market.
+Fucking hell, what a scent though. I definitely wasn't expecting it to be as strong as it was, and that's by no means a bad thing. I couldn't quite parse what the supporting scents were on this use so I'm definitely using it again tomorrow. Going to be really excited when this one gets released.
+--- sotd_2016_full.json 2016-10-11 | eaterofworld
+    author = eaterofworld
+    created_utc = 1476178015
+    thread_id = 56x1m1
+    thread_title = Tuesday SOTD Thread - Oct 11, 2016
+    thread_date = 2016-10-11
+    razor = Gillette NEW LC
+    blade = GSB
+    blade_uses = 8
+    brush = Wolf Whiskers 26mm Finest
+    soap = Wholly Raw Dark Vetiver prototype
+    preshave = Cold shower
+    aftershave = Extra lather and freezing towel | MLS Réunion
+    notes = SOTD: 10/1116**
+-
+-
+-
+-
+-
+-
+Staying awake so I can grind out some work. The WK sample continues to really be a winner, absolutely can't wait for the release. Getting close to running out of Réunion with how often I used it earlier this year, definitely another bottle of that in store.
+--- sotd_2019_full.json 2019-03-29 | MalthusTheShaver
+    author = MalthusTheShaver
+    created_utc = 1553865868
+    thread_id = b6uljl
+    thread_title = Friday SOTD Thread - Mar 29, 2019
+    thread_date = 2019-03-29
+    razor = Karve CB B plate SB | Decided to try the sharp Gillette Yellow in the Karve, Interesting result! The very sharp 7:00 normally gives a hellaciously harsh first shave and then mellows out. In the Karve, the Yellow gave a mild blade feel, much better than usual, ,,, but I got more along the lines of a DFS than a BBS after two passes. I am sure a third pass would have gotten everything smooth, but my 2019 resolution of two passes only is still in effect.
+    blade = Gillette 7:00 Yellow
+    blade_uses = 1
+    brush = 24mm Yaqi Moka Mew Brown synth | A fine knot in an amazing handle. Yaqi offers a rare combo of brushes that are both cheap and interesting, as compared to the dull penalty box brushes that most companies offer at the sub-$50 price point.
+    soap = Wholly Kaw King of Bourbon double milk tallow base | So we are back to "King", After the first King and a Merchant, WK has apparently run out of impressive honorific titles for scent notes. Towards expanding the product line nomenclature, here are some suggestions for future efforts: "God-Emperor of Jasmine". "Governor of Lavender". "Comptroller of Amber". "Assistant Vice President of Vetiver." No need to thank me!
+    aftershave = Pacific Shaving Co's Caffeinated After Shave Balm
+    fragrance = Lauren Polo Green EDT | Polo Green needs to go back into hibernation for the summer. It's green sharp woods and musk notes are as out of place in Spring weather as a down jacket. Still an amazing scent, but one that speaks of chill woods and icy lakes.
+    notes = Friday 3/29 SOTD
+*
+*
+*
+*
+*
+Product Notes:
+Upshot? I may have to rethink my thoughts on the efficiency of the Karve B plate. An ATT R1 or S1, the Blackbird, my CG L2. or any of my SEs would have easily given me a BBS with this blade in two passes... but would have felt a bit less pleasant in the process, to a varying degree. May be time to look at the C plate? In any case, the Karve feels smooth, looks great, and can give a 3 pass BBS as configured, and the option to try different plates just expands the versatility of a great and affordable razor.
+More seriously, the new base rocks. The old WK tallow base was excellent, the DM addition increased performance a tad, and now at this point, the added bombs are just making the rubble bounce! The Buffalo base now runs neck in neck with Reserve and Eufros in my personal hierarchy of Bestest Soaps.
+The scent design here is also great - sweet and pungent go hand in hand, and the vanilla and vetiver are finely balanced. My favorite WK scent since Fern Concerto!
+&#x200B;
+--- sotd_2019_full.json 2019-11-23 | UbaldJr
+    author = UbaldJr
+    created_utc = 1574519975
+    thread_id = e0ekc2
+    thread_title = Saturday SOTD Thread - Nov 23, 2019
+    thread_date = 2019-11-23
+    razor = Triad BBS-1
+    brush = Declaration Grooming Jeffo Unicorn Ivory B1
+    soap = Wholly Kaw Lavender Shaving Cream prototype (aka "La Supérieure")
+    preshave = shower, coffee
+    aftershave = Talbot River Rouge
+    fragrance = Australian Private Reserve Raconteur
+    notes = *
+*
+*
+*
+*
+Soundtrack: [Pépé Bradock - Deep Burnt](https://youtu.be/QTvFzBS6e68)
+Raconteur is soooo nice.
+--- sotd_2019_full.json 2019-12-08 | UbaldJr
+    author = UbaldJr
+    created_utc = 1575822508
+    thread_id = e7qsbk
+    thread_title = Sunday SOTD Thread - Dec 08, 2019
+    thread_date = 2019-12-08
+    razor = Ti Triad Aristocrat Wolfman WR1-OC
+    brush = Declaration Grooming The Goldmember B6
+    soap = Wholly Kaw Lavender Shaving Cream prototype
+    preshave = family breakfast, coffee, shower
+    aftershave = CL Vide Poche A/S
+    fragrance = CL Vide Poche EdP
+    notes = 2019-12-08 SOTD
+*
+*
+*
+*
+*
+Soundtrack: [Dave Brubeck - Take Five](https://youtu.be/PHdU5sHigYQ)
+Haven't posted in a while - life and work have been horrendous lately for wife and I. But our daughters are (finally) putting up the Christmas tree and blasting Christmas music in the sound system around the house, so I've got a few minutes available to take it easy - nice shave, watching some good snooker on TV, and taking lots of stuff to donation later this afternoon before heading out to the skating rink for our first session of the season.
+Yesterday's [excellent AMA ](https://youtu.be/PHdU5sHigYQ) with /u/whollykaw reminded me I had a leftover sample of his shaving cream prototype and today was a perfect day to kill it. Mr Kaw and I trade stuff everyone once in a while and earlier this fall he sent a sampler my way.
+Performance? Well - the mad scientist did it again. When I got this sample it was right around the time where we were all falling in love with the new Declaration milksteak base. Rightly so, I too was raving about it, and used it quite a bit too (even more than my beloved WK Bufala). About 10 shaves later with the prototype cream, I haven't felt the need to go back to mil
+--- sotd_2019_full.json 2019-12-28 | UbaldJr
+    author = UbaldJr
+    created_utc = 1577547771
+    thread_id = egnqog
+    thread_title = Saturday SOTD Thread - Dec 28, 2019
+    thread_date = 2019-12-28
+    razor = Ti Triad Wolfman + Polsilver
+    brush = Declaration Grooming Jeffo Unicorn B1
+    soap = Wholly Kaw Lavender Tallow Shaving Cream prototype
+    preshave = coffee, shower
+    aftershave = CL Les Boissons sur le Porche
+    notes = *
+*
+*
+*
+Soundtrack: [Ennio Morricone - The Good, the Bad, and the Ugly (Ecstasy of Gold)](https://youtu.be/ubVc2MQwMkg)
+There's something with porch drinks that makes me feel like I want to be Clint Eastwood in those spaghetti westerns....
+Happy Saturday everyone.
+--- sotd_2021_full.json 2021-07-16 | MalthusTheShaver
+    author = MalthusTheShaver
+    created_utc = 1626446062
+    thread_id = olata2
+    thread_title = Friday SOTD Thread - Jul 16, 2021
+    thread_date = 2021-07-16
+    razor = Henson AL13 aluminum medium plate
+    brush = Doglaration 28mm Declaration B9A badger fan in Dogwood hybrid handle (LGP) | Hair loss remains in cessation, still some lather hogging seen. Face feel and backbone remain exemplary, so definitely still a badger in training with much potential.
+    soap = Wholly Kaw Fern Concerto w Menthol in vegan base | I don't have that many vegan soaps with menthol. Come to think of it, this may be my only example. Regardless, WK FCM is an excellent soap. The scent is a refined cologne style scent offering a variety of citrus notes blended in with basil, lavender, oakmoss,  and even some patchouli. The name might lead you to expect a fougere, but there is no coumarin or lavender in evidence, though much amber. So this is really somewhat closer to a chypre than a fougere. But it smells great anyway!
+    aftershave = Aqua Velva Original splash
+    fragrance = C&E imprudently discontinued this lovely summer cologne, with ginger, vetiver, and nutmeg adding complexity to a traditional citrus and sandalwood cologne structure. The result is a creamy long lasting scent full of citrus and tropical spice. C&E really messed up their mens line by eliminating this and Indian Sandalwood, two inexpensive yet excellent colognes.
+    notes = Friday July 16, 2021: Cold Vegetables to the Face**
+Prep**: Cold Water
+-
+-
+Blade**: Gillette Platinum (9)
+-
+-
+Fragrance**: Crabtree & Evelyn West Indian Limes EDC
+-
+Performance wise, the menthol helps the already excellent WK vegan to shine, and my face felt calm and soothed (chilled really) all during the shave and even immediately afterwards. This is a moderate level of menthol I should add, no Terror level freezing of cheeks, but it works to soothe and also allows the complex scent to come through with little to no adulteration.
+-
+-
+--- sotd_2023_full.json 2023-07-27 | Dry_Fly3965
+    author = Dry_Fly3965
+    created_utc = 1690478792
+    thread_id = 15atixw
+    thread_title = Thursday Lather Games SOTD Thread - Jul 27, 2023
+    thread_date = 2023-07-27
+    razor = Karve - Christopher Bradley
+    blade = Astra Green
+    brush = 28mm Synthetic Badger Bulb Knot Homemade Handle
+    soap = Wholly Kaw - La Superieur Lavender
+    aftershave = Dr. Jon's - Flowers In The Dark
+    fragrance = Paco Rabanne - Phantom
+    notes = [Day 27 - Lavendursday](https://imgur.com/a/sxthAst)
+Happy lavender day, I didn't shave outside, sorry.  But I smell like a field of lavenders! haha. I went with La Superieur Lavender. It has such a pure Lavender smell, followed by Flowers In The Dark.
+For the fragrance, I followed the Lavender road with Phantom.  The lather games has made me realize that most full-size colognes I have are from Paco Rabanne.  I don't know what that means, just sharing.

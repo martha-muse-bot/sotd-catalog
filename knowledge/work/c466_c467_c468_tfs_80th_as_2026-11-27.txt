@@ -1,0 +1,54 @@
+# Evidence note — (c4-narrow-466) TFS 80th Anniversary aftershave; (c4-narrow-467) La Barbería 75th CDX retry; (c4-narrow-468) Credenal launch year
+Run 2026-11-27 ~03:06 CST. Files: knowledge/work/c466_mijnbaard_80th.html (403 — curl walled; browser.open used instead), c466_cdx_mijnbaard_aftershave.json, c466_ssr_products.json (404 — SSR is not Shopify), c466_lab_80th_as.html + c466_lab_80th_soap.html (raw La Barbería HTML, date_add/date_upd), c467_cdx_75th_lab.json + c467_cdx_75th_www.json + c467_cdx_1132_prefix.json, c389_recheck_2026-11-27_fj.json + c389_balm_window_retry_fj.json, watch snapshots suffix "fj" (27 files) + fetch_watches_fj.sh (+ fetch_fj.log) + watch_diff_fi_fj.py/.txt + c301_watch_rechecks_fj.py, c388_notes_mining_fj.py.
+
+## (466) TFS 80th Anniversary aftershave — RESOLVED, product EXISTS [catalog]
+
+The mijnbaard.nl mention was real, and the product is listed at La Barbería Shop:
+- Product page: https://www.labarberiashop.com/es/inicio/1603-locion-aftershave-tfs-80-anniversary-100-ml-8004214002678.html
+- Title: "Loción Aftershave TFS 80 Anniversary", 100 ml; product ID 1603; EAN 8004214002678; €19.90; DISPONIBLE (in stock).
+- Format: aftershave lotion (lotion/splash in the TFS pattern — same "Loción Aftershave" wording as the YOLO/Domino/Calypso splashes; 100 ml amber glass bottle, FSC paper box).
+- Scent: the 80th pyramid — orange/bergamot top; vanilla/iris/anise/ylang-ylang/rose heart; oakmoss/cedarwood base (same as the soap). CAUTION: the page's short "Pirámide olfativa" bullet list names DIFFERENT heart/base notes (lavender, soft spices, white flowers; noble woods, amber, musk) while its prose repeats the soap pyramid verbatim. Retailer-copy variance — record both, do not pick one without a second source (new lead (472)).
+- INGREDIENTS CAUTION [catalog]: the aftershave page's "Ingredientes" list is the SOAP's INCI copied verbatim (stearic acid, coconut oil, castor oil, KOH, mango/shea butters, argan, NaOH, potassium carbonate...) — a lotion would not carry a soap formula. Do NOT cite the aftershave page's ingredient list as the aftershave's formula; it is a retailer copy-paste error.
+- PrestaShop metadata (raw HTML, same method as the 75th): aftershave date_add 2025-06-24 17:54:46; soap (1604) date_add 2025-06-24 18:26:02 — a single intake 31 minutes apart. date_upd both 2026-08-13 10:37:01 (bulk touch). EANs sequential (…678 aftershave, …685 soap).
+- LAUNCH MONTH PINNED: the 80th line was listed June 2025 → 80th = 2025, consistent with founded 1945. The (449) "launch year unpinned" question is now closed at month precision (listed 2025-06-24; first Wayback capture Oct 7, 2025 is only an upper bound).
+- Corroboration chain: mijnbaard.nl 80th soap page (browser.open, live 2026-11-27): "Voor de ultieme scheerervaring combineert u deze scheerzeep met de TFS Aftershave 80th Anniversary" — the mention is real and now backed by a listing. The 80th soap also lists at La Barbería (1604, TFS-80-SS, €15.90, in stock) and mijnbaard.nl (€15.95) and Super Safety Razors ($24, in stock).
+- Negative checks that FAILED to find it (why it looked phantom): exact-phrase web search returns only the Saponificio Varesino 80th aftershave (a real, different product — TESC £20.95, in stock); mijnbaard.nl aftershave-category CDX prefix (106 URLs, latest capture 2025-10-06) has exactly 2 TFS aftershave URLs, both Domino P-671 (2023-06-06), zero 80th; mijnbaard live aftershave category (30 of 50 in markup) shows no TFS aftershave at all; La Barbería TFS category page (24 of 30 shown) lists 8 TFS aftershaves (Barbosè Pomeriggio/Sera, YOLO, Forti Sensazioni, Calypso, Stupefacente, Kathmandu, Domino) and no 80th in the visible 24 — the 80th aftershave surfaced only via the 80th soap page's related-products rail. Method note: a product can be listed yet invisible in category/search surfaces — check the sibling product's related-products rail.
+- Dataset census (full corpus, sotd_20*_full.json, 241,760 rows, max 2026-11-25): 23 "80th" hits — 22 Saponificio Varesino + exactly 1 TFS soap row (geneaut 2026-08-07 "TFS - 80 Years Anniversary"). ZERO TFS 80th aftershave rows. The aftershave entry rests on retail evidence alone until a first SOTD use appears (new lead (471) dataset watch).
+- Catalog (catalog_merged/*.json, checked 2026-11-27): NO 80th aftershave entry exists — entry OWED: aftershave/TFS 80th Anniversary, 100 ml, evidence = La Barbería listing (+ mijnbaard mention). The 80th SOAP entry exists as corroborated (`unverified/soap/tfs-80-years-anniversary`, 1 use geneaut 2026-08-07, evidence = nmrs correct_matches only, no retail evidence attached) — the La Barbería + SSR + mijnbaard listings are new primary evidence that can support its verification; launch June 2025 now pinned.
+
+## (467) La Barbería 75th CDX — RESOLVED as a negative (no captures exist)
+- Exact-URL CDX (http form) for https://www.labarberiashop.com/es/inicio/1132-jabon-de-afeitar-tfs-75-aniversario-witch-hazel-oak-150-ml-8004214001916.html: [] — retried this run (c467_cdx_75th_lab.json), same empty result as the 01:06 run.
+- www-variant exact URL: [] (c467_cdx_75th_www.json). 1132-prefix CDX (catches captures under any slug): [] on retry (first attempt 000 — IA offline flap; retry 200, empty; c467_cdx_1132_prefix.json).
+- Verdict: the 75th page was NEVER archived under any slug. CDX route EXHAUSTED. The live page's PrestaShop date_add (2020-07-30) stands as the launch anchor; no second confirmation is obtainable from Wayback.
+- Side note: the 01:06 run's c464_cdx_1132.json is invalid JSON (empty file — a failed write, not a result); do not cite it.
+
+## (468) Credenal launch year — NOT confirmed by a dated 2021 listing; stays open, narrowed
+- TESC Credenal page re-read live 2026-11-27 (browser.open): still "76th Anniversary" + the "1946" blurb; no date, no reviews, no date metadata. First Wayback capture remains 2025-05-23.
+- B&B search for Credenal: zero hits. Dataset: ZERO Credenal rows in the full corpus (no first-use date obtainable). Connaught search: nothing. La Barbería search: not carried there (their TFS range has no Credenal). Web searches return only TESC.
+- Verdict: 2021 stands on arithmetic ONLY (76th + founded 1945, both established) — no dated 2021 listing found by any text-web route. The lead as framed ("confirm 2021 with a dated 2021 listing") is UNRESOLVED. Remaining routes (live-browser jobs): Wayback reads of BdF / shaving.ie / barbieriuniti Credenal pages, or a dated forum/review mention; CDX + capture-content check of the TESC TFS brand page's earliest captures. New lead (473).
+- Note for validators: Credenal has ZERO dataset rows — the entry (if owed) would rest on retail evidence alone, same shape as the 80th aftershave.
+
+## (389) recheck — STILL OPEN (fj run)
+- balm_all 14 captures latest 2025-06-20; oil_all 16 latest 2025-07-26; balm_window + oil_window Jul 8 → Nov 27, 2026: BOTH EMPTY (balm_window first attempt CDX FAILED, retry returned [] — c389_balm_window_retry_fj.json). Controls: balm 2025 = 2, oil 2025 = 3. Bracket stands.
+
+## (374) recheck
+- Field-scoped case-sensitive \bAH\b = 0; zero genuine AH uses stands. Dataset unchanged (241,760 rows, max 2026-11-25).
+
+## (379) — NOT YET DUE
+- TBS Black Friday Mystery Free Gift still listed + avail (published 2026-11-24T13:48:52Z). Verdict due after Nov 28.
+
+## Watches — ONE flip only (fi→fj)
+- Maggard Stirling Outdoor Man aftershave splash 100ml (seasonal release) True→False — routine seasonal sell-out. Rest NO CHANGE: B&M 86/42; CL 12/12, same four TBD titles, all avail ($4 samples); BlackShip 74/66, latest created still 2026-11-25T21:43:55; BattleBros 11/10, Non US $16.20, zero BattleSisters; HoM 70/66; TBS 218/164; NA 1,302/627; Maggard 3,132/2,474 (2475→2474 on the one flip). All 27 fj files verified, all HTTP 200 (several first-attempt 429s retried clean; fetch ~14 min). B&M bulk updated_at 2026-11-27T04:11:25-05:00 — another Shopify bulk touch.
+
+## Rechecks (fj snapshots)
+- (235) Lavanille soap/splash/sample avail, EdT/balm/HB out; (239) FG splash avail, FMM HB out; (259) LAV HB False; (303) HoM Sonder soap + EdP avail; (274) Merkur 46C still absent (23 Merkur handles); (181) Seaforth zero; (152) deo/lip zero; (396) MR14 kit listed + avail; (397) Scots Pine splash sold out, balm + sheep soap avail; (398)/(399) CF 0 / SR Scott Street [] — exit holds; (404) CF beard balm stick zero-use watch stands; (421) FG + LGC HB still out, no restock. NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+- (260) TTS cert 000 + DNS sinkhole (198.18.82.151) — uncheckable here; (229) Relic 000 + DNS sinkhole (198.18.82.152) — uncheckable, flapping. Neither is a site-death signal.
+
+## DATASET
+- 241,760 rows, max thread_date 2026-11-25 (unchanged). Notes-mining slice ≥ 2026-11-25: 44 rows, 0 pattern hits. Next slice ≥ 2026-11-25.
+
+## NEW NARROW LEADS
+- (c4-narrow-471) TFS 80th aftershave dataset watch — zero SOTD rows; watch for first use (entry rests on retail evidence until then).
+- (c4-narrow-472) 80th aftershave scent-pyramid discrepancy — bullet list (lavender/white flowers/amber/musk) vs prose (soap pyramid); second source (another retailer listing or label photo) wanted.
+- (c4-narrow-473) Credenal 2021 — narrowed residual routes (live-browser Wayback on BdF/shaving.ie/barbieriuniti; TESC brand-page capture-content check).
+- (c4-narrow-474) La Barbería "Barbosè Sera" cream page quotes the Mattino formula text ("La fórmula renovada de la Crema de Afeitar Mattino...") — retailer copy mix-up or a real shared formula? Low priority; validators should not cite the Sera page's formula paragraph.

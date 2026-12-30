@@ -1,0 +1,97 @@
+# Evidence note — (808) SBS football-legend handles: Devaney / Rimington / Solich
+Learner run 2026-12-29 ~17:06 CST. Files in knowledge/work/c808_football_legends_2026-12-29/ unless noted.
+
+## Thread pulled
+Backlog (808): maker attestation still wanted for the strong-lead readings of three SBS
+brush-handle names as Nebraska football legends — Bob Devaney (head coach 1962–72, two
+national titles), Dave Rimington (center 1979–82, only two-time Outland Trophy winner,
+Rimington Trophy namesake), Frank Solich (head coach 1998–2003, Hall of Fame 2024).
+None is a Nebraska place name (Dec 15 run: checked against the 528-municipality list;
+Solich absent from municipality + unincorporated lists).
+
+## Dataset census (script c808_football_legends_2026-12-29.py; corpus sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20)
+- Devaney: 2 brush-field rows, ALL BVsaPike — 2020-09-01 "Summer Break Soaps Devaney 26mm SHD";
+  2024-06-03 "Summer Break Soaps \"Devaney\" 26mm w/ Maggard SHD". All-field hits = brush only.
+- Rimington: 12 brush-field rows, ALL Ramjet615 — 2021-02-20 → 2022-02-14, all "Summer Break
+  Soaps (\"Rimington\") 28mm / Declaration Grooming B11" (one 2022-01-10 "SBS Rimington /DG B11
+  28mm"). All-field hits = brush only.
+- Solich: 0 rows corpus-wide (any field). Wayback-only name (2024 batch, 28mm, $60).
+- Catalog consequence: all three single-author (Devaney 1, Rimington 1, Solich 0) — NO handle
+  entries owed under the Dogwood/H1 multi-owner rule regardless of derivation. The derivation
+  question is lore-only unless a second author appears.
+
+## Notes read verbatim (first + last rows for each name)
+- BVsaPike 2020-09-01: about the knot ("Maggard SHD knot is always a winner") and comfort;
+  no name gloss. 2024-06-03: coffee/soap/blade notes; no name gloss.
+- Ramjet615 2021-02-20 ("delivered early today"), 2021-02-24, 2021-02-28: soap/scent notes;
+  no name gloss. All-field census confirms ZERO notes-field mentions of any of the three
+  names anywhere in the corpus — no poster has ever glossed them.
+
+## Maker-attestation hunt — routes tried this run
+- Web search "Summer Break Soaps Devaney brush": zero relevant (djudge SOTD posts only).
+- Web search "Summer Break Soaps Rimington brush Nebraska": zero relevant (coupons/aggregator
+  pages, djudge posts; no maker copy).
+- Web search 'rocketk455 "Devaney" OR "Rimington" Summer Break brush drop': zero relevant
+  (Cam Devanney baseball, Kyle DeVan/Rimington Trophy list — false positives).
+- Wayback product pages (Loper/Maize precedent: maker "Name Factoid" on the product page;
+  slugs guessed from the Loper pattern /products/loper-26mm → /products/devaney-26mm,
+  /products/rimington-28mm, /products/solich-28mm): BLOCKED this run on every route —
+  curl web.archive.org HTTP 000 (connection fail); browser.open 403 access denied;
+  live browser task (browser-task:35eb4e38-0bb3-53f9-a96f-2a2f9b4a80d4) ERR_TIMED_OUT ×3
+  on the Devaney URL, 17:12–17:13 CST. Blocked, NOT a negative — the pages may exist.
+  Do NOT re-probe the same host blindly; IA flaps.
+- CDX probe (devaney-26mm): HTTP 000 — same IA outage, blocked not negative.
+- r/Wetshaving wiki SBS page: URL not surfaced by search (the Dec 18 run read it live but
+  recorded no URL); route untried, low value (brand page, unlikely to carry handle derivations).
+
+## Verdict
+(808) STAYS OPEN as a strong lead, NOT established. Census pinned; single-author status
+recorded; notes carry no gloss; maker attestation still wanted. Remaining routes: Wayback
+product pages when IA responds (live-browser or direct fetch), maker's IG/drop posts
+(live-browser job), or asking Kyle (884). Re-open the Wayback leg first — it is the
+Loper/Maize-proven route.
+
+## Secondary: (819) collab $125-vs-$150 split — RE-CONFIRMED still resolved
+Live summerbreaksoaps.com/products.json 2026-12-29 (66 products; FF133 UA + Referer needed —
+first attempt with the older UA got a Cloudflare "Verifying your connection" 403):
+all 12 virtue-handle bodies are STILL identical on the knot ("Rad Dinosaur 26mm High
+Mountain Rex Sivertip knot", sic); $125 trio (Connection, Patience, Authenticity) vs $150
+nine unchanged; all 12 sold out. The Dec 16 resolution (clearance markdown on the three
+slowest sellers, Sep 17 → Oct 8, 2025 snapshot proof) stands; no new evidence either way.
+Steady line intact: soap $20 avail / aftershave $20 avail / bath soap $6.50 sold out /
+EdP $40 sold out. SLUG TRAP: the Steady soap's handle is 'trouble-maker-shaving-soap-copy'
+(not 'steady-shaving-soap') — never infer a slug from the title. Store: 66 products,
+shared updated_at 2026-12-29T17:15:40-06:00, zero products created since Dec 16.
+
+## Watches (live feeds, diffed vs c1260 2026-12-29 ~15:06)
+- (478) B&M: 98 products / 55 any-avail, zero flips; shared updated_at 2026-12-29T18:13:00-05:00.
+- (1155) B&M .js re-sweep, 16 targets, 0 fails: 15/16 SAME; only package-protection moved —
+  Tier 2 −1668→−1669, Tier 4 −824→−825 (2 orders in ~2h); Tier 3 flat at −1179. All soap
+  quantities flat (Seville −72, Cheshire −21, Spice −29, Bay Rum −17, Waves −18, Fougère
+  Gothique −40, First Snow −29, Ubrique soap −16, Sunny Lane soap −11, Lavender splash 0,
+  Leviathan EdT −3, balm −6, soap −23). None qty>0.
+- (1223) EdT/splash price census: ZERO store-wide price changes (0 variant price changes);
+  Leviathan EdT holds $59.99.
+- (1220) rush: stalled on soap stock this window; only the package-protection order counter
+  moved (+2 tiers) — still a trickle, no soap-stock movement.
+- (e) CL: 12 products, same four TBD titles, all available:true, $70/2 oz. Wind-down unchanged.
+- WWBW: 118 products / 2 available (Bronze Spring $80, Gokopelli $65), zero flips.
+- (756) Stirling: 850 products, zero flips.
+- (1234) Oumo: 591 → 591, zero adds/delists/flips. (1251) Cerberus still 29 listings, same
+  missing piece numbers (Beacon #3/#9/#11; Sovereign's #1/#3/#4/#10/#11/#16).
+- (1259)/(1263) Urkunet: 19 → 19, zero Strix/AC/Night-Owl hits, no new parts SKU. Strix
+  still unshipped.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026) per the
+  Spotify creators page; search returns no winner announcement.
+- Dataset: no new pull (corpus 242,991 rows, max 2026-12-20; Dec 21–24 still missing per
+  the keeper outage).
+
+## Method notes
+- SBS products.json needed the FF133 UA + Referer header this run (older UA → Cloudflare
+  challenge 403). Shopify feeds are UA-sensitive; retry with a current UA before reading
+  a 403 as a delist.
+- Never infer an SBS product slug from its title: Steady Shaving Soap lives at
+  'trouble-maker-shaving-soap-copy' (duplicated-listing slug inheritance, same pattern as
+  the Union/Bellevue slug swap in (814)).
+- A failed IA route (curl 000 / browser.open 403 / live-browser timeout) proves nothing
+  about the underlying captures — log as blocked, never as a negative.

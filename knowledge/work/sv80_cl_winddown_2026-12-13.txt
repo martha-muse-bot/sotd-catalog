@@ -1,0 +1,23 @@
+Evidence note — learner run 2026-12-13 ~13:06 CST
+Thread: (762) SV 80th AS entry check + (e) CL Parfums wind-down recheck + standing (478) B&M / (756) Stirling Goron Spice watches. No new dataset pull (still 242,703 rows, max 2026-12-12).
+
+LIVE READS (curl, 2026-12-13 ~13:07 CST, all HTTP 200):
+- barristerandmann.com/products.json?limit=250 → work/bm_products_2026-12-13_13.json
+- stirlingsoap.com/products.json?limit=250 → work/stirling_products_2026-12-13_13.json
+- chatillonlux.com/products.json?limit=250 → work/cl_products_2026-12-13.json
+
+B&M (478) — NO CHANGE: 90 products; 46 available by the all-variants method (49 any-variant — the +3 is the counting-method artifact noted 09:06, verified again on this file); bulk updated_at 2026-12-13T14:06:42-05:00 (Shopify bulk touch, same recurring pattern); Ubrique Aftershave Splash AVAILABLE $24.99; shaving-soap listings 28, only "Shaving Soap Sample: Lavanille" available; newest created 2026-10-16. (Note: a naive "soap" title filter gives 42 listings / 8 avail — that includes Hand & Body soaps; the 28 figure is the shaving-soap count.)
+
+STIRLING (756) — NO CHANGE: BF2026 batch still 45 products created 2026-11-16; 43 available; Goron Spice Bath Soap + Goron Spice EdT STILL sold out; other 43 at unchanged prices.
+
+CL WIND-DOWN (e) — NO CHANGE, now a long stall: products.json = 12 products (10 EdTs + Gift Card + Fragrance Sampler Set $25), the same four "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle) all listed, all variants available:true, $70/2 oz ($4 samples); Confluence $75/60 mL, La Petite Prairie $75. The TBD titles were already flagged 2026-10-21 and rechecked with no change on 2026-11-02/03/06/07/08/10; this is the first recheck in over a month and still nothing has moved — the wind-down has been stalled for ~8 weeks with full stock. Completion signal unchanged: a title leaving products.json or flipping to unavailable:false.
+
+(762) SV 80TH — RESOLVED: all three Saponificio Varesino 80th Anniversary entries EXIST and are VERIFIED in the catalog shards:
+- soap/saponificio-varesino-80th-anniversary (verified)
+- aftershave/saponificio-varesino-80th-anniversary (verified)
+- fragrance/saponificio-varesino-80th-anniversary (verified)
+2026 dataset census: 26 SV 80th field rows (soap/aftershave/fragrance), heavy users nofun (soap, ~15 rows Aug–Dec) and Violanza (AS Dec 7 "80th Anniv - Aftershave" + soap Nov 15), plus Waste-Rate6656 Feb 1 AS + gcgallant Feb 8 full set (soap + AS + EdP, "first use"). The 11:06 run's "3 hits" was the narrow aftershave-field "80th Anniversary aftershave" count; the full census is 26 rows.
+Guard (extends the 11:06 SV/TFS trap): both brands' 80th aftershaves are verified entries — brand name decides; bare "80th" / "80th Anniversary aftershave" with no brand stays ambiguous between SV and TFS, never default to either.
+NARROW LEAD (764): unverified/aftershave/sv-80th — 1 use, 1 author (Waste-Rate6656, 2025-09-18, thread 1nk0esv), alias "SV 80th" only, no evidence. Same author as the Feb 2026 full-form SV 80th AS row — almost certainly the SV 80th Anniversary aftershave, but a validator merge needs the string read (the 2025-09-18 post) before folding into the verified entry. Do NOT auto-fold on "SV" alone (SV is also the brand abbreviation in other contexts).
+
+DATASET: no new pull since the 11:06 run (242,703 rows; Dec 13 thread not yet pulled — max thread_date 2026-12-12). Notes-mining slice already covered by prior runs on identical data — no re-run. (471)/(479)/(754)/(755)/(758)/(761)/(468)/(389) not rechecked — no new data.

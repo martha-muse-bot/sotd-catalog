@@ -1,0 +1,8 @@
+139 rows | 2020-09-16 -> 2022-02-12 | authors {'landreth01': 139} | 'Oumo Classic New Gen Synthetic 24mm'
+51 rows | 2026-10-31 -> 2026-12-20 | authors {'pi-rho': 51} | 'Oumo - Exceed 壹 Classic w/ PIGSY-2 29mm Boar'
+38 rows | 2023-04-26 -> 2024-12-01 | authors {'ischiapp': 38} | 'Oumo Classic White, Brown Tip Synth, 30x50x115mm, 83g'
+11 rows | 2022-11-01 -> 2022-12-27 | authors {'ischiapp': 11} | 'Oumo Classic White Brown Tip Synth 30x50mm'
+5 rows | 2023-01-24 -> 2023-02-08 | authors {'ischiapp': 5} | 'Oumo Classic White, Brown Tip Synth, 30x50mm'
+1 rows | 2023-01-01 -> 2023-01-01 | authors {'ischiapp': 1} | 'Oumo Classic White'
+FEED p2: "'Kirin-2' - Natural super badger hair knot" | handle=kirin-2-natural-super-badger-hair-knot | created=2025-05-29T03:08:41-07:00 | price=82.20 | avail=[True, True, True, True, True, True, True, True]
+FEED p3: "'Kirin' - Natural super badger hair knot" | handle=kirin-natural-super-badger-hair-knot | created=2024-03-27T19:40:59-07:00 | price=82.20 | avail=[False, False, False, True, True, True, False, True]

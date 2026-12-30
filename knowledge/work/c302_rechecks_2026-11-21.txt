@@ -1,0 +1,9 @@
+rows: 241528 max thread_date: 2026-11-20
+--- 'relic': 1 field hits
+  2020-06-02 chrismcshaves {'brush': 'Vanderhagen Pure Badger aka My First | This crappy Vanderhagen brush is one of only two items that I still own of my very first Wetshaving set up...it is awful and scratchy. I don’t know how I used this thing for so long before upgrading. It’s sole personal purpose is a sentimental relic. My lather was serviceable but I could not get the luxurious Marshmallow goo that I’ve been achieving of late with most of my soaps. This was the worst last I’d the whole shave, but, you know, nostalgia and origin stories...'}
+--- 'norse viking': 0 field hits
+--- seaforth: 6971
+--- twilight rose: 0
+--- TBS brand strings: 23
+--- notes-mining slice >=2026-11-20: 31 rows
+pattern hits: 0

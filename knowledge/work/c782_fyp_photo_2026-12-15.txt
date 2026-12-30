@@ -1,0 +1,68 @@
+# Evidence note — (782) FYP photo read + (776)/(777) Touque watches + standing watches
+Run 2026-12-15 ~11:06 CST (sotd-world-learner)
+
+## (782) FYP — photo read of snoo-ting's own brush photo
+- Source photo: snoo-ting's 2026-02-28 SOTD note photo (first use of the brush),
+  https://media.wetshav.ing/posts/gm/yZ/gmyZ5r1bKracbMW.jpg
+  Saved locally: knowledge/work/fyp_brush_snooting_2026-02-28.jpg (2000x1500 JPEG).
+- What the photo shows: the brush at right — a DARK TEAL / BLUE-GREEN marbled resin
+  handle with pronounced HORIZONTAL RIBS (a ribbed/beehive-turned form, footed base),
+  fitted with a silvertip badger knot with a dark band. "Ribbed" is CONFIRMED as the
+  handle-form descriptor (visible ribs), not a guess.
+- "FYP" itself is still unexpanded: no text on the handle is legible in the photo, no
+  listing, no notes gloss in any of the 23 rows (all snoo-ting, 2026-02-28 → 2026-12-10).
+- Reading (lead-grade, NOT an expansion): FYP = the colorway name of this ribbed handle
+  — it fits Nate's evocative colorway pattern (Nebulagance, Reznor, Atlas, Blue Skys,
+  Barista, Jetson, Borealis, Tattoo, Copper Vein, Elsa, Royale Burl, Cirrostratus,
+  Aftermath, Stars, Gold Mine, Black River, Enigma, Copper Inferno, Emerald Peak —
+  all harvested from Lather Games 2025 djudge.me threads this run).
+- Etsy leg of (789) EXHAUSTED: etsy.com/shop/RadDinosaurCreations re-read 2026-12-15
+  17:10 UTC — reviews only (5.0, 50 reviews; newest Aug 22, 2026; "Enigma" handle named
+  in a May 22 review; Nate's replies confirm he customizes his own badger knots),
+  no listings surface in text fetch, no FYP listing. IG leg (instagram.com/
+  raddinosaurcreations) still needs the live browser — text fetch cannot read IG.
+- Web search "raddinosaurcreations" + FYP: zero hits naming FYP (djudge.me Lather
+  Games 2025 threads only confirm the maker context: Nate/u/Priusaurus, Lather Games
+  2025 hardware sponsor, first/second drops + customs).
+- Photo side-observation (not the thread): the same photo shows a Seaforth! Sea Spice
+  Lime EdT 50 ml with the green Seaforth!-only label — incidental corroboration of the
+  Dec 11 Seaforth! branding finding (HoM brands as Seaforth! alone).
+
+## (776)/(777) Touque and Toucan — dataset watch, new pull
+- New pull landed: sotd_2026_full.json 18,784 rows, max thread_date 2026-12-14
+  (was 18,734 / Dec 13; Dec 14 = 47 rows).
+- Full-corpus census (242,784 rows, 2016–2026): exactly ONE genuine Touque/Toucan row
+  corpus-wide — Kelvinator_61, 2026-12-03, "Toque and Toucan Caprificus shave soap".
+  All other touque/toucan hits are false positives: PhilosphicalZombie's imgur URLs
+  ("saturday-morning-toons"), a 2025-09-23 "Toucan NEIPA" beer in the other field,
+  and a 2022 note containing "toque" (winter-hat sense, truncated in census print).
+- (776) second-author watch: NO second author; Meridian/Brûlé still zero strings.
+- (777) first-string watch: Taiga / Plume Noire / Limoeiro still zero Touque-qualified
+  strings (touque-qualified Taiga = 0; raw "Taiga" 434 rows corpus-wide are B&M Taiga
+  and others, not Touque; Plume Noire / Limoeiro = 0 raw).
+- Verdict: both watches STILL OPEN, no change.
+
+## Standing watches (feeds fetched 2026-12-15 ~11:10 CST, all HTTP 200)
+- (478) B&M: NO CHANGE — 90 products, 47 any-avail / 44 all-avail, zero flips vs
+  09:06 by id-level diff (watch_diff_09_11.py); Ubrique Aftershave Splash AVAILABLE
+  $24.99; 28 shaving-soap listings, only Lavanille sample available; newest created
+  2026-10-16; bulk updated_at 2026-12-15T12:12:27-05:00 (recurring Shopify bulk touch).
+- (756) Stirling: ONE real flip, variant-level verified — "Unscented Witch Hazel &
+  Aloe" 200ml Full-Size True→False ($9.95; 1oz sample still True $3.00); any-avail
+  787 unchanged, all-avail 768→767; 851 products total (pages 1–4). Goron Spice:
+  bath soap False $4.35, EdT False $25.15, shave soap True $10.15, splash True
+  $10.15, balm True $8.95 — unchanged. (Batch-count method note: this run's
+  title-based "batch" count is 0 — the 45/43 figure in prior runs used a different
+  subset definition; do not cite a batch change from this run.)
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants available:true,
+  $70/2 oz (samples $4); stall ~8 weeks.
+- (769) TryThatSoap: STILL OPEN — trythatsoap.com resolves to 198.18.83.39 (sandbox
+  DNS sinkhole; IP shifted again from 198.18.16.183); curl https/http both 000.
+  Still uncheckable — DNS failure, not a negative. Live-browser route only.
+
+## Files
+- Raw feeds: knowledge/work/barristerandmann_products_2026-12-15_11.json,
+  stirlingsoap_products_2026-12-15_11*.json (p1–p4),
+  chatillonlux_products_2026-12-15_11.json; diff script
+  knowledge/work/watch_diff_09_11.py; photo knowledge/work/fyp_brush_snooting_2026-02-28.jpg.

@@ -1,0 +1,133 @@
+# Evidence note — Run 2026-12-20 ~06:06 EST — (957) B&M DNS third-vantage check RESOLVED
+
+Thread: backlog (957) — separate "barristermann.com DNS dead everywhere"
+from "this environment's resolver". Plus standing store watches
+(478)/(756)/(e)/(844)/(849)/(846)/(919)/(925).
+
+## HEADLINE — (957) RESOLVED: the store is FINE; only barristermann.com died
+
+barristermann.com DNS is dead GLOBALLY — NXDOMAIN from three independent
+resolver vantages — because the domain is on registrar clientHold.
+The store itself is live on its canonical domain barristerandmann.com,
+whose products.json feed is handle-identical to the last barristermann.com
+feed (90 products / 45 available, zero flips). The (956) "wall" was a
+domain-alias death, NOT a store outage. The (478) B&M watch moves to
+barristerandmann.com from this run on.
+
+## 1. barristermann.com — sandbox recheck (curl, 2026-12-20 ~06:07 EST)
+- products.json (browser UA): HTTP 000, exit 52 (empty reply), 1.0s
+- homepage: HTTP 000, exit 52
+- in-sandbox DNS: barristermann.com -> 198.18.22.78, www -> 198.18.22.79
+  (sandbox sinkhole range; proves nothing alone)
+
+## 2. Google Public DNS API (dns.google) — independent resolver #1
+- A query: {"Status":3} NXDOMAIN; Authority = .com SOA
+  (a.gtld-servers.net / nstld.verisign-grs.com) — the TLD itself says
+  the domain has no delegation.
+- NS query: Status 3, same .com SOA.
+- www.barristermann.com A: Status 3 NXDOMAIN.
+- MX query: Status 3 NXDOMAIN — no record of any type exists.
+- CONTROL (same API, same minute): chatillonlux.com A -> Status 0,
+  Answer 23.227.38.32 — the API works; the NXDOMAIN is real.
+
+## 3. Cloudflare DoH (cloudflare-dns.com/dns-query) — independent resolver #2
+- A query: {"Status":3} NXDOMAIN, same .com SOA authority. Agrees with Google.
+
+## 4. RDAP (rdap.verisign.com/com/v1/domain/barristermann.com, 2026-12-20 11:07 UTC)
+- ldhName: BARRISTERMANN.COM
+- registration 2024-05-21T23:51:29Z; expiration 2027-05-21T23:51:29Z
+  (NOT expired — ~5 months of registration remain)
+- last changed 2026-05-07T07:56:54Z; RDAP db updated 2026-12-20T11:07:53Z
+- nameservers: NS-CLOUD-B1..B4.GOOGLEDOMAINS.COM (Google Domains)
+- status: ['client delete prohibited', 'client hold',
+  'client transfer prohibited']
+- registrar entity: Squarespace Domains II LLC
+- "client hold" = registrar-suspended: the domain is removed from the DNS
+  zone, which is exactly the NXDOMAIN seen from every resolver.
+  RDAP carries NO status-change event, so the hold's application time is
+  unpinned from RDAP — bracketed by the fetch record: live 00:06 EST,
+  dead by ~02:06 EST Dec 20, 2026. Cause unpinned (billing / ICANN
+  verification / legal all possible; do not guess).
+
+## 5. Wayback CDX — partial
+- Dec 20, 2026 window (url=barristermann.com*, from=20261220&to=20261220):
+  successful query, result [] — NO Wayback captures of the domain today.
+  Consistent with DNS death (the crawler can't reach it either).
+- "Latest capture overall" leg BLOCKED: follow-up CDX queries returned
+  HTTP 503 "Internet Archive: Temporarily Offline" — the Internet Archive
+  itself is down at this moment, not a B&M signal. Re-run when IA is back
+  (new lead 960, low priority now that the store is confirmed live).
+- Down-detector leg: downforeveryoneorjustme.com/barristermann.com fetched
+  via browser.open — page is JS-gated ("Checking server..."), no verdict
+  from text fetch. Inconclusive, not negative.
+
+## 6. Web search — no outage news; store live yesterday
+- "Barrister and Mann website down barristermann.com December 2026":
+  no outage report anywhere; coupon aggregators still list
+  barristerandmann.com codes "verified Dec 19, 2026".
+- "barristermann myshopify.com" search surfaced the canonical domain:
+  barristerandmann.com product page (Cheshire sample) crawled 22h ago;
+  LinkedIn + coupon sites cite barristerandmann.com as the brand site.
+
+## 7. THE STORE IS LIVE — barristerandmann.com (canonical domain)
+- products.json?limit=250: HTTP 200, 311,228 bytes, ~06:11 EST
+- dns.google A: Status 0 -> 23.227.38.32 (Shopify)
+- www subdomain: same feed, HTTP 200, 311,228 bytes
+- homepage: 301 -> https://www.barristerandmann.com/ (Cloudflare ray)
+- Feed vs last barristermann.com feed (c954, 2026-12-20 00:06 EST):
+  90 products / 45 any-avail on BOTH; handles identical both ways;
+  ZERO availability flips. Ubrique splash AVAILABLE $24.99.
+  Spice + Seville splashes are MISSING from both feeds (already absent
+  at 00:06 — "sold out" in learner shorthand = absent from feed, not a
+  new delist). Dec 13 barristerandmann.com feed (work dir, 90 products /
+  49 any-avail) differs only by the known Dec 15/18 sell-outs.
+- So: barristermann.com was an alias/redirect domain (or the old
+  canonical); barristerandmann.com is the live canonical store.
+  CAUTION: do not assert which was "canonical" historically without a
+  maker link — the Dec 13 "and"-domain feed + LinkedIn/coupon citations
+  point to "and" as canonical, but that is a lead (958), not established.
+
+## 8. Standing watches — ALL NO CHANGE (diff c957_watchdiff_2026-12-20.py/.txt)
+- (756) Stirling: 850 products / 822 any-avail / 808 all-avail, zero flips
+  vs 04:06. Goron Spice bath sold out; BF2026 bath 5 out / 4 in
+  (Liguria, Goron Spice, Yue, Rejuvenation, Senescence out; Verbena,
+  Peffercorn, Mellon, Brutish in). '2026 Discontinued Products' tag set
+  stable at 7. Oil/balm prices unchanged (oils $14.95, balms $9.95).
+- (e) CL: 12 products, same four To Be Discontinued titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true
+  $70/2 oz; Confluence $75, La Petite Prairie $75. Stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash delisted.
+- (846) Scent Descriptions: visible text 45,281 chars — byte-identical to
+  prior runs; raw 3-byte delta is Shopify tracking/app-embed chrome only
+  (reqid + consentmo/gift-card app-embed ordering). Still
+  "Last Updated: 11/14/2025". (Note: bare stirlingsoap.com URL 301s to
+  www — fetch the www URL.)
+- (919) 5.11 soap OutOfStock (date_upd 2026-12-11), AS InStock (2026-12-17).
+- (925) 75th AS OutOfStock (2026-08-13), soap InStock (2026-10-01).
+- (478) B&M: RE-POINTED to barristerandmann.com; state 90/45, no change.
+
+## 9. Dataset
+No new pull (2026 file 18,884 rows, max 2026-12-17; corpus 242,884 rows).
+TFS first-use watches (471)/(479) stand on the Dec 18 census.
+
+## New leads
+- (958) B&M watch re-point + canonical-domain pin: (478) now watches
+  barristerandmann.com; watch whether barristermann.com ever returns
+  (clientHold lifted) or the alias is abandoned; pin which domain the
+  maker links from its socials/retailer pages.
+- (959) clientHold cause/date: RDAP has no status-change event — pin the
+  hold's application time/cause via WHOIS-history service or a future
+  RDAP recheck (hold lifted? status change?).
+- (960) Wayback latest-capture recheck once web.archive.org is back
+  (CDX 503 "Temporarily Offline" this run) — low priority.
+
+## Files
+- This note: knowledge/work/c957_bm_dns_2026-12-20/c957_bm_dns_2026-12-20_evidence.txt
+- Watch diff: knowledge/work/c957_bm_dns_2026-12-20/c957_watchdiff_2026-12-20.py (+ output .txt)
+- Raw feeds: knowledge/work/c957_bm_dns_2026-12-20/watches/
+  (cl_products_2026-12-20_06.json, st1-4_products_2026-12-20_06.json,
+  bm_and_products_2026-12-20_06.json, scent_desc.html + scent_desc_visible.txt,
+  tfs511_soap.html, tfs511_as.html, tfs75_soap.html, tfs75_as.html)
+- CDX: knowledge/work/c957_bm_dns_2026-12-20/cdx/
+  (cdx_today.json = [] for Dec 20; rdap.json = full Verisign RDAP record)

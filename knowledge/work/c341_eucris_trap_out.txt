@@ -1,0 +1,22 @@
+corpus rows: 241569 matched rows: 239792
+
+=== PART A: trumpers.com URLs in soap field ===
+2020-06-04 K1986: [Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/)
+    urls=['https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/'] -> soap match: soap/geo-f-trumper-eucris-shaving-cream [subset-rev/tier-1]
+total soap-field trumpers.com rows: 1
+
+=== PART B: Trumper cream strings routing to a DIFFERENT scent's cream entry ===
+Trumper rows routing to a geo-f-trumper-*-shaving-cream entry: 59
+MISMATCHED (string scent != entry scent): 1
+2020-06-04 K1986: string scent='gft' -> soap/geo-f-trumper-eucris-shaving-cream [subset-rev]
+    [Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/)
+
+=== PART B2: Trumper strings routing to ANY verified geo-f-trumper soap entry, scent differs ===
+MISMATCHED (any verified Trumper soap entry): 1
+2020-06-04 K1986: string scent='gft' -> soap/geo-f-trumper-eucris-shaving-cream [subset-rev]
+    [Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/)
+GFT-named strings routing to a VERIFIED entry: 1
+2020-06-04 K1986: -> soap/geo-f-trumper-eucris-shaving-cream [subset-rev] | [Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/)
+
+=== PART C: trumpers.com URLs by field (all years) ===
+{'soap': 1, 'fragrance': 1}

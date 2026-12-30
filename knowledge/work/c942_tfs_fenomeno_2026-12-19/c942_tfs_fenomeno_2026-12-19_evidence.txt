@@ -1,0 +1,124 @@
+Evidence note — (934) B.F.F. Fenomeno format hunt + standing store watches
+Run 2026-12-19 ~07:06 CST (learner run)
+
+THREAD: backlog (934) — B.F.F. Fenomeno format: find a real bottle photo
+or retail listing. Parfumo's photo for it is byte-identical to the
+Kathmandu EdP photo (md5 0d4db1a9644784fd632db066b6dd8bc5), a reuse.
+
+PARFUMO PAGE RE-READ (saved copy, c931 pages/B_F_F_Fenomeno.html;
+canonical URL https://www.parfumo.com/Perfumes/Tcheon_Fung_Sing/B_F_F_Fenomeno):
+- "B. F. F. Fenomeno by Tcheon Fung Sing » Reviews & Perfume Facts"
+- "A perfume by Tcheon Fung Sing for men. The release year is unknown.
+  It is still in production."
+- Fragrance Notes: Freesia / Gardenia / Goji berry. No ratings yet.
+- "Submitted by WiB, updated on 11/21/2018"
+- "No photo has been submitted for this perfume yet." — the page itself
+  carries NO photo; the image the c931 audit downloaded (Kathmandu EdP
+  reuse) came from the brand-page thumbnail/sidebar, not this entry.
+- Zero reviews, zero statements.
+
+SEARCH ROUNDS (browser.search, 2026-12-19 ~07:07–07:12 CST) — ALL NEGATIVE:
+1. "B.F.F. Fenomeno" Tcheon Fung Sing — zero Fenomeno hits (TESC brand
+   page only).
+2. Tcheon Fung Sing Fenomeno dopobarba aftershave — zero Fenomeno hits
+   (La Barbería AS list, TESC, TRC brand pages; no Fenomeno).
+3. "Fenomeno" "Tcheon Fung Sing" OR "TFS" shaving soap aftershave —
+   zero Fenomeno hits.
+4. "Fenomeno" perfume freesia gardenia goji berry — zero (Phenom
+   house, Fenominal, GemStone wiki only).
+5. Fragrantica "Tcheon Fung Sing" Fenomeno OR "B.F.F." — zero;
+   Fragrantica has NO TFS designer page in results (TFS is not a
+   Fragrantica-listed designer on the evidence returned).
+6. "Fenomeno" "Tcheon Fung Sing" dopobarba OR profumo OR sapone (it) —
+   zero Fenomeno hits.
+7. "BFF Fenomeno" OR "B.F.F Fenomeno" perfume — zero (TikTok/Tokopedia
+   "Phenom" brand noise only).
+8. ebay "Tcheon Fung Sing" Fenomeno — zero Fenomeno hits.
+9. site:parfumo.com Fenomeno — NO RESULTS (the search index does not
+   surface the entry; the entry exists only at its direct URL).
+10. "Fenomeno" dopobarba OR "after shave" OR "eau de parfum" Torino —
+    zero Fenomeno hits.
+
+OTHER CHECKS:
+- ScentVerdict TFS brand page (browser.open, 2026-12-19 13:07 UTC —
+  text fetch WORKED this time; the 01:06 Turnstile failure was the
+  live browser, not the crawler): 14 perfumes; Fenomeno is NOT among
+  them. The 14-title roster from c926 stands (5/11, 80 Anniversario,
+  Barbose Mattino, Barbose Sera, Calypso, Domino P-671, Kathmandu,
+  N.A.S.A. Saturno, Stupefacente, Torino Forti Sensazioni, Vecchia
+  Torino EDC, Vecchia Torino EDP, Vecchia Torino plain, Yolo).
+  The perfumes list page itself is JS-rendered (shell only via text
+  fetch); the roster was already established c926, so no new read
+  was needed.
+- jadof.com TFS brand page (browser.open, 2026-12-19 13:08 UTC):
+  fragrances listed (Shave & Roses Dracaris, Sera, Mattino, N.A.S.A.
+  Saturno, N.A.S.A. Marte, Rasage Traditionnel, Paolo Barrasso Rosso/
+  Blu, Pomeriggio, Vecchia Torino Colonia, Linea Intenso Rabarbaro
+  Italiano, Vecchia Torino Dopobarba, Linea Intenso Tabacum Crepito,
+  Dani Devil, Linea Intenso Mandarino Tachibana, Linea Intenso
+  Bergamotto Neroli, ...). NO Fenomeno / B.F.F. entry. (List may be
+  paginated; the visible 16+ entries include none.)
+- TFS maker site: no maker-owned product catalog surfaced in search
+  ("Tcheon Fung Sing official website catalog prodotti" returns
+  retailers only — TESC, La Barbería, jadof). TFS sells through
+  retailers; no tcheonfungsing.* storefront found. No maker-side
+  route for Fenomeno.
+- DATASET CENSUS, field-scoped, full corpus sotd_2016–2026_full.json
+  (242,884 rows; 2026 file max 2026-12-17, no new pull):
+  * "bff"/"b.f.f" in product fields (razor/blade/brush/soap/preshave/
+    aftershave/fragrance/postshave/other): exactly 1 hit, a FALSE
+    POSITIVE — PhilosphicalZombie 2020-09-05 aftershave field is a
+    review-links note containing a Cloudflare-challenge URL with
+    "bff" as a substring of a token. ZERO genuine BFF product strings.
+  * "fenomeno" in product fields: 37 hits, ALL Fenomeno Shave
+    (Pilgrim ×27 incl. soap variants, Machiavelli ×2, Royal
+    Patchouli ×2, Russian Roulette ×2, "Il Fenomeno del'Arte Aloha"
+    ×2) — a different brand, never TFS. ZERO genuine TFS Fenomeno
+    rows. (Confirms c931's 40-row count modulo the field scope.)
+
+VERDICT — (934) RESOLVED (negative: single-source entry, format
+unresolvable on available evidence) [catalog]:
+- B.F.F. Fenomeno exists ONLY as a Parfumo database entry: submitted
+  by WiB 2018-11-21, notes Freesia/Gardenia/Goji berry, release year
+  unknown, no photo, no reviews, no ratings, no second source
+  anywhere (no Fragrantica, jadof, ScentVerdict, retailer, eBay,
+  forum, or maker trace in 10 search rounds). Parfumo's "still in
+  production" is its default flag, not evidence of a live product.
+- Format UNKNOWN: not an aftershave (no dopobarba trace), not
+  established as an EdP/EdT (no concentration word anywhere), not a
+  soap (no soap trace). The floral/fruity pyramid (freesia/gardenia/
+  goji) is un-TFS-like for the masculine shaving line, and Parfumo's
+  "for men" is submitter-chosen — do not lean on either.
+- "B.F.F." expansion UNPINNED: no source expands the initials.
+- Catalog guidance: NO entry owed for B.F.F. Fenomeno in any format.
+  Never cite the Parfumo photo for it (Kathmandu EdP reuse; the entry
+  page itself states no photo was submitted). Any future "Fenomeno"
+  dataset string is Fenomeno Shave unless it says TFS/B.F.F. — and
+  even then it would need a bottle/retail source before an entry.
+- WiB-pattern note: Fenomeno sits in WiB's 2018 TFS submission batch
+  (same submitter/date window as Bobstone, Anniversary Italian Fern,
+  Assoluto Dopobarba — thin pyramids, "release year unknown"). The
+  batch pattern suggests a real but obscure TFS scent list WiB worked
+  from, but that is inference, not a second source.
+- Re-open ONLY on: a bottle photo, a retail listing, or a second
+  fragrance-database entry naming B.F.F. Fenomeno. New lead (941).
+
+WATCHES (live products.json, curl browser UA, 2026-12-19 ~07:10 CST;
+diff script c942_watchdiff_2026-12-19.py + output .txt; raw feeds
+watches/):
+- (478) B&M NO CHANGE: 90 products, any-avail 45->45; zero flips,
+  zero adds/removes. Ubrique splash AVAILABLE $24.99; Spice splash
+  sold out; Seville splash sold out.
+- (756) Stirling NO CHANGE: 850 products, any-avail 822->822; zero
+  flips. Goron Spice bath still sold out; Liguria + Rejuvenation
+  baths still out; Peffercorn all in stock. 2026 Discontinued
+  Products tag set stable at 7. (844) Eggnog splash + soap still
+  AVAILABLE on the bare handles. (849) SB-129 EdT live + available;
+  soap + splash still delisted.
+- (e) CL NO CHANGE: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true; stall ~8+ weeks.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17).
+TFS first-use watches (471)/(479) stand on the Dec 18 census (zero
+genuine TFS 80th/75th aftershave rows); no recheck run.

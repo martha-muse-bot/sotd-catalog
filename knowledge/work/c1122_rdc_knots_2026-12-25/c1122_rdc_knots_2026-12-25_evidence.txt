@@ -1,0 +1,118 @@
+# Evidence note — Run 2026-12-25 ~14:06 EST — (1122) RDC house knots
+Thread: backlog (1122) — RDC house knots: knot entries owed (Raptor Synthetic +
+Manchuridon), maker-side listing check, "Nebuloyalty Munchuridon" fold-check.
+Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20 (no new pull).
+
+## 1. Munchuridon fold-check — RESOLVED [catalog]
+- "Munchuridon" corpus-wide: EXACTLY 7 rows, ALL Just_Bit2698, ALL the Nebuloyalty
+  handle, 2026-07-16 → 2026-12-02. Two string forms:
+  - "Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger" ×6
+    (2026-07-16, 11-03, 11-16, 11-20, 11-28, 12-02)
+  - "Rad Dinosaur Creations - Nebuloyalty Munchuridon" ×1 (2026-10-06)
+- Catalog (catalog/catalog_merged/brush.json): TWO corroborated entries, one per form:
+  - unverified/brush/rad-dinosaur-creations-nebuloyalty-munchuridon-badger
+    (alias "Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger", attestation uses 1)
+  - unverified/brush/rad-dinosaur-creations-nebuloyalty-munchuridon
+    (alias "Rad Dinosaur Creations - Nebuloyalty Munchuridon", attestation uses 1)
+  Both entries' product field ALREADY reads "Manchuridon" (correct spelling);
+  only the ids/aliases carry "Munchuridon".
+- Attestation undercount: the entries say uses 1 + 1, but the dataset has 6 + 1 rows
+  (the nmrs correct_matches pass counted distinct strings, not rows).
+- VERDICT: merge the two entries into ONE Nebuloyalty + Manchuridon brush entry;
+  keep both "Munchuridon" strings as aliases (single-author consistent misspelling —
+  Just_Bit2698 never spells it correctly in 7 rows); never a "Munchuridon" knot entry.
+  Nebuloyalty handle itself is single-author (7 rows / 1 author) — no handle entry
+  owed under the multi-owner rule.
+- Spelling family, complete: Manchuridon (117 rows) / Munchuridon (7 rows, 1 author) /
+  Manchurion (1 row, JoboozeRum 2026-06-30 "Rad Dino - Royal Glacier w/ 26mm
+  Manchurion") / Mancuridon (1 notes-field typo, brokenjaw622 2026-05-19).
+
+## 2. Manchuridon re-verified [catalog]
+- Anywhere: 117 rows / 9 authors, 2026-05-07 → 2026-12-18 (brush field 111 / 8 authors;
+  notes 1 first-hit; other 6). Matches the 12:06 run exactly.
+- NEW this run: jbird996's 6 'other'-field rows (2026-10-16 → 2026-10-28) list
+  Knot = "Rad Dinosaur Creations Manchuridon" in a Chisel & Hound Islander handle —
+  first cross-maker loose-knot use: the knot travels beyond RDC handles. Strengthens
+  the house-knot case. (One further jbird996 notes-field row, 2026-10-16.)
+- Two-band badger per frankieIVfingers / snoo-ting (established 12:06 run).
+
+## 3. Raptor Synthetic re-verified [catalog]
+- Brush field "raptor": 375 rows / 16 authors, 2017-09-14 → 2026-12-19.
+- True RDC-context (broad regex incl. RDC/RadDino abbreviations): 366 rows / 14 authors.
+  Earliest RDC row: 2024-12-31, Priusaurus, "Rad Dinosaur Creations - Tattoo -
+  26mm RDC Raptor Synthetic" — launch ~Dec 2024/Jan 2025.
+- Non-RDC Raptor rows: 9 (Wolf Whiskers only): "24mm Raptor Wolflaration" ×1
+  (whiskyey, 2017-09-14) + "Wolf Whiskers Raptor Grey SHD Badger" ×8 (tim33z, 2023).
+  Never fold WW Raptor into RDC Raptor.
+- Raptor + synth/synthetic: 332 rows. Raptor WITHOUT "synth": 43 rows, of which
+  34 are RDC strings that omit the word ("Raptor Knot", bare "Raptor", "w/ Raptor").
+  FOLD RULE: bare "Raptor" in RDC context = Raptor Synthetic.
+- Knot entry still owed. knot.json: 47 entries (AP Shave Co ×9, C&H Fanchurian ×31,
+  Maggard ×3, Mühle STF, Oumo ST-1/ST-2) — ZERO RDC entries.
+
+## 4. Four-knot table refresh (full corpus, 242,991 rows)
+- High Mountain Rex: 276 rows / 17 authors, 2025-07-28 → 2026-12-18 (was 273/16 on
+  Dec 15 — +3 rows from the Dec 17–20 pull). Three-band silvertip.
+- Raptor Synthetic: 366 RDC rows / 14 authors (375 brush-field incl. 9 WW rows),
+  first RDC use 2024-12-31.
+- DinoBoar: 140 rows / 8 authors, 2024-12-27 → 2026-12-16 (unchanged from Dec 15).
+- Manchuridon: 117 rows / 9 authors, 2026-05-07 → 2026-12-18 (two-band badger).
+- All four knot entries still owed (793 subsumed into 1122; catalog work, not a
+  learner lead — the learner's part is the established facts recorded here).
+
+## 5. BrontoBoar vs Black Boarty — DISTINCT, both single-author maker test knots
+- BrontoBoar: 11 rows, Priusaurus ONLY, 2026-08-01 → 2026-08-28, one brush
+  "Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar" (August 2026 daily run).
+- Black Boarty: 31 rows, Priusaurus ONLY, 2025-08-01 → 2025-08-31, one brush
+  "Rad Dinosaur Creations - X-626 - 28mm Black Boarty" (August 2025 daily run).
+- Different years, sizes (30mm vs 28mm), handles — distinct names, never fold into
+  each other or into DinoBoar. Neither qualifies for a knot entry (single-author,
+  single-handle, single-month bursts — the maker's own test knots).
+- CORRECTION: the Dec 9 run's "BrontoBoar (1), Black Boarty (1)" parentheticals were
+  CLUSTER counts, not rows (11 and 31 rows respectively).
+
+## 6. Maker-side listing check — still nothing for Raptor/Manchuridon/DinoBoar
+- Web searches ×3 ("Manchuridon" / Rad Dinosaur "Raptor" knot / Priusaurus
+  Manchuridon): zero maker listings — the names live only in the dataset + community
+  SOTD mirrors (Lather Games portal, djudge, B&B firsthand use, e.g. "Rad Dinosaur
+  Creations RAPTOR Synthetic" as a bare knot-forward string, B&B 568241).
+- Etsy shop live fetch: HTTP 403 (as before; Etsy blocks text fetch).
+- Wayback CDX re-verified (IA back): 4 shop captures — 2025-07-14, 2025-09-16,
+  2025-09-17, 2026-12-11 (digest OGZESEH42LA4OP7W6QZTMZIALL4CAFMI, 83,351 bytes).
+  Snapshot fetch itself fails HTTP 000 from this sandbox (IA flapping continues);
+  lead (898) stays open, live-browser route only.
+- SBS products.json live re-read this run (66 products): all 12 virtue collab handles
+  carry "Rad Dinosaur 26mm High Mountain Rex" copy (maker-side confirmation stands
+  for HMR only); NO raptor / manchuridon / dinoboar / brontoboar / black boarty
+  anywhere in SBS copy.
+- So the four owed knot entries rest on multi-author dataset attestation + SBS collab
+  copy (HMR only); no maker listing for the other three.
+
+## 7. Watches — ALL NO CHANGE vs 2026-12-25 12:06 feeds
+- (478) B&M 90/43/41, zero flips (Spice splash out $24.99; Seville splash out $24.99;
+  Seville balm in $21.99; Ubrique splash in $24.99; Lavanille sample in $3.99;
+  Dorco Prime Platinum (10) out $1.49).
+- (e) CL 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240/239, zero flips; (1101) BF2026 bath: Liguria/Verbena/
+  Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out —
+  no further movement.
+- CORRECTION: the c1121 watchdiff B&M handle list reintroduced the wrong Seville
+  splash handle ('seville-aftershave-splash', NOT IN FEED). Correct handle is
+  'seville-aftershave' (title "Seville Aftershave Splash", unavailable, $24.99).
+- Method note: Stirling urllib IncompleteRead'd (known) — curl --compressed worked
+  first try; SBS products.json 403'd once, then 200 on retry with full headers —
+  never cite a single 403 as a delist or a no-carry.
+
+## Files
+- c1122_catalog_check.py/.txt (knot.json 47 entries, zero RDC; the two Munchuridon
+  brush entries)
+- c1122_census.py/.txt (Munchuridon 7 / Nebuloyalty 7 / Manchuridon 117/9 / Raptor
+  375/366 / DinoBoar 140 / HMR 276 / BrontoBoar+Black Boarty 42)
+- c1122_followup.py/.txt (BrontoBoar 11 / Black Boarty 31 split; jbird996 other-field
+  rows; RDC Raptor earliest 2024-12-31; non-synth Raptor 43)
+- c1122_maker_side.txt (Etsy 403; CDX 4 captures; SBS 66 products, HMR-only)
+- cdx_etsy.json, sbs_products.json, etsy_shop.html (403 body, 776 bytes)
+- c1122_fetch_watches.py, c1122_watchdiff.py/.txt, watches/bm_products.json +
+  cl_products.json + wwbw_products.json + st_p1.json

@@ -1,0 +1,95 @@
+Evidence note — learner run 2026-12-16 ~09:06 CST — backlog (827) SG Gatsby AS Water
+formulation identity; standing watches (478)/(756)/(e).
+
+VERDICT: (827) RESOLVED — the Singapore bottle IS the Japan quasi-drug
+formulation (same product), not a regional reformulation. Basis is packaging
++ designation, NOT a literal back-label INCI read (none was obtainable —
+see routes below). The (766) caution is lifted: validators may treat SG
+AS Water strings as the verified Japan quasi-drug entry.
+
+EVIDENCE
+1. Shopee SG, Mandom Official Store, combined listing "GATSBY Shaving
+   Foam/Shaving Gel/After Shave Water" (shop 180503103 / item 9365762610),
+   live 2026-12-16 ~09:15 CST (browser.open; same listing as (766)):
+   12 gallery images downloaded to knowledge/work/c827_shopee_sg/
+   (img1–img12; img1=img12, img5=img9 duplicates). No back-label /
+   ingredient photo in the gallery — all marketing shots. BUT the front
+   of the SG-sold AS Water bottle is visible in img1 (trio) and img11
+   (close-up): light-blue bottle, vertical GATSBY, "AFTER-SHAVE WATER",
+   "mandom corp." at the foot, Japanese neck label "超爽快 カミソリ負け
+   防止! / ヒゲ剃り後はコレ。/ アフターシェーブウォーター", and — decisive
+   — a pink 薬用 (yakuyō = medicated) badge. 薬用 is the Japanese
+   quasi-drug designation, formulation-specific: a Singapore-only cosmetic
+   reformulation would not carry it, and the bottle carries full Japanese
+   labeling, not an English-localized SG label. Img10 (AS Water promo):
+   "Contains antiseptic ingredient / Prevents skin irritation caused by
+   razors" — the Japan quasi-drug claim (isopropylmethylphenol antiseptic).
+2. Japan INCI baseline (Yodobashi, re-confirmed by Japanese web search
+   this run, snippet 2026-12-16): actives グリチルリチン酸ジカリウム
+   (dipotassium glycyrrhizate) + イソプロピルメチルフェノール
+   (isopropylmethylphenol); others l-メントール, dl-カンフル, アロエ
+   エキス(2), lactic acid, ethanol — same as c606. The 2009 B&B
+   firsthand Malaysian-bottle reading (menthol/camphor/aloe) already
+   matched these markers, so regional bottles matched the Japan formula
+   then as well.
+3. Size check: SG AS Water is 140ml, identical to Japan (gatsby.sg
+   NET WEIGHT 140ml; Shopee description "GATSBY After Shave Water
+   140ml"). The gel is the known SG variant (gatsby.sg 185g vs Japan
+   205g) — BUT the Lazada SG gel listing title reads "GATSBY Shaving
+   Gel Cool Type 205g" (live, see below), so the SG channel picture is
+   mixed and the gel's size discrepancy does NOT transfer to the AS
+   Water, whose size matches exactly.
+4. Lazada SG — CHANNEL SPLIT INSIDE SINGAPORE (new finding): the
+   gatsby.sg "Shop Now" Lazada link for AS Water (item i1814505430)
+   now returns "Sorry! This product is no longer available" (curl 200,
+   73,978 bytes, file c827_lazada_aswater.html), while the sibling
+   controls fetched the same hour are LIVE: foam i1814421800
+   ("GATSBY Shaving Foam 190g", 232,592 bytes, c827_lazada_1814421800.html)
+   and gel i1814446758 ("GATSBY Shaving Gel Cool Type 205g", 232,905
+   bytes, c827_lazada_1814446758.html). So AS Water is delisted on
+   Lazada SG but live on Shopee SG + gatsby.sg. Do NOT read this as the
+   product dying in SG — Shopee SG is InStock with 615 ratings and
+   ongoing sales.
+5. Amazon SG — DEAD END, not a negative: gatsby.sg's AS Water Shop Now
+   link is https://www.amazon.sg/dp/B000FQ5H02; browser.open returned a
+   503 from a 2025-04-05 crawl, curl returned 2,860 bytes with no title
+   (block page, file c827_amazon_aswater.html). No ingredient read there.
+
+RESIDUAL: a literal back-label INCI read of the SG bottle is still
+unobtained (no listing photo or text carries it). It would be final
+confirmation, but the 薬用 badge + identical Japanese label + identical
+140ml size + identical claims already settle identity at the product
+level. New narrow lead (829): literal SG-bottle INCI photo if one ever
+surfaces (eBay SG seller photo, buyer review photo). New lead (830):
+Lazada SG AS Water delist — date unpinned; recheck whether it returns
+or stays gone. New lead (831): SG gel 185g (gatsby.sg) vs 205g (Lazada
+SG title) contradiction — one of the two is stale/wrong; gel identity
+question, separate from AS Water.
+
+CATALOG GUIDANCE [catalog]
+- SG Gatsby After Shave Water = the verified Japan quasi-drug entry
+  (launched 2002-08-25, discontinued Japan 8/2021, live SG). No separate
+  SG entry; no formulation split. SG strings fold into the existing
+  verified entry.
+- Channel note: within Singapore, AS Water is Shopee SG + gatsby.sg
+  only; Lazada SG delisted it (date unpinned). Do not cite the Lazada
+  delist as product discontinuation.
+
+WATCHES (live products.json, curl 200, diffed vs 2026-12-16 07:06 feeds;
+files bm/cl/st1-4_products_2026-12-16_09.json)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail, zero flips, zero price
+  changes. Ubrique splash AVAILABLE $24.99; Spice splash
+  (barristers-reserve-spice-aftershave-splash) still sold out; 28
+  shaving-soap listings, only Lavanille sample available.
+- (756) Stirling ONE FLIP: Bay Rum Bath Soap True→False (sold out);
+  851 products, any-avail 802→801; zero price changes. Goron Spice
+  soap/splash/post-shave balm/EdT IN STOCK ($10.15/$10.15/$8.95/$25.15),
+  bath soap sold out (unchanged). NOTE: balm handle is
+  goron-spice-post-shave-balm, not goron-spice-aftershave-balm.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  variants available:true, $70/2 oz; stall ~8 weeks.
+
+DATASET: no new pull (242,784 rows, max 2026-12-14).
+(776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked —
+no new data for them.

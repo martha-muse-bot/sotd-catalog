@@ -1,0 +1,51 @@
+# Evidence note — Rocnel MC-year check (745) + 454/457 weight (744), run 2026-12-12 ~21:06 CST
+
+## Wayback CDX (curl, all succeeded this run)
+- 2022: rocnel_cdx_2022.json (124 rows). Product IDs captured 2022: 426, 427, 428, 429, 430, 433, 434.
+  - 427 = "STANDART SAILOR SERIES 2022 L (PRE ORDER IN MAY)" €440.00 (snapshot 20220411131411)
+  - 433 = "MODEL SE-P (ALL SOLID 316L)" €25.00, Out Of Stock (20221207171548)
+  - 434 = "ELITE MODEL (2022)" €285.00, In Stock, 99 g (20221207175922)
+  - 426/428/429/430: BOT-CHECKED on every attempt this run (3 rounds, sleeps) — unrecovered. Files saved as rocnel_p42*_2022.html (bot-check stubs).
+- 2024: rocnel_cdx_2024.json (49 rows). Product IDs captured Apr-Jun 2024: 426, 430, 434, 436, 437, 438, 439, 440, 441, 443, 444, 445.
+  - All seven new-ID snapshots (436/438/440/441/443/444/445) BOT-CHECKED this run — titles unrecovered. Files rocnel_p*_x.html (stubs).
+- Jul 2024-Jun 2025: rocnel_cdx_2024h2_2025h1.json (49 rows). NO new product IDs captured Dec 2024-Jan 2025.
+  Next new IDs Feb 2025: 449/450/451/452, read OK:
+  - 449 = "SOLID BRASS SAILOR SAFETY RAZOR (ADJUSTABLE)" €385.00 OUT OF STOCK (20250207023842)
+  - 450 = "SAFETY RAZOR MODEL DE 304" €135.00 (20250207020958)
+  - 451 = "ELITE RAZOR LAPED SURFACE TYPE (ALL BRASS)" €285.00 (20250207003859)
+  - 452 = "ELITE RAZOR- POLISHED AND LAPED MODEL (ALL BRASS)" €375.00 (20250207012042)
+- Product 457 first capture 2026-04-19 (CDX query for product_id=457, 2 rows: 20260419012544, 20260719190731) — predates product 454's May 13, 2026 snapshot.
+
+## Product 454 re-read (snapshot 20260513013311, raw id_ form, 357,760 bytes)
+- Spec table (re-extracted this run): Overall Length 95 mm; Head 42x26x10 mm; Handle 80 mm; Handle Diameter 14.5 mm; **Total Weight 190 g**.
+- Full-text grep for "stand": only "standard Sailor" occurrences — NO razor stand mentioned anywhere on the page.
+- Copy: "The adjustment ring of the product may optionally incorporate highly polished brass"; "The stainless steel adjustment ring can be produced in either polished or matte finish depending on customer preference" (ring CHOICE, not a fixed Type 1).
+- Copy: "Craftsman Collection is produced in strictly limited numbers. Each year, production is limited to 100 units worldwide, and every razor is individually marked with a unique serial number."
+- Live Dec 2026 (19:06 run): Total Weight row BLANK; still OUT OF STOCK, €1,150, Model 23.
+
+## Product 457 live (curl, 2026-12-12)
+- OG title "2026 MC SERIES (316 L STEEL) TYPE 2"; €1,150.00; In Stock; spec table Total Weight **165 g**. File rocnel_p457_live.html (356,418 bytes).
+
+## B&B sources (browser.open / search, 2026-12-12)
+- 620695 "Rocnel Sailor 2022 wooden box" (Mar 2022, read in full): 2022 MC pre-orders open; Murat: "improved mechanics and a new surface finish"; pre-shipment posts assumed gold-plated band + coin + cardboard box, no wooden box, no stand mention (vs 2021 MC: huge stand + coin + gold band + watch-style box); same head as 2021, handle 5 mm longer at 80 mm (#7).
+- 621486 Sailor thread p.27 (Feb 1, 2023): "only the 2023 MC model is available, she retails for 950 EUR (or if you desire a solid gold adjuster ring there's the option to shell out 1900 EUR)"; 2023 standard €620 "identical to the €950 Master Collection model"; MC number "lasered under the base plate rather than on an intricate button in the handle base"; "the 2022 MC and standard had a brass ring" (firsthand, CORRECTS the Mar-2022 gold-plating assumption — gold-plated band was 2021 MC only).
+- 621486 p.35: "Beautiful shave with the 2022-L MC on setting 1.5 today" (owner post); "The Hybrid T2 is up for pre-order right now. The price went up again to 395 euro" (Dec 2023).
+- 621486 p.12: "For the 2021 Master Collection version it was confirmed there were 50 numbered razors made."
+- 628660 p.7 (~Aug 2022): "The Rocnel Master lists for €890" (poster-reported list price — 2022 MC).
+- 649716 "Rocnel Sailor 2024" (Feb 19, 2024, read in full, 20 posts, thread died Feb 21, 2024):
+  - #1: 2024 Sailor pre-order, ship May 2024, 316 SS + brass ring, €285 (~$307); shipping €24.
+  - #6: "I don't think I've seen a 2023 MC posted on any forum" (owner attestation absent as of Feb 2024).
+  - #8: Dec-2024 all-Ti MC rumor, secondhand ("posted on another forum, (by a reliable source)"); "2023 MC in SS just shy of $2100" (= the €1,900 solid-gold-ring option in USD, NOT the €950 standard MC); "2024 Ti should be in the neighborhood of say $2800+".
+  - #20: "a standard Sailor MC without polishing and gold ring and the list price on it is $1032.46US" (~€950 plain MC listing).
+  - NO December-2024 follow-up anywhere in the thread; no owner post of a 2024 Ti MC.
+
+## Sharpologist Mar 9, 2026 episode (search result, AI-assisted show notes — same caveat as the May 29 episode)
+- "the 2026 MC Series weighs approximately 146 grams, while copper editions can reach up to 193 grams" — 146 g CONTRADICTS maker page 457 (165 g) + Shave Dad scale (165 g); do not cite. 193 g copper figure is lead-grade (single AI-note source); note 190 g on product 454's snapshot sits ~3 g off it — hypothesis only (copper-spec copy error), unproven.
+
+## Dataset census (this run; corpus 242,662 rows, max 2026-12-11 — unchanged, no new pull)
+- Rocnel rows 169. Year strings: "Rocnel - Sailor 2022" ChrisVanMeer x4 (2022-04-02→2023-05-03); "Rocnel Sailor 2022L" igord x30 (2023-01-24→2023-06-24); "Rocnel Elite 2022" SuperLuck5116 x1 (2025-07-19); "Rocnel SE50 2022" Jgalaxy x24 (2021-12-08→2022-04-04).
+- ZERO "2023"/"2024"/"2025" Sailor or MC strings; ZERO titanium/aluminum Rocnel strings; MC rows still only the 7 rocketk455 "Master Collection 2026" rows.
+
+## B&M watch (478) — products.json live 2026-12-12 (curl)
+- 90 products; bulk updated_at 2026-12-12T22:07:14-05:00. Ubrique Aftershave Splash AVAILABLE $24.99 (unchanged).
+- Shaving-soap listings: 28 total (13 samples $3.99 + 4 Sessions Series $27.49 + 11 full-size $22.99–24.99); ONLY the Lavanille sample available. File bm_products_2026-12-12.json.

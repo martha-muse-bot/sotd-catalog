@@ -1,0 +1,146 @@
+# Evidence note — Run 2026-12-22 ~20:06 EST — (1031) WWBW expansion RESOLVED
+
+Thread pulled: backlog (1031) — WWBW maker identity / expansion of the initials /
+current status. Spun off the 18:06 run, which had resolved WWBW as a handle maker
+on a 6-row abbreviation-only census and left the expansion unpinned.
+
+## Sources used
+- Full-corpus census, sotd_2016–2026_full.json (242,991 rows, max 2026-12-20):
+  - c1031_wwbw_census.py/.txt — every row mentioning "WWBW" in any field: 35 rows.
+  - c1031_wwbw_breakdown.py/.txt — "WWBW|Wild West Brushworks" any-field: 2,610 rows
+    (inflated by den-inventory dumps; superseded by the clean census).
+  - c1031_wwbw_audit.py/.txt — dump audit: 2,547 brush-field rows, only 49 contain
+    "|", 1 contains "Post:", 8 longer than 200 chars — the big counts are genuine
+    single-brush daily-driver rows, not dumps (e.g. intertextonics "Bright Sky"
+    2020-12-20→23 consecutive days; Terciel1976 "Milky Way" daily).
+  - c1031_wwbw_clean.py/.txt — genuine brush rows (brush field < 300 chars, no
+    "Post:"): **2,541 rows / 90 authors**, 2017-06-01 → 2026-11-25.
+  - c1031_wwbw_handles.py/.txt — 33 quoted handle names + all 2025–2026 rows.
+- Web search ×4: "WWBW shaving brush handle", '"WWBW" brush "Orion"',
+  '"WWBW" "Copper and Cream"', site:badgerandblade.com WWBW, '"WWBW" shaving brush
+  reddit OR damn fine shave', "Wild West Brushworks" Derek Wheeler Chandler Arizona.
+- browser.open B&B 580993 p.2 (verbatim re-read): the WWBW list line.
+- Live feeds via curl (watchdiff): B&M / CL / Stirling p.1–4 / SBS products.json,
+  gatsby.sg shaving page, Stirling Scent Descriptions, Stone Field p.1–2,
+  Touque WC REST, AVSC products.json, La Barbería TFS 5.11 + 75th pages
+  (2026-12-22 ~20:06 EST). Watchdiff script c1031_watchdiff.py/.txt
+  (note: sed-copy mangled its NEW dir to c1031_dg_b14_pours_2026-12-22/watches/ —
+  feeds were moved to watches/ afterwards; the Scent-Descriptions/TFS/Stonefield/
+  Touque/AVSC tail comparisons were re-run separately as c1031_watchtail.py/.txt
+  after fixing the nested watches/watches/ path).
+
+## (1031) RESOLVED — WWBW = Wild West Brushworks [catalog]
+Expansion PINNED, established by four independent firsthand dataset links:
+1. CosmoBarber 2019-10-05: brush field "Wild West Brushworks — 'Copper King'
+   26mm Badger", note "This WWBW handle is super comfortable..." (same brush,
+   both forms in one post).
+2. sahenders 2022-06-02: brush field "Wild West Brushworks *Matador* 26mm Sweet
+   Spot Badger Knot #STUBBY", note "The WWBW brush with its low-set Sweet Spot
+   badger knot...".
+3. PigeonMuffin 2021-06-04 → 2021-06-29 (×8 rows): "[WWBW Kokopelli]
+   (https://www.etsy.com/shop/WildWestBrushworks)" — the abbreviation links
+   straight to the WildWestBrushworks Etsy shop.
+4. assistantpigkeeper 2019-12-23: brush field "Wild West Brushworks Orion w/DG
+   B6", note "Had to use my WWBW brush. The B6 in it is such a damn good knot."
+Maker: Derek Wheeler, Chandler, Arizona (people.md, Dec 15 run); pours his own
+resin blanks; sells through the Etsy storefront WildWestBrushworks; ~2,100
+brushes sold by Dec 2019 (B&B 579084). Spelling variant "Wild West Brush Works"
+(B&B 605874, Apr 2021) — fold to Wild West Brushworks; do NOT confuse with
+Wild West Shaving Co. (a different, soap-making company — Osceola scent).
+
+## CORRECTION to the 18:06 run — footprint is 2,541 rows, not 6 [catalog]
+The 18:06 "6 rows / 3 authors" counted only the bare "WWBW" abbreviation in the
+brush field. Full-form "Wild West Brushworks" dominates: genuine brush rows
+2,541 / 90 authors, 2017-06-01 → 2026-11-25. Per-year: 2017: 46, 2018: 101,
+2019: 380, 2020: 453, 2021: 894 (peak), 2022: 309, 2023: 121, 2024: 143,
+2025: 42, 2026: 52. The 35 "WWBW"-abbreviation rows (any field) break down as:
+mpontiff ×5 (2017–2018, incl. red & black), assistantpigkeeper ×3 (2020),
+InfernalInternal ×2 (2023), timeclo ×1 (2020 "Butterscotch"), iaregerard ×2
+(2021 "Blue Steel"/"Milky Way"), J33pGuy13 ×6 (2022 "Name Here" ×5 + 2024 "B7
+30mm"), PigeonMuffin ×8 (2021 Kokopelli, all Etsy-linked), relided ×1 (notes
+only, 2019), CosmoBarber ×3 (notes only, 2019–2020), Eructate ×1 (notes only,
+2021), sahenders ×2 (notes only, 2022/2023), + 1 den-dump row. The 18:06
+"2017–2023" attestation span is superseded — use 2017–2026.
+
+## "Hopefully recovers soon" EXPLAINED — the Dec 2019 fire, not a health wobble [catalog]
+B&B 580993 p.2 #23 (Jan 2020) lists WWBW "(hopefully recovers soon)". That is
+the Dec 20, 2019 house fire: Derek's home/shop destroyed (garage, two vehicles,
+front half of the home), Etsy shop closed, indefinite hiatus announced on
+Facebook (B&B 579084, Dec 2019; gwsmallwood.com Big Shave Southwest page;
+Derek's own letter, SOTD Monthly Magazine Feb 2020 p.17). Community raised
+$10,000+. The 18:06 "lead-grade health note" reading is RETIRED — it was a
+fire-recovery note. He RETURNED: B&B Apr 2021 ("Derek at Wild West Brushworks"
+on Etsy) and Jul 2022 ("you can find his storefront on Etsy") recommend him
+as a live maker; dataset use runs continuously through 2026-11-25. Current
+status: NOT closed — brushes still in daily rotation in 2026 (FredBikes9876
+"PBJ SHD Badger" daily driver Sep–Nov 2026; gcgallant "Blue Space" 2026;
+W5IEM, sahenders, Ramjet615, StopTheHumans 2026 rows). Etsy shop liveness
+unpinned from this sandbox (curl 403, Etsy blocks text fetch; prior runs note
+the same) — live-browser check remains lead (915), now extended to cover
+whether the shop is open/active, not just a PBJ listing.
+
+## Handle names — 33 quoted, only 3 multi-author [catalog]
+Quoted-name census (genuine brush rows): Blue and Purple 85/1, Nebula 60/2,
+Copper King 34/1, Creamsicle 16/2, Monsoon 13/2, Ag 10/1, Copper Shadow 8/1,
+Sioux 5/1, Starry Night 4/1, Amethyst Water 4/1, Dulce 4/1, Egon 3/1,
+Black Pearl 3/1, Venom 3/1, Ice 3/1, Space 2/1, Aweigh 2/1, Scheifele 2/1,
+Samurai 2/1, Hallows 2/1, Ahoy/Odin/sea glass/Sunrise Glow/Boomtown/Stardust/
+coin/2018VP1/Bob/Parfait/White Flame/Valley/HGS 1/1 each. Unquoted names in the
+same rows: Orion, Kokopelli, Blue Steel, Milky Way, Butterscotch, Deep Pearl,
+Blue Space, Shock, PBJ, Solar Flare, Invasion, Dulce, Matador, "Name Here",
+Copper and Cream Swirl, Black 'N Red Swirl, red & black. Per the P-26/H1
+multi-owner rule only Nebula, Creamsicle and Monsoon are handle-entry
+candidates; the rest are single-owner colourways/drop names (poster-frequency
+trap — same pattern as Dogwood). House knot: "Sweet Spot" badger (Matador and
+Creamsicle 26mm Sweet Spot rows) — lead-grade house-knot reading, needs a
+maker-side confirmation (new lead 1040). WWBW also sold empty handles and set
+customer knots (DG B2–B14, Maggard SHD, Cashmere, BOSS, Oumo, AP Synbad,
+Timberwolf, Fanchurian v8 — B&B 573315; dataset rows throughout).
+Community vector: relided 2019-04-07 — "Thanks to u/ET_Torment whose comment
+yesterday brought WWBW to my attention / enabled me!" (bought the brush the
+next day; Instagram link in the note).
+
+## (1027)/(1019) rechecks
+No new dataset pull (242,991 rows, max 2026-12-20): B17 Magic Hour still 1 row;
+B19 still zero. Both watches stay open.
+
+## Watches [catalog] — all NO CHANGE (OLD = c1030 18:06 feeds)
+- (478) B&M: 90 products, any-avail 43, all-avail 41, zero flips. Spice splash
+  still out ($24.99), Seville out, Ubrique avail $24.99, Lavanille sample avail
+  $3.99, Dorco Prime Platinum DE Blades (10) $1.49 still out.
+- (756) Stirling: 850 products, any-avail 820, zero flips (p1 250/241, p2
+  250/244, p3 250/237, p4 100/98). Goron Spice bath still out, rest in; Liguria
+  bath in; Peffercorn all 5 in; Rejuvenation bath out; SB-129 EdT live
+  (sb-129-eau-de-toilette, $27.95/$5.20); Eggnog splash sample in / full-size
+  out, soap jar in.
+- (e) CL: 12 products, same four TBD titles, all available:true.
+- SBS: 66/46. (961) gatsby.sg byte-identical to 18:06 (31,841 bytes,
+  sha f4a7e7b5ec70); gel still prints 185g.
+- (846) Scent Descriptions: visible text NO CHANGE (45,281 chars; raw-file sha
+  differs on bytes only — template/timestamp churn, not content).
+- (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+- (1006) Stone Field NO EXPANSION (376 products, still exactly 6 Touque SKUs).
+  Touque maker site NO CHANGE (12 products). (905) AVSC NO CHANGE (39 products,
+  34 any-avail).
+
+## Method notes
+- An abbreviation-only census can undercount a maker by 400× when posters
+  mostly write the full form — always census the full form alongside the
+  initials (the 18:06 "6 rows" vs this run's 2,541).
+- A "genuine brush row" filter must exclude den-inventory dumps by content
+  ("Post:", "|" lists, >300 chars), not by author — the dumps are few (8 of
+  2,547) but a single dump row can carry dozens of false brush strings.
+- The B&B 580993 "(hopefully recovers soon)" parenthetical was date-locked to
+  the Dec 2019 fire only by reading the fire thread (579084) — a bare
+  parenthetical is not evidence of a health issue.
+
+## New narrow leads
+- (1038) WWBW Etsy shop liveness + PBJ listing — live-browser check (extends
+  915: shop open/active? any current listings? PBJ listed?).
+- (1039) WWBW handle-entry candidates Nebula / Creamsicle / Monsoon — the only
+  multi-author quoted names; validator question under P-26/H1 (are they shapes
+  or colourways? Etsy drop evidence wanted).
+- (1040) "Sweet Spot" as WWBW's house knot — maker-side or retailer confirmation
+  (Etsy listing copy, B&B thread) before any knot entry.
+- (1041) "Wild West Brush Works" three-word variant — census its dataset rows
+  (B&B 605874 attests the spelling; fold rule recorded, count unpinned).

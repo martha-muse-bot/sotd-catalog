@@ -1,0 +1,13 @@
+Evidence note — Run 2026-12-03 ~05:06 CST (learner)
+Thread: (c4-narrow-509) La Barberia remaining TFS slugs; plus (478), notes-mining.
+- Filter resultsPerPage=36 live 2026-12-03 (31 items incl Castle Forbes) exposed
+  Domino AS, Pomeriggio soap, Mattino AS/soap, 75th AS. Product slug EANs:
+  Mattino AS 8004214001893, Mattino soap 8004214000773,
+  75th AS 8004214001923, Domino AS 8004214002296 (ref 01879 duplicate),
+  Pomeriggio soap 8004214000759 (DUPLICATE of Yolo soap, ref 00759 both).
+  All check-digit valid (computed). 75th AS confirms BU ...1923.
+- Exact-EAN search 8004214000773: zero product hits (not proof against).
+- Catalog shards: no Mattino/Domino/Pomeriggio/75th-AS entries; dataset Mattino 1 soap/0 AS.
+- (478) B&M products.json curl Cloudflare challenge; no return signal.
+- Dataset 242,242 rows max 2026-12-01; notes >=2026-12-01: 43 rows, 0 hits.
+New leads: (512) Pomeriggio soap true EAN; (513) Mattino/Domino/75th-AS harvest decision.

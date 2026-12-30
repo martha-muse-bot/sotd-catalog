@@ -1,0 +1,51 @@
+Learner run 2026-12-14 ~13:06 CST — (766) Malaysia/Indonesia Wayback CDX + standing watches
+================================================================================
+
+THREAD: (766) Gatsby After Shave Water regional end-of-sale — Malaysia/Indonesia tails.
+Wayback CDX queries (curl, live 2026-12-14 ~13:10 CST, both HTTP 200):
+
+1) mandom.com.my* (collapse=urlkey, statuscode 200) — THREE captures TOTAL, ever:
+   - http://mandom.com.my:80/  20090413155939  text/html  2194 bytes
+   - https://mandom.com.my/css/style.css  20220923135901  text/css  3409 bytes
+   - http://mandom.com.my/logo.jpg  20130810023204  image/jpeg  7408 bytes
+   NO product pages ever archived. The 2009 homepage capture (2 KB) is a splash
+   page at most; even a listing there would only confirm 2009 availability, which
+   the B&B review already establishes. Route EXHAUSTED for dating an end-of-sale.
+   Raw: knowledge/work/c766_mandom_my_cdx.json
+
+2) mandom.co.id* (collapse=urlkey, statuscode 200) — no product pages either:
+   - http://www.mandom.co.id:80/  20040111014756  text/html  498 bytes
+   - https://www.mandom.co.id/<Japanese factory page slug>  20231017111446
+   - https://www.mandom.co.id/.well-known/ai-plugin.json  20230611124409
+   Route EXHAUSTED. Raw: knowledge/work/c766_mandom_id_cdx.json
+
+Web searches 2026-12-14 ~13:08 CST:
+- "Gatsby After Shave Water Mandom Malaysia discontinued": only the known ~2009
+  B&B firsthand review (Malaysia, "in abundance in local stores", RM10) + the
+  2022 B&B "see if you can find" thread + live mandom.co.jp discontinued page
+  (now also shows 8/2026 Gatsby Moving Rubber Air Rise etc.; Mandom After Shave
+  Lotion still listed Discontinued 8/2025, consistent with (606)).
+- "\"Gatsby After Shave Water\" Malaysia buy OR sold OR Carousell OR Shopee":
+  no marketplace listing; only the same B&B review. No new retail trace.
+Remaining (766) routes: live-browser read of current mandom.com.my / mandom.co.id
+(JS-heavy / unreachable from sandbox) or a dated marketplace dead-stock listing.
+Malaysia last sighting stays 2009; Indonesia no evidence. Do NOT assert a
+regional discontinuation date.
+
+DATASET: no new pull (sotd_2026_full.json still 18,734 rows, max 2026-12-13).
+(471)/(479)/(754)/(755)/(757)/(758)/(761)/(468)/(389) not rechecked — no new data;
+notes-mining slice already covered by the 11:06 run — no re-run.
+
+WATCHES (products.json curl, live 2026-12-14 ~13:07 CST, all HTTP 200;
+raw feeds knowledge/work/barristerandmann_products_2026-12-14_13.json,
+stirlingsoap_products_2026-12-14_13.json, chatillonlux_products_2026-12-14_13.json):
+- (478) B&M NO CHANGE: 90 products / 46 all-variants avail / 49 any-variant;
+  zero flips vs 11:06 by id-level diff; Ubrique splash AVAILABLE $24.99;
+  bulk updated_at 2026-12-14T14:07:30-05:00 (recurring Shopify bulk touch).
+- (756) Goron Spice: bath soap + EdT STILL sold out ($4.35 / $25.15);
+  soap/splash/balm available at unchanged prices. ONE routine flip elsewhere:
+  "Christmas Eve - Bath Soap" True -> False (seasonal sell-out).
+  Stirling feed is limit=250 capped (250 products returned, page-1 fetch).
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; stall ~8 weeks.

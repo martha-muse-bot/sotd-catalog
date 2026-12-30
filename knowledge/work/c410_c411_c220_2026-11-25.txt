@@ -1,0 +1,73 @@
+# Evidence note — (c4-narrow-410) Mil Mil 76 ↔ Mirato S.p.A.; (c4-narrow-411) Elberel→Biochimica; (c4-narrow-220) one-week test
+Run 2026-11-25 ~23:06 CST (learner). Suffix ev.
+
+## (410) RESOLVED — Mil Mil 76 is a Mirato Group subsidiary since Dec 2002
+
+Sources (all read 2026-11-25 ~23:15 CST):
+1. Borsa Italiana research, "MIRATO", 9 Apr 2003 (borsaitaliana.it/media/star/db/pdf/15741.pdf), search excerpt verbatim:
+   - "Con l'acquisizione della società Mil Mil 76 Srl realizzata a dicembre 2002, la Mirato Spa si trasformerà in un gruppo, poichè manterrà l'autonomia giuridica di Mil Mil, e provvederà alla redazione di un bilancio consolidato a partire dal 2003."
+   - "L'acquisizione del 75% della Mil Mil (il 25% era già nel portafoglio di Mirato), da tempo partner commerciale di Mirato oltre che vicina di stabilimento... il prezzo è infatti di EUR6.6m originando... un goodwill di EUR1.3m."
+   - "Nel 2003 la nascita del gruppo Mirato."
+   - English companion note, 10 Apr 2003 (16899.pdf): "the recently acquired Mil Mil will manufacture liquid products for Elidor as well as employ its commercial structure (agents) to sell the Elidor range."
+2. Italian Wikipedia "Mirato" (CONSOB data, updated 24 Jan 2008): "Principali partecipazioni — Mil Mil 76 S.p.A. – Landiona - 100%; Mirato Hungaria K.f.t. - Budapest - 50%." Brands listed: Intesa, Malizia, Clinians, Geomar, Breeze, Splend'Or, Mil Mil, Nidra, Glicemille, Benefit.
+3. distribuzionemoderna.info, "Mirato Group takes control of Mirato MEA", published 2026-10-27 (read live): "More recently, namely in 2024-25, Mirato also secured 55% of the Turin-based company Tintolav ... and, through its subsidiary Mil Mil 76, 100% of the Naples-based Alga Bio (home care and ecological cleaning products)." — Mil Mil 76 is STILL a Mirato subsidiary in 2026. Also: group HQ Landiona (Novara), chairman Fabio Ravanelli, 2025 turnover > €300m, brands Intesa/Malizia/Splend'Or/I Provenzali/Clinians/Geomar/Breeze/Nidra/Glicemille.
+4. BeBeez, Oct 2026 (Mirato MEA control piece): "Fondata nel 1962 da Corrado Ravanelli, Mirato è una delle principali realtà industriali italiane..." + "Attraverso la controllata Mil Mil 76 è inoltre attiva nella produzione private label per la grande distribuzione." — Mil Mil 76 = the group's PRIVATE-LABEL arm. Also: Mirato controlled by the Ravanelli family, Luxempart holds 15.8%; 2025 consolidated revenue €249.95m, EBITDA €41.9m.
+5. BoldData top-50 Italian scent companies: Mirato SPA, Landiona, Strada Provinciale Est Sesia, founded 1996, 400 employees; Mil Mil 76 SPA, Landiona, Via Sciarei 8, founded 1976, 208 employees. (Both in the same town; the "76" in the name matches the 1976 founding.)
+6. Volza export records (search excerpts): "Figaro aftershave gel 150ml — Manufacturer MilMil 76 spa" (31-Oct-2023, Vietnam); "Malizia Uomo Vetyver — Mirato spa manufacturer" (same batch). Corroborates the Figaro=MilMil76 / Malizia=Mirato split at manufacturer level. SINGLE SOURCE (trade-data aggregator) — lead-grade nuance, not maker-attested.
+
+Established facts:
+- Mil Mil 76 S.p.A. (Landiona, Novara; founded 1976) has been a Mirato S.p.A. subsidiary since December 2002 (75% bought for €6.6m; 25% already held; 100% by 2008 CONSOB data; still subsidiary Oct 2026).
+- Mil Mil 76 is the group's private-label production arm (BeBeez 2026) — consistent with Figaro being MilMil76-branded while TFS manufactures the shaving soaps (TFS = contract maker for the brand owner).
+- Figaro = MilMil76 brand; Malizia = Mirato brand. "Mil Mil" appears in Mirato's own brand list.
+- Catalog consequence: NONE for entry identity — brand of record stays MilMil76 for Figaro products (P-04); Mirato is the parent-group attribute. The TFS manufacture attribute (established 17:06 run) is unaffected. The Volza gel-lotion manufacturer note is a single-source lead: MilMil76 itself may manufacture the Figaro AS Gel Lotion while TFS makes the soaps — do NOT split entries on it.
+
+Open micro-leads spun off:
+- Mirato founding year conflicts: Preqin says 1960; BeBeez says 1962 (Corrado Ravanelli); Wikipedia infobox says 1 Aug 1996 (likely the S.p.A. incorporation). Unpinned — do not cite a founding year for Mirato. New lead (422).
+- MilMil76 private-label client list: which other shaving brands does it make for? New lead (423).
+
+## (411) STILL OPEN — Elberel → Biochimica 2004 second source NOT found (2 search rounds)
+- Round 1 (EN): only B&B 392937 itself names the 2004 Biochimica acquisition / Nuova Elberel rename.
+- Round 2 (IT, exact-phrase "Elberel Italiana" Biochimica): only B&B 392937 again.
+- Weak corroboration of the PARTIES' existence only (not the transaction):
+  - Gazzetta Ufficiale, Parte Seconda n.215, 15-9-1997: "ELBEREL ITALIANA - S.p.a." appears in a 1997 merger notice (fusion by incorporation, Bologna registry) — the company existed in 1997.
+  - Gazzetta Ufficiale, Parte Seconda n.73, 28-3-2000: "BIOCHIMICA - S.p.a., sede in Zola Predosa (BO), via Roma n. 49" — a Biochimica S.p.A. existed in Bologna province in 2000.
+- Stays LEAD. Remaining routes: Italian business-registry (Registro Imprese) lookup for Nuova Elberel / Biochimica S.p.A. (live-browser or paid registry job); do NOT cite the 2004 acquisition as established.
+
+## (220) RESOLVED — FG + LGC Hand & Body: restock gap, NOT a line change
+- One-week test due this run (sold out since Nov 18 ~23:06; now Nov 25 ~23:06): BOTH still sold out in the ev snapshot (B&M 86/42).
+- Live maker pages read 2026-11-25 (curl -L, HTTP 200, ~902 KB each):
+  - Both pages show the standard "Sold Out" add-to-cart button + a "Sign Up for Restock Notifications" form (Alert Me Restock Alerts app) — the maker treats them as restockable.
+  - "discontinued" hits (×10) are all scent-history copy (Mousse de Saxe base / Guerlain Cologne Russe), NOT product status. "retired" ×0.
+  - Both products remain LISTED in products.json (not delisted) — delisting is the retirement signal; absent here.
+- Pattern is line-wide, not two-scent: FG line 5/6 formats out (only splash avail); LGC 5/6 out (only LE alcohol splash avail); FMM HB out; Lavanille HB out. Four HB scents out simultaneously = a Hand & Body restock gap.
+- Verdict: (220) RESOLVED as routine churn / restock gap. No retirement signal. (239) FG/FMM cluster watch continues; new narrow lead (421): FG/LGC HB restock timing — when they come back, batch cadence for the HB line.
+- Captures: work/bm220_hand-body-soap-fougere-gothique.html, work/bm220_hand-body-soap-le-grand-chypre.html.
+
+## (389) RECHECKED — STILL OPEN (bracket stands)
+- Balm all-time: 14 captures, latest 2025-06-20 (control PASSES). Oil all-time (correct handle executive-man-beard-pre-shave-oil): 17 captures, latest 2025-07-26 (control PASSES after retries).
+- Window Jul 8 → Nov 25, 2026: EMPTY for both (HTTP 200).
+- METHOD CORRECTION (this run's own error, caught and fixed): the first oil queries used the WRONG handle "executive-man-post-shave-oil" (no such product — live page 404s; the oil is "executive-man-beard-pre-shave-oil"). The wrong-handle [] looked like a site change; it was my handle error. Always verify the handle against the live catalog before reading a 404/CDX [] as a delist. Saved: work/c389_recheck_2026-11-25_ev.json (+ c389_oil_all_ev.json, c389_balm_window_ev.json).
+- CDX flapping again: oil_all returned 000 ×3 then 200 with the full 17 on retry — a [] or 000 next to a passing balm control means retry, not a negative.
+
+## Watches (eu → ev, verified old≠new in watch_diff_eu_ev.py)
+- B&M 86/42 NO CHANGE; CL 12/12 NO CHANGE; Battle Brothers 11/10 NO CHANGE; HoM 70/66 NO CHANGE; TBS 218/165 NO CHANGE; NA 1302/631 NO CHANGE.
+- Black Ship 72/64 — PRICE CHANGES only: five bath soaps $6.99→$7.99 (Captain Scurvy, Captain's Reserve, Peg-Leg Nichols, Wassail; Thomas Tew $6.00→$7.99). No new products, no flips. Bath-soap price rise inside the Final Christmas Voyage push; no shaving products affected.
+- Maggard 3132/2482→2481 — ONE flip: Semogue Owners Club pure boar brush (cherry wood 24mm) True→False (sold out; routine churn).
+- All 27 ev files HTTP 200 first attempt, ZERO 429s. Snapshots: goal hidden_files/watch-snapshots/ suffix ev. Diff: work/watch_diff_eu_ev.py + watch_diff_eu_ev.txt.
+- METHOD NOTE (this run): the first diff build collapsed old/new both to "ev" via sequential token replacement and reported all-NO-CHANGE on ev-vs-ev. Caught by the suffix-count check, rebuilt with a placeholder swap, re-verified old=eu/new=ev in the script before running. Never trust a zero-flip diff without confirming old≠new suffixes in the generator.
+
+## Rechecks (c301_watch_rechecks_ev.py + .txt)
+- (e) CL wind-down: 12 products, same four TBD titles, all variants available:true, $70/2 oz (samples $4/$5); Confluence $75, La Petite Prairie $75. NO CHANGE.
+- (235) Lavanille: balm/EdT/HB out; soap/splash/sample avail. NO CHANGE.
+- (239) FG: splash avail, everything else out; FMM HB out. NO CHANGE.
+- (259) Lavanille HB False. (303) HoM Sonder soap + EdP avail. (274) Merkur 46C still absent (23 Merkur handles). (181) Seaforth zero in HoM ev. (152) deo/lip zero in B&M ev.
+- (379) TBS mystery gift still listed + available:true (published 2026-11-24 13:48 UTC); verdict due after Nov 28.
+- (396) MR14 kit still listed + avail. (397) Scots Pine splash still sold out, balm + sheep soap avail — no cluster.
+- (398)/(399) CF 0 / SR Scott Street [] in Maggard — exit holds. (404) CF beard balm stick: zero Maggard handles + zero dataset field rows — zero-use watch stands.
+- (260) TTS cert STILL BROKEN (curl 000).
+- (229) Relic: homepage LIVE this run (HTTP 200, 69,811B — byte-identical size to the established copy), sitemap 41 URLs, zero /apache* — still waitlist-only. The 21:06 run's DNS-sinkhole reading does not reproduce this run; do not record a site-death signal.
+- NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+- (374) AH: full-corpus census — 17 \bAH\b field hits, ALL the interjection "Ah" in notes text; ZERO uppercase "AH" matches; zero genuine AH uses. Stands.
+
+## Dataset
+- 242,124 rows, max thread_date 2026-11-24 (unchanged). Notes-mining slice ≥ 2026-11-24: 49 rows, 0 pattern hits. Next slice ≥ 2026-11-24.

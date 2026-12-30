@@ -1,0 +1,173 @@
+corpus rows: 252535
+
+(1041) 'Wild West Brush Works' any-field rows: 56
+  jsmith2585 2018-07-08: brush='Wild West brush works BOSS knot' notes=''
+  TXDan 2019-10-11: brush=None notes="[MY FRIDAY SOTD](https://imgur.com/a/WaM9eCq)\nBrush - Wild West Brush Works - Sioux 26MM Tuxedo Synthetic\nRazor - 1930's"
+  TXDan 2019-12-23: brush='Wild West Brush Works - 26MM Tuxedo' notes='My [SOTD](https://imgur.com/a/P1b1kuw) for this cold and very foggy morning in North Texas!\n*\n*\n*\nI figured on a dark, c'
+  StopTheHumans 2020-01-21: brush='Wild West Brush Works' notes="Holy Cow, haven't posted a [SOTD](https://imgur.com/a/BaV6y8i) in quite some time.  Here we go:\n-\n-\n-\n-\nSong:** [Radiohe"
+  StopTheHumans 2020-01-22: brush='Wild West Brush Works' notes='[SOTD 01-22-20](https://imgur.com/a/QARfatN)\n-\n-\n-\n-\nSong:** [Kool AD - Moneyball](https://youtu.be/Qy7j96s8Ciw)\nThought'
+  StopTheHumans 2020-01-27: brush='Wild West Brush Works' notes="[SOTD 01-27-20](https://imgur.com/a/vZwHe7j)\n-\n-\n-\n-\nNSFW Song:** [Danny Brown - *Ain't it Funny*](https://youtu.be/7L4J"
+  StopTheHumans 2020-02-25: brush='Wild West Brush Works Synthetic' notes='[SOTD 02-25-20](https://imgur.com/a/5xnIx9P)\n-\n-\n-\nLather/AS:** B&M *Behold the Whatsis*\nThoughts:** Great lather today.'
+  StopTheHumans 2020-03-02: brush='Wild West Brush Works Synthetic' notes='[SOTD 03-02-20](https://imgur.com/a/c4md3sf)\n-\n-\n-\nLather/AS:** Noble Otter *Hamami*\nThoughts:** I had [a few days growt'
+  StopTheHumans 2020-03-03: brush='Wild West Brush Works Synthetic' notes='[SOTD 03-02-20](https://imgur.com/a/I5lbIcU)\n-\n-\n-\nLather/AS:** Noble Otter *Lonestar*\nThoughts:** In honor of Massachus'
+  assistantpigkeeper 2020-04-10: brush='Wild West Brush Works Orion w/DG B6 knot' notes="[Yesterday's SOTE:](https://imgur.com/a/lLdNaFU)\n*\n*\n*\n*\n*\nI forget how much I love this scent. Lavande Poivre in partic"
+  OllieCMK 2020-06-02: brush='Wild West Brush Works - Balcourt Tuxedo Synthetic' notes='&#x200B;\n[Summer Breeze](https://photos.app.goo.gl/qDGAQN475rvjh3eX6)\nI took a day off work to go walking today for the '
+  OllieCMK 2020-06-10: brush='Wild West Brush Works - Balcourt Tuxedo Synthetic' notes='I was late home from work and the wife had to do bedtime with both the kids tonight, so I was already going to need a mi'
+  OllieCMK 2020-06-12: brush='Wild West Brush Works - Balcourt Tuxedo Synthetic' notes='Now, I know for most of you Noble Otter stuff is relatively easy to lay your hands on, but over here in the UK we have t'
+  LathaLife 2020-06-13: brush='Wild West Brushworks tuxedo knot' notes='[SOTD 13/06/2020](https://imgur.com/a/XHjpHxt)\n-\n-\n-\n-\n-\n-\nThis maggards soap isn’t that bad I have never tried it befor'
+  LathaLife 2020-06-19: brush='Wild West Brushworks tuxedo knot' notes='[SOTD 19/06/2020](https://imgur.com/a/CB6sO51)\n-\n-\n-\n-\n-\n-\nGood shave tonight pulled out the Wild West brush works synth'
+  [deleted] 2021-04-04: brush='Wild West Brush Works 26mm Maggards SHD Badger Knot' notes='SOTD 4/4/2021\nAs always, A+ Shave with Grey Label. This Wild West brush is phenomenally soft.'
+  Ramjet615 2021-05-14: brush='Wild West Brush Works "Sioux" / Declaration Grooming B9A 26mm' notes='[May 14, 2021 - Fougere Friday - Seaforth! Heather](https://imgur.com/KfB1DFm)**\nGreat base, great scent, great shave (2'
+  DoctorRotor 2021-06-14: brush='Wild West Brush Works - APShaveco - Gellousy | I picked up a Wild West Brush Works handle, when he made a come back and fitted it with the Gellosy knot. The handle is nice, but the pour and finish is just OK, compared to what I have seen from others. I think a smaller drop with better finish might work out better for the artisan. The knot as well, has been disappointing. It doesn&#39;t exhibit a lot of gel, as promised, and feels like any other badger knot from the past.' notes='[June 14, 2021 - Second Chance Day](https://imgur.com/a/VA67SLA)**\nROTY**\nLast year, when I started wetshaving, I was qu'
+  truck_nuts 2022-02-08: brush='Wild West Brush Works w/ tuxedo synthetic' notes='8 February 2022\nClean 2-pass shave this morning!'
+  Tetriside 2022-03-26: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='March 26, 2022**\nThis brush came in the mail yesterday. It&#39;s a beautiful handle I got from /u/L0stinCincy. The knot '
+  Tetriside 2022-04-05: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='April 4, 2022**'
+  Tetriside 2022-04-13: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='April 13, 2022**\nWith the hype of the Omnibus release of Sandalwood, I decided to break out my tub of Soft Hearts. I con'
+  Tetriside 2022-05-07: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='May 7, 2022**'
+  Tetriside 2022-05-13: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='May 13, 2022 - Here comes the neon sun**\nThanks to /u/putneycj for this smoosh. I knew ahead of time that Neon Sun was b'
+  Tetriside 2022-06-08: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria #TWOBAND' notes='[June 7, 2022 - LG: XWMBO](https://i.imgur.com/jlivQha.jpg)**\nIt’s XWMBO Day, which means it’s time to break out Baker S'
+  Tetriside 2022-06-17: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='[June 17, 2022 - LG: What does a fern smell like?](https://imgur.com/T4vsA8x)**\nDaily Challenge: I don&#39;t own alum, a'
+  Tetriside 2022-06-27: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='[June 27, 2022 - LG: Smoke &#39;em if You Got &#39;em](https://imgur.com/6WIzZVU)**\nDaily Challenge: [This was weird and'
+  Tetriside 2022-07-02: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='July 2, 2022 - Finally getting to some stuff that came during LG**\nFirst post-LG shave. This is my first Grooming Dept s'
+  Tetriside 2022-09-02: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='Sept. 2, 2022**'
+  Tetriside 2022-11-03: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='Nov. 3, 2022 - Shaving like a Sauvage**\nThis is one of the HC&amp;C samples PIF&#39;d to me by u/A1_Shaves. This is my f'
+  Tetriside 2022-12-26: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='December 26, 2022**\nPeaches and Scream is another smoosh from /u/j33pguy13. Thanks J33pguy!. The obvious comparison is S'
+  Tetriside 2023-02-11: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='February 11, 2023**'
+  Tetriside 2023-02-24: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='February 24, 2023**'
+  Tetriside 2023-02-26: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='February 26, 2023**'
+  Tetriside 2023-07-13: brush='Wild West Brush Works Purple Swirl w/ Oumo SHD Manchuria 28mm' notes='July 13, 2023 – Hippy Dippy Baloney**\nChallenge: I’m using a soap called Incense, so the song [Incense and Peppermints]('
+  Tetriside 2023-11-18: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='November 18, 2023**'
+  Tetriside 2024-03-15: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes="March 15, 2024**\nThanks to /u/Admirable-Nobody-946 for the smoosh. I don't know what to make of Uitwaaien. It smells lik"
+  lthornby 2024-06-04: brush='Wild West brush works - synth' notes='[SOTD - June 4](https://imgur.com/gallery/O8H5Za1)\nThis might be a controversial take... I think I preferred the previou'
+  lthornby 2024-06-11: brush='Wild West Brush works - Synth' notes='[SOTD - June 11 - Spring](https://imgur.com/gallery/yHTyZ0p)\nFeb 25, 2024**\nAs a person with colorblindness I find today'
+  lthornby 2024-06-12: brush='Wild West Brush works - synthetic' notes="[SOTD - June 12 - Cream. Get the money. Dolla dolla billz y'all](https://imgur.com/gallery/sKCV8wX)\nFeb 25, 2024**\n[Here"
+  Marquis90 2024-10-31: brush='Wild west brush works Nebula badger 26mm' notes='[October 31, 2024 – Theme Thursday](https://ibb.co/3WQg3w4)**\nHah! I checked the theme beforehand.\nThis shave, I wanted '
+  Marquis90 2024-11-01: brush='Wild west brush works Nebula badger 26mm' notes='November 1, 2024**\nAs it’s a public holiday in Germany, we will relax and I ll skip on the fougere Friday tradition.\nI t'
+  Marquis90 2024-11-02: brush='Wild west brush works Nebula badger 26mm' notes='November 2, 2024**\nAnother test with the brush. It worked fantastic for Neon sun and matches the labels colors well. The'
+  Marquis90 2024-11-03: brush='Wild west brush works Nebula badger 26mm' notes='November 3, 2024**\nWe ll visit my mom and go to our favorite Chinese Imbiss. Although small, their Peking soup deserves '
+  Marquis90 2024-11-04: brush='Wild west brush works Nebula badger 26mm' notes='November 4, 2024 – Mammoth Monday**\nAlthough the soap base is from DG, I hope this counts as Mammoth Monday.\nDidn’t use '
+  Marquis90 2024-11-05: brush='Wild west brush works Nebula badger 26mm' notes='November 5, 2024 – DE Dienstag**\nMy last shave with the u/onionmiasma brush. It’s a great daily driver. Although it will'
+  Tetriside 2025-01-11: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='January 11, 2025**\n-\n-\n-\n-\n-\n-\n-\n$Discord'
+  Tetriside 2025-02-16: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='Feburary 16, 2025**\n-\n-\n-\n-\n-\n-\n-\n-\n$Discord'
+  Tetriside 2025-02-18: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes="Feburary 18, 2025**\n-\n-\n-\n-\n-\n-\n-\n-\nAfter using Cheshire in Excelsior and Roam 2 in Omnibus back to back, I've concluded"
+  Tetriside 2025-06-27: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria $FRANKENBRUSH $SHD $TWOBAND' notes='[June 27, 2025 - Frigid Friday](https://imgur.com/VKbkQfo)**\n-\n-\n-\n-\n-\n-\nDaily Challenge:\nI used The Mountain Valley Spa'
+  Tetriside 2025-09-03: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='September 3, 2025**\n-\n-\n-\n-\n-\n-\nAfter a couple days off shaving post-AA, I finally broke out my lather games prize, this'
+  Tetriside 2025-09-06: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes="September 6, 2025**\n-\n-\n-\n-\n-\n-\nI did more ATG touch-ups this time. The razor handled it well. I'd classify this as a DF"
+  Tetriside 2025-09-09: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='September 9, 2025**\n-\n-\n-\n-\n-\n-\nThis was my first shave with Steady. /u/rocketk455 did an amazing job with this fragranc'
+  Tetriside 2025-09-11: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='September 11, 2025**\n-\n-\n-\n-\n-\n-\n$Discord'
+  Tetriside 2025-09-12: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes='September 12, 2025**\n-\n-\n-\n-\n-\n-\n$Discord'
+  Tetriside 2025-09-14: brush='Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria' notes="September 14, 2025**\n-\n-\n-\n-\n-\n-\nI'm continuing to enjoy Steady. It's very soothing.\n$Discord"
+
+genuine WWBW brush rows: 2541
+
+=== Nebula: 68 rows / 2 authors ['Madflava81', 'OnionMiasma'] ===
+  [Madflava81] x12 'Wild West Brushworks “Nebula” + Maggard 24mm SHD'
+  [Madflava81] x11 'Maggard SHD 24mm + Wild West Brushworks “Nebula”'
+  [Madflava81] x11 'Wild West Brushworks “Nebula” + Maggard SHD 24mm'
+  [Madflava81] x4 'Wild West Brushworks “Nebula” + Maggard 24mm SHD badger'
+  [Madflava81] x3 'Wild West Brushworks “Nebula” w/ Maggard SHD 24mm'
+  [Madflava81] x3 'Wild West Brushworks “Nebula” 24mm Maggard SHD'
+  [Madflava81] x2 'Wild West Brushworks "Nebula" + Maggard 24mm SHD two band badger, fan knot'
+  [Madflava81] x2 'Wild West Brushworks “Nebula” + 24mm Maggard SHD badger'
+  [Madflava81] x2 'Wild West Brushworks “Nebula” + Maggard 24mm SHD Badger'
+  [Madflava81] x1 'Wild West Brushworks “Nebula” + Maggard SHD 24mm fanshape'
+  [Madflava81] x1 'Wild West Brushworks “Nebula” w/ Maggard SHD 24mm fan shape'
+  [Madflava81] x1 'Wild West Brushworks "Nebula" + Maggard 24mm SHD Two Band Badger, fan shape'
+  [Madflava81] x1 'Wild West Brushworks "Nebula" + Maggard 24mm SHD two band badger'
+  [Madflava81] x1 'Wild West Brushworks “Nebula” + Maggard 24mm SHD Two band badger'
+  [Madflava81] x1 'Wild West Brushworks “Nebula” + Maggard 24mm SHD two band badger'
+  [Madflava81] x1 'Wild West Brushworks “Nebula”+ Maggard 24mm SHD badger'
+  [Madflava81] x1 'Wild West Brushworks “Nebula” w/Maggard 24mm SHD badger'
+  [OnionMiasma] x8 'Wild West Brushworks Nebula 2 Band Badger 26mm'
+  [OnionMiasma] x2 'Wild West Brushworks "Nebula" 2 Band Badger 26mm'
+  years: ['2019', '2020', '2021', '2022', '2023', '2024']
+
+=== Creamsicle: 80 rows / 5 authors ['Aresmsu', 'Impressive_Donut114', 'RedMosquitoMM', 'intertextonics', 'wallygator88'] ===
+  [Aresmsu] x1 'Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb'
+  [Aresmsu] x1 'Wild West Brushworks - Creamsicle | Oumo 28mm - Chubby Manchuria bulb'
+  [Aresmsu] x1 'Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb'
+  [Impressive_Donut114] x10 'Wild West Brushworks Creamsicle 26mm 2BED'
+  [Impressive_Donut114] x10 'Wild West Brushworks Creamsicle 2BED 26mm'
+  [Impressive_Donut114] x4 'Wild West Brushworks Orange Creamsicle 26mm 2BED'
+  [Impressive_Donut114] x4 'Wild West Brushworks Orange Creamsicle'
+  [Impressive_Donut114] x2 'Wild West Brushworks  Creamsicle 2BED'
+  [Impressive_Donut114] x1 'Wild West Brushworks Creamsicle 26 mm 2BED'
+  [Impressive_Donut114] x1 'Wild West Brushworks Creamsicle 2BED'
+  [Impressive_Donut114] x1 'Wild West Brushworks Creamsicle'
+  [Impressive_Donut114] x1 'Wild West Brushworks  Creamsicle 2BED 26 mm'
+  [RedMosquitoMM] x21 'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger'
+  [RedMosquitoMM] x11 'Wild West Brushworks “Creamsicle” 26mm Sweet Spot'
+  [RedMosquitoMM] x2 'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot'
+  [RedMosquitoMM] x1 '[Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger](https://imgur.com/a/ByGtwdc)'
+  [RedMosquitoMM] x1 'Wild West Brushworks “Creamsicle” 26mm SweetSpotBadger'
+  [intertextonics] x1 'Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar'
+  [intertextonics] x1 'Wild West Brushworks - Creamsicle - 26mm Shoat Boar Knot'
+  [intertextonics] x1 'Wild West Brushworks - Creamsicle - 26mm shoat boar knot'
+  [wallygator88] x2 'Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger'
+  [wallygator88] x1 'Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger courtesy u/RedMosquitoMM'
+  [wallygator88] x1 'Wild West Brushworks "Creamsicle" 26mm Sweet  Spot Badger'
+  years: ['2021', '2022', '2023', '2024', '2025']
+
+=== Monsoon: 138 rows / 3 authors ['Aresmsu', 'EldrormR', 'nonsenseofsight'] ===
+  [Aresmsu] x1 'Wild West Brushworks ‘Monsoon’ with 26mm Turn N Shave Boss fan knot'
+  [Aresmsu] x1 'Wild West Brushworks “Monsoon” with Turn N Shave 26mm BOSS knot'
+  [Aresmsu] x1 'Wild West Brushworks “Monsoon” with Turn N Shave BOSS 26mm'
+  [EldrormR] x119 'Wild West Brushworks Monsoon 24mm Timberwolf'
+  [EldrormR] x2 'Wild West Brushworks Monsoon w/ 24mm Timberwolf'
+  [EldrormR] x2 'Wild West Brushworks Monsoon 24mm timberwolf'
+  [EldrormR] x1 'Wild West Brushworks Monsoon with 24mm Timberwolf'
+  [nonsenseofsight] x11 'Wild West Brushworks "Monsoon" 24mm Timberwolf'
+  years: ['2019', '2020', '2021', '2022']
+
+Nebula brush-field rows WITHOUT WWBW: 524
+  fitzman49 2016-06-02: 'L&L Grooming Nebula Super Badger'
+  fitzman49 2016-06-05: 'L&L Grooming Nebula Super Badger'
+  fitzman49 2016-06-07: 'L&L Grooming Nebula Midget 3 Band Synthetic'
+  fitzman49 2016-06-10: 'L&L Grooming Nebula Super Badger'
+  Ca11_Me_Sir 2016-06-15: 'L&L Grooming ‘Merica Nebula'
+  Cousin-Eddie 2016-06-16: 'L&L Custom Nebula w/ Envy White'
+  exoscythe 2016-06-17: 'L&L Nebula 24mm Two-Band'
+  exoscythe 2016-06-18: 'L&L Nebula 24mm Two-Band Fan'
+  exoscythe 2016-06-19: 'L&L Nebula 24mm Two-Band Fan'
+  fitzman49 2016-06-19: 'L&L Grooming Nebula Super Badger'
+  exoscythe 2016-06-20: 'L&L Nebula 24mm Two-Band Fan'
+  exoscythe 2016-06-21: 'L&L Nebula 24mm Two-Band Fan'
+  exoscythe 2016-06-22: 'L&L Nebula 24mm Two-Band Fan'
+  exoscythe 2016-06-23: 'L&L Nebula 24mm Two-Band Fan'
+  exoscythe 2016-06-24: 'L&L Nebula 24mm Two-Band Finest'
+
+Creamsicle brush-field rows WITHOUT WWBW: 46
+  EavestheGiant 2018-01-17: 'Wildwest Creamsicle 24mm Tuxedo'
+  EavestheGiant 2018-01-18: 'Wildwest Creamsicle 24mm Tuxedo'
+  EavestheGiant 2018-01-21: 'Wildwest Creamsicle 24mm Tuxedo'
+  EavestheGiant 2018-01-22: 'Wildwest Creamsicle 24mm Tuxedo'
+  EavestheGiant 2018-01-26: 'Wildwest Creamsicle 24mm Tuxedo'
+  EavestheGiant 2018-01-29: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-01-31: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-01: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-03: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-07: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-09: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-14: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-02-26: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-03-01: 'Wildwest Creamsicle 26mm Black Mag'
+  EavestheGiant 2018-03-05: 'Wildwest Creamsicle 26mm Black Mag'
+
+Monsoon brush-field rows WITHOUT WWBW: 0
+
+Nebula in NOTES of WWBW rows: 1
+  partyman97_3 2024-03-19: 'March 19, 2024 – Elite Eight**\nVery tough choice for me today. I really enjoy both these artisans. And of course no real wrong choice. Great lather today and of course another great shave.\nI got this brush on a pass around from u/OnionMiasma. Thank you sir. It has a purple handle and is called Nebul'
+
+Creamsicle in NOTES of WWBW rows: 5
+  RedMosquitoMM 2021-02-07: '[Feb. 7, 2021 - New Brush!](https://i.imgur.com/iDikW4J.jpg)**\nThis new Wild West Brushworks badger brush arrived late yesterday. It&#39;s absolutely gorgeous. The product photos make it seem like the handle is smaller than it is, when in reality, it&#39;s the same height as my other larger handles '
+  intertextonics 2021-07-21: '[July 21, 2021 - Wholly Kaw Cream Shave](https://imgur.com/a/kkOYWXX)**\nI enjoy using artisan soaps but I also like trying out shaving creams because they lather up quicker and I like having an option that I can get going fast and get to shaving when I’m short on time. Almost all of the creams I’ve '
+  RedMosquitoMM 2021-12-07: 'Dec. 6, 2021 - #TabacTuesday**\nI have two Wild West Brushworks Sweet Spot knotted brushes on hand and this silver one feels much scrubbier than its Creamsicle counterpart. Looking at the two side by side, I&#39;d guess the “Ag” is set deeper.\nThe MMOC dragged a bit today. I would have sworn I needed'
+  Impressive_Donut114 2022-02-23: '[Feb. 23, 2022 - L’Orange Creamsicle](https://i.imgur.com/HLE0Nxn.jpg)**\nRestraining myself has proven to be a challenge, but I wanted to have an early birthday present in this WWB brush.\nIn my GRUYE22 I want to appreciate more domestic artisans and this brush is one of the nicest I now own.\nHappy h'
+  Impressive_Donut114 2024-01-15: 'January 15, 2024**\nA lazy morning followed by an Orange Creamsicle shave and we have half the day gone. The lather was delightful. The shave, smooth but draggy as the Lab Blue struggled a bit. I think 15 might be the limit, but I don’t recall having pushed a blade so far in the ‘Merica.\nHave a happy'
+
+Monsoon in NOTES of WWBW rows: 5
+  nonsenseofsight 2021-02-24: '[Feb. 24, 2021 - First Brush with the Monsoon](https://imgur.com/z5bn6iM.jpg)**\nPicked up my first fancy handle on the bazaar over the weekend (thanks to u/EldrormR for the super smooth transaction). I gotta say, this is a beautiful handle. It scratches my preferred color itches-- stormy greys and m'
+  nonsenseofsight 2021-02-26: '[Feb. 26, 2021 - Monsoon Indigo](https://imgur.com/cHvl1Qu.jpg)**\nThis shave\'s been on my mind this week. Too much in the den calling out to be used but I keep finding myself thinking, "tomorrow should be a Mood Indigo day." Well, today was that day. Lovely shave. Two pass, DFS.\nI bought my bearded '
+  nonsenseofsight 2021-02-28: "Feb. 28, 2021 - Menthol Health**\nIt's been a fun weekend of shave adjacent soap acquisition. I picked up a few shampoo bars from Stirling (Pharaoh's Dreamsicle and Barbershop) and while I was there I threw the Iced Coffee aftershave into my cart. This is my first mentholated without drops aftershave"
+  nonsenseofsight 2021-05-03: "May 3, 2021 - Birthday Shave - Treat yo self**\nIt's my birthday today so I decided to treat myself with my first shave with Haverford. I really dig it. Reminds me of cigar box shopping with my dad when I was a kid with a bit of a clove forward opening. Brought back some nice memories and it's nice t"
+  w3strnwrld 2021-07-14: 'Woke up to thunderstorms. In Phoenix it’s always a welcome sound especially when we haven’t had a good monsoon in several years. When I woke up Seville was on my mind. I just got it. It love it. The post shave balm is almost too sweet smelling but skirts the line perfectly for me.\nThe shave was grea'

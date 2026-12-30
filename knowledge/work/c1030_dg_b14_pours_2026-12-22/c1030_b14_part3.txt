@@ -1,0 +1,89 @@
+excluded inventory-dump rows: 1
+  2020-06-01 u/Mentioned_Videos | "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Pro"...
+
+=== CLEANED pour table (rows | authors | handles) ===
+   172  11 authors  '(handle-only: Dogwood, no pour)'  {'(dogwood/other)': 172}
+   136   1 authors  'Mammoth Yellow Label'  {'(dogwood/other)': 136}
+   123   5 authors  "Artisan's Choice"  {'washington': 1, '(dogwood/other)': 72, 'jeffington': 2, 'jefferson': 45, 'jeffo': 3}
+    78   7 authors  'Know It All'  {'(dogwood/other)': 58, 'jefferson': 10, 'jeffington': 10}
+    78   2 authors  'Nebula'  {'(dogwood/other)': 78}
+    51  11 authors  '(handle-only, no pour)'  {'jefferson': 15, '(dogwood/other)': 34, 'jeffington': 2}
+    28   3 authors  'Troll Toll'  {'jefferson': 6, '(dogwood/other)': 22}
+    27   3 authors  'Randy Watson'  {'washington': 13, '(dogwood/other)': 14}
+    26   4 authors  'Unicorn Ivory'  {'(dogwood/other)': 7, 'jeffo': 5, 'jeffington': 5, 'jefferson': 9}
+    19   4 authors  'Blood of Kings'  {'(dogwood/other)': 12, 'jefferson': 7}
+    18   1 authors  'Envy'  {'(dogwood/other)': 2, 'jeffington': 1, 'washington': 15}
+     7   2 authors  'Battery'  {'jeffington': 7}
+     7   3 authors  'Ambition'  {'jefferson': 4, '(dogwood/other)': 3}
+     5   1 authors  'Arctic Sun'  {'jefferson': 5}
+     4   2 authors  'Vast(er)'  {'jefferson': 3, 'washington': 1}
+     4   1 authors  'BoK2.0'  {'(dogwood/other)': 4}
+     3   1 authors  'Know it all Jeffro'  {'(dogwood/other)': 3}
+     2   1 authors  'WWBW (?)'  {'(dogwood/other)': 2}
+     2   1 authors  'Cold'  {'(dogwood/other)': 2}
+     2   1 authors  'Elite Razor beehive w/'  {'(dogwood/other)': 2}
+     1   1 authors  'Roil'  {'jefferson': 1}
+     1   1 authors  'Merman'  {'washington': 1}
+     1   1 authors  'Magic Hour'  {'(dogwood/other)': 1}
+     1   1 authors  'Summer Break Soaps Boyd /'  {'(dogwood/other)': 1}
+     1   1 authors  'Illusive'  {'(dogwood/other)': 1}
+  TOTAL 797 rows, 49 authors
+
+=== pour x author (multi-author pours) ===
+  '(handle-only: Dogwood, no pour)': {'jeffm54321': 61, 'InfernalInternal': 37, 'brokenjaw622': 20, 'Semaj3000': 17, 'Letitroll13': 16, 'rocksalt131': 8, 'Ramjet615': 4, 'dmbtech': 3, 'Marquis90': 3, 'OneSheepDog': 2, 'LaTuskFamilia': 1}
+  "Artisan's Choice": {'35048467': 50, 'WheezySoul': 46, 'twagshot': 11, 'Ramjet615': 8, 'domjcroce': 8}
+  'Know It All': {'EldrormR': 24, 'sahenders': 21, 'BourbonInExile': 13, 'J33pGuy13': 11, 'ShavingInCT': 7, 'xgoldenjackalx': 1, 'bigwalleye': 1}
+  'Nebula': {'merikus': 77, 'GUTLMaster': 1}
+  '(handle-only, no pour)': {'JoboozeRum': 16, 'iamsms': 13, 'galannn': 6, 'merikus': 3, 'hugbckt': 3, 'jwoods23': 3, 'Ramjet615': 2, 'bmac92': 2, 'J33pGuy13': 1, 'ChrisDaBombz': 1, 'jesseix': 1}
+  'Troll Toll': {'Banedon38': 15, 'Ramjet615': 11, 'A1_Shaves': 2}
+  'Randy Watson': {'twagshot': 14, 'frankieIVfingers': 9, 'Jgalaxy': 4}
+  'Unicorn Ivory': {'namziah': 9, 'solyomb': 7, 'frankieIVfingers': 5, 'BEARDoc669': 5}
+  'Blood of Kings': {'snoo-ting': 7, 'MikeFightsBears': 4, 'VisceralWatch': 4, 'JoboozeRum': 4}
+  'Battery': {'frankieIVfingers': 6, 'Isthisnamegood67': 1}
+  'Ambition': {'ShavingInCT': 4, 'nick7790': 2, 'Zimora': 1}
+  'Vast(er)': {'K1986': 3, 'Ramjet615': 1}
+
+=== single-author pours with raw strings ===
+  'Mammoth Yellow Label' (136 rows, Marquis90):
+      'DG B14 Mammoth Yellow label Release'
+      'Dogwood / DG B14 Mammoth yellow label release'
+      'Dogwood Handcraft DG B14 HoM yellow label release'
+      'Dogwood Handcraft unreleased HoM yellow label DG B14'
+      'Dogwood Handcrafts DG B14 HoM yellow label prototype'
+      'Dogwood Handle with DG B14 Mammoth Yellow label Release'
+      'Dogwood handcraft DG B14 HoM yellow label release prototype'
+      'Dogwood handcraft HoM yellow label unreleased DG B14'
+  'Envy' (18 rows, Ramjet615):
+      'Declaration Grooming  B14 Washington “Envy” SHD Badger'
+      'Declaration Grooming  Washington Envy B14 SHD Badger'
+      'Declaration Grooming "Envy" B14'
+      'Declaration Grooming Envy B14'
+      'Declaration Grooming Jeffington “Envy” B14'
+  'Arctic Sun' (5 rows, Jgalaxy):
+      'Declaration Grooming Jefferson Arctic Sun B14'
+      'Declaration Grooming Jefferson Arctic Sun B14 28mm'
+  'BoK2.0' (4 rows, JoboozeRum):
+      'Declaration Grooming BoK2.0 B14'
+  'Know it all Jeffro' (3 rows, InfernalInternal):
+      'Declaration Grooming Know-it-all B14 Jeffro (loaner)'
+  'WWBW (?)' (2 rows, InfernalInternal):
+      'WWBW 28mm DG B14'
+  'Cold' (2 rows, SaintBandicoot):
+      'DG Cold B14'
+      'DG “Cold” B14'
+  'Elite Razor beehive w/' (2 rows, jesseix):
+      'Elite Razor beehive w/ DG B14'
+      'Elite Razor beehive w/ Declaration B14'
+  'Roil' (1 rows, frankieIVfingers):
+      'Declaration Grooming - 28mm Jefferson - Roil - B14'
+  'Merman' (1 rows, BVsaPike):
+      'Declaration Grooming B14 Washington "Merman"'
+  'Magic Hour' (1 rows, galannn):
+      'DG B14 Magic Hour'
+  'Summer Break Soaps Boyd /' (1 rows, Ramjet615):
+      'Summer Break Soaps Boyd 28mm / Declaration Grooming B14'
+  'Illusive' (1 rows, MrMoneyFitness):
+      'DG Illusive B14'
+
+=== handle-only rows (no pour) by author ===
+count: 223; authors: {'galannn': 6, 'Semaj3000': 17, 'jeffm54321': 61, 'merikus': 3, 'Ramjet615': 6, 'dmbtech': 3, 'JoboozeRum': 16, 'OneSheepDog': 2, 'rocksalt131': 8, 'J33pGuy13': 1, 'iamsms': 13, 'ChrisDaBombz': 1, 'Marquis90': 3, 'InfernalInternal': 37, 'LaTuskFamilia': 1, 'hugbckt': 3, 'bmac92': 2, 'jwoods23': 3, 'brokenjaw622': 20, 'Letitroll13': 16, 'jesseix': 1}

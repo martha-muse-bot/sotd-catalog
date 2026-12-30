@@ -1,0 +1,5 @@
+corpus: 241497 max date: 2026-11-19
+ROTY-ish rows: 171
+with 2025 in any field: 27
+{"soap": "Summer Break Soaps - ROTY 2025", "aftershave": "Barrister and Mann - Lime, Lavender, and Cedarwood", "fragrance": "Catie's Bubbles - Top of the World", "brush": "Dogwood Handcrafts - Kyle SHD", "razor": "Gillette - King C. Gillette", "blade": "Polsilver - Super Iridium", "author": "rocketk455", "thread_date": "2026-11-01"}
+{"soap": "Summer Break Soaps - Lather Games - ROTY 2025 - Puck", "aftershave": "Catie’s Bubbles - Crangere - Aftershave | Neutrogena - Hydro Boost", "fragrance": "Amouage - Reflection Man", "brush": "Wild West Brushworks PBJ SHD Badger", "razor": "EldrormR Industries MM24 (two tone)", "blade": "Personna GEM Stainless PTFE", "author": "FredBikes9876", "thread_date": "2026-11-12"}

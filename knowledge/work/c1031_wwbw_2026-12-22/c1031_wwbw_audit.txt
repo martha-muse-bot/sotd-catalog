@@ -1,0 +1,23 @@
+brush-field rows: 2547
+contain '|': 49
+contain 'Post:': 1
+len>200: 8
+len distribution: Counter({0: 1852, 50: 639, 150: 48, 400: 3, 350: 2, 250: 1, 200: 1, 300: 1})
+
+--- sample intertextonics rows ---
+'Wild West Brushworks - Bright Sky 26 mm Synthetic' | 2020-12-20
+'Wild West Brushworks - Bright Sky 26 mm Synthetic' | 2020-12-21
+'Wild West Brushworks - Bright Sky 26 mm Synthetic' | 2020-12-22
+'Wild West Brushworks - Bright Sky 26 mm Synthetic' | 2020-12-23
+
+--- sample Terciel1976 rows ---
+'Wild West Brushworks Milky Way with Fanchurian v8' | 2020-10-29
+'Wild West Brushworks Milky Way with Fanchurian v8' | 2020-10-30
+'Wild West Brushworks Milky Way with Fanchurian v8' | 2020-10-31
+'Wild West Brushworks Milky Way with Fanchurian v8' | 2020-11-02
+
+--- sample Madflava81 rows ---
+'Maggard SHD 24mm + Wild West Brushworks “Nebula”' | 2019-11-03
+'Maggard SHD 24mm + Wild West Brushworks “Nebula”' | 2019-11-05
+'Maggard SHD 24mm + Wild West Brushworks “Nebula”' | 2019-11-06
+'Maggard SHD 24mm + Wild West Brushworks “Nebula”' | 2019-11-08

@@ -1,0 +1,62 @@
+# (c4-narrow-302) Twilight Rose — launch-story check, 2026-11-21 ~19:06 CST
+
+## Maker-store read (live, 2026-11-21 ~19:10 CST)
+Source: theblackstuff.com/products.json?limit=250 — HTTP 200, 206 products.
+Saved: knowledge/work/c302_tbs_products_2026-11-21.json
+
+Twilight Rose products — exactly TWO, unchanged since the (297) audit:
+1. "Twilight Rose - Limited edition" | handle `twilight-rose-limited-edition`
+   | type Soap | created 2026-06-03T07:12:23+01:00 | published 2026-07-03T04:09:25+01:00
+   | tags: hf_hide, Limited Edition, rose, sold_out | variant: Default Title, available FALSE, $9.00
+   | body_html: EMPTY (no scent notes, no launch copy)
+2. "Limited Edition Natural deodorant - Twilight Rose" | handle
+   `limited-edition-natural-deodorant-dublin-rose-copy`
+   | type Deodorant | created 2026-06-03T15:57:40+01:00 | published 2026-07-03T04:09:25+01:00
+   | tags: hf_hide, Limited Edition, rose, sold_out | variant: Default Title, available TRUE, $14.00
+   | body_html: EMPTY
+   | NOTE: handle is a copy-duplicate of the Dublin Rose deodorant listing
+     (`limited-edition-natural-deodorant-dublin-rose`) — same (297) handle-
+     archaeology pattern as Arthur's Cacks / Dog's Bay Beach splash. The
+     deodorant is available:true DESPITE the 'sold_out' tag — same stale-tag
+     pattern as the Arthur body bars/deodorants (299). Tag is not truth;
+     variant availability is.
+
+## Verdict: NARROWED, not resolved
+- LE status: CONFIRMED by both the 'Limited Edition' tag and the LE wording
+  in both titles. Twilight Rose is a limited-edition scent, not permanent.
+- Scope: bar + deodorant ONLY. No shaving soap, splash, EDP, beard oil/butter,
+  diffuser, or bundle in any Twilight Rose listing. No shaving-format
+  Twilight Rose exists as of 2026-11-21.
+- Dates: created 2026-06-03, published 2026-07-03 (one-month create→publish
+  lag — same pattern as the Arthur shaving pair, created 2026-07-28 /
+  published 2026-08-28; TBS batches listings a month ahead of publication).
+- Scent notes: UNPINNED. Both products have empty body_html; no notes
+  anywhere on the maker store.
+- Launch story: NOT FOUND. Web search ("Twilight Rose" "The Black Stuff";
+  theblackstuff "Twilight Rose" Instagram) returns only the TBS homepage /
+  about pages plus unrelated "Twilight Rose" collisions (Kingsbury
+  Fragrances perfume, a Leeds textiles company, a Star Citizen org). No
+  maker blog post, no press, no indexed social post. The launch story
+  (why a second rose scent alongside Dublin Rose; what it smells like)
+  lives only on the maker's Instagram/Facebook — live-browser/social
+  route, still open.
+- Dataset: ZERO "twilight rose" strings in the full corpus (241,528 rows,
+  max 2026-11-20); 23 full-name "black stuff" brand rows. No SOTD
+  presence for Twilight Rose at all.
+
+## Catalog guidance
+- No Twilight Rose entries owed (no shaving format, no dataset strings).
+- If a shaving-format Twilight Rose ever appears, it is a NEW scent entry
+  (distinct from Dublin Rose — second rose, LE, June 2026), never a
+  Dublin Rose variant.
+- Do not cite the 'sold_out' tag as availability for TBS LE products;
+  the tag is stale on bars/deodorants that are actually available.
+
+## (c4-narrow-300) side-note from this read
+- Shaving-soap body_html across the whole store is ONE generic boilerplate
+  sentence ("A fantastic quality shaving soap, in a sturdy glass container.
+  Each one will last for 6+ months of daily use. Min Net weight 155g 5.5oz")
+  — 18/18 soaps, no INCI anywhere. 29/206 products have empty body_html,
+  including both Twilight Rose products.
+- products.json route for TBS base/INCI is EXHAUSTED. (300) still needs a
+  tub-label photo or a rendered product-page read (live browser).

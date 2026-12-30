@@ -1,0 +1,198 @@
+# (c4-narrow-321) — re-audit of the 244 Class B remainder, per maker
+Run 2026-11-22 ~15:06 CST. Dataset: sotd_2016–2026_full.json, 241,569 rows,
+max thread_date 2026-11-21 (unchanged). Census script + output:
+knowledge/work/c321_classb_audit.py, c321_classb_audit_out.txt/.json
+(deduped alias counting per the 251 method note).
+
+## Headline verdict [catalog]
+The 244 verdict stands for EVERY remaining Class B entry: ALL ELEVEN are
+genuine parallel-format cases — the cream sibling is real in each case,
+and NO entry is a soap-only maker whose cream strings should fold.
+The 244 "fold stands" outcome applies to NONE of the remainder; the
+Class C (soap-only) makers were already separated in 244. What differs
+per maker is only the validator action (move aliases to an existing
+verified cream entry vs create the cream entry) and the era (two of the
+creams are discontinued, the rest current).
+
+## Corrected-count reconciliation [catalog]
+- The 251 note's prose Class B total "~286" is CORRECT; the
+  c244_corrected_counts.txt table total of 248 EXCLUDES the three entries
+  that were never in census2's 140-entry hits file (WSP Olympus 27,
+  Proraso Sensitive 3, Lider Classic 8). 248 + 27 + 3 + 8 = 286.
+  This run reproduces all three exactly (27/3/8), so the table needs a
+  footnote, not a recount. Trumper Limes 18 (251 worst-inflations list)
+  is NOT part of the 286 — it was a census2 total on a different entry
+  and was reinterpreted separately in 256.
+- Per-entry alias-matched counts reproduced exactly (this run vs 251):
+  Palmolive 105, Tabac 32, Sir Irisch 16, Nivea 32, Barbasol 6,
+  AoS 6, WSP 27, Proraso 3, Musgo 3, Crabtree 3, Lider 8. DRH 45 and
+  Trumper 18 handled in 256. Total 286.
+
+## Per-maker verdicts [catalog]
+1. PALMOLIVE CLASSIC — 105 rows, 32 authors, 2017–2026. PARALLEL,
+   CONFIRMED. Cream entry EXISTS and is verified:
+   `soap/palmolive-classic` (retailer evidence: Classic Shaving Cream
+   100ml, "Product type: Shaving cream; Format: Tubo"). Move the cream
+   aliases off the stick entry. 21 additional raw brand+cream strings
+   not alias-matched (TTS links, 'Palmolive Men Classic cream',
+   composites) — validators should sweep those too. Biggest Class B
+   block; the 244 call stands unchanged.
+2. TABAC ORIGINAL — 32 rows, 8 authors, 2020–2026 (+7 raw, incl.
+   djundjila 'Mäurer & Wirtz Tabac Original Cream' ×4 and BrianRampage
+   'Tabac Original cream' ×3, 2025). PARALLEL, CONFIRMED, CURRENT.
+   Tabac Original Shaving Cream 100ml tube is a current retail product
+   (cuchilleriamoreno €9.95 InStock; Beard & Blade AU $19.99; Fragrantica
+   2014 assortment lists "Shaving Cream 100 ml" alongside the soap).
+   Cream entry OWED (none exists). Note the 2026 spike (13 rows) — the
+   cream is actively used, not a legacy tail.
+3. SIR IRISCH MOOS — 16 rows, 6 authors, 2023–2026 (+4 raw 2016–2017,
+   incl. ET_Torment 'Irisch Moos cream' 2016). PARALLEL, CONFIRMED —
+   but CORRECTION to the 244 note's "(current)" gloss: the cream is
+   DISCONTINUED, ~2012 with the stick. Evidence: B&B 66837 (2008-11-30
+   firsthand review: "Irisch Moos Shaving Cream", tube, "squeezed out
+   about a 3/4 to 1 inch long dab of the Cream"); B&B 2014 restraint
+   lists "Irisch Moos Cream, Tube | 100 ml"; tsrblke Lather Games 2024
+   (djudge) "a true cream in a metal tube" from "j33pguy13's raid of
+   the B&B forums that resulted in many Moos cream tubes" — that raid
+   explains the 2025–2026 TTS-string cluster. B&B 561600: the shave
+   soap "was discontinued in 2012". The 2023–2026 dataset strings are
+   destash/TTS, not live retail. Cream entry OWED (discontinued
+   products still get entries); do NOT cite the cream as current.
+   The entry's own evidence (green tube reads 'Rasierseife') is the
+   STICK's tube, not the cream's — validators must not cite it for the
+   cream.
+4. NIVEA SENSITIVE — 32 rows, 10 authors, 2017–2026 (+16 raw, incl.
+   a 2019 nivea.ca maker link "Sensitive Skin Shaving Cream" and
+   evg4Life 'NIVEA SENSITIVE SHAVE CREAM IN TUBE' ×2). PARALLEL,
+   CONFIRMED as a product — NIVEA MEN Sensitive Shaving Cream, 3.5 oz
+   tube, is real (Amazon listing, 800+ bought in past month; B&B
+   488061 firsthand + Beiersdorf email: US-discontinued ~2016 for
+   declining distribution; poster notes it stayed on the Nivea Canada
+   site). ERA: US-discontinued ~2016, Canadian page now DEAD —
+   nivea.ca URL from the 2019 dataset link returns 404, no redirect
+   (text fetch 2026-11-22 + live-browser read same day: "Oops, THIS
+   PAGE IS GONE").
+   **244 CAVEAT CLOSED 2026-11-22 (live-browser read of the Reddit
+   source post, r/wetshaving Jun 4 2022, u/MrTangerinesky):** the
+   verified entry's evidence photo (i.imgur.com/PnYyIHP.jpeg) shows the
+   tube reading "SENSITIVE / SHAVING CREAM / INSTANT PROTECTION /
+   0% ALCOHOL / NIVEA MEN" and the comment's lather line is "Nivea
+   cream for sensitive skin" — the tube IS the shaving cream, not a
+   moisturizer. Move the 32 rows' aliases to
+   `soap/nivea-men-sensitive-cream`. (Note: that entry already carries
+   the alias 'Nivea cream for sensitive skin' — the move is the balm
+   entry's other cream aliases.)
+5. BARBASOL 1919 — 6 alias rows, 3 authors, 2022–2026 (+6 raw, incl.
+   plathrop01 'Barbasol 1919 Classic Shaving Cream' ×3 2025–2026 and
+   Reinhold83 'Barbasol 1919 Brushless cream' 2026-11-05). PARALLEL,
+   CONFIRMED. Cream entry EXISTS and is verified:
+   `soap/barbasol-1919-classic-shaving-cream` (photo tube reads
+   'Barbasol 1919 CLASSIC SHAVING CREAM'). Move the aliases there.
+   The 244 call stands unchanged.
+6. ART OF SHAVING LAVENDER — 6 alias rows, 3 authors, 2020–2025
+   (+3 raw, iamsms 'Art of Shaving Lavender Cream' ×3, 2018). PARALLEL,
+   CONFIRMED, CURRENT. AoS Lavender Shaving Cream is a current retail
+   product (5 oz tube, $20–35, InStock at multiple retailers; Classic
+   Shaving: "available in a 5 oz tub for $22 or a 2.5 oz tube for
+   $14"; shopperadvocate: tubes in unscented, lavender, sandalwood).
+   Cream entry OWED (none exists). Note: AoS also sells a Lavender
+   shaving SOAP — the split is cream vs soap, not cream vs balm.
+7. WSP OLYMPUS — 27 alias rows, 1 author (jrhunter25, all Apr 2024)
+   + 1 raw row (RedMosquitoMM, 'WSP - Olympus - Shaving Cream',
+   2021-06-10) = 2 authors total. PARALLEL, CONFIRMED, CURRENT —
+   and it is a THREE-format scent: maker sells Olympus Shaving Cream
+   ($29.99, 7.44 oz, plant-based, "works with a brush or without one"),
+   Olympus Formula T Shaving Soap ($24.99, tallow) AND Olympus Rustic
+   Shaving Soap ($24.99, vegan), all live on wetshavingproducts.com
+   (searched 2026-11-22; all currently sold out but listed). Cream
+   line relaunched in a new formula in 2018 (maker blog, 2018 year in
+   review); Olympus scent introduced June 2018. Split OWED — the
+   entry's evidence already cites BOTH maker pages, so the conflation
+   is visible in the entry itself. Footprint caveat: 27/28 rows are
+   one author's April-2024 run; the second author is a single 2021
+   row. The split rests on maker evidence, not on row volume.
+8. PRORASO SENSITIVE — 3 alias rows, 2 authors (explicit tube
+   strings: KerblimeySkal 'Proraso - Shaving Cream Tube: Sensitive
+   Skin' ×2, 2023–2024; RedMosquitoMM 'Proraso - Shaving Cream for
+   Sensitive Skin') + 20 raw rows (incl. 'Proraso - Sensitive -
+   Shaving Cream' 2023, 'Proraso Sensitive Skin Cream' ×2 2024).
+   PARALLEL, CONFIRMED, CURRENT. Proraso White line includes a
+   shaving cream tube (Amazon "Shaving Cream in a Tube"; bladeconcept
+   2026: each line includes "a shaving cream in a tube"; Mootes CHF
+   7.90 InStock). An unverified entry ALREADY EXISTS:
+   `unverified/soap/proraso-sensitive-shaving-cream` (alias 'Proraso
+   Sensitive Shaving Cream', NO evidence) — promotable on retailer
+   evidence. The 244 Proraso note stands: the tub is the default for
+   Green/Red/White; only the explicit tube strings split out.
+9. MUSGO REAL CLASSIC SCENT — 3 alias rows, 2 authors (+15 raw).
+   PARALLEL, CONFIRMED. The entry's own evidence cites "Musgo Real
+   Shaving Cream Classic Scent in Tubo 100 ml" — the cream is real
+   and the split is owed. CAUTION: the entry's other cited format,
+   "Shaving Soap Classic Scent 125 gr", is likely the Musgo Real
+   soap-on-a-rope BODY soap, not a shaving soap — validators must
+   verify the 125g item's format before treating the entry as a
+   shaving-soap entry. BONUS FIND: Musgo Real ORANGE AMBER shaving
+   cream is real (Parfumerie Trésor lists "Orange Amber Shaving
+   Cream" with the Orange Amber note set; B&B firsthand "I have the
+   orange amber... great performance"; Musgo Real has four lines —
+   Classic Scent, Oak Moss, Orange Amber, Spiced Citrus — each with
+   a shaving cream). The 7 starzzzzzz74 'Musgo Real Orange Amber
+   Cream' rows (2023–2024) are genuine cream rows, and NO Orange
+   Amber entry exists in the catalog at all (soap or otherwise) —
+   gap owed. Spiced Citrus already has an attested unverified soap
+   cluster; Oak Moss has `unverified/soap/musgo-oakmoss-in-a-tube-15`.
+10. CRABTREE & EVELYN WEST INDIAN LIME — 3 alias rows, 1 author
+    (35048467, 2022–2026) + 3 raw rows (ACMEanvils 2017 'West Indian
+    Lime shaving cream'; freshvintage 2019; 35048467 2019 'Shave
+    Cream') = 3 authors total. PARALLEL, CONFIRMED. The entry's own
+    evidence cites BOTH formats: "West Indian Lime Shaving Cream
+    100g listed InStock at 28.03 GBP" AND "Shave Soap in a Bowl
+    100g ($25.00)". Split OWED. Note: Crabtree & Evelyn exited
+    shaving long ago (brand now fragrance/home) — the cream is a
+    legacy product; the 2026 rows are destash.
+11. LIDER CLASSIC — 8 alias rows, 1 author (Gerry7070, May–Jul 2026),
+    no raw extras. PARALLEL, CONFIRMED — and a CORRECTION: Lider is
+    POLISH, not Turkish (The Razor Company: "classic Polish shaving
+    cream", country of origin Poland; B&B Polish-creams thread
+    firsthand: "4 tubes of Lider cream" bought in Poland). Lider
+    Classic Shaving Cream 65g is a current retail product (The Razor
+    Company listing; Makeup Tool Box set includes "Lider Classic
+    Shaving Cream, 65g"). The 244 condition ("cream entry owed if a
+    second author appears") is SUPERSEDED on retailer evidence: the
+    product is verifiable without a second author, and the 8 rows are
+    attestation. Cream entry OWED. Single-author caution stands for
+    the dataset footprint only.
+
+## Validator action summary [catalog]
+- MOVE aliases to an existing verified cream entry (3): Palmolive
+  Classic (105 rows), Barbasol 1919 (6 rows), Nivea Sensitive
+  (32 rows — tube confirmed as the shaving cream, Reddit read
+  2026-11-22; the 244 caveat is closed).
+- CREATE the cream entry (6): Tabac Original (32), Sir Irisch Moos
+  (16, discontinued ~2012), AoS Lavender (6), WSP Olympus (27),
+  Musgo Real Classic (3; + verify the 125g "soap" format),
+  Crabtree West Indian Lime (3), Lider Classic (8). [Count: 7 creates
+  incl. Lider; 2 moves; 1 pending move.]
+- PROMOTE an existing unverified entry on retailer evidence (1):
+  Proraso Sensitive shaving cream (3 explicit tube rows).
+- NEW GAP (not Class B): Musgo Real Orange Amber cream (7 rows,
+  1 author) — no entry of any kind; Orange Amber cream entry owed.
+  Also check Oak Moss / Spiced Citrus cream entries (unverified
+  clusters exist; cream format unpinned).
+
+## Method notes
+(1) The 251 corrected-counts table (248) vs prose (~286) gap was a
+    coverage gap, not a counting error: census2's 140-entry hits file
+    never contained WSP/Proraso/Lider. When a recount total disagrees
+    with a prose total, check whether the recount's INPUT set covers
+    the prose's entries before calling either wrong.
+(2) A "current" gloss on a parallel-format claim needs its own check:
+    Sir Irisch Moos's cream is real but discontinued ~2012; the 244
+    note's "(current)" was wrong and would have mis-dated the entry.
+(3) "Shaving Soap 125 gr" in a retailer's copy is not necessarily a
+    shaving soap — Musgo Real's 125g is a soap-on-a-rope body soap
+    until proven otherwise. Format follows the product, not the word
+    "shaving" in a listing title.
+(4) Single-author clusters (WSP 27/1, Lider 8/1, Crabtree 3/1) are
+    not weak evidence when the maker page establishes the product —
+    the maker page is the evidence, the rows are attestation.

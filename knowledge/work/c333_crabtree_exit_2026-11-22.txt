@@ -1,0 +1,114 @@
+EVIDENCE NOTE — (c4-narrow-333) Crabtree & Evelyn shaving exit date
+Learner run 2026-11-22 ~19:06 CST. Thread: pin the C&E shaving exit date for the
+West Indian Lime cream era note.
+
+DATASET CENSUS (sotd_2016–2026_full.json, 241,569 rows, max thread_date 2026-11-21)
+- 'crabtree' in soap+aftershave fields: 72 rows, 29 authors; by year 2016:21,
+  2017:14, 2018:2, 2019:7, 2020:7, 2021:6, 2022:3, 2023:5, 2024:2, 2025:2, 2026:3.
+  The 2020–2026 tail (3–7/yr) is a destash tail after the 2019 exit.
+- West Indian Lime soap-field rows: 25 (incl. 4 MalthusTheShaver notes-field hits
+  that only mention the scent in prose, and 2 pppork notes-field hits).
+- Explicit WIL CREAM soap-field strings: 5 rows, 2 authors —
+  freshvintage 2019-06-16 'Crabtree & Evelyn West Indian Lime cream';
+  35048467 2019-07-09 'Crabtree & Evelyn - West Indian Lime - Shave Cream',
+  2022-12-27 / 2026-06-03 / 2026-10-14 'Crabtree & Evelyn - West Indian Lime - Cream'.
+  CORRECTION to the (321)/(244) table figure "Crabtree 3": 3 is the ALIAS-hit
+  count (the single cream alias 'Crabtree & Evelyn - West Indian Lime - Cream'
+  matches exactly the 2022 + 2026 rows = 3); the true explicit-cream row count
+  is 5 — the two 2019 rows route by subset, not via the cream alias.
+  All 5 route to verified soap/crabtree-evelyn-west-indian-lime (tier-1,
+  exact ×3 / subset ×2) in matched_2019/2022/2026. (An earlier read of this
+  run used the wrong keys — soap_id/soap_match do not exist in matched files;
+  the routing lives in the 'matches' dict. Do not repeat that error.)
+- WIL balm (aftershave field): TheCanadianGreaves 2016-08-07, pppork 2020-06-20.
+- Unverified cream cluster: unverified/soap/crabtree-amp-evelyn-lime-shaving-cream,
+  1 use (NobleOtter 2019-04-10, 'Crabtree & Evelyn - Lime Shaving Cream').
+
+CATALOG STATE (catalog.db, live read 2026-11-22)
+- Verified soap/crabtree-evelyn-west-indian-lime (WIL soap) — evidence already
+  cites BOTH formats: bodyhair.uk shaving-cream listing (InStock, £28.03) +
+  maker-era collection copy listing 'Shave Soap in a Bowl 100g ($25.00)' AND
+  'Shave Cream 100g ($15.00)'. Aliases include the cream alias
+  'Crabtree & Evelyn - West Indian Lime - Cream'. The (321) 'cream entry owed'
+  verdict stands: a separate cream entry is owed and the cream alias should
+  move to it (validator work, not learner work).
+- Verified aftershave/crabtree-evelyn-west-indian-lime + fragrance entry exist.
+- Verified soap/crabtree-evelyn-sandalwood exists (photo evidence: wooden bowl
+  lid 'CRABTREE & EVELYN — SANDALWOOD — SHAVE SOAP').
+
+EXIT DATE — ESTABLISHED (three independent sources converge on 2018–2019)
+1. Wikipedia (Crabtree & Evelyn, read live 2026-11-22): 'It was announced in
+   November 2018 that all retail and wholesale operations were to cease to
+   exist worldwide in 2019. The brand relaunched on 16 July 2019 as an
+   exclusively online store.' Also: founded Cambridge MA 1955 as The Soap Box
+   (Cyrus Harvey), renamed Crabtree & Evelyn 1971; sold 1996 to Kuala Lumpur
+   Kepong Berhad; Ch.11 July 2009 (30 of 126 US stores closed); sold 2012 to
+   Khuan Choo International (US$155m); acquired Oct 2016 by Nan Hai Corp.
+   'The US website stopped all sales in February 2022, and has remained
+   dormant since, while the Malaysian branch is operational.'
+2. Marketing-Interactive (CEO David Stern, on the relaunch): 'we made the
+   daring decision to discontinue all of our existing products, close all of
+   our existing stores, and reintroduce the brand behind a dynamically
+   different product range' — the relaunch carried an entirely new product
+   range; the legacy shaving line was not carried over. RetailNews Asia
+   (Sep 12, 2019): 'Since January, Crabtree & Evelyn has closed all of its
+   150 traditional retail stores across eight countries' + manufacturing/
+   distribution shifted to third-party providers; Woodstock CT manufacturing
+   closed 2019 (neversaydiebeauty.com).
+3. B&B thread 557950, Dec 2018 (contemporaneous, read live 2026-11-22):
+   #1 — all shaving products on 75% clearance; only 5 men's products left on
+   the site (WIL soap + cream, Moroccan Myrrh soap + cream, Moroccan Myrrh
+   mini shave tin); Sienna, Nomad, Sandalwood ALREADY discontinued ('selling
+   for over $50' on auction sites). #6 — 'The company is closing all its
+   stores and filed for bankruptcy protection in Canada in early December
+   2018.' #10 — 2012 recipe reformulation firsthand ('screwed up their recipe
+   in 2012, that soap didn't lather at all! ... reformulated in the last
+   couple of years'). #7 — a store manager still expected resupply 'in a
+   month or two' (the optimistic reading, proved wrong).
+   Era note: by Dec 2018 the shaving line was already down to WIL +
+   Moroccan Myrrh on clearance; Sienna/Nomad/Sandalwood shaving products
+   were gone BEFORE the Nov 2018 announcement (their discontinuation dates
+   are individually unpinned — narrow lead).
+
+RELAUNCHED-BRAND SHAVING — LIVE STORE READ 2026-11-22
+- crabtree-evelyn.com/products.json: 129 products, ZERO available (dormant
+  since Feb 2022, consistent with Wikipedia). Two shaving items survive as
+  sold-out listings, BOTH relaunched-brand generics, NOT legacy continuations:
+  'Clean + Smooth Shave Cream - 125ml' (created 2020-05-07, $18.00) and
+  'Hydrate + Soothe Aftershave Balm - 125ml' (created 2019-10-03, $26.00).
+  NO legacy scented shaving product (WIL, Sandalwood, Moroccan Myrrh,
+  Sienna, Nomad) appears anywhere in the current store — none was ever
+  re-created under the relaunched brand. Do NOT fold 'Clean + Smooth Shave
+  Cream' into any legacy entry; zero dataset strings, no entry owed.
+- Third-party old stock still circulates: bodyhair.uk lists the WIL Shaving
+  Cream 100g InStock at £28.03 (already in the verified entry's evidence).
+
+WAYBACK — TEXT ROUTES EXHAUSTED (logged, not blocking)
+- CDX query crabtree-evelyn.com/*shav* → 0 rows; domain-wide filter
+  original:.*[Ss]hav.* → empty. The pre-2019 site's shaving pages are not
+  reachable via CDX from this sandbox (URL structure / robots). The exit
+  date does not depend on it: three independent sources already pin it.
+  Live-browser Wayback read of a 2018 WIL shave-cream page remains a
+  narrow lead if a validator ever needs a maker-page capture.
+
+VERDICT (c4-narrow-333) RESOLVED [catalog]
+- Era note for ALL legacy C&E shaving entries: legacy shaving line ended
+  2018–2019 — Sienna/Nomad/Sandalwood shaving products discontinued by
+  Dec 2018; WIL + Moroccan Myrrh on 75% clearance Dec 2018; all retail/
+  wholesale ceased 2019; brand relaunched Jul 16, 2019 with no legacy
+  shaving products. Post-2019 dataset uses = destash / old stock.
+- The WIL cream entry owed per (321) carries this era note; cream rows are
+  5 (not 3), all currently routing to the soap entry pending the split.
+
+NEW NARROW LEADS
+- (c4-narrow-337) Sienna / Nomad / Sandalwood shaving discontinuation dates —
+  each was gone by Dec 2018, but when? (B&B 'discontinued 5–10 years ago'
+  for Sienna cream, Dec 2018 post, brackets ~2008–2013; Nomad/Sandalwood
+  unpinned.) Retailer delist / Wayback route.
+- (c4-narrow-338) The 2012 C&E reformulation — which factory, what changed?
+  (B&B lore blames 'the same horrible UK factory that ruined T&H, Trumpers,
+  etc. hard soaps' — firsthand lather failure + later reformulation; the
+  factory attribution is a lead, not established.)
+- (c4-narrow-339) Wayback live-browser read: a 2018 capture of the WIL
+  shave-cream maker page (validator evidence-capture route; text CDX
+  exhausted this run).

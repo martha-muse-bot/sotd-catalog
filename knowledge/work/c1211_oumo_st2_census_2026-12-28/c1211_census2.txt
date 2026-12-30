@@ -1,0 +1,31 @@
+all ST-2-token rows: 268
+bare-knot rows: 153 | combo rows: 112 | arno rows: 2 | other/unresolved: 1
+  OTHER 2025-01-23 frankieIVfingers notes | Not on theme.  ST-2 is super soft.
+
+--- arno rows ---
+  2025-09-20 igord brush | Arno Clock - Ti, ST-2
+  2025-09-27 igord brush | Arno Clock - Ti, ST-2
+
+bare-knot distinct authors: 4 [('sandstorm99', 144), ('gilf187', 5), ('FredBikes9876', 3), ('have_a_good_day_1111', 1)]
+bare-knot range: 2024-09-16 -> 2026-06-17
+bare by year: {'2024': 38, '2025': 61, '2026': 54}
+
+combo distinct authors: 8 [('nofun', 43), ('FredBikes9876', 26), ('EldrormR', 25), ('frankieIVfingers', 12), ('brokenjaw622', 2), ('expoqeteer', 2), ('temnomenos', 1), ('Gaidin23', 1)]
+combo handle markers: [('warhammer', 43), ('jupiter', 26), ('rdc', 18), ('noble black', 12), ('rad dino', 11), ('metal new chubby', 1), ('shave revolution', 1)]
+
+bare distinct strings: 7
+    92  oumo synthetic st-2
+    38  oumo st-2 24mm
+    19  oumo st-2
+     1  oh, and the new oumo st2 is really, really nice. it is luxuriously soft., but still makes tons of great lather.
+     1  after a couple of weeks of regular use, i feel that i can officially rate my oumo with their st2 knot as very good. it might not end up being my long term every day brush. but it feels good in hand and lathers as good as any of my other synths.
+     1  oumo synthetic st-2 25mm bulb
+     1  for as luxuriously soft as the oumo st-2 knot feels, i don’t think it will ever be my favorite synth. i tend to smash my brush onto my face. so after 27 uses it has developed a permanent swirl in the center, and has a slight scritch when lathering. it isn’t awful, but i enjoy my badgers and g5c much more.
+
+ST-2 rows also carrying 'EX': 0
+
+sandstorm99 bare rows: 144 range: 2024-09-16 -> 2026-03-16
+nofun bare rows: 0 first: None | 
+FredBikes9876 bare rows: 3 first: 2026-01-17 | Oh, and the new Oumo ST2 is really, really nice. It is luxuriously soft., but still makes tons of great lather.
+
+wrote c1211_st2_rows_v2.json

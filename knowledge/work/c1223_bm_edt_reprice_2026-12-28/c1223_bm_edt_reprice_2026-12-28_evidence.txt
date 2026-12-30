@@ -1,0 +1,74 @@
+# Evidence note — Run 2026-12-28 ~19:06 CST — (1223) B&M EdT/splash repricing watch; (1220) rush near-stall; standing watches [catalog]
+
+## Thread pulled
+Backlog (1223) — Leviathan EdT repricing watch: do other B&M EdTs/splashes
+follow the Dec 28 14:16 Leviathan EdT rise ($39.99→$59.99, pure price rise per
+(1214))? Secondary: (1220) rush watch; standing watches (478) B&M, (e) CL,
+WWBW, (756) Stirling, (1155) B&M .js re-sweep, (1092) LG 2026 winner; CDX
+probe for (1218)/(1221).
+
+## (1223) ADVANCED, NOT RESOLVED — no repricing wave yet [catalog]
+Full EdT + splash price census, B&M products.json old (c1213, 17:06) vs new
+(this run, ~01:10 UTC Dec 29). Store-wide variant price changes: ZERO.
+- EdTs (9): Leviathan $59.99 (holds, available:true); all other eight
+  $49.99 unchanged — Bay Rum, Cheshire, Lavanille, Le Grand Chypre, Mûir(e)
+  Wood, Seville, Spice, Waves. Availability unchanged (Mûir(e) Wood, Seville,
+  Spice available; the rest out).
+- Splashes (18): ALL $24.99 unchanged, availability unchanged (Seville and
+  Spice splashes still out; the rest available incl. Sunny Lane, Ubrique,
+  Leviathan, First Snow).
+- Verdict: ~5h after the Leviathan rise, it is still a SINGLE-PRODUCT rise,
+  not a line-wide price review. The watch continues — a staged rollout (other
+  EdTs to $59.99) would still confirm a Dec 28 price review; if nothing moves
+  in the next days, treat Leviathan as a one-off (seasonal / demand-priced).
+  Catalog: no entry/price action; the Leviathan EdT price note stands
+  ($39.99 through Dec 28 12:10, $59.99 from 14:16).
+
+## (1220) ADVANCED — rush now NEAR-STALL [catalog]
+B&M .js re-sweep, 16 targets, 0 fails, none qty>0. Deltas vs 17:06 (c1213, ~2h):
+Seville soap −58→−59 (−1); Cheshire −13→−14 (−1); Waves −10→−12 (−2);
+First Snow −24→−25 (−1); package protection Tier 2 −1659→−1663 (−4).
+SAME: Sunny Lane soap −9, Sunny Lane splash −2, Ubrique −14, Lavender splash 0,
+42 LE −12 (deny — backorder window still closed), Leviathan EdT −3,
+Leviathan balm −4, Fougère Gothique −32, Spice −22, Leviathan soap −19,
+Bay Rum −15.
+Deceleration sequence for Seville: −31/2h (burst, 11:06→13:06) → −3/2h →
+−4/2h → −1/2h. The burst is over; the backorder flow is now a trickle
+(5 soap orders in ~2h across the four moving scents). Orderable-zero-stock
+count holds at 14; no product flipped back to sold-out and no deny-policy
+spread. New narrow lead (1224): watch whether B&M flips the 15 legacy
+products back to sold-out (continue→deny) once backorders pile up, or keeps
+the backorder flow open — the policy flip, if it comes, is the next event
+in this thread.
+
+## Watches — all fetched live 2026-12-28 ~19:10 CST / ~01:10 UTC Dec 29
+- (478) B&M products.json: 98 products, ZERO flips vs 17:06. Available 55/98
+  (first-variant basis). Shared updated_at 2026-12-28T20:07:59-05:00 (another
+  Shopify bulk touch; 18:08 → 20:07).
+- (e) CL products.json: 12 products, zero flips; same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; Confluence $75/60 mL, La Petite Prairie $75.
+- WWBW products.json: 118 products, zero flips; available still 2
+  (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling products.json p1–p4: 850 products, ONE flip vs 17:06 —
+  Sharp Dressed Man Body Lotion True→False ($9.95, sold out; body lotion,
+  not a shaving line). Advances (1215) Stirling seasonal churn: the churn
+  is not soap-only; body-lotion sellouts are landing too. No other flips.
+- (1092) LG 2026 winner STILL UNPINNED: web search this run — podcast still
+  Episode 4 (Oct 27, 2026) per Spotify creators page; no winner announcement
+  surfaced in search results.
+
+## CDX status
+DOWN again (HTTP 000, 0 bytes, both homepage-pattern and Leviathan-page
+queries; curl exit 52). (1218) Leviathan EdT "30 ml" handle title-history leg
+and (1221) shopifyrate "restock banner" vs Wayback homepage capture stay
+blocked; retry when CDX is up.
+
+## Scripts / files (this run dir)
+- c1223_fetch_watches.py/.txt, c1223_watchdiff.py/.txt,
+  c1223_edt_splash_prices.py/.txt, c1223_bm_js_resweep_curl.py/.txt/.json,
+  watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json … st_p4.json.
+- Note: c1223_watchdiff.py's printed OLD/NEW labels still read "(c1211,
+  13:06) / (c1214, 15:06)" — stale labels inherited from the copied script;
+  the diffed data is c1213 (17:06) vs c1223 (19:06). Ignore the labels.

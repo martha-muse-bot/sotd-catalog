@@ -1,0 +1,110 @@
+corpus rows: 242991 | TFS-mentioning rows: 281
+5/11                       total=   0 fields={} authors=0
+calypso                    total=   0 fields={} authors=0
+80th/80 years              total=   1 fields={'soap': 1} authors=1
+     ('2026-08-07', 'geneaut', 'soap', 'TFS - 80 Years Anniversary')
+vecchia torino             total=   4 fields={'soap': 2, 'fragrance': 2} authors=2
+     ('2020-06-01', 'OllieCMK', 'soap', 'Vecchia Torino by Tcheon Fung Sing')
+     ('2021-12-07', 'Teufelskraft', 'soap', 'Tcheon Fung Sing - Vecchia Torino shave soap (sample)')
+     ('2021-12-07', 'Teufelskraft', 'fragrance', 'TFS - Vecchia Torino EdT (sample)')
+kathmandu                  total=  10 fields={'soap': 9, 'aftershave': 1} authors=3
+     ('2021-10-26', 'hugbckt', 'soap', '[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_typ')
+     ('2022-02-17', 'hugbckt', 'soap', '[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_typ')
+     ('2022-06-03', 'hugbckt', 'soap', '[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_typ')
+domino p-671               total=   0 fields={} authors=0
+v p-671                    total=   0 fields={} authors=0
+yolo                       total=   5 fields={'soap': 5} authors=1
+     ('2022-10-31', 'Tondere', 'soap', 'Tcheon Fung Sing - YOLO - Cream')
+     ('2022-10-31', 'Tondere', 'soap', 'Tcheon Fung Sing - YOLO - Cream')
+     ('2022-12-13', 'Tondere', 'soap', 'Tcheon Fung Sing - YOLO - Cream')
+credenal                   total=   0 fields={} authors=0
+stupefacente               total=   0 fields={} authors=0
+barbose mattino            total=   1 fields={'soap': 1} authors=1
+     ('2021-07-23', 'Leccinum-scabrum', 'soap', 'TFS - Mattino')
+barbose pomeriggio         total=   0 fields={} authors=0
+barbose sera               total=   0 fields={} authors=0
+75th/75                    total=   0 fields={} authors=0
+forti sensazioni           total=   1 fields={'soap': 1} authors=1
+     ('2023-11-26', '_curunir', 'soap', 'Tcheon Fung Sing - Torino Forti Sensazioni')
+annuendo                   total=   0 fields={} authors=0
+saturno                    total=   0 fields={} authors=0
+nasa marte                 total=   7 fields={'aftershave': 7} authors=1
+     ('2023-07-30', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte | Italy')
+     ('2024-04-08', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte Aftershave')
+     ('2024-06-30', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte - Italy')
+witch hazel (tfs)          total=  21 fields={'aftershave': 20, 'soap': 1} authors=5
+     ('2021-06-05', 'PhilosphicalZombie', 'aftershave', 'Alum Block | Stirling Coap Company - [Black Ice](https://trythatsoap.com/collection/91/?pr')
+     ('2021-10-29', 'Maffaxxx', 'soap', 'TFS 75° witch hazel & oak WTG, rice starch baby powder ATG')
+     ('2022-01-05', 'ShaveDaStubble', 'aftershave', 'Witch Hazel and Oatmeal Moisturizer')
+classic almond/purissima   total=  52 fields={'soap': 52} authors=9
+     ('2022-09-15', 'Sensitive-Jump-3041', 'soap', 'Tcheon Fung Sing (TFS) – Traditional Almond - Shaving Cream (in bowl)')
+     ('2022-12-04', 'Tondere', 'soap', 'Tcheon Fung Sing - Purissima - Cream')
+     ('2022-12-04', 'Tondere', 'soap', 'Tcheon Fung Sing - Purissima - Cream')
+granducato                 total=  13 fields={'soap': 13} authors=1
+     ('2024-11-21', 'anchovie7468', 'soap', 'Tcheon Fung Sing Granducato Toscano')
+     ('2025-01-06', 'anchovie7468', 'soap', 'TFS Granducato Toscano Mix')
+     ('2025-04-17', 'anchovie7468', 'soap', 'Tcheon Fung Sing Granducato Toscano')
+dracaris                   total=  10 fields={'soap': 10} authors=2
+     ('2021-10-23', 'redwingzfandave', 'soap', 'TFS Dracaris')
+     ('2021-12-15', 'redwingzfandave', 'soap', 'TFS Dracaris')
+     ('2022-04-25', 'redwingzfandave', 'soap', 'TFS Dracaris')
+mandarino                  total=   3 fields={'soap': 3} authors=2
+     ('2020-05-09', 'sgrdddy', 'soap', 'TFS** Linea Intenso - **Mandarino Tachibana | Great face feel.  Nailed the hydration I thi')
+     ('2020-05-13', 'sgrdddy', 'soap', 'TFS** Linea Intenso - **Mandarino Tachibana | Voluminous lather today.  Loaded way too muc')
+     ('2022-01-05', 'ShaveDaStubble', 'soap', 'TFS Mandarino Tachibana')
+italian fern               total=   2 fields={'soap': 1, 'aftershave': 1} authors=1
+     ('2019-07-18', 'Guitarslinger1817', 'soap', 'Tcheon Fung Sing Italian fern')
+     ('2019-07-18', 'Guitarslinger1817', 'aftershave', 'Tcheon Fung Sing Italian fern')
+sweet orange/gialla        total=   2 fields={'soap': 2} authors=1
+     ('2020-03-16', 'Semaj3000', 'soap', 'Tcheon Fung Sing - Sweet Orange')
+     ('2020-06-22', 'Semaj3000', 'soap', 'Tcheon Fung Sing - Sweet Orange (yellow tub)')
+farinik                    total=   1 fields={'soap': 1} authors=1
+     ('2020-06-17', 'tim33z', 'soap', 'Tcheon Fung Sing Farinik')
+tabacco verde              total=   6 fields={'soap': 6} authors=1
+     ('2017-03-21', 'sunderka1987', 'soap', 'Tcheon Fung Sing Tabacco Verde')
+     ('2017-03-28', 'sunderka1987', 'soap', 'Tcheon Fung Sing Tabacco Verde')
+     ('2017-05-02', 'sunderka1987', 'soap', 'Tcheon Fung Sing Tabacco Verde')
+rasozero                   total=   5 fields={'soap': 5} authors=3
+     ('2019-04-07', '76vibrochamp', 'soap', 'TFS Rasozero Spiffero')
+     ('2022-09-19', 'Sensitive-Jump-3041', 'soap', 'Tcheon Fung Sing (TFS) – Rasozero Barbacco – Shaving’Cream (in bowl)')
+     ('2022-10-13', 'Sensitive-Jump-3041', 'soap', 'Tcheon Fung Sing (TFS) – Rasozero Barbacco – Shaving’Cream (in bowl)')
+mastro miche               total=   3 fields={'soap': 2, 'aftershave': 1} authors=2
+     ('2016-06-15', 'Huckleberryking', 'soap', '[Tcheon Fung Sing Mastro Miche](http://www.italianbarber.com/products/tcheon-fung-sing-mas')
+     ('2019-06-14', 'MorrRedd', 'soap', 'TFS Mastro Miche')
+     ('2019-06-14', 'MorrRedd', 'aftershave', 'TFS Mastro Miche')
+rabarbaro                  total=   2 fields={'soap': 2} authors=1
+     ('2023-07-01', 'RedMosquitoMM', 'soap', 'Tcheon Fung Sing - Rabarbaro Italiano')
+     ('2025-05-03', 'RedMosquitoMM', 'soap', 'Tcheon Fung Sing - Rabarbaro Italiano - Shaving Soap')
+ginestra                   total=   5 fields={'soap': 4, 'fragrance': 1} authors=3
+     ('2017-06-04', 'ob1page', 'soap', 'Tcheon Fung Sing Ginestra di Taormina')
+     ('2017-06-12', 'bdubelyew', 'soap', 'Tcheon Fung Sing - Ginestra do Taormina Forte')
+     ('2023-03-12', 'ischiapp', 'fragrance', 'Tcheon Fung Sing Acqua di Colonia Ginestra di Taormina 100ml')
+lagara                     total=   1 fields={'soap': 1} authors=1
+     ('2017-03-30', 'sunderka1987', 'soap', 'Tcheon Fung Sing Lagara Gelsomino')
+--- TFS rows hitting no bucket ---
+  2016-05-25 purplegiraffe_ | soap: TFS Figaro | as: extra lather and brut aftershave lotion
+  2016-06-04 whollykaw | soap: TFS Arancio Amaro or Bitter Orange per Google translate | as: Meißner Tremonia Mandarin Menthol
+  2016-06-14 purplegiraffe_ | soap: TFS figaro | as: extra lather, warm shower and old spice aftershave musk
+  2016-07-07 purplegiraffe_ | soap: TFS figaro | as: extra lather and pinaud clubman
+  2016-09-01 NoLogonServAvailable | soap: Mondial (TFS) Crema Bergamotto Neroli | as: Alum and Mondial Antica Barberia AS
+  2016-09-03 purplegiraffe_ | soap: TFS Figaro | as: Extra lather and Old Spice Musk
+  2016-09-14 NoLogonServAvailable | soap: Mondial (TFS) Crema Bergamotto Neroli | as: Alum and Mondial Antica Barberia AS
+  2017-02-27 NoLogonServAvailable | soap: Mondial (TFS) Crema Bergamotto Neroli | as: Alum and Mondial Antica Barberia AS
+  2017-06-13 whollykaw | soap: TFS Arancio Amaro | as: Prickly Pear and Vitamin C Serum
+  2017-10-30 sunderka1987 | soap: TFS Tobacco Verde | as: Barbasol Pacific Rush a/s
+  2018-05-22 MalthusTheShaver | soap: B&M Leviathan White Label | as: CL Clamorgan salve
+  2019-09-11 35048467 | soap: Tcheon Fung Sing - Linea Intenso Crazy Sandalwood - Soap | as: Geo. F. Trumper - Sandalwood - Skin Food
+  2019-11-24 76vibrochamp | soap: Figaro Red (TFS Barbe Rosse; same as Razorock Classic) | as: Barberia Bolognini Vigoroso
+  2020-01-02 CosmoBarber | soap: Tcheon Fung Sing Linea Intenso - Crazy Sandalwood | as: [Chatillon Lux - Taum Sauk - Aftershave](https://trythatsoap.com/colle
+  2020-01-25 35048467 | soap: Tcheon Fung Sing - Linea Intenso Crazy Sandalwood - Soap | as: [Stirling Soap Co. - Sandalwood - Aftershave](https://trythatsoap.com/
+  2020-01-26 35048467 | soap: Tcheon Fung Sing - Linea Intenso Crazy Sandalwood - Soap | as: [Chatillon Lux - Santal Auster - Aftershave](https://trythatsoap.com/c
+  2020-04-16 ischiapp | soap: Tcheon Fung Sing Linea Intenso "Zagara & Gelsomino" Forte (sample, rep | as: None
+  2020-04-17 ischiapp | soap: Tcheon Fung Sing Linea Intenso "Zagara & Gelsomino" Forte (sample, rep | as: None
+  2020-05-10 sgrdddy | soap: TFS** Linea Intenso - **Bergamotto Neroli | Luxurious feel, medium cus | as: Soap Commander - Integrity (Menthol-free)
+  2020-05-14 sgrdddy | soap: TFS** Linea Intenso - **Bergamotto Neroli | Added more water after the | as: Stirling - Sharp Dressed Man Balm
+  2020-09-29 Teufelskraft | soap: Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing) | as: None
+  2020-10-10 Teufelskraft | soap: Tcheon Fung Sing "Shave & Roses" Rosehip shaving soap | as: Cella Balsamo Dopobarba (ASB)
+  2020-10-15 CosmoBarber | soap: Tcheon fung Sing - Crazy Sandalwood | as: [Zingari - The Troubadour - Balm](https://trythatsoap.com/collection/1
+  2020-10-16 CosmoBarber | soap: Tcheon fung Sing - Crazy Sandalwood | as: [Chatillon Lux - Unscented - Salve](https://trythatsoap.com/collection
+  2020-10-17 CosmoBarber | soap: Tcheon fung Sing - Crazy Sandalwood | as: [Stirling Soap Co. - Sandpiper - Aftershave](https://trythatsoap.com/c
+unbucketed total: 130

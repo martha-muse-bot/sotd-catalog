@@ -1,0 +1,38 @@
+AndImLars O4 Venus: 202 rows, years {'2022': 3, '2023': 109, '2024': 78, '2025': 12}
+landreth01 Oumo Classic: 139 rows, years {'2020': 30, '2021': 100, '2022': 9}
+ischiapp Classic White: 55 rows, years {'2022': 11, '2023': 31, '2024': 13}
+ischiapp Babel Nebula: 20 rows, years {'2023': 18, '2024': 2}
+FredBikes9876 Jupiter's Surface: 26 rows, years {'2026': 26}
+EG380 Passion Warhammer: 108 rows, years {'2022': 10, '2023': 23, '2024': 24, '2025': 14, '2026': 37}
+JohnB413 Passion Warhammer: 0 rows, years {}
+nofun Universe: 43 rows, years {'2026': 43}
+igord Universe: 10 rows, years {'2026': 10}
+AndImLars Venus w/o O4: 1 rows, years {'2022': 1}
+
+=== AndImLars: his distinct brush strings (top 15) ===
+  x173 'Oumo O4 Venus SHD Badger Brush 26MM'
+  x29 'Oumo O4 Venus SHD Badger Brush 26 MM'
+  x1 'Oumo 04 Venus SHD Badger Brush 26mm'
+  x1 'Van Der Hagen Synthetic'
+
+=== AndImLars notes on O4 Venus rows (any 'O4' or 'fourth' or '4th') ===
+  (matches shown: 0 )
+
+=== landreth01: his other Oumo brush strings ===
+  x161 'Oumo Venus SHD Manchuria Badger 28mm'
+  x139 'Oumo Classic New Gen Synthetic 24mm'
+  x1 'Oumo Venus SHD Manchuria Badger 28'
+
+=== ischiapp: his other Oumo brush strings ===
+  x38 'Oumo Classic White, Brown Tip Synth, 30x50x115mm, 83g'
+  x20 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  x16 'Oumo 云山 Element Yunshan, 重庆 ChongQin Bristle,'
+  x13 'Bat71 “PP73”, Prugno (Plum), Abalone, Oumo Mother Lode, 28x53x115mm'
+  x13 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+  x11 'Oumo Classic White Brown Tip Synth 30x50mm'
+  x8 'Oumo Fortress L Aurora, Limited Edition SCNHG,'
+  x6 'Bat71 PP73, Prugno (Plum), Abalone, Oumo Mother Lode, 28x53x115mm'
+  x5 'Oumo Classic White, Brown Tip Synth, 30x50mm'
+  x2 '... Bat71 “PP73”, Prugno (Plum), Abalone, Oumo Mother Lode, 28x53x115mm'
+  x1 'Bat71 PP73 Prugno (Plum), Abalone, Oumo Mother Lode, 28x53x115mm, 66g'
+  x1 'Oumo Classic White'

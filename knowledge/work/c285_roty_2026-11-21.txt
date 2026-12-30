@@ -1,0 +1,42 @@
+# (c4-narrow-285) Summer Break Soaps "Lather Games ROTY 2021" — evidence note, 2026-11-21
+
+## Census (sotd_2016–2026_full.json, 241,497 rows, max thread_date 2026-11-19)
+- Summer Break Soaps soap-field rows: 5,114 / 378 authors / 2018–2026.
+- ROTY soap-field rows (all years): 131.
+- ROTY 2021 soap: 53 rows / 4 authors (jwoods23, rocketk455, RedMosquitoMM, Environmental-Gap380) / 2021–2026 (13/16/9/5/6/4).
+  Strings: '[Summer Break Soaps - Lather Games ROTY 2021 ](imgur.com/a/QdWaHcO)' 23; plain 19; 'Summer Break Soaps ROTY 2021' 3; '- ROTY 2021' 3; 'ROTY 2021.' 2; 'ROTY 2021 from u/jwoods23' 1; '#ROTY 2021 from u/jwoods23' 1; 'Summer Break Soaps & u/steelersroc86 - r/Wetshaving Lather Games 2021 Rookie of the Year' 1.
+- ROTY 2021 EdP fragrance-field rows: 26 / 4 authors (jwoods23, rocketk455, rocketk456, wyze0ne). 'rocketk456' reads as a typo of rocketk455 (single row) — do not treat as a second maker.
+- ROTY 2025 soap: 2 rows (rocketk455 2026-11-01 'Summer Break Soaps - ROTY 2025'; FredBikes9876 2026-11-12 'Summer Break Soaps - Lather Games - ROTY 2025 - Puck').
+
+## Winner + scent, firsthand (jwoods23's own notes)
+- 2022-06-24: "Last year I won the Rookie of the Year for participating in my first Lather Games, the prize for that was a custom soap from u/rocketk455." → jwoods23 = LG 2021 ROTY winner. ESTABLISHED.
+- 2021-09-01 (first use): "a soap created specifically for you... I settled on trying to come up with a 'clean woody' scent. Off the puck I mostly get the cedar with a hint of the Rosemary... Lathering brings out the Rosemary and bergamot... My wife described it as 'clean scent with a manly undertone!'... I can't pick out the Galbanum... The EdP doesn't have as much of a woody cedar scent."
+- 2022-06-24: "The scent notes for this soap are: Cedar Wood, Rosemary, Bergamot and Galbanum. I was looking for something wood centered but a light and clean version... I was envisioning the smell on a cool, crisp fall day walking through a forrest... I got the list of ~140 possible fragrance oils to choose from... u/rocketk455 helped me round out and balance what I finally chose."
+- 2023-04-13: label "was created by u/Wyze0ne... capturing the spirit of the award."
+- Tub lid (catalog photo evidence, imgur.com/a/QdWaHcO + i.imgur.com/RlCJdbm.jpg): 'ROOKIE OF THE YEAR / LATHER GAMES 2021 / PRESENTED BY u/steelersroc86 & SUMMER BREAK SOAPS'.
+- 2025-06-07 (jwoods23): "there were only 4 tubs of it made IIRC. I have one, u/j33pguy13 has one (got from steelersroc), u/Environmental-gap380 has one (got from u/wyze0ne) and of course u/rocketk455 has one." → 4-tub run. 2023-02-28: "the only thing wrong with it is I only get one tub of it!" — consistent (one tub per holder).
+
+## Catalog state (checked 2026-11-21, catalog_merged shards)
+- ROTY 2021 soap ALREADY verified: `soap/summer-break-soaps-rookie-of-the-year` (photo evidence; aliases carry all 2021 strings). No new soap entry owed.
+- ROTY 2021 EdP: only unverified fragrance entries (`unverified/fragrance/summer-break-soaps-lather-games-roty-2021`, `...-edp`, `...-roty-2021`) — [catalog] EdP entry owed, set-cross-validation candidate from the verified soap sibling (26 rows / 4 authors).
+- Other years verified: ROTY 2020 (`soap/...-rookie-of-the-year-2020`, tub photo, presented by steelersroc86), ROTY 2022 (`soap/...-roty-2022`), ROTY 2023 (`soap/...-rookie-of-the-year-2023`, tub photo), ROTY 2024 (`soap/...-roty-2024`, presented by u/J33pGuy13).
+- ROTY 2025: NO entry of any status — [catalog] entry owed once a second attestation or label photo lands (2 rows only so far).
+- Pattern: annual prize, one custom scent per year, winner-chosen scent, maker keeps a tub, presenter named on the lid (steelersroc86 2020+2021; J33pGuy13 2024).
+
+## LG 2025 ROTY winner (djudge, LG 2025 awards thread 2025-06-29)
+- bmac92's awards list: "ROTY - /u/coco_for_cocoapuffs" (overall winner u/HugBckt). Second telling in the same thread: coco_for_cocoapuffs's own post lists himself ROTY. ESTABLISHED (two tellings, one thread).
+- FredBikes9876's ROTY 2025 puck (2026-11-12 note: "the LG 2025 soap is a winner... raspberry note is subtle, but present... cologne-like, woody and clean") — how he got a puck is UNPINNED (lead). Scent notes beyond raspberry unpinned.
+
+## (c4-narrow-282) OnionMiasma LG 2023 placement — narrowed, NOT resolved
+- Jul 29, 2023 LG thread (djudge.me/post/35/5): pridetwo — "onionmiasma has been absolutely crushing it... I think people are heavily sleeping on his shave at the Bean"; gorgbob names djanovshaving + tsrblke as top rookies alongside himself. OnionMiasma = top-rookie contender, no placement named.
+- OnionMiasma's own 37 matching rows (grep ausflug|prize|lather games 2023|rookie) name no placement. The LG 2023 awards announcement post was not found via search (two angles). Route left: djudge LG 2023 awards post / r/Wetshaving results thread (live-browser job).
+- Side note: Environmental-Gap380 placed 26th in LG 2022 and got a set of SBS Valedictorian — LG prizes extend past ROTY.
+
+## SBS brand dates (dataset)
+- Launch reveals Feb 13–16, 2018 (Teacher's Pet / History 101 / Brain Break / Shh!); opening day Mar 1, 2018 (rocketk455 2018-03-01 'Summer Break Soaps opening day shave'); jwoods23 2023-02-28: "tomorrow is the anniversary of Summer Break Soaps creation" → anniversary Mar 1.
+- Base: Kearney, NE (Steady label: 'Handmade in Kearney, NE', maker IG).
+
+## Watches (suffix cr, 2026-11-21 ~01:06 run)
+- 26 files, all HTTP 200 + valid JSON, validate EXIT 0. Diff cq→cr: ZERO flips (B&M 86/44; CL 12/12; Black Ship 66/55; BattleBros 11/10; HoM 69/66; NA 1,302/648; Maggard 3,158/2,531).
+- (220) FG+LGC HB still out (~52h from Nov 18 ~23:10 anchor). (239) FG splash avail (handle fougere-gothique-aftershave-splash — the guessed 'fougere-gothique-aftershave' is ABSENT); FMM HB still out. (235) LAV balm/EdT/HB out; soap + splash avail. (259) LAV HB True in 0 of 89 B&M snapshots. (274) zero 46c handles in Maggard cr. (260) TTS cert still broken (000/000). (229) Relic still DNS-dead (curl ×4 HTTP 000) — third evening; site was live 2026-11-20 19:06. (228) field-level relic = 1 (known 2020 false positive), norse viking = 0. (181) Seaforth zero hits in HoM cr. (152) zero deo/lip handles in B&M cr.
+- Notes-mining slice ≥2026-11-19: 38 rows, 0 pattern hits. Dataset unchanged (241,497 rows; the 410-row week file is an overlap duplicate, not new rows).

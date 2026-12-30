@@ -1,0 +1,130 @@
+# Evidence note — run 2026-12-27 ~01:06 CST — (1160) Figaro Menthol EAN PINNED by alert-can photo read; Q10 face-cream EAN bonus; (1155) rechecked; watches
+
+## Thread
+Backlog (1160) — EAN 8004120083150 variant identity (which Figaro foam was the 2023
+Safety Gate alert A12/01430/23?). Plus (1155) B&M zero-stock-continue recheck,
+(1159) partial advance (Menthol half), standing watches (478)/(e)/WWBW/(756).
+
+## (1160) RESOLVED — EAN 8004120083150 = Figaro MENTHOL foam 400 ml [catalog]
+- **Alert record:** EU Safety Gate A12/01430/23, notified by Italy, published
+  22 Jun 2023 (week 26 report), "Shaving foam – Figaro 'Figaro'", serious chemical
+  risk, no recall from consumers. Substance: BMHCA (Lilial) — "According to the
+  list of ingredients, the product contains 2-(4-tert-butylbenzyl) propionaldehyde
+  (BMHCA), which use is forbidden in cosmetic products." Measure: ban on the
+  marketing of the product and accompanying measures, ordered on the distributor
+  from 17 Mar 2022. Description: "Shaving foam, 400 ml". No batch, no model.
+  Source: recallarchive.com/alert/a12-01430-23 (live read this run; saved
+  recall_a12-01430-23.html) — reproduces the official Safety Gate record.
+- **Photo read (the pin):** the alert's own product photos, downloaded live from
+  the Safety Gate server this run (saved alert_photo1.jpg + alert_photo2.jpg;
+  image IDs 10086644 / 10086645; EXIF: Samsung SM-S908B, 4000×3000):
+  - Photo 1 (front): green can, "FIGARO / SCHIUMA DA BARBA / PER RASATURE
+    FREQUENTI / SHAVING FOAM / REGULAR SHAVE / UOMO / **MENTOLO**" (big yellow
+    variant word), silver band "EFFICACIA / PROTEZIONE / ANTI IRRITAZIONE /
+    DERMATOLOGICAMENTE TESTATO / FIGARO PER CREARTI UNO STILE".
+  - Photo 2 (back): INCI block (illegible at this resolution) + EAN barcode,
+    digits partially legible as "8 004120 083150" — consistent with the alert
+    record's 8004120083150. The photos ARE the alert's photos of the product
+    carrying that barcode, so the chain (barcode -> can -> MENTOLO) is closed
+    without relying on the blurry digits.
+  - Upscaled crops saved: alert_photo1_4x.png, alert_photo2_4x.png,
+    photo1_mid_6x.png, photo1_lower_6x.png, photo2_barcode_6x.png.
+- **Check digit:** 8004120083150 validated independently (odd 18, even 14,
+  total 60, check 0 = 13th digit). VALID.
+- **Current-line corroboration:** cuchilleriamoreno.com lists "FIGARO Menthol
+  Shaving Foam 400ml" live this run (€5.90, InStock, 400 ml aerosol, key
+  ingredient Menthol) — the same variant line, still sold. The alert can is the
+  pre-ban BMHCA formula era; the current Menthol foam is presumably reformulated
+  (BMHCA banned in EU cosmetics from 1 Mar 2022; the alert's marketing ban was
+  ordered 17 Mar 2022). Whether the reformulation kept this EAN is unpinned —
+  new lead (1161): current-can barcode photo.
+- **"REGULAR SHAVE" is a SHARED line descriptor, not a Classic marker [catalog]:**
+  the Menthol can carries "REGULAR SHAVE" just as the 2022 alert names "FIGARO
+  Shaving Foam Regular Shave Classic". The variant word is the one AFTER it
+  (CLASSIC / MENTOLO). This REFINES the Dec 21 (1012) correction, which called
+  "Regular Shave" a "Classic-era line name": it is a line descriptor shared
+  across variants. Never fold a "Regular Shave" string to Classic on those two
+  words alone — the following word (or the EAN) decides.
+- **Catalog guidance:** EAN 8004120083150 = Figaro Menthol foam. Zero dataset
+  foam strings of any variant (Dec 22 census, unchanged — dataset max still
+  2026-12-20), so no entry is owed yet; the EAN is filed for when strings land.
+
+## Cross-check — the 2022 Classic alert (A12/01102/22) [catalog]
+- "FIGARO Shaving Foam Regular Shave Classic", Lithuania, published 28 Jul 2022
+  (week 30), barcode **8003510005284**, batches I01ED030331 / I02ED010331 /
+  I02ED020331 / I09ED100930, BMHCA, withdrawal ordered on the distributor from
+  5 Jul 2022. Source: recallarchive.com/alert/a12-01102-22 (live read this run;
+  saved recall_a12-01102-22.html). Check digit re-validated: VALID.
+- Prefix split confirmed: Classic = 8003510 prefix; Menthol/NextGen/Q10 =
+  8004120 (Mil Mil) prefix. A prefix alone never identifies a variant — now
+  with three 8004120 products (Menthol foam, NextGen foam, Q10 cream) it is
+  doubly true within the prefix too.
+
+## Bonus — third Figaro alert: Q10 face cream EAN [catalog]
+- EU Safety Gate A12/01093/22, Lithuania, published 26 Jul 2022 (week 30):
+  "FACE CREAM AFTER SHAVE ANTI WRINKLE Q10", barcode **8004120082658**, BMHCA,
+  withdrawal ordered on the distributor from 5 Jul 2022; no batch. Source:
+  recallarchive.com/alert/a12-01093-22 (live read this run; saved
+  recall_a12-01093-22.html). Check digit validated independently (odd 23, even
+  13, total 62, check 8 = 13th digit). VALID.
+- Dataset census this run (field-scoped, sotd_*_full.json, 2016–2026): 239 Figaro
+  field rows, ZERO Figaro+Q10 rows; the 15 Q10 field hits are all generic Q10
+  moisturizers (Nivea / Lacura / Aldi / Isana / Alterra), never Figaro. No
+  entry owed. If strings ever land, the cream is a face cream (P-27 skincare
+  filing, not a shaving aftershave) — same filing question as the other
+  Figaro tub creams is NOT the issue here; it is a distinct MilMil76 product.
+
+## Figaro EAN table (all four, all check-digit-valid) [catalog]
+| EAN | Product | Prefix | Alert |
+| 8003510005284 | Classic foam 400 ml | 8003510 | A12/01102/22 (2022) |
+| 8004120083150 | Menthol foam 400 ml | 8004120 | A12/01430/23 (2023) |
+| 8004120910579 | NextGen foam 400 ml | 8004120 | none (retailer SKU) |
+| 8004120082658 | Q10 face cream | 8004120 | A12/01093/22 (2022) |
+Argan / Sensitive EANs still unpinned.
+
+## (1159) PARTIALLY ADVANCED [catalog]
+- Menthol half RESOLVED by this run (alert-can photo pin above). Remaining:
+  NextGen can-barcode photo + Argan/Sensitive EANs. New narrow lead (1161):
+  Menthol current-can barcode — does the post-BMHCA reformulation still carry
+  8004120083150?
+
+## (1155) RECHECKED, still open [catalog]
+- Per-product .js re-sweep of all 16 zero-stock-continue targets (saved
+  c1160_bm_js_resweep.json): 0 fails on the curl transport, NONE with qty>0.
+  13 of 15 legacy products byte-identical to 23:06; two moved MORE negative
+  (Seville shaving soap -2 -> -3; Bay Rum shaving soap -3 -> -4) and package
+  protection Tier 3 -1149 -> -1150 — i.e. orders are still landing against
+  zero stock, so the program is a live made-to-order/backorder flow, not a
+  frozen artifact. No stock arrival, no store copy explaining the program.
+- Method note: B&M .js now 403s via urllib AND 301s via curl without -L —
+  use `curl -sSL` with Firefox UA + Referer (this run's c1160_bm_js_resweep_curl.py).
+  Do not read a 403/301 as a delist; products.json still fetches fine via urllib.
+
+## Watches — ALL NO CHANGE vs 23:06 feeds [catalog]
+- (478) B&M 98/58/56, ZERO flips (Spice splash out $24.99; Seville splash out
+  $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum
+  (10) out $1.49; Lavanille sample in $3.99). Shared updated_at
+  2026-12-27T02:11:00-05:00 (minute-scale bulk touch).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true,
+  $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (63,173 bytes, truncated)
+  + curl 403 Cloudflare challenge page, not a delist; last-good feed c1137
+  (250/240/238).
+- (1092) LG 2026 winner NOT rechecked this run (checked 2h ago at 23:06 —
+  still Episode 4, no results thread).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still missing
+per the Dec 22 keeper ruling.
+
+## Files in this evidence dir
+- c1160_figaro_ean_2026-12-27_evidence.txt (this note)
+- alert_photo1.jpg / alert_photo2.jpg (Safety Gate alert photos, EC server)
+- alert_photo1_4x.png / alert_photo2_4x.png / photo1_mid_6x.png /
+  photo1_lower_6x.png / photo2_barcode_6x.png (upscaled crops)
+- recall_a12-01430-23.html / recall_a12-01102-22.html / recall_a12-01093-22.html
+- c1160_fetch_watches.py, c1160_watchdiff.py/.txt, c1160_bm_js_resweep.py (urllib,
+  all-403 — superseded), c1160_bm_js_resweep_curl.py, c1160_bm_js_resweep.json
+- watches/bm_products.json + cl_products.json + wwbw_products.json; st_p1.json is
+  the Cloudflare challenge page, NOT a feed

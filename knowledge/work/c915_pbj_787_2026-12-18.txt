@@ -1,0 +1,408 @@
+corpus files: 11
+PBJ rows (any field): 57
+PBJ authors: Counter({'FredBikes9876': 39, 'vacaloca': 1, 'heybobitsme': 1, 'Not_a_robot_101': 1, 'relided': 1, 'Spankmeister88': 1, 'chefkoolaid': 1, 'frankieIVfingers': 1, 'MajorMinceMeat': 1, 'Impressive_Donut114': 1, 'el_charminman': 1, 'J33pGuy13': 1, 'Str8_Razor': 1, 'souleater7173': 1, 'Priusaurus': 1, 'scribe__': 1, 'loudmusicboy': 1, 'Engineered_Shave': 1, 'sgrdddy': 1})
+PBJ date range: 2016-08-29 -> 2026-11-25
+PBJ brush strings: Counter({'Wild West Brushworks PBJ SHD Badger': 39, '': 2, 'Maggard 24mm': 1, 'Maggard 24mm Synthetic': 1, 'Sawdust Custom + 28mm SynBad': 1, "Turn N' Shave Barber Pole": 1, 'Craving Shaving Wishing Well w/ 26 mm Maggard SHD Fan': 1, 'turn n shave chess brush': 1, 'Semogue 1305': 1, '[Wald Nimbus A1 Beelzebub 29mm](https://i.imgur.com/IXVKELv.jpg)': 1, 'B2 Hucklaration #TWOBAND #FAN #SHD': 1, 'Sawdust Creatio Studio Battle Ship + Oumo Lotus SHD Manchurian 26mm': 1, 'Zenith B36': 1, 'AP Shave Co Gold Flakes with Oumo 30mm Boar': 1, 'Zenith r/Wetshaving exclusive MOAR BOAR': 1, 'Leavitt & Peirce 22mm Silvertip': 1, 'Mountain Hare Shaving  –  Maple Burl and Resin, 26mm Badger.  $COMPOSITE': 1, "Semogue - Owner's Club Taj (128 uses)": 1})
+--- PBJ rows with non-empty notes ---
+  | sotd_2016_full.json 2016-08-29 | notes: I use this PFF and I feel perfection.  I cherish this soap dearly. Awesome scent and performance.
+Alumigoose with Kai original and omega pro 10049 Boar Capirucho.
+http://imgur.com/81lQPBj
+  | sotd_2017_full.json 2017-01-19 | notes: [SOTD](https://www.instagram.com/p/BPdPBjejLmU/)
+-
+-
+-
+-
+I got this sample some months ago when I went to West Coast Shaving and it's been sitting in my cupboard taking up room since then. Since I have some time off I thought I would finally see how it does. I don't know if it's because it was in that sample "tin" for who knows how long but there's hardly a scent. However, the performance was just
+  | sotd_2019_full.json 2019-03-04 | notes: [SOTD: 4rd of March, 2019 “Cryogen”](https://i.imgur.com/lf3IDyy.jpg)
+&#x200B;
+&#x200B;
+I got some Cryogen in the mail a few days ago that came by way of /u/cervelostar. I had a great trade with him. Unfortunately I couldn't get my half of the trade out to him until Saturday so I threw in a sample of Hollows by way of an apology. This puck of Cryogen is the old label with the DNA strand. I've used
+  | sotd_2019_full.json 2019-08-01 | notes: [Aug. 1, 2019 - RFB](https://i.imgur.com/C7pbjmy.jpg)**
+For pretty much any vintage Gillette you can find at least one forum thread full of people for who it's their favourite razor. The RFB NEWs are no exception. I bought one recently, as well as another forum favourite, a NEW Short Comb. It's going to be interesting to see which one I end up liking more.
+The 77 is more aggressive than what I've 
+  | sotd_2020_full.json 2020-06-05 | notes: Lather Games Day 5: [MOIMO](https://media.giphy.com/media/pxrZyntTbMz9S/giphy.gif)
+[Obligatory SOTD Pic](https://imgur.com/d6FW92i)
+So today is [MOIMO](https://media.giphy.com/media/5XNEIKcohVG8w/giphy.gif) Day!  Where we find some poor sucker on the internet machine talking about shaving and have to disagree with them.  This is fine as I have no shortage of [opinions](https://media.giphy.com/medi
+  | sotd_2020_full.json 2020-06-13 | notes: [SOTD 06/13/20 - Small Business Saturday](https://imgur.com/a/OZnKoux)
+Well today started off fun because I woke up thinking it was Sunday, partly thanks to a FB post by a friend saying it was Sunday( thanks Bacon) and started making plans for Delcaration day. Luckily I checked the SOTD thread *before* shaving for a change today, and realized it was Maggard Saturday in time to grab the correct gea
+  | sotd_2020_full.json 2020-06-15 | notes: June 15, 2020 - New to You**
+This was first go with TTFFC.  I know they make the Maggard soaps, but this ingredient list, which features abyssian oil, is different from the Maggard Platinum soap, which includes kokum and argan oil, and the regular Maggards soap, which includes neither.  I got a little nervous listening to the podcast this morning in my way to work,  but SMS quieted my fears. (My p
+  | sotd_2020_full.json 2020-06-29 | notes: June 29, 2020 muh oilz day
+Today my [tribute](https://youtu.be/xpBj-6_GJBo) was to u/rChewbacca I hydrated my lather with Coors light, I rinsed my face with Coors light, I used Coors light as an aftershave, I think you get the point.
+I took a shower after this And finished that huge beer.
+JOKE OF THE DAY:
+How was Rome split in two?
+With a pair of ceasars.
+Lather games guilty conscience
+Meet George
+  | sotd_2021_full.json 2021-08-08 | notes: [Aug. 8, 2021 - AA8](https://i.imgur.com/mM6E3Gk.jpg)**
+AA8
+Shameless Plugs**
+[The Ohio Wet Shavers Meetup](http://ohioshavemeetup.thirdrowproductions.com).
+GEMsofWisdom**
+This morning’s sermon reaffirms all that I have been thinking about, so I feel like I am on a good path.  The GEM *is* an aggressive razor, no doubt about it. Thinking beyond August, I want to figure out how to keep using it alo
+  | sotd_2022_full.json 2022-05-19 | notes: [May 19, 2022](https://i.imgur.com/PBjUdUM.jpg)**
+Have a great day!
+  | sotd_2022_full.json 2022-06-06 | notes: [Lather Games - Day 6 - Lavenderp Day](https://imgur.com/3dYBCim)**
+[Guess it's time to finally unveil the collection.](https://imgur.com/a/MmZKc96) I started wetshaving back in October 2021... I wish I could say I feel ashamed of my collection but I'm really not. I know that eventually it will all get used. I love the smellz. Love the different bases, the brushes, the razor rotation. My father is
+  | sotd_2022_full.json 2022-06-18 | notes: [June 18, 2022 - LATHER GAMES 2022 - Small Business Saturday](https://i.imgur.com/hVbSo91.jpg)**
+Smooth shave gave me the Iwasaki with the Fougère Angelique that is in my top five fougère scents.
+I have to admit that I didn't put too much effort into the assignment, my interpretation of [Fougère Angelique](https://imgur.com/tXEpbJF)
+ROTY**
+  | sotd_2023_full.json 2023-07-27 | notes: [July 27, 2023](https://imgur.com/a/clRQ1Ga)**
+This is my desert island scent. If I could only use one scent for the rest of time it would be this. It’s not my favorite, but it’s definitely the best all around. Shaving outside made it hard to smell the soap.
+[I shaved on my patio](https://imgur.com/a/T9HSpBj). I didn't use a mirror, and I'm surprised that the hardest part about that was actually g
+  | sotd_2023_full.json 2023-08-01 | notes: [**August 1, 2023**](https://imgur.com/a/Iw3cPZd)
+My name is Priusaurus. And I have a problem. It is REAAAAAALLY hard for me to back down from a challenge. When I saw Eld was hosting #RawHoggin again, I was immediately in. The boar brush I hated on August 1 last year has become one of my favorite brushes in my arsenal, so I was kinda already thinking about breaking in another boar again this Augus
+  | sotd_2025_full.json 2025-04-23 | notes: [April 23rd - Exclusive Day](https://imgur.com/a/ZcaPbjL)**
+Following suit of many others maiden MOARteen shave, I used all sub exclusive items today. Speaking of maiden shaves -
+Today's first go with the MOARteen was, well, okay. Yes, it's my first time using a straight in like a year and a bit after ruining my Dubl Duck (it fell out of a cabinet and bent the tip of the edge), so I was rusty. But
+  | sotd_2025_full.json 2025-06-08 | notes: [**Lather Games - Day 8- Barbershop Sunday**](https://imgur.com/a/fPbJ5sZ)
+Oh to use barbershop scents on a Sunday
+Will make some of you shavers go "Oh Yay!"
+But my lather was drippy and made me quite snippy
+Not to mention I find this scent just okay.
+Now Bay Rum as a scent doesn't suck
+and into my dopp kit did I tuck
+a vial of liquid spice, so pleasant so nice
+If you don't like it, I can't give a
+  | sotd_2025_full.json 2025-06-11 | notes: [**June 11, 2025  –  Lather Games Shaves!**](https://ibb.co/7L5GKXQ)
+The description here reads, "A fresh, woodsy aroma with subtle citrus notes mixed with sage, vanilla and aromatic cedar."  It does have a hint of *palo santo* incense there as well, and the shave finish is excellent from where I stand.
+Challenge:
+https://ibb.co/VWtc3w5t
+https://ibb.co/S7XCf0Q4
+https://ibb.co/5gvsFcBb
+https://ibb.
+  | sotd_2025_full.json 2025-08-22 | notes: Austere August: Day: 22**
+*Sgrdddy's Ultra Nightmare Mode*
+[Gear Pic](https://i.imgur.com/IRIDTzo.jpeg) :: [Video](https://youtu.be/wYiEkNpbjiI)
+A slurry lather where we take more time in the first pass.
+*^(Timeless - Stainless Steel .68 - Open Comb ::: Gillette - Nacet - M ‹597 uses›)*
+Same: First pass has some tugginess to it.  But no irritation that lasts longer than a little tuggy stroke.  Lat
+  | sotd_2026_full.json 2026-09-10 | notes: Sep. 10, 2026**
+I am resolved that the Apex will get put away at the end of this week. It would be a good razor for someone who enjoys very mild shaves. But for me it’s kinda meh.
+On the bright side, coffee is excellent this morning.
+$discord
+  | sotd_2026_full.json 2026-09-13 | notes: Sep. 13, 2026**
+I wanted to use an easy lathering soap to try to get a better read on this brush. Neither the soap nor the brush disappointed. I had tons of spicy-boozy lather. While it feels pretty good after only three uses, I think it will soften up a touch more as it breaks in.
+As a bonus, the scent of the soap and my cologne work together surprisingly nicely.
+$discord
+  | sotd_2026_full.json 2026-09-14 | notes: Sep. 14, 2026**
+And back to my trusted GC .84. Between AA plus the last two weeks using razors with thicker heads meant to help set the angle, the small head of the GC felt weird at first. It felt light both in touch and weight, which was nice after the occasional draggy-ness of the Apex.
+$discord
+  | sotd_2026_full.json 2026-09-16 | notes: Sep. 16, 2026**
+Stirling is another soap that I haven’t used in quite a while. This is one of my favorite scents from them. Too bad it’s only seasonal. And the inspiration cologne, Rive Gauche, is out of production too. Otherwise I can see it being a daily driver for me.
+$discord
+  | sotd_2026_full.json 2026-09-18 | notes: Sep. 18, 2026**
+My favorite thing about this Wild West Brushworks brush is the handle. It is the most comfortable handle I have, and I rely like the colors. It also has a substantial feel weight-wise which I also prefer. However, even though it probably has a way to go before it is fully broken in, the SHD badger knot is a touch too scritchy for me. It is still an overall better brush than some of
+  | sotd_2026_full.json 2026-09-22 | notes: Sep. 22, 2026**
+It’s been a while since I’ve used NO Orbit. Besides smelling great, it makes me hustle since the cooling makes three passes of face lathering a bit of a challenge (to me). The other upside was it helped hide a bit of this knot’s scritchiness. Overall, I enjoyed today’s shave.
+$discord
+  | sotd_2026_full.json 2026-09-24 | notes: Sep. 24, 2026**
+The weather here is cool, cloudy, and rainy - very fall like. I was thinking of using something on the warm and cologne-like side. But I reached for Roman Spice only because I don’t want to acknowledge that summer is practically over.
+$discord
+  | sotd_2026_full.json 2026-10-01 | notes: Oct. 1, 2026**
+After a lot of hemming and hawing, I decided this morning to follow along with LG, but not with any intention to contend for a prize. With business trips, crazy work schedules, and family events, it’s been impossible to properly plan, and will be difficult to be competitive. So I’ll just play day by day and enjoy the ride.
+Speaking of work, smelling like coffee and booze can only ma
+  | sotd_2026_full.json 2026-10-02 | notes: Oct. 2, 2026**
+So my shave is supposed to make me feel at peace. Right. Does that give me license to skip work?  No? Damnit.
+The next best thing I can think of is HoM Hygge. It’s my favorite soap, and scent. And it shows in how many times I’ve used it compared to any other soap in my den - by a factor of 3x more than any other soap.
+You ask, “But why is it your favorite? What does that have to do 
+  | sotd_2026_full.json 2026-10-05 | notes: Oct. 5, 2026**
+This morning I was determined to write a tongue-in-cheek rant about soccer is not football and something about macho American sports. But that’d be too obvious, and my brain is struggling to come up with something that would clearly be sarcasm. To be honest, I enjoy watching an occasional soccer/football match.
+For today’s theme, playing without prior planning was a challenge. But h
+  | sotd_2026_full.json 2026-10-06 | notes: Oct. 6, 2026**
+This theme was a tough one. “Marketed as a barbershop scent” is both vague and at the same time rather explicit. As a fan of barbershop scents I had a number to choose from. But reviewing their descriptions left me feeling like there was room for interpretation not in my favor. And, this morning I don’t feel like writing an essay to justify my choice.
+Noble Otter Barrbarr. ‘Nough sa
+  | sotd_2026_full.json 2026-10-07 | notes: Oct. 7, 2026**
+I think it’s awesome our LG overlords have set aside a day for us to observe breast cancer awareness.
+Even though I don’t have a soap specifically targeted towards women, my soap choice today was easy. Talent Soap Factory doesn’t currently have Octopus Balls listed, but I was able to google the scent.
+“Talent Soap Factory Octopus Balls is an artisanal wet-shaving product line featur
+  | sotd_2026_full.json 2026-10-11 | notes: Oct. 11, 2026**
+I must be off my rocker. I was a little excited for canned goop day. “Was.” Past tense.
+I saved this tiny can of Harry’s that I picked up from Target before last year’s LG for this event. I remember not being impressed with it then. But I kinda hoped my learnings over the last year would make it halfway semi-decent. So I dove in, starting my prep as usual. Except that I squirted so
+  | sotd_2026_full.json 2026-10-17 | notes: Oct. 17, 2026**
+It’s so nice being home from my business trip because I can try to follow along with LG.
+This morning’s theme was an easy one, but accompanied with a little trepidation. Sugary sweet, thy name is DinoS’mores. Cinnamon-y graham crackers, vanilla-y marshmallows, and chocolate. I mean, come on.
+But…….
+This soap burns me. Actually, the soap isn’t so bad, but the aftershave is tortuous.
+  | sotd_2026_full.json 2026-10-19 | notes: Oct. 19, 2026**
+I’ll gladly take the black spot and face the charge of mutiny for using CF Santa Monica Bay Rum! The original logbook on this blend made it sound like a citrus-forward bay rum, and by the powers, with the soap I would right well agree.
+Once whipped into a fine lather, it yields mostly a sour orange and grapefruit citrus to me nose, with a heavy dose of bay leaf. As for rum or spice
+  | sotd_2026_full.json 2026-10-20 | notes: Oct. 20, 2026**
+My last minute decision to play along with no real planning and winging it day by day lands me zero for today’s theme.
+On the bright side, that means I can use any Catie’s Bubbles (today’s sponsor) that my heart desires. So I went with Azure, mostly because I haven’t used it in a while. It was easily accessible in my den too. Now that I’m thinking about it, today would have been a 
+  | sotd_2026_full.json 2026-10-23 | notes: Oct. 23, 2026**
+Another day, another scent category I can’t spell or pronounce. But you know what? It happens to be one of my favorites. If you’ve been paying attention you know I’m a barbershop fan, which could be said to be a subcategory of fougeres. So I had a few different soaps to choose from.
+I decided on Chiseled Face’s Black Fern. I  understand “fougere” might be translated as “fern”. So w
+  | sotd_2026_full.json 2026-10-25 | notes: Oct. 25, 2026**
+This is not a good day to sleep in.
+This soap in particular I really enjoy using. The lather builds effortlessly and is consistently slick. I like this scent as well. But I grabbed the Clubman splash instead of the matching aftershave because I wanted something with a little bit of a kick. And the scents play together wonderfully.
+My other hobbies are woodworking and taking care of
+  | sotd_2026_full.json 2026-10-26 | notes: Oct. 26, 2026**
+Compared to some of you, I’m pretty old. And, I’m sure to some of you I’m a whipper-snapper. But I am on the older end of Gen-X, so I think I’m about as old as dirt. Because of this I was stuck in a quandary about what to use today. But our wonderful, smart, and generous LG organizers left me a clue!
+Today’s sponsor, Seaforth triggered a memory of a post on IG talking about the his
+  | sotd_2026_full.json 2026-10-27 | notes: Oct. 27, 2026**
+I’m in a bit of a snarky mood this morning. There’s a bit to be played in this morning’s “Woody” theme with the character from the Toy Story movies. Sadly I don’t have the energy or the time to go there.
+But it raises an interesting question. What would Woody smell like if he were a real toy?
+Instead, I took the safest route possible. From moonsoaps.com: “Astoria is a blend of Cypr
+  | sotd_2026_full.json 2026-10-28 | notes: Oct. 28, 2026**
+Arrrgh! I had fun write-up almost finished this morning when I had to stop and join a meeting for work. When I came back to it just now it was gone! I must have absentmindedly closed the app without saving. < sounds of a grown man sobbing >
+I’ve said it before and I’ll say it again. I’m not a fan of strongly mentholated soaps and splashes. If I want to wash my face with regular soa
+  | sotd_2026_full.json 2026-10-29 | notes: Oct. 29, 2026**
+Calling today’s theme “graveyard day” somehow seems cruel. I know it’s in the spirit of spooky season and no disrespect was intended. Maybe I have unresolved grief over not getting to try some of the legendary products that are lost to history.
+Southern Witchcrafts is one of the artisans that I wish I would have had more time to enjoy their work. While Samhain is wonderful, for me 
+  | sotd_2026_full.json 2026-10-31 | notes: Oct. 31, 2026**
+Halloween and the last day of LG 2026 are finally here. I’m not sure how I feel about that. It’s been a long day working in my shop making gifts to give to family later. But the trick-or-treaters were fun. Fortunately they wrapped up on the early side, so I was able to get a quick shower and shave.
+And what could be better for the end of LG and Halloween than Barrister and Mann’s H
+  | sotd_2026_full.json 2026-11-02 | notes: Nov. 2, 2026**
+For today’s LG theme I cho……
+Oh, yeah, that’s done with. I can go back to normal.
+I’m going to give the BB Lite a go this month. Based on this morning’s shave it shouldn’t be an ordeal to get used to it again. I also think I will continue using this brush for another couple of weeks. I don’t mind the feel of the backbone the density gives it as the tips are becoming soft enough to s
+  | sotd_2026_full.json 2026-11-03 | notes: Nov. 3, 2026**
+The time change plus working all kinds of crazy hours has me totally discombobulated. (Fun fact: “discombobulated” is in the iPhone type-ahead dictionary.) (That right there is proof I’m too tired to be on point.) (I mean, really, if I’m that out of it shouldn’t I call out of work?) (But then I’ll have guilt and be behind.)
+Whatever. Shave was good. Fleur de France is spectacular. L
+  | sotd_2026_full.json 2026-11-04 | notes: Nov. 4, 2026**
+It’s always a good morning when I can use my favorite fall themed software.
+$discord
+  | sotd_2026_full.json 2026-11-05 | notes: Nov. 5, 2026**
+There not a lot I can say about this morning’s shave. First impression of Shady Holler are that it’s an interesting scent. The name certainly matches the scent, and our Fall weather.
+$discord
+  | sotd_2026_full.json 2026-11-06 | notes: Nov. 6, 2026**
+Not a bad shave for a Friday. I have been thinking about how much of a puzzle the scent of 3 Scotts is to me. I don’t have the energy to get into it this morning. Just know that it sure smells good.
+$discord
+  | sotd_2026_full.json 2026-11-09 | notes: Nov. 9, 2026**
+There’s something worth debating about Alive. Is it a Fall scent, or a Spring scent? To me, the strong presence of apple makes it feel more Fall-like. But I can see how the fresh green feel leans toward Spring.
+I used the MM24 for the first time in I don’t know how long. It surprised me how quickly I was able to get the feel for it after so long. Maybe I should try using it more oft
+  | sotd_2026_full.json 2026-11-10 | notes: Nov. 10, 2026**
+Another good shave with Fall themed software and the Blackbird.
+$discord
+  | sotd_2026_full.json 2026-11-12 | notes: Nov. 12, 2026**
+I nearly forgot to log my shave. It’s been a crazy day. I tried to cram 8 hours of work into less than 5 this morning, followed by a couple of personal appointments in the afternoon.
+It makes me proud to report that the LG 2025 soap is a winner. It’s hard for me to describe. I especially like that the raspberry note is subtle, but present. It’s kind of a cologne-like, woody and cle
+  | sotd_2026_full.json 2026-11-13 | notes: Nov. 13, 2026**
+Outlook being down is no big deal to me because it’s road trip day! Crangere is a great way to start my trip.
+$discord
+  | sotd_2026_full.json 2026-11-17 | notes: Nov. 17, 2026**
+Since I missed Mammoth Monday, I felt compelled to make up for it today.
+$discord
+  | sotd_2026_full.json 2026-11-18 | notes: Nov. 18, 2026**
+This was a less than satisfactory shave this morning. The BB Lite does not have the same audio feedback that my other razors do. I also think the feel for the shaving angle is less intuitive and less forgiving than others. Most of the time I can get a decent or better shave. But if I’m off my game the overall result is poor, like today.
+$discord
+  | sotd_2026_full.json 2026-11-19 | notes: Nov. 19, 2026**
+Compared to yesterday, this morning’s shave was miles better. Clearly I am the variable, but I don’t really know what I did differently.
+In other news, the ring of death continues to grow in this tub. It is tempting to work on finishing it off. But I have too many seasonal favorites that I want to use too.
+$discord
+  | sotd_2026_full.json 2026-11-20 | notes: Nov. 20, 2026**
+At least it’s Friday. I’m not feeling great so everything seems a little off. But I enjoyed the shave still. Fortunately B&M Lavender is strong enough to make a positive impression even on a gloomy, funky morning.
+$discord
+  | sotd_2026_full.json 2026-11-23 | notes: Nov. 23, 2026**
+It felt good to shave this morning, especially with two of my favorites: my trusted GC .84, and Hygge.
+I’ve been waffling about cologne that works for me for the colder months. I’ve pretty much settled on Bleu de Chanel Parfum for every day wear. But I’m struggling with something for special occasions. I keep coming back to Amouage Reflection 45. It seems like every other time I we
+  | sotd_2026_full.json 2026-11-24 | notes: Nov. 24, 2026**
+Other than the atomizer on my decant of Reflection 45 is not working well, this was a very enjoyable shave.
+Time for coffee!
+$discord
+  | sotd_2026_full.json 2026-11-25 | notes: Nov. 25, 2026**
+Not a bad way to start Thanksgiving Eve.
+$discord
+--- PBJ rows with photo URLs (notes/other) ---
+  | sotd_2016_full.json 2016-08-29 | ['http://imgur.com/81lQPBj']
+  | sotd_2017_full.json 2017-01-19 | ['https://www.instagram.com/p/BPdPBjejLmU/)']
+  | sotd_2019_full.json 2019-03-04 | ['https://i.imgur.com/lf3IDyy.jpg)', 'https://i.imgur.com/Xl2lbLP.jpg)', 'https://www.youtube.com/watch?v=NHozn0YXAeE&pbjreload=10)', 'https://www.youtube.com/watch?v=DleceyAO34M),']
+  | sotd_2019_full.json 2019-08-01 | ['https://i.imgur.com/C7pbjmy.jpg)**']
+  | sotd_2020_full.json 2020-06-05 | ['https://media.giphy.com/media/pxrZyntTbMz9S/giphy.gif)', 'https://imgur.com/d6FW92i)', 'https://media.giphy.com/media/5XNEIKcohVG8w/giphy.gif)', 'https://media.giphy.com/media/hXDKl8vCJtLOhxCJsN/giphy.gif).', 'https://media.giphy.com/media/VhzoRuEjDWlPo975TU/giphy.gif),', 'https://media.giphy.com/media/VEE958uPeSEFy/giphy.gif)', 'https://media.giphy.com/media/QBG30Pm4bCzXpmwAYr/giphy.gif)', 'https://youtu.be/EAj5bf4iZaw', 'https://youtu.be/EAj5bf4iZaw?t=56)', 'https://youtu.be/EAj5bf4iZaw?t=70).', 'https://youtu.be/EAj5bf4iZaw?t=81),', 'https://imgur.com/0yLe3de).', 'https://youtu.be/EAj5bf4iZaw?t=120),', 'https://media.giphy.com/media/ZJqPtMjmHbNN6/giphy.gif)', 'https://media.giphy.com/media/sMcrZEw3oU7za/giphy.gif).', 'https://media.giphy.com/media/9V1F9o1pBjsxFzHzBr/giphy.gif),', 'https://media.giphy.com/media/Jq7cHMumwVElXrRQio/giphy.gif)', 'https://www.youtube.com/watch?v=gyQJC89kDs0).', 'https://media.giphy.com/media/MPuTZQqOmYKPK/giphy.gif).', 'https://media.giphy.com/media/1CDXZKwJ5B6CI/giphy.gif).']
+  | sotd_2020_full.json 2020-06-13 | ['https://imgur.com/a/OZnKoux)']
+  | sotd_2020_full.json 2020-06-15 | ['http://imgur.com/a/xhWpBJA)']
+  | sotd_2020_full.json 2020-06-29 | ['https://youtu.be/xpBj-6_GJBo)']
+  | sotd_2021_full.json 2021-08-08 | ['https://i.imgur.com/mM6E3Gk.jpg)**', 'http://ohioshavemeetup.thirdrowproductions.com).', 'https://i.imgur.com/byutPBJ.mp4)']
+  | sotd_2022_full.json 2022-05-19 | ['https://i.imgur.com/PBjUdUM.jpg)**']
+  | sotd_2022_full.json 2022-06-06 | ['https://imgur.com/3dYBCim)**', 'https://imgur.com/a/MmZKc96)', 'https://imgur.com/a/xEz6mBu)', 'https://i.imgur.com/Njlewan.jpg)', 'https://i.imgur.com/YwfBIeB.jpg)', 'https://i.imgur.com/8Jpxn7l.jpg)', 'https://media3.giphy.com/media/VXSOMlOGYQGHe/giphy.gif?cid=ecf05e47vn06mga0ocj8ykpbj5wps27xs8n1d76axfractid&rid=giphy.gif&ct=g)']
+  | sotd_2022_full.json 2022-06-18 | ['https://i.imgur.com/hVbSo91.jpg)**', 'https://imgur.com/tXEpbJF)']
+  | sotd_2023_full.json 2023-07-27 | ['https://imgur.com/a/clRQ1Ga)**', 'https://imgur.com/a/T9HSpBj).']
+  | sotd_2023_full.json 2023-08-01 | ['https://imgur.com/a/Iw3cPZd)', 'https://imgur.com/a/dpbjYqa).', 'https://www.reddit.com/r/Wetshaving/comments/151tbx7/comment/jsakv4p/?utm_source=share&utm_medium=web2x&context=3),', 'https://imgur.com/a/gkCVBkF).']
+  | sotd_2025_full.json 2025-04-23 | ['https://imgur.com/a/ZcaPbjL)**']
+  | sotd_2025_full.json 2025-06-08 | ['https://imgur.com/a/fPbJ5sZ)']
+  | sotd_2025_full.json 2025-06-11 | ['https://ibb.co/7L5GKXQ)', 'https://ibb.co/VWtc3w5t', 'https://ibb.co/S7XCf0Q4', 'https://ibb.co/5gvsFcBb', 'https://ibb.co/JwKgbYS6', 'https://ibb.co/LDf16Bym', 'https://ibb.co/ZpBJMrqM', 'https://ibb.co/JjtxDb9Z', 'https://www.youtube.com/watch?v=KL48ujHRsrQ']
+  | sotd_2025_full.json 2025-08-22 | ['https://i.imgur.com/IRIDTzo.jpeg)', 'https://youtu.be/wYiEkNpbjiI)', 'http://www.freezingcode.com/shaving/shaversMap.cfm)', 'https://docs.google.com/forms/d/e/1FAIpQLSdYqXSDujvoO1hVl_wSKMeETWdxFnYJCrqr0zU7FStBdIMrfg/viewform)', 'https://docs.google.com/spreadsheets/d/1y-oqIPSHKcb0EYd9OxL2n-R4Y6yxqid6-NGYS_4_ljU/edit?usp=sharing)']
+  | sotd_2026_full.json 2026-10-05 | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2026_full.json 2026-10-07 | ['https://imgur.com/a/qiZhlcs']
+  | sotd_2026_full.json 2026-10-17 | ['https://imgur.com/a/TdDeBrF)']
+  | sotd_2026_full.json 2026-10-23 | ['https://imgur.com/a/c2THqwX)', 'https://imgur.com/a/ZKhRekZ).', 'https://imgur.com/a/RRRkMIG).', 'https://imgur.com/a/f0L93wO']
+  | sotd_2026_full.json 2026-10-26 | ['https://imgur.com/a/hgNlDz3),', 'https://imgur.com/a/t9y8XRg).']
+  | sotd_2026_full.json 2026-10-31 | ['https://imgur.com/a/UtxO5Xm).', 'https://imgur.com/a/dXohgM9).']
+FredBikes9876 total rows: 762
+FredBikes9876 date range: 2024-05-24 -> 2026-12-16
+FredBikes9876 Wild West rows: 39
+Fred WW brush strings: Counter({'Wild West Brushworks PBJ SHD Badger': 39})
+--- Fred WW rows with non-empty notes ---
+  | sotd_2026_full.json 2026-09-10 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 10, 2026**
+I am resolved that the Apex will get put away at the end of this week. It would be a good razor for someone who enjoys very mild shaves. But for me it’s kinda meh.
+On the bright side, coffee is excellent this morning.
+$discord
+  | sotd_2026_full.json 2026-09-13 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 13, 2026**
+I wanted to use an easy lathering soap to try to get a better read on this brush. Neither the soap nor the brush disappointed. I had tons of spicy-boozy lather. While it feels pretty good after only three uses, I think it will soften up a touch more as it breaks in.
+As a bonus, the scent of the soap and my cologne work together surprisingly nicely.
+$discord
+  | sotd_2026_full.json 2026-09-14 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 14, 2026**
+And back to my trusted GC .84. Between AA plus the last two weeks using razors with thicker heads meant to help set the angle, the small head of the GC felt weird at first. It felt light both in touch and weight, which was nice after the occasional draggy-ness of the Apex.
+$discord
+  | sotd_2026_full.json 2026-09-16 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 16, 2026**
+Stirling is another soap that I haven’t used in quite a while. This is one of my favorite scents from them. Too bad it’s only seasonal. And the inspiration cologne, Rive Gauche, is out of production too. Otherwise I can see it being a daily driver for me.
+$discord
+  | sotd_2026_full.json 2026-09-18 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 18, 2026**
+My favorite thing about this Wild West Brushworks brush is the handle. It is the most comfortable handle I have, and I rely like the colors. It also has a substantial feel weight-wise which I also prefer. However, even though it probably has a way to go before it is fully broken in, the SHD badger knot is a touch too scritchy for me. It is still an overall better brush than some of
+  | sotd_2026_full.json 2026-09-22 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 22, 2026**
+It’s been a while since I’ve used NO Orbit. Besides smelling great, it makes me hustle since the cooling makes three passes of face lathering a bit of a challenge (to me). The other upside was it helped hide a bit of this knot’s scritchiness. Overall, I enjoyed today’s shave.
+$discord
+  | sotd_2026_full.json 2026-09-24 | brush: Wild West Brushworks PBJ SHD Badger | notes: Sep. 24, 2026**
+The weather here is cool, cloudy, and rainy - very fall like. I was thinking of using something on the warm and cologne-like side. But I reached for Roman Spice only because I don’t want to acknowledge that summer is practically over.
+$discord
+  | sotd_2026_full.json 2026-10-01 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 1, 2026**
+After a lot of hemming and hawing, I decided this morning to follow along with LG, but not with any intention to contend for a prize. With business trips, crazy work schedules, and family events, it’s been impossible to properly plan, and will be difficult to be competitive. So I’ll just play day by day and enjoy the ride.
+Speaking of work, smelling like coffee and booze can only ma
+  | sotd_2026_full.json 2026-10-02 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 2, 2026**
+So my shave is supposed to make me feel at peace. Right. Does that give me license to skip work?  No? Damnit.
+The next best thing I can think of is HoM Hygge. It’s my favorite soap, and scent. And it shows in how many times I’ve used it compared to any other soap in my den - by a factor of 3x more than any other soap.
+You ask, “But why is it your favorite? What does that have to do 
+  | sotd_2026_full.json 2026-10-05 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 5, 2026**
+This morning I was determined to write a tongue-in-cheek rant about soccer is not football and something about macho American sports. But that’d be too obvious, and my brain is struggling to come up with something that would clearly be sarcasm. To be honest, I enjoy watching an occasional soccer/football match.
+For today’s theme, playing without prior planning was a challenge. But h
+  | sotd_2026_full.json 2026-10-06 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 6, 2026**
+This theme was a tough one. “Marketed as a barbershop scent” is both vague and at the same time rather explicit. As a fan of barbershop scents I had a number to choose from. But reviewing their descriptions left me feeling like there was room for interpretation not in my favor. And, this morning I don’t feel like writing an essay to justify my choice.
+Noble Otter Barrbarr. ‘Nough sa
+  | sotd_2026_full.json 2026-10-07 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 7, 2026**
+I think it’s awesome our LG overlords have set aside a day for us to observe breast cancer awareness.
+Even though I don’t have a soap specifically targeted towards women, my soap choice today was easy. Talent Soap Factory doesn’t currently have Octopus Balls listed, but I was able to google the scent.
+“Talent Soap Factory Octopus Balls is an artisanal wet-shaving product line featur
+  | sotd_2026_full.json 2026-10-11 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 11, 2026**
+I must be off my rocker. I was a little excited for canned goop day. “Was.” Past tense.
+I saved this tiny can of Harry’s that I picked up from Target before last year’s LG for this event. I remember not being impressed with it then. But I kinda hoped my learnings over the last year would make it halfway semi-decent. So I dove in, starting my prep as usual. Except that I squirted so
+  | sotd_2026_full.json 2026-10-17 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 17, 2026**
+It’s so nice being home from my business trip because I can try to follow along with LG.
+This morning’s theme was an easy one, but accompanied with a little trepidation. Sugary sweet, thy name is DinoS’mores. Cinnamon-y graham crackers, vanilla-y marshmallows, and chocolate. I mean, come on.
+But…….
+This soap burns me. Actually, the soap isn’t so bad, but the aftershave is tortuous.
+  | sotd_2026_full.json 2026-10-19 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 19, 2026**
+I’ll gladly take the black spot and face the charge of mutiny for using CF Santa Monica Bay Rum! The original logbook on this blend made it sound like a citrus-forward bay rum, and by the powers, with the soap I would right well agree.
+Once whipped into a fine lather, it yields mostly a sour orange and grapefruit citrus to me nose, with a heavy dose of bay leaf. As for rum or spice
+  | sotd_2026_full.json 2026-10-20 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 20, 2026**
+My last minute decision to play along with no real planning and winging it day by day lands me zero for today’s theme.
+On the bright side, that means I can use any Catie’s Bubbles (today’s sponsor) that my heart desires. So I went with Azure, mostly because I haven’t used it in a while. It was easily accessible in my den too. Now that I’m thinking about it, today would have been a 
+  | sotd_2026_full.json 2026-10-23 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 23, 2026**
+Another day, another scent category I can’t spell or pronounce. But you know what? It happens to be one of my favorites. If you’ve been paying attention you know I’m a barbershop fan, which could be said to be a subcategory of fougeres. So I had a few different soaps to choose from.
+I decided on Chiseled Face’s Black Fern. I  understand “fougere” might be translated as “fern”. So w
+  | sotd_2026_full.json 2026-10-25 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 25, 2026**
+This is not a good day to sleep in.
+This soap in particular I really enjoy using. The lather builds effortlessly and is consistently slick. I like this scent as well. But I grabbed the Clubman splash instead of the matching aftershave because I wanted something with a little bit of a kick. And the scents play together wonderfully.
+My other hobbies are woodworking and taking care of
+  | sotd_2026_full.json 2026-10-26 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 26, 2026**
+Compared to some of you, I’m pretty old. And, I’m sure to some of you I’m a whipper-snapper. But I am on the older end of Gen-X, so I think I’m about as old as dirt. Because of this I was stuck in a quandary about what to use today. But our wonderful, smart, and generous LG organizers left me a clue!
+Today’s sponsor, Seaforth triggered a memory of a post on IG talking about the his
+  | sotd_2026_full.json 2026-10-27 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 27, 2026**
+I’m in a bit of a snarky mood this morning. There’s a bit to be played in this morning’s “Woody” theme with the character from the Toy Story movies. Sadly I don’t have the energy or the time to go there.
+But it raises an interesting question. What would Woody smell like if he were a real toy?
+Instead, I took the safest route possible. From moonsoaps.com: “Astoria is a blend of Cypr
+  | sotd_2026_full.json 2026-10-28 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 28, 2026**
+Arrrgh! I had fun write-up almost finished this morning when I had to stop and join a meeting for work. When I came back to it just now it was gone! I must have absentmindedly closed the app without saving. < sounds of a grown man sobbing >
+I’ve said it before and I’ll say it again. I’m not a fan of strongly mentholated soaps and splashes. If I want to wash my face with regular soa
+  | sotd_2026_full.json 2026-10-29 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 29, 2026**
+Calling today’s theme “graveyard day” somehow seems cruel. I know it’s in the spirit of spooky season and no disrespect was intended. Maybe I have unresolved grief over not getting to try some of the legendary products that are lost to history.
+Southern Witchcrafts is one of the artisans that I wish I would have had more time to enjoy their work. While Samhain is wonderful, for me 
+  | sotd_2026_full.json 2026-10-31 | brush: Wild West Brushworks PBJ SHD Badger | notes: Oct. 31, 2026**
+Halloween and the last day of LG 2026 are finally here. I’m not sure how I feel about that. It’s been a long day working in my shop making gifts to give to family later. But the trick-or-treaters were fun. Fortunately they wrapped up on the early side, so I was able to get a quick shower and shave.
+And what could be better for the end of LG and Halloween than Barrister and Mann’s H
+  | sotd_2026_full.json 2026-11-02 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 2, 2026**
+For today’s LG theme I cho……
+Oh, yeah, that’s done with. I can go back to normal.
+I’m going to give the BB Lite a go this month. Based on this morning’s shave it shouldn’t be an ordeal to get used to it again. I also think I will continue using this brush for another couple of weeks. I don’t mind the feel of the backbone the density gives it as the tips are becoming soft enough to s
+  | sotd_2026_full.json 2026-11-03 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 3, 2026**
+The time change plus working all kinds of crazy hours has me totally discombobulated. (Fun fact: “discombobulated” is in the iPhone type-ahead dictionary.) (That right there is proof I’m too tired to be on point.) (I mean, really, if I’m that out of it shouldn’t I call out of work?) (But then I’ll have guilt and be behind.)
+Whatever. Shave was good. Fleur de France is spectacular. L
+  | sotd_2026_full.json 2026-11-04 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 4, 2026**
+It’s always a good morning when I can use my favorite fall themed software.
+$discord
+  | sotd_2026_full.json 2026-11-05 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 5, 2026**
+There not a lot I can say about this morning’s shave. First impression of Shady Holler are that it’s an interesting scent. The name certainly matches the scent, and our Fall weather.
+$discord
+  | sotd_2026_full.json 2026-11-06 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 6, 2026**
+Not a bad shave for a Friday. I have been thinking about how much of a puzzle the scent of 3 Scotts is to me. I don’t have the energy to get into it this morning. Just know that it sure smells good.
+$discord
+  | sotd_2026_full.json 2026-11-09 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 9, 2026**
+There’s something worth debating about Alive. Is it a Fall scent, or a Spring scent? To me, the strong presence of apple makes it feel more Fall-like. But I can see how the fresh green feel leans toward Spring.
+I used the MM24 for the first time in I don’t know how long. It surprised me how quickly I was able to get the feel for it after so long. Maybe I should try using it more oft
+  | sotd_2026_full.json 2026-11-10 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 10, 2026**
+Another good shave with Fall themed software and the Blackbird.
+$discord
+  | sotd_2026_full.json 2026-11-12 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 12, 2026**
+I nearly forgot to log my shave. It’s been a crazy day. I tried to cram 8 hours of work into less than 5 this morning, followed by a couple of personal appointments in the afternoon.
+It makes me proud to report that the LG 2025 soap is a winner. It’s hard for me to describe. I especially like that the raspberry note is subtle, but present. It’s kind of a cologne-like, woody and cle
+  | sotd_2026_full.json 2026-11-13 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 13, 2026**
+Outlook being down is no big deal to me because it’s road trip day! Crangere is a great way to start my trip.
+$discord
+  | sotd_2026_full.json 2026-11-17 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 17, 2026**
+Since I missed Mammoth Monday, I felt compelled to make up for it today.
+$discord
+  | sotd_2026_full.json 2026-11-18 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 18, 2026**
+This was a less than satisfactory shave this morning. The BB Lite does not have the same audio feedback that my other razors do. I also think the feel for the shaving angle is less intuitive and less forgiving than others. Most of the time I can get a decent or better shave. But if I’m off my game the overall result is poor, like today.
+$discord
+  | sotd_2026_full.json 2026-11-19 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 19, 2026**
+Compared to yesterday, this morning’s shave was miles better. Clearly I am the variable, but I don’t really know what I did differently.
+In other news, the ring of death continues to grow in this tub. It is tempting to work on finishing it off. But I have too many seasonal favorites that I want to use too.
+$discord
+  | sotd_2026_full.json 2026-11-20 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 20, 2026**
+At least it’s Friday. I’m not feeling great so everything seems a little off. But I enjoyed the shave still. Fortunately B&M Lavender is strong enough to make a positive impression even on a gloomy, funky morning.
+$discord
+  | sotd_2026_full.json 2026-11-23 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 23, 2026**
+It felt good to shave this morning, especially with two of my favorites: my trusted GC .84, and Hygge.
+I’ve been waffling about cologne that works for me for the colder months. I’ve pretty much settled on Bleu de Chanel Parfum for every day wear. But I’m struggling with something for special occasions. I keep coming back to Amouage Reflection 45. It seems like every other time I we
+  | sotd_2026_full.json 2026-11-24 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 24, 2026**
+Other than the atomizer on my decant of Reflection 45 is not working well, this was a very enjoyable shave.
+Time for coffee!
+$discord
+  | sotd_2026_full.json 2026-11-25 | brush: Wild West Brushworks PBJ SHD Badger | notes: Nov. 25, 2026**
+Not a bad way to start Thanksgiving Eve.
+$discord
+FredBikes9876 rows with URLs in notes/other: 131
+  | sotd_2024_full.json 2024-07-01 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-02 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-03 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-04 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-05 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-06 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-08 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-09 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-10 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-12 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-13 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/VyMZXek.jpeg)**', 'https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-15 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-16 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-17 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-29 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-07-31 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-08-01 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/Mz35tpw.jpeg)**']
+  | sotd_2024_full.json 2024-08-10 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/usBmD6g.jpeg)**']
+  | sotd_2024_full.json 2024-08-30 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://www.google.com/url?q=https://www.youtube.com/watch%3Fv%3DnbhGuuOoYAI&sa=U&ved=2ahUKEwiKqJHa2ZyIAxWRv4kEHY9iChgQwqsBegQIExAF&usg=AOvVaw23YupFzdALnZLwDTvU6DjA)']
+  | sotd_2024_full.json 2024-08-31 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/C2kVtVm.jpeg)**']
+  | sotd_2024_full.json 2024-09-12 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/MFKgxhJ.jpeg)**']
+  | sotd_2024_full.json 2024-09-24 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/O0zj2mI.jpeg)**']
+  | sotd_2024_full.json 2024-10-24 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/7nKb0xR.jpeg)**']
+  | sotd_2024_full.json 2024-10-25 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/qcHCTMe.jpeg)**']
+  | sotd_2024_full.json 2024-10-30 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-11-04 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-11-05 | brush: A.P. Shave Co Amber Smoke G5C Fan | ['https://i.imgur.com/WZoE1Ah.jpeg)**']
+  | sotd_2024_full.json 2024-11-08 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/jYomdfM.jpeg)**']
+  | sotd_2024_full.json 2024-11-12 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-11-18 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2024_full.json 2024-11-27 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/Hgtaudg.jpeg)**']
+  | sotd_2024_full.json 2024-11-28 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/riTffuc.jpeg)**', 'https://apps.apple.com/app/1581646387)']
+  | sotd_2025_full.json 2025-01-11 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2025_full.json 2025-01-13 | brush: A.P. Shave Co Amber Smoke G5C Fan | ['https://i.imgur.com/uu1uUIb.jpeg)**']
+  | sotd_2025_full.json 2025-01-14 | brush: A.P. Shave Co Amber Smoke G5C Fan | ['https://i.imgur.com/rrVFqcu.jpeg)**']
+  | sotd_2025_full.json 2025-02-17 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/05lGevD.jpeg)**']
+  | sotd_2025_full.json 2025-02-20 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://apps.apple.com/app/1581646387)']
+  | sotd_2025_full.json 2025-02-21 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/Ej2HcQy.jpeg)**']
+  | sotd_2025_full.json 2025-02-22 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/JXsq7AU.jpeg)**']
+  | sotd_2025_full.json 2025-03-23 | brush: The Ca Yuen Workshop (Etsy) Blue Meany | ['https://i.imgur.com/pT9izgj.jpeg)**', 'https://apps.apple.com/app/1581646387)']
+--- FredBikes9876 ALL brush strings (top 30) ---
+[('The Ca Yuen Workshop (Etsy) Blue Meany', 231), ('Chisel & Hound / AP Shave Morado w/ G5C', 173), ('Chisel & Hound 5914CC Cobalt Dark w/ v30 Fanchurian 2 Band Fanchurian Badger', 105), ('Grizzly Bay Gold & Granite w/ Fanchurian v30 2 Band Fan Badger', 70), ('Wild West Brushworks PBJ SHD Badger', 39), ('A.P. Shave Co Amber Smoke G5C Fan', 35), ('Chisel And Hound 5474GC Peridot Smoke', 28), ('Zenith B37', 26), ('Oumo Jupiter’s Surface w/ ST2 Synth Fan', 26), ('Omega 146818', 12), ('Chisel And Hound 5474GC Peridot Smoke w/ CH boar knot', 7), ('', 2), ('Omega HI Synthetic', 1), ('Chisel & Hound / AP Shave Morado w/ G5C $COMPOSITE $FRANKENBRUSH', 1), ('The Ca Yuen Workshop (Etsy) Blue Meany $RESIN', 1), ('Muhle 31m530 Anodized Aluminum Travel Brush  $HOLLOW $SMOLL', 1), ('Chisel And Hound 5474GC Peridot Smoke  w/ CH boar knot', 1), ('Chisel And Hound 5474GC Peridot Smoke | https://imgur.com/a/bPYHDoZ', 1), ('Chisel And Hound 5474GC Peridot Smoke | https://imgur.com/a/EeLtR2t', 1), ('GRIZZLY BAY GOLD & GRANITE W/ FANCHURIAN V30 2 BAND FAN BADGER', 1)]

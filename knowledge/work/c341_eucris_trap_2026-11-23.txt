@@ -1,0 +1,91 @@
+# (c4-narrow-341) The Eucris subset-rev trap — evidence note, 2026-11-23 ~01:06 CST
+# Script: knowledge/work/c341_eucris_trap.py (+ c341_eucris_trap_out.txt)
+
+## Lead as written (323 run)
+"Geo F. Trumper Soft Shaving Cream" + a GFT URL routes to Eucris cream —
+check whether other maker-URL-linked cream strings route to the wrong
+sibling (subset-rev on the brand+format words, URL ignored).
+
+## Method
+Full-corpus census (241,569 rows, sotd_2016–2026_full.json) joined to
+matched_2016–2026.json (239,792 rows keyed on thread_id/author/date/soap;
+matched files now exist through 2026, so coverage is ~99%). Three checks:
+(A) every soap-field row carrying a trumpers.com URL; (B) every
+scent-named Trumper soap string routing to a verified
+geo-f-trumper-*-shaving-cream entry, scent vs entry compared (containment
+allowed: "coconut" string vs "coconut oil" entry = same product); (B2)
+same check against ANY verified geo-f-trumper soap entry + every
+GFT-named string routing anywhere verified; (C) trumpers.com URLs by field.
+
+## Findings
+- (A) EXACTLY ONE soap-field row in the whole corpus carries a
+  trumpers.com URL — the K1986 GFT row itself (2020-06-04,
+  "[Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/
+  products/fragrance-ranges/gft/gft-soft-shaving-cream/)"). It routes to
+  soap/geo-f-trumper-eucris-shaving-cream [subset-rev/tier-1]. There are
+  NO other maker-URL-linked cream strings in the dataset. The URL-linked
+  trap is a SINGLETON.
+- (B) 59 Trumper rows route to a verified cream entry; EXACTLY ONE
+  mismatches — the same K1986 row. Every other scent-named cream string
+  routes to its own scent's entry (coconut -> coconut-oil cream, etc.).
+  (B2) confirms the same single mismatch against all verified Trumper
+  soap entries, and exactly one GFT-named string routes to a verified
+  entry (K1986 -> Eucris).
+- (C) trumpers.com URLs corpus-wide: 2 rows total — 1 soap (K1986 GFT)
+  + 1 fragrance (K1986's "GeoF. Trumper Lavender Water", same post,
+  routes to unverified/fragrance/geof-trumper-lavender-water — honest
+  unmatched, not a mis-route).
+- Scent-less Trumper soap strings (13 rows, no scent token in my list):
+  NONE mis-routes — all sit on the bare unverified/soap/trumper cluster
+  or a composite partner. Includes 8 "Lime" rows (STG210 x7, 2018–2019;
+  FudgeShaver 2022 "Géo F. Trumper Lime") that SHOULD fold to the
+  verified soap/geo-f-trumper-limes entry — its aliases cover
+  "Limes"/"Extract of Limes" but not bare "Lime" (alias gap, lead 342).
+  Also 2 misspellings on bare trumper: "Sandlewood" (DavidRZ12 2020),
+  "Cocont" (Doromath 2020) — alias-gap material, same lead.
+- 2024–2026 Trumper soap census (31 rows): all scent-named correctly
+  (Eucris, Rose, Sandalwood, Spanish Leather, Coconut, Almond, Violet);
+  zero GFT strings, zero maker URLs. No new trap surface.
+- CORRECTION to the 256-run note (repeated in the 323 run section):
+  Violet cream is NOT owed — verified soap/geo-f-trumper-violet exists
+  (product "Violet", evidence shows VIOLET SHAVING CREAM IN BOWL/TUBE
+  + shaving soap; 6 Violet rows route to it, 2016–2026). ALMOND cream
+  IS owed: 6 rows (unbrownloco 2016, odenihy 2019, londonexpat 2020,
+  hamsterrage1 2020, Tetriside x2 2022 with TTS collection 2414,
+  product_type=cream) route to unverified clusters
+  (unverified/soap/geo-f-trumper-almond-cream, 2 uses; bare trumper);
+  NO verified almond entry exists under any id. Lead 343.
+
+## Mechanism note
+subset-rev matches the brand+format words ("Geo F. Trumper ... Shaving
+Cream") and ignores the URL entirely; the trap fires only when the scent
+token is absent from the VISIBLE string. The K1986 string names the scent
+only in the URL slug. Fix = create the GFT cream entry (already owed from
+323) with the maker-URL string as an alias — no matcher change is needed
+for a singleton. General caution for validators: any future bare
+brand+format Trumper cream string ("Geo F. Trumper Soft Shaving Cream"
+with no scent token and no URL) will subset-rev to SOME sibling cream —
+scent-blind by construction; such strings are P-11 ambiguous, never
+auto-folded to the first sibling.
+
+## Verdict: RESOLVED — trap is a singleton, no second mis-route [catalog]
+- The K1986 row stays the only live mis-attribution; creating the GFT
+  cream entry (323) fixes it. No other row needs re-routing.
+- Validator actions: (1) create soap/geo-f-trumper-gft-shaving-cream
+  (323, unchanged); (2) create the Almond cream entry (343 — TTS coll
+  2414, 6 rows); (3) alias-gap: add "Geo F Trumper Lime" (+ "Géo F.
+  Trumper Lime") to verified soap/geo-f-trumper-limes, and consider
+  "Sandlewood"/"Cocont" as author-scoped misspellings on the Sandalwood
+  / Coconut Oil cream entries (342).
+- (340) GFT maker URL: the live-browser result dispatched 2026-11-22
+  ~23:10 has NOT landed in this run (no browser window open, no handoff
+  received) — stays open; fold in when it lands.
+
+## Narrow leads spun off
+- (c4-narrow-342) Trumper "Lime" alias gap — 8 scent-less "Lime" rows
+  sit on bare trumper despite verified soap/geo-f-trumper-limes; add the
+  alias (validators) + fold the "Sandlewood"/"Cocont" misspellings.
+- (c4-narrow-343) Almond cream entry owed — 6 rows, TTS coll 2414,
+  no verified entry; verify a retailer listing (Maggard/E&R) and create
+  soap/geo-f-trumper-almond-shaving-cream (scent-level naming per the
+  Violet entry, or cream-suffixed per the Eucris sibling — validator call).

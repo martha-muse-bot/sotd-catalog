@@ -1,0 +1,83 @@
+total rows: 242884
+max thread_date: 2026-12-17
+
+== BF2026 Liguria: 0 field hits ==
+authors: {}
+
+== BF2026 Goron Spice: 1 field hits ==
+authors: {'snoo-ting': 1}
+  2026-12-13 snoo-ting [soap] 'Stirling - Goron Spice - Soap'
+
+== BF2026 Verbena: 3 field hits ==
+authors: {'MMCZ86': 1, 'geneaut': 1, 'scribe__': 1}
+  2016-08-11 MMCZ86 [aftershave] 'Coconut Lime Verbena Scale Polish | Stirling Iced Pineapple'
+  2026-12-08 geneaut [soap] 'Stirling Verbena'
+  2026-12-17 scribe__ [soap] 'Stirling - Verbena Soap'
+
+== BF2026 Peffercorn: 0 field hits ==
+authors: {}
+
+== BF2026 Mellon: 5 field hits ==
+authors: {'Reinhold83': 1, 'scribe__': 3, 'snoo-ting': 1}
+  2026-11-14 Reinhold83 [razor] 'Stirling Aggressive & YAQI Mellon'
+  2026-12-10 scribe__ [fragrance] 'Stirling - Mellon EdP'
+  2026-12-11 scribe__ [fragrance] 'Stirling - Mellon EdP'
+  2026-12-12 snoo-ting [soap] 'Stirling - Mellon - Soap'
+  2026-12-16 scribe__ [fragrance] 'Stirling - Mellon EdT'
+
+== BF2026 Yue: 2 field hits ==
+authors: {'35048467': 2}
+  2026-12-06 35048467 [aftershave] 'Stirling Soap Co. - Yue - Aftershave'
+  2026-12-06 35048467 [soap] 'Stirling Soap Co. - Yue - Soap'
+
+== BF2026 Brutish: 8 field hits ==
+authors: {'geneaut': 1, 'snoo-ting': 1, 'partyman97_3': 6}
+  2026-12-02 geneaut [soap] 'Stirling - Brutish'
+  2026-12-11 snoo-ting [soap] 'Stirling - Brutish - Soap'
+  2026-12-14 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-14 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+  2026-12-15 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-15 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+  2026-12-16 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-16 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+
+== BF2026 Rejuvenation: 3 field hits ==
+authors: {'vigilantesd': 1, '35048467': 2}
+  2019-08-14 vigilantesd [preshave] 'Morning rejuvenation'
+  2026-12-15 35048467 [aftershave] 'Stirling Soap Co. - Rejuvenation - Aftershave'
+  2026-12-15 35048467 [soap] 'Stirling Soap Co. - Rejuvenation - Soap'
+
+== BF2026 Senescence: 3 field hits ==
+authors: {'snoo-ting': 1, '35048467': 2}
+  2026-12-10 snoo-ting [soap] 'Stirling - Senescence - Soap'
+  2026-12-16 35048467 [aftershave] 'Stirling Soap Co. - Senescence - Aftershave'
+  2026-12-16 35048467 [soap] 'Stirling Soap Co. - Senescence - Soap'
+
+== Touque and Toucan (all spellings): 3 field hits ==
+authors: {'JoelB': 1, 'Kelvinator_61': 2}
+  2025-09-23 JoelB [other] '{\'Beer\': ["l\'Octant - Toucan NEIPA"]}'
+  2026-12-03 Kelvinator_61 [aftershave] 'Osma alum block | Toque and Toucan Caprificus aftershave splash | Henri et Victoria Unscented aftershave balm'
+  2026-12-03 Kelvinator_61 [soap] 'Toque and Toucan Caprificus shave soap'
+
+== T&T meridian: 0 field hits ==
+authors: {}
+
+== T&T br.l.: 0 field hits ==
+authors: {}
+
+== T&T taiga: 0 field hits ==
+authors: {}
+
+== T&T plume noire: 0 field hits ==
+authors: {}
+
+== T&T limoeiro: 0 field hits ==
+authors: {}
+
+== T&T caprificus: 2 field hits ==
+authors: {'Kelvinator_61': 2}
+  2026-12-03 Kelvinator_61 [aftershave] 'Osma alum block | Toque and Toucan Caprificus aftershave splash | Henri et Victoria Unscented aftershave balm'
+  2026-12-03 Kelvinator_61 [soap] 'Toque and Toucan Caprificus shave soap'
+
+== Rocnel 2023 Hybrid: 0 field hits ==
+authors: {}

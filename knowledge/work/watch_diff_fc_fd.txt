@@ -1,0 +1,27 @@
+Watch diff — fc (2026-11-26 ~13:06) -> fd (2026-11-26 ~15:06)
+All stores fc -> fd (both full sets, 2026-11-26).
+
+== B&M (fc->fd) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (fc->fd) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fc->fd) ==  old 74/66 avail  ->  new 74/66 avail
+  NO CHANGE
+
+== Battle Brothers (fc->fd) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fc->fd) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fc->fd) ==  old 218/164 avail  ->  new 218/164 avail
+  NO CHANGE
+
+== Naked Armor (fc->fd) ==  old 1302/628 avail  ->  new 1302/627 avail
+  AVAIL FLIPS: blue-eel-strop-black-leather True->False
+
+== Maggard (fc->fd) ==  old 3132/2477 avail  ->  new 3132/2477 avail
+  NO CHANGE
+

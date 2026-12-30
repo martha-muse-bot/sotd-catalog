@@ -1,0 +1,8 @@
+B&M: 86 -> 86 products, avail 45 -> 45
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 67 -> 67 products, avail 64 -> 64
+NA: 1302 -> 1302 products, avail 651 -> 651
+Maggard: 3165 -> 3165 products, avail 2535 -> 2535
+HoM seaforth hits: []

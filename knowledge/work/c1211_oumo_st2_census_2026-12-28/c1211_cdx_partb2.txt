@@ -1,0 +1,17 @@
+cdx_seine-reserve-post-shave-balm_last.json: OK 0 rows
+cdx_praia-post-shave-balm_last.json: OK 1 rows
+  praia-post-shave-balm: n=1 first200=20250813201918 last200=20250813201918 n404=0 first404=None last404=None
+cdx_cypress-post-shave-balm_last.json: OK 2 rows
+  cypress-post-shave-balm: n=2 first200=20241203055712 last200=20251001034019 n404=0 first404=None last404=None
+cdx_outdoor-man-post-shave-balm_last.json: OK 2 rows
+  outdoor-man-post-shave-balm: n=2 first200=20240721102208 last200=20250905190611 n404=0 first404=None last404=None
+cdx_scarn-post-shave-balm_last.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_scarn-post-shave-balm_last.json: OK 9 rows
+  scarn-post-shave-balm: n=9 first200=20220521211238 last200=20260624202834 n404=0 first404=None last404=None
+cdx_praia-shave-soap_last.json: OK 3 rows
+  praia-shave-soap: n=3 first200=20250813191350 last200=20260625150140 n404=0 first404=None last404=None
+cdx_outdoor-man-shave-soap_last.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_outdoor-man-shave-soap_last.json: OK 2 rows
+  outdoor-man-shave-soap: n=2 first200=20250905184619 last200=20260625152328 n404=0 first404=None last404=None
+cdx_scarn-shave-soap_last.json: OK 5 rows
+  scarn-shave-soap: n=5 first200=20220521214935 last200=20240520214156 n404=0 first404=None last404=None

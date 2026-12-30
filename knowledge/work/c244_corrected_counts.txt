@@ -1,0 +1,22 @@
+dataset rows: 241569
+Class B entries — file (reported) vs buggy-repro vs corrected:
+  soap/palmolive-classic-shaving-stick                    file= 245 buggy= 245 true= 105
+  soap/d-r-harris-arlington                               file=  57 buggy=  57 true=  19
+  soap/d-r-harris-windsor                                 file=  39 buggy=  39 true=  15
+  soap/d-r-harris-sandalwood                              file=   5 buggy=   5 true=   5
+  soap/d-r-harris-almond                                  file=   3 buggy=   3 true=   3
+  soap/d-r-harris-marlborough                             file=   3 buggy=   3 true=   3
+  soap/maurer-and-wirtz-tabac-original                    file=  39 buggy=  39 true=  32
+  soap/sir-irisch-moos-sir-irisch-moos                    file=  32 buggy=  32 true=  16
+  soap/nivea-sensitive-post-shave-balm                    file=  59 buggy=  59 true=  32
+  soap/barbasol-1919-after-shave-balm                     file=   9 buggy=   9 true=   6
+  soap/the-art-of-shaving-lavender-after-shave-balm       file=  12 buggy=  12 true=   6
+  soap/west-coast-shaving-olympus                         file=   0 buggy=   0 true=   0
+  soap/proraso-sensitive                                  file=   0 buggy=   0 true=   0
+  soap/musgo-real-classic-scent                           file=   5 buggy=   5 true=   3
+  soap/crabtree-evelyn-west-indian-lime                   file=   3 buggy=   3 true=   3
+  soap/lider-classic                                      file=   0 buggy=   0 true=   0
+Class B totals: file=511 buggy=511 TRUE=248
+All-entry totals: file=3223 buggy=3224 TRUE=1828
+Entries with matches: file=140 buggy=140 true=140
+  growth diff: soap/catie-s-bubbles-cape-cod-cranberry file 9 buggy-now 10

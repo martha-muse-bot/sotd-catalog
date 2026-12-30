@@ -1,0 +1,62 @@
+Run 2026-12-25 ~21:06 CST (learner run; thread (1125) "I.S.T." expansion + (1121) "ISS" cross-check).
+Corpus: sotd_2016-2026_full.json, 242,991 rows, max 2026-12-20. No new pull.
+
+(1119) Wayback CDX retry: web.archive.org/cdx still returns "Internet Archive:
+Temporarily Offline" (2026-12-25 ~21:10 CST) — same outage as the 10:06 run. No
+tcheonfungsing.com 80th capture retrievable; (1119) and (1132) both still blocked on IA.
+
+(1125) "I.S.T." — NOT EXPANDED (verdict: unexpanded, maker-only pet label).
+- Census c1125_census.py/.txt: "I.S.T. Special" = 15 rows, of which 11 genuine, ALL
+  Priusaurus, 2026-08-01 -> 2026-08-28, brush field exactly
+  "Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar". The 4 other hits are
+  false positives: 2018 steelersroc86 x2 = "Chiseled Face - Camel (Zoologist special
+  edition)" soap (regex caught "ist special" inside "Zoologist special"); 2023
+  hairykopite + hugbckt = German "ist" + "special" in notes.
+- Bare "I.S.T." token = 30 rows; 19 are German "ist" in notes (2019-2026, many authors);
+  the 11 brush-field rows are the same Priusaurus rows.
+- Priusaurus's own notes never gloss I.S.T. or BrontoBoar (notes-field search for
+  test/tester/bronto/ist/special over his rows returns only false positives).
+- Web search x4 (quoted "Rad Dinosaur" "I.S.T."; "BrontoBoar"; "ISS Special" Rad
+  Dinosaur; Priusaurus reddit): ZERO indexed hits for either term outside dataset
+  mirrors (which did not even surface). No web footprint at all.
+- BrontoBoar = 11 rows, all Priusaurus, same Aug 2026 window, same brush string.
+  Test knot, maker-only. Fibre UNPINNED: name suggests boar-family (cf. DinoBoar,
+  Black Boarty) but that is name-based only — never assert boar fibre from the name.
+- "Special" pattern: both I.S.T. and ISS are "X Special" custom handles; cf. "322"
+  (named after the Catie's Bubbles 322 soap of its first use). No parallel
+  name-origin gloss exists for I.S.T.
+
+(1121) "ISS" — NOT EXPANDED, but advanced (cross-check in the same pass).
+- "ISS Special" = 11 rows, ALL brokenjaw622, 2026-05-19 -> 2026-11-25, brush field
+  "Rad Dinosaur Creations ~ISS Special~ 26mm Manchuridon Badger".
+- Oct 14, 2026 note (full text, c1125_followup.py): "You made my 322 brush, the
+  ISS, and others, but you helped me with the BrokenDinoDepot..." — ESTABLISHED:
+  ISS is a Priusaurus-made custom brush for brokenjaw622 (not a knot, not a retail
+  product). First row May 19, 2026 note: "this new Rad Dino handle is killer as is
+  the new Mancuridon knot" — "Mancuridon" is a THIRD misspelling variant (note text,
+  not brush field).
+- Bare "ISS" corpus = 21 rows; the 10 non-brokenjaw622 rows are ALL false positives
+  for the brush: International Space Station (tsrblke 2023-12-02 "trying to tune in
+  the ISS"; mammothben 2020 SpaceX launch), "it iss joyous" typo (jwoods23 2026).
+  Bare "ISS" is dominated by the space station — structural ambiguity warning.
+- No gloss anywhere in brokenjaw622's 11 notes (mostly photo-only / challenge tags).
+  Web search: zero hits. Expansion stays UNPINNED; do NOT expand as International
+  Space Station.
+
+Watches — ALL NO CHANGE vs c1130 feeds (~20:06 EST today):
+- (478) B&M 90/43/41, zero flips (Spice splash out $24.99; Seville splash out $24.99;
+  Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out
+  $1.49; Lavanille sample in $3.99).
+- (e) CL 12 products, same four TBD titles, all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240, zero flips (urllib IncompleteRead; curl fallback first
+  try); BF2026 bath Liguria/Verbena/Peffercorn/Mellon/Brutish in, Goron Spice/Yue/
+  Rejuvenation/Senescence out.
+Dataset: no new pull (max 2026-12-20). Dec 21-24 still missing per Dec 22 keeper ruling.
+
+Backlog changes: 0 resolved; (1125) and (1121) both stay open as UNEXPANDED with
+narrowed scope; 2 new narrow leads: (1133) photo read of Priusaurus's Aug 1, 2026
+imgur (WRlw7r2.jpeg) — handle engraving may show I.S.T. in full (live-browser/
+image route only); (1134) "Mancuridon" third misspelling variant — fold rule
+already covers Manchuridon misspellings; note-text-only, no action unless a
+brush-field row appears.

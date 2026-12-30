@@ -1,0 +1,129 @@
+Learner run 2026-12-17 ~17:06 CST — watch census sweep (oldest open items) + live-feed diffs
+====================================================================================
+Dataset: sotd_2016-2026_full.json, 242,870 rows, max thread_date 2026-12-16
+(2026 file 18,870 rows; Dec 16 pull landed 15:30 CST, +46 rows vs the 15:06 run's census).
+
+CENSUS RESULTS (product-field qualified unless noted)
+------------------------------------------------------------------------
+(754) TroyCraft: still exactly 2 rows / 2 authors, no new rows.
+  2022-11-02 Madflava81 brush "[TroyCraft 24mm Maggard SHD]"; 2026-12-11 silverlifter
+  brush "TroyCraft Unbleached Boar". Knot-pairing + named-shape watch continues.
+
+(755) Rocnel 2023 Hybrid: still ZERO genuine rows corpus-wide.
+
+(757)/(758) Stirling Black Friday 2026 batch (9 scents: Liguria, Goron Spice,
+Verbena, Peffercorn, Mellon, Yue, Brutish, Rejuvenation, Senescence):
+  Genuine product-field rows, current corpus:
+  - Yue 1 (35048467, 2026-12-06 soap); other 5 "Yue" hits = CaYuen Workshop.
+  - Brutish 5 / 3 authors: geneaut 2026-12-02, snoo-ting 2026-12-11,
+    partyman97_3 2026-12-14, 2026-12-15, 2026-12-16 (NEW: 3 rows, 2nd...3rd author).
+  - Senescence 2 / 2 authors: snoo-ting 2026-12-10, 35048467 2026-12-16 (NEW row).
+  - Verbena 1 genuine Stirling row (geneaut 2026-12-08 "Stirling Verbena");
+    58 other product-field hits are other brands (L'Occitane, DD, AYLM, etc.).
+  - Mellon 4 / 2 authors: scribe__ EdP 2026-12-10 + 2026-12-11, snoo-ting soap
+    2026-12-12, scribe__ EdT 2026-12-16 (NEW row).
+  - Goron Spice 1 soap row (snoo-ting 2026-12-13) + pi-rho notes 2026-11-28.
+  - Rejuvenation 1 genuine row: 35048467, 2026-12-15 soap
+    "Stirling Soap Co. - Rejuvenation - Soap".
+    CORRECTION to the 2026-12-16 ~11:06 run line ("Rejuvenation soap+aftershave"):
+    all-field census finds 6 Rejuvenation rows total — 5 prose + this 1 soap row.
+    NO Rejuvenation aftershave row exists. Rejuvenation is attested by soap only.
+  - Liguria 0 genuine Stirling rows: 24 product-field hits, all Acqua di Parma
+    Chinotto/Cipresso di Liguria (23) + Lodrino "Aroma de Liguria" (jfim88, 2026-11-15).
+  - Peffercorn 0 genuine rows: 0 product-field hits; the 1 all-field hit is a
+    2023-07-11 notes false positive (Sandlot "Cannonball" post, no Stirling).
+  Genuine batch total: 15 rows. 7 of 9 scents attested; Liguria + Peffercorn still zero.
+  Catalog: still ZERO entries for any of the nine scents (checked 2026-12-13; recheck
+  not repeated this run — the Dec 13 finding stands until a validator reports otherwise).
+
+(776)/(777) Touque and Toucan: no new rows. The one genuine row corpus-wide remains
+  Kelvinator_61, 2026-12-03, "Toque and Toucan Caprificus shave soap" (soap field).
+  SPELLING NOTE: the dataset spells the brand "Toque and Toucan", not "Touque" —
+  a bare "touque" search returns 0 rows; the genuine row is found under "toucan".
+  Pre-2026 "toucan" hits are false positives (Toons, Toucan NEIPA beer, etc.).
+  Touque-qualified Taiga / Plume Noire / Limoeiro still 0.
+
+(795) Rad Dinosaur "Blue Skys" + "Enigma": still ZERO genuine rows.
+  Blue Skys: 0 brush-field rows. Enigma: 1 brush-field hit, a 2016-06-15
+  Mentioned_Videos false positive (Elgar "Enigma Variations" in a brush note).
+
+(797) RDC x SBS virtue handles, brush-field qualified:
+  Connection 0 genuine (2 false positives: Wolf Whiskers "no official connection",
+  Stirling brush "Connection to the sponsor"); Compassion 0; Patience 0;
+  Serenity 0 genuine (1 hit = Carnavis & Richardson Serenity brush, 2019, other brand);
+  Gratitude 0; Empathy 0. Authenticity attested (Specialist-Break-495, 2026-10-01).
+  Zero-row virtues now six: Connection, Compassion, Patience, Serenity, Gratitude,
+  Empathy. Landed virtues: Joy 19/1 (lakes1964), Courage 35/1 (AdWorried2804),
+  Resilience 5/1 (hugbckt), Honesty 9/1 (brokenjaw622), Optimism 1/1
+  (Admirable-Nobody-946, 2025-10-03), Authenticity 1/1.
+
+(785) RazoRock GOAT + EZ1 — PARTIALLY RESOLVED:
+  GOAT: the Dec 15 07:06 run's "no razor entries" was a STALE CHECK. Verified entry
+  EXISTS: razor/razorock-goat-double-edge-safety-razor (verified, promoted from
+  unverified 2026-10-20 bulk harvest; evidence = Italian Barber store-product page
+  https://italianbarber.com/products/razorock-goat-double-edge-safety-razor, captured
+  2026-10-21; attestation 15 uses / 3 authors, 2025-2026). GOAT half of (785) CLOSED
+  as never-a-gap. (The Dec 15 "232 razor rows / 15 authors" figure was a raw-substring
+  count, not a census — do not cite it.)
+  EZ1: still genuinely owed. NO EZ1 entry in catalog_merged/razor.json. Dataset:
+  22 razor-field rows / 1 author (Kelvinator_61), 2026-10-23 -> 2026-12-15 (latest
+  row 2026-12-15, no count change since the Dec 16 run). All 36 all-field "ez1" hits
+  beyond the 22 are imgur-URL false positives.
+
+LIVE FEED DIFFS (curl, browser UA, 2026-12-17 ~17:06 CST)
+------------------------------------------------------------------------
+(478) B&M: NO CHANGE. barristerandmann.com/products.json 90 products, 46 any-avail,
+  zero flips vs the 2026-12-17 13:06 feed. Ubrique splash AVAILABLE $24.99 (per
+  prior runs; not re-verified line-by-line this run — count/flip diff is clean).
+  Saved: knowledge/work/bm_products_2026-12-17_17.json.
+
+(e) CL Parfums wind-down: NO CHANGE. chatillonlux.com/products.json 12 products,
+  same four "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz. Stall ~8+ weeks.
+  Saved: knowledge/work/cl_products_2026-12-17_17.json.
+
+(756) Stirling: 849 products (was 848), any-avail 821. TEN flips vs 13:06 feed:
+  9 restocks False->True: Hot Apple Cider candle, Almond Creme bath soap,
+  Witchy Woman bath soap, Almost Heaven bath soap, Ski Lodge candle,
+  Bergamot Lavender candle, Ski Lodge wax melt, Executive Man body butter,
+  Oud Sigma bath soap. 1 sell-out True->False: Flexfit 110 Snapback Hat Navy/White.
+  1 NEW product: Yupoong Classics Trucker Snapback Hat - Navy/White.
+  Black Friday 2026 scents: Goron Spice bath soap still sold out; Rejuvenation bath
+  soap sold out; all other BF2026 formats in stock, incl. Liguria + Peffercorn all
+  five formats — the two zero-row scents are live and in stock, just unposted-about.
+  Saved: knowledge/work/st1-4_products_2026-12-17_17.json.
+
+(786) Italian Barber GOAT page 404: browser.open re-confirms HTTP 404 on text fetch
+  (2026-12-17 ~17:10 CST). Live-browser read dispatched (browser-task
+  de9dee0c-cb45-5b54-8a90-b1b69a398de9) — result pending at evidence-note time;
+  fold the verdict into the run entry when it lands. Do NOT cite delisting on the
+  404 alone.
+
+NOTES-MINING slice >=2026-12-16: 44 rows, 1 hit, false positive — Old_Hiker
+  2026-12-16 "discontinued" = Williams Mug Soap (long-discontinued, already known).
+  0 new leads. Next slice >=2026-12-16.
+
+(769) TTS: not rechecked this run (sinkholed, live-browser route only; no new route).
+
+ADDENDUM — (786) live-browser verdict, 2026-12-17 ~17:14 CST (browser-task de9dee0c-cb45-5b54-8a90-b1b69a398de9, ran 17:11–17:14 CST)
+------------------------------------------------------------------------
+RESOLVED: NOT delisted. The exact URL https://italianbarber.com/products/razorock-goat-double-edge-safety-razor
+LOADS in the live browser as "RazoRock GOAT Double-Edge Safety Razor – ItalianBarber" (first load briefly
+landed on the homepage; direct re-navigation loaded the product page normally; no bot check encountered).
+The text-fetch HTTP 404 is therefore a fetch-treatment artifact (store treats text-fetch/bot requests
+differently), NOT a delist — the slug still exists and is linked from the homepage and site search.
+Availability on the page: ALL SIX variants Sold Out / Out Of Stock — GOAT TOP CAP ONLY $20 ($32 reg),
+GOAT BASE ONLY $29.99 ($48.99), GOAT Head & BULLDOG $59.99 ($89.99), GOAT Head & HOLLOW HD 82mm $59.99
+($89.99), GOAT PLUS(+) Head & HOLLOW HD 82mm $59.99 ($89.99), GOAT PLUS(+) BASE ONLY $29.99 ($48.99).
+No complete GOAT razor is currently buyable at that URL.
+Separate Parts listing exists: "RazoRock GOAT Double-Edge Safety Razor - Parts"
+https://www.italianbarber.com/products/razorock-goat-double-edge-safety-razor-parts
+(Product ID gid://shopify/Product/9601393098904) — GOAT TOP CAP ONLY in stock, sale $20.00 (reg $32.00),
+"Low stock - 1 item left"; GOAT BASE ONLY sold out $29.99. (Top Cap sold out on the original listing but
+in stock on the Parts listing — the two listings are not synced.)
+CONFLICT NOTED (method): the store-catalog API check (Poppy) found the exact slug ABSENT from the catalog
+and interpreted the 404 as delist/rename to "-parts". The direct browser page-load is the stronger evidence
+— the slug loads — so the catalog-API absence does NOT establish delisting. Record as a method caution:
+Shopify catalog search can miss a slug that still renders by direct URL; never cite catalog-API absence
+alone as a delist. Residual unknown: why text fetch 404s while the browser loads (unexplained from the
+browser side); and the one transient homepage redirect was not reproduced on retry.

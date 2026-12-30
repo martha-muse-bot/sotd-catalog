@@ -1,0 +1,5 @@
+bm_products.json OK urllib 90 products
+cl_products.json OK urllib 12 products
+wwbw_products.json OK urllib 118 products
+st_p1.json urllib FAIL IncompleteRead(0 bytes read)
+st_p1.json OK curl 250 products

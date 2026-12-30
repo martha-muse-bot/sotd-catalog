@@ -1,0 +1,18 @@
+total corpus rows: 242991
+brush-field "babel" rows: 20
+authors: {'ischiapp': 20}
+years: {'2023': 18, '2024': 2}
+distinct brush strings: {'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g': 20}
+thread_ids of the 2 attestation examples present: True True
+2024 rows:
+   2024-01-06 18zu2e8 ischiapp | Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g
+   2024-01-11 193vlfi ischiapp | Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g
+first/last 2023 rows:
+   2023-02-14 111wdlc ischiapp
+   2023-02-16 113kh9q ischiapp
+   2023-11-17 17x9c3o ischiapp
+   2024-01-06 18zu2e8 ischiapp
+   2024-01-11 193vlfi ischiapp
+notes-only "Babel Nebula" rows: 2
+   2023-06-07 1434yyc ischiapp | brush field: None
+   2023-12-05 18b69z9 ischiapp | brush field: Oumo Brush

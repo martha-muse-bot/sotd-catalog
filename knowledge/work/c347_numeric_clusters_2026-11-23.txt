@@ -1,0 +1,306 @@
+brand-less numeric-label entries: 44
+
+unverified/aftershave/13 [aftershave/unverified] label='13' uses=2 authors=2 years=[2017, 2018]
+   raw: 2017-01-30 Quadricwan: '13'
+   raw: 2018-05-26 Nex_renegade: '13'
+
+unverified/aftershave/2-5 [aftershave/unverified] label='2/5' uses=1 authors=1 years=[2019]
+   raw: 2019-06-19 Dr_Facilier: '2/5'
+
+unverified/blade/1 [blade/unverified] label='1' uses=1 authors=1 years=[2022]
+   raw: 2022-06-23 cowzilla3: '1'
+
+unverified/blade/10 [blade/unverified] label='10' uses=2 authors=2 years=[2019, 2021]
+   raw: 2019-05-31 EavestheGiant: '10'
+   raw: 2021-08-09 rocketk455: '10'
+
+unverified/blade/14 [blade/unverified] label='14' uses=1 authors=1 years=[2020]
+   raw: 2020-11-20 EH52: '14'
+
+unverified/blade/2 [blade/unverified] label='2' uses=2 authors=2 years=[2022]
+   raw: 2022-02-11 el_charminman: '2'
+   raw: 2022-10-31 cowzilla3: '2'
+
+unverified/blade/3 [blade/unverified] label='3' uses=2 authors=2 years=[2018, 2020]
+   raw: 2018-06-02 iamsms: '3'
+   raw: 2020-06-19 chronnoisseur42O: '3'
+
+unverified/blade/5 [blade/unverified] label='5' uses=3 authors=1 years=[2020]
+   raw: 2020-08-01 iamsms: '5'
+
+unverified/blade/5-8 [blade/unverified] label='5/8' uses=18 authors=1 years=[2024, 2025]
+   raw: 2024-12-02 anchovie7468: '5/8'
+   raw: 2024-12-03 anchovie7468: '5/8'
+   raw: 2024-12-07 anchovie7468: '5/8'
+
+unverified/blade/7 [blade/unverified] label='7' uses=2 authors=2 years=[2019, 2020]
+   raw: 2019-08-04 odenihy: '7'
+   raw: 2020-01-23 EH52: '7'
+
+unverified/blade/8 [blade/unverified] label='8' uses=1 authors=1 years=[2019]
+   raw: 2019-12-04 Ntac173: '8'
+
+unverified/blade/9 [blade/unverified] label='9' uses=1 authors=1 years=[2020]
+   raw: 2020-09-18 EH52: '9'
+
+unverified/brush/40033 [brush/unverified] label='40033' uses=1 authors=1 years=[2018]
+   raw: 2018-04-02 Old_Hiker: '40033'
+
+unverified/fragrance/0-6 [fragrance/unverified] label='0/6' uses=1 authors=1 years=[2024]
+   raw: 2024-06-30 kind_simian: '0/6'
+
+unverified/fragrance/42 [fragrance/unverified] label='42' uses=1 authors=1 years=[2024]
+   raw: 2024-05-23 EldrormR: '42'
+
+unverified/fragrance/6-30 [fragrance/unverified] label='6/30' uses=1 authors=1 years=[2019]
+   raw: 2019-06-06 assistantpigkeeper: '6/30'
+
+unverified/razor/1924 [razor/unverified] label='1924' uses=3 authors=1 years=[2024]
+   raw: 2024-03-05 Enndeegee: '1924'
+   raw: 2024-03-09 Enndeegee: '1924'
+   raw: 2024-03-13 Enndeegee: '1924'
+
+unverified/razor/30 [razor/unverified] label='30' uses=1 authors=1 years=[2016]
+   raw: 2016-06-30 falcons1583: '30'
+
+unverified/soap/10 [soap/attested] label='10' uses=3 authors=3 years=[2016]
+   raw: 2016-06-10 falcons1583: '10'
+
+unverified/soap/11 [soap/attested] label='11' uses=3 authors=3 years=[2016, 2017]
+   raw: 2016-06-11 falcons1583: '11'
+   raw: 2017-06-14 heybobitsme: '11'
+
+unverified/soap/12 [soap/attested] label='12' uses=3 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-12 justasapling: '12'
+   raw: 2017-06-15 heybobitsme: '12'
+   raw: 2018-06-11 Dr_Facilier: '12'
+
+unverified/soap/14 [soap/attested] label='14' uses=4 authors=4 years=[2016, 2017, 2018]
+   raw: 2016-06-14 falcons1583: '14'
+   raw: 2017-06-18 heybobitsme: '14'
+   raw: 2018-06-13 Dr_Facilier: '14'
+
+unverified/soap/15 [soap/attested] label='15' uses=4 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-15 falcons1583: '15'
+   raw: 2017-06-20 heybobitsme: '15'
+   raw: 2018-06-14 Dr_Facilier: '15'
+
+unverified/soap/16 [soap/attested] label='16' uses=3 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-16 falcons1583: '16'
+   raw: 2017-06-21 heybobitsme: '16'
+   raw: 2018-06-15 Dr_Facilier: '16'
+
+unverified/soap/17 [soap/attested] label='17' uses=3 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-17 falcons1583: '17'
+   raw: 2017-06-22 heybobitsme: '17'
+   raw: 2018-06-16 Dr_Facilier: '17'
+
+unverified/soap/18 [soap/unverified] label='18' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-18 falcons1583: '18'
+   raw: 2018-06-17 Dr_Facilier: '18'
+
+unverified/soap/19 [soap/unverified] label='19' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-19 falcons1583: '19'
+   raw: 2018-06-18 Dr_Facilier: '19'
+
+unverified/soap/2 [soap/attested] label='2' uses=4 authors=4 years=[2016, 2017]
+   raw: 2016-06-02 falcons1583: '2'
+   raw: 2017-06-02 OnaBlueCloud: '2'
+   raw: 2017-06-04 heybobitsme: '2'
+
+unverified/soap/20 [soap/unverified] label='20' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-20 falcons1583: '20'
+   raw: 2018-06-19 Dr_Facilier: '20'
+
+unverified/soap/21 [soap/attested] label='21' uses=3 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-21 falcons1583: '21'
+   raw: 2017-06-21 assistantpigkeeper: '21'
+   raw: 2018-06-20 Dr_Facilier: '21'
+
+unverified/soap/22 [soap/attested] label='22' uses=3 authors=3 years=[2016, 2017, 2018]
+   raw: 2016-06-22 falcons1583: '22'
+   raw: 2017-06-30 heybobitsme: '22'
+   raw: 2018-06-21 Dr_Facilier: '22'
+
+unverified/soap/23 [soap/unverified] label='23' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-23 falcons1583: '23'
+   raw: 2018-06-22 Dr_Facilier: '23'
+
+unverified/soap/24 [soap/unverified] label='24' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-24 falcons1583: '24'
+   raw: 2018-06-23 Dr_Facilier: '24'
+
+unverified/soap/25 [soap/unverified] label='25' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-25 falcons1583: '25'
+   raw: 2018-06-24 Dr_Facilier: '25'
+
+unverified/soap/26 [soap/unverified] label='26' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-26 falcons1583: '26'
+   raw: 2018-06-25 Dr_Facilier: '26'
+
+unverified/soap/27 [soap/unverified] label='27' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-27 falcons1583: '27'
+   raw: 2018-06-26 Dr_Facilier: '27'
+
+unverified/soap/28 [soap/unverified] label='28' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-28 falcons1583: '28'
+   raw: 2018-06-27 Dr_Facilier: '28'
+
+unverified/soap/29 [soap/unverified] label='29' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-29 falcons1583: '29'
+   raw: 2018-06-28 Dr_Facilier: '29'
+
+unverified/soap/30 [soap/unverified] label='30' uses=2 authors=2 years=[2016, 2018]
+   raw: 2016-06-30 falcons1583: '30'
+   raw: 2018-06-29 Dr_Facilier: '30'
+
+unverified/soap/31 [soap/unverified] label='31' uses=1 authors=1 years=[2018]
+   raw: 2018-06-30 Dr_Facilier: '31'
+
+unverified/soap/32 [soap/unverified] label='32' uses=1 authors=1 years=[2018]
+   raw: 2018-07-01 Dr_Facilier: '32'
+
+unverified/soap/7 [soap/attested] label='7' uses=4 authors=4 years=[2016, 2017, 2018]
+   raw: 2016-06-07 falcons1583: '7'
+   raw: 2017-06-10 heybobitsme: '7'
+   raw: 2018-06-06 Dr_Facilier: '7'
+
+unverified/soap/8 [soap/attested] label='8' uses=4 authors=4 years=[2016, 2017, 2018]
+   raw: 2016-06-08 falcons1583: '8'
+   raw: 2017-06-11 heybobitsme: '8'
+   raw: 2018-06-07 Dr_Facilier: '8'
+
+unverified/soap/9 [soap/attested] label='9' uses=4 authors=4 years=[2016, 2017, 2018]
+   raw: 2016-06-09 falcons1583: '9'
+   raw: 2017-06-12 heybobitsme: '9'
+   raw: 2018-06-08 Dr_Facilier: '9'
+
+=== matched-file rows routing TO a brand-less numeric entry ===
+  97  soap        -> unverified/soap/2
+        e.g. ('2016-05-27', 'Star_Kicker', "CRSW Savon #2 (I think it's the Original version)")
+        e.g. ('2016-06-02', 'Ca11_Me_Sir', 'Fine American Blend | 2')
+  45  blade       -> unverified/blade/5-8
+        e.g. ('2016-05-07', 'marmite1234', 'Dovo 5/8 Inox SE')
+        e.g. ('2016-05-21', 'marmite1234', 'Dovo Inox 5/8"')
+  39  razor       -> unverified/razor/30
+        e.g. ('2016-06-30', 'falcons1583', '30')
+        e.g. ('2019-06-11', 'assistantpigkeeper', 'JR Torrey Straight | 11/30')
+  34  soap        -> unverified/soap/22
+        e.g. ('2016-06-22', 'silentisdeath', 'Maggard Razors Fougere Sauvage | 22')
+        e.g. ('2016-06-22', 'Huckleberryking', 'Northern Moss | 22/30')
+  29  soap        -> unverified/soap/17
+        e.g. ('2016-06-17', 'Ca11_Me_Sir', 'Wholly Kaw Citrus Rose Tallow Tester | 17')
+        e.g. ('2016-06-17', 'falcons1583', '17')
+  22  soap        -> unverified/soap/7
+        e.g. ('2016-06-07', 'Assface_McGraw', "TTFFC *Angel's Share | 7")
+        e.g. ('2016-06-07', 'falcons1583', '7')
+  22  soap        -> unverified/soap/14
+        e.g. ('2016-06-14', 'falcons1583', '14')
+        e.g. ('2016-06-14', 'lakluster', 'SV Flying Mango | 14')
+  20  soap        -> unverified/soap/15
+        e.g. ('2016-06-15', 'silentisdeath', 'Musgo Oakmoss in a tube | 15')
+        e.g. ('2016-06-15', 'Assface_McGraw', 'SSLE *Pomegranate Cider | 15')
+  19  blade       -> unverified/blade/3
+        e.g. ('2016-05-02', 'STG210', 'Feather (day 3)')
+        e.g. ('2016-06-07', 'luemasify', 'Feather [3 or 4?]')
+  18  blade       -> unverified/blade/7
+        e.g. ('2018-09-01', 'F1rePhant0m', '7 am')
+        e.g. ('2019-08-04', 'odenihy', '7')
+  16  soap        -> unverified/soap/24
+        e.g. ('2016-06-24', 'falcons1583', '24')
+        e.g. ('2017-06-17', 'Ca11_Me_Sir', 'Wickham Soap Co. Classic 24')
+  16  razor       -> unverified/razor/1924
+        e.g. ('2016-07-17', 'Old_Hiker', 'ER 1924')
+        e.g. ('2016-11-12', 'Old_Hiker', 'ER 1924')
+  15  soap        -> unverified/soap/10
+        e.g. ('2016-06-10', 'falcons1583', '10')
+        e.g. ('2016-06-10', 'OnaBlueCloud', '10')
+  15  soap        -> unverified/soap/12
+        e.g. ('2016-06-11', 'unbrownloco', '12 | MLS Kokomo')
+        e.g. ('2016-06-12', 'silentisdeath', 'Stroppe Shoppe Peche | 12')
+  15  soap        -> unverified/soap/21
+        e.g. ('2016-06-21', 'Assface_McGraw', "Jeeve's *Velvet Jacket | 21")
+        e.g. ('2016-06-21', 'falcons1583', '21')
+  14  blade       -> unverified/blade/1
+        e.g. ('2016-06-08', 'ADUB86', 'Pilsilver SI *1')
+        e.g. ('2018-07-11', 'Anniemoose98', 'Feather (I think 1?)')
+  14  soap        -> unverified/soap/9
+        e.g. ('2016-06-09', 'falcons1583', '9')
+        e.g. ('2016-06-09', 'Huckleberryking', 'Speick | 9/30')
+  12  soap        -> unverified/soap/11
+        e.g. ('2016-06-11', 'Assface_McGraw', 'TTFFC *Cut Throat | 11')
+        e.g. ('2016-06-11', 'falcons1583', '11')
+  12  soap        -> unverified/soap/16
+        e.g. ('2016-06-16', 'Assface_McGraw', 'Cyril R. Salter *Vetiver | 16')
+        e.g. ('2016-06-16', 'Ca11_Me_Sir', 'L&L Grooming Marshlands | 16')
+  12  soap        -> unverified/soap/18
+        e.g. ('2016-06-18', 'falcons1583', '18')
+        e.g. ('2018-06-17', 'Dr_Facilier', '18')
+  12  soap        -> unverified/soap/20
+        e.g. ('2016-06-20', 'falcons1583', '20')
+        e.g. ('2018-06-19', 'Dr_Facilier', '20')
+  10  blade       -> unverified/blade/2
+        e.g. ('2016-11-10', 'Drjonsshaving', 'Day 2 Feather')
+        e.g. ('2017-08-02', 'DracoJon', 'GBS (shave 2)')
+   9  soap        -> unverified/soap/8
+        e.g. ('2016-06-08', 'Assface_McGraw', "Tim's *Columbia River | 8")
+        e.g. ('2016-06-08', 'falcons1583', '8')
+   8  soap        -> unverified/soap/30
+        e.g. ('2016-06-30', 'falcons1583', '30')
+        e.g. ('2017-06-30', 'Quadricwan', 'Northern Moss | 30/30')
+   8  blade       -> unverified/blade/8
+        e.g. ('2016-09-04', 'TheCanadianGreaves', 'Thiers Issard 6/8')
+        e.g. ('2019-12-04', 'Ntac173', '8')
+   8  blade       -> unverified/blade/5
+        e.g. ('2019-03-12', 'Not_a_robot_101', 'Feather #5')
+        e.g. ('2020-02-10', 'USS-SpongeBob', 'Feather (shave #5)')
+   7  soap        -> unverified/soap/19
+        e.g. ('2016-06-19', 'falcons1583', '19')
+        e.g. ('2017-06-19', 'Assface_McGraw', "Shannon's *Amaretto | 19")
+   6  soap        -> unverified/soap/23
+        e.g. ('2016-06-23', 'falcons1583', '23')
+        e.g. ('2018-06-22', 'youarebreakingthings', 'Los Angeles Shaving Soap Company Vanilla/Eucalyptus/Mint | 23')
+   6  soap        -> unverified/soap/25
+        e.g. ('2016-06-25', 'falcons1583', '25')
+        e.g. ('2017-03-04', 'billobob', 'Milk from Asses, 25%')
+   6  soap        -> unverified/soap/29
+        e.g. ('2016-06-29', 'falcons1583', '29')
+        e.g. ('2018-06-28', 'Dr_Facilier', '29')
+   4  blade       -> unverified/blade/10
+        e.g. ('2019-05-31', 'EavestheGiant', '10')
+        e.g. ('2021-08-09', 'rocketk455', '10')
+   3  soap        -> unverified/soap/27
+        e.g. ('2016-06-27', 'falcons1583', '27')
+        e.g. ('2017-06-27', 'assistantpigkeeper', 'L&L Bandwagon | 27')
+   2  soap        -> unverified/soap/26
+        e.g. ('2016-06-26', 'falcons1583', '26')
+        e.g. ('2018-06-25', 'Dr_Facilier', '26')
+   2  soap        -> unverified/soap/28
+        e.g. ('2016-06-28', 'falcons1583', '28')
+        e.g. ('2018-06-27', 'Dr_Facilier', '28')
+   2  aftershave  -> unverified/aftershave/13
+        e.g. ('2017-02-17', 'lostlobo99', '13 AS')
+        e.g. ('2021-02-14', 'Atlastheafterman', 'Dr Jons 13 splash')
+   2  soap        -> unverified/soap/32
+        e.g. ('2018-06-04', 'whiskyey', 'Trigodon Wild Seas | 5/32')
+        e.g. ('2018-07-01', 'Dr_Facilier', '32')
+   2  fragrance   -> unverified/fragrance/42
+        e.g. ('2020-06-01', 'TheManWhoDoneIt', 'Barrsiter & Mann - 42')
+        e.g. ('2020-06-02', 'wallygator88', "[https://www.fragrantica.com/perfume/Guerlain/L-Instant-de-Guerlain-pour-Homme-EDT-44762.html) | Man, I don't shave enough with 42. It's such a fucking happy and bright scent - it's just sparkling and fizzy lemon, with the right hit of florals and a background of calming black tea. The florals are not at all overwhelming during the shave and this scent always makes me happy and reminds me of good things. | It's a super hot and humid day where I am and I wanted something a little more bitter citrus and green to round off my shave with. Contemplation hit that spot with it's herbal greeness, calming florals and tea and touch of green/bitter citrus. Scott has some really good originals and in my book, Contemplation is his best so far. Everything works well in this scent and the menthol for once, does not fuck this scent up, but actually accentuates everything subtly.")
+   2  blade       -> unverified/blade/9
+        e.g. ('2020-09-18', 'EH52', '9')
+        e.g. ('2021-04-25', 'ischiapp', 'Astra Keramik (Vintage) #9')
+   2  blade       -> unverified/blade/14
+        e.g. ('2020-11-20', 'EH52', '14')
+        e.g. ('2026-11-09', 'anchovie7468', '14/15 Quarter Hollow Grind')
+   1  soap        -> unverified/soap/31
+        e.g. ('2018-06-30', 'Dr_Facilier', '31')
+   1  fragrance   -> unverified/fragrance/6-30
+        e.g. ('2019-06-06', 'assistantpigkeeper', '6/30')
+   1  aftershave  -> unverified/aftershave/2-5
+        e.g. ('2019-06-19', 'Dr_Facilier', '2/5')
+   1  fragrance   -> unverified/fragrance/0-6
+        e.g. ('2024-06-30', 'kind_simian', '0/6')
+TOTAL rows routing to a numeric cluster: 591
+
+done

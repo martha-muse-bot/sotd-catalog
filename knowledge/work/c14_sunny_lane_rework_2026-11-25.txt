@@ -1,0 +1,148 @@
+# (c4-narrow-14) Sunny Lane rework date — evidence note, 2026-11-25 ~09:06 run
+
+Thread: B&M Sunny Lane fragrance-rework / Omnibus return date (oldest open item;
+spun off 2026-11-11; narrowed 2026-11-12 to "maker email/socials or a B&B thread
+search" as remaining routes).
+
+## Established facts
+
+- ORIGINAL: Sunny Lane launched Mar 2020, Excelsior base, Limited Edition
+  (Daily Lather "History of Barrister and Mann", last updated 2025-05-05, row:
+  "Sunny Lane | Mar 2020 | Limited Edition | D | ... peppery green, sparklingly
+  fresh combination of bergamot, vetiver, sweet clover, and oakmoss...").
+  First dataset use 2020-03-28 (soap), splash 2020-03-29.
+- REWORK (maker copy, relayed by retailer Naked Armor, verbatim): "Barrister and
+  Mann has decided to rework the original Sunny Lane fragrance profile to make it
+  softer and a little fruitier, less strikingly green, and less astringent. The new
+  version is extremely smooth and wearable, and we hope you love it!"
+  (NA product body_html, handle barrister-and-mann-sunny-lane-shaving-soap-omnibus-base).
+- RETAIL TRACE: NA listing created 2025-10-08T00:09:34-07:00, published
+  2026-01-05T21:07:20-08:00, $27.00, sold out (eo snapshot 2026-11-25).
+  It is the ONLY B&M product NA created in Oct 2025 (full NA catalog scan) —
+  a standalone creation, not part of a batch push. The Jan 5, 2026 publication
+  was a shared NA push with Figarose soap + splash, NOT the launch.
+- COMMUNITY-AWARE BY 2025-10-20: hugbckt tags his puck "Sunny Lane (original
+  release)" on 2025-10-20 — he already distinguished old from new that day.
+- FIRST IN-HANDS USE OF THE NEW VERSION: souleater7173, 2025-11-01:
+  "First use of the new Sunny Lane. Love it. Very green."
+  (Note the tension: the rework is "less strikingly green" per maker copy, yet
+  the first user calls it "Very green" — green remains the family character;
+  do NOT read his "Very green" as proof he had the original.)
+- THE PLEA ARC: hugbckt 2024-03-17: "u/BostonPhotoTourist is welcome to bring
+  this scent back" (his sample almost out); 2025-11-13: "I would like to express
+  my deepest gratitude to u/BostonPhotoTourist for listening to my repeated pleas
+  to bring this scent back. Public radio and public television are incredibly
+  important to me..." — BostonPhotoTourist = Will Carius (B&M founder).
+  The return was a maker response to a named poster's repeated pleas.
+- DATASET SHAPE: doubled census (sotd_* + matched_*, 568,238 rows) by year —
+  2020: 280, 2021: 152, 2022: 35, 2023: 10, 2024: 12, 2025: 24, 2026: 74
+  (587 rows total — double-counted); sotd_*-only (241,663 rows) verified
+  2025: 12 rows, 2026: 37 rows.
+  Oct–Nov 2025 window rows: Oct 20 hugbckt (original), Oct 24 BossHoggins10,
+  Oct 26 Environmental-Gap380 (first try, "oakmoss is the most dominant scent
+  off the puck"), Nov 1 souleater7173 (new version), Nov 13 + Nov 22 hugbckt
+  (thank-you + follow-up). No note in the window names a purchase channel.
+- OMNIBUS ATTESTATION IS THIN: exactly ONE Omnibus-tagged Sunny Lane row in
+  the whole corpus — RedMosquitoMM 2026-06-26, "Barrister and Mann - Sunny Lane -
+  Omnibus Shaving Soap" (no narration). RedMosquitoMM's other Sunny Lane rows
+  (2021–2026) are all aftershave-only except this one.
+- AFTERSHAVE CAUTION: Nov 2025 rows pair Sunny Lane soap with Sunny Lane
+  aftershave, but NO Omnibus Sunny Lane splash listing exists anywhere (NA
+  zero, Maggard zero across p1–p14, maker store zero) — post-2025 aftershave
+  strings are the original 2020 splash (old stock), never a reworked splash.
+- MAKER STORE: zero Sunny Lane products in live products.json (86 products,
+  eo snapshot 2026-11-25) — retailer-only now (NA). Maggard: zero Sunny Lane
+  in any snapshot — never carried the Omnibus version.
+- WAYBACK: CDX wildcard queries barristerandmann.com/products/*sunny* and
+  barristerandmann.com/*sunny* both returned clean [] (HTTP 200, IA responding
+  again after an earlier offline/504 flap this run) — no maker Sunny Lane page
+  ever captured; the maker-side listing date is unrecoverable from Wayback.
+
+## Verdict: NARROWED, still open on the exact day
+
+Rework announced / shipping in (2025-10-08, 2025-11-01]: NA listing created
+Oct 8, 2025; community-aware by Oct 20; first in-hands use Nov 1. The exact
+announcement day is NOT pinned. Remaining routes (all live-browser jobs):
+maker email/socials, Will's r/Wetshaving announcement (old.reddit.com search
+is policy-blocked for text fetch — attempted this run, do NOT retry via
+browser.open), or the B&B "Brilliant Chambers" thread (633259) Oct-2025 pages.
+Web search (3 rounds) + B&B site-search are noise-only; Sharpologist's
+Aug 25 + Oct 27, 2025 episodes cover B&M's fall releases (Hallows / Blue
+Samhain / Leviathan) with no Sunny Lane. Daily Lather history page (May 5,
+2025) predates the return and lists only Mar 2020.
+
+## Catalog guidance [catalog]
+
+- Omnibus Sunny Lane = reworked scent + new base; same scent+base key as
+  other B&M lines, with the scent change noted (per the 2026-11-11 entry).
+- Bare "Sunny Lane" strings Oct 20 – Nov 1, 2025 are ambiguous by version
+  unless tagged "(original release)" or "Omnibus"/"new"; post-Nov-2025
+  untagged soap strings are most likely the reworked version in hands
+  (the return was in the market) but do NOT assert version from the date
+  alone — only the 2026-06-26 row is Omnibus-tagged.
+- Aftershave strings are the original splash unless a future Omnibus
+  splash listing surfaces.
+
+## New narrow leads spun off
+
+- (c4-narrow-395) Sunny Lane exact announcement day — maker email/socials
+  or Reddit announcement (live-browser job; old.reddit search policy-blocked
+  for text fetch).
+- (c4-narrow-396) Maggard "[SPECIAL] Maggard Razors MR14 DE Shaving Kit"
+  (created 2026-11-19, published 2026-11-25 08:33 CST, $33.99, avail) —
+  seasonal Black Friday bundle or a new standing kit SKU? Watch whether it
+  persists past the BF window.
+- (c4-narrow-397) Stirling Scots Pine aftershave splash 100ml sold out at
+  Maggard (True→False, en→eo) — one-off stock-out or retirement signal?
+  Recheck next runs; a second Stirling splash sell-out in the same window
+  would make it a cluster.
+
+## Watches / rechecks this run (suffix eo)
+
+- Diff en→eo: B&M 86/42, CL 12/12, BlackShip 63/54, BattleBros 11/10,
+  HoM 70/66, TBS 218/165, NA 1,302/632 — all NO CHANGE. Maggard 3,151/2,494
+  → 3,152/2,494: ONE new listing (the MR14 kit above) + ONE avail flip
+  (Stirling Scots Pine splash True→False).
+- (e) CL Parfums wind-down: 12 products, same four TBD titles, all variants
+  available:true, $70/2 oz (samples $4/$5). No change.
+- (359) Black Ship: 63/54, latest created 2026-11-24T23:25:45 (the kit) —
+  no new product tonight.
+- (389) RECHECKED, STILL OPEN: CDX exact-handle queries Jul 8 → Nov 25, 2026
+  both [] (HTTP 200 — IA back up after the earlier offline/504 flap).
+  Bracket stands (2025-06-20 → 2026-11-25); Jul 8 remains the working
+  attribution.
+- (220) FG + LGC HB still sold out — one-week test due Nov 25 ~23:06,
+  NOT YET DUE. (235) Lavanille soap/splash/sample avail, EdT/balm/HB out.
+  (239) FG splash avail, FMM HB sold out. (259) Lavanille HB False.
+  (303) HoM Sonder soap + EdP avail, splash/balm absent. (274) Merkur 46C
+  still absent from Maggard (23 Merkur handles). (181) Seaforth zero in
+  HoM eo. (152) deo/lip zero in B&M eo. (374) AH — dataset unchanged, zero
+  AH uses through 2026-11-23. (379) TBS mystery gift still listed +
+  available:true (published 2026-11-24 13:48 UTC); verdict due after Nov 28.
+  (260) TTS cert STILL BROKEN (000, exit 52). (229) Relic live (200,
+  homepage 69,811B), sitemap 41 URLs, zero /apache* — still waitlist-only.
+  NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+  Battle Brothers Non US 100-pack STILL LISTED ($16.20, available:true).
+
+## Dataset / notes mining
+
+- DATASET: 241,663 rows, max thread_date 2026-11-23 (unchanged).
+- Notes-mining slice ≥ 2026-11-23: 0 new rows — nothing to mine.
+  Next slice ≥ 2026-11-23.
+
+## Method notes
+
+- (1) A doubled census (sotd_* + matched_*) inflates row counts ~2x —
+  always census on sotd_* only (241,663) and state the unit; the year
+  distribution shape survives doubling but the counts don't.
+- (2) IA CDX flapping: "Temporarily Offline" page + 504 on the first
+  attempt, clean [] on retry minutes later — a 000/504/offline page
+  proves nothing; retry before claiming an empty window (the (389)
+  recheck did this and confirmed the empty window is real).
+- (3) "First use of the new X" in a note is a first-in-hands pin, not a
+  launch date — the launch precedes it by an unknown lag; pair it with
+  the retail-listing created_at for the bracket.
+- (4) The diff-script placeholder-swap build strikes again: patch the
+  whole file in one pass (suffix literals + labels + output filename),
+  verify with grep before running — line-level fixes leave stale
+  "em"/"en" in the old-load calls and labels.

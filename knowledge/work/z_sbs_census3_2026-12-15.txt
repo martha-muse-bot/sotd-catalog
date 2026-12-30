@@ -1,0 +1,143 @@
+SBS brush-field rows (summer break|SBS): 3975
+names extracted: 98
+
+NEW names vs 76-name list: 24
+   174 rows   2 authors  2021-03-12 -> 2026-09-03  | GP | ['rocketk455', 'rocketk456']
+        139x Summer Break GP B11
+        34x Summer Break GP B11.
+        1x Summer Break GP B11.    1
+    47 rows   1 authors  2024-07-28 -> 2026-11-21  | Rosalie | ['oswald_heist']
+        32x Summer Break “Rosalie” w/ 28mm TnS Tip V8
+        14x Summer Break “Rosalie” w/ 28 mm TNS Tip V8
+        1x Summer Break “Rosalie” w/ 26mm TNS Tip V8
+    33 rows   1 authors  2024-07-31 -> 2024-08-31  | Stanton | ['Zimora']
+        33x Summer Break Soaps “Stanton” w/ V8 Tip
+    15 rows   3 authors  2021-08-31 -> 2022-09-02  | Blair | ['J33pGuy13', 'Scorpio93x', 'twagshot']
+        8x SBS Blair B13
+        5x SBS Blair with 28mm B13
+        1x SBS 'Blair' with 28mm B13
+    14 rows   1 authors  2020-10-22 -> 2021-10-29  | Archie | ['BourbonInExile']
+        14x Summer Break Soaps "Archie" with 26mm Big Cypress silvertip badger bulb
+     9 rows   1 authors  2025-09-19 -> 2026-10-14  | Honesty | ['brokenjaw622']
+        9x Summer Breaks/Rad Dinosaur  “Honesty” 26mm High Mountain Rex Badger
+     7 rows   1 authors  2020-11-13 -> 2021-01-01  | Ezra | ['Seraph_VI']
+        4x Sbs Ezra 26mm w/ap shave co silkmoke synthetic
+        2x Sbs Ezra 26mm w/ap shave co silver smoke synthetic
+        1x Sbs Ezra 26mm w/ap shave co silksmoke synthetic
+     7 rows   1 authors  2021-01-29 -> 2021-06-20  | Harbine | ['Misplaced_Texan']
+        4x SBS Harbine with B9A+
+        2x SBS Harbine with B9a+
+        1x SBS "Harbine" B9a+
+     5 rows   1 authors  2020-12-17 -> 2021-07-07  | Ogallala | ['BourbonInExile']
+        5x Summer Break Soaps "Ogallala" with 28mm B10
+     4 rows   1 authors  2022-02-23 -> 2022-04-08  | Zuma Tower | ['SSG-M']
+        2x SBS "Zuma Tower" / Declaration Grooming B10
+        2x SBS "Zuma Tower" B10
+     3 rows   1 authors  2021-10-09 -> 2021-10-20  | SpringView | ['RedMosquitoMM']
+        3x Summer Break Soaps "SpringView" 28mm G5A from u/wallygator88
+     3 rows   1 authors  2023-08-04 -> 2023-08-06  | Will | ['JoboozeRum']
+        3x SBS Will Elite 26mm HMW
+     2 rows   1 authors  2020-12-24 -> 2021-01-20  | Byron | ['gfdoto']
+        2x SBS Byron | 26mm Oumo Ace
+     2 rows   1 authors  2021-06-01 -> 2022-06-18  | Mountain Laurel | ['BVsaPike']
+        1x Summer Break Soaps "Mountain Laurel" with Declaration Grooming B11
+        1x Summer Break Soaps "Mountain Laurel" with Declaration Grooming B11 28mm
+     2 rows   2 authors  2021-11-11 -> 2021-12-31  | Brewster | ['J33pGuy13', 'RedMosquitoMM']
+        1x Summer Break Soaps "Brewster" 28mm G5A
+        1x SBS Brewster with 26mm LancasterRazorWorks winter manchuriann
+     2 rows   1 authors  2022-07-08 -> 2022-07-24  | Obert | ['J33pGuy13']
+        1x SBS Obert
+        1x SBS Obert with LancasterRazorWorks Winter Manchurian
+     1 rows   1 authors  2020-06-01 -> 2020-06-01  | Copper King | ['Mentioned_Videos']
+        1x Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Pro
+     1 rows   1 authors  2021-01-02 -> 2021-01-02  | Johnny | ['jpq3366']
+        1x SBS "Johnny" w/ V2 Tip
+     1 rows   1 authors  2021-06-08 -> 2021-06-08  | Cannonball | ['iceblock4ever']
+        1x Summer Break Soaps "Cannonball" with 28mm B11
+     1 rows   1 authors  2021-07-28 -> 2021-07-28  | Remington | ['Ramjet615']
+        1x SBS Remington DG B11 28mm
+     1 rows   1 authors  2022-03-08 -> 2022-03-08  | Declataion | ['wallygator88']
+        1x SBS Declataion Grooming BXX 28mm
+     1 rows   1 authors  2023-06-27 -> 2023-06-27  | Hoskins | ['sapat1']
+        1x SBS “Hoskins” Maggard brown synthetic 26mm
+     1 rows   1 authors  2023-09-26 -> 2023-09-26  | Boti | ['Crossan1983']
+        1x SBS Boti NC Chubby
+     1 rows   1 authors  2024-08-01 -> 2024-08-01  | Tarnov | ['JoboozeRum']
+        1x SBS Tarnov w/ TnS V8 Tip 28mm
+
+GP rows: 181
+  2021-03-12 rocketk455: Summer Break GP B11
+      notes: March 12, 2021**
+Fantastic shave today to celebrate the release date of Mountain Laurel. London Razors restored and replated this 1912, which belonged to my grandpa. This was my first go around by brand new b11 as well.
+  2021-03-13 rocketk455: Summer Break GP B11
+      notes: March 13, 2021**
+  2021-03-14 rocketk455: Summer Break GP B11
+      notes: March 14, 2021**
+  2021-03-20 rocketk455: Summer Break GP B11
+      notes: March 20, 2021**
+  2021-03-24 rocketk455: Summer Break GP B11
+      notes: March 24, 2021**
+  2021-04-07 rocketk455: Summer Break GP B11
+      notes: April 7, 2021**
+  2021-04-12 rocketk455: Summer Break GP B11
+      notes: April 12, 2021**
+  2021-04-17 rocketk455: Summer Break GP B11
+      notes: April 17, 2021**
+  2021-04-21 rocketk455: Summer Break GP B11
+      notes: April 21, 2021**
+For the 2nd time in a row, the random soap picker choose Gravefruit. I&#39;m definitely okay with that. It&#39;s a nice bright way to start the morning, especially when it&#39;s been a snowy miserable week in late April.
+  2021-04-27 rocketk455: Summer Break GP B11
+      notes: April 27, 2021**
+  2021-05-14 rocketk455: Summer Break GP B11
+      notes: May 14, 2021**
+  2021-05-26 rocketk455: Summer Break GP B11
+      notes: May 26, 2021**
+Sea Spice Lime is a flat out enjoyable scent. Definitely glad I picked this one up!
+
+unparsed SBS strings: 268 distinct, 1231 rows
+    50  Summer Break Soaps B9A
+    49  Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard knot](https://i.imgur.com/Zk63C7Z.jpg) (from London Razors Mountain Laurel release PIF)
+    40  Summer Break Soaps handle, 28mm Declaration Grooming B11
+    35  Summer Break Soaps 26mm APSC Synbad Fan
+    34  SBS B9A
+    33  Summer Break Soaps 28mm Synthetic
+    33  Summer Break Soaps Handle w/ 26mm Quartermoon Synthetic
+    30  Summer Break DG B11
+    28  Summer Break Soaps / Maggard SHD
+    27  Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)
+    27  Summer Break Soaps - Unbleached Zenith 28mm Boar
+    24  Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg) (from SBS/London Razors tie-in PIF)
+    23  Summer Break Soaps w/Maggard 28mm Silvertip Badger
+    23  SBS w/ Unbleached Zenith
+    18  SBS B11
+    18  Summer Break Soaps “Tommy” 28mm V8 Badger Badger
+    18  Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger
+    17  Summer Break Soaps handle with 28mm boar
+    16  Summer Break Soaps DG B11 Declaration Grooming B11 Badger
+    15  SummerBreak 26m SHD
+    15  Summer Break 28mm Knight Knot
+    14  Summer Break Soaps
+    14  Declaration Bxx 26mm in Summer Break Soaps handle
+    14  Summer Break Soaps 26mm TnS TIP V9 Fan
+    13  Summer Break 26m SHD
+    12  Summer Break Soaps 28mm DG B11
+    11  Summer Break Soaps Declaration Grooming B13  Badger
+    10  SBS 28mm B10
+    10  Summer Break Soaps - Seneca - Synbad
+    10  Summer Break Soaps 28mm Declaration B11
+    10  Summer Break Soaps 26mm TnS TIP V9
+     9  Summer Break soaps - Synthetic 26mm
+     9  Summer Break Soap w/ Declaration Grooming B11
+     9  Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg)
+     9  Summer Break handle w/ 28mm DG B11
+     9  Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot
+     9  Summer Break  28mm DG B3 Badger
+     9  Summer Break Soaps handle, 28mm Declaration Grooming
+     8  Summer Break Soaps V3 28mm Odin's Beard
+     8  Summerbreak Soaps 26m SHD
+
+(804) virtue words among SBS handle names:
+  Confidence
+  Courage
+  Honesty
+  Resilience

@@ -1,0 +1,94 @@
+(c4-narrow-301) — "Irish Blast" / "Atlantic Pine On Ice" frankensoaps-tag reading
+Learner run 2026-11-21 ~21:06 CST. Source: live theblackstuff.com/products.json,
+fetched 2026-11-21 ~21:10 CST (HTTP 200, 206 products), saved as
+c301_tbs_products_live_2026-11-21.json. All quotes below are maker copy from
+that file (body_html, tags, handles). Web searches (2026-11-21) for a launch
+statement found only the maker's own store pages (Clean Craic offer, EDP
+bundle page) — no social/press statement; none needed, the store copy is
+primary maker evidence.
+
+MAKER DEFINITION (FrankenSoap Edition bars, 2022 copy, verbatim):
+"Welcome to the FrankenSoap limited edition collection from The Black Stuff.
+... Yes, each one is (approx) half of one soap, mixed with half of another,
+and you would be amazed how that changes the soap."
+
+THE FIVE ORIGINAL FRANKENSOAP BARS (all created 2022-10-18 except Irish Scrub):
+- Atlantic Stout = half Atlantic Pine Tar + half Black Stout
+  ("SMELLS LIKE A Black Stout Pine Tar Mashup")
+- The Good Bay Rum = half The Good Room + half Galway Bay Rum
+- Mountain Tea = half Irish Mountain Rain + half Ginger Honey Tea
+- Pine Tar on Ice = half Atlantic Pine Tar + half Eucalyptus on Ice
+  ("An Icemare on Pine Street"; menthol crystals in half the bar)
+- Irish Scrub (created 2023-09-28) = half Irish Mountain Rain + half
+  Citrus Cedarwood Scrub ("A sweet citrus & lemongrass blend")
+
+IRISH BLAST = IRISH SCRUB (same scent, format-era rename):
+- Frankensoap Edition Deodorant - Irish Blast (created 2023-09-28, SAME DAY
+  as the Irish Scrub bar) copy, verbatim: "This one is a mix of Irish
+  Mountain Rain and Citrus Cedarwood Blast; together they form a beautifully
+  scented natural deodorant." + "This natural deodorant is half Irish
+  Mountain Rain and half Citrus Cedarwood Blast."
+- "Citrus Cedarwood Blast" = the shaving/EDP-line name of the Citrus
+  Cedarwood scent (shaving soap + EDP both titled Citrus Cedarwood Blast);
+  "Citrus Cedarwood Scrub" = the body-bar name. "Blast" vs "Scrub" is a
+  format naming difference, not a scent difference.
+- All 2026 Irish Blast shaving products (soap, splash, beard oil, beard
+  butter) carry handles *-irish-scrub (e.g. shaving-soap-irish-scrub) —
+  listing fossils: the shaving listings were duplicated from the
+  FrankenSoap bar listing. All carry the maker-applied 'frankensoaps' tag.
+
+ATLANTIC PINE ON ICE = PINE TAR ON ICE (same scent, format-era rename):
+- Bar copy (2022): "This bar is half Atlantic Pine Tar & half Eucalyptus
+  on Ice."
+- Deodorant "Frankensoap Edition Deodorant - Atlantic Pine on Ice"
+  (created 2024-10-07, body_html EMPTY — no blend text there).
+- All 2026 Atlantic Pine On Ice shaving products carry handles
+  *-pine-tar-on-ice + the 'frankensoaps' tag.
+
+FRANKENSOAPS-TAGGED PRODUCTS: 20 total (this run's live read).
+- 5 original bars + Irish Scrub bar (6 body bars, $9)
+- 2 deodorants (Irish Blast 2023, Atlantic Pine on Ice 2024, $14)
+- 8 shaving/beard products (2 soaps $24, 2 splashes $23, 2 beard oils $17,
+  2 beard butters $20; created 2026-09-10, published 2026-10-22)
+- Arthur's Cacks bar (blend of Arthurs Bane + Relax The Cacks, maker copy)
+  + Surfin Saint bar (blend of Sligo Surfin Sea Edition + The Shamrock
+  Saint, maker copy) — the FrankenSoap concept now covers blends of LE
+  scents, not only core bars.
+- 3 bundles (Frankensoap EDP Bundle, Frankensoaps Soaps & Deodorants,
+  Frankensoap Soaps; created 2026-10-21). EDP bundle copy: "Includes 1
+  atlantic pine on ice EDP and 1 Irish Blast EDP and a box + atomiser,
+  when you add to cart you can choose the third EDP to add."
+
+EDP NOTE: the two fusion EDPs (EDP Atlantic Pine On Ice / EDP Irish Blast,
+created 2026-10-16, published 2026-10-21, $13) are NOT frankensoaps-tagged;
+they carry 'mainline-edp' + 'Limited Edition'. The bundle is their
+frankensoaps link. TRAP: a standalone mainline "EDP Atlantic Pine"
+(handle cologne-atlantic-pine, created 2024-10-14) exists — the Atlantic
+Pine Tar scent in EDP form, DISTINCT from Atlantic Pine On Ice EDP.
+Never fold bare "Atlantic Pine" into the fusion scent.
+
+DATASET: zero strings for irish blast / atlantic pine / irish scrub /
+pine tar on ice across the full 11-file corpus (241,528 rows, max
+thread_date 2026-11-20). Shaving formats published 2026-10-22 — too new;
+bars/deodorants never appeared in SOTD either. No attestation; catalog
+entries for the two shaving scents sit inside the (297) owed
+maker-evidence-only set (2 soaps + 2 splashes + 2 EDPs).
+
+VERDICT: (301) RESOLVED — tag inference PROMOTED to ESTABLISHED.
+The frankensoaps tag on the shaving products is a maker-applied link, and
+it is corroborated three independent maker-side ways: (1) the tag itself,
+(2) the irish-scrub / pine-tar-on-ice handle fossils on every 2026
+shaving listing, (3) the deodorant/bar copy stating the blends. The
+shaving scents Irish Blast and Atlantic Pine On Ice ARE the FrankenSoap
+fusion scents. The shaving products' own copy is generic boilerplate
+(no blend text) — the blend is established via the bar/deodorant copy,
+not the shaving copy. Catalog: same scent across formats; bars are body
+bars (never shaving entries); "Blast"/"Scrub" and "Atlantic Pine On Ice"/
+"Pine Tar on Ice" are format-era names of ONE scent each — never split
+entries on the name difference; never fold the fusion scent into either
+parent (Irish Mountain Rain, Citrus Cedarwood, Atlantic Pine Tar,
+Eucalyptus on Ice).
+
+OPEN (narrow): only 2 of the 5 fusion scents reached shaving formats.
+Watch whether Atlantic Stout / The Good Bay Rum / Mountain Tea ever get
+shaving-format releases (same pattern would apply).

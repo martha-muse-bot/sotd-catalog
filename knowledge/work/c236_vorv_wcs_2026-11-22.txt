@@ -1,0 +1,179 @@
+# (c4-narrow-236) WCS Vor V drop — listing-capture route DONE, identification NOT confirmed (narrowed, stays lead-grade) — evidence note, 2026-11-22 ~01:06 CST
+
+Thread: backlog (c4-narrow-236) — "WCS Vor V drop confirmation (WCS listing
+capture or Jul–Oct 2020 buyer post naming WCS)". Oldest open narrow lead.
+Run 2026-11-22 ~01:06 CST.
+
+## What was already known (2026-11-19 run)
+
+- B&B 586094 #26 (Mountain Grown, edited Jul 6, 2020): WCS-only Wholly Kaw
+  Siero drop "sometime before the end of the month"; scent unnamed; profile:
+  "gourmand and leathery fragrance with almond and amaretto notes with tiny
+  bits of spicines. Almond, sage, Lavender, cashmeran, leather, raspberry,
+  mandarin, neroli, cardamon, nutmeg, hay, sandalwood and woody notes."
+  (14 notes.) An image (WCS email screenshot, 92768330_..._n.jpg) is attached
+  to the post.
+- Drop scent = Vor V, LEAD-GRADE only: best note-match in the maker catalog
+  (4/14 shared: raspberry, nutmeg, cashmeran, leather); first genuine dataset
+  use 2020-10-28; Sharpologist Nov 2020 "most popular by sales" lists Vor V
+  #10 at WCS. Against: maker note list differs on 10/14 notes.
+
+## This run — WCS listing capture route (DONE)
+
+Wayback CDX (web.archive.org, live 2026-11-22):
+- `westcoastshaving.com/products/wholly-kaw-shaving-soap-vor-v` — first
+  capture **2020-10-20 13:46:08** (200, 45,949 B). Earliest Vor V capture
+  anywhere on WCS. Full page saved:
+  knowledge/work/c236_wcs_vorv_soap_20201020.html
+  (Wayback id_ form, 247,197 B, HTTP 200).
+- Other Vor V URLs: balm/splash/toner first captured 2020-11-26 (collection
+  form); fragrance 2021-10-28; soap (collection form) 2021-10-28.
+  CDX lists saved: knowledge/work/c236_wcs_vor_cdx.json,
+  c236_wcs_vorv_all.json, c236_vor_soap_cdx.json.
+
+Page contents (2020-10-20 capture, stripped-text read):
+- Title "Wholly Kaw Shaving Soap, Vor V | West Coast Shaving"; SKU
+  SS-WHO-065S; $29.99; variants "Siero Base - $29.99" and "Vegan"
+  (Vegan sold out at capture time); Siero ingredient list (donkey milk,
+  water buffalo milk/whey, tallow...).
+- Note list on the page = the MAKER's 11 notes, each exactly once:
+  geranium, raspberry, nutmeg, saffron, oud, black tea, cashmeran, musk,
+  leather, amber, vanilla.
+- **ZERO** of the drop profile's distinctive notes anywhere on the page:
+  almond 0, amaretto 0, gourmand 0, sage 0, lavender 0, mandarin 0,
+  neroli 0, hay 0, sandalwood 0, cardamom 0.
+- **ZERO** occurrences of "exclusive" anywhere on the page.
+- Banner: "Celebrate National No Beard Day" (Oct 18) — consistent with the
+  Oct 20 capture date.
+
+## This run — buyer-post route (NEGATIVE)
+
+- Dataset, full corpus (241,528 rows): ZERO Vor V rows whose notes mention
+  "west coast" or "WCS" (all years). First Vor V row 2020-10-28 (Aresmsu,
+  vegan soap + toner; note: "I've mostly purchased WK's vegan soaps since
+  they went to Siero and the price went up to $30"). First Siero Vor V row
+  2021-01-21 (InfernalInternal). First "Vor V (Tallow)" row 2020-12-22.
+- Web searches ("Vor V" "West Coast Shaving"; B&B Siero-drop query;
+  "Wholly Kaw amaretto almond"): no Jul–Oct 2020 buyer post naming WCS as
+  the Vor V source; no other WK scent carries almond/amaretto notes
+  (amaretto search returns only the B&B drop post itself + Moon Soaps
+  Amaretto Speciale, a different maker).
+- B&B 586094 page 2 re-read verbatim (browser.open, 2026-11-22): #26 is
+  the only drop post; no later post on the page names the drop scent.
+  Thread updated 2020-07-25; #31–#40 are Scentrophy/Fougere Mania chatter.
+- Jul–Oct 2020 WK soap census (87 distinct strings): NO scent debuts in
+  the drop window that matches the profile. Newcomers: Denarius (first use
+  2020-07-23; notes Leather/Vanilla/Clary Sage/Geranium/Patchouli/Ionone
+  Woods/Anise — shares only leather [+clary sage ~ sage] with the profile,
+  worse than Vor V); Tempest (first use 2020-07-24); La Fougère Parfaite
+  (first use 2020-07-23). All scored below Vor V in the 2026-11-19
+  catalog-wide note match.
+- B&B email-screenshot image: UNREACHABLE from this sandbox — curl 403
+  even with a Referer header to the thread page (B&B bot protection;
+  the thread page itself 403s curl too); Wayback availability API:
+  NO July-2020 snapshot of the thread page. Live-browser job only.
+
+## Verdict — (236) NARROWED, stays open, identification WEAKER
+
+The listing-capture route is DONE and it does NOT confirm Vor V — it cuts
+against it:
+1. Timing: the drop was announced for "before the end of the month"
+   (July 2020), but WCS's Vor V soap page is first evidenced Oct 20,
+   2020, and there are ZERO Vor V strings Jul–Sep 2020. A July drop of a
+   popular scent would surface in SOTD within weeks (cf. Denarius: first
+   use July 23, days after its WCS sighting).
+2. Notes: the WCS listing copy is the maker's 11-note list; NONE of the
+   drop email's distinctive notes (almond, amaretto, sage, lavender,
+   mandarin, neroli, hay, sandalwood, cardamom) appears on any Vor V
+   listing (WCS or maker). The 4/14 "best match" is four generic notes.
+3. No exclusivity language on the WCS Vor V page; first dataset uses are
+   VEGAN, not the Siero drop base; first Siero row is Jan 2021.
+
+Vor V stays LEAD-GRADE as the drop scent (best available match, no better
+candidate exists), but the identification is now weaker than "best match"
+suggested. Plausible readings: (a) the July drop slipped to October and
+launched as Vor V with a revised note list (email preview ≠ final notes);
+(b) the drop scent was a different scent, renamed or never launched under
+that preview name. Do NOT promote Vor V to established on this evidence.
+
+ESTABLISHED from this run (independent of the drop question) [catalog]:
+- **Vor V launch bracket at WCS: Oct 20–28, 2020** — WCS soap page live by
+  Oct 20, 2020 (Wayback capture, SKU SS-WHO-065S, $29.99, Siero + Vegan
+  variants); first dataset use Oct 28, 2020; Sharpologist Nov 2020 lists
+  Vor V #10 best-seller at WCS. Vor V did NOT launch in July 2020.
+  Any catalog entry dating Vor V to the July drop is wrong; use Oct 2020.
+- Maker-side created_at (2023-09-18, all Vor V listings) is the store
+  rebuild, never a launch date (known caveat, re-confirmed).
+
+Remaining route for (236): the B&B email-screenshot image read
+(live-browser job) — the only artifact that could name the scent — or a
+WCS email archive / a Jul–Oct 2020 buyer post naming WCS. Do NOT re-run
+CDX, dataset censuses, or amaretto searches without a new angle.
+
+## (c4-narrow-305) RESOLVED — Kryptonite v2 full line listed + available
+
+- dd snapshot (2026-11-22): `kryptonite-shaving-soap` avail True ($28,
+  re-published 2026-11-20T18:15:18-05:00); `kryptonite-2-aftershave-splash`
+  avail True ($25, re-published 2026-11-20T18:15:02-05:00);
+  `kryptonite-aftershave-balm-with-pump-copy` ("Kryptonite v2 aftershave
+  balm with pump") avail True ($25, created 2025-05-16, published
+  2026-08-15T10:32:47-04:00); `kryptonite-eau-de-toilette` avail True
+  (48ml $125 + 2ml $6, published 2026-08-15).
+- Back-check cz/da/db/dc: the balm handle was present + available in ALL
+  of them — it never left the store. The (305) "balm follow?" framing
+  rested on guessed handles (`kryptonite-aftershave-balm`,
+  `kryptonite-2-aftershave-balm` — neither exists); the real handle is
+  `kryptonite-aftershave-balm-with-pump-copy`. Guessed-handle trap, same
+  family as the FMM correction last run: search the full product name,
+  never a guessed slug.
+- Verdict: full Kryptonite v2 line (soap + splash + balm + EdP) listed and
+  available as of 2026-11-22. (305) RESOLVED. (303) Sonder stays open:
+  soap avail (re-published 2026-11-21T16:56:12-05:00), splash/balm
+  handles still absent; new lead (306) asks whether Sonder splash/balm
+  ever existed.
+
+## Rechecks + watches (suffix dd, 2026-11-22 ~01:06)
+
+- (220) FG + LGC Hand & Body STILL sold out in dd (~74 h from the
+  Nov 18 ~23:06 anchor; one-week test (168 h) not met — due Nov 25
+  ~23:06). FG line: soap/balm/sample/EdP out, splash avail.
+- (235)/(259) LAV soap/splash/sample avail; balm/EdT/Hand & Body SOLD OUT
+  — no change; LAV Hand & Body True in 0 of 101 B&M snapshots.
+- (239) FG splash avail; FMM Hand & Body sold out (handle
+  `hand-body-soap-the-full-measure-of-man` exists) — no change.
+- (303) Sonder soap listed + avail (published 2026-11-21T16:56:12-05:00
+  unchanged); splash/balm still ABSENT. Sonder EdP avail (published
+  2025-07-27).
+- (304) TBS live 2026-11-22 (206 products, saved c236_tbs_products_2026-11-22.json):
+  Atlantic Stout / The Good Bay Rum / Mountain Tea still body-bar
+  Frankensoap editions only (created Oct 2022, avail True); NO shaving
+  formats. Irish Blast + Atlantic Pine On Ice shaving formats all avail
+  (soap, splash, EDP; beard butters sold out). Twilight Rose still LE
+  bar + deodorant only.
+- (228) Dataset unchanged (241,528 rows, max 2026-11-20); field census:
+  norse viking 0, halliday 0, relic 1 (known false positive). Relic site
+  live (curl https 200, relicsoaps.com).
+- (274) Merkur 46C still absent from Maggard dd (zero 46c handles).
+- (260) TTS cert STILL BROKEN (titantshaving.com https + http both
+  HTTP 000).
+- (181) Seaforth zero hits in HoM dd. (152) zero deodorant/lip-balm
+  handles in B&M dd. Battle Brothers Non US still listed $16.20 avail;
+  zero BattleSisters (11 products).
+- Watches — ONE flip only (dc vs dd): Maggard Chiseled Face Cedar and
+  Spice artisan aftershave balm 4oz True→False (Maggard avail
+  2527→2526). Rest NO CHANGE (B&M 86/42; CL 12/TBD 4 $70; Black Ship
+  66/55; Battle Brothers 11/10; HoM 70/67, Tusk 19, Mull sold out,
+  Sonder avail, K2 avail, Snippid 0; NA 1,302/643; Maggard 3,158/2,526).
+  All 26 dd files verified, all HTTP 200, ZERO 429s, all 26 on attempt 1
+  (sixteenth clean run in a row).
+- Notes-mining slice ≥ 2026-11-20: dataset unchanged (241,528 rows, max
+  2026-11-20); 31 rows, 0 pattern hits. Next slice ≥ 2026-11-20.
+
+## New narrow lead
+
+- (c4-narrow-306) Sonder splash/balm — did they ever exist? (303) asks
+  whether they "follow" the re-published soap, but no sonder-splash /
+  sonder-balm handle exists in any snapshot (cz–dd). Wayback CDX on the
+  HoM sonder-splash / sonder-balm handles (prefix form) would settle
+  whether they were ever listed (delisted before the watch began) or
+  never made — if never made, (303) closes as soap-only.

@@ -1,0 +1,20 @@
+rows >=2026-12-14: 254 max 2026-12-20
+pattern 'formerly': 0
+pattern 'used to be': 0
+pattern 'rebrand': 0
+pattern 'now called': 0
+pattern '\\baka\\b': 0
+pattern 'same as': 0
+pattern 'bought ?out': 0
+pattern '\\bclosed\\b': 1
+   2026-12-18 anchovie7468: ...'nsinuates – dark, dank, sharp Vetiver\nPitralon splash sweetened it up a bit and closed the pores\nOverall a glass smooth BBS shave result to end the work week'
+pattern 'discontinued': 1
+   2026-12-16 Old_Hiker: ..."ntage puck is easier to use than the last formulation of the soap before it was discontinued. It's still a tad more drying than any of my artisanal soaps so I would be reluctant to use it on a daily basis like I "
+pattern 'renamed': 0
+pattern 'previously (called|known)': 0
+pattern 'no longer (made|in production|available)': 0
+pattern 'out of business': 1
+   2026-12-18 Old_Hiker: ...'ave. To be fair, it is kinda rare and came from a popular local diner that went out of business decades ago, but to me there are no $75 vintage diner mugs, only $75 fools. I think I paid like $8-9 for mine.'
+pattern 'shut ?down': 0
+pattern 'went out of': 1
+   2026-12-18 Old_Hiker: ...'s I have. To be fair, it is kinda rare and came from a popular local diner that went out of business decades ago, but to me there are no $75 vintage diner mugs, only $75 fools. I think I paid like $8-9 for mine.'

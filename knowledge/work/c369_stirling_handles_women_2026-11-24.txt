@@ -1,0 +1,130 @@
+# Evidence note — Run 2026-11-24 ~05:06 CST
+## (c4-narrow-369) / (c4-narrow-370) / (c4-narrow-371) / (c4-narrow-372)
+
+### CDX health this run
+- Controls healthy at run start AND mid-run: Ben Franklin tonic
+  `ben-franklin-witch-hazel-aloe` (3 captures returned, HTTP 200) and
+  Executive Man soap (5-row limit, HTTP 200) at ~05:10; re-checked
+  mid-run after a flap window (HTTP 200, 3 rows).
+- IA flapped mid-run: one splash CDX query HTTP 503, one HTTP 000 with
+  "Temporarily Offline" HTML. Clean `[]` responses are still meaningful
+  here because (a) controls were healthy in the same run, (b) the `[]`
+  files are 3-byte valid JSON (a failed connection writes 0 bytes), and
+  (c) the wildcard queries in the same window returned real rows.
+
+### (369) `-aftershave-splash-stirling` — RESOLVED: image filenames, not handles
+- CDX (collapse=timestamp:8, all HTTP 200, clean `[]`):
+  `tangerine-aftershave-splash-stirling`, `triumph-aftershave-splash-stirling`,
+  `varen-aftershave-splash-stirling`, `weekend-in-malibu-aftershave-splash-stirling`
+  — zero captures each. (Triumph's first query hit a transient connection
+  failure — file missing; retry returned clean `[]`.)
+- Decisive read: the saved Jan 18, 2021 splash-collection grid
+  (knowledge/work/c365/splash_p4_20210118.html) shows the
+  `-aftershave-splash-stirling` strings ONLY in Shopify CDN image URLs:
+  `cdn.shopify.com/s/files/1/2198/0751/products/tangerine-aftershave-splash-stirling_300x300.jpg?v=1606336597`
+  (alt: "Tangerine - Aftershave Splash (2oz)"). The product links in the
+  same grid are `tangerine-aftershave-splash-2oz`,
+  `triumph-100ml-aftershave-splash`, `varen-100ml-aftershave-splash`,
+  `weekend-in-malibu-100ml-aftershave-splash`.
+- Same pattern on splash_p2_20201025.html (eucalyptus-mint, glastonbury,
+  haverford, hipster, hot-apple-cider, iced-pineapple, intrepid-man,
+  island-man — all `*-aftershave-splash-stirling` image stems with
+  `-100ml-aftershave-splash` product links).
+- Verdict: NOT duplicate listings, NOT legacy handles. The `-stirling`
+  suffix is Shopify's image-file stem (uploaded filename = product title
+  + "Stirling"). Never treat a CDN image stem as a product handle.
+  Catalog: no action; the (366) handle census stands.
+
+### (370) Tuscany + Unscented soap pages — RESOLVED
+- `tuscany-shave-soap` CDX: clean `[]` (HTTP 200). Wildcard
+  `tuscany*` (collapse=urlkey, HTTP 200): only 2 rows, both
+  `tuscany-100ml-aftershave-splash` (2019-10-16, 2021-04-05 variant).
+- Live Stirling catalog (Nov 23, 823 products): ZERO Tuscany in any
+  title/handle/tag. Maggard dy snapshot: ZERO Tuscany.
+- BigCommerce-era handle was `tuscany-shave/` (2015–2016 snapshots,
+  c360). No Shopify soap-collection grid (c360/c361) contains Tuscany.
+- Dataset (Stirling-gated, 241,610 rows): Tuscany soap 2016:1, 2017:10,
+  2018:3, 2019:5, 2020:7, then 2023:2 + 2024:1 destash (gyokuro8882,
+  ChangoBat). Last regular use 2020-06-30. Aftershave continues to 2026
+  (5 rows 2025, 5 rows 2026 — destash of the delisted splash).
+- Verdict: Tuscany shave soap DELISTED, bracket Jun 30, 2020 → Oct 22,
+  2020 (absent from the Oct 22, 2020 soap-collection p4 S–W tail),
+  lead-grade; its Shopify product page was genuinely never archived
+  (capture gap, not a wrong handle).
+- Unscented: NO plain `unscented-shave-soap` handle exists. The live
+  catalog's Unscented shave soap is `unscented-with-beeswax-shave-soap`
+  (available:true), CDX-captured since 2018-06-30 (plus .json variants
+  2023/2026). Wildcard `unscented*` (HTTP 200): 29 rows, incl.
+  `unscented-aftershave-splash` (2023-12-09) and
+  `unscented-post-shave-balm` (2020-11-12). The (370) "capture gap"
+  premise was a wrong handle; CLOSED.
+
+### (371) Sweet Stuff balm-vs-splash — RESOLVED: fold stands, no balm entry
+- Exact dataset string: aftershave field `"Stirling Balm, Sweet Stuff"`,
+  Cigale13-17, 2020-05-04, thread gd89ms (sotd_2020_full.json). Single
+  attestation for the verified entry
+  `aftershave/stirling-soap-co-sweet-stuff-aftershave-splash-100ml`
+  (promoted 2026-10-21 from `unverified/aftershave/stirling-balm-sweet-stuff`;
+  evidence = Maggard splash product page).
+- Maggard dy snapshot (3,151 products): Sweet Stuff = splash 100ml
+  (available:true), EdT 50ml (sold out), shaving soap 5.8oz (sold out).
+  NO Sweet Stuff post-shave balm listing.
+- Stirling live catalog (Nov 23, 823 products): ZERO Sweet Stuff anything.
+- Wayback CDX `sweet-stuff-post-shave-balm`: clean `[]` TWICE (HTTP 200
+  both). Splash wildcard CDX flapped (503, then 000/Temporarily Offline)
+  — splash created_at 2020-09-04 per the (368) run's Jun 2026 capture
+  read; not re-verified this run, do not cite a new date.
+- Verdict: no evidence a Sweet Stuff post-shave balm ever existed (no
+  maker handle archived, no retailer listing). The May 2020 "Balm" string
+  predates the splash's Sep 2020 creation, so it is NOT a splash mislabel
+  in the strict sense — but with no balm product evidenced, the fold onto
+  the splash entry stands as the best available attribution (poster
+  shorthand "Stirling Balm" for Stirling post-shave; the splash is the
+  only Sweet Stuff post-shave product with a listing). Validator guidance:
+  keep the alias on the splash entry; do NOT create a balm entry; re-open
+  only on a balm listing or label photo. Note the date tension in the
+  entry's match_notes if revisited (May 2020 string vs Sep 2020 splash).
+- Side note: Maggard still lists the Sweet Stuff shaving soap 5.8oz
+  (sold out) — the (368) "no soap entry owed" stands (zero dataset soap
+  strings), but the Maggard listing is a citable retailer source if a
+  soap string ever appears.
+
+### (372) Stirling women's-marketed scents census — RESOLVED: (368) explanation REFUTED as a general rule
+- Live Stirling catalog (Nov 23, 823 products): 45 products carry a
+  women/woman/women's tag or "for women" copy. Shave soaps among them:
+  Almost Heaven, Duchess, Queen of Hearts, Evie, Witchy Woman (all
+  available:true). Sweet Stuff is the delisted sixth.
+- Dataset census, Stirling-gated (soap/aftershave/fragrance, 241,610 rows):
+  - Almost Heaven: soap 2, aftershave 1, authors 3 (soap rows 2017 only)
+  - Duchess: soap 17, aftershave 9, authors 7 (rising 2025–2026: 11+14 rows)
+  - Queen of Hearts: soap 47, aftershave 7, authors 8 (2020–2026 steady)
+  - Evie: soap 40, aftershave 8, authors 19 (peak 2020–2021)
+  - Witchy Woman: soap 21, aftershave 3, fragrance 1, authors 17 (2026 spike: 18 rows)
+  - Sweet Stuff: soap 0 (true zero; the 1 ungated hit was the 2018 Catie's
+    Bubbles false positive), aftershave 1 (the balm string), fragrance 4
+- Ungated census caveat: "Evie" fragrance hits (26) were non-Stirling
+  products — Stirling-gating is required for this census.
+- Verdict: 4 of 6 women's-tagged Stirling shave soaps are posted
+  regularly (Evie 19 authors, Witchy Woman 17). The (368) working
+  explanation — women's-market positioning in a male-dominated SOTD
+  community — does NOT generalize and is RETIRED as the Sweet Stuff
+  explanation. Sweet Stuff's zero stays scent-specific and unexplained;
+  Almost Heaven is the second near-zero case (2 soap rows, 2017 only).
+- New narrow lead (373): what distinguishes Sweet Stuff + Almost Heaven
+  (near-zero) from Duchess/Queen of Hearts/Evie/Witchy Woman (posted)?
+  Check Almost Heaven launch/scent copy vs the four; check whether
+  Sweet Stuff/Almost Heaven were ever in Maggard's active rotation vs
+  maker-direct only.
+
+### Dataset recount (this run)
+- 241,610 rows — reproduces the 17:06/19:06/23:06/01:06/03:06 runs
+  (NOT the 15:06 run's 242,020). Per-file:
+  9544/17488/15441/22045/29267/31542/28304/25028/23206/22135/17610.
+  Max thread_date 2026-11-22. Notes-mining slice >= 2026-11-22:
+  0 pattern hits. Next slice >= 2026-11-22.
+
+### Files
+- CDX files: knowledge/work/c369/cdx_*.json (13 files incl. wildcards,
+  balm ×2, splash flap HTML)
+- Evidence note: this file
+- Watch snapshots suffix dz (in progress at note time — see learning log)

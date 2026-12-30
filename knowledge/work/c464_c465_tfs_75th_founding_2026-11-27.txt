@@ -1,0 +1,77 @@
+# Evidence note — (c4-narrow-464) TFS 75th Witch Hazel & Oak + founding-year correction; (c4-narrow-465) Paola Barile relationship
+Run 2026-11-27 ~01:06 CST. Files: knowledge/work/c464_tfs_75th_census.txt, c464_75th_page.html, c464_yolo_page.html, c464_lab_search.html, c464_cdx_75th.json, c464_cdx_80th.json, c464_cdx_credenal.json, c464_cdx_1132.json, c464_cdx_80th_mijnbaard.json, c389_recheck_2026-11-27_fi.json, c389_oil_all_retry_fi.json, c389_balm_window_retry_fi.json.
+
+## (464) TFS 75th anniversary "Witch Hazel & Oak" — RESOLVED, product real + live
+
+Retail (La Barbería Shop, live 2026-11-27):
+- Product page: https://www.labarberiashop.com/es/inicio/1132-jabon-de-afeitar-tfs-75-aniversario-witch-hazel-oak-150-ml-8004214001916.html
+- Title: "Jabón de Afeitar TFS 75º aniversario Witch Hazel & Oak, 150 ml"; code 01916; EAN 8004214001916; €15.90; DISPONIBLE (in stock); 1 review, 5.0/5.
+- Copy: "Creado para conmemorar el 75 aniversario de la marca italiana TFS. Su excepcional formulación, elaborado con manteca de Cupuaçu, Mango y Karité y extracto de Hamamelis..."
+- Format: soft shaving soap / firm shaving cream, 150 ml, vegetable formula, no animal fat.
+- INCI (published on page): Aqua, Stearic Acid, Cocos Nucifera Oil, Mangifera Indica Seed Butter, Theobroma Grandiflorum Seed Butter (cupuaçu), Butyrospermum Parkii Butter, Potassium Hydroxide, Parfum, Hamamelis Virginiana Leaf Extract, Sodium Hydroxide, Alpha-Hexylcinnamaldehyde, Linalool, Geraniol.
+- Scent (YOLO comparison table + product page): oak, patchouli, sandalwood, clove, musk, floral/ozonic notes — "woody and balsamic", fresh + woody + balsamic + lightly spiced. NOT an almond scent.
+- PrestaShop metadata on the live page: "date_add":"2020-07-30 10:49:03", "date_upd":"2026-10-01 17:14:52". Control: YOLO on the same store has date_add 2023-11-08 — dates are product-specific, not a migration artifact. So the 75th was listed 2020-07-30 → the 75th anniversary year is 2020.
+
+Dataset census (full corpus, sotd_20*_full.json, 241,760 rows, max 2026-11-25; knowledge/work/c464_tfs_75th_census.txt):
+- Exactly 2 soap-field rows, both Maffaxxx, both Oct 2021:
+  - 2021-10-29: "TFS 75° witch hazel & oak WTG, rice starch baby powder ATG"
+  - 2021-10-31: "TSF 75 Witch hazel & oak" (TSF = TFS typo)
+- No other "witch hazel & oak" rows anywhere (the 2022 hits are Stirling Duke / PAA Oakmoss false positives).
+- Corroboration: B&B "Overlooked Soaps" thread 639509, post #95 (12915060, ~2025 by post-ID/attachment numbering; text fetch shows no post dates): "As is their 75th anniversary release. The witch hazel and oak [photo] I have a tub of this soap. It has some very unique ingredients which TFS doesn't use in their other soaps like Capuccu Butter, and is a much more nourishing soap base than the old school Razorock soap..." — firsthand ownership + the cupuaçu-butter distinction, matching the La Barbería INCI.
+
+Catalog: NO 75th entry exists in catalog_merged/*.json (checked 2026-11-27; the '75'/'witch' hits are Stirling/Thayers false positives). Entry OWED: soap/TFS 75th anniversary Witch Hazel & Oak, 150 ml, evidence = La Barbería listing + 2 dataset rows. Fold rules: "TSF 75 Witch hazel & oak" (Maffaxxx typo) → this entry; "TFS 75°" = the anniversary marker, never a size.
+
+## Founding year — CORRECTED 1946 → 1945 (supersedes the 17:06-run pin)
+
+The 1946 pin's anchors collapse on re-examination:
+1. BdF "70 jaar" set in the Forti Sensazioni category's first capture 2016-03-19: the set was STILL listed in the 2023-03-29 capture (product_lines.md Forti entry) — a 70th-anniversary set listed 7 years after the anniversary proves nothing about which year was the 70th. If founded 1945, the 70th was 2015 and the set simply stayed listed. Anchor RETIRED.
+2. Credenal "76th" with assumed 2022 launch: CIRCULAR — the 2022 launch date was computed from 1946 (product_lines.md: "Launch 2022 (1946 + 76)"). The TESC Credenal page itself gives no launch year, and its first Wayback capture is 2025-05-23 (useless for launch). Anchor RETIRED. Corrected Credenal launch: 2021 (1945 + 76).
+3. TESC product pages (Credenal, Calypso) literally say "started out as a small shaving company in post-war Turin, 1946" — verbatim re-read 2026-11-27. But TESC's OWN brand page says "Post-war Turin, 1945". Same retailer contradicts itself; the product-page blurb is the outlier text, not a second source.
+
+Evidence FOR 1945 (now five legs):
+- (a) 75th product listed 2020-07-30 (La Barbería date_add, control-verified) → 75th = 2020 → founded 1945.
+- (b) 80th-anniversary product first Wayback-captured 2025-10-07 (supersafetyrazors.com page; CDX c464_cdx_80th.json, 4 captures, earliest 2025-10-07) → 80th = 2025 → founded 1945. A maker does not sell an 80th-anniversary soap a year before the anniversary; the Saponificio Varesino 80th pattern (presented at Esxence 2025, in the anniversary year) is the norm.
+- (c) TESC brand page: "Post-war Turin, 1945".
+- (d) shaving.ie: "crafting soaps and shaving creams since 1945".
+- (e) HairMaker Mandorla page: "In Turin, in 1945...".
+- (f) Super Safety Razors 80th copy: "Since 1945" (same page as (b)).
+- The 80th also exists at a second retailer (mijnbaard.nl, €15.95; mentions a "TFS Aftershave 80th Anniversary" — new lead (466)); its CDX is empty (no captures), no date.
+
+CORRECTION: record founded 1945 (established-with-caveat: retailer secondary + two dated product anchors). The lineages.md "never cite 1945" instruction is SUPERSEDED — cite 1945; never cite the TESC product-page "1946" blurb for the founding year. Downstream: Credenal 76th launched 2021 (not 2022); the 75th launched 2020; the 80th launched 2025.
+Residual: no maker-side founding-year statement has ever surfaced (maker site parked); a dated maker bio would firm it further. The "1946" reading survives only as TESC's product-page blurb text — do not delete the note that it exists, so validators aren't confused when they read a TESC product page.
+
+## (465) Paola Barile — granddaughter or niece? RESOLVED (maker-copy reading)
+
+- Maker-supplied "About TFS" text, reproduced verbatim in THREE places: Nordic Shaving brand page ("now his grand-daughter, Paola Barile runs the operation"), TESC brand page ("subsequently his granddaughter Paola Barile who makes the soaps today"), B&B Divino thread 561844 (quotes the same text verbatim). One copy family, three reproductions — effectively one telling, but it is the MAKER's own history text.
+- Lone dissent: Sharpologist Classic Almond review (2024-09-20, updated 2024-10-15), verbatim: "The business continued over the years and has been handed down three generations: first the daughter, Gabriella Tcheon, and most recently a niece, Paola Barile." A paraphrase by the reviewer, not a quote.
+- Mechanism hypothesis (LEAD-grade, unproven): Italian "nipote" means BOTH grandchild and niece/nephew — Sharpologist likely rendered the Italian "nipote" as "niece" while the maker copy renders it "granddaughter". No Italian original surfaced in search ("Paola Barile" + nipote returns only the English pages above), so the hypothesis stays a lead.
+- Resolution: record GRANDDAUGHTER as the maker-copy reading (established-with-caveat); keep Sharpologist's "niece" noted as a lone dissent. Residual narrow lead: a direct maker interview/bio naming the relationship would close it definitively.
+- Note: the 23:06 run's lineages.md line ~7838 ("now niece Paola Barile") and line ~8589 ("granddaughter Paola Barile") contradiction is resolved in favor of 8589.
+
+## (389) recheck — STILL OPEN (fi run)
+- balm_all 14 captures latest 2025-06-20; oil_all 16 captures latest 2025-07-26 (retry after first-attempt CDX failure; IA "Temporarily Offline" flapped twice this run).
+- balm_window + oil_window Jul 8 → Nov 27, 2026: BOTH EMPTY (balm_window retry returned []).
+- Controls: balm 2025 = 2, oil 2025 = 3. Bracket stands (2025-06-20 → 2026-11-27), Jul 8 remains the working attribution.
+
+## (374) recheck
+- Field-scoped case-sensitive \bAH\b = 0; zero genuine AH uses stands. Dataset unchanged (241,760 rows, max 2026-11-25).
+
+## (379) — NOT YET DUE
+- TBS Black Friday Mystery Free Gift still listed + avail (published 2026-11-24T13:48:52Z). Verdict due after Nov 28.
+
+## Watches — ZERO flips (fh→fi)
+- All counts unchanged: B&M 86/42; CL 12/12, same four TBD titles, all avail $70/2 oz (samples $4); BlackShip 74/66, latest created still 2026-11-25T21:43:55; BattleBros 11/10, Non US $16.20, zero BattleSisters; HoM 70/66; TBS 218/164; NA 1,302/627; Maggard 3,132/2,475. All 27 fi files verified, all HTTP 200 (several first-attempt 429s retried clean; fetch ~12 min). B&M bulk updated_at 2026-11-27T02:08:43-05:00 — another Shopify bulk touch.
+
+## Rechecks (fi snapshots)
+- (235) Lavanille soap/splash/sample avail, EdT/balm/HB out; (239) FG splash avail, FMM HB out; (259) LAV HB False; (303) HoM Sonder soap + EdP avail; (274) Merkur 46C still absent (23 Merkur handles); (181) Seaforth zero; (152) deo/lip zero; (396) MR14 kit listed + avail; (397) Scots Pine splash sold out, balm + sheep soap avail; (398)/(399) CF 0 / SR Scott Street [] — exit holds; (404) CF beard balm stick zero-use watch stands; (421) FG + LGC HB still out, no restock. NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+- (260) TTS cert 000 + DNS sinkhole (198.18.74.47) — uncheckable here; (229) Relic 000 + DNS sinkhole (198.18.74.48) — uncheckable, flapping. Neither is a site-death signal.
+
+## DATASET
+- 241,760 rows, max thread_date 2026-11-25 (unchanged). Notes-mining slice ≥ 2026-11-25: 44 rows, 0 pattern hits. Next slice ≥ 2026-11-25.
+
+## NEW NARROW LEADS
+- (c4-narrow-466) TFS 80th Aftershave — mijnbaard.nl's 80th soap page mentions a "TFS Aftershave 80th Anniversary"; does it exist as a product (splash? balm?), and at which retailers? Also pin the 80th soap's launch month (first capture Oct 7, 2025 is an upper bound only).
+- (c4-narrow-467) La Barbería 75th CDX — IA returned "Temporarily Offline" twice this run (503 + 000); retry the 1132 wildcard CDX for a first-capture bracket as a second confirmation of the Jul 2020 listing.
+- (c4-narrow-468) Credenal launch year — confirm 2021 directly with a dated 2021 listing (the 2021 date now follows from 1945+76; TESC CDX first capture 2025-05-23 is useless).
+- (c4-narrow-469) B&B Overlooked Soaps post #95 date — text fetch shows no post dates; a live-browser read could date the firsthand 75th ownership post (post-12915060).
+- (c4-narrow-470) TESC product-page "1946" blurb — same retailer's brand page says 1945; the blurb text ("started out as a small shaving company in post-war Turin, 1946") is the outlier. No action needed beyond the founding-year correction, but validators hitting a TESC product page will see 1946 — the knowledge base now explains why.

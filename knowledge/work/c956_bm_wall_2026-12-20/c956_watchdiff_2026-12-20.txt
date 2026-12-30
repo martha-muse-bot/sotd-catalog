@@ -1,0 +1,99 @@
+== (e) CL Parfums ==
+CL: old 12 new 12; any-avail 12->12; all-avail 12->12
+  added: []
+  removed: []
+  admiral-eau-de-toilette: Admiral Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  cant-stand-the-rain-eau-de-toilette: Can't Stand the Rain Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  confluence-eau-de-toilette: Confluence Eau de Toilette | TBD=False | avail=True | price=['75.00', '5.00']
+  envoi-eau-de-toilette: Envoi Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  fragrance-sampler-kit-eau-de-toilette-and-parfum-extrait: Fragrance Sampler Set | TBD=False | avail=True | price=['25.00']
+  gift-card: Gift Card | TBD=False | avail=True | price=['10.00', '25.00', '50.00', '100.00', '150.00']
+  la-petite-prairie-eau-de-toilette: La Petite Prairie Eau de Toilette | TBD=False | avail=True | price=['75.00', '5.00']
+  lost-valley-eau-de-toilette: Lost Valley Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  rose-santal-eau-de-toilette: Rose Santal Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  sunrise-on-lasalle-eau-de-toilette: Sunrise on LaSalle Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  treget-eau-de-toilette: Treget Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  weinstrasse-eau-de-toilette-preview-sample: Weinstrasse Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+== (756) Stirling ==
+Stirling: old 850 new 850; any-avail 822->822; all-avail 808->808
+  added: []
+  removed: []
+-- Goron Spice five formats --
+  goron-spice-shave-soap-3oz: (True, ['10.15'])
+  goron-spice-aftershave-splash-2oz: (True, ['10.15'])
+  goron-spice-eau-de-toilette-cologne: (True, ['25.15'])
+  goron-spice-bath-soap: (False, ['4.35'])
+  goron-spice-post-shave-balm: (True, ['8.95'])
+-- BF2026 bath soaps --
+  liguria-bath-soap: False
+  goron-spice-bath-soap: False
+  yue-bath-soap: False
+  rejuvenation-bath-soap: False
+  senescence-bath-soap: False
+  verbena-bath-soap: True
+  peffercorn-bath-soap: True
+  mellon-bath-soap: True
+  brutish-bath-soap: True
+-- (844) Eggnog --
+  eggnog-aftershave-splash: True
+  eggnog-shave-soap: True
+-- (849) SB-129 --
+  sb-129-eau-de-toilette: (True, ['27.95', '5.20'], 'SB-129 - Eau de Toilette (Cologne)')
+  sb-129-shave-soap: ABSENT (delisted)
+  sb-129-aftershave-splash: ABSENT (delisted)
+-- Discontinued tag set --
+  '2026 Discontinued Products' tag: 7: ['arkadia-solid-cologne', 'campania-solid-cologne', 'dunshire-eau-de-toilette', 'eggnog-aftershave-splash', 'eggnog-shave-soap', 'ozark-mountain-solid-cologne', 'the-fresher-solid-cologne']
+  any discontinued-containing tag: 8: ['agar-shave-soap', 'arkadia-solid-cologne', 'campania-solid-cologne', 'dunshire-eau-de-toilette', 'eggnog-aftershave-splash', 'eggnog-shave-soap', 'ozark-mountain-solid-cologne', 'the-fresher-solid-cologne']
+-- price check: Stirling oil/balm (389 context) --
+  executive-man-beard-pre-shave-oil: (['14.95'], True)
+  executive-man-post-shave-balm: (['9.95'], True)
+  sandalwood-beard-pre-shave-oil: (['14.95'], True)
+  sandalwood-post-shave-balm: (['9.95'], True)
+== (846) Scent Descriptions ==
+  new size: 615190
+  vs ../c953_bf2026_2026-12-19/c953_scent_desc.html: size 615187 -> 615190; identical=False
+    --- 
+    +++ 
+    @@ -412,7 +412,7 @@
+         window.addEventListener('load', asyncLoad, false);
+       }
+     })();</script>
+    -<script id="__st">var __st={"a":21980751,"offset":-21600,"reqid":"d78469bc-bd85-409d-a06e-87a9d6f01ac4-1797736389","pageurl":"www.stirlingsoap.com\/pages\/scent-descriptions","s":"pages-91060568232","u":"ec3b61d515c2","p":"page","rtyp":"page","rid":91060568232};</script>
+    +<script id="__st">var __st={"a":21980751,"offset":-21600,"reqid":"59e41de4-2611-4885-b35d-5e9f603a7b04-1797757662","pageurl":"www.stirlingsoap.com\/pages\/scent-descriptions","s":"pages-91060568232","u":"83d97282a597","p":"page","rtyp":"page","rid":91060568232};</script>
+     <script>window.ShopifyPaypalV4VisibilityTracking = true;</script>
+     <script id="captcha-bootstrap">!function(){'use strict';const t='contact',e='account',n='new_comment',o=[[t,t],['blogs',n],['comments',n],[t,'customer']],c=[[e,'customer_login'],[e,'guest_login'],[e,'recover_customer_password'],[e,'create_customer']],r=t=>t.map((([t,e])=>`form[action*='/${t}']:not(
+     <script integrity="sha256-FYHzja/5XSmzkjz6zHj7s4rACJGFuVoYZdumgoO2Ecs=" data-source-attribution="shopify.loadfeatures" defer="defer" src="//www.stirlingsoap.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js" crossorigin="anonymous"></script>
+    @@ -459,7 +459,459 @@
+     <script id="shopify-cfh-end">window.performance && window.performance.mark && window.performance.mark('shopify.content_for_header.end');</script>
+     
+       <script src="//www.stirlingsoap.com/cdn/shop/t/37/assets/theme.js?v=77167323714411244521778700283" defer="defer"></script>
+    -<!-- BEGIN app block: shopify://apps/blockify-fraud-filter/blocks/app_embed/2e3e0ba5-0e70-447a-9ec5-3bf76b5ef12e --><link href="https://cdn.shopify.com/extensions/01a28887-619f-7f48-892c-36ec2b5e22f9/main-c7aafe9-b22/assets/ip-blocker-embed.min.js" as="script" type="text/javascript" rel="preload">
+    +<!-- BEGIN app block: shopify://apps/consentmo-gdpr/blocks/ada_compliance/4fbe573f-a377-4fea-9801-3ee0858cae41 -->
+    +<!-- END app block --><!-- BEGIN app block: shopify://apps/consentmo-gdpr/blocks/gdpr_cookie_consent/4fbe573f-a377-4fea-9801-3ee0858cae41 -->
+    +<link rel="preconnect" href="https://app.consentmo.com" crossorigin data-csm-preconnect="app">
+    +<link rel="dns-prefetch" href="https://workers.consentmo.com" data-csm-preconnect="workers">
+    +<link rel="dns-prefetch" href="https://storage.consentmo.com" data-csm-preconnect="storage"><script data-csm-layout-prefetch-loader>
+    +(function () {
+    +  try {
+    +    var layouts = {
+    +      banner: "https:\/\/cdn.shopify.com\/extensions\/01a28995-5ef2-7da0-9c93-12f9a71ce762\/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889\/assets\/layout-cookie-bar.consentmo.js",
+    +      dialog: "https:\/\/cdn.shopify.com\/extensions\/01a28995-5ef2-7da0-9c93-12f9a71ce762\/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889\/assets\/layout-cookie-dialog.consentmo.js",
+    +      box: "https:\/\/cdn.shopify.com\/extensions\/01a28995-5ef2-7da0-9c93-12f9a71ce762\/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889\/assets\/layout-cookie-box.consentmo.js",
+    +      smart: "https:\/\/cdn.shopify.com\/extensions\/01a28995-5ef2-7da0-9c93-12f9a71ce762\/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889\/assets\/layout-cookie-smart-banner.consentmo.js",
+    +      mobile: "https:\/\/cdn.shopify.com\/extensions\/01a28995-5ef2-7da0-9c93-12f9a71ce762\/gdpr-backpack-1015-d67207de3ded1fa7e32a0118376885b058adedd46e623615d4cfbf33e6ad2889\/assets\/layout-mobile-cookie-bar.consentmo.js"
+    +    };
+    +    var wanted = Object.keys(layouts);
+    +    try {
+    +      var raw = localStorage.getItem('gdprCache');
+    +      var cache = raw ? JSON.parse(raw) : null;
+    +      var settings = cache && cache.getCookieConsentSettings;
+    +      if (typeof settings === 'string') settings = JSON.parse(settings);
+    +      var barType = settings && settings.bar_type;
+    +      if (barType === 'banner' || barType === 'dialog' || barType === 'box' || barType === 'smart') {
+    +        wanted = [barType];
+    +        var nativeMobile = settings.native_mobile_view;
+== (919)/(925) La Barberia ==
+  5.11 soap: avail=('OutOfStock', '?', '2026-12-11', 'https://www.labarberiashop.com/es/jabones-afeitar/1785-jabon-de-afeitar-tfs-511-150-ml-8004214002715.html')
+  5.11 AS: avail=('InStock', '?', '2026-12-17', 'https://www.labarberiashop.com/en/pre-post-shave/1786-tfs-511-aftershave-lotion-100-ml-8004214002722.html')
+  75th soap: avail=('InStock', '?', '2026-10-01', 'https://www.labarberiashop.com/en/home/1132-tfs-75th-anniversary-witch-hazel-oak-shaving-soap-150-mlr-8004214001916.html')
+  75th AS: avail=('OutOfStock', '?', '2026-08-13', 'https://www.labarberiashop.com/en/pre-post-shave/1133-tfs-75-anniversary-aftershave-witch-hazel-oak-100ml-8004214001923.html')

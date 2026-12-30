@@ -1,0 +1,141 @@
+# (c4-narrow-221) — other seven B&M Hand & Body scents' formula eras
+Run 2026-11-19 ~01:06 CST. Evidence note.
+
+## Question
+The other seven Hand & Body scents (Fougère Gothique, Mûir(e) Wood, Cheshire,
+Spice, Waves, Full Measure of Man, Aleppo — created 2021–2026) — launched
+straight into the current formula, or did any pass through tallow/goat?
+Method per the 15:06/17:06/21:06 runs: the INCI tail governs (body copy is
+fossil); live-page metafield INCI for the current formula; Wayback captures
+for eras. Note the 2024-era INCI spells the milk "Cocos Nucifera (Coconut)
+Milk" (botanical form); by Nov 2024 the maker simplified it to plain
+"Coconut Milk" (FMM 2024-09-13 botanical vs 2024-11-03 plain — same
+formula, wording edit only).
+
+## Live pages (2026-11-19, curl -L, browser UA; files hb221_<slug>.html)
+All seven live-confirmed COCONUT except Aleppo (different product, see below):
+- Waves (created 2021-02-12): Coconut Milk 11 / Goat Milk Powder 0
+- Full Measure of Man (2021-02-12): 11/0
+- Spice (2022-01-28): 11/0
+- Cheshire (2022-04-12): 11/0
+- Mûir(e) Wood (2022-09-19): 11/0
+- Fougère Gothique (2025-06-28): 16/0 (INCI in JSON-escaped metafield)
+- Aleppo / Relic Soaps (2026-07-14): INCI "Olive Oil, Laurel Berry Oil,
+  Water, Sodium Hydroxide" — a true Aleppo soap, NOT the B&M formula.
+  Meta description: "Cured for two full years in Turkey and imported to the
+  US by our friends at Relic Soaps". Only ONE Relic product on the B&M
+  store (86-product snapshot 2026-11-18bs). Brand of record = Relic Soaps
+  (B&M is the retailer); never fold into a B&M Hand & Body entry.
+  Dataset "Aleppo soap" rows (56) are all generic preshave Aleppo bars
+  (whollykaw, Greyzer, geneaut) — no B&M Aleppo strings.
+
+## CORRECTION to the item's premise
+The item said the seven were "created 2021–2026, after the tallow era".
+WRONG for Waves and Full Measure of Man: both created 2021-02-12, and the
+tallow era was still running then (Seville switched tallow→goat only in
+(2021-06-16, 2021-11-28]).
+
+## Launch formulas (Wayback id_ reads; files hb221_<scent>_<date>.html)
+- Waves 2021-03-04 (3 wks after creation): TALLOW. INCI "Tallow (Beef),
+  Water, Coconut Oil, Sodium Hydroxide, Castor Oil, Glycerin, Shea Butter,
+  Fragrance, Vitamin E". 5.25 oz. Goat 0, Coconut 0.
+- Full Measure of Man 2021-03-04 (3 wks after creation): TALLOW, identical
+  INCI text. 5.25 oz.
+- Cheshire 2022-05-25 (6 wks after creation): GOAT. INCI ends "Goat Milk
+  Powder"; body copy "goat milk powder". 5.25 oz. Coconut 0, tallow 0.
+- Mûir(e) Wood 2022-09-27 (8 days after creation; published_at 2022-09-20):
+  GOAT. Same goat INCI. 5.25 oz.
+- Spice: NO launch-window capture (earliest 2023-04-02; 429, retry pending).
+  Launch formula unpinned from captures; strong inference = goat (by Jan
+  2022 Seville had switched to goat and the line was off tallow) — lead,
+  not established.
+- Fougère Gothique: single capture 2025-07-09 (11 days after creation; 429,
+  retry pending). Live page is coconut; created 2025-06-28, after every
+  other scent's coconut switch — launched straight into coconut (established
+  on live INCI + creation date; capture would only confirm).
+
+## Goat → coconut brackets (INCI-tail reads) — FINAL
+- Waves: goat 2024-09-13 (Goat Milk Powder ×6); coconut 2024-12-02 (plain
+  "Coconut Milk" ×8). Bracket (2024-09-13, 2024-12-02] — matches Bay Rum /
+  Cologne Russe exactly.
+- Full Measure of Man: goat 2024-05-26; coconut by 2024-09-13 ("Cocos
+  Nucifera (Coconut) Milk"); plain "Coconut Milk" by 2024-11-03. Bracket
+  (2024-05-26, 2024-09-13].
+- Cheshire: goat 2024-09-13; coconut 2025-01-19. Bracket (2024-09-13,
+  2025-01-19]. (2024-12-10 read 429'd — narrowing left as lead (223).)
+- Mûir(e) Wood: goat 2024-06-24; coconut by 2024-10-10 (plain wording);
+  2024-12-14 confirms. Bracket (2024-06-24, 2024-10-10].
+- Spice: goat 2023-04-02; coconut by 2024-11-03 (plain "Coconut Milk" ×6);
+  2025-01-16 confirms. Bracket (2023-04-02, 2024-11-03]. (2024-06-24 read
+  429'd twice — narrowing left as lead (222-sibling); see new leads.)
+- Fougère Gothique: launched coconut (see above).
+
+## Tallow → goat brackets (Waves / FMM) — FINAL
+- Waves: TALLOW 2021-03-04, 2021-08-05, 2021-10-19; GOAT 2022-07-02.
+  Bracket (2021-10-19, 2022-07-02].
+- FMM: TALLOW 2021-03-04, 2021-05-08, 2021-10-19; GOAT 2022-07-02.
+  Bracket (2021-10-19, 2022-07-02] — same window as Waves.
+- Both stayed tallow months after Seville's switch bracket (2021-06-16,
+  2021-11-28] opened: the tallow→goat change was per-scent and staggered,
+  never line-wide. Tallow-era INCI (identical on both): "Tallow (Beef),
+  Water, Coconut Oil, Sodium Hydroxide, Castor Oil, Glycerin, Shea Butter,
+  Fragrance, Vitamin E", 5.25 oz.
+
+## INCI wording note
+2024-era captures spell the milk "Cocos Nucifera (Coconut) Milk" (FMM
+2024-09-13); by Nov 2024 the maker simplified to plain "Coconut Milk"
+(FMM 2024-11-03, Waves 2024-12-02, Spice 2024-11-03, Muire 2024-10-10,
+Cheshire 2025-01-19) — wording edit only, same formula. Count "Coconut
+Milk" alone and a 2024 capture reads 0; always also grep the botanical
+form. Body copy is fossil throughout ("brand new vegetable bar soap...
+goat milk powder" on the 2024-09-13 FMM capture while its INCI already
+says coconut) — INCI tail governs, as established.
+
+## (c4-narrow-221) VERDICT
+RESOLVED. Era map COMPLETE for all 12 B&M Hand & Body scents:
+- Six original scents: tallow → goat → coconut (brackets pinned Nov 18).
+- Waves + Full Measure of Man: tallow launch; tallow→goat (2021-10-19,
+  2022-07-02]; goat→coconut Waves (2024-09-13, 2024-12-02], FMM
+  (2024-05-26, 2024-09-13].
+- Cheshire, Mûir(e) Wood: goat launch; goat→coconut Cheshire (2024-09-13,
+  2025-01-19], Muire (2024-06-24, 2024-10-10].
+- Spice: goat by 2023-04-02 (launch formula unpinned, inference goat);
+  goat→coconut (2023-04-02, 2024-11-03].
+- Fougère Gothique: launched coconut (2025-06-28).
+- Aleppo: NOT a B&M formula product — Relic Soaps import, olive/laurel
+  INCI, brand of record Relic Soaps.
+Residual leads: (222) Spice launch formula (no pre-2023 capture; maker
+announcement / label photo); (223) Cheshire bracket narrowing (2024-12-08
+/ 2024-12-10 captures, Wayback 429); (224) FG launch capture 2025-07-09
+(4× 429); (225) Relic Soaps as a brand (who they are, other products);
+(226) the botanical→plain INCI wording change (metafield migration
+marker? low priority).
+
+## Watch rechecks this run (suffix bt, 2026-11-19)
+- (c4-narrow-220): FG + LGC Hand & Body STILL sold out in bt (both False,
+  same as bs) — ~26 h out; watch continues, one-week test not yet met.
+- (c4-narrow-181) Seaforth → HoM: zero hits in HoM bt (67 products).
+- (c4-narrow-152): zero deodorant/lip-balm handles in B&M bt (86 products).
+- Watches bs→bt: B&M 86/58→57 (ONE flip: Fougère Gothique EdP True→False);
+  CL 12/12, same four TBD titles all avail $70; Black Ship 66/55, latest
+  created 2026-06-14; Battle Brothers Non US $16.20 listed, zero
+  BattleSisters; HoM 67/64, Tusk 19 variants, Mull all sold out, Sonder/
+  K2 absent, Snippid brushes 0; NA 1,302/652, Figarose splash $27 avail /
+  soap sold out, Samhain splash sold out, B&M Hand & Body 11; Maggard
+  3,167, avail 2,537→2,536 (ONE routine flip: Proraso Green Tea & Oat
+  sensitive cream tube sold out, non-catalog). First fetch round 429'd
+  B&M/BlackShip/BattleBros/HoM/Maggard p1; retries after 45s spacing all
+  200 — space out watch fetches.
+
+## Other items touched this run
+- (c4-narrow-219) RESOLVED: B&B 600350 is a SINGLE-post thread — the
+  2026-11-19 05:11 UTC crawl shows only the Dec 25, 2020 SoftHeart Roam
+  review (41 lines), no replies; "Updated 2021-01-09" is an edit of the
+  same post. Balm-negative stands; nothing further to check.
+- (c4-narrow-203) still open, re-verified: YouTube video uqCPSnitwNQ page
+  carries only the thank-you description (crawled 2026-11-19 07:15 UTC);
+  Shave Dad journal has NO winner post (latest article Nov 16, 2026 Kid
+  Slugger; Oct 6 final post is the last Blizzard Battles entry). Verdict
+  remains video-only; live-browser transcript read is the only route.
+- Notes-mining slice ≥ 2026-11-17: dataset unchanged (241,408 rows, max
+  2026-11-17); 44 rows, 0 pattern hits.

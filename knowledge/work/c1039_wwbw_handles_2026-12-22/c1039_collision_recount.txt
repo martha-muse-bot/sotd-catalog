@@ -1,0 +1,7 @@
+corpus rows (deduped): 242991
+Nebula brush rows WITHOUT WWBW: 478 / 45 authors; years ['2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']
+  leading brand-ish prefixes: [('Declaration Grooming B14 “', 75), ('Aurora Grooming - W_E', 46), ('Declaration', 44), ('[Declaration Jefferson', 36), ('Declaration Brushworks', 34), ('Declaration Jefferson', 23)]
+Creamsicle brush rows WITHOUT WWBW: 22 / 5 authors; years ['2020', '2021', '2022', '2023', '2024']
+  leading brand-ish prefixes: [('Sawdust Creations Studio', 6), ('Unknown', 4), ('Sawdust Creations', 4), ('Declaration Grooming Orange', 3), ('Declaration Grooming &quot;', 2), ('Declaration Grooming  Jefferson “', 2)]
+Monsoon brush rows WITHOUT WWBW: 0 / 0 authors; years []
+  leading brand-ish prefixes: []

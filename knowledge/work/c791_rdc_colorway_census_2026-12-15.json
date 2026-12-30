@@ -1,0 +1,1028 @@
+{
+ "rows": 2297,
+ "authors": 50,
+ "quoted": {
+  "Brainard": {
+   "rows": 13,
+   "authors": [
+    "KerblimeySkal"
+   ],
+   "first": "2024-11-24",
+   "last": "2026-10-31"
+  },
+  "Nebulagance": {
+   "rows": 97,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2024-12-24",
+   "last": "2026-11-30"
+  },
+  "Stardust": {
+   "rows": 70,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2024-12-27",
+   "last": "2026-11-25"
+  },
+  "A 2023 Lather Games Story": {
+   "rows": 9,
+   "authors": [
+    "OnionMiasma"
+   ],
+   "first": "2025-02-01",
+   "last": "2026-10-30"
+  },
+  "Bogues": {
+   "rows": 27,
+   "authors": [
+    "putneycj3"
+   ],
+   "first": "2025-10-08",
+   "last": "2026-07-22"
+  },
+  "Mackie": {
+   "rows": 3,
+   "authors": [
+    "Impressive_Donut114"
+   ],
+   "first": "2026-01-23",
+   "last": "2026-01-28"
+  },
+  "Ribbed FYP": {
+   "rows": 23,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2026-02-28",
+   "last": "2026-12-10"
+  },
+  "High Mountain Rex": {
+   "rows": 9,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2026-02-28",
+   "last": "2026-05-06"
+  },
+  "Reznor": {
+   "rows": 36,
+   "authors": [
+    "loudmusicboy"
+   ],
+   "first": "2026-04-16",
+   "last": "2026-12-05"
+  },
+  "1994 Jacket": {
+   "rows": 14,
+   "authors": [
+    "gcgallant"
+   ],
+   "first": "2026-04-21",
+   "last": "2026-11-30"
+  },
+  "Riverbend Walnut": {
+   "rows": 1,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-05-07",
+   "last": "2026-05-07"
+  },
+  "Cupcake, Destroyer of Worlds": {
+   "rows": 6,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-05-07",
+   "last": "2026-09-06"
+  },
+  "Tidal": {
+   "rows": 1,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-05-20",
+   "last": "2026-05-20"
+  },
+  "Resilience": {
+   "rows": 5,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-06-07",
+   "last": "2026-11-23"
+  },
+  "Interplanetary": {
+   "rows": 15,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-07-03",
+   "last": "2026-10-21"
+  },
+  "Trench Line": {
+   "rows": 15,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2026-07-13",
+   "last": "2026-11-26"
+  },
+  "Bad Dino": {
+   "rows": 31,
+   "authors": [
+    "putneycj3"
+   ],
+   "first": "2026-08-01",
+   "last": "2026-10-09"
+  },
+  "Atlas": {
+   "rows": 2,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-10-04",
+   "last": "2026-10-25"
+  },
+  "INTERPLANETARY": {
+   "rows": 1,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-10-22",
+   "last": "2026-10-22"
+  },
+  "Kodak": {
+   "rows": 3,
+   "authors": [
+    "bmac92"
+   ],
+   "first": "2026-11-25",
+   "last": "2026-11-27"
+  }
+ },
+ "dash": {
+  "Emerald Peak": {
+   "rows": 18,
+   "authors": [
+    "BossHoggins10"
+   ],
+   "first": "2024-11-01",
+   "last": "2024-11-19"
+  },
+  "Tattoo": {
+   "rows": 48,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-11-01",
+   "last": "2026-10-13"
+  },
+  "Barista": {
+   "rows": 14,
+   "authors": [
+    "brokenjaw622"
+   ],
+   "first": "2024-11-02",
+   "last": "2026-11-28"
+  },
+  "Pinkneous": {
+   "rows": 8,
+   "authors": [
+    "brokenjaw622"
+   ],
+   "first": "2024-12-01",
+   "last": "2026-05-08"
+  },
+  "Blue Steel Jeffaux": {
+   "rows": 12,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-01",
+   "last": "2026-08-12"
+  },
+  "Lowrider": {
+   "rows": 10,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-07",
+   "last": "2026-06-24"
+  },
+  "Phoenix": {
+   "rows": 1,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-08",
+   "last": "2024-12-08"
+  },
+  "Embered Phoenix": {
+   "rows": 29,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-09",
+   "last": "2026-09-12"
+  },
+  "Carnival": {
+   "rows": 2,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-14",
+   "last": "2026-06-17"
+  },
+  "Forest Wood": {
+   "rows": 9,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2024-12-16",
+   "last": "2026-07-23"
+  },
+  "Nebulagance": {
+   "rows": 1,
+   "authors": [
+    "snoo-ting"
+   ],
+   "first": "2024-12-23",
+   "last": "2024-12-23"
+  },
+  "Jetson": {
+   "rows": 16,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2025-01-27",
+   "last": "2026-07-13"
+  },
+  "322": {
+   "rows": 25,
+   "authors": [
+    "brokenjaw622"
+   ],
+   "first": "2025-02-15",
+   "last": "2026-11-22"
+  },
+  "Blue Flame Raptor Synthetic": {
+   "rows": 6,
+   "authors": [
+    "Crossan1983"
+   ],
+   "first": "2025-03-04",
+   "last": "2025-03-25"
+  },
+  "G5C](https://imgur.com/a/SARAeWc)": {
+   "rows": 9,
+   "authors": [
+    "schontzm"
+   ],
+   "first": "2025-05-01",
+   "last": "2025-07-29"
+  },
+  "Aftermath": {
+   "rows": 108,
+   "authors": [
+    "tsrblke"
+   ],
+   "first": "2025-05-14",
+   "last": "2026-12-04"
+  },
+  "Blue Flame Raptor Synthetic $PREMIUMPLAST": {
+   "rows": 1,
+   "authors": [
+    "Crossan1983"
+   ],
+   "first": "2025-06-01",
+   "last": "2025-06-01"
+  },
+  "Cirrostratus w./ AP Shave Co. Cashmere 28": {
+   "rows": 4,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2025-06-01",
+   "last": "2025-07-08"
+  },
+  "Osmosis": {
+   "rows": 1,
+   "authors": [
+    "Lathered_Yeti"
+   ],
+   "first": "2025-06-16",
+   "last": "2025-06-16"
+  },
+  "Cirrostratus w./ AP Shave Co. Cashmere Sy": {
+   "rows": 1,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2025-06-28",
+   "last": "2025-06-28"
+  },
+  "Cirrostratus w./ AP Shave Co. Cashmere.": {
+   "rows": 2,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2025-07-15",
+   "last": "2025-07-23"
+  },
+  "APSC Independent Fan": {
+   "rows": 1,
+   "authors": [
+    "josiguuh"
+   ],
+   "first": "2025-07-26",
+   "last": "2025-07-26"
+  },
+  "APSC Cashmere Bulb": {
+   "rows": 2,
+   "authors": [
+    "josiguuh"
+   ],
+   "first": "2025-07-27",
+   "last": "2025-07-28"
+  },
+  "DSCosmetic Plisoft Boar": {
+   "rows": 1,
+   "authors": [
+    "josiguuh"
+   ],
+   "first": "2025-07-30",
+   "last": "2025-07-30"
+  },
+  "APSC G5C": {
+   "rows": 1,
+   "authors": [
+    "josiguuh"
+   ],
+   "first": "2025-07-31",
+   "last": "2025-07-31"
+  },
+  "X": {
+   "rows": 31,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2025-08-01",
+   "last": "2025-08-31"
+  },
+  "Glacial Grove": {
+   "rows": 39,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2025-09-07",
+   "last": "2026-12-14"
+  },
+  "Cirrostratus w./ AP Shave Co. Cashmere Fa": {
+   "rows": 5,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2025-09-09",
+   "last": "2025-11-21"
+  },
+  "Leo": {
+   "rows": 5,
+   "authors": [
+    "frankieIVfingers"
+   ],
+   "first": "2025-09-11",
+   "last": "2026-07-03"
+  },
+  "G5C": {
+   "rows": 13,
+   "authors": [
+    "TheStallionPartThree",
+    "schontzm"
+   ],
+   "first": "2025-09-12",
+   "last": "2026-07-20"
+  },
+  "Pastime": {
+   "rows": 71,
+   "authors": [
+    "tsrblke"
+   ],
+   "first": "2025-09-23",
+   "last": "2026-11-21"
+  },
+  "Cirrostratus w./ Cashmere Fan": {
+   "rows": 1,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2025-12-18",
+   "last": "2025-12-18"
+  },
+  "G5C Synthetic": {
+   "rows": 3,
+   "authors": [
+    "schontzm"
+   ],
+   "first": "2025-12-19",
+   "last": "2025-12-31"
+  },
+  "Afschuwelijk": {
+   "rows": 30,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-01-15",
+   "last": "2026-10-08"
+  },
+  "Envy": {
+   "rows": 19,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-02-01",
+   "last": "2026-05-03"
+  },
+  "Ester": {
+   "rows": 1,
+   "authors": [
+    "SamIAmShepard"
+   ],
+   "first": "2026-02-04",
+   "last": "2026-02-04"
+  },
+  "Winter Fallout": {
+   "rows": 12,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-02-07",
+   "last": "2026-10-06"
+  },
+  "Tidal (": {
+   "rows": 1,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-02-08",
+   "last": "2026-02-08"
+  },
+  "Rook": {
+   "rows": 4,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-02-18",
+   "last": "2026-06-13"
+  },
+  "Tidal": {
+   "rows": 14,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-02-26",
+   "last": "2026-10-09"
+  },
+  "Wenge & Wire": {
+   "rows": 16,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-02-28",
+   "last": "2026-11-18"
+  },
+  "Cirrostratus": {
+   "rows": 1,
+   "authors": [
+    "socialkittielynx"
+   ],
+   "first": "2026-03-03",
+   "last": "2026-03-03"
+  },
+  "Wenge & Wire DinoBoar": {
+   "rows": 3,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-03-09",
+   "last": "2026-03-24"
+  },
+  "Quench": {
+   "rows": 5,
+   "authors": [
+    "johnnyxcupcake"
+   ],
+   "first": "2026-03-13",
+   "last": "2026-03-25"
+  },
+  "Blizzard Beach": {
+   "rows": 1,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-03-13",
+   "last": "2026-03-13"
+  },
+  "Intergalactic / 26 mm Pure Bliss": {
+   "rows": 13,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-03-13",
+   "last": "2026-05-03"
+  },
+  "Yeti": {
+   "rows": 7,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-03-15",
+   "last": "2026-07-29"
+  },
+  "Interplanetary / 26 mm Pure Bliss": {
+   "rows": 28,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-03-25",
+   "last": "2026-09-21"
+  },
+  "Testing things": {
+   "rows": 14,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-06-01",
+   "last": "2026-10-14"
+  },
+  "Riverbend Walnut": {
+   "rows": 24,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-06-06",
+   "last": "2026-12-05"
+  },
+  "Spalted Bruise": {
+   "rows": 2,
+   "authors": [
+    "frankieIVfingers"
+   ],
+   "first": "2026-06-11",
+   "last": "2026-06-20"
+  },
+  "Unicorn": {
+   "rows": 9,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-06-19",
+   "last": "2026-10-15"
+  },
+  "Royal Glacier": {
+   "rows": 1,
+   "authors": [
+    "JoboozeRum"
+   ],
+   "first": "2026-06-30",
+   "last": "2026-06-30"
+  },
+  "High Mountain Rex": {
+   "rows": 7,
+   "authors": [
+    "AdWorried2804"
+   ],
+   "first": "2026-07-06",
+   "last": "2026-11-06"
+  },
+  "Ore": {
+   "rows": 14,
+   "authors": [
+    "AdWorried2804"
+   ],
+   "first": "2026-07-07",
+   "last": "2026-12-06"
+  },
+  "Raptor": {
+   "rows": 3,
+   "authors": [
+    "anchovie7468",
+    "partyman97_3"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-11-09"
+  },
+  "Chathogany/Manchuridon": {
+   "rows": 1,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-07-16",
+   "last": "2026-07-16"
+  },
+  "Chathogany": {
+   "rows": 3,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-07-24",
+   "last": "2026-10-27"
+  },
+  "Chathogany Manchuridon Badger": {
+   "rows": 3,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-07-31",
+   "last": "2026-09-26"
+  },
+  "I.S.T. Special": {
+   "rows": 11,
+   "authors": [
+    "Priusaurus"
+   ],
+   "first": "2026-08-01",
+   "last": "2026-08-28"
+  },
+  "Uranium Glass Seconds Handle": {
+   "rows": 1,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-09-03",
+   "last": "2026-09-03"
+  },
+  "Canyon Manchuridon Badger": {
+   "rows": 1,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-09-14",
+   "last": "2026-09-14"
+  },
+  "Jazz": {
+   "rows": 8,
+   "authors": [
+    "rocketk455"
+   ],
+   "first": "2026-09-18",
+   "last": "2026-12-09"
+  },
+  "Green Monster": {
+   "rows": 1,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-09-22",
+   "last": "2026-09-22"
+  },
+  "Fordite": {
+   "rows": 9,
+   "authors": [
+    "schontzm"
+   ],
+   "first": "2026-09-23",
+   "last": "2026-11-21"
+  },
+  "Big Green Monster": {
+   "rows": 8,
+   "authors": [
+    "coco_for_cocoapuffs"
+   ],
+   "first": "2026-10-01",
+   "last": "2026-12-12"
+  },
+  "Apshaveco G5C": {
+   "rows": 1,
+   "authors": [
+    "TheStallionPartThree"
+   ],
+   "first": "2026-10-01",
+   "last": "2026-10-01"
+  },
+  "Nebuloyalty Munchuridon": {
+   "rows": 1,
+   "authors": [
+    "Just_Bit2698"
+   ],
+   "first": "2026-10-06",
+   "last": "2026-10-06"
+  },
+  "Lisa Frank Handle": {
+   "rows": 1,
+   "authors": [
+    "hugbckt"
+   ],
+   "first": "2026-10-09",
+   "last": "2026-10-09"
+  },
+  "DinoBoar": {
+   "rows": 1,
+   "authors": [
+    "Just_Bit2698"
+   ],
+   "first": "2026-10-10",
+   "last": "2026-10-10"
+  },
+  "Tuxedo synth": {
+   "rows": 1,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12"
+  },
+  "Buzzcocks W/ Raptor Synth": {
+   "rows": 1,
+   "authors": [
+    "TheStallionPartThree"
+   ],
+   "first": "2026-10-12",
+   "last": "2026-10-12"
+  },
+  "Canyon": {
+   "rows": 3,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-10-14",
+   "last": "2026-11-17"
+  },
+  "REDACTED!<": {
+   "rows": 1,
+   "authors": [
+    "tomorrows_LG_today"
+   ],
+   "first": "2026-10-15",
+   "last": "2026-10-15"
+  },
+  "Merlin DinoBoar": {
+   "rows": 1,
+   "authors": [
+    "Just_Bit2698"
+   ],
+   "first": "2026-10-16",
+   "last": "2026-10-16"
+  },
+  "AFTERMATH WITH RAPTOR 26MM SYNTHETIC": {
+   "rows": 1,
+   "authors": [
+    "tsrblke"
+   ],
+   "first": "2026-10-22",
+   "last": "2026-10-22"
+  },
+  "Brunk Drush!<": {
+   "rows": 1,
+   "authors": [
+    "tomorrows_LG_today"
+   ],
+   "first": "2026-10-29",
+   "last": "2026-10-29"
+  },
+  "26 mm Oumo ST": {
+   "rows": 2,
+   "authors": [
+    "expoqeteer"
+   ],
+   "first": "2026-10-29",
+   "last": "2026-10-30"
+  },
+  "Purpadelic Hypnite": {
+   "rows": 23,
+   "authors": [
+    "tsrblke"
+   ],
+   "first": "2026-11-07",
+   "last": "2026-12-14"
+  },
+  "Canyon, Manchuridon": {
+   "rows": 1,
+   "authors": [
+    "Confident_Media_4304"
+   ],
+   "first": "2026-11-09",
+   "last": "2026-11-09"
+  },
+  "Purpadelic Hypnite With Dinoboar": {
+   "rows": 7,
+   "authors": [
+    "tsrblke"
+   ],
+   "first": "2026-12-05",
+   "last": "2026-12-11"
+  },
+  "Stone Horizon": {
+   "rows": 1,
+   "authors": [
+    "jbird996"
+   ],
+   "first": "2026-12-10",
+   "last": "2026-12-10"
+  }
+ },
+ "strings": {
+  "Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic": 106,
+  "Rad Dinosaur Creations - Pastime with High Mountain Rex 26mm Badger": 68,
+  "Rad Dinosaur Creations \u201cElsa\u201d w/ 24mm Semogue Mistura": 67,
+  "Rad Dino 27mm Rorschach Fan": 66,
+  "Rad Dinosaur Creations \"Nebulagance\" - TurnNShave Quartermoon 26mm Synthetic": 64,
+  "Rad Dinosaur Creations Borealis w/ V25 Fanchurian Knot": 59,
+  "Rad Dinosaur Creations \u201cGo Birds\u201d w/ 26mm Raptor synthetic": 51,
+  "Rad Dinosaur Creations \"Stardust\" - TurnNShave 26mm Shoat": 49,
+  "Rad Dinosaur Creations - Glacial Grove": 39,
+  "Rad Dinosaur Creations Gold Mine w/v19 Fanchurian Badger": 37,
+  "Rad Dinosaur Creations Ore-Not handle (#43) w/ AP Shave Co. 26mm Pure Bliss SHD Premium Synthetic Knot": 37,
+  "Rad Dinosaur Creations Buckeye Burl - Raptor knot 26mm Synthetic": 37,
+  "RadDinosaurCreations \u201cReznor\u201d w/26mm AP Shave Co G5C": 36,
+  "RadDinosaurCreations \"Reznor\" w/26mm G5C": 36,
+  "Rad Dinosaur Creations \"Nebulagance\" - TurnNShave Quartermoon 26mm synthetic": 33,
+  "Rad Dinosaur Creations - X-626 - 28mm Black Boarty": 31,
+  "Rad Dinosaur Creations w/ 26mm DinoBoar": 31,
+  "Rad Dinosaur Creations - Embered Phoenix - 24mm Semogue Mistura Mixed Knot": 29,
+  "Rad Dinosaur Creations - Interplanetary / 26 mm Pure Bliss": 28,
+  "Rad Dino Creations \"\"Bad Dino\"\" with DinoBoar": 28,
+  "Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic": 27,
+  "Rad Dinosaur Creations RAPTOR Synthetic": 26,
+  "Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot": 26,
+  "Rad Dinosaur Creations -322- RDC 26mm Raptor Synth": 25,
+  "Rad Dinosaur Creations - *Stars* w/ AP G5C Synthetic": 25,
+  "Rad Dinosaur Creations custom 26mm Manchuridon": 25,
+  "Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon": 23,
+  "Rad Dinosaur 26mm Soft Tux": 19,
+  "Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic": 19,
+  "Rad Dinosaur Creations Ocean Sky Rorasch 27mm": 18,
+  "Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger": 18,
+  "Rad Dinosaur Creations - Envy 26mm Boar": 18,
+  "Rad Dinosaur Creations Buckeye Burl with 26mm Raptor knot": 16,
+  "Rad Dinosaur Creations - Jetson - 25mm Muhle STF": 15,
+  "Rad Dinosaur Creations \"Trench Line\" - Manchuridon Two Band 26mm Badger": 15,
+  "Rad Dinosaur Creations -Barista- 26mm APSCO Synbad": 14,
+  "Rad Dinosaur Creations \"1994 Jacket\" w/ AP Shave Co  MiG 24mm Premium Hybrid": 14,
+  "Rad Dinosaur Creations \"Ribbed FYP\" - High Mountain Rex Silvertip 26mm Badger": 14,
+  "Rad Dinosaur Creations Jazz": 14,
+  "Rad Dinosaur Creations - Testing things - 26mm Tester knot": 14,
+  "Rad Dinosaur Creations - Emerald Peak w/ TnS v9 Tip": 13,
+  "Rad Dinosaur Creations - Intergalactic / 26 mm Pure Bliss": 13,
+  "Rad Dinosaur Creations - Afschuwelijk w/ DinoBoar": 13,
+  "Rad Dinosaur Creations Copper Inferno w/ Trotter T1": 12,
+  "AP Shave Co. G5C 26mm x Rad Dinosaur Creations \u201cAtlas\u201d Handle": 12,
+  "Rad Dinosaur Creations \u201cBleu Egg\u201d w/ 26mm High Mountain Rex": 12,
+  "Rad Dino Creations #1 \"Bogues\" w/26mm High Mountain Rex Silvertip Badger Fan Knot": 12,
+  "Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex": 12,
+  "Rad Dinosaur Creations \"Brainard\" w/ Chisel & Hound v25 Fanchurian 26mm": 11,
+  "Rad Dinosaur Creations \"Stardust\" - TurnNShave 26mm shoat": 11,
+  "Rad Dinosaur Creations  Blue Sky 26mm G5C Synthetic": 11,
+  "Rad Dinosaur Creations - *Emerald Peak* TnS v9 Tip Badger": 11,
+  "Rad Dino Creations #1 \"\"Bogues\"\" w/26mm High Mountain Rex Silvertip Badger Fan Knot": 11,
+  "Rad Dinosaur Creations - w/AP Shave Co. Cashmere 26mm Synthetic": 11,
+  "Rad Dinosaur Creations Merlin DinoBoar": 11,
+  "Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar": 11,
+  "Rad Dinosaur Creations - Ore-Not - Resin Handle (#43) w/ AP Shave Co. - Pure Bliss - 26mm SHD Synthetic Knot": 11,
+  "Rad Dinosaur Creations \u201cIndian Rosewood\u201d with 26mm HMW Badger": 11,
+  "Rad Dinosaur Creations - *Copper Inferno* w/ Trotter T1 Badger": 10,
+  "Rad Dinosaur Creations - Tidal w/ Stirling Finest Badger": 10,
+  "Rad Dinosaur Creations \u201cPhteven's Wood\u201d 26mm High Mountain Rex Silvertip": 10,
+  "Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger": 10,
+  "Rad Dinosaur Creations Glacial Grove": 10,
+  "Rad Dinosaur Creations - Forest Wood - 26mm Omega Boar": 9,
+  "Rad Dinosaur Creations - 26mm Synth": 9,
+  "AP Shave Co. G5C 26mm x Rad Dinosaur Creations \u201cAtlas\u201d": 9,
+  "[Rad Dinosaur Creations \u2013 G5C](https://imgur.com/a/SARAeWc)": 9,
+  "Summer Breaks/Rad Dinosaur  \u201cHonesty\u201d 26mm High Mountain Rex Badger": 9,
+  "Rad Dino - G5C": 9,
+  "Rad Dinosaur Creations \"Ribbed FYP\" - Rad Dinosaur Creations \"High Mountain Rex\" Silvertip 26mm Badger": 9,
+  "Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon": 9,
+  "Rad Dinosaur Creations - Purpadelic Hypnite with 26mm DinoBoar": 9,
+  "Rad Dinosaur Designs \u201cBlack River\u201d w/ APShaveCo G5C": 8,
+  "Rad Dinosaur Creations -Pinkneous- 26mm APSC MiG Synthetic": 8,
+  "Rad Dinosaur Creations \"Stardust\" - TurnNShave Tuxedo 26mm synthetic": 8,
+  "Rad Dinosaur \"A 2023 Lather Games Story\" Synth 26mm": 8,
+  "Rad Dinosaur Creations Bleu Egg w/ 26mm High Mountain Rex": 8,
+  "Rad Dinosaur Creations with Maggards Silvertip": 8,
+  "Rad Dino Creations with a G5C": 8,
+  "Rad Dinosaur Creations - Jazz": 8,
+  "Rad Dinosaur Creations *Atlas II* 26mm Raptor Synthentic Knot": 7,
+  "Rad Dinosaur Creations Black River w/ AP Shave Co G5C": 7,
+  "Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2": 7,
+  "Rad Dinosaur Creations - Afschuwelijk 26mm Synthetic": 7,
+  "Rad Dinosaur Creations - Yeti - 26mm AP Shave Co Titanium Synthetic Fan": 7,
+  "Rad Dinosaur Creations - Big Green Monster w/ Omega 10029": 7,
+  "Rad Dinosaur Creations - Purpadelic Hypnite": 7,
+  "Rad Dinosaur Creations -  Purpadelic Hypnite With Dinoboar": 7,
+  "Rad Dinosaur Creations w/ Boti HMW Silk": 6,
+  "Rad Dinosaur Creations - Blue Flame Raptor Synthetic": 6,
+  "Rad Dinosaur Creations Royale Burl": 6,
+  "RAD Dinosaur Creations Raptor": 6,
+  "Rad Dinosaur Creations Glory - Oumo Rorschach Two-Band Badger": 6,
+  "Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger": 6,
+  "Rad Dinosaur Creations  \u201cLaFerrari\u201d DinoBoar": 6,
+  "Rad Dinosaur Creations - Fordite  - High Mountain Rex": 6,
+  "Rad Dinosaur Creations - Wenge & Wire w/ Boti Nature Badger": 6,
+  "Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm TNS Quartermoon": 5,
+  "Rad Dinosaur Creations - *Stars* w/ G5C": 5,
+  "Rad Dinosaur Creations - Leo - 26mm High Mountain Rex Silvertip Badger Fan Knot": 5,
+  "Rad Dinosaur Creations  Menage a Lavender Hive W/ 28mm Tuxedo Synth": 5,
+  "Rad Dinosaur Creations - Afschuwelijk w/ Pure Bliss": 5,
+  "Rad Dinosaur Creations  ~V~ 28mm Cashmere": 5,
+  "Rad Dino Creations / V19": 5,
+  "Rad Dinosaur Creations x Summer Break Soaps - Courage - Resin Handle w/ Rad Dinosaur Creations - High Mountain Rex - 26mm Three-Band Badger Knot": 5,
+  "Rad Dinosaur Creations - Purpadelic Hypnite with 26mm Dinoboar": 5,
+  "Rad Dinosaur Creations Velvet Ember w/26mm High Mountain Rex": 5,
+  "Rad Dinosaur Creations - Emerald Peak w/ v25 Fanchurian": 4,
+  "Rad Dinosaur Molten w/ 26mm TNS V9 Tip": 4,
+  "Rad Dinosaur Creations - Lowrider - 26mm RDC DinoBoar": 4,
+  "Rad Dino Creations w/ ST-2": 4,
+  "Rad Dinosaur Creations *Stars* w/ AP G5C": 4,
+  "Rad Dinosaur Creations *Stars* w/ G5C": 4,
+  "Rad Dino Creations Dilemma w/ Rorschach": 4,
+  "Rad Dinosaur Creations \u201cMackie\u201d AP Synbad 26mm": 4,
+  "Rad Dino Creations \"Bogues\" w/26mm TNS Shoat": 4,
+  "Rad Dinosaur Creations - Lowrider - 26mm Rad Dino DinoBoar": 4,
+  "Rad Dinosaur Creations - Rook - 26mm High Mountain Rex Tester3": 4,
+  "Rad Dinosaur Creations - Wenge & Wire w/ DinoBoar": 4,
+  "Rad Dinosaur Creations 26mm Manchuridon \"Cupcake, Destroyer of Worlds\"": 4,
+  "Rad Dinosaur Creations  Dinochrolam w/ 28mm DGB11 Badger": 4,
+  "Rad Dinosaur Creations - \"Interplanetary\" / 26 mm AP Shave Co Pure Bliss": 4,
+  "Rad Dinosaur Creations - \"Interplanetary\" - 26 mm AP Shaveco Pure Bliss": 4,
+  "Rad Dinosaur Twilight 26mm Soft Tux Bulb": 3,
+  "Rad Dinosaur Creations Emerald Peak w/ v25 Fanchurian": 3,
+  "Rad Dinosaur Creations Emerald Peak w/ TnS v9 Tip": 3,
+  "Rad Dinosaur Creations Cavern Dream Dino-Boar": 3,
+  "Rad Dinosaur Creations *Copper Inferno* w/ Trotter T1": 3,
+  "Rad Dinosaur Creations - *Emerald Peak* w/ TnS v9 Tip": 3,
+  "Rad Dinosaur Creations Ore-Not handle (No. 43) w/ AP Shave Co. 26mm Pure Bliss SHD Premium Synthetic Knot": 3,
+  "Rad Dinosaur Creations \u2018Ester\u2019 with Maggards Silvertip": 3,
+  "Rad Dinosaur Creations \u201cDazzle\u201d w/ 26mm High Mountain Rex": 3,
+  "Rad Dinosaur Creations \u201cGo Birds\u201d w/ Raptor synthetic": 3,
+  "Rad Dino - G5C Synthetic": 3,
+  "AP Shave Co. - G5C 26mm x Rad Dinosaur Creations \u201cAtlas\u201d Handle": 3,
+  "RAD Dinosaur Creations \"Mackie\"": 3,
+  "Rad Dinosaur Creations - Wenge & Wire DinoBoar": 3,
+  "Rad Dino Midnight Forge w/ 28mm Griffith HMW": 3,
+  "Rad Dinosaur Creations  ~Dranks~ W/ 26mm RDC Raptor Synth": 3,
+  "[Rad Dinosaur Creations \u201cPhteven's Wood\u201d 26mm High Mountain Rex Silvertip](https://imgur.com/a/rad-dinosaur-creations-phtevens-wood-e3yp0Sj)": 3,
+  "Rad Dinosaur Creations - Wenge & Wire w/ Chisel & Hound v30 Fanchurian": 3,
+  "Rad Dinosaur Creations - Ore-Not - handle (#43) w/ AP Shave Co. - Pure Bliss - 26mm SHD Synthetic Knot": 3,
+  "Rad Dino Creations x Summer Break Soaps - \"Resilience\" w/ RDC High Mountain Rex Silvertip Badger": 3,
+  "Rad Dinosaur Creations - \"Interplanetary\" / 26 mm Pure Bliss": 3,
+  "Rad Dino Creations \"Bad Dino\" with DinoBoar": 3,
+  "Rad Dinosaur Creations - Fordite - High Mountain Rex": 3,
+  "Rad Dinosaur Creations  DinoDank 28mm V8 Badger": 3,
+  "Rad Dinosaur Creations \"Kodak\" - 26mm High Mountain Rex": 3,
+  "Rad Dinosaur Creations \u201cEster\u201d with 26mm Maggards Silvertip": 3,
+  "Rad Dinosaur Creations \"Brainard\" w/ Boti SHD Silk HMW Silvertip bulb 26mm": 2,
+  "Rad Dinosaur Creations - Carnival - 24mm White Synth": 2,
+  "Rad Dinosaur Creations Emerald Peak w/ Tip v9": 2,
+  "Rad Dinosaur Creations Custom W/ Synth 26mm Knight Knot": 2,
+  "Rad Dinosaur Creations Cavern Dream board": 2,
+  "Rad Dinosaur Creations Emerald Peak w/ v9 Tip": 2,
+  "Rad Dinosaur Creations w/ Trotter T1": 2,
+  "Rad Dinosaur Creations  28mm Oumo ST-2 On Loan From u/EldrormR": 2,
+  "Rad Dinosaur Creations 27mm Rorschach Fan On Loan From u/EldrormR": 2,
+  "Rad Dinosaur Creations w/ v9 Tip": 2,
+  "Rad Dinosaur Creations *Atlas II* 26mm Raptor Knot": 2,
+  "Rad Dinosaur Creations \"Stardust\" - TurnNShave 26mm Shoat $SHD": 2,
+  "Rad Dinosaur Creations - Cirrostratus w./ AP Shave Co. Cashmere 28mm Synthetic $FRANKENBRUSH $RESIN. | This brush is a looker- when it first arrived I did a double take, triple take - it was love at first sight. I would open the box and take peaks throughout the day while it slept cozily in its velvet-like pouch until my knot arrived. She\u2019s a beaut and photos don\u2019t do her justice. I added the knot as I\u2019ve been wanting the AP Cashmere for a while. In the words of Jessie Gemstone, \u201cPraise Be\u201d - this brush is magnificent.": 2,
+  "Rad Dinosaur Creations handle with Maggards Silvertip": 2,
+  "Rad Dinosaur Creations - *Cavern Dream* w/ AP Pure Bliss Synthetic": 2,
+  "Rad Dinosaur Creations Royale Burl $COMPOSITE $FRANKENBRUSH": 2,
+  "Rad Dinosaur Creations handle \u2018Ester\u2019 with Maggards 26mm Silvertip": 2,
+  "Rad Dinosaur Creations \u2018Ester\u2019 with Maggards 26mm Silvertip": 2,
+  "Rad Dinosaur Creations - APSC Cashmere Bulb 24mm": 2,
+  "Rad Dino Creations - G5C": 2,
+  "Rad Dinosaur Creations \u201cBuzzcocks\u201d W/ Raptor Synth": 2,
+  "Rad Dinosaur Creations -  Cirrostratus w./ AP Shave Co. Cashmere Fan.": 2,
+  "Rad Dinosaur Creations \u201cMackie\u201d 26mm AP Synbad": 2,
+  "Rad Dinosaur Creations \u201cMackie\u201d 26mm AP Synbad Fan": 2,
+  "Rad Dinosaur Creations - Afschuwelijk": 2,
+  "Rad Dinosaur Creations \u2018Ester\u2019 W/Maggards Silvertip": 2,
+  "Rad Dinosaur Creations - Tidal 24mm Badger": 2,
+  "Rad Dinosaur Creations - Pastime with High Mountain Rex 26mm Badger $hybrid $shd $madeuptag": 2,
+  "Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot $RESIN $SILVERTIP $SHD": 2,
+  "Rad Dinosaur Creations Ore-Not handle (#43) w/ AP Shave Co. 26mm Pure Bliss SHD Premium Synthetic Knot $FAUXFUR $FRANKENBRUSH $PREMIUMPLASTIC $RESIN $SHD": 2,
+  "Rad Dinosaur Creations w/ G5C": 2,
+  "RadDino Quench": 2,
+  "RadDino - Quench": 2,
+  "AP Shave Co. - G5C 26mm w/ Rad Dinosaur Creations \u201cAtlas\u201d Handle": 2,
+  "Rad Dino Creations x Summer Break Soaps \"Resilience\" w/ RDC High Mountain Rex Silvertip Badger": 2,
+  "Rad Dinosaur Creations - Spalted Bruise - 26mm Manchuridon Two Band Badger Knot": 2,
+  "Rad Dinosaur Creations - Wenge & Wire w/ C&H v30 Fanchurian": 2,
+  "Rad Dinosaur Creations - \"Interplanetary\" - 26 mm Pure Bliss": 2,
+  "Rad Dinosaur Creations - Afschuwelijk w/ PureBliss": 2,
+  "Rad Dinosaur Creations - Raptor": 2,
+  "RAD Dinosaur Creations Raptor - Michigan": 2,
+  "Chisel & Hound - Tropical Hive2 5664RC  - 26mm Rad Dino Manchuridon Tester": 2,
+  "Rad Dinosaur Creations - Chathogany - Manchuridon Badger": 2,
+  "Rad Dinosaur Creations - Chathogany Manchuridon Badger": 2,
+  "Rad Dinosaur Creations - \"Atlas\" w/ AP Shave Co. G5C 26mm": 2,
+  "rad Dino REDACTED synth": 2,
+  "Rad Dinosaur Creations - \"Interplanetary\" / 26 mm AP Shaveco Pure Bliss": 2,
+  "Rad Dinosaur Creations - Canyon - Manchuridon": 2,
+  "Rad Dinosaur Creations High Mountain Rex": 2,
+  "Rad Dinosaur Creations Emerald Mine - M\u00fchle STF XL Dense++": 2,
+  "Rad Dinosaur Creations - Purpadelic Hypnite with DinoBoar 26mm Boar": 2
+ }
+}

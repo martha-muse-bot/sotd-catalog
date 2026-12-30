@@ -1,0 +1,161 @@
+# Evidence note — (905) American Vintage Soap Co. (AVSC)
+Run 2026-12-21 ~14:06 EST. Thread: backlog lead (905) — check the catalog for an
+American Vintage MERIDIAN entry. Resolved into a full brand deep-dive + a
+CLOSURE announcement found on the maker's own homepage.
+
+## Sources (all read live 2026-12-21)
+- avsoapco.com/products.json?limit=250 (Shopify feed, crawled 2026-12-21 19:08 UTC)
+- avsoapco.com/ (homepage farewell, same crawl)
+- shavedad.com/american-vintage-soap-co-citadel-bay-rum-review/ (John Bonham /
+  Cape Cod Wet Shaving, published 2026-06-29)
+- avsoapco.com/pages/about-us — 404, no about page exists.
+- Dataset: sotd_2016–2026_full.json full-corpus census this run (242,991 rows;
+  2026 file 18,991 rows, max thread_date 2026-12-20).
+- Catalog: catalog/catalog_merged/{soap,aftershave,fragrance}.json.
+
+## Maker homepage farewell — VERBATIM (avsoapco.com, read 2026-12-21)
+"With a heavy heart I am announcing that this will be AVSC's last year in
+operation. The last 5 years have been... interesting. Starting in November of
+2021, I knew that it was incredibly unlikely that AVSC would be meaningfully
+profitable in its operating years, but that it would be worthwhile.
+Unfortunately, the cost to make AVSC goods has gotten so high that I would
+have to charge eye watering prices just for the math to work on AVSC's end,
+let alone assist my expenses outside of AVSC. I no longer have the time,
+margins, volume, and heart for AVSC to be feasible for anyone.
+So, as a send off, I am liquidating everything one last time. I will use all
+the raw materials that I have on hand to keep inventory replenishing as long
+as possible should something sell out. Once raw materials are depleted though,
+there will be no more future inventory. Every dime from you all will fund the
+bare minimum to keep AVSC running, and the remaining profits will go toward my
+AVSC debts. The storefront will close most likely in August of 2027 or sooner
+depending on the state of liquidation. If no more goods can be made long
+before August, then AVSC will close long before August. ...
+Thank you for your support, and God bless. Robert // AVSC"
+- Announcement date UNPINNED (no date on the page). Lead (995): pin via Wayback
+  first-capture of the farewell homepage.
+- Founded November 2021 per the maker's own statement (5 operating years).
+  The Shopify storefront is younger: core products created 2026-04-10/11,
+  published 2026-05-07. Pre-May-2026 sales channel unpinned (lead 997).
+
+## Maker facts (Shave Dad review, 2026-06-29, John Bonham)
+- Founder: Robert (first name only; surname/location unpinned — lead 997).
+- "Just starting out... genuinely underrated... hasn't picked up the traction
+  he deserves yet" (June 2026 — traction reading, NOT a founding date).
+- Tallow base; full ingredients on avsoapco.com.
+- Does NOT publish scent notes (deliberate: cold-sniff judgment; notes
+  available if you ask him). The Shopify tags DO carry maker accord names
+  (see lineup below) — those are the maker's own descriptors.
+- Soap switched from tins to plastic jars; 4 oz (142 g per feed).
+- Citadel = dark bay rum, pine/oakmoss, low clove (reviewer's nose: rum,
+  molasses/toasted maple, cinnamon, ginger, oakmoss, vanilla, cedarwood,
+  sandalwood, patchouli, cardamom — reviewer-guessed, NOT maker notes).
+- June 2026 prices paid: soap $16, aftershave splash $16 (EDT price not stated).
+
+## Store feed tally — 39 products, live 2026-12-21 (all vendor "American
+## Vintage Soap Company"; all updated_at 2026-12-21T13:08:09-06:00 = Shopify
+## bulk touch today, same pattern as B&M/CL — NOT a product change)
+Scents (11) with maker accord tags + formats live:
+- AETHERIUM — MYTHICAL BLOSSOM ACCORD: soap, aftershave, EDT, deodorant,
+  XL soap bar (5). Created 2026-04-10/11, published 2026-05-07.
+- CITADEL — RADIANT RUM ACCORD: soap, aftershave, EDT, deodorant (4).
+  Same dates. Deodorant SOLD OUT.
+- COLONY — TEMPERED AMBER ACCORD: soap, aftershave, EDT (3). Same dates.
+  No deodorant / XL bar.
+- HEIRLOOM — HALLOWED VELVET ACCORD: soap, aftershave, EDT, deodorant,
+  XL soap bar (5). Same dates. XL bar SOLD OUT.
+- HYDRUS — EXOTIC AQUATIC ACCORD: soap, aftershave, deodorant (3). Same
+  dates. No EDT.
+- ICHORITE — ETHEREAL VIOLET ACCORD: soap, aftershave, EDT, deodorant (4).
+  Same dates.
+- MERIDIAN — GOLDEN CITRUS ACCORD: soap, aftershave, EDT, deodorant (4).
+  Same dates. Deodorant SOLD OUT.
+- TONSTRINA — SYLVAN BARBERSHOP ACCORD: aftershave, EDT ONLY (2). Created
+  2026-06-24, published 2026-07-14. NO shaving soap in the live feed —
+  but igord used a Tonstrina shaving soap 2026-10-10 (dataset), so the
+  soap was delisted between 2026-10-10 and 2026-12-21 (lead 996).
+- OSSUARY — SCARLET SANDALWOOD ACCORD: soap, aftershave, EDT, deodorant
+  (4). Created 2026-06-24, published 2026-07-14.
+- CATALYST — ARCANE IRIS ACCORD: soap, aftershave, EDT, deodorant (4).
+  Created 2026-08-15, published 2026-08-26. Deodorant SOLD OUT.
+- CODEX — no accord tag: XL SOAP BAR only (1). Created 2026-10-07,
+  published 2026-11-24. SPECIAL variant available, STANDARD sold out.
+  No shaving soap / aftershave / EDT.
+Format totals: 9 shaving soaps (all available), 9 aftershaves (all
+available), 9 EDTs (all available), 8 deodorants (5 available, 3 out:
+Catalyst, Meridian, Citadel), 3 XL soap bars (1 available: Codex SPECIAL;
+Heirloom + Aetherium out). 34/39 products with any availability.
+Current prices (Dec 21, 2026 — read as liquidation pricing per the farewell):
+soap $10.00 (compare $20.00), aftershave $10.00 (compare $17.00), EDT
+$25.00 (compare $32.00), deodorant $5.00 (compare $10.00), XL bar $5.00
+(compare $10.00). Compare with Shave Dad's June 2026 $16 soap / $16 splash.
+
+## ABSENT from the live feed but dataset-attested (delisted / LE, unpinned)
+- "Finale" shaving soap — igord 2026-05-21, 1 row. Zero web attestation
+  (3 search rounds: no listing, review, or forum mention). Fate unpinned
+  (lead 996): delisted launch scent vs limited edition vs rename.
+- "Tonstrina" shaving soap — igord 2026-10-10, 1 row (soap + aftershave
+  in one row). Aftershave + EDT still live; soap gone (lead 996).
+
+## Dataset census — "American Vintage", full corpus (242,991 rows)
+23 rows total, 6 authors:
+- MacDuff's Soap Company "American Vintage" (a SCENT, not this brand):
+  16 rows, 2023-04-05 → 2025-03-25; authors sahenders, RedMosquitoMM,
+  Allisnotwellin, Admirable-Nobody-946, Sloppy_badger (2024-01-22 row is
+  a notes-field hit, empty product fields). Verified catalog entry
+  soap/macduff-s-soap-company-american-vintage covers it.
+- American Vintage Soap Co. (standalone brand): 7 rows, ALL igord, ALL
+  2026: Aetherium soap ×2 (2026-05-20, 2026-05-27; aftershave paired
+  both days), Finale soap ×1 (2026-05-21), MERIDIAN soap+a/s ×3
+  (2026-10-06, 2026-11-30, 2026-12-19), TONSTRINA soap+a/s ×1
+  (2026-10-10). igord's Oct 6 post links a photo (i.ibb.co) and notes
+  "From the Shave Carousel" (shave-carousel.com); May posts "Shared
+  from My Shave Den for iOS".
+- CORRECTION to the 2026-12-18 run: its "4 Meridian rows" was a
+  FIELD-level count (soap + aftershave hits across 2 rows). Row count is
+  3 rows / 6 field-hits as of 2026-12-19 (2 rows / 4 field-hits before
+  the Dec 19 pull landed).
+- No other author uses AVSC in any year. Citadel, Colony, Heirloom,
+  Hydrus, Ichorite, Catalyst, Ossuary, Codex: ZERO dataset rows with
+  the "American Vintage" qualifier.
+
+## Bare-name false friends (WITHOUT the "American Vintage" qualifier)
+- "heirloom": 7 field-hits, ALL Bufflehead Heirloom (ItchyPooter ×6,
+  unbrownloco ×1, 2016–2017) — a different product; zero bare AVSC
+  Heirloom strings.
+- "tonstrina": ~60 field-hits, ALL Southern Witchcrafts "Gothorum
+  Tonstrina" (soap + aftershave, 2021–2026, many authors; TRC
+  exclusive; latest snoo-ting 2026-05-03, destash — SW closed Apr
+  2025). "Tonstrina" is Latin for the barber's (shop). Bare "Tonstrina"
+  in the corpus is SW, never AVSC — AVSC Tonstrina needs the brand
+  qualifier (exactly 1 row).
+- "finale": 1 hit, BourbonInExile 2018-05-13 notes prose ("finale of
+  Big Bang Theory") — not a product.
+- Bare "American Vintage" (no scent name) = MacDuff's scent, 2023–2025
+  (verified entry). AVSC strings ALWAYS carry a scent name.
+
+## Catalog state (checked 2026-12-21)
+- soap: 4 corroborated unverified entries — unverified/soap/
+  american-vintage-aetherium (uses 2), -finale (uses 1), -meridian
+  (uses 1 — STALE: 3 rows now, attestation example only 2026-10-06),
+  -tonstrina (uses 1). Evidence = nmrs external-catalog only.
+- aftershave: NO AVSC entries (only the MacDuff's unverified aftershave
+  cluster). Aetherium / Meridian / Tonstrina aftershaves are OWED on
+  maker primary evidence (live feed above).
+- fragrance: NO AVSC EDT entries. All 9 EDTs are maker-listed; dataset
+  has zero AVSC fragrance-field rows, so EDT entries are below the
+  N-uses bar unless validators harvest on maker evidence.
+- With the closure announced, the maker-evidence route has a deadline:
+  storefront closes ~Aug 2027 or sooner; Wayback capture of the product
+  pages + homepage farewell is urgent (same treatment as Black Ship /
+  Dr. Jon's).
+
+## New leads
+- (995) Farewell announcement date — pin via Wayback first-capture of
+  the farewell homepage (no date on the live page).
+- (996) Finale fate + Tonstrina-soap delist — Wayback product pages for
+  finale-shaving-soap / tonstrina-shaving-soap (handles guessed from the
+  live pattern; verify, don't assume): delisted vs LE vs rename; delist
+  bracket for the Tonstrina soap is (2026-10-10, 2026-12-21].
+- (997) Robert's surname + location + the pre-May-2026 sales channel
+  (brand dates to Nov 2021; Shopify storefront to May 2026 — where did
+  it sell 2021–2026? Etsy? another platform?).

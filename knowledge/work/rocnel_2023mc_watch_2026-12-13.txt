@@ -1,0 +1,40 @@
+# Evidence note — Rocnel 2023 MC watch (746/750), copper MC weight (751), Aluminum Series (743); B&M (478)
+Run 2026-12-13 ~03:06 CST. Dataset unchanged: 242,662 rows, max 2026-12-11 (no new pull).
+
+## (746)/(750) 2023 MC owner + BST watch — STILL ZERO
+Search rounds 2026-12-13 (browser.search):
+- "Rocnel Master Collection 2023 owner review forum" — hits are B&B Sailor thread pp.35/36/3 (2021 MC, 2022L MC, Hybrid, 2024 Sailor pre-order); no 2023 MC owner.
+- '"Rocnel" "Master Collection" 2023 for sale BST' — top hit B&B Sailor thread p.27 (Feb 1, 2023 listing: €950 / €1,900 gold ring / €620 standard — already recorded); a 2022L BST sighting ("I specifically wanted a 2022L version and I was floored when it came up on BST") — a 2022L changed hands on BST, NOT a 2023 MC. No 2023 MC BST listing surfaced.
+- "Rocnel Sailor 2023 Master Collection BST Shave_Bazaar sold" — top hit B&B 649716 "Rocnel Sailor 2024": the Feb-2024 no-sighting statements already recorded in the 23:06 run (#6 "I don't think I've seen a 2023 MC posted on any forum"; #8 "I can't recall actually seeing a 2023 MC out in the wild"). No new sighting; the two statements were re-verified verbatim via search snippets this run.
+- Verdict: third consecutive check with zero 2023 MC owner sightings and zero BST listings. Watch continues; the BST route has now been exercised and returned empty (do not re-run it on the same index without a new trigger).
+
+## NEW: 2023 Hybrid is owned and attested — the MC is the only unsighted 2023
+B&B Sailor thread p.31, post #620 (read in full 2026-12-13, page crawled 2026-12-09):
+- Verbatim: "Love my rocnels. I have 2018, 2019, 2020, 2021, 2022, 202L and 2023 hybrid. Also 2019,2020 and 2023 elites."
+- Firsthand ownership claim of a "2023 hybrid" (and 2023 Elites). The 2023 Hybrid is therefore attested as owned; only the 2023 MC remains unsighted. Catalog trap: a future "2023 hybrid" string folds to the Hybrid line, never to the 2023 MC entry.
+- Same page #611 (Hybrid anatomy, firsthand): "First off this version doesn't say Sailor or Master on it anywhere and is only referred to as Hybrid. It has the rounded top cap which didn't sell very well in the Master class as most preferred the look and feel of the flat top cap best. My recollection is that the handle barrel is 3 pieces, Ti at top and bottom, SS at knurling. Has regular #'s and not roman numerals, no coin in the base, just a SS plug."
+- Same page #601 (Murat via poster, secondhand maker statement): flat vs round top cap — "There are minor geometrical changes in the header structure of the two models. There isn't a huge difference." (Poster contacted Murat directly; treat as maker statement relayed by one poster — lead-grade for the geometry claim, but consistent with the known cap history.)
+- Same page #606: Hybrid T2 listing paste re-confirmed (105 g, 65% Ti Grade 5, brass ring, pre-order sending Feb 1, 2024) — already recorded.
+
+## (751) 2025 copper MC weight — STILL ONLY the AI-note 193 g
+Search "Rocnel copper Master Collection 2025 weight grams": only Sharpologist Mar 9, 2026 episode ("copper editions can reach up to 193 grams" — AI-note block, already flagged unreliable) and the Elite Traveler gift guide ($1,060, no weight). No maker listing, no owner scale read. (751) stays open.
+
+## (743) Aluminum Series — still in stock, still zero owner sightings
+- rocnel.com product 456 read live 2026-12-13 (curl, 200, 340,159 bytes): "ROCNEL ALUMINUM SERIES - IN STOCK", €485 — unchanged from Dec 12.
+- Search '"Rocnel Aluminum Series" OR "Rocnel Aluminium" razor owner first shave': zero owner sightings (hits are 2016 SE threads, Shave Dad Master Class 2026 review, Rockwell SETPOINT).
+- Shave Dad Master Class 2026 review (re-read via snippets): 165 g scale read re-confirmed (already recorded); review unit on loan from a friend who bought it at €1,150 ($1,348.66 at purchase) — second owner-adjacent attestation of the 2026 MC beyond rocketk455's 7 dataset rows (lead-grade: friend unnamed, loaner). Also his "Rocnel doesn't publish specs on their website" is wrong — the maker page lists full specs; never cite that line.
+
+## Dataset census (all-fields, 242,662 rows)
+- "rocnel" anywhere: 187 rows (vs 169 razor-field rows in the 21:06 run — scope difference, not new data).
+- "rocnel" + "hybrid": 1 row — FALSE POSITIVE (MrTangerinesky 2024-03-09, razor Merkur Progress; "2023" is an imgur-link date in notes, "hybrid" appears in notes text).
+- "rocnel" + "alumin": 2 rows — BOTH FALSE POSITIVES (DuncanPlums 2017-07-02 "Aluminium General" Colonial razor; ChrisVanMeer 2022-04-10 "Anodized Aluminum Copper Colour" Koraat brush).
+- "rocnel" + 2023 + (mc|master): 0. "10th": 0.
+- Verdict: zero genuine Rocnel Aluminum Series rows, zero 2023 Hybrid rows, zero 2023 MC rows, zero SE50 10th Anniversary rows.
+
+## (478) B&M storefront watch — NO CHANGE
+- barristerandmann.com/products.json live 2026-12-13 ~03:06 CST (curl, 200): 90 products; bulk updated_at 2026-12-13T04:07:09-05:00 (fresh Shopify bulk touch today); Ubrique Aftershave Splash AVAILABLE $24.99; shaving-soap listings 28, only the Lavanille sample available; no Ubrique soap listed.
+- File saved: knowledge/work/bm_2026-12-13_0306.json.
+- Note: the (478) escalate-~Dec-15 date from the Dec 1 run is approaching; the storefront is partially restored (90 products, splash in stock, soaps out) — escalation framing should reflect partial restoration, not continued emptiness, if raised.
+
+## New lead
+- (755) 2023 Hybrid dataset watch — zero genuine rows; first "2023 hybrid" string watch (B&B owns one; dataset has none). Also: Hybrid "no coin, SS plug, regular numerals" anatomy is now recorded — check whether any dataset "Hybrid" string carries a year tag.

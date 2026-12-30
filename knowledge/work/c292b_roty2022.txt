@@ -1,0 +1,92 @@
+corpus: 241497 max date: 2026-11-19
+
+ROTY 2022 rows: 21
+by author: Counter({'rocketk455': 10, 'wyze0ne': 6, 'oswald_heist': 4, 'J33pGuy13': 1})
+by year: Counter({'2022': 6, '2023': 5, '2024': 4, '2025': 3, '2026': 3})
+
+=== 2022-09-03 wyze0ne
+   soap=Spearhead Shaving - *Fleur de France* \- Soap | aftershave=[Zingari - Rescue Potion - Serum](https://trythatsoap.com/collection/1858/?product_type=serum) | Through the Fire Fine Craft - *Fresh Powder* \- Aftershave | fragrance=Summer Break Soaps - *ROTY 2022* \- EdP | brush=Summer Break Soaps *"Crofton"* / 26mm G5C | razor=Yates 921-H | blade=Astra SP
+  NOTE: Sept. 3, 2022 - Saturday** Here's another smoosh of a scent I was curious about. Thanks again to u/wallygator88 for hooking me up. While this is pleasant, it isn't what I was expecting so I'm glad I didn't go ahead and blind buy it. The more I sniff it, the more I'm inclined to say that it's a powdery version of Weinstrasse which isn't a bad thing. It's nice, but not a must have for me. The G5C made another nice lather. Still a strange feeling synthetic that can take some effort to splay. Once it does it provides a nice scrubby, but soft sensation similar to a badger or broken in boar. I think I like it! I am left with a small amount of irritation that I think can be attributed to the switch back to any razor other than the OCMM. It might take a few days to adjust. Have a great weekend all!
+
+=== 2022-09-06 rocketk455
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=[Stirling Soap Co. - Scots Pine Sheep - Aftershave](https://trythatsoap.com/collection/116/?product_type=aftershave) | fragrance=Summer Break Soaps - ROTY 2022 EdP | brush=Dogwood Handcrafts &#39;Kyle&#39; Maggard SHD | razor=Gillette Flare Tip Super Speed | blade=Gillette Platinum
+  NOTE: Sept. 6, 2022**
+
+=== 2022-09-08 wyze0ne
+   soap=Barrister and Mann - *Reserve Cool* \- Soap | aftershave=[Zingari - Rescue Potion - Serum](https://trythatsoap.com/collection/1858/?product_type=serum) | Brut | fragrance=Summer Break Soaps - *ROTY 2022* \- EdP | brush=Chisel & Hound *"Blue Sky"* / 26mm V9 Fanchurian | razor=Muhle ROCCA R95 | blade=Astra SP
+  NOTE: Sept. 8, 2022 - Thursday** I've had this sample kicking around for a while so I decided to finally use it. I'm not sure why I slept on this scent before, but I really enjoyed it today. I think my reasoning was that it smelled "old man-ish", but really you could use that descriptor for many of the scents we like. The Reserve base was excellent as usual and a very nice shave was had. I'm debating going for the century club with this blade. It seems like a good one with no hint of tugging so far. It's only been 8 shaves though so we'll see how it progresses.
+
+=== 2022-09-18 J33pGuy13
+   soap=Summer Break Soaps - ROTY 2022 - Soap | aftershave=[LA Shaving Soap Co. - Santa Monica Bay Rum - Aftershave](https://trythatsoap.com/collection/79/?product_type=aftershave) | [Zingari - Unscented (Sego) - Balm](https://trythatsoap.com/collection/1462/?product_type=balm2) | brush=Dogwood Hybrid B14 | razor=Wade & Butcher "For Barbers Use" 8/8 | blade=N/A
+  NOTE: [September 18th, 2022: Sunday Str8 Razor](https://imgur.com/6xCfJJ5)** This shave is dedicated to /u/str8_razor who won ROTY this year for the Lather Games. He helped me purchase and vintage Rubberset 200 handle in Europe and acted as my proxy shipper, but what I didn't know what that he was going to send me [extra goodies along with the handle!](https://imgur.com/a/X4YFUC3) From what he tells me this is some NOS soap that is basically scentless but lathers like a beast. This little soap sample is special to me because this year was also my rookie run, so I was crazy excited to have a chance to smell this soap. Great stuff as always from /u/rocketk455 and thank you again Str8_Razor!
+
+=== 2022-10-12 wyze0ne
+   soap=[Declaration Grooming - *Hindsight* \- Soap](https://trythatsoap.com/collection/2367/?product_type=soap) | aftershave=Jeris *Osage Rub* / Zingari Man Rescue Potion / HC&C balm | fragrance=Summer Break Soaps - *ROTY 2022* \- EdP | brush=Envy Shave aluminum chalice / 26mm Maggard SHD bulb | razor=Weck Hair Shaper / RazoRock Game Changer 0.84 | blade=Fromm / King C. Gillette
+  NOTE: Oct. 12, 2022 - Wednesday** First go with the Weck and hoo boy this thing is scary. Which is why I only did the first pass WTG with it lol. I pussed out and finished with a DE. Not he closest shave either, but passable and little to no irritation surprisingly. It's gonna take a lot more practice to get good with this razor, but it does seem more forgiving than my DE bladed shavette so that's good.
+
+=== 2022-10-17 wyze0ne
+   soap=Summer Break Soaps - *Lather Games ROTY 2022* \- Soap | aftershave=[House of Mammoth - *Santa Noir* \- Aftershave](https://trythatsoap.com/collection/2663/?product_type=aftershave) | [Zingari - Unscented - Balm](https://trythatsoap.com/collection/1462/?product_type=balm2) | fragrance=House of Mammoth - *Santa Noir* \- EdP | brush=Chisel & Hound *"Eosophobia"* \- 26mm Maggard boar | razor=Weck Hair Shaper *"Diane" | blade=Fromm
+  NOTE: Oct. 17, 2022 - Monday** Excellent thicc, slick lather from SBS today. It was the perfect base for this open blade to slide along and mow down the two days growth that accumulated over the weekend. Great scent too. I decided to play up the pine note and used Santa Noir for the post shave smellz. It might be more appropriate than I would like however. We're supposed to get some snow tonight :/ Way too early for this shit.
+
+=== 2023-01-17 rocketk455
+   soap=Summer Break Soaps ROTY 2022. | aftershave=Summer Break Soaps Woodshop. | fragrance=Summer Break Soaps ROTY 2022 | brush=Summer Break Kearney B10. | razor=Gillette British Aristocrat #16. | blade=Bolzano Superinox
+  NOTE: 
+
+=== 2023-02-09 wyze0ne
+   soap=Summer Break Soaps *Lather Games ROTY 2022 | aftershave=Fine Accoutrements *Santal Absolut* splash + Zingari Man Rescue Potion | fragrance=Summer Break Soaps *Lather Games ROTY 2022* EdP | brush=Prometheus Handcrafts *"Sequence"* / 28mm Maggard Razors SHD fan badger | razor=Yates 921-H | blade=BiC Chrome Platinum
+  NOTE: [**Feb. 9, 2023 - Soap Tour Day 9**](https://imgur.com/ustzi73) Day 9 brings SBS's ROTY scent from this past Lather Games. He always hooks me up with a tub and sample EdP for doing the label art which is pretty damn cool in my book. The selected notes from the winner on this one are patchouli, leather, vetiver, and pine. It sounds like a dark and dank scent on paper, but Kyle blended the notes well and it came out with an element of freshness to it that balances the whole scent out.  I really overloaded and added buckets of water to this lather. I ended up with enough yogurty goodness to shave a yak. Looks like on more use in this Fine splash and it shall be killed.
+
+=== 2023-07-13 wyze0ne
+   soap=Summer Break Soaps - *Lather Games ROTY 2022 | aftershave=Declaration Grooming - *Hindsight | fragrance=Declaration Grooming - *Harmony | brush=Prometheus Handcrafts *"Sequence"* / 28mm Maggard Razors SHD #SHD | razor=Muhle ROCCA R95 | blade=Wizamet
+  NOTE: [**July 13, 2023 - Hippy shit**](https://imgur.com/DwzEuOk) LG ROTY '22 is four note blend of scents that are commonly considered "dank" which is something that hippies are quite fond of. I get heavy patchouli in the mix with pine coming in second. The leather and vetiver are lurking in the background to fill out this wonderful earthy blend. I chose Hindsight aftershave for its inclusion of a cannabis note for obvious reasons. For the fragrance I'm going with the best incense and dragon's blood scent in existence (and the only bottle of this frag in existence to my knowledge). Scoot gave me this bottle as a gift one night after helping him label some Darkfall soaps. As he handed it to me he said "Now you can smell like a hippy!" I will treasure it until it's gone. It's a shame that the soap and splash burned my skin when I tried it because I adore the scent, but at least I can enjoy it as the frag which is even better to my nose. For a song to go along with a hippy theme, how can I not pick one from The Grateful Dead? ["Althea"](https://www.youtube.com/watch?v=yqz62DTcHg4) is one of my favorite tunes from them. It's got a nice chill and relaxing groove that's perfect for spacing ou
+
+=== 2023-07-13 rocketk455
+   soap=Summer Break Soaps – ROTY 2022 | aftershave=Summer Break Soaps – Recess | fragrance=Summer Break Soaps – ROTY 2022 | brush=Ever Ready unnumbered | razor=Above the Tie Atlas S1 | blade=Dorco Stainless
+  NOTE: July 13, 2023 – Hippy Day** When u/Str8_Razor won ROTY last year and chose patchouli, vetiver, and leather as his 3 notes, I didn’t have high hopes that this scent would be one that I’d personally enjoy. If I were to make a list of common solo notes that aren’t exactly my favorite, all 3 of these probably make the top 10. However, when combined, I was blown away by how enjoyable the scent was. I experimented with some different 4th notes and found that pine tied it together beautifully. To my nose, the leather hits tou initially followed by the deep green and woody notes of vetiver and pine before landing firmly on the patchouli. The scent comes through nicely in soap, but the fragrance is a real treat. I really appreciate u/Str8_Razor sending me in a direction I never would have gone otherwise. Further exploring this scent is definitely still on my to do list. Here is my song for today. My all time favorite band and one of my favorite songs. I feel like it matches my shave nicely. The[ Airborne Toxic Event – The Common Touch](https://youtu.be/2ak_YwTtwW4)
+
+=== 2023-11-02 rocketk455
+   soap=Summer Break Soaps ROTY 2022. | aftershave=Stirling Scots Pine Sheep. | fragrance=Summer Break Soaps ROTY 2022 | brush=Summer Break DeMaranville B15. | razor=Chiseled Face Legacy Ti. | blade=Astra Superior Platinum
+  NOTE: 
+
+=== 2024-02-22 rocketk455
+   soap=Summer Break Soaps Recess. | aftershave=Summer Break Soaps Recess. | fragrance=Summer Break Soaps ROTY 2022 | brush=Dogwood Handcraft Kyle SHD. | razor=Rockwell 6S. | blade=Gillette Platinum
+  NOTE: 
+
+=== 2024-03-19 rocketk455
+   soap=Summer Break Soaps ROTY 2022. | aftershave=Stirling Scots Pine Sheep. | fragrance=Summer Break Soaps ROTY 2022 | brush=Lentfer Custom Woodworks Red and Black. | razor=Gillette Slim Adjustable. | blade=Polsilver Super Iridium
+  NOTE: 
+
+=== 2024-06-03 rocketk455
+   soap=Stirling - Scots Pine Sheep | aftershave=Stirling - Scots Pine | fragrance=Summer Break Soaps - ROTY 2022 | brush=Dogwood Handcrafts Kyle SHD | razor=Charcoal Goods Brass Level 2 | blade=Astra Superior Platinum
+  NOTE: [No Tallow SOTD:](https://imgur.com/a/zrkQHpb) I'm willing to take a stand right here right now, Stirling's sheep base is the best bang for your buck out there, no exceptions. This is an absolutely phenomenal base, it's just too bad they aren't able to make it in more scents. Challenge: For some dumb reason you guys made me rub some Maggard brand salt on my face for the first time since you made me rub some salt on my face last July. [A few years ago we all pretty much agreed that alum was something noobs were tricked into buying.](https://imgur.com/a/YOqP7VA)
+
+=== 2024-12-14 rocketk455
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Spearhead - Seaforth 3 Scots | fragrance=Summer Break Soaps - ROTY 2022 | brush=Dogwood Handcrafts Kyle SHD | razor=Ever Ready Streamline | blade=Personna GEM PTFE
+  NOTE: SOTD:	12/14/2024
+
+=== 2025-04-04 rocketk455
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Spearhead - Seaforth Leather | fragrance=Summer Break Soaps - ROTY 2022 | brush=Dogwood Handcrafts Kyle SHD | razor=Gillette Red Tip | blade=Leaf Super Platinum
+  NOTE: SOTD:	4/4/2025
+
+=== 2025-05-21 oswald_heist
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Spearhead - Black Watch | fragrance=Declaration Grooming - Dirtyver | brush=Rad Dinosaur Creations “Elsa” w/ 24mm Semogue Mistura | razor=Koraat – r/Wetshaving exclusive MOARteen
+  NOTE: [May 21 2025](https://i.imgur.com/IaQoAuG.jpeg)** Shaving today with one of the soap's from Wyze's mystery box PIF. Like the scent on this one a lot and always get good performance from SBS.
+
+=== 2025-12-26 oswald_heist
+   soap=Summer Break - ROTY 2022 | aftershave=Stirling - I, Rich Moose | fragrance=Ineke Perfumes - Idyllwild | brush=Rad Dinosaur Creations “Elsa” w/ 24mm Semogue Mistura | razor=Mühle Rocca R95 | blade=Gillette Silver Blue
+  NOTE: [December 26 2025](https://i.imgur.com/H8FKUyc.jpg)** I, Rich Moose has become my go-to splash over the past few months, it really is fantastic stuff. $discord
+
+=== 2026-03-13 rocketk455
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Spearhead - Seaforth Leather | fragrance=Chatillon Lux - Envoi | brush=Summer Break Kearney B10 | razor=Ever Ready Streamline | blade=Personna GEM PTFE
+  NOTE: SOTD:	3/13/2026
+
+=== 2026-05-11 oswald_heist
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Catie’s Bubbles - La Terre Verte | fragrance=Declaration Grooming - Dirtyver | brush=Rad Dinosaur Creations “Go Birds” w/ 26mm Raptor synthetic | razor=Micromatic Flying Wing | blade=GEM PTFE
+  NOTE: [May 11 2026](https://i.imgur.com/QiuheUU.jpeg)** $discord
+
+=== 2026-06-20 oswald_heist
+   soap=Summer Break Soaps - ROTY 2022 | aftershave=Declaration Grooming - Hindsight | fragrance=Tom Ford - Oud Minerale | brush=Rad Dinosaur Creations w/ 26mm DinoBoar | razor=Blackland Blackbird | blade=Gillette Silver Blue
+  NOTE: [June 20 2026](https://imgur.com/a/ilMYCKC)**
+
+
+str8_razor total rows: 0

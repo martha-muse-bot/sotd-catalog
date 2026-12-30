@@ -1,0 +1,38 @@
+DG B14 brush rows: 798
+authors: 50 {'Mentioned_Videos': 1, 'galannn': 7, 'Ramjet615': 45, 'frankieIVfingers': 21, 'BVsaPike': 1, 'twagshot': 25, 'J33pGuy13': 12, 'BourbonInExile': 13, 'ShavingInCT': 11, 'MikeFightsBears': 4, 'solyomb': 7, 'Semaj3000': 17, 'jeffm54321': 61, 'merikus': 80, '35048467': 50, 'K1986': 3, 'namziah': 9, 'VisceralWatch': 4, 'Jgalaxy': 9, 'dmbtech': 3, 'xgoldenjackalx': 1, 'InfernalInternal': 42, 'JoboozeRum': 24, 'WheezySoul': 46, 'bigwalleye': 1, 'OneSheepDog': 2, 'GUTLMaster': 1, 'A1_Shaves': 2, 'Banedon38': 15, 'Isthisnamegood67': 1, 'rocksalt131': 8, 'BEARDoc669': 5, 'MrMoneyFitness': 1, 'iamsms': 13, 'ChrisDaBombz': 1, 'Marquis90': 139, 'EldrormR': 24, 'LaTuskFamilia': 1, 'hugbckt': 3, 'bmac92': 2, 'Zimora': 1, 'nick7790': 2, 'jwoods23': 3, 'sahenders': 21, 'brokenjaw622': 20, 'SaintBandicoot': 2, 'jesseix': 3, 'Letitroll13': 16, 'snoo-ting': 7, 'domjcroce': 8}
+
+=== rows naming Magic Hour ===
+2022-03-01 u/galannn | 'DG B14 Magic Hour'
+
+=== distinct DG B14 Jefferson strings (pour census) ===
+Jefferson/Jeffington/Jeffo B14 rows: 144
+    44  'Artisan’s Choice'
+    24  '(bare)'
+    11  'Know It All'
+    10  'Unicorn Ivory'
+     9  'The Unicorn Ivory'
+     7  'Battery'
+     7  'Blood of Kings Badger'
+     5  'Arctic Sun'
+     5  'Troll Toll Badger'
+     4  'Ambition'
+     3  'Vast'
+     3  'Know-it-all Jeffro'
+     3  'AC'
+     2  'Know-It-All'
+     2  'Artisans Choice'
+     1  "Vie-Long Peleón Horse Hair | Wild West Brushworks - Copper King Badger | Maggard Marble Synthetic Post: Catie's Bubbles - Dirty Prose Splash ❧ General Notes / TL;DR S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The - Unicorn Bone Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving Badger | Grizzly Bay Shire Revisited/Maggard SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger | Dogwood Handcrafts - Magic Silk B4 Post: Summer Break Soaps - Field Day | B5 - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm Gear Pic :: Video ❧ General Notes / TL;DR An old blade makes a return Post: Lucky Tiger After Shave and Face Tonic Fragran... | B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ Timberwolf | Omega 10049 Boar"
+     1  'Troll Toll'
+     1  'Roil'
+     1  'Envy'
+     1  'Artisan&#39;s Choice'
+
+=== bare 'B14 Jefferson' rows by author ===
+bare rows: 6
+Counter({'galannn': 6})
+  2021-11-06 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-08 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-10 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-12 u/galannn | 'Declaration B14 Jefferson'
+  2022-01-06 u/galannn | 'Declaration B14 Jefferson'
+  2022-02-13 u/galannn | 'Declaration Jefferson B14'

@@ -1,0 +1,144 @@
+# Evidence note — Run 2026-12-28 ~07:06 CST
+## (1201) "Stirling menthol balm" / (1202) "STD" / (1203) Duchess balm / watches
+
+**Thread pulled:** backlog (1201), (1202), (1203) — the three narrow leads spun off the
+(1198) PSB census run (05:06 CST today); plus dataset-watch rechecks (755), (757),
+(758), (776), (777), (1206); standing watches (478)/(e)/WWBW/(756)/(1155)/(1092).
+
+**Dataset:** sotd_2016–2026_full.json, 242,991 rows, max thread_date 2026-12-20. No new pull.
+Dec 21, 22, 23, 24 still missing per the Dec 22 keeper ruling.
+
+## (1201) "Stirling menthol balm" — RESOLVED [catalog]
+Lead phrasing said "4 rows" — WRONG COUNT. Segment-level census (aftershave field,
+split on | and ,, scent-word exclusion) finds the bare form is HSLuckyOwl's shorthand:
+- Explicit form first: 2018-09-12 "B&M 42 Splash & Stirling Unscented Menthol balm".
+- Bare form: 14 rows, 2018-09-20 → 2018-12-24, ALL HSLuckyOwl, aftershave field,
+  always paired with a scented splash (B&M 42, Hallows, Seville, Leviathan, Reserve
+  Lavender; CL YRP, LFdL; Noble Otter Bare / The Noir Et Vanille).
+- Same author, same 3-month window, same slot, explicit form 8 days before the first
+  bare row → author-scoped ESTABLISHED: bare "Stirling Menthol Balm" (HSLuckyOwl) =
+  the Unscented with Menthol post-shave balm. Fold all 14 into the Unscented with
+  Menthol PSB entry. NEVER fold into Glacial Unscented (a different, stronger-menthol
+  product) — the author's explicit form names Unscented, not Glacial.
+- Adjacent rows that are NOT bare: nbajunkie26 2019-01-19 "Stirling uncented after shave
+  balm w/menthol" (misspelling "uncented" → same product); MalthusTheShaver 2019-06-20
+  "Stirling Margaritas in the Arctic menthol balm" + 2019-06-28 "Margaritas in the Attic
+  balm with menthol" (scented MITA balm — fold to Margaritas PSB, never to Unscented
+  with Menthol; "Attic" is a misspelling of Arctic); WheezySoul 2021-06-11 "Electric
+  Sheep balm + menthol" (scented, fold to Electric Sheep PSB); coco_for_cocoapuffs
+  2026-06-21 "Varen Balm (Mentholated)" (scented, fold to Varen PSB);
+  pilgrim32 2026-10-28 notes "Cool Blue with Menthol balm" (scented, fold to Cool Blue PSB).
+- Method note: the (1198) "4 rows" count came from a looser sweep; the segment-level
+  count is 14 bare + 1 explicit = 15 HSLuckyOwl rows. Correct the count wherever cited.
+
+## (1202) "STD" — RESOLVED [catalog]
+Lead phrasing said "3 rows" — actually 4 rows, ALL youarebreakingthings, aftershave
+field, 2018-01-29 → 2018-02-03: "Stirling STD aftershave + balm" ×3, "Stirling STD
+aftershave" ×1. Author-scoped ESTABLISHED as Sharp Dressed Man: the same author
+writes "Stirling SDM" (soap 2017-04-27, 2017-07-10; "Stirling SDM balm"; "Stirling SDM
+aftershave and balm" 2018-02-01) and the full form "Stirling Sharp Dressed Man balm"
+(2017-10-12, 2018-01-19) / "Sharp Dressed Man splash and balm" / "Sharp Dressed Man AS
+and balm" (dozens of rows Aug 2018) bracketing the STD rows — the STD rows sit between
+his 2018-01-19 full-form row and his 2018-02-01 SDM row. STD is his transposition of
+SDM (or a one-week abbreviation); same product either way. Fold all 4 rows into the
+Sharp Dressed Man PSB entry (the "+ balm" rows are splash+balm composites; the
+2018-01-31 row is splash-only). Single author, author-scoped only — never generalize
+"STD" beyond this author (STD is also a common initialism elsewhere).
+
+## (1203) Duchess balm — RESOLVED: NO BALM EXISTS [catalog]
+- Dataset: 33 Duchess rows (2021-01-16 → 2026-12-11); Stirling Duchess appears as
+  soap/croap (2021-01-16 Newtothethis; 2025-05-02 dean_peltons_sister "Croap";
+  2026-01-09 Akari202 "Sterling Duchess" misspelling) and aftershave splash
+  (xyzd95 2021-02-12 "Stirling Duchess aftershave and Lime balm" — the balm there is
+  LIME balm, not Duchess; dean_peltons_sister 2025-05-02/05-12/06-17/07-17/07-27
+  "Stirling - Duchess - Aftershave"; Just_Bit2698 2026-12-08/10/11). ZERO balm rows.
+- Live maker feed (stirlingsoap.com/products.json p1–p4, fetched this run, 850
+  products): EIGHT Duchess products, no balm — Conditioner Bar, Body Lotion,
+  Aftershave Splash ($14.75/$15.25/$15.50/$3.35 sample), Shave Soap, Shampoo Bar,
+  Body Butter, Bath Soap, Eau de Toilette. The Duchess line is complete without a balm.
+- Wayback leg NOT checkable from this sandbox: web.archive.org CDX returned HTTP 000
+  (transport failure, not an empty result) — the historical-leg check is a live-browser
+  job. Verdict stands on two legs (dataset-negative + live-feed-negative); re-open
+  only on a balm listing or label photo. Do NOT create a Duchess PSB entry.
+- Scent note for the record: Duchess is a feminine-marketed scent based on Burberry
+  Brit for Women (Environmental-Gap380, 2026-10-07 notes).
+
+## (1205) MITA maker-side — ADVANCED (partial) [catalog]
+Store feed grep (st_p1–p4, 850 products, fetched this run): ZERO occurrences of the
+string "MITA" anywhere in the feed; "Margaritas in the Arctic" appears in full in the
+product titles/descriptions. Maker STORE copy does not use MITA — community-only in
+the store channel. Packaging/label use still unpinned (needs a tub/bottle label photo).
+(1205) stays open for the packaging leg only.
+
+## (1206) BFCM-9 first attestations — ADVANCED [catalog]
+First genuine Stirling-context rows (any field), full corpus to 2026-12-20:
+- Rejuvenation: FIRST ROW LANDED 2026-12-15 (35048467, full form "Stirling Soap Co. -
+  Rejuvenation - Soap" + "Stirling Soap Co. - Rejuvenation - Aftershave"). (758) now
+  down to Liguria + Peffercorn.
+- Brutish: 7 rows, 3 authors — geneaut (2026-12-02, 12-11), snoo-ting (12-11),
+  partyman97_3 NEW (12-14, 12-15, 12-16 soap+AS "Stirling Soap Co. - Brutish";
+  12-18, 12-19 AS-only paired with Hearth and Alter Brute Immortal soap).
+- Senescence: 2nd row 2026-12-16 (35048467, full form soap+AS).
+- Yue: 2nd row 2026-12-18 (scribe__, EdT "Stirling - Yue EdT").
+- Mellon: EdT row 2026-12-16 (scribe__, "Stirling - Mellon EdT"); the 2026-11-14
+  Reinhold83 row is the Yaqi Mellon razor (false positive, field rule holds).
+- Verbena: 2 rows (geneaut 12-08, scribe__ 12-17). Goron Spice: 1 row (snoo-ting
+  2026-12-13 soap). Liguria: STILL ZERO. Peffercorn: STILL ZERO.
+- (757) status: 7 of 9 BFCM scents landed (Brutish, Goron Spice, Mellon, Rejuvenation,
+  Senescence, Verbena, Yue); remaining two = Liguria, Peffercorn. (758) = those two.
+
+## (755) Rocnel 2023 Hybrid — STILL ZERO genuine rows [catalog]
+"2023 hybrid" regex: 0 rows corpus-wide. "Rocnel hybrid": 1 row — MrTangerinesky,
+2024-03-09, notes-field COMPARISON mention ("...like for example the Merkur
+Futur/MingShi2000 or even the Rocnel Hybrid") while reviewing a Merkur Progress. NOT
+a "2023 Hybrid" string and NOT an ownership/use row — but it shows he has handled a
+Rocnel Hybrid. New narrow lead (1207): check MrTangerinesky's other posts/BST for
+Rocnel Hybrid ownership (2023 or otherwise).
+
+## (776)/(777) Touque — STILL ZERO genuine rows [catalog]
+- Meridian: 5 hits, all false positives (100th Meridian song/geography; American
+  Vintage MERIDIAN soap/AS, igord ×3, Oct–Dec 2026).
+- Brûlé/Brul: 5 hits, all false positives ("DuBrul Vineyard" wine; "creme brulee").
+- Taiga: 552 hits = B&M Taiga noise. Plume Noire: 0. Limoeiro: 0. "Touque": 0.
+  "Toque": 4 hits — only 1 genuine: Kelvinator_61, 2026-12-03, "Toque and Toucan
+  Caprificus shave soap" + "Caprificus aftershave splash" (the brand's own
+  misspelling by the poster; still the sole genuine Touque row in the corpus).
+  "Toucan": 12 hits — 11 are Toucan Sam / "happy as a toucan" / Toucan NEIPA noise;
+  the 12th is the same Kelvinator_61 row.
+- (776) second-author watch and (777) first-string watch for Taiga/Plume Noire/
+  Limoeiro stay open; dataset still exactly 1 genuine Touque row.
+
+## Notes mining, slice >= 2026-12-14 (254 rows)
+Patterns formerly/used to be/rebrand/now called/aka/same as/bought out/renamed/
+previously called/no longer/shut down/went out of: 0 hits. 'closed': 1 false
+positive ("closed the pores", anchovie7468 2026-12-18). 'discontinued': 1 —
+Old_Hiker 2026-12-16, "last formulation of the soap before it was discontinued"
+(unnamed vintage puck; no brand/product named in the snippet — not a lead).
+'out of business': 1 false positive (a diner that "went out of business decades
+ago", Old_Hiker 2026-12-18). No lineage leads from this slice.
+
+## Watches — ALL NO CHANGE vs Dec 28 05:06 feeds [catalog]
+- (478) B&M: products.json 98 products, 0 flips (56 available, first-variant basis).
+- (e) CL: 12 products, 0 flips — same four "To Be Discontinued" titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW: 118 products, 0 flips — available still 2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling: p1–p4 fetched fresh this run (850 products), p1/p2 0 flips vs
+  05:06; oil line 36, beard balm 46, PSB 60 (unchanged).
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, NONE qty>0; only delta vs 05:06 is
+  Cheshire soap −3 → −4 (one more order against zero stock). All others identical
+  (Seville −14, Fougère Gothique −11, Bay Rum −8, First Snow −8, Spice −6, 42 LE −5,
+  Sunny Lane soap −4, Leviathan soap −4, Waves −3, Leviathan balm −2, package
+  protection Tier 3 −1153). Live backorder flow continues.
+- (1092) LG 2026 winner STILL UNPINNED: web search this run — podcast still at
+  Episode 4 (Oct 27, 2026, creators.spotify.com/pod/profile/lgpodcast7/); no
+  Episode 5/finale, no results thread; lathergames.com 2026 challenge pages live
+  but carry no winner announcement.
+
+## Files in this run's dir
+c1207_census.py/.txt (v1 — (1201) regex too broad: 862 Unscented-W/Menthol rows;
+kept as the method record), c1207_census2.py/.txt (v2 — (1202) author check,
+(1206) detail, (1203) live-feed Duchess), c1207_census3.py (inline in exec) /
+c1207_census3.txt (v3 — segment-level (1201): 14 bare HSLuckyOwl rows),
+c1207_fetch_watches.py, c1207_watchdiff.py/.txt, c1207_bm_js_resweep_curl.py/.txt/.json,
+c1207_duchess_cdx.txt (empty — CDX HTTP 000), c1207_notes_mining.txt,
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json … st_p4.json.

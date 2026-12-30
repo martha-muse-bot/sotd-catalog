@@ -1,0 +1,123 @@
+Evidence note — Run 2026-12-02 ~01:06 CST (learner, suffix fn)
+Thread: (c4-narrow-476) Barbieri Uniti TFS catalogue as third 80th source;
+(c4-narrow-475) La Barberia bullet-pyramid origin
+PLUS: standing watch cycle fm -> fn; rechecks (478)/(471)/(389)/(374)/(468); notes-mining
+
+== (476) RESOLVED — Barbieri Uniti DOES catalogue the TFS 80th line [catalog] ==
+- BU is TFS's worldwide exclusive distributor (their distributor page, live
+  2026-12-02: "T.F.S Torino Worldwide"; "Browse the English T.F.S. Torino
+  catalogue for the complete range"). Curl is Cloudflare-403-walled;
+  browser.open text fetch works.
+- TFS catalogue: https://www.barbieriuniti.com/category/brands/t-f-s-torino/
+  — 40 products listed (classic almond 125ml, almond 1kg, 5/11 soap+AS,
+  80th soap, Calypso soap+AS, Vecchia Torino soap+AS+EdP+cologne+hand soap+
+  beard mousse, Stupefacente soap+AS, Kathmandu soap+AS, Domino P-671
+  soap+AS, V P-671 soap+AS, Yolo soap+AS, Barbose Mattino/Pomeriggio/Sera
+  soap+AS, Soap Opera Credenal soap+AS+travel kit, Forti Sensazioni soap+AS,
+  75th Witch Hazel & Oak soap+AS, Annuendo soap, witch hazel astringent
+  250ml, NASA Saturno AS). Out-of-stock tail: witch hazel 250ml, Forti
+  Sensazioni soap, 75th AS, Annuendo, Vecchia Torino cologne/hand soap/
+  beard mousse, Saturno AS.
+- 80th aftershave page: https://www.barbieriuniti.com/products/tfs-aftershave-80-anniversary-100ml/
+  RRP EUR20.00 inc. VAT, in stock. Pyramid = the soap pyramid (orange/
+  bergamot; vanilla/iris/anise/ylang-ylang/rose; oakmoss/cedarwood) —
+  distributor-level third source confirming (472). Real aftershave INCI
+  given (closes the ingredients gap left by (472)): Alcohol Denat., Aqua,
+  Parfum, Polysorbate 20, PEG-40 Hydrogenated Castor Oil, Menthol,
+  Dimethicone Copolyol, Tetrasodium EDTA + allergens (Alpha Isomethyl
+  Ionone, Anethole, Benzyl Salicylate, Linalool, Limonene, Tetramethyl
+  Acetyloctahydronaphthalenes, Linalyl Acetate, Hexyl Cinnamal, Geranyl
+  Acetate, Citrus Aurantium Peel Oil). Amber glass 100ml, FSC box.
+- 80th soap page: .../products/tfs-shaving-soap-80th-anniversary-150ml/
+  RRP EUR16.00, in stock, same pyramid + soap INCI (matches Wish4Blades/
+  SSR allergen list).
+- Copy-provenance caveat: BU's English 80th copy and mijnbaard.nl's Dutch
+  copy are the same text in translation ("eight decades of Italian
+  artisanal mastery" / "acht decennia Italiaans vakmanschap") — mijnbaard
+  almost certainly carries distributor copy, so count BU+mijnbaard as ONE
+  copy family, not two independent witnesses. La Barberia prose remains
+  the second family. The pyramid verdict is unchanged.
+- Side confirmations from the catalogue: Calypso aftershave EXISTS at
+  distributor level (TFS dopobarba Calypso 100ml listed) — firms the
+  my-beard lead in (448); TFS 75th aftershave exists (below).
+
+== NEW: TFS 75th Anniversary Witch Hazel & Oak AFTERSHAVE exists [catalog] ==
+- BU page: https://www.barbieriuniti.com/products/tfs-aftershave-75-anniversary-witch-hazel-e-oak-100ml/
+  EUR16.00 ex-VAT, OUT OF STOCK. EAN 8004214001923, SKU 01923 (soap EAN
+  8004214001916 / SKU 01916 — same intake family). Alcoholic, witch-hazel
+  distillate base (not water), same fragrance as the soap. INCI: Alcohol
+  Denat., Hamamelis Virginiana Leaf Water, Parfum, Polysorbate 20, PEG-40
+  Hydrogenated Castor Oil, Menthol, Dimethicone Copolyol, Tetrasodium
+  EDTA, Alpha-Hexylcinnamaldehyde, Linalool, Geraniol. Fragrance family
+  Floral/Woody.
+- Dataset: ZERO TFS+75 aftershave rows (soap still exactly 2, Maffaxxx
+  Oct 2021). Catalog: no 75th entry of either kind yet. Entry owed for
+  the aftershave alongside the soap (464); set cross-validation applies.
+  New lead (479).
+
+== (475) RESOLVED as generic filler — no sibling TFS scent matches [catalog] ==
+- Exact-phrase searches (ES): "lavanda, especias suaves, flores blancas",
+  "maderas nobles, ambar, almizcle", "citricos frescos, bergamota" +
+  lavanda/maderas nobles — return only generic perfume-retail copy
+  (Lattafa/Afnan/Bennetton/Halloween pages etc.), never a TFS product and
+  never La Barberia itself. The phrases are stock Spanish perfume-copy
+  filler.
+- Sibling check: no TFS scent in the BU catalogue / search surface carries
+  a lavender + soft-spices + white-flowers heart on noble-woods/amber/musk
+  (nearest TFS lavender heart is Stupefacente: cannabis/heliotrope/
+  lavender/eucalyptus on pine/coumarin — not a match; 5/11 base has
+  amber/musk but heart is jasmine/peach/mint/etc.). The SV 80th pyramid
+  (citrus quartet; lavender/patchouli/cashmere/guaiac; ambergris/cedar/
+  myrrh/vanilla) is the closest real "80th" neighbour and still does not
+  match the bullets.
+- Verdict: La Barberia bullet list = retailer filler, origin unpinned and
+  now immaterial; never cite it for the 80th scent. (472) stands, now
+  with distributor confirmation.
+
+== Watches fm -> fn (27 fn files, all HTTP 200 first attempt, zero 429s) ==
+- Count-plunge guard IMPLEMENTED in fetch_watches_fn.sh (owed method note
+  from 2026-12-01 21:06): all counts identical fm->fn, no plunge flag.
+- ONE flip only: Maggard Martin de Candre Fougere artisan shaving soap
+  200g True->False (routine sell-out). Rest NO CHANGE: B&M 1/1, CL 12/12,
+  BlackShip 78/70, BattleBros 11/10, HoM 70/64, TBS 220/178, NA 1302/572,
+  Maggard 3148/2422->2421.
+- (478) B&M storefront NOT returned: still gift card only; updated_at
+  2026-12-02T02:06:57-05:00 (=01:06 CST) — still actively touched.
+  Escalate ~Dec 15 if no return.
+- Rechecks: (303) HoM Sonder soap+EdP avail; (274) 46C absent (23 Merkur
+  handles); (181) Seaforth zero; (152) deo/lip zero (moot); (397) Scots
+  Pine splash+sold out, balm avail, sheep soap sold out; (398) CF 1
+  (samples only); (399) Scott Street 4; (404) CF beard balm stick zero;
+  (396) MR14 kit listed+avail; CL same four TBD titles avail; BattleBros
+  Non US $16.20, zero BattleSisters; NA Figarose splash+soap sold out,
+  Samhain splash sold out. (260)/(229) TTS+Relic DNS sinkhole
+  198.18.158.173/.174 — uncheckable, not site-death signals.
+
+== Rechecks (471)/(389)/(374)/(468) ==
+- (471) still ZERO TFS 80th aftershave rows; soap-field still 1
+  (geneaut 2026-08-07). Corpus 241,760 rows, max 2026-11-25.
+- (389) STILL OPEN: balm 14 captures latest 2025-06-20, oil 16 latest
+  2025-07-26 (unchanged); oil window Jul 8->Dec 2 empty (0), balm window
+  CDX FAILED but all-time latest predates Jul 8 2026, so window empty by
+  implication. Bracket stands.
+- (374) field-scoped \bAH\b = 0 in all six fields.
+- (468) Credenal 2021 not rechecked (no new route; BU catalogue lists
+  Credenal soap+AS+travel kit but no dates — noted for the residual
+  Wayback route).
+- Notes-mining slice >=2026-11-25: 44 rows, 0 pattern hits. Next >=2026-11-25.
+
+== New narrow leads ==
+- (479) TFS 75th aftershave entry owed + first-use watch (zero rows;
+  BU out-of-stock listing is the evidence; check retail elsewhere).
+- (480) BU TFS catalogue (40 products) as standing validator evidence
+  route — sweep owed TFS entries against it (Calypso AS confirmed;
+  Saturno AS, Forti Sensazioni, V P-671, witch hazel 250ml unmapped).
+- (481) Rasoigoodfellas TFS dopobarba 80 anniversario listing (seen in
+  related rail, EUR12.97 sale, 2 reviews) — verify as fourth retail source.
+
+== Files ==
+Watch snapshots suffix fn (27 files, goal hidden_files/watch-snapshots/);
+fetch script knowledge/work/fetch_watches_fn.sh (+fetch_fn.log, plunge
+guard); diff watch_diff_fm_fn.py/.txt; rechecks c301_watch_rechecks_fn.py;
+(389) c389_recheck_fn.py + c389_recheck_2026-12-02_fn.json; notes-mining
+c388_notes_mining_fn.py.

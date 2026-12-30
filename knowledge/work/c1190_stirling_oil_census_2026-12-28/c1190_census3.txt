@@ -1,0 +1,48 @@
+corpus rows: 242991  max date: 2026-12-20
+Christmas Eve: OIL 5 rows / 4 authors span=('2021-06-02', '2024-06-25') | AMB 3
+British Leather: OIL 0 rows / 0 authors span=None | AMB 1
+Bonafide: OIL 0 rows / 0 authors span=None | AMB 0
+Carmichael: OIL 0 rows / 0 authors span=None | AMB 0
+Alighieri: OIL 0 rows / 0 authors span=None | AMB 0
+Oud Sigma: OIL 0 rows / 0 authors span=None | AMB 1
+Autumn Glory: OIL 1 rows / 1 authors span=('2025-11-25', '2025-11-25') | AMB 0
+Sandalwood: OIL 20 rows / 15 authors span=('2017-09-25', '2026-02-06') | AMB 19
+Stirling Black: OIL 3 rows / 3 authors span=('2021-02-15', '2023-07-07') | AMB 1
+Oro Valley: OIL 0 rows / 0 authors span=None | AMB 0
+Deton-8: OIL 0 rows / 0 authors span=None | AMB 1
+Stirling Clubman: OIL 0 rows / 0 authors span=None | AMB 1
+Friends to the End: OIL 0 rows / 0 authors span=None | AMB 0
+I, Rich Moose: OIL 0 rows / 0 authors span=None | AMB 17
+Duke: OIL 3 rows / 2 authors span=('2019-06-15', '2023-07-26') | AMB 2
+Cool Blue: OIL 2 rows / 2 authors span=('2019-06-10', '2025-02-04') | AMB 0
+Campania: OIL 2 rows / 2 authors span=('2022-06-05', '2026-04-10') | AMB 0
+Margaritas in the Arctic: OIL 4 rows / 4 authors span=('2021-04-18', '2022-09-19') | AMB 8
+Ramblin' Man: OIL 6 rows / 3 authors span=('2019-08-02', '2022-06-22') | AMB 1
+Stirling Spice: OIL 22 rows / 3 authors span=('2019-12-18', '2023-05-17') | AMB 7
+Deep Blue Sea: OIL 48 rows / 5 authors span=('2019-06-14', '2021-11-25') | AMB 7
+Haverford: OIL 82 rows / 8 authors span=('2019-08-21', '2025-11-20') | AMB 4
+Piacenza: OIL 0 rows / 0 authors span=None | AMB 2
+Arkadia: OIL 43 rows / 4 authors span=('2018-08-04', '2025-06-09') | AMB 7
+Sandpiper: OIL 39 rows / 7 authors span=('2020-03-26', '2022-12-23') | AMB 15
+Unscented: OIL 222 rows / 33 authors span=('2017-02-11', '2025-11-01') | AMB 182
+Stirling Gentleman: OIL 39 rows / 2 authors span=('2018-08-16', '2020-06-06') | AMB 18
+Sharp Dressed Man: OIL 111 rows / 8 authors span=('2016-05-08', '2023-03-04') | AMB 4
+Ozark Mountain: OIL 47 rows / 7 authors span=('2016-06-08', '2021-06-02') | AMB 2
+Mountain Man: OIL 65 rows / 9 authors span=('2017-01-22', '2022-10-09') | AMB 8
+Executive Man: OIL 59 rows / 15 authors span=('2017-02-05', '2021-11-02') | AMB 15
+Coniferous: OIL 1 rows / 1 authors span=('2021-06-02', '2021-06-02') | AMB 7
+Bergamot Lavender: OIL 55 rows / 8 authors span=('2017-03-03', '2021-06-29') | AMB 1
+Bay Rum: OIL 48 rows / 14 authors span=('2017-01-18', '2022-10-09') | AMB 18
+Barbershop: OIL 27 rows / 18 authors span=('2018-05-07', '2026-04-30') | AMB 19
+Baker Street: OIL 75 rows / 7 authors span=('2017-01-30', '2021-07-23') | AMB 4
+Island Man: OIL 10 rows / 4 authors span=('2017-12-17', '2026-10-19') | AMB 6
+Ben Franklin: OIL 47 rows / 4 authors span=('2017-02-15', '2022-10-17') | AMB 2
+Hipster: OIL 40 rows / 3 authors span=('2019-06-20', '2021-03-04') | AMB 15
+Agar: OIL 36 rows / 5 authors span=('2018-07-30', '2023-02-15') | AMB 0
+Dunshire: OIL 10 rows / 2 authors span=('2018-07-08', '2023-07-13') | AMB 2
+Weekend in Malibu: OIL 31 rows / 1 authors span=('2020-07-24', '2020-08-31') | AMB 0
+
+TOTAL oil rows (sum): 1203
+TOTAL amb rows (sum): 400
+scents with >=1 oil row: 31
+scents with 0 oil rows: ['British Leather', 'Bonafide', 'Carmichael', 'Alighieri', 'Oud Sigma', 'Oro Valley', 'Deton-8', 'Stirling Clubman', 'Friends to the End', 'I, Rich Moose', 'Piacenza']

@@ -1,0 +1,34 @@
+== OLD(c1211, 13:06) ==
+ handle=leviathan-eau-de-toilette-30-ml title='Leviathan Eau de Toilette, 50 ml' created=2017-09-14T16:33:19-04:00 updated=2026-12-28T20:07:59-05:00
+   variant title='Default Title' price=$59.99 avail=True sku='FRAG-Leviathan' grams=308 compare_at=None
+   body_html snippet: '<p><strong></strong>Leviathan. The Biblical Serpent who will consume the world come the End of Days. Legend has it that he lives beneath the seas, awaiting his chance to devour all of Creation. Some sailors still speak his name in hushed tones and cross themselves to ward off his ancient, ravenous hunger.</p>\n<p>In perfume, there is nothing more darkly ancient than leather. We discovered the formu'
+   tags: ['Seasonal', 'Wholesale']
+== NEW(c1214, 15:06) ==
+ handle=leviathan-eau-de-toilette-30-ml title='Leviathan Eau de Toilette, 50 ml' created=2017-09-14T16:33:19-04:00 updated=2026-12-29T00:10:32-05:00
+   variant title='Default Title' price=$59.99 avail=True sku='FRAG-Leviathan' grams=308 compare_at=None
+   body_html snippet: '<p><strong></strong>Leviathan. The Biblical Serpent who will consume the world come the End of Days. Legend has it that he lives beneath the seas, awaiting his chance to devour all of Creation. Some sailors still speak his name in hushed tones and cross themselves to ward off his ancient, ravenous hunger.</p>\n<p>In perfume, there is nothing more darkly ancient than leather. We discovered the formu'
+   tags: ['Seasonal', 'Wholesale']
+== bm_products.json: old 98 / new 98
+  flips: 0
+  B&M available (first-variant basis): 55/98
+  B&M shared updated_at: ['2026-12-29T00:10:32-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+  CL prices: [('Lost Valley Eau de Toilette', '70.00'), ('Envoi Eau de Toilette - To Be Discontinued', '70.00'), ("Can't Stand the Rain Eau de Toilette - To Be Discontinued", '70.00'), ('Treget Eau de Toilette', '70.00'), ('Sunrise on LaSalle Eau de Toilette - To Be Discontinued', '70.00'), ('Confluence Eau de Toilette', '75.00'), ('La Petite Prairie Eau de Toilette', '75.00'), ('Weinstrasse Eau de Toilette', '70.00'), ('Rose Santal Eau de Toilette', '70.00'), ('Admiral Eau de Toilette - To Be Discontinued', '70.00')]
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p2.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p3.json: old 250 / new 250
+  flips: 1
+    ('duchess-body-lotion', 'True->False $9.95->$9.95', 'Duchess - Body Lotion')
+  Stirling page total: 250
+== st_p4.json: old 100 / new 100
+  flips: 0
+  Stirling page total: 100

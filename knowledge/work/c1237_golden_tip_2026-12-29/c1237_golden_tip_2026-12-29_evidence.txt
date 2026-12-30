@@ -1,0 +1,149 @@
+# Evidence note — Run 2026-12-29 ~05:06 CST
+## (1237) Golden Tip (X-2) RESOLVED; (1239) Chronicles 2021 gap RESOLVED;
+## (1216) ST-2 author count RESOLVED; (1137)/(1230)/(1232)/(1092) no advance; watches
+
+Thread pulled: backlog (1237) "Golden Tip (X-2)" — graduation listing or distinct
+X-2 iteration?; (1239) Chronicles 2021 gap; (1216) ST-2 authors undercount;
+(1137) RDC shop "taking a short break" post-holiday recheck; standing watches
+(478)/(e)/WWBW/(756)/(1155)/(1092)/(1223)/(1220)/(1224)/(1215)/(1234)/(1231)/(1240);
+CDX probe for (1230)/(1232).
+
+Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, 24 still
+missing per the Dec 22 keeper ruling.
+
+## Sources
+- Live Oumo feed curl 2026-12-29 ~05:10 CST (products.json p1-p4, 591 products)
+  + Carry Says atom (30 entries, 2025-2026 only) + sitemaps (404s, same as 03:06)
+- Standing watches: B&M / CL / WWBW / Stirling products.json live curl
+- B&M .js re-sweep (16 targets, 0 fails) + EdT/splash price census
+- Web searches x4: "OUMO shaving brush 2021 AliExpress knots" (B&B 586219 /
+  583639 / 610737); "Lather Games 2026 winner results"; "Rad Dinosaur Creations"
+  Etsy shop; "RadDinosaurCreations" "short break" Etsy
+- Full-corpus ST-2 census (sotd_2016-2026_full.json, 242,991 rows)
+- CDX probes x3 (curl, two URL forms)
+
+## (1237) RESOLVED — "Golden Tip (X-2)" is the X-1 GRADUATION listing [catalog]
+- Listing: handle `golden-tip-x-2-shaving-brush-knot`, title
+  "Golden Tip (X-2) Shaving brush knot", created 2026-12-24T00:32:34-08:00,
+  8 variants (23/25/27/29mm bulb/fan), $52.40 / $62.20 / $71.80 / $93.40,
+  ALL available:true. Updated 2026-12-29T03:07:31-08:00 (bulk touch).
+- Body copy (verbatim, maker-side): "Since its release in OUMO Lab, X-1 has
+  earned widespread praise, with its softness and backbone leaving a lasting
+  impression. As the very first experimental product from OUMO Lab, it has now
+  graduated from the experimental stage and joined the permanent product line
+  — formally named 'Golden Tip.' ... The tips of Golden Tip carry a golden hue
+  that makes it instantly recognizable. ... The core advantage of Golden Tip
+  lies in the resilient texture of black badger hair: it can withstand a more
+  intensive bleaching and dyeing process while retaining its natural resilience."
+- Tech specs (loft mm): 23 Bulb 49 / Fan 48; 25 Bulb 50 / Fan 49; 27 Bulb 51 /
+  Fan 50; 29 Bulb 52 / Fan 51.
+- Decisive checks: NO X-1 listing exists anywhere in the 591-product feed
+  (X-1 was Lab-only); NO other product mentions "Golden Tip", "X-1" or "X-2"
+  in title/body/tags; exactly ONE handle contains "x-2" (this listing).
+- VERDICT: "(X-2)" is the maker's parenthetical on the graduation listing —
+  most plausibly the permanent-line numbering (experimental X-1 -> permanent
+  X-2), NOT a distinct second iteration. There is no second product to attach
+  an X-2 reading to, and the body copy describes ONE knot (the graduated X-1).
+  Residual (1242): the maker never explains the "(X-2)" suffix; re-open only
+  if a distinct X-2 product (listing, Lab post, or dataset string) appears.
+- CATALOG GUIDANCE: ONE knot entry — Golden Tip (aliases: X-1, "Golden Tip
+  (X-2)"); never create a separate X-2 knot entry on the title alone. First-
+  attestation watch (1243): zero dataset strings for Golden Tip (created after
+  dataset max); watch for first SOTD use. Note the 29mm size — X-1 Lab sizes
+  were never pinned; Golden Tip ships 23-29mm.
+- SIDE FIND (1231): Epoch-2 body copy (search-result read, oumoshavingbrush.com
+  product page): "Epoch-2 | The Ultimate Badger Hair Shaving Brush Knot ... The
+  acclaimed Epoch Series evolves. Welcome to the second generation ... Epoch-2
+  combines the unparalleled softness and density of a premium Silvertip with
+  the resilient, linear backbone of a fine Two Band. ... capable of producing
+  only approximately 200 of these exquisite knots per year. ... Epoch-2 stands
+  proudly alongside ORIGIN, ZHUQUE, and Tyrant as a pillar of the OUMO luxury
+  matrix." Prices $157.50 / $179.80 / $207.90 (24/26/28mm per the page table;
+  feed variants are 23/25/27mm — size-label discrepancy noted, do not cite
+  either set as canonical without a second read). "ORIGIN" is named as a knot
+  line alongside Epoch/Zhuque/Tyrant (new narrow lead 1244).
+
+## (1239) RESOLVED — Chronicles 2021 gap explained [catalog]
+- The Chronicles timeline (read in full 03:06) jumps 2020 -> 2022; the Carry
+  Says atom reaches back only to 2025 (30 entries), so no maker-blog route.
+- Web evidence (B&B, firsthand, multiple independent threads):
+  - B&B 586219 (Oumo/dscosmetic 26mm Silvertip): poster ordered Jan 2021
+    "OUMOBRUSH-SHD SILK HMW 26mm silvertip ... gel tip" from AliExpress;
+    second poster "I ordered the same knot Jan./21".
+  - B&B 583639 ("looking to get another brush"): "Purchase date Jan.21, one
+    boar and one badger knot came in last week" from AliExpress (Oumo/Yaqi).
+  - B&B 610737 (Yaqi brush knots): 2021-07-30 photo post discussing Oumo knots.
+- VERDICT (established, with limits): 2021 was a continuation of the
+  AliExpress knot-selling phase (2019 entry -> 2022 website launch); the
+  Chronicles skips it because no dated milestone falls there — no new handle
+  line, no website, no named knot launch is attested for 2021 anywhere
+  checked. The gap is a NARRATIVE skip, not a missing event. Do NOT invent a
+  2021 launch to fill it. Re-open only on a dated 2021 product/milestone.
+
+## (1216) RESOLVED — ST-2 true author count is 12, not 2 or 3 [catalog]
+- Word-boundary census (regex `(?<![A-Za-z])ST-?2(?![0-9A-Za-z])`, all fields,
+  sotd_2016-2026_full.json, 242,991 rows): 264 genuine ST-2 token rows,
+  12 distinct authors: sandstorm99 144, nofun 43, FredBikes9876 26,
+  EldrormR 25, frankieIVfingers 12, gilf187 5, brokenjaw622 2, igord 2,
+  expoqeteer 2, temnomenos 1, Gaidin23 1, have_a_good_day_1111 1.
+  sandstorm99 alone = 54.5% of rows. All 264 are brush-field rows; zero
+  notes-only genuine rows (FredBikes9876's 2026-06-17 notes commentary is a
+  brush-field row too).
+- CORRECTION to the 13:06 run: its "268 rows / authors 2 undercounts true 3"
+  is WRONG on both counts. The 268 included false positives: the glink48
+  2021-12-13 notes row (substring bleed — "Harley Benton CST-24" contains
+  "ST-2") and at least two more substring/URL bleeds (ChangoBat, 2SaintsDude
+  in the loose scan). The entry's "authors 2" undercounts by 6x, not by 1.
+- METHOD NOTE: bare-substring 'ST-2' scans bleed on "CST-24" (guitar model)
+  and on imgur hashes ("Hst2unR"); always use a word-boundary token match
+  for ST-series knots. The unhyphenated "ST2" spelling IS genuine (temnomenos
+  2025-09-12 "27mm ST2 synthetic bulb knot"; FredBikes9876 x26 "ST2 Synth
+  Fan") — fold "ST2" to the ST-2 entry.
+
+## (1137) NO ADVANCE — RDC break status unpinned
+- Etsy shop page (etsy.com/shop/RadDinosaurCreations): HTTP 403 (Etsy blocks
+  text fetch, as before). Targeted web search ("RadDinosaurCreations" /
+  "Rad Dinosaur" "short break" Etsy) returned only OTHER shops' break notices
+  (TheDinoLady, Rdaygifts, leakydoodle, DorksideDragons, DragonHatcheryLair)
+  — zero signal about RDC. No indexed mention of the Dec 25 break either way.
+- VERDICT: inconclusive recheck. Do NOT record a closure OR a reopening.
+  The Dec 25 "taking a short break" observation stands un-updated. Next
+  routes: live-browser Etsy read, or Nate's Instagram (@raddinosaurcreations).
+
+## (1230)/(1232) STILL BLOCKED — CDX down
+- CDX probes: curl HTTP 000 on three attempts (two URL forms, incl. the exact
+  form that returned a bare "200" once with no body — unreproduced, proves
+  nothing). Worse than the Dec 28-29 HTTP 503s. Re-probe next run.
+
+## (1092) LG 2026 winner STILL UNPINNED
+- Podcast still Episode 4 (Oct 27, 2026) per creators.spotify.com listing;
+  lathergames.com challenge page (78 participants, 1639 SOTDs) still has no
+  results section. No winner announced anywhere indexed.
+
+## Watches [catalog]
+- (478) B&M: 98 products, 55 available (first-variant), ZERO flips vs c1235.
+  Shared updated_at 2026-12-29T06:07:43-05:00 (another bulk touch).
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz. No change.
+- WWBW: 118 products, 2 available (Bronze Spring, Gokopelli). No change.
+- (756) Stirling: 850 products (250/250/250/100), ZERO flips. No change.
+- (1155) B&M .js re-sweep: 16 targets, 0 fails. Changes vs c1229 baseline:
+  First Snow -21 -> -27; Waves -13 -> -15; Cheshire -18 -> -20; Spice
+  -23 -> -24; Seville -63 -> -64; package-protection tiers deepened
+  (Tier 1 -580, Tier 2 -1666, Tier 3 -1173...). All else SAME. No qty>0
+  anywhere. (1220) rush continues at a trickle; (1224) no policy flips.
+- (1223) EdT/splash price census: ZERO store-wide price changes; Leviathan
+  EdT holds $59.99 — still a single-product rise, now ~23h on.
+- (1234) Oumo feed churn: 591 -> 591, ZERO adds/delists/flips since c1235.
+  2026 knots: Elixir-1 available, Epoch-2 sold out, ZhuQue pre-order
+  available — unchanged.
+- (1231)/(1240): no new dataset pull — Epoch/Elixir/Zhuque/Kirin-2 still zero
+  dataset strings (unchanged from 03:06).
+
+## New narrow leads
+- (1242) "(X-2)" suffix unexplained — re-open only on a distinct X-2 product.
+- (1243) Golden Tip first-attestation watch (zero strings; watch first SOTD use).
+- (1244) "ORIGIN" as an Oumo knot line (Epoch-2 body copy names it alongside
+  Epoch/Zhuque/Tyrant) — pin what ORIGIN is (knot? series? handle line?).
+- (1245) Epoch-2 size-label discrepancy: feed variants 23/25/27mm vs product-
+  page table 24/26/28mm ($157.50/$179.80/$207.90) — second read before citing.

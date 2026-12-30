@@ -1,0 +1,90 @@
+# (1124) Raptor launch announcement hunt — evidence note
+Run 2026-12-25 ~18:06 EST. Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20.
+Scripts: c1124_census.py/.txt, c1124_followup.py/.txt, c1124_fetch_watches.py, c1124_watchdiff.py/.txt;
+snapshots: rdc_shop_20250112_dec.html (REDIRECTED capture — see caveat), rdc_shop_20250112_sdt.html (genuine Jan 12, 2025);
+CDX: cdx_raptor_listing.json ([] — no captures of the listing page).
+
+## Census (c1124_census.py)
+- "raptor" in brush field: 375 rows / 16 authors, 2017-09-14 → 2026-12-19.
+- Pre-RDC rows (NOT the knot): whiskyey 2017-09-14 "24mm Raptor Wolflaration" ×1;
+  tim33z 2023 "Wolf Whiskers Raptor Grey SHD Badger" ×8. 375 − 9 = 366 RDC-context rows / 14 authors
+  (matches the c1122 re-verification: 366/14).
+- Earliest RDC row: **Priusaurus, 2024-12-31**, "Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic"
+  (thread 1hq992y). Full note: "December 31, 2024 / Delicious December: Day 31. / A month of gourmands
+  in the books and closed with a SMASH! Here's to a great 2025!" — NO launch gloss.
+- Priusaurus Dec 2024: only the Dec 31 row mentions Raptor anywhere. His Jan–Feb 2025 posts use the
+  Tattoo/Raptor brush routinely (Jan 26, Jan 31, Feb 1, Feb 2, Feb 8, Feb 9, Feb 13, Feb 17, Feb 19–21)
+  with no announcement language.
+- Notes-field "raptor" + launch words (new/launch/release/debut/introduc/tester/prototype): **0 rows**.
+  Reverse pattern: 2 rows, both false positives (K1986 2019 basketball Raptors; oswald_heist 2025-09-29
+  "Another fine shave with the new brush, the Raptor knot has good backbone..." — "new brush", not a launch).
+- Notes-field "raptor" + won/PIF/giveaway/prize/gifted/loan: no RDC launch hit. Relevant rows:
+  oswald_heist 2025-09-28 "I received my Lather Games prize, an Eagles themed Kelly green and white
+  brush from RDC... Looking forward to getting to know the Raptor knot more." (LG 2025 prize);
+  tsrblke 2025-09-23 "When one gets their LG prize... I had already discussed it with him prior to LG"
+  (his prize brush was Pastime/HMR, not Raptor); AdWorried2804 2026-07-16 "I do not have a RDC Raptor knot".
+
+## Web search (4 rounds) — NO announcement found
+- "Rad Dinosaur Creations Raptor synthetic knot launch Priusaurus"; "Raptor knot Rad Dinosaur";
+  "Priusaurus Raptor knot reddit r/Wetshaving new synthetic"; "Rad Dinosaur OR Priusaurus PIF giveaway
+  Raptor brush won"; "raddinosaurcreations instagram Raptor knot".
+- Returns are only dataset mirrors (djudge/lathergames SOTD pages) and B&B firsthand-use threads
+  (anchovie7468 "Rad Dinosaur Creations RAPTOR Synthetic (Won)" in Fixed February — see correction below).
+  No Reddit launch post, no forum thread, no press, no IG caption surfaced.
+
+## Etsy — listing live by Jan 12, 2025 (maker-side, ESTABLISHED)
+- Wayback shop snapshot 20250112113534 (?etsrc=sdt variant), fetched this run via
+  curl -sL + id_ suffix + gunzip: ItemList position 1 = "Raptor 26mm Synthetic Knot",
+  https://www.etsy.com/listing/1855413035/raptor-26mm-synthetic-knot, **$15.00**.
+- CAVEAT (method note): fetching the BARE shop URL at timestamp 20250112113534 redirects to a LATER
+  capture — that file contains an "Apr 10, 2025" review (Garrett, Cardale Phoenix: "Brush is fantastic.
+  The Raptor knot is very nice...") and 4.3B-ID listings (Vibes etc.). The ?etsrc=sdt variant is the
+  genuine Jan 12 capture (zero post-Jan dates, 29 listing URLs). Always fetch the exact CDX original URL.
+- CDX for the listing page itself returns [] — no captures of listing/1855413035; listing creation date
+  unpinnable from Wayback. Launch window: **Dec 31, 2024 – Jan 12, 2025**.
+- Price history: $15.00 (Jan 12, 2025) → $16.00 (Dec 11, 2025 shop snapshot, c1123). Rise date unpinned.
+
+## Distribution (dataset, corroborating the loose-knot channel)
+- Sold loose on Etsy from launch (listing above); also set into RDC handles (Tattoo first).
+- Lather Games 2025 prizes with Raptor knots: oswald_heist "Go Birds" (Sep 28, 2025, 54 rows);
+  tsrblke chose Nate's prize (Sep 23, 2025 note; his prize brush was Pastime/HMR).
+- Loaned: tsrblke's Aftermath (111 rows, first 2025-05-14; Jun 2, 2025 note: "I begged, pleaded even,
+  with u/priusaurus to loan me his").
+- Cross-maker loose-knot use: Lathered_Yeti 2025-06-19, Spot Prints 3D "Captain America" w/ 26mm RDC Raptor
+  (second cross-maker loose use after jbird996's Manchuridon/C&H Islander).
+- 24mm variant: tsrblke 2026-02-10 "Aftermath with 24mm Raptor Synthetic" (already resolved as (899);
+  re-confirmed here — 26mm dominant, 24mm attested).
+
+## CORRECTION — anchovie7468 "(Won)" is NOT a Raptor giveaway win
+- His Feb 1, 2025 row: brush "Rad Dinosaur Creations RAPTOR Synthetic (Won)", soap "Ginger's Garden
+  VIZIER Soap (Won)", aftershave "PAA Good Vibrations Aftershave (Won)"; notes: "All Equipment and
+  Software are low cost or no cost (Won)". "(Won)" is his Fixed/Frugal February challenge tag for
+  won/free/low-cost kit, applied to the whole setup — not evidence Nate gave him the Raptor in a
+  giveaway. Do not cite a Raptor PIF/giveaway on this string.
+
+## Misspelling harvest
+- "Raptor Synthentic" (sahenders, Atlas II, 10 rows 2025-03-19 → 2026-03-23) — fold to Raptor Synthetic.
+
+## Verdict
+- (1124) RESOLVED as a NEGATIVE: no launch announcement exists in any text-searchable channel. The
+  Raptor debuted quietly — maker's own Dec 31, 2024 SOTD use, Etsy listing live by Jan 12, 2025.
+  Launch window Dec 31, 2024 – Jan 12, 2025; price $15.00 at launch. Catalog: the Raptor knot entry
+  is still owed (knot.json holds zero RDC entries; the only "raptor" hit is inside the AP G5C entry's
+  aliases; Raptor strings live as corroborated brush-composite entries).
+- Residual lead: Nate's Instagram Dec 2024–Jan 2025 posts — the one channel search cannot see
+  (his SOTD notes link IG posts heavily in that window). Live-browser/IG route only.
+
+## Watches (vs 16:06 feeds) — ALL NO CHANGE
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, 0 flips. Spice splash out $24.99; Seville
+  splash handle NOT IN FEED (stale handle in script — correct handle 'seville-aftershave' per c1122;
+  the watchdiff script still lists the wrong handle; balm in $21.99); Ubrique splash in $24.99;
+  Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99.
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all available:true, $70/2 oz; samples $4.
+- WWBW: 118 products, 2 avail (Bronze Spring $80, Gokopelli $65), 0 flips.
+- (756) Stirling p1: 250/240, 0 flips (urllib IncompleteRead again; curl fallback worked first try).
+  (1101) BF2026 bath: Liguria/Verbena/Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/
+  Senescence still out.
+- NOTE: c1124_watchdiff.py still carries the stale Seville splash handle ('seville-aftershave-splash')
+  in its watch list — the c1122 correction ('seville-aftershave') was not carried into the copied
+  script. Fix in the next run's copy.

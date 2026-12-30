@@ -1,0 +1,68 @@
+# (c4-narrow-365) Stirling Tangerine splash return timing — evidence note, 2026-11-23 ~23:06–23:55 CST
+
+## Question
+Did the Tangerine aftershave splash return with the soap (Jan 2021) or later?
+Dataset first splash use Jan 23, 2021; soap return bracket Oct 22, 2020 → Jan 21, 2021 (c4-narrow-361).
+
+## Answer — RESOLVED: WITH the soap, same Jan 2021 return [catalog]
+- Maker-side return bracket: **Oct 29, 2020 → Jan 18, 2021**.
+  - ABSENT Oct 29, 2020: aftershave-splash collection page 4 snapshot
+    (20201029130321, 150KB, 4 product cards + gift card — the V–W tail:
+    vanilla-sandalwood, varen, weekend-in-malibu, witchy-woman), ZERO
+    tangerine hits. The Oct 2020 crawl also hit T-range URLs and got
+    404s (tea-tree, triumph-splash-shaving-soap) — no Tangerine URL
+    existed then.
+  - PRESENT Jan 18, 2021: collection page 4 snapshot (20210118032414,
+    206KB, 10 product cards), `tangerine-aftershave-splash-2oz`, 7
+    tangerine hits in the HTML. The tail grew by exactly six T/U items
+    vs Oct: Sweet Stuff, Tangerine, Texas on Fire, Triumph, Tuscany,
+    Unscented — a batch re-listing, the same window as the soap return.
+  - Dataset corroboration: first splash use 2021-01-23 (BourbonInExile,
+    TTS collection 2335 link, paired with the Tangerine soap in the same
+    shave); second use 2021-01-28 (xero7x). 43 Stirling Tangerine
+    aftershave rows total, 2021–2025, 7 authors.
+- **Handle correction:** the splash handle is `tangerine-aftershave-splash-2oz`
+  (2oz, not 100ml — the -2oz suffix also appears on lavender-sage and
+  stirling-green in this era). The (360) run's `tangerine-aftershave-splash`
+  CDX `[]` was a WRONG HANDLE (missing the -2oz suffix), not proof of
+  absence — always confirm the size suffix from a collection page before
+  querying a product handle.
+- **CORRECTION to (361):** a Tangerine splash product page WAS archived —
+  exactly one capture ever: `tangerine-aftershave-splash-2oz`,
+  2022-09-29 18:10:42 UTC, status 200. The (361) note's "no Tangerine
+  product page was ever archived in either URL era" is wrong for the
+  splash (the SOAP page still has zero captures).
+- **Delist-bracket refinement (splash only):** the Sep 29, 2022 capture
+  proves the splash was still listed then, so the splash delist bracket
+  narrows from (live Sep 2021 → absent Nov 2026) to **live ≥ Sep 29, 2022
+  → absent Nov 2026** (modal guess late-2022–2023, still lead-grade).
+  The soap's bracket is unchanged (no soap page capture exists).
+
+## Caveats
+- No Oct 2020 page-3 capture exists (CDX: only p2 2020-10-25, p4
+  2020-10-29, p1 2020-11-12, p3 2021-01-26, p2 2021-01-20, p4
+  2021-01-18 in the window). The Oct absence rests on the p4 tail +
+  the 404 T-range URLs + dataset silence, not a complete Oct collection
+  read. Pagination note: pages overlap across capture dates (p1 Nov 12
+  and p2 Oct 25 share B–E items) — the collection's sort/page-size
+  shifted as products were added; read each capture's own grid, never
+  assume clean alphabetical slicing.
+- The collection `.json` endpoint returns only the collection object
+  (products_count 113 on 2020-11-25), never the product list — use the
+  HTML grid (bc-sf-filter) or /collections/<handle>/products.json
+  (no captures exist for the splash collection).
+- BigCommerce era: the Aug 2015 aftershave-splash category page had 0
+  Tangerine hits (per (361)) — no splash in 2015 either.
+
+## Snapshots saved
+- knowledge/work/c365/cdx_splash_coll.json (38 rows, Oct 2020–Feb 2021)
+- knowledge/work/c365/splash_p4_20201029.html (absent)
+- knowledge/work/c365/splash_p2_20201025.html (B–N, absent)
+- knowledge/work/c365/splash_p1_20201112.html (A–E, absent)
+- knowledge/work/c365/splash_p3_20210126.html (L–S, absent — T is on p4)
+- knowledge/work/c365/splash_p4_20210118.html (PRESENT, 7 hits)
+- knowledge/work/c365/cdx_splash_coll_2021.json (33 rows, Nov 2020–Sep 2021)
+- knowledge/work/c365/cdx_tang_splash_handle.json (tangerine-100ml: [])
+- knowledge/work/c365/cdx_tang_splash_2oz.json (one capture: 2022-09-29)
+- knowledge/work/c365/splash_coll_20201125.json (collection object, 113 products)
+- knowledge/work/c365/cdx_splash_productsjson.json (products.json endpoint: [])

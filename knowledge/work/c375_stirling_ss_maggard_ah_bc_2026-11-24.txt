@@ -1,0 +1,91 @@
+# Evidence note — (c4-narrow-375) + (c4-narrow-376) + (364) data point
+Run 2026-11-24 ~09:06–10:00 CST (learner)
+
+## (375) Sweet Stuff Maggard soap sell-out bracket — RESOLVED (wide bracket, no narrower route)
+- Maggard handle: `stirling-soap-co-sweet-stuff-shaving-soap-5-8oz` (created 2021-03-22, per Maggard products.json).
+- Wayback CDX, all captures (control: Duchess soap handle, 2 captures, healthy in the same batch):
+  exactly ONE capture ever of the Sweet Stuff soap page — 2025-07-13 14:50:19 UTC, status 200
+  (file: cdx_maggard_ss_soap_all.json).
+- Snapshot read (maggard_ss_soap_20250713.html, 352,436 bytes): title "Stirling Soap Co.
+  Sweet Stuff Shaving Soap, 5.8oz — Maggard Razors"; price $14.45 (all occurrences);
+  `"available": false` ×5 (all occurrences false); "Sold Out" text present.
+  => SOLD OUT by Jul 13, 2025.
+- Sell-out bracket: listed Mar 22, 2021 → sold out by Jul 13, 2025. No narrower evidence
+  exists: single Wayback capture ever; earliest watch snapshot (Nov 14, 2026) already sold
+  out at $14.60; every watch snapshot since (Nov 14 → Nov 24, 2026) sold out, $14.60.
+  The $14.45 → $14.60 move on a sold-out listing is a bulk-touch price bump, not a restock
+  (updated_at values across the snapshots are the recurring ~2h Shopify bulk-touch pattern).
+- Catalog: the (373) "genuine zero-demand" verdict stands — the soap was buyable at Maggard
+  for up to ~4 years and still got zero soap posts. The Maggard listing remains a citable
+  retailer source if a soap string ever appears.
+
+## (376) BigCommerce-era Almost Heaven — RESOLVED: YES, it existed
+- Wayback CDX wildcard `stirlingsoap.com/almost-heaven-shave*` (control: BigCommerce
+  `tuscany-shave/`, many captures 2014–2016, healthy in the same batch): exactly ONE row —
+  `http://www.stirlingsoap.com:80/almost-heaven-shave/`, captured 2014-12-31 11:10:31 UTC,
+  status 200 (file: cdx_stirling_ah_bc.json). First wildcard attempt failed http=000
+  (0-byte file = failed connection, NOT data); retry with control is what makes this citable.
+- Snapshot read (stirling_ah_bc_20141231.html, 57,293 bytes): title "Almost Heaven - Shave -
+  Stirling Soap Company, LLC"; og:type product; "Add to Cart" live; price $6.75; SKU 1172;
+  sizes Full Puck / Sample Puck; tallow ingredient list verbatim: Beef Tallow, Castor Oil,
+  Distilled Water, Stearic Acid, Vegetable Glycerin, Potassium & Sodium Hydroxide, Almond
+  Oil, Lanolin, Coconut Milk, Fragrance Oil, Clay, Sodium Lactate; rating (2 reviews).
+  Description text truncated in extraction ("This cream features soft m...") — scent notes
+  NOT harvested from this capture (new lead 378).
+- Consequence: Almost Heaven was a BigCommerce shave-soap listing by Dec 2014 — this is what
+  the 2017 dataset strings were buying. The Shopify created_at dates (shave soap 2018-01-11)
+  are migration-era re-creations, not the scent's launch.
+- (364) MIGRATION BRACKET NARROWED (data point, lead-grade): the AH Shopify shave soap was
+  created 2018-01-11, so the BigCommerce→Shopify migration was underway by Jan 11, 2018 at
+  the latest for this product. Bracket now Apr 2017 → Jan 11, 2018 (was Apr 2017 → Nov 2019).
+  Caveat: created_at could postdate the migration if the product was re-created later; the
+  exact migration date is still unpinned — (364) stays open.
+
+## Method notes
+- (1) A Wayback wildcard on `stirlingsoap.com/<prefix>*` matches only the flat BigCommerce
+  URL space. Shopify product URLs carry `/products/` between host and handle, so the same
+  wildcard does NOT cover Shopify handles — query each platform's URL space separately.
+- (2) A 0-byte CDX file (curl http=000) is a failed connection, never an empty result.
+- (3) A Maggard snapshot's embedded product JSON settles sold-out-at-capture (method note
+  from the (373) run, re-used here).
+
+## Watches ea→eb (programmatic diff, watch_diff_ea_eb.py)
+- ONE flip: Maggard Martin de Candre Nature artisan unscented shaving soap 200g True→False.
+- Rest NO CHANGE: B&M 86/42; CL 12, same four TBD titles avail $70/2 oz (Confluence $75,
+  La Petite Prairie $75 — CL price fix in the diff script now matches on handle, works);
+  BlackShip 60/51; BattleBros 11/10, Non US $16.20, zero BattleSisters; HoM 70/66, Tusk 19
+  ALL avail, Indigo $6.00; NA 1,302/636; Maggard 3,151, avail 2,496→2,495.
+- All 26 eb files verified, all HTTP 200, ZERO 429s. B&M bulk updated_at 2026-11-24T10:08:19-05:00.
+- (304) TBS live: 207/152 → 208/153 (file-measured; prior run line said 207/151 — the Nov 23
+  saved file reads 152 avail, take the file). NEW `black-friday-mystery-gift` (Black Friday
+  Mystery Free Gift, avail — promo free-gift listing, not a product); beard-butter-cure
+  False→True (restock); limited-edition-beard-oil-irish-scrub True→False (sold out).
+  Frankensoap editions still body-soap only (soaps/deodorants False; EdPs True).
+- (229) Relic live (200), sitemap 200, zero /apache* — still waitlist-only.
+- (260) TTS cert STILL BROKEN (000, exit 52).
+
+## Rechecks (eb files)
+- (220) FG + LGC Hand & Body still sold out at B&M (one-week test due Nov 25 ~23:06 — not
+  met); FG splash avail, LGC splash avail at B&M; Muire Wood absent from HoM eb entirely.
+- (235) Lavanille soap/splash/sample avail; balm/EdT/HB out — no change.
+- (239) FG splash avail at B&M; FMM HB out at B&M; NA Figarose splash avail, soap sold out.
+- (259) Lavanille HB False. (303) Sonder soap + EdP avail, splash/balm absent.
+- (274) 46C still absent from Maggard. (181) Seaforth zero in HoM eb. (152) deo/lip zero in
+  B&M eb. (359) Black Ship endgame — NO CHANGE (60/51; Final-title item still avail).
+- (374) AH re-launch watch — zero AH uses through 2026-11-23 (the 50-row daily pull that landed
+  mid-run contains none).
+
+## Dataset-count correction
+- The daily pull landed mid-run (sotd_2026_full.json rewritten 09:13 CST): recount at run start
+  241,610 rows / max 2026-11-22; recount at run end 241,660 rows / max 2026-11-23 (+50 rows for
+  2026-11-23). Notes-mining slice ≥ 2026-11-22 now 91 rows (41 + 50 new), 0 pattern hits in both
+  tranches. The 50 new rows contain zero Almost Heaven and zero Sweet Stuff mentions — AH
+  all-fields census still 9. Next slice ≥ 2026-11-23.
+
+## Files
+- knowledge/work/c375/ : cdx_control_duchess.json, cdx_maggard_ss_soap_all.json,
+  maggard_ss_soap_20250713.html, cdx_control_tuscany.json, cdx_stirling_ah_bc.json,
+  stirling_ah_bc_20141231.html
+- knowledge/work/c304_tbs_products_2026-11-24.json (TBS snapshot for next run's diff)
+- Watch fetch script knowledge/work/fetch_watches_eb.sh (+ fetch_eb.log); watch diff
+  knowledge/work/watch_diff_ea_eb.py + watch_diff_ea_eb.txt.

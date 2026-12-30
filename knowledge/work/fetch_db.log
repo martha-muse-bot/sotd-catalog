@@ -1,0 +1,16 @@
+== B&M ==
+barristerandmann_products_2026-11-21db.json attempt 1: HTTP 200 306385B json=yes
+== CL ==
+chatillonlux_products_2026-11-21db.json attempt 1: HTTP 200 29443B json=yes
+== BlackShip ==
+blackshipgroomingco_products_2026-11-21db.json attempt 1: HTTP 200 230084B json=yes
+== BattleBros ==
+battlebrothers_products_2026-11-21db.json attempt 1: HTTP 200 102323B json=yes
+== HoM ==
+houseofmammoth_products_2026-11-21db.json attempt 1: HTTP 200 348003B json=yes
+== NA ==
+nakedbrmor_products_2026-11-21db_p1.json attempt 1: HTTP 000 0B json=no
+nakedbrmor_products_2026-11-21db_p1.json attempt 2: HTTP 000 0B json=no
+nakedbrmor_products_2026-11-21db_p1.json attempt 3: HTTP 000 0B json=no
+FAILED: nakedbrmor_products_2026-11-21db_p1.json after 3 attempts
+nakedbrmor_products_2026-11-21db_p2.json attempt 1: HTTP 000 0B json=no

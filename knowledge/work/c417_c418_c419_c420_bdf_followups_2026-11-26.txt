@@ -1,0 +1,86 @@
+# (c4-narrow-417/418/419/420) Barbiere di Figaro follow-ups — evidence note
+Run 2026-11-26 ~07:06 CST. Thread: the four narrow leads spun off the (409) BdF status run.
+
+## (417) BdF balm delist watch — NO CHANGE (watch continues)
+Live read 2026-11-26 (curl, HTTP 200): balm category (path=60_74) still
+"Weergeven 1 t/m 4 van in totaal 4" — the same four balms, all €12,95 -> €9,71:
+Distinto (1377), Esclusivo (1374), Mistero (1375), Raffinato (1376).
+Clearance bundle (product_id=1784) still live with the same copy:
+"Wij ruimen de aftershavebalms van TFS en BdF op! ... slechts € 5,- per stuk!
+De resterende voorraad is beperkt". No stock text renders in the category
+HTML (no "Op voorraad"/"Niet op voorraad" strings — same as the 2026-11-25
+read); listed + clearance-priced = still in clearance, not delisted.
+Files: bdf_balmcat_2026-11-26.html, bdf_bundle_2026-11-26.html.
+
+## (418) BdF "II" generation launch date — RESOLVED [catalog]
+Wayback soap-category (path=60_61) captures, CDX 33 captures 2014-09-03 ->
+2026-01-16 (collapse=digest; this query surfaced one capture the (409) run
+missed: 2014-09-03):
+- 2014-09-03: FIVE products, FIRST generation — "Scheerzeep Barbiere di
+  Figaro Classico 200 ml / Esclusivo 200 ml / Mistero 200 ml / Raffinato
+  200 ml / Quattro 200ml" — NO "II" anywhere (text count 0). Quattro copy
+  already "Alle 4 geweldige soorten scheerzeep in de nieuwe luxe pot!"
+  (the "luxury pot" language predates the II naming).
+- 2016-03-19: FIVE products, SECOND generation — "Classico II 150 ml /
+  Esclusivo II 150 ml / Mistero II 150 ml / Raffinato II 150 ml /
+  Quattro II" — II suffix + 150 ml jars throughout.
+=> The "II" generation launched in the bracket (2014-09-03, 2016-03-19] —
+the tightest Wayback bracket available (CDX shows NO captures between
+those two dates). Distinto (product 1262) launched 2016 and NEVER carried
+"II" (first seen 2017-02-12, plain "Distinto 150 ml"). The 150 ml "nieuwe
+luxe pot" IS the II generation; the 200 ml jar IS the first generation.
+Files: c417_cdx_soapcat.json, c418_soapcat_20140903110030.html,
+c418_soapcat_20160319125051.html, c418_soapcat_20170212220406.html,
+c418_soapcat_20180223142912.html, c418_soapcat_20180427185414.html.
+
+## (419) BdF Quattro II contents — RESOLVED by elimination [catalog]
+- Quattro II product page (product_id=1118; CDX: only TWO captures ever,
+  2016-03-22 and 2017-02-12) — description is a single line, names NO
+  scents: "Alle 4 geweldige soorten scheerzeep in de nieuwe luxe pot!"
+  (2017-02-12 capture, read via the 2019-08-25 redirect).
+- The II generation ever had exactly FOUR soaps (Classico, Esclusivo,
+  Mistero, Raffinato — every category capture 2016-03-19 -> 2019-08-25);
+  Distinto is the fifth scent but launched 2016 without "II"; Quintetto
+  is the 5-soap set, Dieci the 5-soap + 5-balm set.
+=> Quattro II = the four II-generation soaps (Classico + Esclusivo +
+Mistero + Raffinato, 150 ml each). Established by elimination, not by a
+page scent list — the page itself lists no scents; record the reasoning.
+- Delist bracket for Quattro II: present 2017-02-12 (last product-page
+  capture), ABSENT from the 2018-02-23 category names while the count
+  line reads 7 (= the 4 II soaps + Distinto + Quintetto + Dieci) — delisted
+  (2017-02-12, 2018-02-23]. (The 2018-02-23 "Figaro Scheerzeep Combi"
+  1396 is a featured-module extra, not a category product — count line
+  rules; same trap as the 2021 capture.)
+Files: c419_cdx_quattro.json, c419_quattro_20190825.html.
+
+## (420) BdF Eric's surname + shop founding date — PARTIALLY RESOLVED
+- Owner is "Eric" (first name only): B&B 293626 (2012-05-23, firsthand):
+  "I ordered a bunch of things from Eric (Barbiere di Figaro)".
+- SURNAME STILL UNPINNED after: live site (homepage /over-ons /contact —
+  no name anywhere), Wayback 2012-01-08 homepage (no name), B&B 2012
+  thread (first name only), 3 search rounds EN+NL (Belgian CBE registry
+  noise only — NOT the Dutch KvK), KvK-number search "08204661" (no
+  registry hit). Remaining routes: Dutch KvK paid lookup / live-browser
+  drimble or company.info page for KvK 08204661.
+- FOUNDING BRACKET PINNED from the 2012-01-08 homepage capture (read
+  live this run): "Met ingang van April 2011 hebben wij de wereldberoemde
+  Leone Pastilles in ons assortiment" — trading by APRIL 2011 at the
+  latest. Earliest Wayback homepage capture is 2012-01-08; no founding
+  date stated anywhere on the site.
+- BONUS (same capture): "Sinds oktober 2011 is Barbiere di Figaro de
+  exclusieve distributeur voor de producten van het Italiaanse TFS
+  (Tcheon Fung Sing)" — the TFS exclusivity (which explains why the BdF
+  house soaps are TFS-made) dates to OCTOBER 2011. Shop identity:
+  Nieuwe Deventerweg 109A, Zwolle; KvK 08204661; tagline "Klassiek en
+  betaalbaar scheren!"; forums presence listed (B&B, GutRasiert,
+  DamnFineShave, TheShavingRoom, Foroafeitado, ShaveMyFace,
+  ArtisanShaving).
+- NARROW LEAD: the 2012 BTW number (129616564B01) differs from today's
+  NL001591394B62 — a legal-form re-registration at some point? Do NOT
+  assert; needs a KvK history read.
+Files: c420_home_20120108.html, c420_cdx_home.json, bdf_home_2026-11-26.html,
+bdf_overons_2026-11-26.html, bdf_contact_2026-11-26.html.
+
+## Dataset note
+Zero genuine BdF strings stands (409 run census; no re-census needed —
+corpus unchanged at 241,714 rows, max thread_date 2026-11-24).

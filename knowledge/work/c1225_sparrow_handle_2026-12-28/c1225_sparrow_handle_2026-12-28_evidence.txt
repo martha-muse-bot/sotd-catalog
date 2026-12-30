@@ -1,0 +1,115 @@
+# Evidence note — Run 2026-12-28 ~23:06 CST
+## Thread pulled
+Backlog (1225) — Sparrow-handle source re-check (Dec 12 handle list vs live feed:
+maker handles page, retired handle, or knot-name misfiling?).
+Secondary: standing watches (478)/(e)/WWBW/(756)/(1155)/(1092)/(1223)/(1220)/(1224)/(1215).
+
+## Sources used
+- Saved Oumo feed work/c1212_sparrow_s1_census_2026-12-28/oumo_products_p1..p4.json
+  (593 products, fetched live 2026-12-28 ~21:10 CST) — re-analysed this run.
+- Saved sparrow rows work/c1212_sparrow_s1_census_2026-12-28/c1212_sparrow_rows.json
+  (55 all-field rows).
+- Live Oumo sitemaps (curl 2026-12-29 ~05:05 UTC): sitemap.xml (index),
+  sitemap_products_1.xml (289,256 B), sitemap_pages_1.xml, sitemap_collections_1.xml,
+  sitemap_articles_1.xml; blogs/carry-says.atom (162,796 B); blogs/update-log-1.atom.
+- Maker Update Log, rendered read via browser.open, crawled 2026-12-29 05:09 UTC:
+  https://oumoshavingbrush.com/blogs/update-log-1/update-log (196 lines).
+- Web search x2: 'Oumo "Sparrow" shaving brush handle'; 'Lather Games 2026 winner r/Wetshaving'.
+- CDX attempt x1: web.archive.org CDX sparrow-products query -> "Temporarily Offline".
+- Live store feeds (curl 2026-12-29 ~05:10 UTC): barristerandmann.com,
+  chatillonlux.com, wildwestbrushworks.com, stirlingsoap.com p1-p4 products.json
+  (c1225_fetch_watches.py/.txt); watchdiff vs c1212 (21:10 baseline) and vs c1223
+  (19:08 baseline); EdT/splash price census (c1225_edt_splash_prices.py/.txt);
+  B&M .js re-sweep 16 targets, 0 fails (c1225_bm_js_resweep_curl.py/.txt/.json).
+
+## Findings — (1225) RESOLVED: no Sparrow handle; knot-name misfiling
+1. Live feed (593 products): exactly ONE sparrow product — "Sparrow S-1 handtied
+   shaving knot" (created 2022-12-24, 10 variants 21-29mm bulb/fan). 434 handle
+   products, ZERO with "Sparrow" in the title.
+2. Live products sitemap: exactly ONE sparrow URL (the S-1 knot).
+3. Maker Update Log (rendered, full text): ZERO "Sparrow" (atom feed likewise zero).
+   The "150+ shaving brush handles" line (2026.12 update) is a COUNT, not a model
+   list — it cannot have been the source of the Dec 12 handle-model list.
+4. Dataset: ZERO rows name a Sparrow handle. All 35 brush-field sparrow rows are
+   the S-1 knot in combos (ischiapp Babel Nebula x20, sahenders C&H Geaux x5,
+   Str8_Razor Grizzly Bay "ST1" conflation x1), Ali4451 "Oumo Sparrow 29mm" x1,
+   or Farvour "Jack Sparrow" x8 (different product).
+5. Web: zero "Sparrow handle" attestations anywhere. B&B 659000: "Oumo Fatboy
+   Glaze Handle & Sparrow S-1 Synthetic Knot" — Sparrow is the knot, Glaze the
+   handle. B&B 635249/656946: Sparrow discussed only as a knot set into other handles.
+6. CDX/Wayback DOWN ("Temporarily Offline") — retired-listing leg uncheckable this
+   run. Hypothesis weak: the Dec 12 list was built from the live Dec 2026 site,
+   and a handle retired in the 16 days Dec 12->28 while its knot stayed live is
+   implausible. Residual lead (1230): CDX re-check when IA recovers.
+
+## Dec 12 handle-list audit (same feed, 434 handle titles)
+Confirmed handle models (title counts): Venus 11, Warhammer 12, Compass 23,
+Element 13, Fortress 13, Pandora 9, Destiny 20, Glaze 55, Exceed 26, Twoface 1.
+ZERO handle titles: Sparrow, Kirin, O4 Venus, Passion, Jupiter, Babel Nebula.
+- Kirin: KNOT line, maker-confirmed — Update Log 2025.6.19 "New Knots (Tyrant-9,
+  Emporer-5, and Kirin-2)" + 2025.3.21 "Replenish the inventory of Kirin and The
+  Unsullied"; live feed "'Kirin' - Natural super badger hair knot" + "'Kirin-2' -
+  Natural super badger hair knot". Strike from the Dec 12 handle list (the Dec 12
+  badger-classification entry already treats Kirin as a knot line, K-2 Jun 2025 —
+  the handle list contradicted it).
+- Jupiter's Surface: fluid-art FINISH/process, not a model — maker blog title
+  "New process fluid art make the surface of Jupiter possible"
+  (sitemap_articles_1.xml). Zero Jupiter handle titles.
+- Babel Nebula: zero handle titles; ischiapp's brush "Oumo Brush, Babel Nebula,
+  Sparrow S1" reads as a handle colorway/finish, not a model. (Lead 1229.)
+- Passion: "Passion Warhammer 29mm 5th Anniversary Fan" — Warhammer colorway.
+  Universe: colorway ("Compass - Glaze - 'Universe' Hybrid"). Classic:
+  OUMO-Classic Series (Update Log 2025.3.26) + "Classic Barber Handles" collection.
+  O4 Venus: unpinned (Venus variant code?). (All lead 1229.)
+- CORRECTION: strike "Sparrow" AND "Kirin" from the Dec 12 "Handles are maker
+  model names" entry (hardware_lore.md line 6171). Never cite a Sparrow handle;
+  never fold a Kirin string to a handle entry.
+
+## Watches (baseline c1212 fetch 2026-12-28 ~21:10 CST -> c1225 ~23:10 CST)
+- (478) B&M 98 products / 55 available, ZERO flips; shared updated_at
+  2026-12-29T00:10:32-05:00 (another Shopify bulk touch).
+- (e) CL 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all $70/2 oz, available:true; Confluence $75, La Petite
+  Prairie $75. Zero flips.
+- WWBW 118 products / 2 available (Bronze Spring, Gokopelli). Zero flips.
+- (756) Stirling 850 products (250+250+250+100). ZERO flips vs 21:10.
+- (1223) EdT repricing: ZERO store-wide variant price changes. Leviathan EdT holds
+  $59.99 (available:true); other eight EdTs $49.99; all 18 splashes $24.99.
+  Still a single-product rise, ~11h on.
+- (1220) B&M .js re-sweep (16 targets, 0 fails), deltas vs 21:10 (~2h): Seville
+  -60->-61, Cheshire -17->-18, Fougere Gothique -35->-36, Waves -12->-13,
+  Bay Rum -15->-16, package-protection Tier 5 -376->-377; everything else SAME
+  (incl. 42 LE deny -12, Leviathan EdT -3, Leviathan balm -4, Spice -22,
+  Leviathan soap -19, First Snow -26, Sunny Lane soap -10, Ubrique -15).
+  Seville deceleration: -31/2h -> -3 -> -4 -> -1 -> -1 -> -1. Rush effectively
+  stalled / at a trickle.
+- (1224) Orderable-zero-stock still 14; none flipped to deny; none qty>0.
+- (1215) No new Stirling sellout. NOTE: the first c1225 watchdiff (vs c1223,
+  19:08 baseline) showed Duchess Body Lotion True->False — that is the
+  19:08->21:10 flip already reported by the 21:06 run, NOT a new flip. The
+  corrected diff vs c1212 (21:10) is zero flips everywhere (c1225_watchdiff_vs_c1212.txt).
+- (1092) LG 2026 winner still unpinned (podcast still Episode 4, Oct 27, 2026).
+- (1206)/(757)/(758) BFCM watch: dataset unchanged (no new pull, max 2026-12-20) —
+  nothing new to check. (1228) Hybrid Fan: dataset unchanged — no new attestation.
+
+## Method notes
+- STALE-BASELINE TRAP (this run): the watchdiff and .js-resweep scripts hardcode
+  OLD to an older run's dir (c1213/c1223). Always re-point OLD to the PREVIOUS
+  run's watches dir before running, or a flip already reported by the last run
+  re-appears as "new". The 21:06 run's c1212/watches is the correct baseline for
+  this run; c1223/watches is 19:08.
+- The Update Log page is JS-rendered: curl returns the shell (~7.8k chars visible
+  text, nav only). Use browser.open (crawled render) for its content; the atom
+  feed (blogs/update-log-1.atom) is a usable curl alternative for titles but has
+  only the one article.
+- CDX flapping continues: UP at 21:06 (Leviathan captures fetched), DOWN at
+  23:06 ("Temporarily Offline"). Retry, don't conclude from one 000.
+
+## Files in this run dir
+c1225_sparrow_handle_2026-12-28_evidence.txt (this file)
+c1225_fetch_watches.py/.txt, c1225_watchdiff.py/.txt, c1225_watchdiff_vs_c1212.txt
+c1225_edt_splash_prices.py/.txt, c1225_bm_js_resweep_curl.py/.txt/.json
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1..p4.json
+cdx_sparrow_products.json (CDX "Temporarily Offline" HTML), oumo_sitemap.xml,
+sitemap_products.xml, sitemap_pages.xml, sitemap_collections.xml,
+sitemap_articles.xml, carry_says_atom.xml, update_log.html, update_log_atom.xml

@@ -1,0 +1,59 @@
+=== Envy: 18 rows ===
+    18  ('B14', 'Ramjet615')
+    e.g. 2022-03-07 u/Ramjet615 | 'Declaration Grooming Envy B14'
+    e.g. 2022-03-14 u/Ramjet615 | 'Declaration Grooming Jeffington “Envy” B14'
+    e.g. 2022-08-27 u/Ramjet615 | 'Declaration Grooming &quot;Envy&quot; B14'
+    e.g. 2023-09-15 u/Ramjet615 | 'Declaration Grooming  B14 Washington “Envy” SHD Badger'
+    e.g. 2023-10-03 u/Ramjet615 | 'Declaration Grooming  B14 Washington “Envy” SHD Badger'
+    e.g. 2023-10-06 u/Ramjet615 | 'Declaration Grooming  B14 Washington “Envy” SHD Badger'
+
+=== Merman: 1 rows ===
+     1  ('B14', 'BVsaPike')
+    e.g. 2021-11-22 u/BVsaPike | 'Declaration Grooming B14 Washington &quot;Merman&quot;'
+
+=== WWBW: 6 rows ===
+     1  ('(no batch)', 'mpontiff')
+     2  ('B14', 'InfernalInternal')
+     1  ('B2', 'mpontiff')
+     2  ('B6', 'assistantpigkeeper')
+    e.g. 2017-10-24 u/mpontiff | '24mm Declaration in WWBW Copper and Cream swirl'
+    e.g. 2017-10-30 u/mpontiff | '24mm Declaration B2 in WWBW copper and cream swirl'
+    e.g. 2020-03-10 u/assistantpigkeeper | 'WWBW Orion w/DG B6 knot'
+    e.g. 2020-04-17 u/assistantpigkeeper | 'WWBW w/DG B6'
+    e.g. 2023-11-21 u/InfernalInternal | 'WWBW 28mm DG B14'
+    e.g. 2023-11-22 u/InfernalInternal | 'WWBW 28mm DG B14'
+
+=== Nematta/Nemata: 3 rows ===
+     3  ('B14', 'Ramjet615')
+    e.g. 2022-03-04 u/Ramjet615 | 'Dogwood Handcrafts Nematta Declaration Grooming B14'
+    e.g. 2022-04-08 u/Ramjet615 | 'Dogwood Handcrafts Fougere Nematta / Declaration Grooming B14'
+    e.g. 2022-04-22 u/Ramjet615 | 'Dogwood Handcrafts Nemata /Declaration Grooming B14'
+
+=== Ivory (Dogwood): 20 rows ===
+     1  ('B1', 'Mentioned_Videos')
+    17  ('B14', 'brokenjaw622')
+     1  ('B5', 'Mentioned_Videos')
+     1  ('B6', 'vicissidude_')
+    e.g. 2020-06-01 u/Mentioned_Videos | 'Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500'
+    e.g. 2020-06-04 u/Mentioned_Videos | 'Heritage Collection Shaving: EverReady 200 Replica w/24mm Oumo Handmaster | $1 Bill | Semogue 610 Black | Omega Proraso '
+    e.g. 2020-06-11 u/vicissidude_ | 'Declaration Grooming - B6 Jefferson - Unicorn Ivory | Dogwood synth, B3 Ebonite, B4 Vastness, B8 Randy Watson, Bristle B'
+    e.g. 2024-11-11 u/brokenjaw622 | 'Dogwood Handcrafts Ivory DG B14 28mm Badger'
+    e.g. 2024-11-25 u/brokenjaw622 | 'Dogwood Handcrafts Ivory DG B14 28mm Badger'
+    e.g. 2024-12-08 u/brokenjaw622 | 'Dogwood Handcrafts Ivory DG B14 28mm Badger'
+
+=== BoK2.0: 4 rows ===
+     4  ('B14', 'JoboozeRum')
+    e.g. 2023-08-07 u/JoboozeRum | 'Declaration Grooming BoK2.0 B14'
+    e.g. 2023-08-08 u/JoboozeRum | 'Declaration Grooming BoK2.0 B14'
+    e.g. 2023-08-15 u/JoboozeRum | 'Declaration Grooming BoK2.0 B14'
+    e.g. 2023-08-16 u/JoboozeRum | 'Declaration Grooming BoK2.0 B14'
+
+=== 4Dogwood: 16 rows ===
+    16  ('B14', 'Letitroll13')
+    e.g. 2025-04-23 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+    e.g. 2025-05-20 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+    e.g. 2025-09-07 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+    e.g. 2025-09-18 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+    e.g. 2025-11-24 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+    e.g. 2025-12-04 u/Letitroll13 | '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+

@@ -1,0 +1,118 @@
+# Evidence note — (832) D-503 "D" meaning; (833) D-503 delist date, corrected; (834) SB-129 soap/splash delist bracket
+Run 2026-12-16 ~13:06 CST. Sources: web search (literary sources + djudge.me), Wayback CDX
+(prefix + per-URL last-capture queries), Wayback snapshot read (D-503 splash 2023-12-09),
+live stirlingsoap.com/products.json p1–p4 + barristerandmann.com + chatillonlux.com
+products.json (2026-12-16 ~13:07 CST, curl + browser UA, all HTTP 200), full-corpus
+censuses over sotd_2016–2026_full.json (242,824 rows, max 2026-12-15; no new pull).
+
+## (832) D-503 = Zamyatin's protagonist — referent ESTABLISHED, maker intent STRONG LEAD
+- Literary fact (ESTABLISHED, multiple independent sources): D-503 is the
+  protagonist/narrator of Yevgeny Zamyatin's dystopian novel *We* (Мы, written
+  1920–21; first published in English 1924) — a mathematician, builder of the
+  spaceship Integral, whose diary is the novel. Sources: classicslaunch.org/works/we,
+  ebsco.com/research-starters/history/we-yevgeny-zamyatin, bookgarden.app/books/we,
+  thefifthdesk.org/work/we-zamyatin, Project Gutenberg text (D-503's own first entry:
+  "I, D-503, Builder of the Integral..."). In the One State citizens carry
+  letter+number designations (men consonants, women vowels); D-503's is the
+  protagonist's. A ResearchGate paper on names in *We* notes the numbers may
+  derive from Zamyatin's icebreaker specifications — irrelevant to Stirling.
+- The ONLY source linking Stirling's scent to Zamyatin is ginopono's Lather Games
+  2024 note (djudge.me/sotd/115/15, 2024-06-03, "Unifying Theme: Literature" post
+  pairing Glacial Electric Sheep — PKD's *Do Androids Dream of Electric Sheep?* —
+  with D-503): "Speaking of dystopian-future novels that I've never read, D-503 is
+  the name of the protagonist of Мы (We) by Yevgeny Zamyatin." Web search for any
+  maker statement or second community source returns only this note (mirrored on
+  djudge.me/notes/46 and /sotd/115/16).
+- Maker copy is silent: the 2023-12-09 Wayback D-503 splash snapshot
+  (c832_d503_splash_20231209.html; SKU 1096-ASRG, in stock $13.65) carries only the
+  standard Montblanc Legend homage scent description. The 2024-10-15 snapshot read
+  failed twice (curl 000, Wayback flapping) — route untested, not negative.
+- Pattern support: SB-129 is maker-confirmed as a SpongeBob episode code, so
+  Stirling demonstrably names scents by pop-culture codes; D-503 fits the same
+  pattern with an exact match. Grading: referent ESTABLISHED; maker-intent
+  attribution STRONG LEAD (single community attestation, no maker confirmation) —
+  the same bar SB-129 was held to before its maker-copy confirmation. Residual lead:
+  maker confirmation (Rod/Stirling blog, B&B vendor thread, Sharpologist).
+- Catalog guidance: D-503 entries stand (Montblanc Legend homage, established);
+  the Zamyatin expansion may be cited as the code's referent, flagged
+  community-attested, never as maker-confirmed. Do NOT expand "D" as
+  "Designer"/"Dupe"/supplier SKU — all unattested.
+
+## (833) D-503 delist date — CORRECTED; the 11:06 "after Oct 2024" is SUPERSEDED
+- The Oct 14–15, 2024 cluster is the last Wayback CRAWL SWEEP of the main D-503
+  pages, not the delist. Per-URL last 200-captures: shave soap 2024-10-14,
+  aftershave splash 2024-10-15, EdT 50ml 2024-10-14, 5ml EdT 2024-10-15,
+  post-shave balm 2024-10-14, bath soap 2024-10-15, shampoo bar 2024-10-15,
+  candle 2024-10-14 (single capture).
+- The line LIVED INTO 2026: d-503-shave-soap.json 200-capture 2025-01-06;
+  d-503-shampoo-bar.json 200-capture 2026-01-25; d-503-beard-balm page
+  200-captures 2025-10-15 AND 2026-04-29. (A 200 on the .json endpoint means the
+  product existed then; Shopify returns 404 for delisted products.)
+- Live store 2026-12-16: ZERO D-503 products (851-product feed). Full-line delist
+  bracket: (2026-04-29, 2026-12-16]. Per-product last-live evidence: soap
+  >=2025-01-06; shampoo bar >=2026-01-25; beard balm >=2026-04-29; splash / balm /
+  EdT / bath soap last crawled 2024-10-14/15 (sparse-crawl caveat — last capture
+  is not a delist date for those).
+- Dataset corroboration: D-503 use continues through 2026-10-25 (AdWorried2804,
+  soap + aftershave balm, "(Mont Blanc Legend dupe)" gloss) — a destash tail
+  consistent with a 2026 delist, NOT a 2024 one. The 11:06 run's "dataset strings
+  through 2026-10-25 are live-stock-era use, not destash" is RETIRED.
+- Earliest evidence CORRECTED: first dataset row 2019-01-02 (sgrdddy, soap) —
+  launch by Jan 2019, predating the Dec 2019 Wayback bundle capture
+  (d-503-shave-soap-aftershave-splash, 2019-12-09) and EdT 50ml capture
+  (2019-12-11). A 2019-03-21 notes hit (DickNoseBooger) already glosses the
+  homage: "D-503. Inspired by Mont Blanc Legend".
+- COUNT CORRECTION: D-503 = 214 rows / 33 authors (product fields; 237 rows /
+  37 authors incl. notes field). The 11:06 run's "294 rows" was a REGEX MATCH
+  count (c784_code_census.py counts every field match; a row with D-503 in both
+  soap and aftershave counts twice), not a row count. Same method note applies to
+  SB-129 below. Future censuses must state match-count vs row-count.
+- Full D-503 product family (Wayback first-captures): bundle 2019-12-09, EdT 50ml
+  2019-12-11, shave soap / post-shave balm / shampoo bar / 5ml EdT 2021-09-21,
+  splash-100ml + bath soap 2021-11-28, solid cologne 2022-11-26, beard balm 2oz /
+  pre-shave oil 2023-11-30, beard balm 1-2oz 2023-12-09, splash (new handle)
+  2023-12-09, candle + wax melt 2024-10-14, conditioner bar 2024-10-15,
+  beard balm (new handle) 2025-10-15.
+
+## (834) SB-129 soap/splash delist bracket
+- Soap: LIVE 2026-03-13 (single 200-capture of sb-129-shave-soap; same-day
+  captures of body-butter / body-lotion / conditioner-bar / shampoo-bar — a
+  March 2026 crawl). Old handle sb-129-shave-soap-3oz: single capture
+  2022-11-26. Live store Dec 2026: EdT only. Soap delist bracket:
+  (2026-03-13, 2026-12-16].
+- Splash: NO Wayback capture of any sb-129 splash URL ever (sb-129-aftershave-splash
+  n=0) — delist unpinnable from Wayback; live-store absence Dec 2026 is the only
+  maker-side evidence. Dataset last splash use 2024-06-02 (USS-SpongeBob).
+- EdT: live, created 2022-11-22, published 2026-02-20 (re-publish). The Feb 20
+  re-publish + the March 13, 2026 crawl of the soap/body products suggests a
+  Feb–Mar 2026 site event (possible re-list), but the products may equally have
+  been continuously listed and simply never crawled before — LEAD, not a finding.
+- Launch ~Nov 2022 (EdT created 2022-11-22; soap-3oz captured 2022-11-26).
+- COUNT CORRECTION: SB-129 = 29 rows / 6 authors (row count). The 11:06 run's
+  "36 rows" was a regex match count; Dec 15's "29 rows" was the correct row
+  count. Author split (rows): seanpjohns 10, USS-SpongeBob 8, pi-rho 8,
+  HitHardTactics 1, HuginMuninGlaux 1, hugbckt 1. First row 2023-01-05
+  (USS-SpongeBob, soap, with a YouTube link to the SB-129 episode — dataset-side
+  corroboration of the SpongeBob link). Last soap use 2026-11-05 (pi-rho);
+  last fragrance use 2026-03-01 (hugbckt, single row).
+
+## Watches (2026-12-16 ~13:07 CST, diffed vs 2026-12-16 11:06 feeds)
+- (478) B&M: NO CHANGE — 90 products, 47 any-avail, zero flips; Ubrique splash
+  AVAILABLE $24.99; Spice splash sold out; 28 shaving-soap listings, only the
+  Lavanille sample available.
+- (756) Stirling: THREE bath-soap flips — Carmichael back in stock (False→True),
+  Sandpiper back in stock (False→True), Witchy Woman sold out (True→False); 851
+  raw products, any-avail 801→802 (unique titles 848; "Shave Brush" ×4 dup
+  titles explain the 851-vs-848 gap). Goron Spice soap/splash/balm/EdT IN STOCK,
+  bath soap sold out. Liguria + Peffercorn now FULLY in stock (all 5 formats) —
+  (758) still zero genuine dataset rows for both.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; stall ~8 weeks.
+- Dataset: no new pull (242,824 rows, max 2026-12-15).
+
+## Files
+- knowledge/work/c832_cdx_prefix_2026-12-16.txt (first-capture lists)
+- knowledge/work/c832_cdx_last.json (per-URL last 200-captures)
+- knowledge/work/c832_d503_splash_20231209.html (Wayback snapshot read)
+- knowledge/work/bm|cl|st1-4_products_2026-12-16_13.json (raw feeds)

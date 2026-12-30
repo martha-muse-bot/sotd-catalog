@@ -1,0 +1,102 @@
+total rows 242991
+
+### A. Maggard 'black fiber' rows (all fields shown)
+  016_ None FranklinSoapworks :: "Maggard's  22mm black fiber synthetic"
+  017_ None pds_king21 :: 'Restored rubberset w/ Maggards black fiber synthetic 22mm'
+  018_ None wyze0ne :: 'Maggard 22mm black fiber synthetic / Vie Long barber handle'
+  019_ None wyze0ne :: 'Maggard 22mm black fiber synthetic / Vie Long barber handle'
+
+### B. Maggard 22mm black synthetic, bare (no fiber/mag/B&W) — brush field
+rows: 187 authors: {'airbornesimian': 34, 'assistantpigkeeper': 14, 'jdubba': 15, 'repete66219': 1, 'dailyherold': 2, '1Raizen': 2, 'ldiotechnical': 3, 'Hyvasuomi79': 2, 'mjanth': 3, 'lowdown33': 1, 'wyze0ne': 23, 'gardng01': 1, 'Aresmsu': 1, 'Civilized_Pirate': 1, 'rmic_': 1, 'fyzbyt': 4, 'intertextonics': 59, 'The_Binary_Insult': 1, 'greatblackowl': 1, 'MrNemo636': 6, 'Tetriside': 3, 'conjuredbar': 9}
+years: {'016_': 49, '017_': 20, '018_': 12, '019_': 18, '020_': 68, '021_': 1, '022_': 7, '023_': 1, '024_': 1, '025_': 1, '026_': 9}
+    49  Maggard Razors 22mm Black
+    21  *Maggard Razors 22mm black synthetic in bronze handle. $11.95
+    17  Vie Long barber handle / Maggard 22mm black synthetic
+     9  Maggard Razors 22mm Black Handle Synthetic
+     9  Maggard Razors 22mm Black Handle Black and White Synthetic Shaving Brush
+     7  Maggard 22mm black synth
+     7  *Maggard 22mm black synthetic in "bronze" handle.
+     4  Maggard — *Marble, 22mm Black Synthetic
+     4  Maggard Razors 22mm Black Handle Black and White Synthetic
+     3  Maggard 22mm Black Synth
+     2  *Maggard Razors 22mm black synthetic in "Bronze" handle.
+     2  Maggard's Razors &mdash; 22 mm Black Synthetic
+     2  Maggard's 22mm black synth
+     2  Maggard 22mm Black synth
+     2  Maggard Razors 22mm Black Synthetic
+     2  Maggard 22mm black and white synthetic
+     2  22mm Maggard black synth / Vie Long barber handle
+     2  Maggards Razors 22mm Black Handle Synthetic
+     2  Maggard Razors 22mm Black Handle
+     2  Rubberset 200-N Maggard Black and White 22 mm
+     1  *Maggard Razors 22mm Black Synthetic in Bronze Resin Handle.
+     1  *Maggard Razors 22mm black synthetic in bronze handle..
+     1  Maggard's &mdash; 22mm All Black Synthetic
+     1  Maggard 22mm black synthetic
+     1  Maggard's Razors &mdash; 22mm Black Synthetic
+     1  Maggard's &mdash; 22mm Black Synthetic
+     1  Maggards 22mm black synth
+     1  Maggard's Razors &mdash; All Black Synthetic 22mm
+     1  Maggard Razors &mdash; *Black Synthetic 22mm
+     1  Maggard Razors &mdash; *All Black Synthetic 22mm
+     1  Maggard Razors &mdash; *Bronze All Black Synthetic 22mm
+     1  Maggards 22mm Black synthetic
+     1  Maggard 22mm Black Synthetic
+     1  *22mm Maggard black synthetic in "bronze" handle.
+     1  Maggard Razors &mdash; *22 mm Black Synthetic, Bronze Handle
+     1  Maggard 22mm Black synth, bronze handle
+     1  Maggard Razors &mdash; *22mm Black, Bronze Handle
+     1  *22mm Maggard Black Synthetic in "Bronze" Handle.
+     1  Maggard 22mm black synth in bronze handle
+     1  Maggard Black Synth 22 mm
+
+### C. notes-field 'black mag' rows
+  016_ None elSchiz :: brush='Semogue 620' :: notes='[Tallow Tuesday](https://imgur.com/lrosq4j)\n*\n*\n*\n*\nSoapy Bathman Black Magic was a gift from my wife when I got into WS. With very little reviews at the time I had to evaluate this artisan soap completely on my own. The'
+  017_ None ET_Torment :: brush='Dogwood Lavaflow w/ 30mm Black Mag' :: notes="Last night's SOTE:\nI got my new Dogwood Lavaflow in the mail yesterday and I could hardly wait for the evening to arrive so I could get to shaving.\nNeedless to say the handle is gorgeous and the details held within it ar"
+  017_ None greatblackowl :: brush='Maggard B&W 22mm' :: notes='2017-11-10\n[New Brush!](https://imgur.com/eHlYF4u)\n*\n*\n*\nGiving my old brush to my toddler so he can pretend to shave while I shave. I got the Black Mag in 22mm to replace it, and it is very nice! Somewhat softer on the '
+  017_ None praise_the_fireborn :: brush='M&F Finest 2XL Ivory' :: notes="Black Magic**\nI had a perfect shave. This stuff is ridiculously good. I truly didn't need a post shave but damn it felt good. Props to/u/Huckleberryking for sending me this sampler. Im going to order me some mango goodne"
+  018_ None eaterofworld :: brush='28mm Dogwood Handcrafts Seascape/Starscape(?) synthetic' :: notes="SOTD: 1/30/18**\n-\n-\n-\n-\n-\n-\nIt's been 7 months but I finally got a knot in the Dogwood brush handle I got in the Summer Secret Santa. I'm not sure which handle I have. Thought it was a Starscape at first, but it also loo"
+  018_ None Ythin :: brush='C&amp;R/Declaration Collab 30mm' :: notes='May 9, 2018**\n-\n-\n-\n-\n-\n-\n-\nWidespread dense fog, mainly before 8am. Otherwise, cloudy through mid morning, then gradual clearing, with a high near 61. Calm wind becoming east around 5 mph in the afternoon.  High tide at'
+  020_ None purple_ombudsman :: brush='Edwin Jagger Black Anodized Aluminum Travel (Synthetic)' :: notes='[Jan. 3, 2020 - Travel Trial](https://imgur.com/a/sd0agXy)**\nI&#39;m back to living in two cities again next week for work, so decided to give all the travel stuff I bought over the holidays a run. It worked really, real'
+  020_ None Aresmsu :: brush='Brad Sears Arley 28mm' :: notes="[SOTD 3.30.2020](https://imgur.com/a/66Vtz8j)\nNot a glamorous shave today as I pulled out a few samples. I've used two other soaps from Shannon's Soaps and I find them to be excellent underrated performers. I have a full"
+  020_ None diverareyouok :: brush='Custom-made (by me) black palm wood handle with 24mm Oumobrush Silk SHD High Mountain White knot' :: notes='[SOTD - June 14th - Chat’s Choice ](https://imgur.com/gallery/CsGOKWX)\nOH MAN. Stacking items?! How could you have known?! u/Tonality (and the rest of you) should be prepared to be amazed. I stacked once last year when I'
+  020_ None scribe__ :: brush='Maggard 24mm Marble Synthetic' :: notes='[**July 26, 2020**](https://youtu.be/ascfjJXDWjo)\nThe label for *Northern Elixir* reminds me heavily of Black Mages from Final Fantasy. Being a Final Fantasy fan boy, obviously I had to get this soap. On top of that, Nob'
+  020_ None PhilosphicalZombie :: brush="Stirling -Lil' Brudder, 22 mm (Synthetic) [Link](https://www.stirlingsoap.com/products/synthetic-shave-brush-22mm-x-51mm-lil-brudder)" :: notes='2020-11-23 SOTD\nFirst time using a Treet blade.  It did fine.  Want to see how it does on a second use.  Some blades are better after that first run is over.\nBlack Magic (Green) is a clone of Proraso Green and is put out'
+  021_ None [deleted] :: brush='PAA The Starcraft 24mm Synthetic Brush' :: notes='SOTD 1/31/2021\nThis could eventually dethrone Rawr as my favorite NO set, I burst into happiness everytime I use it. The way the strawberry, vanilla, and bergamot blend together underneath heavy tea leaves is nothing sho'
+  021_ None SirKravsALot :: brush='Yaqi Sagrada Familia Tuxedo 24 mm' :: notes='[June 30, 2021](http://imgur.com/a/JD2sedS)\nWow, what an experience! Thank you to the others who competed with me, the judges who put up with our crap, and the artisans who provided us with these amazing products and exp'
+  021_ None InfernalInternal :: brush='Dogwood Handcrafts Valley of Ashes 28mm Timberwolf' :: notes="[July 20, 2021 - 4-piece, 4 times, 4 the win](https://imgur.com/a/qBAdkvq)**\nI've concluded this razor has some black magic in it. I don't know what it is, or how u/VisceralWatch did it, but each day it's successively go"
+  022_ None djundjila :: brush='Zenith 505CB SE' :: notes='British themes have become somewhat of a leitmotiv in my SOTDs recently, and I happily jumped on the opportunity to bring out my pretty Darwin Hollow Ground Safety Razor again. Today, my favourite tea scented software is'
+  022_ None ginopono :: brush='Maggard Synthetic #BICOLOR' :: notes="[June 7, 2022 - r/wetshaving Exclusive](https://i.imgur.com/dEwJ03n.jpg)**\nOff the bat, I feel like I should disclaim that none of the below, while fulfilling the **challenge**, was influenced thereby.\nFirst off, I'd lik"
+  022_ None loudmusicboy :: brush='Semogue 610 Boar' :: notes='[Aug. 17, 2022 - Austere August 17- Hoggin All The Raw Wisdom of the Gems](https://imgur.com/a/3cE7imu)**\n\\#GEMsofWisdom  WTG/XTG/Buff it up.  This blade felt a bit uncomfortable for the first couple of strokes and then '
+  023_ None Teufelskraft :: brush='Zenith r/wetshaving MOAR BOAR 31 mm boar brush' :: notes="01.03.2023** - *MOARch ör Die: Birthday edition*\nIt's my 29th birthday and the start of Stirling MOARCH MADNESS! Can't say that I've been more enthusiastic about a birthday shave before.\nI went with a cool drink to celeb"
+  023_ None Teufelskraft :: brush='Zenith [r/wetshaving](https://www.reddit.com/r/wetshaving) MOAR BOAR 31 mm boar brush' :: notes="12.03.2023** - *yet another Sunday shave*\nQuick Sunday evening head + face shave since I'll have no time to shave in the morning anyways. Starting my internship in mobile care/ambulant nursing tomorrow and there's only e"
+  023_ None djundjila :: brush='Zenith r/Wetshaving exclusive MOAR BOAR (31 mm × 57 mm bleached boar)' :: notes='A u/gcgallant-themed shave with his Heljestrand MK Nº 31. I had mistakenly thought that the MK Nº 31 is the full hollow version of the half hollow MK Nº 10 (which is the Heljestrand I own) but now upon picking up the for'
+  023_ None loudmusicboy :: brush='Semogue 610 #SMOLL' :: notes="[Lather Games Day 1- Let's Fuckin' Go!](https://imgur.com/a/Un69g1O)**\nBonjour! Hola! Shalom! Welcome back to the month of insanity known as the Lather Games.\nMacDuff's is a new soap company for me and since Prairie Rumr"
+  023_ None loudmusicboy :: brush='Shore Shave 26mm Motherlode' :: notes='[Lather Games Day 5- Canned Shave Goop Day AKA Djudges Revenge Day](https://imgur.com/a/wm67Lzk)**\nForget what I said about Almonday because TODAY is the day I was least looking forward to.  Last year I think I dodged th'
+  024_ None Old_Hiker :: brush='Omega 10049' :: notes="December 9, 2024**\nI swear...soap sticks are black magic. I rub it on my face and work it with a brush and it just keeps multiplying. I was bummed when Palmolive discontinued the soap sticks. It's nothing to write home a"
+  025_ None PhilosphicalZombie :: brush='Semogue - [Pharos-C3](https://imgur.com/vKkMupD), Black Horse Hair 21mm, Ocean Green Beechwood' :: notes='2025-10-28 In Search of Week: The Voodoo King, Stereotypes, Cinema and Non P-Zombies.**\nIn Search of:**  Was an American syndicated televisions series which ran from 1977 - 1982 hosted by Leonard Nimoy - searching for *"'
+  026_ None loudmusicboy :: brush='AP Shave Co \'Deep Blue" w/26mm G5C' :: notes="June 23, 2026**\nI don't know what kind of black magic Stirling uses in their soap-making process, but clearly they make their soaps in a manner  to dishearten the folks who decide on a whim to kill a tub.  Sometimes I fe"
+notes black-mag rows: 25
+
+### D. 'Maggard Razors 22mm Black' rows
+rows: 49 authors: {'intertextonics': 49} years: {'020_': 49}
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+   ('020_', 'intertextonics', None)
+
+### E. notes-field 'black fiber' + maggard
+  018_ None EH52 :: brush=None :: notes='SOTD 15 Sept 2018, Sample September**.\nPre Shave** Hot Shower, Edwin Jagger Pre Shave Lotion.\nBrush** Muhle Black Fiber Synthetic.\nLather** WK Jamestown Gentleman.\nRazor** iKon 102 Slant.\nBlade** Astr'
+  018_ None EH52 :: brush=None :: notes='SOTD 16 Oct 2018**.\nPre Shave** Hot Shower, Stirling Sharp Dressed Man Pre Shave Oil.\nBrush** Muhle Black Fiber Synthetic.\nLather** WK Lav Sublime.\nRazor** iKon 102 Slant.\nBlade** Gilette 7 O’clock Sh'
+  018_ None EH52 :: brush=None :: notes='SOTD 23 Nov 2018**.\nPre Shave** Hot Towel, Stirling Sharp Dressed Man Pre Shave Oil.\nBrush** Muhle Black Fiber Synthetic.\nLather** B&M Leviathan.\nRazor** iKon 102.\nBlade** Gillette 7 O’clock Sharp Edg'
+  019_ None EH52 :: brush=None :: notes='SOTD 07 Mar 2018**.\nPre Shave** Hot Shower, Stirling Baker Street Pre Shave Oil.\nBrush** Muhle Black Fiber Synthetic.\nLather** Oatcake Soap Lime.\nRazor** iKon 102.\nBlade** Gillette 7 o’clock Sharp Edg'
+  020_ None wyze0ne :: brush='Vie Long barber handle / Maggard 22mm black synthetic' :: notes="[**June 12, 2020 - Lather Games Day 13: Small Business Saturday**](https://imgur.com/GwEptHt)\nToday brings us a shave to honor the absolute best wetshaving supply store on the planet that I'm lucky en"
+rows: 5

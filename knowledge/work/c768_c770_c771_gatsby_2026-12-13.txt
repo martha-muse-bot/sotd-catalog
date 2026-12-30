@@ -1,0 +1,154 @@
+# (768)/(770)/(771) — Gatsby residue leads — evidence note, learner run 2026-12-13 ~19:06 CST
+
+## Questions
+- (768) V2 splash product-page/bottle check — was there a distinct WCS Gatsby V2 splash?
+- (770) V2 delist-date pin (Dec 2023 → Dec 2026 window).
+- (771) #1 Gatsby soap page live status (curl 403 inconclusive; slug inferred, not evidenced).
+- (769) TryThatSoap Gatsby aftershave collection check — still open (see below).
+
+## Verdicts
+- (768) RESOLVED — a distinct V2 splash product DID exist, maker-page established.
+- (771) RESOLVED — the #1 soap page's real slug was `1-gatsby-shaving-soap-1`; the
+  canonical `1-gatsby-shaving-soap` 404s by Aug 2025; the inferred slug
+  `wcs-shaving-soap-gatsby` never existed (zero Wayback captures).
+- (770) PARTIALLY RESOLVED — soap last live 2023-12-01; splash last 200-capture
+  2024-09-09; BUT the splash page still LOADS live Dec 2026 (browser.open
+  2026-12-14 01:09 UTC) with full copy and no price in the text extract —
+  buy state pending a live-browser read (dispatched 2026-12-13 ~19:15 CST).
+  The "delisted" reading for the splash is therefore SUSPENDED, not confirmed.
+- (769) STILL OPEN — TryThatSoap unreachable a third way: browser.open DNS
+  failure, plus a live-browser attempt 2026-12-13 ~19:07 CST hit
+  NET::ERR_CERT_AUTHORITY_INVALID (site certificate invalid in that browser;
+  no bypass attempted). Retrying the exact URL is the next step; the check is
+  now demoted to a nice-to-have cross-check since (768) is maker-established.
+
+## (768) V2 splash — maker page (Wayback snapshot 2020-09-28)
+URL: https://www.westcoastshaving.com/products/wcs-after-shave-spalsh-gatsby-v2
+(note the maker's own typo "Spalsh" in the slug; on-page title is correct:
+"WCS After Shave Splash, Gatsby V2")
+Archived: https://web.archive.org/web/20200928211326/https://www.westcoastshaving.com/products/wcs-after-shave-spalsh-gatsby-v2
+Raw snapshot saved: knowledge/work/wcs_gatsby_v2_splash_20200928.html (curl, 200, 268,242 bytes)
+CDX (12 captures, all 200): 2020-09-28, 2021-01-26, 2021-04-14, 2021-07-24,
+2021-10-24, 2022-05-16, 2023-01-28, 2023-06-10, 2023-12-08, 2024-02-22,
+2024-04-17, 2024-09-09. Raw: knowledge/work/c768_splash_cdx.json.
+
+Page copy (verbatim, maker):
+- Title "WCS After Shave Splash, Gatsby V2", $19.98 (sale $15.98 in the Sep 2020
+  snapshot), Size 3.5oz, Made in the USA.
+- "Check it- we've improved our Gatsby aftershave. In fact, we've combined our
+  new Gatsby v2 aroma with our much-lauded skin food splash to bring you a
+  match made in heaven."
+- "This simple, traditional splash (and the matching shave soap) is a delightful
+  addition to your shaving den. Just alcohol, water, nourishing skin food, and
+  fragrance."
+- Notes: "Sicilian citrus, oakmoss, cardamom, bergamot, lavender, cedarwood,
+  amber, coumarin, and vetiver" (+ the soap page's "Sicilian orange" line).
+- Ingredients: Alcohol (SDA 40b), Hamamelis Virginiana Water (Witch Hazel),
+  Parfum, Allantoin, DL-Panthenol, Silk Amino Acids, Tocopherol Acetate,
+  Vegetable Glycerin, Melaleuca Alternifolia (Tea Tree Oil), Aloe Vera.
+- 5 reviews, 3.8 stars; one firsthand reviewer confirms the V1→V2 replacement:
+  "I reordered the aftershave to refurbish my supply and discovered it had
+  been changed. ... Gatsby Version 1 was my most reliable aftershave."
+- Shipping restriction: alcohol — contiguous USA only, ground shipping.
+
+### V1 splash for contrast (same run)
+URL: https://www.westcoastshaving.com/products/1-gatsby-aftershave-cologne
+Snapshot 2019-07-18 (ONLY capture, 200). Raw: knowledge/work/wcs_gatsby_v1_splash_20190718.html.
+- Title "#1 Gatsby Aftershave Cologne", $22.98, 3.5oz.
+- Notes (V1): ginger, citrus, white pepper, vetiver, mint, cedar, amber, musk.
+- Ingredients: Alcohol, Rose Water, Fragrance, Vegetable Glycerin, Aloe Vera, Alum.
+- The V1 and V2 splashes are DIFFERENT formulas, not a relabel: V1 = rose water
+  + alum; V2 = witch hazel + allantoin/panthenol/silk amino acids/tea tree.
+  V2 is also cheaper ($19.98 vs $22.98). Per P-22 the V2 splash folds into the
+  Gatsby aftershave entry as an era/variant; the formula change is recorded on
+  the entry, not a split.
+
+### V2 soap + splash set (corroboration)
+URL: https://www.westcoastshaving.com/products/wcs-gatsby-v2-soap-after-shave-set
+Snapshot 2021-04-22. Raw: knowledge/work/wcs_gatsby_v2_set_20210422.html.
+- Title "WCS Gatsby V2 Soap & After Shave Set", $41.95 (sale $33.56),
+  soap 5oz + splash 3.5oz; carries both INCI lists verbatim.
+- CDX (5 captures, all 200): 2021-04-22, 2021-08-05, 2021-12-04, 2022-07-07,
+  2022-12-08. Raw: knowledge/work/c768_set_cdx.json.
+
+### Catalog consequence (validators)
+The (607) caveat is RETIRED: a distinct V2 splash product page is now
+maker-established. The two V2 splash dataset strings fold into the owed
+aftershave/west-coast-shaving-gatsby entry as V2-era aliases with the V2
+formula/notes/price recorded; the V1 splash (rose water + alum, $22.98) is
+the entry's first era. The "Spalsh" slug typo is a useful fingerprint — any
+future link to that slug is the V2 splash, never the V1.
+
+## (770) V2 delist-date pin — staged death, splash still loads
+- V2 SOAP page: 10 captures, all 200, 2019-08-21 → 2023-12-01; NO captures
+  after (not even 404s). Raw: knowledge/work/c770_v2_all.json.
+  Live page 404 (browser.open, 2026-12-13, per (607) run). Soap delist window:
+  Dec 2023 → Dec 2026; narrowed only by the splash's later life.
+- V2 SPLASH page: last 200-capture 2024-09-09; no captures after. BUT the live
+  page LOADS Dec 2026 (browser.open 2026-12-14 01:09 UTC) with the full
+  description + INCI and NO price in the text extract. A live Shopify product
+  page with no price usually means out-of-stock/draft-adjacent — but the text
+  extract also shows no "Sold out" wording, so the buy state is UNPINNED
+  until the live-browser read lands. Do NOT cite the splash as delisted.
+- V2 SET page: last capture 2022-12-08 (bundle died first, or just uncaptured).
+- V1 SPLASH page: single capture 2019-07-18 — the V1 splash page was replaced
+  by the V2 splash page, not run in parallel (reviewer evidence above).
+
+### ADDENDUM 2026-12-13 ~19:20 CST — live-browser read LANDED (770 RESOLVED)
+Browser task browser-task:24700fd7 (ran 19:09–19:13 CST): the V2 splash page
+loads live, price **$25.00** (up from $19.98 in the Sep 2020 snapshot),
+state **SOLD OUT** — no Add to Cart button; "NOTIFY ME WHEN IT'S BACK"
+email form instead. NO "discontinued" wording anywhere on the page; the copy
+still presents it as the current upgraded product. SKU **AS-WCS-019**, 6
+reviews, 4.67/5 stars, 3.5oz, Made in the USA. Access note: Cloudflare
+Turnstile blocked the first browser (4 Ray IDs, verify-then-reset loops);
+the check cleared only after the tab moved to a fresh browser.
+VERDICT: the V2 splash was NEVER delisted — it is a live, sold-out product
+page with a restock-notify form. The (607)/(768) "delisted after Sep 2024"
+reading is RETIRED for the splash; the delist claim survives ONLY for the
+V2 soap (live 404) and the V2 set (last capture 2022-12-08). Price history:
+$19.98 (2020) → $25.00 (Dec 2026). NEW LEAD (772): the V2 soap's live-404
+verdict came from a text fetch in the same Cloudflare era — recheck the soap
+page in the live browser; it may be sold-out-live like the splash, not 404.
+
+## (771) #1 Gatsby soap page — real slug found, delisted
+- Inferred slug `wcs-shaving-soap-gatsby`: ZERO Wayback captures — never existed.
+- Real slug `1-gatsby-shaving-soap-1` (Shopify duplicate-slug suffix): 2 captures,
+  2019-07-17 + 2019-11-18, both 200; snapshot title "#1 Gatsby Shaving Soap".
+  Raw: knowledge/work/wcs_gatsby_v1_soap_20190717.html + c771_v1soap1.json.
+- Canonical slug `1-gatsby-shaving-soap`: exactly ONE capture, 2025-08-24,
+  status 404. Raw: knowledge/work/c771_v1soap_all.json.
+- Verdict: the #1 soap page is delisted (404 by Aug 2025 at the latest); the
+  2019-era live slug carried the `-1` suffix. Validators: cite the Wayback
+  2019-07-17 snapshot for the #1 soap page, never the inferred slug.
+
+## Standing watches (this run, 2026-12-13 ~19:08 CST)
+- (478) B&M: NO CHANGE. products.json live: 90 products; bulk updated_at
+  2026-12-13T20:06:54-05:00; Ubrique Aftershave Splash AVAILABLE $24.99;
+  28 soap listings, only Lavanille sample available (any-variant avail 49;
+  all-variants method 46 per the 09:06 run). Newest created 2026-10-16.
+  Raw: knowledge/work/barristerandmann_products_2026-12-13_19.json.
+- (756) Stirling Goron Spice: bath soap + EdT STILL sold out; shave soap +
+  splash available; other 43 batch products available at unchanged prices;
+  batch still 45 created 2026-11-16. Raw: knowledge/work/stirlingsoap_products_2026-12-13_19.json.
+- (e) CL Parfums wind-down: NO CHANGE. 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true. Raw: knowledge/work/chatillonlux_products_2026-12-13_19.json.
+
+## Dataset
+No new pull (sotd_2026_full.json still 18,703 rows, max 2026-12-12). The Dec 13
+pull had not landed at run time; (471)/(479)/(754)/(755)/(757)/(758)/(761)/
+(468)/(389) not rechecked — no new data. Notes-mining slice already covered
+by prior runs — no re-run.
+
+## Gaps / method notes
+- The wildcard CDX query `westcoastshaving.com/products/*` + filter
+  `original:.*gatsby.*` + collapse=urlkey WORKED this run (6 URLs) after the
+  exact-slug wildcard failed in the (607) run — the earlier failure was a
+  method artifact (query form), not an absence of pages. Lesson: wildcard CDX
+  needs the filter on `original`, not a bare `*gatsby*` in the URL.
+- The V2 splash's first capture (2020-09-28) postdates the V2 soap launch
+  (spring 2019) by ~17 months — the splash may have launched with the soap
+  and gone uncaptured, or later; first-capture date is NOT a launch date here.
+- Live WCS pages block curl (403) but browser.open reads them; the .js product
+  endpoint returns the same rendered text through the fetcher, no JSON.

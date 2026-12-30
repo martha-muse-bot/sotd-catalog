@@ -1,0 +1,116 @@
+# Evidence note — Run 2026-12-28 ~17:06 CST — (1213) B&M rush driver; (1219) 10% code; (1220) rush watch; standing watches [catalog]
+
+## Thread pulled
+Backlog (1213) — Seville −31 in ~2h (Dec 28 11:06→13:06): what drove the B&M
+order rush? Secondary: (1219) — is the 10% code maker-issued vs aggregator-only;
+(1220) — seasonal-soap rush acceleration watch. Standing watches (478) B&M,
+(e) CL, WWBW, (756) Stirling, (1155) B&M .js re-sweep, (1092) LG 2026 winner.
+
+## Watches — all fetched live 2026-12-28 ~23:10 UTC
+- (478) B&M products.json: 98 products, ZERO flips vs 15:06 (c1214). Available
+  55/98 (first-variant basis). Shared updated_at 2026-12-28T18:08:49-05:00
+  (Shopify bulk touch). Leviathan EdT still $59.99 (the 14:16 Dec 28 price rise
+  holds; no further B&M price flips).
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, none qty>0. Deltas vs 15:06
+  (c1214, ~2h): Seville soap −54→−58; Fougère Gothique soap −28→−32; Spice
+  soap −18→−22; Ubrique soap −11→−14; Waves soap −9→−10; Leviathan balm
+  −3→−4; package protection Tier 2 −1658→−1659, Tier 3 −1171→−1172,
+  Tier 4 −815→−819, Tier 5 −374→−375. SAME: Sunny Lane soap −9, Sunny Lane
+  splash −2, Lavender splash 0, 42 LE −12 (deny), First Snow −24, Leviathan
+  EdT −3, Leviathan soap −19, Cheshire −13, Bay Rum −15.
+  (1220) ADVANCED: the rush CONTINUES but is DECELERATING — Seville −4/2h
+  vs −31/2h in the 11:06→13:06 burst and −3/2h in 13:06→15:06. Orderable-
+  zero-stock count holds at 14 (42 LE's backorder window stays closed).
+- (e) CL products.json: 12 products, zero flips; same four TBD titles, all
+  variants available:true, $70/2 oz; Confluence $75/60 mL, La Petite Prairie
+  $75.
+- WWBW products.json: 118 products, zero flips; available still 2
+  (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling products.json p1–p4: 850 products, zero flips vs 15:06.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026)
+  per Spotify creators page (search result, crawled 57 days ago but listing
+  unchanged); no winner announcement found.
+
+## (1213) B&M rush driver — ADVANCED, NOT RESOLVED (driver still unpinned)
+Five search passes across three runs (13:06, 15:06, this run) found NO maker
+announcement, sale, or social post dated Dec 26–28, 2026. Negative evidence
+pinned this run:
+- Maker blog: NO December 2026 post — newest is "On the Past and the Future"
+  (July 27, 2026); the index's next posts are Aug 2025. The "We're Out of
+  Stock on Lots of Stuff" post quoted by the coupon aggregator is NOT on the
+  current blog index page 1 — its date is unpinned (likely older); do NOT
+  cite it as a Dec 2026 announcement.
+- Live homepage (fetched this run, crawled 2026-12-28 22:19 UTC): banner is
+  the LOCKHART'S COLLABORATION ("Oceana, Terror, and Behold the Whatsis are
+  all available now!"). NO sale banner, NO discount code, NO restock banner,
+  NO holiday order-by deadline on the live homepage.
+- Lockhart collab is NOT a Dec 26 event: CouponsDo's Nov 18, 2026 check
+  already quoted the same homepage banner, and the three collab scents are
+  NOT in B&M's products.json at all (zero handles match oceana/terror/
+  whatsis/lockhart) — they sell via Lockhart's, not B&M's store. The banner
+  cannot explain B&M's own-store order rush.
+- No forum/Reddit signal: searches for r/Wetshaving B&M restock/back-in-stock
+  Dec 2026 and B&M forum mentions returned no Dec 26–28 announcement post.
+- No maker-issued discount code: see (1219) below.
+
+Best-supported explanation (LEAD-grade, not established): the Dec 26
+~17:06–19:06 FLIP ITSELF + restock notifications + post-Christmas shopping.
+The 15 sold-out legacy products flipped to orderable (policy "continue", qty
+0/−1) on Dec 26 evening; Shopify's standard back-in-stock notification
+emails go to customers who signed up for them on exactly such a flip, and
+orders then land against zero stock — which is precisely the observed
+pattern (broad-based across ALL orderable-zero-stock core soaps: Seville,
+Spice, Fougère Gothique, Leviathan, Cheshire, Bay Rum, Waves, First Snow,
+Ubrique, Sunny Lane — NOT a single-scent event, ruling out a scent-specific
+announcement). Post-Christmas timing (Dec 26–28, first Monday after
+Christmas) amplifies. The Dec 28 morning burst (−31 Seville in ~2h) followed
+by deceleration (−4, −4) fits a notification/email-driven burst, not a
+sustained sale. The burst's exact trigger (a Monday-morning email batch?
+a social post that search doesn't index?) remains unpinned — re-open only on
+a dated maker social/newsletter post Dec 26–28 (live-browser/IG route).
+
+Source-quality note: shopifyrate.com's B&M review page ("Last Updated: 6 days
+ago", crawled <1h ago) claims "a banner announced the restock was picking up
+speed" and "a holiday order-by deadline" — CONTRADICTED by the live homepage
+fetch above (Lockhart banner only) and internally wrong on price/size facts
+(it says the Seville EdT is "thirty millilitres, at the same price" — the live
+store sells a 50 ml EdT at $59.99 since Dec 28 14:16). Do NOT cite
+shopifyrate for any B&M fact; treat as AI content-farm copy that may describe
+an older homepage. New narrow lead (1221): verify the "restock banner" claim
+against a Wayback homepage capture when CDX recovers.
+
+## (1219) RESOLVED — 10% code is AGGREGATOR-ONLY, not a maker-issued Dec sale [catalog]
+- CouponsDo (Official-Site Verified, Nov 18, 2026): "No public code string is
+  displayed on the official site today... any code you see listed elsewhere
+  for this store did not come from the official site." The live homepage
+  (this run) shows no code either.
+- SimplyCodes: the 10% storewide code was "Last used: 1mo ago" — circulating
+  for a month+, not new for Dec 26.
+- CouponSolver's "Verified working: Dec 26, 2026" is the aggregator's
+  re-verification date, not a maker launch; its three codes (SHAVE10,
+  JOY-5KJC7PSZVWA6, THANKYOU10) are standing generic codes. JOY-…'s random
+  suffix marks it as a leaked single-use loyalty code, not a public sale code.
+- Verdict: no maker-issued December sale code exists; the 10% code is NOT the
+  rush driver. Do not cite SHAVE10/THANKYOU10 as a Dec 2026 B&M sale.
+
+## (1221) NEW NARROW LEADS
+- (1221) shopifyrate "restock banner / holiday order-by deadline" claims —
+  verify against a Wayback homepage capture when CDX recovers (CDX DOWN this
+  run: "Temporarily Offline" on the blog-pattern query; homepage CDX returned
+  [] — same flapping as Dec 26/28).
+- (1222) Dated B&M social/newsletter post Dec 26–28 (Instagram/Facebook/email)
+  — the remaining route to pin the Dec 28 morning burst; needs live-browser
+  or social-search access the text sandbox lacks.
+- (1223) Leviathan EdT $59.99 — watch whether other B&M EdTs/splashes reprice
+  in the coming days; a broader repricing wave would confirm a Dec 28 price
+  review (single-product rise so far).
+
+## CDX status
+DOWN this run (Temporarily Offline). (1218) Leviathan EdT "30 ml" handle
+title-history leg still blocked; retry when CDX is up.
+
+## Scripts / files (this run dir)
+- c1213_fetch_watches.py/.txt, c1213_watchdiff.py/.txt,
+  c1213_bm_js_resweep_curl.py/.json (OLD = c1214 feeds; the .js resweep's
+  .txt log is the exec output above), watches/bm_products.json +
+  cl_products.json + wwbw_products.json + st_p1.json … st_p4.json.

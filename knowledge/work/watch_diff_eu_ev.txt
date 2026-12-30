@@ -1,0 +1,27 @@
+Watch diff — eu (2026-11-25 ~21:06) -> ev (2026-11-25 ~23:06)
+All stores eu -> ev (both full sets).
+
+== B&M (eu->ev) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (eu->ev) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (eu->ev) ==  old 72/64 avail  ->  new 72/64 avail
+  PRICE CHANGES: captain-scurvy-bath-soap: 6.99 -> 7.99; captains-reserve-bath-soap: 6.99 -> 7.99; peg-leg-nichols-bath-soap: 6.99 -> 7.99; thomas-tew-bath-soap: 6.00 -> 7.99; wassail-bath-soap: 6.99 -> 7.99
+
+== Battle Brothers (eu->ev) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (eu->ev) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (eu->ev) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (eu->ev) ==  old 1302/631 avail  ->  new 1302/631 avail
+  NO CHANGE
+
+== Maggard (eu->ev) ==  old 3132/2482 avail  ->  new 3132/2481 avail
+  AVAIL FLIPS: semogue-owners-club-pure-boar-shaving-brush-cherry-wood-24mm True->False
+

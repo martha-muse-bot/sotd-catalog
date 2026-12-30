@@ -1,0 +1,30 @@
+== refined guard: CONFIRMED pair, new_created >=18mo after scent min-created, cluster>=2 ==
+   ('bonafide', '-beard-balm', 'bonafide-beard-balm', '2024-09-30', '2022-11-22', 7)
+   ('campania', '-beard-balm', 'campania-beard-balm', '2023-11-08', '2021-04-27', 2)
+   ('candy-cane', '-aftershave-splash', 'candy-cane-aftershave-splash', '2021-10-31', '2018-11-23', 3)
+   ('carmichael', '-beard-balm', 'carmichael-beard-balm-2oz', '2024-08-30', '2021-11-22', 9)
+   ('christmas-eve', '-beard-balm', 'christmas-eve-beard-balm', '2023-11-01', '2018-01-05', 2)
+   ('deep-blue-sea', '-beard-balm', 'deep-blue-sea-beard-balm', '2020-09-04', '2018-12-13', 3)
+   ('evergreen-forest', '-aftershave-splash', 'evergreen-forest-aftershave-splash', '2021-12-08', '2018-11-23', 2)
+   ('margaritas-in-the-arctic', '-beard-balm', 'margaritas-in-the-arctic-beard-balm', '2020-09-04', '2017-07-27', 2)
+   ('oro-valley', '-beard-balm', 'oro-valley-beard-balm', '2023-11-08', '2021-11-23', 2)
+   ('oud-sigma', '-beard-balm', 'oud-sigma-beard-balm', '2024-08-30', '2022-11-22', 7)
+   ('sandalwood', '-beard-balm', 'sandalwood-beard-balm', '2023-11-08', '2018-01-04', 2)
+   ('sandpiper', '-beard-balm', 'sandpiper-beard-balm', '2020-09-04', '2018-01-04', 2)
+  total flagged (distinct): 12
+
+== deton8 live handles == ['deton8-aftershave-splash', 'deton8-bath-soap', 'deton8-beard-balm', 'deton8-beard-pre-shave-oil', 'deton8-candle', 'deton8-conditioner-bar', 'deton8-eau-de-toilette', 'deton8-post-shave-balm', 'deton8-shampoo-bar', 'deton8-shave-soap', 'deton8-solid-cologne-jar', 'deton8-wax-melt']
+  deton8-aftershave-splash: created 2021-09-01 published 2026-08-06
+  deton8-bath-soap: created 2019-01-12 published 2026-08-06
+  deton8-beard-balm: created 2023-11-08 published 2026-08-06
+  deton8-beard-pre-shave-oil: created 2023-11-08 published 2026-08-06
+  deton8-candle: created 2022-09-02 published 2026-08-06
+  deton8-conditioner-bar: created 2023-11-09 published 2026-08-06
+
+== other watches ==
+  (840) northumbria/lampasas live: []
+  (844) eggnog live: [('eggnog-aftershave-splash', True), ('eggnog-shave-soap', True)]
+  (844) '2026 Discontinued Products' tag count: {'All Products Being Discontinued': 1, '2026 Discontinued Products': 7}
+  (858) fresher solid cologne: [('the-fresher-solid-cologne', '2024-03-13', '2026-10-23', True), ('the-fresher-beard-balm', '2024-03-13', '2026-09-17', True), ('the-fresher-solid-cologne-jar', '2026-01-16', '2026-09-17', True), ('the-fresher-eau-de-toilette-cologne', '2024-03-14', '2025-08-25', True)]
+  (849) sb-129 live: [('sb-129-eau-de-toilette', '2022-11-22', '2026-02-20')]
+  carmichael copy: Scent Description:  This scent is very sensual with notes of leather, vanilla, and powder up front. It is perfect for day or night. All together, it has top notes of green tea, bergamot, and rose, a woody middle of sandalwood, cedar, and jasmine, and a base of leather, vanilla, amber, musk, and oakm

@@ -1,0 +1,137 @@
+<!DOCTYPE HTML>
+<html id="search" lang="en">
+<head>
+<link rel="preload" href="/css/fonts/SourceSansPro-Regular.woff2" as="font" crossOrigin="anonymous" />
+<link rel="preconnect" href="https://assets.museum-digital.org/" />
+<script src="/js/tracking.js?v00064" type="text/javascript" async></script>
+<script src="/js/loadCaches.min.js?v00064" type="text/javascript" async></script>
+<script type="text/javascript" src="/js/mdFunctions.min.js?v00064" async></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"/>
+<link rel="manifest" href="/manifest.webmanifest" />
+<link rel="shortcut icon" sizes="16x16 32x32" href="/db_images_gestaltung/mdlogo-32px.png" />
+<link rel="shortcut icon" sizes="64x64" href="/db_images_gestaltung/mdlogo-64px.png" />
+<link rel="apple-touch-icon" sizes="256x256" href="/db_images_gestaltung/mdlogo-256px.png" />
+<meta name="theme-color" content="#FFF" />
+<link rel="search" type="application/opensearchdescription+xml" href="https://global.museum-digital.org/opensearch/objects.xml" title="md:global" />
+<link rel="stylesheet" type="text/css" href="/css/main.min.css?v00064" />
+<link rel="stylesheet" href="/css/print.min.css?v00064" type="text/css" media="print" />
+
+<meta name="twitter:title" content="Search :: museum-digital" />
+<meta property="og:title" content="Search :: museum-digital" />
+<title>Search :: museum-digital</title>
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@museumdigital" />
+<meta name="description" content="Search" />
+<meta name="twitter:description" content="Search" />
+
+
+<meta name="keywords" content="Museums, museum-digital, museum-digital" />
+
+</head>
+<body data-tls="{&quot;museums&quot;:&quot;Museums&quot;,&quot;collections&quot;:&quot;Collections&quot;,&quot;objects&quot;:&quot;Objects&quot;,&quot;object_groups&quot;:&quot;Object group&quot;,&quot;exhibitions&quot;:&quot;Exhibitions&quot;,&quot;load_more&quot;:&quot;Load more&quot;}">
+        <div id="minMenu">
+            <div class="branding"><a href="https://www.museum-digital.org">
+                    <img class="mdlogo" src="/db_images_gestaltung/mdlogo-128px.png" id="header_extra" alt="museum-digital" width="32" height="32" />
+                </a><a href="/"><div id="sitename"><span class="mainname">museum-digital</span></div></a></div>
+            <span id="mainMenuToggle" title="Toggle main menu"></span>
+        </div>
+        <aside id="mainMenu" aria-label="Main menu">
+            
+<div id="branding" class="branding"><a href="https://www.museum-digital.org">
+<img class="mdlogo" src="/db_images_gestaltung/mdlogo-128px.png" id="header_extra" alt="museum-digital" width="32" height="32" />
+</a><a href="/"><div id="sitename"><span class="mainname">museum-digital</span></div></a>
+</div>
+
+<nav>
+<div>
+<a href="/home" id="navHome">Home</a>
+</div>
+<div>
+<a href="/institutions" id="navMuseum">Museums</a>
+</div>
+<div>
+<a href="/collections" id="navCollection">Collections</a>
+</div>
+<div>
+<a  href="/exhibitions?tiles=1" id="navExhibitions">Exhibitions</a>
+</div>
+<div>
+<a href="/objects" id="navObjects">Objects</a>
+<div>
+<a href="/objects#sOverlay" id="navExtendedSearch">Advanced search</a>
+<a href="/timeline" id="navTimeline">Timeline</a>
+<a href="/object-image-wall?biho=101" id="navImageWall">"Image wall"</a></div>
+</div>
+<div>
+<a  id="navMore">More</a>
+<div>
+<a href="/events" id="navEvents">Events</a>
+<a href="/topics" id="navTopics">Topics</a></div>
+</div>
+<div>
+<a href="/contact" id="navContact">Contact</a>
+<div>
+<a href="/imprint" id="navImpressum">Imprint</a>
+<a href="/privacy" id="navPrivacy">Privacy policy</a>
+<a href="https://en.about.museum-digital.org/participate" id="navJoinUs">Join us</a></div>
+</div></nav>
+<nav id="moreMdNav">
+<div>
+<span id="moreMdTrigger" data-tl-tools="Tools
+" data-tl-portals="Portals">More museum-digital</span>
+</div></nav>
+
+        </aside><div id="mainSearchMenu" data-tls="{&quot;museums&quot;:&quot;Museums&quot;,&quot;collections&quot;:&quot;Collections&quot;,&quot;objects&quot;:&quot;Objects&quot;,&quot;object_groups&quot;:&quot;Object group&quot;,&quot;exhibitions&quot;:&quot;Exhibitions&quot;}">
+            <form action="/search" method="GET" class="inputWrap">
+                <input id="mainSearchBar" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="Search" required />
+                <kbd>CTRL + Y</kbd>
+                <button id="mainSearchButton" type="submit" aria-label="suchen" class="iconSearch"></button>
+            </form>
+            
+    <div>
+        <span id="currentLang" title="Select language" data-langname="English" data-options="{&quot;ar&quot;:&quot;\u0627\u0644\u0639\u0631\u0628\u064a\u0629&quot;,&quot;cs&quot;:&quot;\u010de\u0161tina&quot;,&quot;de&quot;:&quot;Deutsch&quot;,&quot;en&quot;:&quot;English&quot;,&quot;fr&quot;:&quot;Fran\u00e7ais&quot;,&quot;hi&quot;:&quot;\u0939\u093f\u0928\u094d\u0926\u0940&quot;,&quot;hu&quot;:&quot;Magyar&quot;,&quot;id&quot;:&quot;Bahasa Indonesia&quot;,&quot;it&quot;:&quot;Italian&quot;,&quot;kn&quot;:&quot;\u0c95\u0ca8\u0ccd\u0ca8\u0ca1&quot;,&quot;pl&quot;:&quot;Polski&quot;,&quot;pt&quot;:&quot;Portugu\u00eas&quot;,&quot;ro&quot;:&quot;Rom\u00e2n\u0103&quot;,&quot;ru&quot;:&quot;\u0420\u0443\u0441\u0441\u043a\u0438\u0439&quot;,&quot;ta&quot;:&quot;\u0ba4\u0bae\u0bbf\u0bb4\u0bcd&quot;,&quot;te&quot;:&quot;\u0c24\u0c46\u0c32\u0c41\u0c17\u0c41&quot;,&quot;tr&quot;:&quot;T\u00fcrk\u00e7e&quot;,&quot;tl&quot;:&quot;Tagalog&quot;,&quot;uk&quot;:&quot;\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430&quot;}" tabindex="0">en</span>
+    </div>
+            <div><span id="wListTrigger" class="iconView" title="Watch list"></span></div>
+        </div>
+<main>
+
+        <header id="pageTitle">
+            <h1>Search</h1>
+        </header>
+<section>
+    <form class="inputWrap fullWidthSearch">
+        <input id="genSearchBar" type="search" name="q" />
+        <button type="submit">Search</button>
+    </form>
+</section>
+<section id="searchResultsSec"></section>
+    
+<footer>
+
+<div>
+<a href="/">museum-digital</a>
+</div>
+
+<div>
+
+<a href="/contact">Contact</a>
+<a href="/imprint">Imprint</a>
+<a href="/privacy">Privacy policy</a>
+<a href="/sitemap">Sitemap</a>
+<a href="/rss">RSS feeds</a>
+<a href="/swagger">API</a>
+<a href="/statistics">Statistics</a>
+<a href="/?t=text&amp;st=sessionSettings">Settings</a>
+</div>
+
+
+</footer>
+
+</main>
+
+<script src="/js/_md_page_general_search.min.js?v00064" type="text/javascript" async></script>
+
+</body>
+</html>

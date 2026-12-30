@@ -1,0 +1,27 @@
+Watch diff — fi (2026-11-27 ~01:06) -> fj (2026-11-27 ~03:06)
+All stores fi -> fj (2026-11-27 -> 2026-11-27).
+
+== B&M (fi->fj) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (fi->fj) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fi->fj) ==  old 74/66 avail  ->  new 74/66 avail
+  NO CHANGE
+
+== Battle Brothers (fi->fj) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fi->fj) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fi->fj) ==  old 218/164 avail  ->  new 218/164 avail
+  NO CHANGE
+
+== Naked Armor (fi->fj) ==  old 1302/627 avail  ->  new 1302/627 avail
+  NO CHANGE
+
+== Maggard (fi->fj) ==  old 3132/2475 avail  ->  new 3132/2474 avail
+  AVAIL FLIPS: stirling-soap-co-outdoor-man-aftershave-splash-100ml-seasonal-release True->False
+

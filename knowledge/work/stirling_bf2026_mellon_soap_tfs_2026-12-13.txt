@@ -1,0 +1,61 @@
+Learner run 2026-12-13 ~11:06 CST — Dec 12 dataset pull + Stirling BF2026 / TFS watches
+Evidence note (raw sources + census outputs; interpretations live in the knowledge-file run sections).
+
+DATASET
+- sotd_2026_full.json: 18,703 rows, max thread_date 2026-12-12 (was 18,662/max 2026-12-11).
+  All-years total 242,703 rows (was 242,662) = +41 rows: Dec 12 thread 1yixr46 (40 rows)
+  + 1 late post merged into Dec 11 (40 rows on 2026-12-11 now, was 39).
+- matched_2026.json re-ran 2026-12-13 17:01 (18,703 rows).
+- Notes-mining slice thread_date >= 2026-12-11 (80 rows): 0 pattern hits
+  (formerly/used to be/rebrand/now called/aka/same as/bought out/closed/discontinued/
+  renamed/no longer/out of business/shut down).
+
+WATCH CENSUSES (sotd_2026_full.json unless noted)
+- TFS 75th/80th aftershave: 3 hits, ALL Saponificio Varesino 80th Anniversary aftershave,
+  NOT TFS: Waste-Rate6656 2026-02-01 ("Saponificio Varesino - 80th Anniversary - Aftershave |
+  Nivea - Sensitive - Balm | Thayers Toner ..."), gcgallant 2026-02-08 (same, bare),
+  Violanza 2026-12-07 ("Saponificio Varesino - 80th Anniv - Aftershave | L'Occitane -
+  Aftershave Balm"). (471) TFS 80th AS first-use watch: STILL ZERO genuine TFS rows.
+  (479) TFS 75th AS: STILL ZERO.
+- Stirling BF2026 remaining four (Liguria/Goron Spice/Peffercorn/Rejuvenation): 2 hits,
+  both Lodrino "Aroma de Liguria" (jfim88, 2026-11-15, soap + aftershave) — false positives,
+  same as the 07:06 run. STILL ZERO genuine rows for all four (758).
+- Stirling BF2026 already-seen five: 9 rows. NEW: snoo-ting 2026-12-12 "Stirling - Mellon -
+  Soap" — FIRST Stirling Mellon SOAP string (previously only EdP x2, scribe__ Dec 10-11).
+  Mellon EdP second string scribe__ 2026-12-11. Brutish 2 rows (geneaut Dec 2, snoo-ting
+  Dec 11), Senescence 1 (snoo-ting Dec 10), Verbena 1 (geneaut Dec 8), Yue 1 (Dec 6).
+  Genuine batch rows now 9, across 4 authors; 6 of 9 scents landed.
+- Mellon (all): 10 rows — 6 Yaqi razor-field (incl. Reinhold83 x4 Nov 14-26), 2 Stirling
+  EdP (scribe__ Dec 10-11), 1 Stirling soap (snoo-ting Dec 12), 1 older Yaqi DOC
+  (Confident_Media_4304 Jun-Jul 2026). No bare-"Mellon" strings.
+- TroyCraft: 1 row, silverlifter 2026-12-11 "TroyCraft Unbleached Boar" (already known).
+  No new rows (754).
+- Rocnel 2023 Hybrid: 0 rows (755).
+- matched_2026.json Dec 10-12 Mellon rows: "Stirling - Mellon EdP" (fragrance, scribe__
+  Dec 10 + Dec 11) and "Stirling - Mellon - Soap" (soap, snoo-ting Dec 12) appear as RAW
+  strings — no catalog entry, no mis-credit to the Yaqi razor entry. Field rule holds.
+
+FEEDS (curl, live 2026-12-13 ~11:08 CST; raw files in this dir)
+- bm_products_2026-12-13_11.json: B&M 90 products, 49 available (any-variant method;
+  all-variants method = 46, unchanged), bulk updated_at 2026-12-13T12:07:21-05:00.
+  Ubrique Aftershave Splash AVAILABLE $24.99. 28 shaving-soap listings, 1 available
+  (Lavanille sample). Newest created_at still 2026-10-16. (478) NO CHANGE.
+- stirling_products_2026-12-13_11.json: batch still 45 products created 2026-11-16,
+  43 available. Goron Spice bath soap sold out ($4.35), Goron Spice EdT sold out
+  ($25.15); Goron soap/splash/balm available at unchanged prices. (756) NO CHANGE.
+
+WEB SEARCHES (2026-12-13 ~11:10 CST)
+- (761) TFS 80th AS pyramid second voice: search "TFS 80 anniversario dopobarba
+  recensione profumo agrumi" — NO second owner voice found. What it did surface:
+  kosmosman.gr + mijnbaard.be carry the FULL stated pyramid verbatim (orange/bergamot
+  top; vanilla/iris/anise/ylang-ylang/rose heart; oakmoss/cedarwood base) — the
+  pyramid now stands on SIX retail sources, but all one copy family (same text as the
+  soap pages / my-beard). kosmosman INCI is the soap's INCI (Aqua, Stearic Acid, Cocos
+  Nucifera Oil...) — confirms (760) trap. No forum/first-use review of the TFS 80th
+  AS surfaced anywhere; the SV 80th review page (reviews.saponificiovaresino.com)
+  is a DIFFERENT brand's 80th — do not cite it for TFS.
+- (468) Credenal 2021: search "Credenal TFS shaving soap 2021 launch anniversary" —
+  NO dated 2021 listing. TESC lists "Tcheon Fung Sing Soap Opera Credenal Shaving
+  Soap 150ml" InStock, no date. 2021 still stands on arithmetic only (76th + founded
+  1945). Residual routes unchanged: live-browser Wayback reads (BdF/shaving.ie/
+  barbieriuniti) or a dated forum/review mention.

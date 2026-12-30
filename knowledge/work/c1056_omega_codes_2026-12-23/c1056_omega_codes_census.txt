@@ -1,0 +1,183 @@
+corpus rows: 242991
+
+=== 11049: brush-field 57 rows / 1 authors ===
+  authors: {'Old_Hiker': 57}
+  years: {'2017': 4, '2018': 18, '2019': 22, '2020': 11, '2023': 2}
+  57x 'Omega 11049'
+
+=== 13732: brush-field 55 rows / 1 authors ===
+  authors: {'oswald_heist': 55}
+  years: {'2024': 42, '2025': 12, '2026': 1}
+  52x 'Omega 13732 24mm'
+  3x 'Omega 13732 24mm Boar'
+
+=== 13272: brush-field 7 rows / 1 authors ===
+  authors: {'oswald_heist': 7}
+  years: {'2024': 2, '2025': 5}
+  6x 'Omega 13272 24mm'
+  1x 'Omega 13272 24mm boar'
+
+=== 11047: brush-field 288 rows / 27 authors ===
+  authors: {'Old_Hiker': 63, 'FireDragonMonkey': 36, 'anchovie7468': 31, 'scribe__': 24, 'djundjila': 17, 'hugbckt': 17, 'Impressive_Donut114': 15, 'zesty_calco': 14}
+  years: {'2016': 20, '2017': 39, '2018': 12, '2019': 9, '2020': 9, '2021': 21, '2022': 21, '2023': 15, '2024': 52, '2025': 39, '2026': 51}
+  80x 'Omega 11047'
+  33x 'Omega 11047 Mighty Midget'
+  22x 'Omega 11047 "Mixed Midget"'
+  19x 'Omega 11047 Mixed Midget'
+  12x 'Omega 11047 Mixed 22mm'
+  12x 'Omega 11047 Mighty Mixed Midget'
+  9x 'Omega 11047 Mixed Midget Badger and Boar'
+  7x 'Omega - 11047'
+  7x 'Omega 11047 Mixed Badger/Boar'
+  5x 'Omega 11047 Mixed knot 20mm'
+  4x '*Omega 11047* Mixed Midget.'
+  4x 'Omega - 11047 22mm mixed knot'
+
+=== 11137: brush-field 504 rows / 21 authors ===
+  authors: {'oswald_heist': 124, 'peroleu': 107, 'greggothehobbydude': 81, 'FZ1Munky': 56, 'tinyturtlefrog': 31, 'wyze0ne': 22, 'HuginMuninGlaux': 20, 'silentisdeath': 16}
+  years: {'2016': 34, '2017': 39, '2018': 4, '2019': 7, '2020': 7, '2021': 133, '2022': 17, '2023': 134, '2024': 98, '2025': 19, '2026': 12}
+  224x 'Omega 11137'
+  84x 'Omega 11137 24mm Boar'
+  46x 'Omega 11137 24mm'
+  36x 'Omega 11137 boar'
+  18x 'Omega 11137 24mm boar'
+  12x 'Omega 11137 Boar'
+  6x 'Omega 11137 Boar Hair Brush'
+  6x 'Omega 11137 Boar 24mm'
+  5x 'Omega 11137 25 mm boar brush'
+  5x 'Omega 11137 / 24mm boar'
+  4x 'Omega Model 11137 Ash Wood Handle Boar Bristle Shaving Brush'
+  3x 'Omega 11137 - 25mm Boar'
+
+=== 10049: brush-field 1165 rows / 69 authors ===
+  authors: {'35048467': 218, 'Old_Hiker': 130, 'worbx': 98, 'jwoods23': 61, 'RiverRatAg14': 42, 'happyhorns': 39, 'BVsaPike': 37, '43-Kay': 37}
+  years: {'2016': 25, '2017': 20, '2018': 24, '2019': 138, '2020': 177, '2021': 117, '2022': 194, '2023': 189, '2024': 97, '2025': 104, '2026': 80}
+  345x 'Omega 10049'
+  133x 'Omega 10049 Boar'
+  110x 'Omega - 10049 - White'
+  97x 'Omega Pro 49, red handle (10049)'
+  88x 'Omega - 10049 - Red'
+  37x '10049 Omega Pure bristle shaving brush – Professional'
+  33x 'Omega Pro 10049'
+  31x 'Omega Model 10049 Boar'
+  29x 'Omega 10049 Boar Brush'
+  27x 'Omega - 10049'
+  17x 'Omega 10049(red handle)'
+  16x 'Omega 10049 (red handle)'
+
+=== 10098: brush-field 726 rows / 51 authors ===
+  authors: {'Old_Hiker': 101, 'SilverRavenSo': 67, 'Gerry7070': 50, 'jrhunter25': 46, 'intertextonics': 45, 'Degensfromupcountry': 36, 'bacconchop': 34, 'benjammin_t_g': 29}
+  years: {'2016': 1, '2017': 19, '2018': 26, '2019': 61, '2020': 33, '2021': 80, '2022': 65, '2023': 43, '2024': 183, '2025': 18, '2026': 197}
+  326x 'Omega 10098'
+  67x 'Omega Art. 10098'
+  41x 'Omega Boar 10098'
+  40x 'Omega- 10098 Professional 27mm Boar.'
+  31x 'Omega Boar 10098 🐗'
+  23x 'Omega 10098 27mm Boar'
+  22x 'Omega 10098 Boar'
+  19x 'Omega Professional 10098'
+  17x 'Omega - 10098'
+  14x 'Omega Professional - Boar-10098'
+  11x 'Omega #10098 Boar'
+  10x 'Omega- Professional 10098 27mm boar.'
+
+=== 10066: brush-field 495 rows / 26 authors ===
+  authors: {'GoldenSteelBoy': 319, 'Gerry7070': 43, 'benjammin_t_g': 22, 'DKowalsky2': 16, 'mmeh': 13, 'Specimen182': 12, 'Luckygamer': 10, 'zesty_calco': 10}
+  years: {'2016': 5, '2017': 7, '2018': 35, '2019': 28, '2020': 38, '2021': 100, '2022': 108, '2023': 88, '2024': 2, '2025': 35, '2026': 49}
+  418x 'Omega 10066'
+  22x 'Omega - 10066 Boar 24mm .'
+  19x 'Omega 10066 Boar'
+  13x 'Omega- 10066 24mm boar.'
+  4x 'Omega 10066 boar'
+  4x 'Omega 10066 Boar 24mm'
+  3x 'Boar Omega  10066'
+  3x 'Omega- 10066 24mm Boar.'
+  2x '10066'
+  1x 'Omega 10066 Boar Hair'
+  1x 'Omega 10066 (still breaking in)'
+  1x '\\- Omega 10066 Boar'
+
+=== 20102: brush-field 940 rows / 15 authors ===
+  authors: {'worbx': 395, 'Old_Hiker': 112, 'tcainerr': 103, 'EldrormR': 87, '35048467': 71, 'frankieIVfingers': 63, 'goodscotty': 32, 'psychonaut7343': 25}
+  years: {'2016': 3, '2017': 21, '2018': 45, '2019': 90, '2020': 52, '2021': 239, '2022': 171, '2023': 69, '2024': 29, '2025': 83, '2026': 138}
+  740x 'Omega 20102'
+  72x 'Omega - 20102'
+  38x 'Omega - 20102 - 28mm Bleached Boar'
+  17x 'Omega - 20102 - 28mm Unbleached Boar'
+  14x 'Omega Boar 20102'
+  8x 'Omega 20102 boar'
+  8x 'Omega - 20102 - 28mm Unbeached Boar'
+  6x 'omega 20102'
+  2x 'Omega &mdash; *20102'
+  2x 'Semogue 20102'
+  2x 'Omega - 20102** (7 uses)'
+  2x 'Omega boar 20102'
+
+=== 40033: brush-field 266 rows / 17 authors ===
+  authors: {'tsrblke': 64, 'Old_Hiker': 51, 'chill31613': 44, '35048467': 31, 'airbornesimian': 16, 'mpontiff': 14, 'BDR_MPB': 13, 'JohnB413': 10}
+  years: {'2016': 15, '2017': 103, '2018': 30, '2019': 9, '2020': 14, '2021': 11, '2022': 5, '2023': 52, '2024': 5, '2025': 14, '2026': 8}
+  133x 'Omega 40033'
+  32x 'Omega - 40033'
+  27x 'Omega 40033 24mm'
+  24x 'Omega 40033 24mm Boar'
+  14x '*Omega 40033.'
+  10x 'Omega 40033 Boar'
+  7x 'Omega - Model 40033 24mm Boar'
+  3x 'Omega - Model 40033 24mm Boar $jetsetter $oldworld $hollow'
+  2x 'Omega 40033 "Mighty Midget" (with O-Rings)'
+  1x 'Omega "The Cult" 40033'
+  1x '*Omega 40033 (with o-ring modification).'
+  1x 'Omega 40033 "The Cult"'
+
+=== 11037: brush-field 0 rows / 0 authors ===
+  authors: {}
+  years: {}
+
+=== 11126: brush-field 224 rows / 17 authors ===
+  authors: {'merikus': 87, 'cowzilla3': 65, 'CosmoBarber': 15, 'pi-rho': 11, 'FireDragonMonkey': 9, 'nonsenseofsight': 8, 'Eructate': 7, 'StopTheHumans': 5}
+  years: {'2016': 7, '2017': 3, '2018': 12, '2019': 73, '2020': 17, '2021': 8, '2022': 45, '2023': 26, '2024': 19, '2025': 12, '2026': 2}
+  80x 'Omega 11126 Boar'
+  65x 'Omega 11126, Ovangkol Wooden Handle'
+  18x 'Omega 11126'
+  14x 'Omega Boar 11126'
+  11x 'Omega - 11126 Banded Boar 24mm'
+  7x 'Omega 11126 Ovangkol'
+  6x 'Omega Model 11126 Ovangkol Wooden Handle Boar 24mm'
+  4x 'Omega 11126 Pure Bristle'
+  3x 'Omega 11126 boar'
+  2x '*Omega 11126.'
+  2x '. Omega 11126'
+  2x 'Omega 11126 24mm boar'
+
+=== 20106: brush-field 247 rows / 4 authors ===
+  authors: {'worbx': 190, 'Engineered_Shave': 47, 'Eructate': 8, 'unbrownloco': 2}
+  years: {'2016': 2, '2021': 4, '2022': 137, '2023': 62, '2024': 18, '2025': 16, '2026': 8}
+  194x 'Omega 20106'
+  19x 'Omega  –  Model 20106 Black Handle 28mm Boar Hair Shaving Brush  $TOLL'
+  18x 'Omega  –  Model 20106 Black Handle Boar Hair Shaving Brush  #TOLL'
+  4x 'Omega  –  Model 20106 Black Handle Boar Hair Shaving Brush'
+  2x 'Omega 20106 Pro Boar'
+  2x 'Omega 20106 Boar Bristle Shaving Brush'
+  2x 'Omega 20106 Boar'
+  2x 'Omega  –  Model 20106 Black Handle 28mm Boar Hair Shaving Brush  #TOLL'
+  1x "Omega 20106  #BARBER | with a [whopping 65mm loft](https://maggardrazors.com/products/omega-model-20106-black-handle-boar-hair-shaving-brush-28mm), this #BARBER brush is by far the highest lofted brush I have.  It splays well, and I'm looking forward to it continuing to break in.  It's still under 40 uses (today was #39, looks like), and the bristles are still slightly prickly.  Not in a bad way, though... it's pretty comfortable today.  However not nearly so pleasant to use as yesterday's favorite, which is quite soft at the tips after a few hundred uses."
+  1x 'Omega 20106 #TOLL #HOLLOW #OLDWORLD'
+  1x 'Omega  –  Model 20106 Black Handle Boar Hair Shaving Brush  (Italy)'
+  1x 'Omega  –  Model 20106 Black Handle Boar Hair Shaving Brush  #TOLL  [Italy]'
+
+--- any-field (brush/soap/aftershave/fragrance/notes) ---
+  11049: {'brush': 57, 'notes': 2, 'aftershave': 1}
+  13732: {'brush': 55}
+  13272: {'brush': 7}
+
+--- author cross-checks ---
+  Old_Hiker: 3809 rows total
+    brush contains 11049: 57
+    brush contains 11047: 63
+    brush contains 11137: 0
+  oswald_heist: 2067 rows total
+    brush contains 13732: 55
+    brush contains 13272: 7
+    brush contains 11137: 124
+    brush contains 10049: 0
+    brush contains 1137: 200

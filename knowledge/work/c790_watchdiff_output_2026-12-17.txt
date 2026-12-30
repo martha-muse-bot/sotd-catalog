@@ -1,0 +1,41 @@
+fetch bm 200
+fetch cl 200
+fetch st1 200
+fetch st2 200
+fetch st3 200
+fetch st4 200
+== B&M: 90 -> 90 products
+ added: []
+ removed: []
+ avail flips: []
+ price changes: []
+== CL: 12 -> 12 products
+ added: []
+ removed: []
+ avail flips: []
+ price changes: []
+== Stirling: 850 -> 850 products
+ added: []
+ removed: []
+ avail flips: []
+ price changes: []
+ ST: Rejuvenation - Shave Soap (3oz) | rejuvenation-shave-soap-3oz | avail: True | variants: [('Default Title', True)]
+ ST: Goron Spice - Shave Soap (3oz) | goron-spice-shave-soap-3oz | avail: True | variants: [('Default Title', True)]
+ ST: Peffercorn - Shave Soap (3oz) | peffercorn-shave-soap-3oz | avail: True | variants: [('Default Title', True)]
+ ST: Liguria - Shave Soap (3oz) | liguria-shave-soap-3oz | avail: True | variants: [('Default Title', True)]
+ ST: Rejuvenation - Post-Shave Balm | rejuvenation-post-shave-balm | avail: True | variants: [('Default Title', True)]
+ ST: Goron Spice - Post-Shave Balm | goron-spice-post-shave-balm | avail: True | variants: [('Default Title', True)]
+ ST: Peffercorn - Post-Shave Balm | peffercorn-post-shave-balm | avail: True | variants: [('Default Title', True)]
+ ST: Liguria - Post-Shave Balm | liguria-post-shave-balm | avail: True | variants: [('Default Title', True)]
+ ST: Rejuvenation - Bath Soap | rejuvenation-bath-soap | avail: False | variants: [('Default Title', False)]
+ ST: Goron Spice - Bath Soap | goron-spice-bath-soap | avail: False | variants: [('Default Title', False)]
+ ST: Peffercorn - Bath Soap | peffercorn-bath-soap | avail: True | variants: [('Default Title', True)]
+ ST: Liguria - Bath Soap | liguria-bath-soap | avail: True | variants: [('Default Title', True)]
+ ST: Rejuvenation - Aftershave Splash (2oz) | rejuvenation-aftershave-splash-2oz | avail: True | variants: [('Default Title', True)]
+ ST: Goron Spice - Aftershave Splash (2oz) | goron-spice-aftershave-splash-2oz | avail: True | variants: [('Default Title', True)]
+ ST: Peffercorn - Aftershave Splash (2oz) | peffercorn-aftershave-splash-2oz | avail: True | variants: [('Default Title', True)]
+ ST: Liguria - Aftershave Splash (2oz) | liguria-aftershave-splash-2oz | avail: True | variants: [('Default Title', True)]
+ ST: Rejuvenation - Eau de Toilette (Cologne) | rejuvenation-eau-de-toilette-cologne | avail: True | variants: [('Default Title', True)]
+ ST: Goron Spice - Eau de Toilette (Cologne) | goron-spice-eau-de-toilette-cologne | avail: True | variants: [('Default Title', True)]
+ ST: Peffercorn - Eau de Toilette (Cologne) | peffercorn-eau-de-toilette-cologne | avail: True | variants: [('Default Title', True)]
+ ST: Liguria - Eau de Toilette (Cologne) | liguria-eau-de-toilette-cologne | avail: True | variants: [('Default Title', True)]

@@ -1,0 +1,1655 @@
+[
+ {
+  "id": "soap/scottish-beard-after-shave",
+  "status": "verified",
+  "brand": "Scottish Beard",
+  "product": "After Shave",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Scottish Beard Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/ach-brito-lavanda",
+  "status": "verified",
+  "brand": "Ach. Brito",
+  "product": "Lavanda",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Ach. Brito - Lavanda - Cream",
+   "Ach Brito Lavanda - cream",
+   "Ach. Brito - Lavanda- Cream",
+   "Ach Brito - Lavenda - Cream"
+  ]
+ },
+ {
+  "id": "soap/ariana-evans-60-s",
+  "status": "verified",
+  "brand": "Ariana & Evans",
+  "product": "60's",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Ariana & Evans - 60's Cologne - Cream"
+  ]
+ },
+ {
+  "id": "soap/ariana-evans-agarwood",
+  "status": "verified",
+  "brand": "Ariana & Evans",
+  "product": "Agarwood",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Ariana and Evans - Agarwood - Cream",
+   "A&E - Agarwood - Cream"
+  ]
+ },
+ {
+  "id": "soap/ariana-evans-ariana-evans-60s",
+  "status": "verified",
+  "brand": "Ariana & Evans",
+  "product": "Ariana Evans *'60s",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Ariana & Evans *'60s Cologne* Shaving Cream"
+  ]
+ },
+ {
+  "id": "unverified/soap/ariana-evans-sandalwood",
+  "status": "corroborated",
+  "brand": "Ariana & Evans",
+  "product": "Sandalwood",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Ariana and Evans - Sandalwood - Cream",
+   "Ariana & Evans - Sandalwood - Cream"
+  ]
+ },
+ {
+  "id": "soap/the-art-of-shaving-after-shave-balm-unscented",
+  "status": "verified",
+  "brand": "The Art of Shaving",
+  "product": "After Shave Balm Unscented",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Art of Shaving - Shaving Cream unscented"
+  ]
+ },
+ {
+  "id": "soap/the-art-of-shaving-lavender-after-shave-balm",
+  "status": "verified",
+  "brand": "The Art of Shaving",
+  "product": "Lavender After-Shave Balm",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "The Art of Shaving - Lavender - Cream",
+   "The Art Of Shaving - Lavender - Cream"
+  ]
+ },
+ {
+  "id": "soap/the-art-of-shaving-oud",
+  "status": "verified",
+  "brand": "The Art of Shaving",
+  "product": "Oud",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Art of Shaving - Oud - Cream",
+   "The Art of Shaving - Oud Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/aos-sandalwood",
+  "status": "verified",
+  "brand": "The Art of Shaving",
+  "product": "Sandalwood",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Art of Shaving - Sandalwood - Cream",
+   "[The Art of Shaving - Sandalwood - Cream](https://trythatsoap.com/collection/1490/?product_type=soap)",
+   "The Art of Shaving - Sandalwood - Cream"
+  ]
+ },
+ {
+  "id": "soap/aveeno-therapeutic-shave-gel",
+  "status": "verified",
+  "brand": "Aveeno",
+  "product": "Therapeutic Shave Gel",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Aveeno - Therapeutic Shave Gel - Cream"
+  ]
+ },
+ {
+  "id": "soap/barbasol-1919-after-shave-balm",
+  "status": "verified",
+  "brand": "Barbasol",
+  "product": "1919 After Shave Balm",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Barbasol 1919 Shaving Cream",
+   "Barbasol -  1919 Shaving Cream",
+   "Barbasol - 1919 - Cream"
+  ]
+ },
+ {
+  "id": "soap/barbasol-original",
+  "status": "verified",
+  "brand": "Barbasol",
+  "product": "Original",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Barbasol - Original - Cream",
+   "Barbasol Original Shaving Cream",
+   "Barbasol - Original Thick & Rich Shaving Cream 100th Anniversary Edition"
+  ]
+ },
+ {
+  "id": "soap/barbasol-sensitive-skin",
+  "status": "verified",
+  "brand": "Barbasol",
+  "product": "Sensitive Skin",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Barbasol - Sensitive Skin - Cream",
+   "Barbasol - Sensitive Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/barbasol-soothing-aloe",
+  "status": "verified",
+  "brand": "Barbasol",
+  "product": "Soothing Aloe",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Barbasol - Soothing Aloe - Cream",
+   "Barbasol \u2013 Soothing Aloe Shaving Cream",
+   "Barbasol Soothing Aloe Shaving Cream",
+   "Barbasol \u2013 Shaving Cream Soothing Aloe"
+  ]
+ },
+ {
+  "id": "soap/barbus-classic",
+  "status": "verified",
+  "brand": "Barbus",
+  "product": "Classic",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Barbus - cream"
+  ]
+ },
+ {
+  "id": "soap/barrister-and-mann-samhain",
+  "status": "verified",
+  "brand": "Barrister and Mann",
+  "product": "Samhain",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Barrister and Mann - Samhain - Cream"
+  ]
+ },
+ {
+  "id": "soap/barrister-and-mann-seville",
+  "status": "verified",
+  "brand": "Barrister and Mann",
+  "product": "Seville",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Barrister and Mann - Seville - Cream"
+  ]
+ },
+ {
+  "id": "soap/big-als-citron",
+  "status": "verified",
+  "brand": "Big ALS",
+  "product": "Citron",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Big ALS - Citron - Cream"
+  ]
+ },
+ {
+  "id": "soap/black-ship-grooming-co-anne-bonny",
+  "status": "verified",
+  "brand": "Black Ship Grooming Co.",
+  "product": "Anne Bonny",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Black Ship Grooming Co - Anne Bonny - Cream"
+  ]
+ },
+ {
+  "id": "soap/black-ship-grooming-co-ghost-ship",
+  "status": "verified",
+  "brand": "Black Ship Grooming Co",
+  "product": "Ghost Ship",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Black Ship Grooming Co. - Ghost Ship - Shaving Cream Soap"
+  ]
+ },
+ {
+  "id": "soap/bolero-men-s-after-shave-lotion-cedar-wood-eucalyptus",
+  "status": "verified",
+  "brand": "Bolero",
+  "product": "Men's After Shave Lotion Cedar Wood + Eucalyptus",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Bolero - Cedar Wood and Eucalyptus - Cream"
+  ]
+ },
+ {
+  "id": "soap/captain-s-choice-45th-parallel",
+  "status": "verified",
+  "brand": "Captain's Choice",
+  "product": "45th Parallel",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Captain\u2019s Choice - 45th Parallel - Cream"
+  ]
+ },
+ {
+  "id": "soap/captains-choice-north",
+  "status": "verified",
+  "brand": "Captain's Choice",
+  "product": "North",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Captain&#39;s Choice - North - Cream | [Captain&#39;s Choice - North - Cream](https://trythatsoap.com/collection/133/?product_type=cream)",
+   "Captain's Choice - North - Cream"
+  ]
+ },
+ {
+  "id": "soap/captain-s-choice-sandalwood",
+  "status": "verified",
+  "brand": "Captain's Choice",
+  "product": "Sandalwood",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Captain\u2019s Choice - Sandalwood - Cream"
+  ]
+ },
+ {
+  "id": "soap/carnavis-richardson-porch-drinks",
+  "status": "verified",
+  "brand": "Carnavis & Richardson",
+  "product": "Porch Drinks",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Cream](https://trythatsoap.com/collection/742/?product_type=soap)"
+  ]
+ },
+ {
+  "id": "soap/caties-bubbles-322",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "322",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie's Bubbles - 322 - Cream",
+   "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/caties-bubbles-blugere",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Blug\u00e8re",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie's Bubbles - Blug\u00e8re - Cream",
+   "[Catie's Bubbles - *Blug\u00e8re* \\- Cream](https://trythatsoap.com/collection/1463/?product_type=cream)",
+   "[Catie's Bubbles - Blug\u00e8re - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)",
+   "[Catie's Bubbles - Blug\u00e8re - Soap](https://trythatsoap.com/collection/1463/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-blug-re",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Blug\u00e8re",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Caties Bubbles - Blug\u00e8re - cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-cape-cod-cranberry",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Cape Cod Cranberry",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles  - Cape Cod Cranberry - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-colonia",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Colonia",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles  - Colonia - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-confiant",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Confiant",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[Catie&#39;s Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)",
+   "[Catie's Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-dirty-prose",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Dirty Prose",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-dusk",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Dusk",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie's Bubbles - Dusk - Cream",
+   "Catie\u2019s Bubbles  - Dusk - Cream",
+   "[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "unverified/soap/catie-s-bubbles-eau-de-th-soap",
+  "status": "corroborated",
+  "brand": "Catie's Bubbles",
+  "product": "Eau de Th\u00e9",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles - Eau de Th\u00e9 - Cream",
+   "Catie\u2019s Bubbles  - Eau de Th\u00e9 - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-greek-fire",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Greek Fire",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles  - Greek Fire - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-literal-lilac",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Literal Lilac",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie's Bubbles - Literal Lilac - Cream",
+   "Catie\u2019s Bubbles - Literal Lilac  - Cream",
+   "Catie\u2019s Bubbles  - Literal Lilac  - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-luxury-shaving-soap-samples-2oz",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "Luxury Shaving Soap Samples, 2oz",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles - Maggard Meet Exclusive luxury shaving cream"
+  ]
+ },
+ {
+  "id": "soap/caties-bubbles-menage-a-lavande",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "M\u00e9nage \u00e0 Lavande",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-m-nage-lavande",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "M\u00e9nage Lavande",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Caties Bubbles - M\u00e9nage a Lavande - Cream"
+  ]
+ },
+ {
+  "id": "soap/catie-s-bubbles-verdigris-premium",
+  "status": "verified",
+  "brand": "Catie's Bubbles",
+  "product": "| Verdigris Premium",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Catie\u2019s Bubbles  - Verdigris  - Cream"
+  ]
+ },
+ {
+  "id": "soap/cella-aloe-vera",
+  "status": "verified",
+  "brand": "Cella",
+  "product": "Aloe Vera",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Cella Aloe Vera Shaving Cream (Green)",
+   "Cella Organic Aloe Vera shaving cream (green)",
+   "Cella Organic Aloe Vera Shaving Cream (green)",
+   "Cella Organic shaving cream (green)"
+  ]
+ },
+ {
+  "id": "soap/cella-buongiorno-al-sandalo",
+  "status": "verified",
+  "brand": "Cella",
+  "product": "Buongiorno al Sandalo",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Cella - Buongiorno al Sandalo - Cream"
+  ]
+ },
+ {
+  "id": "soap/cella-extra-extra-bio",
+  "status": "verified",
+  "brand": "Cella",
+  "product": "Extra Extra Bio",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)"
+  ]
+ },
+ {
+  "id": "soap/cella-extra-pro-riserva-fresco",
+  "status": "verified",
+  "brand": "Cella",
+  "product": "Extra Pro Riserva Fresco",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Cella Professionale Riserva Fresco shaving cream"
+  ]
+ },
+ {
+  "id": "soap/chicago-grooming-co-bonaire",
+  "status": "verified",
+  "brand": "Chicago Grooming Co.",
+  "product": "Bonaire",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Chicago Grooming CO - Bonaire Cream - Cream"
+  ]
+ },
+ {
+  "id": "soap/chicago-grooming-co-montrose-beach",
+  "status": "verified",
+  "brand": "Chicago Grooming Co.",
+  "product": "Montrose Beach",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Chicago Grooming Co. - Montrose Beach - Cream"
+  ]
+ },
+ {
+  "id": "soap/chicago-grooming-co-shiloh",
+  "status": "verified",
+  "brand": "Chicago Grooming Co.",
+  "product": "Shiloh",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Chicago Grooming Co. - Shiloh - Cream"
+  ]
+ },
+ {
+  "id": "soap/chicago-grooming-co-smoke-on-the-water",
+  "status": "verified",
+  "brand": "Chicago Grooming Co.",
+  "product": "Smoke on the Water",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Chicago Grooming Co. - Smoke on the Water - Cream",
+   "Chicago Grooming  - Soap On The Water - Cream"
+  ]
+ },
+ {
+  "id": "soap/chicago-grooming-co-susurro",
+  "status": "verified",
+  "brand": "Chicago Grooming Co.",
+  "product": "Susurro",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Chicago Grooming Co. - Susurro - Cream"
+  ]
+ },
+ {
+  "id": "soap/coates-original-lavender",
+  "status": "verified",
+  "brand": "Coate's",
+  "product": "Original Lavender",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Coates](http://www.coatescream.com/) Original Lavender shaving cream",
+   "Coate's Lavender Shaving Cream",
+   "Coate's Shaving Cream &mdash; *Original Lavender"
+  ]
+ },
+ {
+  "id": "soap/crabtree-evelyn-west-indian-lime",
+  "status": "verified",
+  "brand": "Crabtree & Evelyn",
+  "product": "West Indian Lime",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Crabtree & Evelyn - West Indian Lime - Cream"
+  ]
+ },
+ {
+  "id": "soap/cremo-bourbon-vanilla",
+  "status": "verified",
+  "brand": "Cremo",
+  "product": "Bourbon Vanilla",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Cremo - Bourbon - Cream](https://trythatsoap.com/collection/1651/?product_type=cream)",
+   "Cremo - Bourbon Vanilla - Cream",
+   "Cremo Bourbon Vanilla shave cream"
+  ]
+ },
+ {
+  "id": "soap/cremo-coconut-mango",
+  "status": "verified",
+  "brand": "Cremo",
+  "product": "Coconut Mango",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Cremo - Coconut Mango - Cream"
+  ]
+ },
+ {
+  "id": "soap/cremo-original-moisturizing-classic-formula",
+  "status": "verified",
+  "brand": "Cremo",
+  "product": "Original Moisturizing Classic Formula",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Cremo - Original Moisturizing Classic Formula - Cream"
+  ]
+ },
+ {
+  "id": "soap/cremo-palo-santo",
+  "status": "verified",
+  "brand": "Cremo",
+  "product": "Palo Santo",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Cremo - Palo Santo - Cream",
+   "Cremo \u2013 Palo Santo shaving cream"
+  ]
+ },
+ {
+  "id": "soap/cremo-refreshing-mint",
+  "status": "verified",
+  "brand": "Cremo",
+  "product": "Refreshing Mint",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Cremo - Refreshing Mint](https://trythatsoap.com/collection/1649/?product_type=cream)",
+   "Cremo \u2013 Refreshing Mint Shave Cream",
+   "Cremo - Refreshing Mint Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/cyril-r-salter-french-vetiver",
+  "status": "verified",
+  "brand": "Cyril R. Salter",
+  "product": "French Vetiver",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Cyril R. Salter - French Vetiver - Cream"
+  ]
+ },
+ {
+  "id": "soap/d-amaris-barber",
+  "status": "verified",
+  "brand": "D'Amaris",
+  "product": "Barber",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "D'Amaris Barber Shave cream"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-almond",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Almond",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[D.R. Harris - Almond - Cream](https://trythatsoap.com/collection/258/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-arlington",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Arlington",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "D.R. Harris - Arlington - Cream",
+   "[D.R. Harris - Arlington - Cream](https://trythatsoap.com/collection/259/?product_type=cream)",
+   "D.R. Harris  - Arlington  - Cream"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-marlborough",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Marlborough",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "D.R. Harris - Marlborough - Cream"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-sandalwood",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Sandalwood",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[D.R. Harris - Sandalwood - Cream](https://trythatsoap.com/collection/263/?product_type=cream)",
+   "D R Harris Sandalwood shaving cream"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-twenty-nine",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Twenty Nine",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "D.R. Harris - Twenty Nine - Cream"
+  ]
+ },
+ {
+  "id": "soap/d-r-harris-windsor",
+  "status": "verified",
+  "brand": "D.R. Harris",
+  "product": "Windsor",
+  "n_cream_aliases": 4,
+  "cream_sibling": false,
+  "aliases": [
+   "D.R. Harris Windsor Shaving Cream",
+   "[D.R. Harris - Windsor - Cream](https://trythatsoap.com/collection/262/?product_type=cream)",
+   "D.R. Harris - Windsor - Cream",
+   "[D.R. Harris - Windsor - Cream](https://www.trythatsoap.com/collection/262/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/declaration-grooming-albizia",
+  "status": "verified",
+  "brand": "Declaration Grooming",
+  "product": "Albizia",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)",
+   "Declaration Grooming - Albizia - Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/edwin-jagger-limes-pomegranate",
+  "status": "verified",
+  "brand": "Edwin Jagger",
+  "product": "Limes & Pomegranate",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Edwin Jagger - Limes & Pomegranate shaving cream",
+   "Edwin Jagger - Limes &amp; Pomegranate - Cream",
+   "Edwin Jagger Lime and Pomegranates shaving cream",
+   "Edwin Jagger - Lime Pomegranate - Cream | Edwin Jagger - Lime Pomegranate - Cream"
+  ]
+ },
+ {
+  "id": "soap/edwin-jagger-sandalwood",
+  "status": "verified",
+  "brand": "Edwin Jagger",
+  "product": "Sandalwood",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Edwin Jagger - Sandalwood - Cream](https://www.fendrihan.ca/products/edwin-jagger-sandalwood-shaving-cream)"
+  ]
+ },
+ {
+  "id": "soap/elvado-lake-of-the-woods",
+  "status": "verified",
+  "brand": "Elvado",
+  "product": "Lake of the Woods",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[Elvado - Lake of the Woods](https://trythatsoap.com/collection/913/?product_type=cream)",
+   "Elvado - Lake of the Woods Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/elvado-pacific-coast-kahuna",
+  "status": "verified",
+  "brand": "Elvado",
+  "product": "Pacific Coast Kahuna",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Elvado - Pacific Coast Kahuna - Cream](https://trythatsoap.com/collection/914/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/executive-shaving-natural",
+  "status": "verified",
+  "brand": "Executive Shaving",
+  "product": "Natural",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Executive Shaving Natural shaving cream"
+  ]
+ },
+ {
+  "id": "soap/extro-cosmesi-caffe",
+  "status": "verified",
+  "brand": "Extro Cosmesi",
+  "product": "Caffe",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Extro Cosmesi - Caffe - Cream"
+  ]
+ },
+ {
+  "id": "soap/extro-cosmesi-fra-rinik",
+  "status": "verified",
+  "brand": "Extr\u00f3 Cosmesi",
+  "product": "Fra Rinik",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Extr\u00f3 Cosmesi - *FraRinik* - shaving cream"
+  ]
+ },
+ {
+  "id": "soap/extro-cosmesi-liquirizia-magnolia",
+  "status": "verified",
+  "brand": "Extr\u00f3 Cosmesi",
+  "product": "Liquirizia & Magnolia",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Extro Cosmesi - Liquirizia & Magnolia - Cream",
+   "Extro Cosmesi - Liquirizia E Magnolia - Cream"
+  ]
+ },
+ {
+  "id": "soap/extro-cosmesi-pirata",
+  "status": "verified",
+  "brand": "Extr\u00f2 Cosmesi",
+  "product": "Pirata",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Extro Cosmesi \u2013 Pirata \u2013 Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/fine-accoutrements-american-blend",
+  "status": "verified",
+  "brand": "Fine Accoutrements",
+  "product": "American Blend",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Fine Accouterments - American Blend - Cream"
+  ]
+ },
+ {
+  "id": "soap/fitjar-islands-havn",
+  "status": "verified",
+  "brand": "Fitjar Islands",
+  "product": "Havn",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Fitjar Havn Shaving Cream",
+   "Fitjar - Havn - Shaving cream",
+   "Fitjar Islands Havn Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/gentlemans-face-care-club-bergamot-neroli",
+  "status": "verified",
+  "brand": "Gentlemans Face Care Club",
+  "product": "Bergamot & Neroli",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Gentlemans Face Care Club - Bergamot & Neroli shaving cream",
+   "Gentleman face care club - bergamot & neroli shaving cream"
+  ]
+ },
+ {
+  "id": "soap/geo-f-trumper-limes",
+  "status": "verified",
+  "brand": "Geo. F. Trumper",
+  "product": "Limes",
+  "n_cream_aliases": 4,
+  "cream_sibling": false,
+  "aliases": [
+   "Geo. F. Trumper - Limes - Cream",
+   "Geo F. Trumpers - Limes - Shave Cream",
+   "Geo F. Trumper - Extract of Limes - Cream",
+   "[Geo. F. Trumper - Extract of Limes - Cream](https://trythatsoap.com/collection/2384/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/gillette-foamy-regular",
+  "status": "verified",
+  "brand": "Gillette",
+  "product": "Foamy Regular",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Gillette - Foamy - Cream",
+   "Gillette - Foamy - Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/gillette-pure",
+  "status": "verified",
+  "brand": "Gillette",
+  "product": "Pure",
+  "n_cream_aliases": 4,
+  "cream_sibling": false,
+  "aliases": [
+   "[Gillette - Pure - Cream](https://trythatsoap.com/collection/2022/?product_type=cream)",
+   "[Gillette - Pure - Cream](https://www.trythatsoap.com/collection/2022/?product_type=cream)",
+   "[Gillette - Pure Cream](https://www.trythatsoap.com/collection/2022/?product_type=cream)",
+   "Gillette - Pure - Cream"
+  ]
+ },
+ {
+  "id": "soap/gillette-venus-pure-deep-sea-minerals",
+  "status": "verified",
+  "brand": "Gillette",
+  "product": "Venus Pure Deep Sea Minerals",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Gillette Venus - PURE Deep Sea Minerals Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/kool-monsoon",
+  "status": "verified",
+  "brand": "Kool",
+  "product": "Monsoon",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Kool Shave Cream \\- Monsoon | Kool Shave Cream \\- Monsoon"
+  ]
+ },
+ {
+  "id": "soap/lider-classic-aftershave-lotion",
+  "status": "verified",
+  "brand": "Lider",
+  "product": "Classic Aftershave Lotion",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Lider- Classic shave cream."
+  ]
+ },
+ {
+  "id": "soap/macduffs-soap-company-morning-ritual",
+  "status": "verified",
+  "brand": "MacDuffs Soap Company",
+  "product": "| Morning Ritual",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "MacDuffs Soap Co. - Morning Ritual - - Cream"
+  ]
+ },
+ {
+  "id": "soap/mastro-miche-peach-and-ice",
+  "status": "verified",
+  "brand": "Mastro Miche",
+  "product": "Peach and Ice",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Mastro Miche' - Peach & Ice - Cream"
+  ]
+ },
+ {
+  "id": "soap/maurer-and-wirtz-tabac-original",
+  "status": "verified",
+  "brand": "M\u00e4urer & Wirtz",
+  "product": "Tabac Original",
+  "n_cream_aliases": 6,
+  "cream_sibling": false,
+  "aliases": [
+   "M\u00e4urer & Wirtz - Tabac Original - Cream",
+   "Tabac Original Shaving Cream",
+   "Tabac Shaving Cream",
+   "Tabac shaving cream"
+  ]
+ },
+ {
+  "id": "soap/midnight-two-the-study",
+  "status": "verified",
+  "brand": "Midnight & Two",
+  "product": "The Study",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Midnight &amp; Two - The Study - Cream](https://trythatsoap.com/collection/769/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/mondial-sandalo",
+  "status": "verified",
+  "brand": "Mondial",
+  "product": "Sandalo",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Mondial - Sandalo - Cream"
+  ]
+ },
+ {
+  "id": "soap/musgo-real-classic-scent",
+  "status": "verified",
+  "brand": "Musgo Real",
+  "product": "Classic Scent",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Musgo Real - Classic Scent - Shaving Cream](https://www.fragrantica.com/perfume/Claus-Porto/Musgo-Real-Classic-Scent-24277.html)",
+   "Musgo Real - Shaving Cream",
+   "Musgo Real Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/nanny-s-silly-soaps-moroccan-sands",
+  "status": "verified",
+  "brand": "Nanny's Silly Soaps",
+  "product": "Moroccan Sands",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Nanny\u2019s Silly Soaps - Moroccan Sands - Cream"
+  ]
+ },
+ {
+  "id": "soap/nivea-protect-and-care",
+  "status": "verified",
+  "brand": "Nivea",
+  "product": "Protect & Care",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Nivea - Protect & Care - Cream",
+   "Nivea - Protect & Care - Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/nivea-sensitive-post-shave-balm",
+  "status": "verified",
+  "brand": "Nivea",
+  "product": "Sensitive Post Shave Balm",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "Nivea - Sensitive - Cream",
+   "Nivea Sensitive shave cream",
+   "Nivea - Sensitive shave cream",
+   "Nivea - Sensitive shaving cream"
+  ]
+ },
+ {
+  "id": "soap/noble-otter-barrbarr",
+  "status": "verified",
+  "brand": "Noble Otter",
+  "product": "Barrbarr",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Noble Otter - Barrbarr - Cream"
+  ]
+ },
+ {
+  "id": "soap/noble-otter-hamam",
+  "status": "verified",
+  "brand": "Noble Otter",
+  "product": "Hamam",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Noble Otter - Hamami - Cream"
+  ]
+ },
+ {
+  "id": "soap/noble-otter-monarch",
+  "status": "verified",
+  "brand": "Noble Otter",
+  "product": "Monarch",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Noble Otter - Monarch - Cream"
+  ]
+ },
+ {
+  "id": "soap/noble-otter-neon-sun",
+  "status": "verified",
+  "brand": "Noble Otter",
+  "product": "Neon Sun",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Noble Otter - Neon Sun - Cream"
+  ]
+ },
+ {
+  "id": "soap/noble-otter-orbit",
+  "status": "verified",
+  "brand": "Noble Otter",
+  "product": "Orbit",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Noble Otter - Orbit - Cream"
+  ]
+ },
+ {
+  "id": "soap/old-spice-original",
+  "status": "verified",
+  "brand": "Old Spice",
+  "product": "Original",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Old Spice Original Shave Cream",
+   "Old Spice Original shaving cream",
+   "Old Spice - Original - Cream"
+  ]
+ },
+ {
+  "id": "unverified/soap/osma-tradition-shaving-cream-citrus",
+  "status": "corroborated",
+  "brand": "Osma Tradition",
+  "product": "Citrus",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Osma Tradition Shaving Cream - Citrus"
+  ]
+ },
+ {
+  "id": "soap/pacific-shaving-co-caffeinated-after-shave",
+  "status": "verified",
+  "brand": "Pacific Shaving Co.",
+  "product": "Caffeinated After Shave",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Pacific Shaving \u2013 Caffeinated Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/palmolive-classic",
+  "status": "verified",
+  "brand": "Palmolive",
+  "product": "Classic",
+  "n_cream_aliases": 4,
+  "cream_sibling": false,
+  "aliases": [
+   "Palmolive Shave Cream",
+   "Palmolive Classica - cream",
+   "Palmolive Classica Crema da Barba",
+   "Palmolive - Classica Crema da Barba"
+  ]
+ },
+ {
+  "id": "soap/palmolive-classic-shaving-stick",
+  "status": "verified",
+  "brand": "Palmolive",
+  "product": "Classic Shaving Stick",
+  "n_cream_aliases": 8,
+  "cream_sibling": false,
+  "aliases": [
+   "Palmolive  - Classic Shaving Cream",
+   "Palmolive - *Classic* - shaving cream",
+   "Palmolive - Classic - Cream",
+   "Palmolive - Classic Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/palmolive-sensitive",
+  "status": "verified",
+  "brand": "Palmolive",
+  "product": "Sensitive",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Palmolive - Sensitive - Cream"
+  ]
+ },
+ {
+  "id": "soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "Shaving Soap in a Bowl, Sensitive Skin, 5.2 oz (150 ml)",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - Shaving Cream for Sensitive Skin",
+   "Proraso - Shaving Cream Tube: Sensitive Skin"
+  ]
+ },
+ {
+  "id": "soap/proraso-menthol-and-eucalyptus-green",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "Menthol & Eucalyptus (Green)",
+  "n_cream_aliases": 7,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - Green - Cream",
+   "Proraso - Menthol and Eucalyptus - Cream",
+   "Proraso - green shaving cream",
+   "Proraso Green Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/proraso-rinfrescante-balm",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "Rinfrescante Balm",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - Rinfrescante - Cream"
+  ]
+ },
+ {
+  "id": "soap/proraso-sandalwood-red",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "Sandalwood (Red)",
+  "n_cream_aliases": 8,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - Sandalwood - Cream",
+   "Proraso - Sandalwood Shaving Cream",
+   "Proraso Red - Cream",
+   "Proraso Red - cream"
+  ]
+ },
+ {
+  "id": "soap/proraso-white",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "White",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - White\u00a0 - Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/proraso-wood-spice",
+  "status": "verified",
+  "brand": "Proraso",
+  "product": "Wood Spice",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Proraso - Wood & Spice - shaving cream",
+   "Proraso - Wood and Spice - Cream",
+   "Proraso - *Wood and Spice* - shaving cream"
+  ]
+ },
+ {
+  "id": "soap/ralon-original",
+  "status": "verified",
+  "brand": "Ralon",
+  "product": "Original",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Ralon - Original - Cream"
+  ]
+ },
+ {
+  "id": "soap/sir-irisch-moos-sir-irisch-moos",
+  "status": "verified",
+  "brand": "Sir Irisch Moos",
+  "product": "Sir Irisch Moos",
+  "n_cream_aliases": 4,
+  "cream_sibling": false,
+  "aliases": [
+   "SIR - Irisch Moos - Cream",
+   "Sir Irisch Moos - Cream",
+   "M\u00e4urer & Wirtz - Sir Irisch Moos - Cream",
+   "M\u00e4urer & Wirtz - SIR Irisch Moos - Cream"
+  ]
+ },
+ {
+  "id": "soap/spearhead-shaving-company-black-watch",
+  "status": "verified",
+  "brand": "Spearhead Shaving Company",
+  "product": "| Black Watch",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Spearhead Shaving Co.  - Seaforth! Black Watch - Cream"
+  ]
+ },
+ {
+  "id": "soap/st-james-of-london-lavender-geranium",
+  "status": "verified",
+  "brand": "St. James of London",
+  "product": "Lavender & Geranium",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "St. James of London Lavender &amp; Geranium | [St. James of London - Lavender &amp; Geranium - Cream](https://trythatsoap.com/collection/776/?product_type=cream)",
+   "St. James of London Lavender Geranium Shave Cream (sample)"
+  ]
+ },
+ {
+  "id": "soap/st-james-of-london-mandarin-patchouli",
+  "status": "verified",
+  "brand": "St. James of London",
+  "product": "Mandarin & Patchouli",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "St. James of London - Mandarin & Patchouli Shave Cream",
+   "St James of London - Mandarin and Patchouli Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/st-james-of-london-sandalwood-and-bergamot",
+  "status": "verified",
+  "brand": "St. James of London",
+  "product": "Sandalwood & Bergamot",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "St James of London - Sandalwood & Bergamot Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/stirling-soap-co-cool-blue",
+  "status": "verified",
+  "brand": "Stirling Soap Co.",
+  "product": "Cool Blue",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Park Avenue - Cool Blue - cream"
+  ]
+ },
+ {
+  "id": "soap/stirling-soap-co-i-rich-moose",
+  "status": "verified",
+  "brand": "Stirling Soap Co.",
+  "product": "I, Rich Moose",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Stirling - I, Rich Moose (Reddit Special) - Cream"
+  ]
+ },
+ {
+  "id": "soap/stirling-soap-co-scots-pine-sheep",
+  "status": "verified",
+  "brand": "Stirling Soap Co.",
+  "product": "Scots Pine Sheep",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Stirling - Scots Pine Sheep - Cream"
+  ]
+ },
+ {
+  "id": "soap/summer-break-soaps-valedictorian",
+  "status": "verified",
+  "brand": "Summer Break Soaps",
+  "product": "Valedictorian",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Summer Break Soaps - Valedictorian - Cream"
+  ]
+ },
+ {
+  "id": "soap/taconic-shave-tequila-lime",
+  "status": "verified",
+  "brand": "Taconic Shave",
+  "product": "Tequila Lime",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Teconic Tequila Lime shaving cream"
+  ]
+ },
+ {
+  "id": "soap/taconic-shave-urban-woods",
+  "status": "verified",
+  "brand": "Taconic Shave",
+  "product": "Urban Woods",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Taconic  - Urban Woods  - Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-almond",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Almond",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)",
+   "Taylor of Old Bond Street - Almond Shave Cream",
+   "Taylor of Old Bond Street - Almond Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-cedarwood",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Cedarwood",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)",
+   "TOBS Cedarwood shaving cream",
+   "TOBS Cedarwood Shaving Cream",
+   "TOBS - Cedarwood - Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-coconut",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Coconut",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Taylor of Old Bond Street - Coconut - Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-jermyn-street",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Jermyn Street",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "[Taylor of Old Bond Street - Jermyn Street - Cream](https://trythatsoap.com/collection/496/?product_type=cream)",
+   "TOBS  - Jermyn Street - Cream",
+   "TOBS Jermyn Street Sensitive shaving cream",
+   "TOOBS Jermyn Street Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-lavender",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Lavender",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Taylor of Old Bond Street - Lavender - Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-mr-taylor-s",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Mr Taylor's",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "[Taylor of Old Bond Street - Mr. Taylor&#39;s - Cream](https://trythatsoap.com/collection/494/?product_type=cream)",
+   "Taylor of Old Bond  Street - Mr. Taylor's - Cream",
+   "Taylor of Old Bond Street \u2013 Mr. Taylor\u2019s Shaving Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-natural",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Natural",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "TOBS natural shave cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-st-james",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "St. James",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/tcheon-fung-sing-yolo",
+  "status": "verified",
+  "brand": "Tcheon Fung Sing",
+  "product": "Yolo",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Tcheon Fung Sing - YOLO - Cream"
+  ]
+ },
+ {
+  "id": "soap/the-holy-black-gunpowder-spice",
+  "status": "verified",
+  "brand": "The Holy Black",
+  "product": "Gunpowder Spice",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[The Holy Black - Gunpowder Spice - Cream](https://trythatsoap.com/collection/277/?product_type=cream)",
+   "[The Holy Black Gunpowder Spice (cream)](https://trythatsoap.com/collection/277/?product_type=cream)"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-grapefruit",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Grapefruit",
+  "n_cream_aliases": 5,
+  "cream_sibling": false,
+  "aliases": [
+   "TOBS Grapefruit Shaving Cream",
+   "TOBS Grapefruit shaving cream",
+   "TOBS - Grapefruit Shaving Cream",
+   "TOBS- Grapefruit Shaving Cream."
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-royal-forest",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Royal Forest",
+  "n_cream_aliases": 6,
+  "cream_sibling": false,
+  "aliases": [
+   "TOBS - Royal Forest - Cream",
+   "TOBS Royal Forest Shave Cream",
+   "[Taylor of Old Bond Street - Royal Forest - Cream](https://trythatsoap.com/collection/2706/?product_type=cream)",
+   "Taylor of Old Bond Street - Royal Forest - Cream"
+  ]
+ },
+ {
+  "id": "soap/taylor-of-old-bond-street-tobacco-leaf",
+  "status": "verified",
+  "brand": "Taylor of Old Bond Street",
+  "product": "Tobacco Leaf",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "TOBS - Tobacco Leaf Shaving Cream"
+  ]
+ },
+ {
+  "id": "unverified/soap/warrior-kingdom-shaving-cream-peppermint-eucalyptus",
+  "status": "corroborated",
+  "brand": "Warrior Kingdom",
+  "product": "Peppermint Eucalyptus",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "Warrior Kingdom Shaving Cream - Peppermint Eucalyptus"
+  ]
+ },
+ {
+  "id": "soap/wars-classic",
+  "status": "verified",
+  "brand": "Wars",
+  "product": "Classic",
+  "n_cream_aliases": 3,
+  "cream_sibling": false,
+  "aliases": [
+   "Wars - Classic - Cream",
+   "WARS  classic shaving cream.",
+   "Wars classic shave cream."
+  ]
+ },
+ {
+  "id": "soap/west-coast-shaving-grapefroot",
+  "status": "verified",
+  "brand": "West Coast Shaving",
+  "product": "Grapefroot",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)",
+   "West Coast Shaving - Grapefroot - Cream"
+  ]
+ },
+ {
+  "id": "soap/wet-shaving-products-olympus",
+  "status": "verified",
+  "brand": "Wet Shaving Products",
+  "product": "Olympus",
+  "n_cream_aliases": 1,
+  "cream_sibling": false,
+  "aliases": [
+   "WSP Olympus Shave Cream"
+  ]
+ },
+ {
+  "id": "soap/wholly-kaw-la-sup-rieure-peach-karma",
+  "status": "verified",
+  "brand": "Wholly Kaw",
+  "product": "La Sup\u00e9rieure Peach Karma",
+  "n_cream_aliases": 2,
+  "cream_sibling": false,
+  "aliases": [
+   "Wholly Kaw - La Sup\u00e9rieure Peach Karma - Cream",
+   "Wholly Kaw - Peach Karma - Cream"
+  ]
+ }
+]

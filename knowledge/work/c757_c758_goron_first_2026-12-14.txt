@@ -1,0 +1,58 @@
+Learner run 2026-12-14 ~15:06 CST — Dec 13 pull: first genuine Stirling Goron Spice string; (761) second search angle still retail copy only; B&M / Stirling / CL watches
+Evidence note (raw sources + census outputs; interpretations live in the knowledge-file run sections).
+
+DATASET
+- sotd_2026_full.json: 18,734 rows, max thread_date 2026-12-13 (same file the 11:06 run
+  used; no new pull — Dec 14 pull due 2026-12-15 09:15 CST). All-years total 242,734 rows.
+- Notes-mining slice thread_date = 2026-12-13 (30 rows): 1 pattern hit — Environmental-Gap380
+  "Pride 2024 isn't the same as the regular Le Male and the earlier Pride Edition I have"
+  (already covered by the 11:06 run; fragrance note, not a lineage lead).
+
+WATCH CENSUSES (sotd_2026_full.json, all fields, case-insensitive)
+- (757)/(758) Stirling BF2026 batch: FIRST GENUINE GORON SPICE ROW — snoo-ting 2026-12-13
+  (thread 1yjnso5, Sunday SOTD Dec 13), soap field "Stirling - Goron Spice - Soap"; full row:
+  razor Koraat Moarteen 15/16" full hollow square point (r/wetshaving exclusive) (4);
+  brush Chisel & Hound "Spice Lily" - Griffith Shaving Goods Unbleached 26mm Boar;
+  aftershave Stirling - Glacial Unscented - Balm; note links a photo
+  (media.wetshav.ing/posts/QJ/bR/QJbRiuTbwSRRcbP.jpg). Genuine batch rows now 10,
+  7 of 9 scents landed (Yue, Brutish, Senescence, Verbena, Mellon, Goron Spice + Mellon EdP).
+  Still ZERO genuine rows for the remaining three: Liguria (1 hit all-2026, jfim88
+  2026-11-15 Lodrino "Aroma de Liguria" — false positive), Peffercorn (0), Rejuvenation (0).
+  Other 2026 counts: Mellon 10 (6 Yaqi razor-field, 2 Stirling EdP scribe__ Dec 10-11,
+  1 Stirling soap snoo-ting Dec 12, 1 older Yaqi DOC); Brutish 2; Senescence 1;
+  Verbena 4 (incl. 1 Abbate y La Mantia Verbena Toscana false positive, oswald_heist
+  2026-10-04); Yue 1; Dec 13 rows for all nine scents: Goron Spice 1, everything else 0.
+- (754) TroyCraft: no new rows — still just silverlifter 2026-12-11 "TroyCraft Unbleached Boar".
+- (755) Rocnel 2023 Hybrid: 0 rows (regex rocnel.*hybrid | hybrid.*rocnel).
+- Catalog check (catalog/catalog_merged/*.json): ZERO entries for Goron Spice, Peffercorn,
+  or Stirling Rejuvenation — BF2026 entries still owed; the Goron Spice row is a raw
+  first-use string awaiting entry creation (same posture as Mellon, 11:06 run).
+
+WEB SEARCH (2026-12-14 ~15:15 CST)
+- (761) TFS 80th AS pyramid second owner voice — SECOND search angle (English):
+  "TFS 80th Anniversary aftershave review Tcheon Fung Sing" — NO owner/forum voice found.
+  Results are retail copy only: kosmosman.gr (full pyramid verbatim + soap INCI again,
+  confirming (760) trap), labarberiashop.com, ShaveIndex (condensed notes Iris /
+  Ylang-Ylang / Cedar / Oakmoss — a SEVENTH retail source, same copy family),
+  wish4blades.com (soap), my-beard.com (soap, OutOfStock), glowregimen.com (soap),
+  therazorcompany.com (brand history). (761) STILL OPEN, narrowed: two search angles
+  (Italian 2026-12-13, English this run) both yield retail copy only; pyramid now stands
+  on seven retail sources, still one copy family. Remaining routes: a forum/first-use
+  review (B&B, DFS, r/Wetshaving) or an owner post naming the aftershave's scent.
+
+FEEDS (curl, live 2026-12-14 ~15:08 CST, all HTTP 200; raw files in this dir)
+- barristerandmann_products_2026-12-14_15.json vs _13.json: 90->90 products; any-variant
+  avail 49->48. ONE flip: "Derby Premium Barber Blades, 100 ct" True->False (routine
+  sell-out, not a soap). Ubrique Aftershave Splash AVAILABLE $24.99. 28 shaving-soap
+  listings, 1 available (Lavanille sample). Newest created 2026-10-16. Bulk updated_at
+  2026-12-14T16:08:19-05:00 (recurring Shopify bulk touch). (478) NO CHANGE in substance.
+- stirlingsoap_products_2026-12-14_15.json vs _13.json: page-1 250 products; avail
+  227->226. THREE flips: "Christmas Eve - Candle" True->False; "Hot Apple Cider -
+  Bath Soap" False->True (restock); "Alighieri - Bath Soap" True->False. Goron Spice:
+  bath soap sold out ($4.35), EdT sold out ($25.15); shave soap / balm / splash
+  available at unchanged prices ($10.15 / $8.95 / $10.15). BF batch still 45 products
+  created 2026-11-16, 43 available. Christmas Eve bath soap still False (as of 13:06).
+  (756) NO CHANGE in substance.
+- chatillonlux_products_2026-12-14_15.json vs _13.json: 12->12 products, avail 12->12,
+  zero flips. Same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true, $70/2 oz. Stall ~8 weeks. (e) NO CHANGE.

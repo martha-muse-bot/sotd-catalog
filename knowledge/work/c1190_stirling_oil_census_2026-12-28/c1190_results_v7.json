@@ -1,0 +1,780 @@
+{
+ "Christmas Eve": {
+  "oil_n": 1,
+  "compA": 1,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "pencilneckco",
+    1
+   ]
+  ],
+  "span": [
+   "2023-01-19",
+   "2023-01-19"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "British Leather": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Bonafide": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Carmichael": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Alighieri": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Oud Sigma": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 1,
+  "compA_amb": 1,
+  "compB_amb": 0
+ },
+ "Autumn Glory": {
+  "oil_n": 1,
+  "compA": 1,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "LarskiTheSage",
+    1
+   ]
+  ],
+  "span": [
+   "2025-11-25",
+   "2025-11-25"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Sandalwood": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Stirling Black": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Oro Valley": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Deton-8": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Stirling Clubman": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 1,
+  "compA_amb": 1,
+  "compB_amb": 0
+ },
+ "Friends to the End": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "I, Rich Moose": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 14,
+  "compA_amb": 14,
+  "compB_amb": 0
+ },
+ "Duke": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Cool Blue": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Campania": {
+  "oil_n": 1,
+  "compA": 1,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "geneaut",
+    1
+   ]
+  ],
+  "span": [
+   "2026-04-10",
+   "2026-04-10"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Margaritas in the Arctic": {
+  "oil_n": 2,
+  "compA": 2,
+  "compB": 0,
+  "oil_authors": 2,
+  "top": [
+   [
+    "iceblock4ever",
+    1
+   ],
+   [
+    "WheezySoul",
+    1
+   ]
+  ],
+  "span": [
+   "2021-04-18",
+   "2021-06-11"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Ramblin' Man": {
+  "oil_n": 4,
+  "compA": 4,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "rocketk455",
+    4
+   ]
+  ],
+  "span": [
+   "2019-08-02",
+   "2019-12-31"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Stirling Spice": {
+  "oil_n": 16,
+  "compA": 16,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "seventiesfro",
+    16
+   ]
+  ],
+  "span": [
+   "2022-08-06",
+   "2023-05-17"
+  ],
+  "amb_n": 2,
+  "compA_amb": 2,
+  "compB_amb": 0
+ },
+ "Deep Blue Sea": {
+  "oil_n": 42,
+  "compA": 42,
+  "compB": 0,
+  "oil_authors": 2,
+  "top": [
+   [
+    "rocketk455",
+    33
+   ],
+   [
+    "pencilneckgeekster",
+    9
+   ]
+  ],
+  "span": [
+   "2019-06-14",
+   "2020-11-30"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Haverford": {
+  "oil_n": 76,
+  "compA": 76,
+  "compB": 0,
+  "oil_authors": 4,
+  "top": [
+   [
+    "pi-rho",
+    73
+   ],
+   [
+    "ValhallaRecon",
+    1
+   ],
+   [
+    "djundjila",
+    1
+   ]
+  ],
+  "span": [
+   "2021-06-07",
+   "2025-11-20"
+  ],
+  "amb_n": 2,
+  "compA_amb": 2,
+  "compB_amb": 0
+ },
+ "Piacenza": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Arkadia": {
+  "oil_n": 39,
+  "compA": 38,
+  "compB": 1,
+  "oil_authors": 1,
+  "top": [
+   [
+    "rocketk455",
+    39
+   ]
+  ],
+  "span": [
+   "2018-08-04",
+   "2019-08-24"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Sandpiper": {
+  "oil_n": 36,
+  "compA": 36,
+  "compB": 0,
+  "oil_authors": 5,
+  "top": [
+   [
+    "rocketk455",
+    25
+   ],
+   [
+    "pencilneckgeekster",
+    5
+   ],
+   [
+    "EmuEducator",
+    3
+   ]
+  ],
+  "span": [
+   "2020-03-26",
+   "2022-12-23"
+  ],
+  "amb_n": 4,
+  "compA_amb": 4,
+  "compB_amb": 0
+ },
+ "Unscented": {
+  "oil_n": 179,
+  "compA": 173,
+  "compB": 6,
+  "oil_authors": 14,
+  "top": [
+   [
+    "heybobitsme",
+    141
+   ],
+   [
+    "Civilized_Pirate",
+    13
+   ],
+   [
+    "[deleted]",
+    5
+   ]
+  ],
+  "span": [
+   "2017-02-11",
+   "2023-04-13"
+  ],
+  "amb_n": 189,
+  "compA_amb": 126,
+  "compB_amb": 63
+ },
+ "Stirling Gentleman": {
+  "oil_n": 38,
+  "compA": 38,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "rocketk455",
+    38
+   ]
+  ],
+  "span": [
+   "2018-08-16",
+   "2019-06-19"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Sharp Dressed Man": {
+  "oil_n": 106,
+  "compA": 43,
+  "compB": 63,
+  "oil_authors": 4,
+  "top": [
+   [
+    "EH52",
+    63
+   ],
+   [
+    "rocketk455",
+    33
+   ],
+   [
+    "Jimtasticness",
+    7
+   ]
+  ],
+  "span": [
+   "2018-07-05",
+   "2023-03-04"
+  ],
+  "amb_n": 1,
+  "compA_amb": 1,
+  "compB_amb": 0
+ },
+ "Ozark Mountain": {
+  "oil_n": 43,
+  "compA": 43,
+  "compB": 0,
+  "oil_authors": 3,
+  "top": [
+   [
+    "rocketk455",
+    41
+   ],
+   [
+    "xXxBig_JxXx",
+    1
+   ],
+   [
+    "pencilneckgeekster",
+    1
+   ]
+  ],
+  "span": [
+   "2017-10-12",
+   "2021-01-24"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Mountain Man": {
+  "oil_n": 51,
+  "compA": 51,
+  "compB": 0,
+  "oil_authors": 4,
+  "top": [
+   [
+    "rocketk455",
+    40
+   ],
+   [
+    "Jimtasticness",
+    7
+   ],
+   [
+    "Matuhg",
+    3
+   ]
+  ],
+  "span": [
+   "2017-01-22",
+   "2020-08-16"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Executive Man": {
+  "oil_n": 48,
+  "compA": 46,
+  "compB": 3,
+  "oil_authors": 6,
+  "top": [
+   [
+    "rocketk455",
+    35
+   ],
+   [
+    "CheLabani",
+    5
+   ],
+   [
+    "coachkiss",
+    3
+   ]
+  ],
+  "span": [
+   "2017-02-05",
+   "2021-11-02"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Coniferous": {
+  "oil_n": 0,
+  "compA": 0,
+  "compB": 0,
+  "oil_authors": 0,
+  "top": [],
+  "span": null,
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Bergamot Lavender": {
+  "oil_n": 48,
+  "compA": 47,
+  "compB": 1,
+  "oil_authors": 3,
+  "top": [
+   [
+    "rocketk455",
+    44
+   ],
+   [
+    "pencilneckgeekster",
+    3
+   ],
+   [
+    "pencilneckco",
+    1
+   ]
+  ],
+  "span": [
+   "2017-09-10",
+   "2021-06-29"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Bay Rum": {
+  "oil_n": 32,
+  "compA": 31,
+  "compB": 1,
+  "oil_authors": 1,
+  "top": [
+   [
+    "rocketk455",
+    32
+   ]
+  ],
+  "span": [
+   "2017-02-27",
+   "2018-02-22"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Barbershop": {
+  "oil_n": 7,
+  "compA": 6,
+  "compB": 1,
+  "oil_authors": 4,
+  "top": [
+   [
+    "CosmoBarber",
+    4
+   ],
+   [
+    "jadedfaith7",
+    1
+   ],
+   [
+    "EldrormR",
+    1
+   ]
+  ],
+  "span": [
+   "2018-05-07",
+   "2026-04-30"
+  ],
+  "amb_n": 3,
+  "compA_amb": 2,
+  "compB_amb": 1
+ },
+ "Baker Street": {
+  "oil_n": 69,
+  "compA": 1,
+  "compB": 68,
+  "oil_authors": 2,
+  "top": [
+   [
+    "EH52",
+    68
+   ],
+   [
+    "ItchyPooter",
+    1
+   ]
+  ],
+  "span": [
+   "2017-07-21",
+   "2019-05-29"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Island Man": {
+  "oil_n": 7,
+  "compA": 6,
+  "compB": 1,
+  "oil_authors": 3,
+  "top": [
+   [
+    "WheezySoul",
+    5
+   ],
+   [
+    "seventiesfro",
+    1
+   ],
+   [
+    "Beezmeister",
+    1
+   ]
+  ],
+  "span": [
+   "2017-12-17",
+   "2026-06-28"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Ben Franklin": {
+  "oil_n": 44,
+  "compA": 43,
+  "compB": 1,
+  "oil_authors": 2,
+  "top": [
+   [
+    "rocketk455",
+    38
+   ],
+   [
+    "Matuhg",
+    6
+   ]
+  ],
+  "span": [
+   "2017-02-15",
+   "2018-09-27"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Hipster": {
+  "oil_n": 38,
+  "compA": 38,
+  "compB": 0,
+  "oil_authors": 2,
+  "top": [
+   [
+    "rocketk455",
+    32
+   ],
+   [
+    "pencilneckgeekster",
+    6
+   ]
+  ],
+  "span": [
+   "2019-06-20",
+   "2021-03-04"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Agar": {
+  "oil_n": 34,
+  "compA": 34,
+  "compB": 0,
+  "oil_authors": 4,
+  "top": [
+   [
+    "rocketk455",
+    31
+   ],
+   [
+    "Zimora",
+    1
+   ],
+   [
+    "pencilneckgeekster",
+    1
+   ]
+  ],
+  "span": [
+   "2018-07-30",
+   "2022-11-19"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Dunshire": {
+  "oil_n": 9,
+  "compA": 9,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "Jimtasticness",
+    9
+   ]
+  ],
+  "span": [
+   "2018-07-08",
+   "2018-07-26"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ },
+ "Weekend in Malibu": {
+  "oil_n": 30,
+  "compA": 30,
+  "compB": 0,
+  "oil_authors": 1,
+  "top": [
+   [
+    "EmuEducator",
+    30
+   ]
+  ],
+  "span": [
+   "2020-07-24",
+   "2020-08-31"
+  ],
+  "amb_n": 0,
+  "compA_amb": 0,
+  "compB_amb": 0
+ }
+}

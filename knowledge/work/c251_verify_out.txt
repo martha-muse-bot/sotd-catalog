@@ -1,0 +1,41 @@
+normalized literal-'soap' keys (with duplicate-list lengths):
+  'moon soaps amaretto speciale soap' -> ['soap/moon-soaps-amaretto-speciale-shaving-cream-6oz', 'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz']   raw aliases: ['[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)', 'Moon Soaps - Amaretto Speciale - Soap']
+  'moon soaps amaretto soap' -> ['soap/moon-soaps-amaretto-speciale-shaving-cream-6oz', 'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz']   raw aliases: ['Moon Soaps - Amaretto  - Soap', 'Moon Soaps - Amaretto - Soap']
+  'moon soaps tobacco flower soap' -> ['soap/moon-soaps-tobacco-flower-shaving-cream-6oz']   raw aliases: ['[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)']
+rows: 241528
+
+246-method counts (buggy, double-counts duplicated keys): {'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz': 46, 'soap/moon-soaps-tobacco-flower-shaving-cream-6oz': 4}
+CORRECTED counts (one per row): {'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz': 23, 'soap/moon-soaps-tobacco-flower-shaving-cream-6oz': 4}
+
+=== soap/moon-soaps-amaretto-speciale-shaving-cream-6oz ===
+  total literal-'soap' rows: 23  (TTS 13 / plain 10)
+  TTS rows by string:
+    13x '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)'
+  PLAIN rows by string:
+    7x 'Moon Soaps - Amaretto Speciale - Soap'
+    1x 'Moon Soaps - Amaretto  - Soap'
+    1x 'Moon Soaps - Amaretto - Soap'
+    1x 'Moon Soaps Amaretto Speciale soap'
+  TTS authors: {'DoctorRotor': 2, 'intertextonics': 7, 'SamIAmShepard': 2, 'Tetriside': 2}
+  PLAIN authors: {'intertextonics': 2, 'SamIAmShepard': 4, 'ValhallaRecon': 1, 'snoo-ting': 2, 'plathrop01': 1}
+  TTS years: {'2020': 1, '2021': 6, '2022': 6}
+  PLAIN years: {'2023': 1, '2024': 3, '2025': 3, '2026': 3}
+  exact-duplicate (date,author,string) groups: []
+
+=== soap/moon-soaps-tobacco-flower-shaving-cream-6oz ===
+  total literal-'soap' rows: 4  (TTS 3 / plain 1)
+  TTS rows by string:
+    3x '[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)'
+  PLAIN rows by string:
+    1x 'Moon Soaps - Tobacco Flower - Soap'
+  TTS authors: {'Tetriside': 1, 'intertextonics': 2}
+  PLAIN authors: {'sahenders': 1}
+  TTS years: {'2022': 3}
+  PLAIN years: {'2023': 1}
+  exact-duplicate (date,author,string) groups: []
+
+=== Plain poster-typed 'soap' strings for these scents NOT on the entries ===
+  ['amaretto']: '[Moon Soap - Amaretto Speciale](https://www.moonsoaps.com/shave-soap/amaretto)' (2020-08-28, pencilneckgeekster)
+  ['amaretto']: 'Moon Soaps - Amaretto Especiale - Soap' (2023-07-03, unitedstatesghost)
+  ['amaretto']: 'Moon Soap Amaretto Speciale.' (2023-07-11, USCryptocyber)
+  ['amaretto']: 'Henry et Victoria - Amande](https://imgur.com/a/woV7oMU) | Henry et Victoria - Amande - Soap | I am a lather freak. Software is my deal. I got a handful of razors (about 8 or 9 I think), about 12-15 brushes, but probably 125+ tubs of soap and almost as many aftershaves. Plus samples. It was not easy to find a soap I hadn’t tried before. In fact, I didn’t have anything I hadn’t tried, so I grabbed this sample from Maggards a few weeks back. It smells like Cella. Or more specifically, I’d say it smells quite like Moon Soaps Amaretto Speciale. Almond/Cherry. Only has 6 ingredients, but the base was just fine. Nothing to write home about, but it does the job just fine.' (2024-06-01, SamIAmShepard)

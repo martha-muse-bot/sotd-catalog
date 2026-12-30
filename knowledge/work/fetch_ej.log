@@ -1,0 +1,45 @@
+== B&M ==
+barristerandmann_products_2026-11-24ej.json attempt 1: HTTP 200 306385B json=yes
+== CL ==
+chatillonlux_products_2026-11-24ej.json attempt 1: HTTP 200 29443B json=yes
+== BlackShip ==
+blackshipgroomingco_products_2026-11-24ej.json attempt 1: HTTP 200 213747B json=yes
+== BattleBros ==
+battlebrothers_products_2026-11-24ej.json attempt 1: HTTP 200 102323B json=yes
+== HoM ==
+houseofmammoth_products_2026-11-24ej.json attempt 1: HTTP 200 349464B json=yes
+== NA ==
+nakedarmor_products_2026-11-24ej_p1.json attempt 1: HTTP 200 1317084B json=yes
+nakedarmor_products_2026-11-24ej_p2.json attempt 1: HTTP 200 1256123B json=yes
+nakedarmor_products_2026-11-24ej_p3.json attempt 1: HTTP 200 954865B json=yes
+nakedarmor_products_2026-11-24ej_p4.json attempt 1: HTTP 200 1343999B json=yes
+nakedarmor_products_2026-11-24ej_p5.json attempt 1: HTTP 200 1538528B json=yes
+nakedarmor_products_2026-11-24ej_p6.json attempt 1: HTTP 000 0B json=no
+nakedarmor_products_2026-11-24ej_p6.json attempt 2: HTTP 000 0B json=no
+nakedarmor_products_2026-11-24ej_p6.json attempt 3: HTTP 403 9120B json=no
+FAILED: nakedarmor_products_2026-11-24ej_p6.json after 3 attempts
+nakedarmor_products_2026-11-24ej_p7.json attempt 1: HTTP 403 7747B json=no
+nakedarmor_products_2026-11-24ej_p7.json attempt 2: HTTP 403 9114B json=no
+nakedarmor_products_2026-11-24ej_p7.json attempt 3: HTTP 403 9120B json=no
+FAILED: nakedarmor_products_2026-11-24ej_p7.json after 3 attempts
+== Maggard ==
+maggardrazors_products_2026-11-24ej_p1.json attempt 1: HTTP 403 7777B json=no
+maggardrazors_products_2026-11-24ej_p1.json attempt 2: HTTP 403 10513B json=no
+maggardrazors_products_2026-11-24ej_p1.json attempt 3: HTTP 403 7769B json=no
+FAILED: maggardrazors_products_2026-11-24ej_p1.json after 3 attempts
+Maggard p1 FAILED — wall persists, skipping p2-p14
+== VALIDATE ==
+files: 10
+bad: none
+validbte exit: 1
+DONE
+306385 barristerandmann_products_2026-11-24ej.json
+102323 battlebrothers_products_2026-11-24ej.json
+213747 blackshipgroomingco_products_2026-11-24ej.json
+29443 chatillonlux_products_2026-11-24ej.json
+349464 houseofmammoth_products_2026-11-24ej.json
+1317084 nakedarmor_products_2026-11-24ej_p1.json
+1256123 nakedarmor_products_2026-11-24ej_p2.json
+954865 nakedarmor_products_2026-11-24ej_p3.json
+1343999 nakedarmor_products_2026-11-24ej_p4.json
+1538528 nakedarmor_products_2026-11-24ej_p5.json

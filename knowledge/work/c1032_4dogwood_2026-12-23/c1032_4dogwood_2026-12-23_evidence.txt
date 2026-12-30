@@ -1,0 +1,77 @@
+# Evidence note — Run 2026-12-23 ~02:06 EST — (1032) "4Dogwood" RESOLVED
+
+Thread pulled: backlog (1032) — Letitroll13's "4Dogwood" ×16, the unexplained "4".
+Corpus: sotd_2016–2026_full.json, 242,991 rows (no new pull; max 2026-12-20; 2026 file 18,991 rows).
+Scripts/outputs: c1032_4dogwood_census.py/.txt, c1032_4dogwood_followup.py/.txt (inline
+corpus-wide ^\d+(DG|Dogwood) census, output in the run record below), c1032_watchdiff.py/.txt.
+
+## (1032) verdict — ESTABLISHED: the "4" is Letitroll13's owner-inventory number
+
+- "4Dogwood" rows: 17 corpus-wide, 16 by Letitroll13 (identical brush string
+  '4Dogwood w/ DG B14 Hybrid  2 Band Badger', 2025-04-23 → 2026-12-16) + 1 false
+  positive (aymanem 2018-02-08, 'Dogwood Abyss Phandle w/B4' — regex hit on "B4 ...
+  Dogwood" adjacency, not a numbered Dogwood).
+- Letitroll13's Dogwood footprint (68 rows, 2025–2026): 24x 'Dogwood 30mm Synthetic
+  Orange/White', 16x '4Dogwood w/ DG B14 Hybrid 2 Band Badger', 14x 'Dogwood 28mm
+  Green/White Super High Density Badger', 13x '3Dogwood w/ DG B12 Butterscotch
+  2 Band Badger', 1x unnumbered variant.
+- The numbering is a full 1–6 acquisition sequence across his DG/Dogwood brushes,
+  ordered by DG batch (chronological): 1DG B3 Jeffington Blood of Kings (13x),
+  2DG B11 Jefferson Pearl Of The Stars (16x), 3Dogwood w/ DG B12 Butterscotch (13x),
+  4Dogwood w/ DG B14 Hybrid (16x), 5DG B15 All Might True Form Washington (17x),
+  6DG B16 Thaw Washington (12x). His other brushes are unnumbered
+  (Cravingshaving, Tatara, Wildwest Blemish Dewey, Simpson, Plisson).
+- Corpus-wide census of brush strings matching ^\d+(DG|Dogwood): 88 rows, ALL
+  Letitroll13 — the numbering habit is author-scoped, never a community convention
+  and never a maker name/model. The "4" is not a knot size, not a Dogwood model,
+  not a batch: the knot is DG B14 Hybrid (the batch is already in the string).
+- Other numbered-Dogwood hits are size artifacts, not numbers: '30\nDogwood' /
+  '20 Dogwood' / '7\tDogwood' etc. = knot-size line-wraps (RuggerRigger, SnooWords4558,
+  vicissidude_, wallygator88, Picklemasseuse). ChangoBat's single '3 Dogwood' hit is
+  a notes-field artifact (2021-06-07 note text), not a brush string.
+- Catalog fold rule [catalog]: strip the leading digit ONLY on Letitroll13's
+  strings (author-scoped). '4Dogwood w/ DG B14 Hybrid 2 Band Badger' folds to the
+  Dogwood-handle / DG B14 Hybrid knot family; '3Dogwood w/ DG B12 Butterscotch'
+  folds to Dogwood-handle / DG B12 Butterscotch. Never create a '4Dogwood' or
+  '3Dogwood' product entry; never apply the digit-strip as a general matcher rule.
+
+## (1027)/(1019) rechecks
+- No new dataset pull (files unchanged, 242,991 rows): B17 Magic Hour still 1 row;
+  B19 still zero. Both watches stay open.
+
+## Watches [catalog] — 2026-12-23 ~02:06 EST (old = c1040 00:06 feeds)
+- (478) B&M NO CHANGE: 90/43, zero flips; Spice splash still out $24.99, Seville
+  splash out $24.99, Ubrique avail $24.99, Lavanille sample avail $3.99,
+  Dorco Prime Platinum DE Blades (10) $1.49 still out.
+- (756) Stirling NO CHANGE: 850 total / 819 any-avail, zero flips; Goron Spice bath
+  out, rest in; Liguria bath in; Peffercorn all 5 in; Rejuvenation bath out;
+  SB-129 EdT live; Eggnog splash sample in / full-size out, soap jar in.
+- (e) CL NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz;
+  Confluence $75/60 mL, La Petite Prairie $75.
+- SBS NO CHANGE: 66/46. (961) gatsby.sg byte-identical to 00:06 (31,841 bytes,
+  sha f4a7e7b5ec70); gel still prints 185g. (846) Scent Descriptions visible text
+  NO CHANGE (45,281 chars, same sha).
+- (919)/(925) TFS NO CHANGE: 5.11 soap out / AS in; 75th soap in / AS out.
+- (1006) Stone Field NO EXPANSION: 376 products, still exactly 6 Touque SKUs.
+- Touque maker site NO CHANGE: 12 products, all in stock.
+- (905) AVSC NO CHANGE: 39 products, 34 any-avail; same 5 OUT (3 Frontier
+  Deodorants + Heirloom/Aetherium XL bars).
+
+## New narrow leads spun off
+- (1049) "Blemish Dewey" — Letitroll13's 'Wildwest Blemish Dewey Silvertip Badger'
+  20x: is Dewey a WWBW handle name/colourway, and what does "Blemish" mean
+  (second-quality blank?)? Census Dewey corpus-wide + firsthand notes.
+- (1050) Author-scoped inventory numbering, general census: is the N+maker habit
+  used by any other author for any other brand (e.g. ^\d+(Simpson|Paladin|...))?
+  If Letitroll13 is the only numberer, the digit-strip rule stays author-scoped
+  to him; if others do it, the catalog needs a general author-scoped rule.
+
+## Method note
+- The first 4dogwood census matched aymanem's 2018 'Dogwood Abyss Phandle w/B4'
+  on "B4 ... Dogwood" adjacency — a regex on "4\s*dogwood" also catches "B4"
+  + newline + "Dogwood". Numbered-string censuses must anchor on the brush field
+  and on ^\d+ to avoid B-batch false positives.
+- Watchdiff housekeeping: the c1040 feeds live in c1040_wwbw_handles_2026-12-23/
+  watches/ (the script's N dir), NOT in c1040_sweet_spot_2026-12-23/watches/
+  (empty). Future runs: verify the OLD dir is non-empty before diffing.

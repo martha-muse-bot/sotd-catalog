@@ -1,0 +1,603 @@
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-almond | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://maggardrazors.com/collections/soaps-creams/products/taylor-of-old-bond-street-almond-shave-cream-150g",
+  "shows": "Taylor of Old Bond Street Almond Shave Cream, 150g \u2014 Maggard Razors (in stock, $19.99)"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/yydn2c/x/iwtxhqp/",
+  "author": "AntwonPeachFuzz",
+  "date": "2022-11-18",
+  "shows": "Taylor of Old Bond Street- Almond"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/191f4di/x/kgydfyg/",
+  "author": "rebdoomer88",
+  "date": "2024-01-08",
+  "shows": "Taylor of Old Bond Street - Almond"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1dh132u/x/l8vr8zs/",
+  "author": "OnionMiasma",
+  "date": "2024-06-16",
+  "shows": "Taylor of Old Bond Street - Almond"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "taylor of old bond street almond",
+  "target": "Taylor of Old Bond Street \u2014 Almond"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond Street- Almond",
+ "Taylor of Old Bond Street - Almond",
+ "[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)",
+ "Taylor of Old Bond Street- Almond Cream.",
+ "Taylor of Old Bond Street - Almond Shave Cream",
+ "Taylor of Old Bond Street - Almond Shaving Cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-26: Maggard store page primary evidence; form-variant clusters folded (almond-cream, almond-shave-cream, almond-shaving-cream); attestation uses summed, distinct_authors = max of clusters"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-cedarwood | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.bibandtucker.com/products/taylor-of-old-bond-street-cedarwood-shaving-cream-bowl",
+  "shows": "Taylor of Old Bond Street Cedarwood Shaving Cream Bowl \u2014 Bib & Tucker retailer product page ($19.99)"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/umbr1l/x/i858thf/",
+  "author": "seventiesfro",
+  "date": "2022-05-10",
+  "shows": "[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/vfoktm/x/icyedqm/",
+  "author": "goodscotty",
+  "date": "2022-06-19",
+  "shows": "[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/vn8iop/x/ie6y182/",
+  "author": "truck_nuts",
+  "date": "2022-06-29",
+  "shows": "[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)"
+ }
+]
+ALIASES: [
+ "[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)",
+ "Taylor of Old Bond Street Cedarwood cream",
+ "Taylor of Old Bond Street Cedarwood",
+ "TOBS Cedarwood shaving cream",
+ "TOBS Cedarwood Shaving Cream",
+ "TOBS Cedarwood",
+ "TOBS - Cedarwood - Cream",
+ "TOBS Cedarwood shave cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-26: Bib & Tucker store page primary evidence (Taylor of Old Bond Street Cedarwood Shaving Cream Bowl, $19.99); no same-category form-variant twins; no set siblings.", "2026-10-27 validator-loop: merged candidate Q058973 cluster (taylor of old bond street cedarwood) aliases into this entry \u2014 candidate cluster \"Taylor of Old Bond Street Cedarwood\" is the verified TOBS Cedarwood soap: bare brand+scent string, same maker+scent set; verified entry already folds Cedarwood cream variants", "2026-11-05 validator-loop: merged 4 same-category form-variant clusters (Q005963/Q040414/Q040415/Q018280) \u2014 'TOBS Cedarwood' / 'TOBS Cedarwood cream' / 'TOBS Cedarwood shave cream' strings are the verified Taylor of Old Bond Street Cedarwood shaving cream (Bib & Tucker store evidence 2026-10-26); attestation uses summed 10+6=16, distinct_authors max 5."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-coconut | status: verified
+EVIDENCE: [
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "taylor of old bond street coconut",
+  "target": "Taylor of Old Bond Street \u2014 Coconut"
+ },
+ {
+  "type": "store",
+  "source": "Beard & Blade (reputable AU wet-shaving retailer)",
+  "url": "https://www.beardandblade.com.au/collections/all/brand_taylor-of-old-bond-street",
+  "shows": "Product listing: \"Taylor of Old Bond Street Coconut Shaving Cream 150g\", Regular price $29.99 (crawled 2026-10-29/30)"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond Street- Coconut",
+ "TOBS Coconut",
+ "Tobs Coconut",
+ "Taylor of Old Bond Street - Coconut - Cream"
+]
+DECISIONS: ["corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (catalog)", "merged unverified/soap/tobs-coconut 2026-10-30 (L1 jaccard 1.0, kind nearest; same identity, both corroborated)", "promoted to verified 2026-10-30: Beard & Blade store listing for Taylor of Old Bond Street Coconut Shaving Cream 150g (primary evidence; trusted retailer). Also folds corroborated twin unverified/soap/tobs-coconut (Q003623) and unverified/soap/taylor-of-old-bond-street-coconut-cream (Q040211, 'Cream' descriptor variant)."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-jermyn-street | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://cuchilleriamoreno.com/en/product/jermyn-street-collection-taylor-of-old-bond-street-shaving-cream-150gr",
+  "shows": "JERMYN STREET COLLECTION TAYLOR OF OLD BOND STREET Shaving Cream 150g \u2014 Cuchiller\u00eda Moreno product page"
+ }
+]
+ALIASES: [
+ "TOBS Jermyn St.",
+ "ToBS Jermyn St.",
+ "TOBS Jermyn St",
+ "TOBS - Jermyn St",
+ "Taylor of Old Bond Street- Jermyn Street",
+ "Taylor Of Old Bond Street - Jermyn Street",
+ "Taylor of Old Bond Street - Jermyn Street",
+ "[Taylor of Old Bond Street - Jermyn Street - Cream](https://trythatsoap.com/collection/496/?product_type=cream)",
+ "Taylor of Old Bond Street - Jermyn Street - Cream (1854)",
+ "Taylor of Old Bond Street Jermyn Street for Sensitive Skin",
+ "TOBS  - Jermyn Street - Cream",
+ "TOBS Jermyn Street Sensitive shaving cream",
+ "TOBS Jermyn St. | 18",
+ "ToOBS Jermyn St.",
+ "TOOBS Jermyn Street Shaving Cream",
+ "Taylor's of Old Bond Jermyn Street",
+ "ToOB Jermyn",
+ "Taylor of Old Bond Street - Jerymn Street Shaving Cream"
+]
+DECISIONS: ["Promoted from unverified 2026-10-23 (validator loop run 4d5f94ba): 11 soap clusters folded as form variants/typo variants of one product. Evidence: Cuchiller\u00eda Moreno store product page (primary).", {"date": "2026-11-09", "type": "merge", "from": "unverified/soap/taylor-of-old-bond-street-jerymn-street-shaving-cream", "reason": "'Jerymn' is a transposition typo of 'Jermyn' (verified TOBS Jermyn Street shaving cream, store evidence); no 'Jerymn' product exists; one-off cluster (oswald_heist 2025-01-07)"}]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-lavender | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "http://www.vshod.com/shaving-soap/Taylor-Of-Old-Bond-Street-TOBS-Shaving-Cream-Australia-Lavender.html",
+  "shows": "TAYLOR OF OLD BOND STREET (TOBS) - LAVENDER / SHAVING CREAM - 150G, in stock \u2014 vshod.com retailer product page"
+ },
+ {
+  "type": "store",
+  "url": "https://www.ulta.com/brand/taylor-of-old-bond-street",
+  "shows": "Taylor of Old Bond Street Lavender Traditional Wet Shaving Cream Bowl ($19.99) \u2014 Ulta brand listing"
+ }
+]
+ALIASES: [
+ "TOBS Lavender",
+ "TOBS - Lavender",
+ "Taylor of Old Bond Street - Lavender",
+ "Taylor of Old Bond Street Lavender",
+ "Taylor of Old Bond Street- Lavender",
+ "Taylor of Old Bond Street (Lavender)",
+ "Taylors of Old Bond Street Lavender",
+ "Taylor of Old Bond Street- Lavendar",
+ "Taylor of Old Bond Street - Lavender - Cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-29: store primary evidence (vshod.com retailer product page + Ulta listing); form-variant clusters folded (taylor-of-old-bond-street-lavender, -lavendar typo, -lavender-cream, tobs-lavender); attestation uses summed, distinct_authors=max of clusters"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-st-james | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://nebrito.com/taylor-shave-cream-st-james/",
+  "shows": "Retailer product page: 'Taylor of Old Bond Street, St. James Shaving cream' 150g, St. James Collection"
+ }
+]
+ALIASES: [
+ "TOBS St. James",
+ "TOBS St James",
+ "TOBS St.James",
+ "TOBS- St. James",
+ "TOBS - St. James",
+ "Taylor Of Old Bond Street - St. James - Soap",
+ "[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)",
+ "TOBS -St. James cream",
+ "TOBS St. James Cream | 10/30"
+]
+DECISIONS: ["promoted from unverified 2026-10-23: retailer product page (Nebrito) confirms the product; cluster attested by 7 authors", "merged 2026-10-23: 4 same-category form-variant twins folded in (Q040230, Q040229, Q045306, Q045307): 'Taylor Of Old Bond Street - St. James - Soap', '[...] St. James Collection - Cream', 'TOBS -St. James cream', 'TOBS St. James Cream | 10/30' \u2014 all the one TOBS St. James shaving cream product."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-tobacco-leaf | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.ulta.com/brand/taylor-of-old-bond-street?category=men%2Cshaving%2Cshaving-cream-razors",
+  "shows": "Ulta Beauty brand page lists \"Taylor of Old Bond Street Tobacco Leaf Traditional Wet Shaving Cream Bowl\", $23.99, online only (fetched 2026-10-30)"
+ }
+]
+ALIASES: [
+ "TOBS Tobacco Leaf",
+ "Tobs Tobacco Leaf",
+ "TOBS - Tobacco Leaf Shaving Cream"
+]
+DECISIONS: ["2026-10-30: promoted from unverified (Q001664); primary evidence = Ulta retailer listing of the Tobacco Leaf shaving cream bowl"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-sandalwood | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.nakedarmor.com/collections/taylor-of-old-bond-street/products/taylor-of-old-bond-street-sandalwood-wooden-shaving-bowl-3-oz-1714844795625",
+  "shows": "Taylor of Old Bond Street Sandalwood Wooden Shaving Bowl / Sandalwood Shaving Soap \u2014 Naked Armor"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "taylors of old bond street sandalwood soap",
+  "target": "Taylor of Old Bond Street \u2014 Sandalwood"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "toba sandalwood",
+  "target": "Taylor of Old Bond Street \u2014 Sandalwood"
+ }
+]
+ALIASES: [
+ "TOBS - Sandalwood",
+ "TOBS - Sandalwood Cream",
+ "TOBS Sandalwood",
+ "TOBS Sandalwood Soap.",
+ "TOBS Sandalwood cream",
+ "TOBS Sandalwood cream.",
+ "TOBS Sandalwood shave soap stick",
+ "TOBS Sandalwood shaving stick",
+ "TOBS Sandalwood soap",
+ "TOBS Sandalwood soap.",
+ "TOBS sandalwood",
+ "TOBS sandalwood cream",
+ "Tobs Sandalwood",
+ "Taylors of Old Bond Street Sandalwood",
+ "Taylors of Old Bond Street - Sandalwood soap.",
+ "Taylors Of Old Bond Street - Sandalwood Soap",
+ "Taylors of Old Bond Street -Sandalwood Soap",
+ "Taylors of Old Bond street - Sandalwood soap.",
+ "TOBA Sandalwood",
+ "ToOBS Sandalwood",
+ "TOOBS Sandlewood",
+ "Taylor Of Old Bond Street  - Sandlewood",
+ "Taylor Of Old Bond Street  - Sandlewood  - Soap",
+ "TOBS Sandlewood",
+ "ToBS' \"Sandlewood\" (Sample)"
+]
+DECISIONS: ["2026-11-06: merged unverified clusters 'ToOBS Sandalwood' (Q018285, distance-1 typo ToOBS->TOBS, L1 typo proposal) and 'TOOBS Sandlewood' (Q040429, same typo family + Sandlewood misspelling) into aliases; validator loop.", "2026-11-09: merged unverified cluster 'Taylor Of Old Bond Street - Sandlewood' (Q040226; 2 uses, rocksalt131, 2022+2024) into aliases; 'Sandlewood' is a misspelling of Sandalwood (L1 typo proposal d=2, group_conflict=0); validator loop.", "2026-11-10: merged unverified cluster 'TOBS Sandlewood' (Q040426; 1 use, Cap7597, 2025-12-31) into aliases; 'Sandlewood' is a misspelling of Sandalwood and TOBS is the universal abbreviation for Taylor of Old Bond Street (target match_notes; nmrs corroboration to Taylor of Old Bond Street - Sandalwood); same typo family as the TOOBS Sandlewood (2026-11-06) and Taylor Of Old Bond Street - Sandlewood (2026-11-09) merges; validator loop.", "2026-11-11: merged unverified cluster 'ToBS' \"Sandlewood\" (Sample)' (Q045304; 1 use, SingsLouderThanYou, 2016-09-02, thread 50s6xi) into aliases; 'Sandlewood' is a misspelling of Sandalwood and TOBS is the universal abbreviation for Taylor of Old Bond Street (glossary established; target match_notes); '(Sample)' is a sample tag, not a product distinction (cf. Terre du Dragon sample fold 2026-11-11). L1 typo proposal d=2 to this verified entry had group_conflict=1 (sandlewood also appears under other brands) \u2014 resolved by the TOBS brand token pinning this string to Taylor of Old 
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-grapefruit | status: verified
+EVIDENCE: [
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/samoho/x/htvul06/",
+  "author": "simplepleashures",
+  "date": "2022-01-23",
+  "shows": "TOBS Grapefruit shaving cream"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1bn6jat/x/kwgxm0r/",
+  "author": "jrhunter25",
+  "date": "2024-03-25",
+  "shows": "TOBS Grapefruit Shaving Cream"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1bsw316/x/kxmskb6/",
+  "author": "[deleted]",
+  "date": "2024-04-01",
+  "shows": "TOBS Grapefruit Shaving Cream"
+ },
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/UWnRnQA.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/1wm4cxd/x/pb8jrg4/",
+  "shows": "tub reads 'Taylor of Old Bond Street \u2014 Grapefruit \u2014 Shaving Cream'"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "taylor of old bond street grapefruit",
+  "target": "Taylor of Old Bond Street \u2014 Grapefruit"
+ }
+]
+ALIASES: [
+ "TOBS Grapefruit Shaving Cream",
+ "TOBS Grapefruit shaving cream",
+ "TOBS - Grapefruit Shaving Cream",
+ "TOBS- Grapefruit Shaving Cream.",
+ "TOBS - Grapefruit shaving cream.",
+ "TOBS Grapefruit cream",
+ "TOBS Grapefruit Cream",
+ "Taylor of Old Bond Street - Grapefruit",
+ "Taylor of Old Bond Street \u2013 Grapefruit"
+]
+DECISIONS: ["attested 2026-10-21: existence established by 5 distinct authors; 3 posts tracked as evidence", "promoted from unverified 2026-10-21: photo evidence \u2014 tub reads 'Taylor of Old Bond Street \u2014 Grapefruit \u2014 Shaving Cream' (source post https://www.reddit.com/r/wetshaving/comments/1wm4cxd/x/pb8jrg4/)", "2026-10-25 validator batch: merged unverified/soap/taylor-of-old-bond-street-grapefruit (Taylor of Old Bond Street - Grapefruit) as same-category variant \u2014 brand+product identical; cluster strings are the full-name form, target previously carried only TOBS abbreviations; aliases folded, attestation uses 22, authors 5; queue Q005066 -> merged"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-grapefruit-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/hwIWDQH.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/xlp4wr/x/ipod7oe/",
+  "shows": "tub reads 'GRAPEFRUIT SHAVING CREAM' with Taylor of Old Bond Street lid branding"
+ }
+]
+ALIASES: [
+ "[Taylor of Old Bond Street - Grapefruit - Cream](https://trythatsoap.com/collection/499/?product_type=cream)",
+ "Taylors of Old Bond Street - Grapefruit shaving cream."
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub reads 'GRAPEFRUIT SHAVING CREAM' with Taylor of Old Bond Street lid branding (source post https://www.reddit.com/r/wetshaving/comments/xlp4wr/x/ipod7oe/)"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-avocado-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/oyqwEw9.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/wpmdo8/x/ikj1ur4/",
+  "shows": "tub lid reads 'Taylor of Old Bond Street AVOCADO SHAVING CREAM'"
+ }
+]
+ALIASES: [
+ "TOBS Avocado Croap",
+ "Taylor of Old Bond Street \u2013 Avocado \u2013 Shaving Cream",
+ "Taylor of Old Bond Street - Avocado Shaving Cream",
+ "Taylor of Old Bond Street - Avocado",
+ "[Taylor of Old Bond Street - Avocado - Cream](https://trythatsoap.com/collection/493/?product_type=cream)",
+ "TOBS Avocado Cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub lid reads 'Taylor of Old Bond Street AVOCADO SHAVING CREAM' (source post https://www.reddit.com/r/wetshaving/comments/wpmdo8/x/ikj1ur4/)", "merged 3 form-variant clusters 2026-11-06: folded aliases from unverified/soap/taylor-of-old-bond-street-avocado-shaving-cream (Q018225, Priusaurus 2 uses), -avocado (Q040208), -avocado-cream (Q040209); same product per photo-verified tub lid 'AVOCADO SHAVING CREAM'; attestation summed to 5 uses / 3 authors", "2026-11-06: merged unverified cluster 'TOBS Avocado Cream' (Q018279, TOBS=TOBS glossary, form variant of Avocado Shaving Cream) into aliases; validator loop."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-peppermint-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/SyU89Z7.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/vfoktm/x/iczsqlm/",
+  "shows": "tub reads 'Taylor of Old Bond Street PEPPERMINT SHAVING CREAM'"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/ixio09/x/g67ipey/",
+  "author": "Daulken",
+  "date": "2020-09-22",
+  "shows": "Taylor of Old Bond Street Peppermint Shaving Cream"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1ddzjzp/x/l893j6f/",
+  "author": "kind_simian",
+  "date": "2024-06-12",
+  "shows": "Taylor of Old Bond Street - Peppermint Shaving Cream"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1eflywh/x/lfne19p/",
+  "author": "RedMosquitoMM",
+  "date": "2024-07-30",
+  "shows": "Taylor of Old Bond Street - Peppermint - Shaving Cream"
+ }
+]
+ALIASES: [
+ "[Taylor of Old Bond Street - Peppermint - Cream](https://trythatsoap.com/collection/487/?product_type=cream)",
+ "Taylor of Old Bond Street - Peppermint Shaving Cream",
+ "Taylor of Old Bond Street - Peppermint - Shaving Cream",
+ "TOBS - Peppermint - Cream",
+ "TOBS Peppermint Cream",
+ "TOBS Peppermint Shave Cream",
+ "TOBS - Peppermint  Shaving Cream",
+ "TOBS - Peppermint - Soap",
+ "Taylor of Old Bond Street Peppermint"
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub reads 'Taylor of Old Bond Street PEPPERMINT SHAVING CREAM' (source post https://www.reddit.com/r/wetshaving/comments/vfoktm/x/iczsqlm/)", "merged unverified TOBS peppermint clusters (Q003396/Q040424/Q040425/Q018284) 2026-10-29: TOBS = Taylor of Old Bond Street; same-product form variants (cream/shave cream/shaving cream/soap) of verified Peppermint Shaving Cream; evidence on this entry (tub photo reading PEPPERMINT SHAVING CREAM)", "2026-10-31: merged form-variant cluster unverified/soap/taylor-of-old-bond-street-peppermint (Q003913) as aliases \u2014 bare-string shorthand for the cream (WegianWarrior 2022 posts incl. SOTD photo of the cream tub); twin form-variant clusters already merged by prior pass"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-eton-college-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.beardandblade.com.au/collections/all/made-in_uk?page=7",
+  "shows": "Beard & Blade (AU wet-shaving retailer) product listing: 'Taylor of Old Bond Street Eton College Shaving Cream 150g', AUD 29.99"
+ },
+ {
+  "type": "store-review",
+  "url": "https://www.classicshaving.com/blogs/shaving101-com/287-taylor-of-old-bond-street-eton-college-shaving-cream",
+  "shows": "Classic Shaving product review of the Eton College Shave Cream, 2.55oz tube/5.3oz jar options"
+ }
+]
+ALIASES: [
+ "Taylor\u2019s of Old Bond Street Eton College Cream",
+ "Taylor\u2019s of Old Bond Street - Eton College - Cream",
+ "Taylor of Old Bond Street Eton College Shaving Cream",
+ "Taylor of Old Bond Street Eton College shaving cream",
+ "[Taylor of Old Bond Street - Eton College Collection - Cream](https://trythatsoap.com/collection/495/?product_type=cream)",
+ "Taylor Of Old Bond Street - Eton College (sample)",
+ "Taylor of Old Bond Street Eaton College cream",
+ "Taylor of Old Bond Street Eton College Collection",
+ "Taylor of Old Bond Street Eaton College",
+ "Taylor of Old Bond Street Erin College"
+]
+DECISIONS: ["2026-10-29: promoted from unverified on retailer evidence; folded same-product form variants: 'Eton College Collection' (TOBS official collection name), 'Eton College Shaving Cream' plain form, '(sample)' string, and 'Eaton College' typo cluster. Uses summed (28), distinct_authors = max of clusters (2).", "2026-11-03: merged unverified/soap/taylor-of-old-bond-street-eton-college-collection (form-variant fold): 'Eton College Collection' is TOBS's official collection name for this Shaving Cream (established 2026-10-29); BJoe5325's 2025-02-28 posts use it in the soap field. Uses summed (28+3=31).", "2026-11-13: merged unverified/soap/taylor-of-old-bond-street-eaton-college (1u/1a) as alias; 'Eaton' is a typo for 'Eton' (L1 typo d1); sibling 'Taylor of Old Bond Street Eaton College cream' is already an alias on the target; same author Rdthedo wrote 'Erin College' 2019-11-09 for the same product.", "2026-11-13: merged unverified/soap/taylor-of-old-bond-street-erin-college (1u/1a) as alias; 'Erin' is the author's misspelling of 'Eton' (same author Rdthedo, 2019-11-09, three weeks before his 'Eaton College' post 2019-12-01, same razor/setup); no TOBS 'Erin College' product exists; L1 candidate 0.75 vs the Eaton cluster."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-royal-forest | status: verified
+EVIDENCE: [
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1l0ht6u/x/mvesyvf/",
+  "author": "psychonaut7343",
+  "date": "2025-06-01",
+  "shows": "Tobs Royal Forest"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1o73582/x/njni0yk/",
+  "author": "Bloodbornexray",
+  "date": "2025-10-15",
+  "shows": "TOBS royal forest"
+ },
+ {
+  "type": "sotd-post",
+  "url": "https://www.reddit.com/r/wetshaving/comments/1t8xe8p/x/ol0bccm/",
+  "author": "anchovie7468",
+  "date": "2026-05-10",
+  "shows": "TOBS Royal Forest"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "tobs royal forest",
+  "target": "Taylor of Old Bond Street \u2014 Royal Forest"
+ },
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/lfyGsZj.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/1u1tmq7/x/oqu0466/",
+  "shows": "tub reads 'Taylor of Old Bond Street \u2014 Royal Forest \u2014 Shaving Cream' in the SOTD photo"
+ },
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/lwkME9x.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/w52w2g/x/ih8oyqv/",
+  "shows": "tub reads 'Taylor of Old Bond Street \u2014 Royal Forest \u2014 Shaving Cream'"
+ },
+ {
+  "type": "external-catalog",
+  "source": "nmrs/sotd-pipeline",
+  "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+  "matched_string": "tobs royal forest tub kill",
+  "target": "Taylor of Old Bond Street \u2014 Royal Forest"
+ }
+]
+ALIASES: [
+ "TOBS Royal Forest",
+ "Tobs Royal Forest",
+ "TOBS royal forest",
+ "TOBS - Royal Forest",
+ "TOBS Royal Forest Cream",
+ "TOBS - Royal Forest - Cream",
+ "TOBS Royal Forest Shave Cream",
+ "[Taylor of Old Bond Street - Royal Forest - Cream](https://trythatsoap.com/collection/2706/?product_type=cream)",
+ "Taylor of Old Bond Street - Royal Forest - Cream",
+ "Taylor of Old Bond Street Royal Forest Cream",
+ "Taylor of Old Bond Street \u2013 Royal Forest Shaving Cream",
+ "[Taylor of Old Bond Street - Royal Forest Shaving Cream](https://imgur.com/a/Ua4QO4A)",
+ "Taylor of Old Bond Street - Royal Forest",
+ "Taylor of Old Bond Street Royal Forest",
+ "TOBS Royal Forest \u2013 Tub Kill"
+]
+DECISIONS: ["attested 2026-10-21: existence established by 4 distinct authors; 3 posts tracked as evidence; identity from nmrs corroboration", "promoted from unverified 2026-10-21: photo evidence \u2014 tub reads 'Taylor of Old Bond Street \u2014 Royal Forest \u2014 Shaving Cream' in the SOTD photo (source post https://www.reddit.com/r/wetshaving/comments/1u1tmq7/x/oqu0466/)", "merged unverified/soap/taylor-of-old-bond-street-royal-forest (Taylor of Old Bond Street - Royal Forest) into soap/taylor-of-old-bond-street-royal-forest - same-category form variant; attestation folded (uses+5, authors max) - 2026-10-22 validator-loop 9befd65b"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-natural | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.theenglishshavingcompany.com/taylor-of-old-bond-street-natural-shaving-cream-150g.html",
+  "shows": "Taylor of Old Bond Street Natural Shaving Cream 150g \u2014 The English Shaving Company (in stock, 15.95 GBP); fragrance-free shaving cream for sensitive skin"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond Street Natural",
+ "TOBS Natural",
+ "TOBS natural shave cream"
+]
+DECISIONS: ["2026-11-11: promoted from unverified on TESC store listing (in stock, 15.95 GBP); folded TOBS-abbreviation clusters Q045302 (TOBS Natural) and Q045303 (TOBS natural shave cream) \u2014 same product, same author STG210, June 2016; uses summed to 3, distinct_authors 1"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-mr-taylor-s | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "http://www.vshod.com/shaving-soap/Shave-Cream-Australia-Taylor-Of-Old-Bond-Street-TOBS-Mr-Taylors.html",
+  "shows": "V Shod (AU shaving retailer) product page: TAYLOR OF OLD BOND STREET (TOBS) - MR TAYLORS / SHAVING CREAM - 150G, $24.95; 'very spicy and masculine scent'; crawled 2026-11-09"
+ }
+]
+ALIASES: [
+ "[Taylor of Old Bond Street - Mr. Taylor&#39;s - Cream](https://trythatsoap.com/collection/494/?product_type=cream)",
+ "Taylor of Old Bond  Street - Mr. Taylor's - Cream",
+ "Taylor of Old Bond Street \u2013 Mr. Taylor\u2019s Shaving Cream"
+]
+DECISIONS: ["L0 pre-validation collapse 2026-10-28: folded duplicate cluster unverified/soap/taylor-of-old-bond-street-mr-taylor-s-cream into this entry", "2026-11-09: promoted from unverified on store primary evidence (V Shod product page: TOBS Mr Taylors Shaving Cream 150g); form-variant collapse of Q040218 + Q040220 clusters"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-lemon-and-lime-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxbAF0LfiYVkfa6X6c2y2DhEB87A2qcFOko-ruFpRKpImMe651e2_8csUuzGtc8ha-Cae8ePdrUSFdUm2fggdGJ9qeksNqMx2QLtcYF2_B5kXUSx7QOYKR7SFkqHqtz2BNu9_jpQqLRg8/s200/Taylor+Of+Old+Bond+Lemon+and+Lime+Shaving+Cream.jpg",
+  "source_post": "https://www.theshavingedge.com/2017/06/taylor-of-old-bond-street-lemon-lime.html",
+  "shows": "product bowl photo: Taylor Of Old Bond Street Lemon & Lime Shaving Cream"
+ },
+ {
+  "type": "review",
+  "url": "https://welldresseddad.com/2014/08/29/the-great-shaving-cream-investigation-round-4/",
+  "shows": "2014 product review 'Taylor of Old Bond Street \u2013 Lemon and lime shaving cream'"
+ }
+]
+ALIASES: [
+ "[Taylor of Old Bond Street - Lemon and Lime - Cream](https://trythatsoap.com/collection/492/?product_type=cream)"
+]
+DECISIONS: ["promoted from unverified 2026-10-31: community review photos (TheShavingEdge 2017-06, bowl photos; WellDressedDad 2014); B&B thread quotes Maggard Razors sample listing 'Taylor of Old Bond Street Shaving Cream \u2014 Cream - Lemon Lime' (SKU SAMPLE-TAY-CRM-LEMON). NOTE: nmrs regex maps this string to 'Lime Zest'; rename relationship unproven, so verified as its own historical entry \u2014 fold into Lime Zest later only if the rename is confirmed (current Lime Zest entry is corroborated, not verified). No same-category form-variant twins; no verified set siblings."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-organic-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/SC799Yc.jpeg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/1ebniw8/x/levimac/",
+  "shows": "tub reads 'Taylor of Old Bond Street ORGANIC SHAVING CREAM PRESERVATIVE AND FRAGRANCE FREE'"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond Street - Unscented, Organic - Soap",
+ "Taylor of Old Bond Street Organic shaving cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub reads 'Taylor of Old Bond Street ORGANIC SHAVING CREAM PRESERVATIVE AND FRAGRANCE FREE' (source post https://www.reddit.com/r/wetshaving/comments/1ebniw8/x/levimac/)"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-oud-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/A4ayaG6.jpeg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/1k46h8h/x/moaqmab/",
+  "shows": "tub reads 'Taylor of Old Bond Street OUD SHAVING CREAM'"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond Street - Oud Shaving Cream",
+ "TOBS Oud",
+ "ToBS Oud Cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub reads 'Taylor of Old Bond Street OUD SHAVING CREAM' (source post https://www.reddit.com/r/wetshaving/comments/1k46h8h/x/moaqmab/)", "merged 2026-11-10 (Q040423 + Q018283): folded 'ToBS Oud Cream' (Lob-Star, 2025-10-11) and corroborated 'TOBS Oud' (Raz0r-, 2025/2026) as form variants of this verified Oud Shaving Cream \u2014 TOBS Oud is sold only as the 150g shaving cream (Beard & Blade store page, in stock; tub photo on this entry reads 'OUD SHAVING CREAM'); Q018283 was bulk-parked 2026-10-29 under the N-uses bar, but the verified target makes this a cheap merge, not research"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-rose-shaving-cream | status: verified
+EVIDENCE: [
+ {
+  "type": "photo",
+  "url": "https://i.imgur.com/HIQ43hW.jpg",
+  "source_post": "https://www.reddit.com/r/wetshaving/comments/1wcak74/x/p91av4j/",
+  "shows": "tub lid reads 'Taylor of Old Bond Street ROSE SHAVING CREAM'"
+ }
+]
+ALIASES: [
+ "TOBS - Rose shave cream.",
+ "Taylor of Old Bond Street - Rose",
+ "[Taylor of Old Bond Street - Rose - Cream](https://trythatsoap.com/collection/491/?product_type=cream)",
+ "Taylor of Old Bond Street Rose Shaving Cream"
+]
+DECISIONS: ["promoted from unverified 2026-10-28: photo evidence \u2014 tub lid reads 'Taylor of Old Bond Street ROSE SHAVING CREAM' (source post https://www.reddit.com/r/wetshaving/comments/1wcak74/x/p91av4j/)", "2026-11-09: merged form-variant clusters Q040223 ('Taylor of Old Bond Street - Rose', 1 use, Newtothethis, nmrs-corroborated to TOBS Rose), Q040224 (TTS Rose Cream link, 1 use, Zimora), Q040225 ('Taylor of Old Bond Street Rose Shaving Cream', 1 use, RightWingVeganUS) into aliases; all are the verified Rose Shaving Cream (tub lid photo evidence). Brand group corrected tobs -> taylor-of-old-bond-street and set_key '/tobs rose' -> 'taylor-of-old-bond-street/rose' per brand registry; validator loop."]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-lime-zest | status: verified
+EVIDENCE: [
+ {
+  "type": "store",
+  "url": "https://www.theenglishshavingcompany.com/taylor-of-old-bond-street-lime-zest-shaving-cream-tub-150g.html",
+  "shows": "Taylor of Old Bond Street Lime Zest Shaving Cream Tub 150g \u2014 The English Shaving Company"
+ }
+]
+ALIASES: [
+ "TOBS Lime Zest cream",
+ "TOBS Lime Zest Cream Sample",
+ "TOBS Lime Zest Sample"
+]
+DECISIONS: ["promoted from unverified 2026-10-31: store product page (The English Shaving Company, primary store evidence) lists Taylor of Old Bond Street Lime Zest Shaving Cream Tub 150g; folded same-category form-variant sample clusters (Q018282 TOBS Lime Zest Cream Sample, Q013866 TOBS Lime Zest Sample) into this entry"]
+====================================================================================================
+ID: soap/taylor-of-old-bond-street-eton-college-aftershave | status: verified
+EVIDENCE: [
+ {
+  "type": "set-cross-validation",
+  "sibling": "aftershave/taylor-of-old-bond-street-eton-college-aftershave",
+  "url": "https://i.imgur.com/8umQNOu.jpg",
+  "shows": "same maker+scent validated via sibling aftershave/taylor-of-old-bond-street-eton-college-aftershave (photo evidence)"
+ }
+]
+ALIASES: [
+ "Taylor of Old Bond St | Eton College"
+]
+DECISIONS: ["set cross-validation via aftershave/taylor-of-old-bond-street-eton-college-aftershave \u2014 corroboration pass 2026-10-28"]

@@ -1,0 +1,34 @@
+# (c4-narrow-263) "Speickaso - Green Speick" — evidence note, 2026-11-20 ~09:06 run
+
+## Question
+Is "Speickaso" a brand, and what is "Green Speick"? (kitaecw, 2025, one row.)
+
+## Dataset evidence (full corpus, 241,497 rows)
+- Exactly ONE row: kitaecw, 2025-06-28, soap field "Speickaso - Green Speick",
+  Lather Games Day 28 ("It's Alive" theme).
+- The row's own note explains it verbatim: "I mixed the Proraso Green soap
+  with Speick Cream, which is the easiest way to make a Frankensoap lather.
+  The fresh scents of both soap and cream compliment each other and make a
+  nice final lather."
+- kitaecw's other 78 rows (2022-2025) never repeat "Speickaso" or "Green
+  Speick"; his Proraso Green + Speick Cream uses are otherwise plain-named.
+
+## Web evidence
+- Exact-phrase search "Speickaso" (2026-11-20): ZERO hits for any such
+  entity — results are generic Speick pages only (Wet the Face Speick
+  history, Violey Speick category, B&B Speick threads). No brand, retailer,
+  or product page exists under that name.
+
+## Verdict — RESOLVED, not a brand, not a product [catalog]
+- "Speickaso" is kitaecw's one-off joke name for his Frankensoap mix
+  (Proraso Green soap + Speick Cream) on the Lather Games "It's Alive"
+  (Frankenstein) theme day. The string itself reads as Speick + Picasso
+  (the "creation" pun) — inference from the string, not maker evidence;
+  the note does not decode it explicitly.
+- "Green Speick" is the mix's descriptor (Proraso Green + Speick), not a
+  Speick variant — Speick sells no "Green" product (classic Men vs Men
+  Active lines only, per the 2026-11-20 07:06 Speick audit).
+- Catalog guidance: `unverified/soap/speickaso-green-speick` is a P-25 DIY
+  composite (Proraso Green soap + Speick Cream) — split per P-25, never a
+  product entry, never a brand. Corrects the 07:06 run's "different brand"
+  gloss on the same cluster.

@@ -1,0 +1,78 @@
+EVIDENCE NOTE — (c4-narrow-424) Mirato MEA founding-year conflict
+Learner run 2026-11-26 ~03:06 CST. Thread: (424) "Mirato MEA founding conflict
+(press release 2021 vs Kompass 2019)" (spun off 2026-11-26 ~01:06 run).
+
+VERDICT: DOCUMENTED TWO-YEAR CONFLICT, same shape as (422) — both legs now
+verified by DIRECT reads (not relayed). No tie-breaker found in 3 search rounds;
+the conflict stays open as a documented split. Citation rule: cite 2021 as the
+company's telling, 2019 as the registry/directory telling; never cite either as
+settled. Catalog impact: NONE (Mirato MEA makes Intesa/Malizia aerosols and
+shower products under licence; no SOTD shaving-product footprint).
+
+SOURCES (verbatim where it matters):
+1. BeBeez, "Mirato (famiglia Ravanelli e Luxempart) sale al controllo della
+   libanese Mirato MEA, joint venture con Dalal Holding Group", published
+   2026-10-27T06:50:09+00:00 (read live via browser.open 2026-11-26):
+   "Secondo il comunicato di Mirato la fondazione risale al 2021, mentre il
+   repertorio internazionale Kompass ne fa invece risalire la costituzione al
+   2019." — BOTH legs stated in the one article; "comunicato di Mirato" =
+   the company's own press release. Also: legal name "Mirato M.E.A. SAL";
+   industrial seat Bchamoun, Aley district, south-east of Beirut; makes
+   aerosol deodorants, shower products and other personal-care items on
+   Mirato Italy licence, using Italian production technologies; operates
+   under the Italian brands Intesa and Malizia; present in nine Middle
+   Eastern markets (Saudi Arabia, UAE, Kuwait, Qatar, Iraq, Jordan, Lebanon,
+   Oman, Yemen); JV with Dalal Holding Group. "Fondata nel 1962 da Corrado
+   Ravanelli" (Mirato S.p.A.) in the same piece.
+2. Kompass, "Mirato M.e.a Sal — to Bchamoun (Aley), Lebanon"
+   (https://ie.kompass.com/c/mirato-m-e-a-sal/lb024970/ — read live via
+   browser.open 2026-11-26): "Founded in 2019"; "Year established | 2019"
+   (twice, General + Legal sections); Kompass ID LB024970; "Registration No.
+   | 2056696 Baabda"; "Corporate capital | 30,000,000 LBP"; "Legal form |
+   Sal"; "No employees | 10-19 Employees"; "Import area | West. Europe,
+   Italy"; board: Mr. Mazen R Dalal (Chairman & General Manager), Ms. Mila R
+   Dalal (Member of the Board), Dalal Group Sal (Holding) (Member of the
+   Board); activities listed as "Retailers of deodorants & perfumes";
+   website link http://www.dalal-group.com.
+3. distribuzionemoderna.info, "Mirato Group takes control of Mirato MEA"
+   (2026-10-27, search excerpt + prior-run read): "Founded in 2021, Mirato
+   MEA operates in nine countries..." — the English version of the same
+   press-release telling; second witness for the 2021 leg, same source family
+   (company press release), NOT an independent confirmation.
+4. Dalal Holding Group, dalal-group.com (read live 2026-11-26): homepage
+   lists "Mirato MEA — Check out our new Industrial Plant" among its brands;
+   BeBeez quotes chairman Mazen Raja Dalal's institutional letter: the
+   group started "uno stabilimento industriale per la produzione di aerosol
+   e prodotti liquidi, attraverso una partnership e su licenza di Mirato
+   Italy" — undated, no founding year on the site.
+5. Bayt.com job posts (search excerpts): Mirato MEA warehouse supervisor
+   employed Jan 2023–present (Fouad Ashkar) — plant operating by Jan 2023 at
+   the latest; consistent with BOTH 2019 and 2021, ties nothing.
+
+NEGATIVE / EXHAUSTED ROUTES:
+- LinkedIn company page for Mirato MEA: no result in 2 search rounds
+  (queries "Mirato MEA linkedin.com company" and "Mirato MEA LinkedIn
+  founded") — search returns only Bayt job listings.
+- 2021 JV/plant-launch announcement: no dated Italian or Lebanese press
+  piece found (search "Mirato Libano joint venture 2021 stabilimento
+  aerosol Bchamoun Dalal" — zero relevant hits; the 2021 date exists ONLY
+  inside the Oct 2026 press release).
+- Kompass category-page sweep: the Mount-Lebanon shaving-products category
+  page (kompass.com/z/lb/a/shaving-and-hair-removal-products/24080/...) does
+  NOT list Mirato MEA (browser.find "Mirato" = zero) — the direct company
+  page above is the Kompass record.
+
+RECONCILIATION HYPOTHESIS (UNVERIFIED — do not cite): 2019 = legal
+incorporation/registration of Mirato M.E.A. SAL (Kompass's "year established"
+is registry-derived; registration no. 2056696 Baabda); 2021 = the JV's
+operational founding / plant start (the press release's "fondazione" dates
+the industrial project, cf. Dalal's "avviare uno stabilimento industriale").
+No source states this split; it is a hypothesis only. Re-open only on a
+Lebanese commercial-registry extract or a dated 2021 JV/plant announcement.
+
+NAME-COLLISION WARNING (recorded for future runs): "Mirato founded 2019"
+search hits are dominated by a DIFFERENT company — Mirato, the Israeli
+fintech/TPRM platform (founded Feb 2019, Tel Aviv, acquired by Sayari
+Aug 2025; CB Insights / Startup Nation Central). Never cite a 2019
+"Mirato" founding for the Lebanese company from a fintech source; the
+Kompass LB024970 record is the only 2019 leg for Mirato MEA.

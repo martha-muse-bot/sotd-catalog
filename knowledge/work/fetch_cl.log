@@ -1,0 +1,71 @@
+== B&M ==
+barristerandmann_products_2026-11-20cl.json attempt 1: HTTP 429 18B json=no
+barristerandmann_products_2026-11-20cl.json attempt 2: HTTP 200 306383B json=yes
+== CL ==
+chatillonlux_products_2026-11-20cl.json attempt 1: HTTP 429 18B json=no
+chatillonlux_products_2026-11-20cl.json attempt 2: HTTP 200 29443B json=yes
+== BlackShip ==
+blackshipgroomingco_products_2026-11-20cl.json attempt 1: HTTP 429 18B json=no
+blackshipgroomingco_products_2026-11-20cl.json attempt 2: HTTP 200 230632B json=yes
+== BattleBros ==
+battlebrothers_products_2026-11-20cl.json attempt 1: HTTP 200 102323B json=yes
+== HoM ==
+houseofmammoth_products_2026-11-20cl.json attempt 1: HTTP 429 18B json=no
+houseofmammoth_products_2026-11-20cl.json attempt 2: HTTP 200 333644B json=yes
+== NA ==
+nakedarmor_products_2026-11-20cl_p1.json attempt 1: HTTP 429 18B json=no
+nakedarmor_products_2026-11-20cl_p1.json attempt 2: HTTP 200 1316920B json=yes
+nakedarmor_products_2026-11-20cl_p2.json attempt 1: HTTP 200 1256061B json=yes
+nakedarmor_products_2026-11-20cl_p3.json attempt 1: HTTP 200 954862B json=yes
+nakedarmor_products_2026-11-20cl_p4.json attempt 1: HTTP 200 1343971B json=yes
+nakedarmor_products_2026-11-20cl_p5.json attempt 1: HTTP 200 1538432B json=yes
+nakedarmor_products_2026-11-20cl_p6.json attempt 1: HTTP 200 243598B json=yes
+nakedarmor_products_2026-11-20cl_p7.json attempt 1: HTTP 200 15B json=yes
+== Maggard ==
+maggardrazors_products_2026-11-20cl_p1.json attempt 1: HTTP 429 18B json=no
+maggardrazors_products_2026-11-20cl_p1.json attempt 2: HTTP 200 1291792B json=yes
+maggardrazors_products_2026-11-20cl_p2.json attempt 1: HTTP 200 979489B json=yes
+maggardrazors_products_2026-11-20cl_p3.json attempt 1: HTTP 200 994774B json=yes
+maggardrazors_products_2026-11-20cl_p4.json attempt 1: HTTP 200 1586711B json=yes
+maggardrazors_products_2026-11-20cl_p5.json attempt 1: HTTP 200 950153B json=yes
+maggardrazors_products_2026-11-20cl_p6.json attempt 1: HTTP 200 904945B json=yes
+maggardrazors_products_2026-11-20cl_p7.json attempt 1: HTTP 200 938195B json=yes
+maggardrazors_products_2026-11-20cl_p8.json attempt 1: HTTP 200 913906B json=yes
+maggardrazors_products_2026-11-20cl_p9.json attempt 1: HTTP 200 904613B json=yes
+maggardrazors_products_2026-11-20cl_p10.json attempt 1: HTTP 200 727092B json=yes
+maggardrazors_products_2026-11-20cl_p11.json attempt 1: HTTP 200 909786B json=yes
+maggardrazors_products_2026-11-20cl_p12.json attempt 1: HTTP 200 876545B json=yes
+maggardrazors_products_2026-11-20cl_p13.json attempt 1: HTTP 200 561025B json=yes
+maggardrazors_products_2026-11-20cl_p14.json attempt 1: HTTP 200 15B json=yes
+== VALIDATE ==
+files: 26
+bad: none
+validate exit: 0
+DONE
+306383 barristerandmann_products_2026-11-20cl.json
+102323 battlebrothers_products_2026-11-20cl.json
+230632 blackshipgroomingco_products_2026-11-20cl.json
+29443 chatillonlux_products_2026-11-20cl.json
+333644 houseofmammoth_products_2026-11-20cl.json
+1291792 maggardrazors_products_2026-11-20cl_p1.json
+727092 maggardrazors_products_2026-11-20cl_p10.json
+909786 maggardrazors_products_2026-11-20cl_p11.json
+876545 maggardrazors_products_2026-11-20cl_p12.json
+561025 maggardrazors_products_2026-11-20cl_p13.json
+15 maggardrazors_products_2026-11-20cl_p14.json
+979489 maggardrazors_products_2026-11-20cl_p2.json
+994774 maggardrazors_products_2026-11-20cl_p3.json
+1586711 maggardrazors_products_2026-11-20cl_p4.json
+950153 maggardrazors_products_2026-11-20cl_p5.json
+904945 maggardrazors_products_2026-11-20cl_p6.json
+938195 maggardrazors_products_2026-11-20cl_p7.json
+913906 maggardrazors_products_2026-11-20cl_p8.json
+904613 maggardrazors_products_2026-11-20cl_p9.json
+1316920 nakedarmor_products_2026-11-20cl_p1.json
+1256061 nakedarmor_products_2026-11-20cl_p2.json
+954862 nakedarmor_products_2026-11-20cl_p3.json
+1343971 nakedarmor_products_2026-11-20cl_p4.json
+1538432 nakedarmor_products_2026-11-20cl_p5.json
+243598 nakedarmor_products_2026-11-20cl_p6.json
+15 nakedarmor_products_2026-11-20cl_p7.json
+EXIT=0

@@ -1,0 +1,20 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 60 -> 62 products, avail 51 -> 53
+   FLIP: ('black-ship-barbershop-striped-shaving-towel-blue-or-green', 'NEW', True)
+   FLIP: ('black-ship-classic-synthetic-shaving-brush-black-white-or-red', 'NEW', True)
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+HoM seaforth hits: []
+HoM Tusk variants: 19 avail: 19
+HoM Tusk Indigo variant: [('Indigo', True, '6.00')]
+B&M deo/lip handles: []
+B&M bulk updated_at: ['2026-11-25T00:10:57-05:00']
+BattleBros Non US: [('double-edge-razor-blades', '16.20', True)]
+BattleSisters hits: []
+BlackShip latest created: 2026-11-24T22:47:41-05:00
+BlackShip Final items: []
+BlackShip Final-title items: [('Black 32lber Cannon Handle Only – Final Inventory', True)]
+CL TBD titles: [('Envoi Eau de Toilette - To Be Discontinued', True), ("Can't Stand the Rain Eau de Toilette - To Be Discontinued", True), ('Sunrise on LaSalle Eau de Toilette - To Be Discontinued', True), ('Admiral Eau de Toilette - To Be Discontinued', True)]
+CL prices: [('Confluence Eau de Toilette', '75.00'), ('La Petite Prairie Eau de Toilette', '75.00')]
+NA p1-p5 only (p6/p7 WAF-blocked): 1250 products, avail: 584

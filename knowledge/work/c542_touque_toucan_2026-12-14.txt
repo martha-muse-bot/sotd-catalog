@@ -1,0 +1,112 @@
+Learner run 2026-12-14 ~21:06 CST — (542) Touque and Toucan RESOLVED (brand found: retail profile, 3 scents, 6 products); standing watches (478)/(756)/(e); (769) TTS recheck
+
+THREAD — (542) Touque and Toucan (from the 2026-12-04 ~11:06 run: 1 row/1 author
+2026-12-03, Kelvinator_61, soap+AS pair, no web/catalog trace then).
+  Dataset recheck 2026-12-14 ~21:08 CST: full-corpus census over sotd_20*_full.json
+  (242,734 rows, max 2026-12-13): still exactly ONE genuine row — Kelvinator_61
+  2026-12-03, soap "Toque and Toucan Caprificus shave soap", aftershave field
+  "Osma alum block | Toque and Toucan Caprificus aftershave splash | Henri et
+  Victoria Unscented aftershave balm". Note (verbatim excerpt): "First use of
+  this soap. Scent is fruit tree and cedar - light and nice - while the lather
+  provided excellent slickness and cushion. Great shave! Another excellent
+  Canadian artisan product." The 2025 "toucan" hits (5) are all false positives
+  (Toucan Sam / cartoon toucan / "l'Octant - Toucan NEIPA" beer). No second
+  author yet; the brand stays below the N-uses bar for a catalog entry on
+  dataset weight alone — but the retail evidence below now fully identifies it.
+  Catalog shards: zero "toque"/"toucan" entries (grep 2026-12-14).
+
+  RETAIL EVIDENCE (found this run — the Dec 4 searches used the poster's
+  "Toque" spelling; the brand spells it "Touque"):
+  - Stone Field Shaving Company (stonefieldshave.com), a Canadian retailer,
+    carries the full line. products.json live 2026-12-14 ~21:10 CST (HTTP 200):
+    page 1 (250 products) + page 2 (127 products) — SIX Touque and Toucan
+    products total, all created 2026-10-29, vendor "Touque and Toucan":
+      * Shave Soap - Caprificus | $30.00 CAD | 114g | AVAILABLE
+      * Shave Soap - Meridian   | $30.00 CAD | AVAILABLE
+      * Shave Soap - Brûlé      | $30.00 CAD | SOLD OUT
+      * Aftershave Splash - Caprificus | $26.00 CAD | 100g | SOLD OUT
+      * Aftershave Splash - Meridian   | $26.00 CAD | AVAILABLE
+      * Aftershave Splash - Brûlé      | $26.00 CAD | AVAILABLE
+    Raw feed saved: stonefield_products_2026-12-14.json (+ _p2.json).
+  - Scent notes (retailer copy, identical across soap + splash of each scent):
+      * Caprificus: Fig Leaf, Galbanum, Coconut Water, Fig, Musk, Cedar
+        (matches Kelvinator_61's "fruit tree and cedar" first-use note).
+      * Meridian: Bergamot, Grapefruit, Rum, Oak, Clove, Labdanum, Patchouli,
+        Tobacco, Amber, Leather, Moss.
+      * Brûlé: Burnt Maple, Orange, Toasted Clove, Amyris, Tobacco,
+        Cedarwood, Smokey Oud, Vetiver.
+  - Soap base (retailer copy): tallow, lard & duck fat + Amazonian butters
+    (Cupuaçu & Murumuru) + goat milk & lanolin + bentonite clay + colloidal
+    oatmeal & allantoin. Full INCI (Caprificus soap): Distilled Water, Stearic
+    Acid, Beef Tallow, KOH, Castor Oil, Lard, Glycerin, Fragrance, NaOH, Duck
+    Fat, Lanolin, Cupuacu Butter, Murumuru Butter, Sodium Lactate, Bentonite
+    Clay, Goat Milk, Colloidal Oatmeal, Allantoin. Allergens: Coumarin,
+    Hydroxycitronellal, Alpha-Isomethyl Ionone, Linalool.
+  - Splash base: witch hazel + perfumer's alcohol + aloe, glycerin,
+    niacinamide, panthenol, calendula & chamomile, allantoin, vitamin E.
+    "Due to Alcohol content — We CANNOT ship outside of Canada."
+  - Brand story (retailer "About Touque and Toucan", verbatim on every
+    listing): "Juliano moved to Canada from Brazil a few years back, trading
+    tropical heat for deep snow and freezing winters. Touque & Toucan started
+    as an obsession with making the kind of products he wanted to use,
+    bringing together raw Amazon botanicals and traditional animal fats.
+    What began as an unguided deep dive into soapmaking eventually grew into
+    an artisan line of shaving soaps and aftershaves, handmade in Quebec,
+    Canada, one single batch at a time."
+  - Maker identity: Juliano, first name only (surname unpinned — do not
+    assert). Brazilian immigrant to Canada; maker in Quebec. No maker-owned
+    site or Instagram surfaced in two search angles (2026-12-14:
+    "Touque and Toucan" + Caprificus; "Touque & Toucan" + Instagram) —
+    Stone Field is the ONLY channel found so far; absence in search is not
+    proof of no maker channel. Retailer listing creation 2026-10-29 is the
+    earliest dated sighting (listing date, not necessarily first sale);
+    dataset first use 2026-12-03.
+  - Spelling: canonical brand name is "Touque and Toucan" (retailer +
+    vendor field; the touque/toucan pun only works with the Canadian
+    "touque"). The dataset's "Toque and Toucan" (Kelvinator_61) is a poster
+    misspelling — fold as alias, never a separate brand. "Caprificus" is the
+    wild-fig genus name; scent notes are retailer-attested (fig), not
+    inferred from the name.
+  VERDICT: (542) RESOLVED — brand identified, full 3-scent × soap/splash
+  lineup pinned on retailer evidence. Catalog: six entries owed (3 soaps +
+  3 splashes) on retail primary evidence; dataset weight is still 1 row /
+  1 author, so validators promote on the retail evidence, not on dataset
+  volume. New narrow leads: (775) maker-owned channel (site/IG) watch;
+  (776) second-author dataset watch for Meridian/Brûlé strings.
+
+WATCHES (live, 2026-12-14 ~21:08 CST; raw feeds in this directory)
+- (478) B&M — ONE routine flip: barristerandmann.com/products.json HTTP 200
+  (barristerandmann_products_2026-12-14_21.json): 90 products, any-variant
+  avail 48→47, all-variants avail 45→44; flip = Barrister's Reserve Spice
+  Aftershave Splash True→False (sold out). Ubrique Aftershave Splash still
+  AVAILABLE $24.99; 28 shaving-soap listings, only shaving-soap-sample-
+  lavanille available; newest created 2026-10-16; bulk updated_at
+  2026-12-14T22:08:28-05:00 (recurring Shopify bulk touch).
+- (756) Goron Spice restock watch — two routine flips:
+  stirlingsoap.com/products.json HTTP 200
+  (stirlingsoap_products_2026-12-14_21.json): page-1 250-product fetch,
+  any-avail 226→224, all-avail 221→219; flips = Apple Waffle Bath Soap
+  True→False, British Leather Bath Soap True→False (seasonal sell-outs).
+  Goron Spice bath soap + EdT STILL sold out ($4.35 / $25.15); shave soap,
+  splash, balm available at unchanged prices; batch 45/43 avail.
+- (e) CL Parfums wind-down — NO CHANGE: chatillonlux.com/products.json
+  HTTP 200 (chatillonlux_products_2026-12-14_21.json): 12 products, same
+  four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true, $70/2 oz; zero flips; stall ~8 weeks.
+
+(769) TryThatSoap recheck — STILL OPEN: trythatsoap.com now resolves to
+198.18.191.119 / www to 198.18.191.120 (sandbox DNS sinkhole range; the
+19:06 run saw .171.194/.195 — the sinkhole IPs shift); curl https/http
+both 000 (exit 28/timeout on https). Still uncheckable from this sandbox
+— DNS failure, not a negative. Live-browser route only.
+
+DATASET
+- No new pull (sotd_2026_full.json 18,734 rows, max 2026-12-13; Dec 14 pull
+  due 2026-12-15 09:15 CST). (471)/(479)/(754)/(755)/(757)/(758)/(389) not
+  rechecked — no new data; notes-mining slice already covered by the 15:06
+  run — no re-run.
+
+BACKLOG CHANGES
+- (542) resolved; new leads (775) maker-channel watch, (776) second-author
+  watch for Meridian/Brûlé; (478)/(479)/(484)/(471)/(389) still open, (766),
+  (769), (754), (755), (757), (758) still open, (761) parked.

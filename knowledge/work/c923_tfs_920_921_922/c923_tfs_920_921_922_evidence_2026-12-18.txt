@@ -1,0 +1,119 @@
+Evidence note — (920)/(921)/(922) TFS loose ends
+Run 2026-12-18 ~21:06 CST (learner run)
+
+THREAD: the three TFS leads spun off the 19:06 run — (920) PrestaShop
+date_add validation vs the 75th pair, (921) TFS "since 1945" third voice,
+(922) ScentVerdict 14-title enumeration — plus standing store watches
+(478)/(756)/(e).
+
+SOURCES: La Barbería 75th soap + AS product pages, live-read via curl
+(browser UA, 2026-12-18 ~21:07 CST, both HTTP 200; raw pages saved
+c923_lb_75th_soap.html / c923_lb_75th_as.html); ScentVerdict TFS brand
+page + perfumes list page (browser.open, crawled 2026-12-19 03:07 UTC);
+live-browser read of the ScentVerdict list page delegated (task
+browser-task:c22aeea5-822c-521b-bfbe-68c369b30de4, result pending at
+note time); live B&M/CL/Stirling products.json (curl, browser UA,
+2026-12-18 ~21:08 CST; diff script c923_watchdiff_2026-12-18.py).
+
+(920) RESOLVED — date_add tracks FIRST LISTING, validated against the
+75th pair [catalog]:
+- 75th soap (id 1132, ref 01916, EAN 8004214001916): date_add
+  2020-07-30 10:49:03; date_upd 2026-10-01 17:14:52; qty 3, In Stock.
+- 75th AS (id 1133, ref 01923, EAN 8004214001923): date_add
+  2020-07-30 11:05:31; date_upd 2026-08-13 06:33:21; qty 0,
+  Out-of-Stock.
+- The pair was listed 16.5 minutes apart on the same morning, and
+  2020-07-30 is independently the 75th-anniversary launch year
+  (1945 + 75 = 2020; Nov 27 run's anchor). date_upd is recent on
+  both (Aug/Oct 2026) while date_add is untouched — later edits land
+  in date_upd, date_add is stable. So date_add = first listing date,
+  at least for products never deleted/re-created; the Nov 27 run's
+  control (YOLO 2023-11-08) and the 80th pair (both 2025-06-24, 31
+  min apart) now read as the same pattern, not isolated coincidences.
+- Caveat carried forward: a product deleted and re-created would get
+  a fresh date_add; no such case has surfaced. The (910) Calypso,
+  (913) 5.11, and (914) Torino listing dates stand on this validated
+  reading. Method rule: cite as "first listed <date> (La Barbería)"
+  with the retailer-date caveat; the image-id sequence remains the
+  cross-check.
+- Side note: 75th AS still Out of Stock (same as the 13:06 run);
+  soap qty 3, In Stock.
+
+(921) RESOLVED — La Barbería 75th copy is a SEVENTH 1945 witness
+[catalog]:
+- Verbatim, on BOTH 75th pages (same shared description paragraph):
+  "Created to celebrate the 75th year anniversary of TFS which was
+  founded in 1945."
+- The lead's framing ("vs the 1946 established-with-caveat") is
+  SUPERSEDED by the Nov 27 correction: the 1946 pin is already
+  retired (its BdF/Credenal anchors collapsed), 1945 is the standing
+  pin, and this is a further voice for it, not a tiebreaker. Count
+  of 1945 witnesses now seven: (a) 75th listed 2020-07-30, (b) 80th
+  first captured 2025-10-07, (c) TESC brand page, (d) shaving.ie
+  "since 1945", (e) HairMaker "In Turin, in 1945", (f) Super Safety
+  Razors 80th copy "Since 1945", (g) La Barbería 75th copy.
+  Class note: (g) is retailer copy (same class as TESC/HairMaker),
+  not maker-side — the "no maker-side founding-year statement has
+  ever surfaced" residual from Nov 27 still stands.
+
+(922) RESOLVED — ScentVerdict 14-title enumeration (live-browser read,
+task browser-task:c22aeea5-822c-521b-bfbe-68c369b30de4, 2026-12-18
+21:07–21:15 CST) [catalog]:
+- All 14, in page order, with verdict labels: 1. 5/11 — STATEMENT;
+  2. 80 Anniversario — FAVOURITE; 3. Barbose Mattino — FAVOURITE;
+  4. Barbose Sera — FAVOURITE; 5. Calypso — STATEMENT; 6. Domino
+  P-671 — FAVOURITE; 7. Kathmandu — STATEMENT; 8. N.A.S.A. Saturno —
+  FAVOURITE; 9. Stupefacente — STATEMENT; 10. Torino Forti Sensazioni
+  — FAVOURITE; 11. Vecchia Torino EDC — FAVOURITE; 12. Vecchia Torino
+  EDP — FAVOURITE; 13. Vecchia Torino — FAVOURITE; 14. Yolo — STATEMENT.
+- Vecchia Torino IS among the 14 — THREE times: EDC, EDP, and plain.
+  The EDC row is the Acqua di Colonia (the list page labels it "EDC"
+  and does not spell out "Acqua di Colonia" on the card). "5/11"
+  appears (item 1); "5.11" appears nowhere in the list.
+- ACCESS NOTE: the site's Cloudflare Turnstile blocked the first two
+  browser sessions (checkbox clicks never verified; Ray IDs
+  a6c335385a40f887 etc.); a fresh browser environment cleared it and
+  the list page then loaded normally. Text fetch (browser.open) and
+  curl (403) both return no titles — ScentVerdict enumeration is a
+  live-browser-only route; do not re-attempt from the text sandbox.
+- INTERPRETATION CAVEAT [catalog]: the three Vecchia Torino rows do
+  NOT establish three distinct products. Parfumo (fragrance database)
+  lists exactly TWO Vecchia Torino products, both 2018, both
+  discontinued (Dopobarba + Acqua di Colonia LE). ScentVerdict's EDP
+  row likely mirrors the Colonia under a different concentration
+  label, or is a duplicate listing — do NOT create a Vecchia Torino
+  EdP entry on ScentVerdict alone (new lead 923). The (917) harvest
+  item carries this caveat: soap + AS + Colonia entries owed; the
+  EDP row is unresolved.
+- ScentVerdict's 14 = the wearable-fragrance selection only: the 75th
+  pair, Credenal, Annuendo, Ciotola Rossa etc. are absent (soap/AS
+  products, correctly out of scope). "80 Anniversario" among the 14
+  corroborates the 80th AS as a wearable fragrance listing.
+  N.A.S.A. Saturno is listed but Marte is NOT (new lead 924).
+- (918) RESOLVED as recorded: the 5.11 pair's EANs/dates are in the
+  harvest queue (soap …2715 / AS …2722, listed 2026-11-20); the
+  ScentVerdict "5/11" row IS the aftershave lotion — no separate
+  5.11 fragrance entry is owed.
+
+(919) RECHECKED — 5.11 soap sell-through watch, NO CHANGE [catalog]:
+- 5.11 soap (id 1785): date_add 2026-11-20 13:04:14 (unchanged),
+  date_upd 2026-12-11 19:06:52, qty 0, Out-of-Stock — still sold
+  out, no restock since the Dec 11 flip.
+- 5.11 AS (id 1786): date_add 2026-11-20 13:25:34 (unchanged),
+  date_upd 2026-12-17 06:30:52, qty 1, In Stock — holding at 1.
+  Watch continues (soap sold out, AS at last unit).
+
+WATCHES (vs 19:06 feeds) [catalog]:
+- (478) B&M NO CHANGE — 90 products / 45 any-avail, zero flips;
+  Ubrique Aftershave Splash AVAILABLE; Spice splash sold out;
+  Seville splash sold out; Lavanille sample available:true.
+- (756) Stirling NO CHANGE — 850 products / 823 any-avail, zero
+  flips; Goron Spice bath soap still sold out, EdT in stock;
+  Liguria bath still sold out; Peffercorn all 5 formats in stock;
+  Rejuvenation bath still sold out.
+- (e) CL NO CHANGE — 12 products, same four "To Be Discontinued"
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true; stall ~8+ weeks.
+
+DATASET: no new pull (2026 file 18,884 rows, max thread_date
+2026-12-17 — unchanged since the 11:06 run).

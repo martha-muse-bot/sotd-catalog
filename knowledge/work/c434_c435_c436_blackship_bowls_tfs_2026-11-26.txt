@@ -1,0 +1,106 @@
+# Evidence note — (c4-narrow-434)/(435)/(436), learner run 2026-11-26 ~13:06 CST
+
+## (434) Black Ship shaving bowls — dataset strings?
+Dataset: full corpus sotd_20*_full.json only, 241,760 rows, max thread_date 2026-11-25.
+
+- Genuine "Shaving Bowl — Black Ship Grooming Co." notes-template rows: **5, all ChrisVanMeer**,
+  2018-08-19, 2018-11-09, 2018-12-04, 2019-09-08, 2020-05-31. Bare brand only — no model
+  name, no material, no price. Single author.
+- The two 2026 bowls (Signature Handcrafted Ceramic $39.99; Classic Barbershop with
+  Silver-Tone Rim $25.00, both created 2026-11-20, published 2026-11-26) have ZERO dataset
+  strings under any title fragment ("signature handcrafted ceramic", "classic barbershop
+  shaving bowl", "silver-tone rim" all 0).
+- Store bowl lineup from the fb snapshot (blackshipgroomingco_products_2026-11-26fb.json),
+  all six bowl products:
+  - shaving-bowl | Hand-Thrown Ceramic Shaving Bowl | created 2017-05-24, published
+    2019-04-13, $30.00, avail:true
+  - shaving-bowl-cream-color | Vintage Cream Porcelain Shaving Bowl, Silver Rim | created
+    2020-12-23, $25.00
+  - the-buccaneer-shaving-bowl-... | Buccaneer Black Melamine Shaving Bowl with Lid | created
+    2024-11-23, $25.00
+  - the-buccaneers-shaving-ritual-melamine-bowl-gift-set | created 2026-11-20, published
+    2026-11-25, $49.99
+  - black-ship-signature-handcrafted-ceramic-shaving-bowl-burgundy-or-white | created
+    2026-11-20, published 2026-11-26 11:28:30, $39.99
+  - classic-barbershop-shaving-bowl-with-silver-tone-rim-black-or-cream | created 2026-11-20,
+    published 2026-11-26 11:47:01, $25.00
+- Elimination: during ChrisVanMeer's window (2018-08 → 2020-05) the ONLY bowl on the store
+  was the Hand-Thrown Ceramic (created May 2017; the Vintage Cream Porcelain postdates his
+  last string by ~7 months; Buccaneer melamine is 2024). So his bowl was most plausibly the
+  Hand-Thrown Ceramic — but the strings are bare-brand, so this is inference by elimination,
+  NOT a direct attestation. Never cite the five rows as evidence for the Hand-Thrown Ceramic
+  entry by name.
+- Wayback CDX for blackshipgroomingco.com/products/shaving-bowl (collapse=digest): 8 captures
+  2019-08-23 → 2025-10-09, all 200 — consistent with the Apr 2019 re-publish; earliest capture
+  2019-08-23 (no 2017–2018 captures, so the May 2017 creation date rests on Shopify created_at).
+- Catalog: NO entry owed on 5 single-author bare-brand strings. If validators ever create a
+  Black Ship bowl entry, the Hand-Thrown Ceramic is the candidate for the 2018–2020 strings;
+  the two 2026 bowls have zero dataset strings and no entries are owed.
+- Method note: the first census regex (shaving bowl\s*[\|\*\-]*\s*black ship) returned 0
+  because the template writes "Shaving Bowl** - Black Ship" — the space before the dash
+  breaks the character class. Fixed pattern: shaving bowl.{0,12}black ship grooming co.
+
+## (435) TFS Cannella jar-label read — "Arancio Amaro" or full name on the maker's packaging?
+PARTIALLY RESOLVED (narrowed; direct label read still outstanding).
+
+- Maker's own scent name (2012): FULL "Cannella e Arancio Amaro" — Eric's Oct 27, 2012 lineup
+  (B&B 310388 #17, read live): "Cannella e Arancio Amaro: Refill, Luxury jar." The same
+  post lists the other Intenso scents with "aroma intenso" appended.
+- Owner evidence (2014): B&B 396222 #4 (read live, full thread) — an owner of "most" TFS soaps
+  writes the scent "cannella arancio amara" (his spelling, missing the "e", feminine "amara")
+  and notes the luxury-jar label convention: "Many in the frosted screw top lid contain aroma
+  intenso on the label but the Fougere one is pelli sensilibi labeled above the scent."
+  I.e. the frosted-lid luxury jars carry the scent name + "aroma intenso" on the label — but
+  no post quotes the Cannella jar's exact label text.
+- Current retail naming is SHORT: BdF (TFS specialist retailer since Oct 2011) sells the balm
+  as "TFS Aftershave Balm Arancio Amaro Forte 100ml" and writes the scent "Arancio Amaro"
+  in its own Linea Intenso copy — product 1772 ("De Bergamotto Neroli, Zagara Gelsomino,
+  Arancio Amaro en Tabacco Verde") and 1785 (same list) and 1788 ("Arnacio Amaro Frote"
+  [sic] ×2, three soaps + three balms). "Cannella" appears ZERO times anywhere on BdF's
+  current TFS category page (27 products, fetched live 2026-11-26; saved
+  knowledge/work/bdf_tfs_cat_2026-11-26.html + bdf_tfs_1772/1785/1788.html).
+- The short form is therefore the CURRENT retail/Forte-line name, not a poster invention:
+  TFS's current line calls it "Arancio Amaro Forte" (cf. Bergamotto Neroli Forte, Zagara
+  Gelsomino Forte). Whether the maker dropped "Cannella e" in the Intenso → Forte rename,
+  or the retailer shortened it, is unpinned — and the 2012 jar's exact label text is still
+  unread.
+- What this settles for the catalog: the three short dataset strings ("TFS Arancio Amaro"
+  ×2 + "TFS Aroma Intenso Arancio Amaro" ×1) are consistent with the scent's current retail
+  name; the (432) fold rule stands (all fold to the Cannella entry when created, "Arancio
+  Amaro" + "Aroma Intenso Arancio Amaro" as aliases). Never fold into Sapone di Paolo
+  Arancione.
+- RESIDUAL LEAD: direct jar-label photo read (eBay listing photo with readable label, or an
+  owner photo — live-browser job; text-web routes exhausted). SECOND LEAD: pin the
+  Intenso → Forte rename date and whether "Cannella e" was dropped by the maker then
+  (TFS current catalog / retailer history).
+
+## (436) The 2017 whollykaw "TFS Arancio Amaro" string's catalog cluster
+RESOLVED — and it is currently matched to the WRONG cluster [catalog].
+
+- The string: whollykaw, 2017-06-13, soap field "TFS Arancio Amaro" (Lather Games thread
+  6gyilp). Found in the full corpus; it is the bare short form by the SAME author as the
+  2016 string ("TFS Arancio Amaro or Bitter Orange per Google translate", 2016-06-04).
+- Current match (matched_2017.json): soap → unverified/soap/tfs-aroma-intenso-arancio-amaro
+  (the 2020 razorbeeks cluster, method "unverified", tier "unverified"). That cluster's
+  only string is "TFS  Aroma Intenso Arancio Amaro" (2020-12-23, razorbeeks, 1 use).
+- The 2016 cluster unverified/soap/tfs-arancio-amaro-or-bitter-orange-per-google-translate
+  (1 use, whollykaw 2016-06-04) carries the same bare short form by the same author one
+  year earlier — the 2017 string belongs with IT, not with the 2020 cluster. Same author +
+  same bare form = same cluster, certain.
+- Likely mechanism: subset match picked the 2020 cluster because its label contains
+  "Arancio Amaro" (and the 2016 cluster's label is the long annotated string). A
+  validator-side re-route is owed: move the 2017 row's soap match from
+  tfs-aroma-intenso-arancio-amaro to tfs-arancio-amaro-or-bitter-orange-per-google-translate.
+  When the Cannella entry is created, all three clusters fold to it per the (432) rule.
+- Catalog.db check: no entry carries "TFS Arancio Amaro" as a listed alias; the 2016
+  cluster's aliases list is just its own long string. The 2017 string has NO cluster of
+  its own — it is matched, not unclustered.
+
+## Sources
+- Dataset full-corpus censuses (sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25).
+- blackshipgroomingco_products_2026-11-26fb.json (watch snapshot, goal hidden_files).
+- Wayback CDX blackshipgroomingco.com/products/shaving-bowl (collapse=digest), 8 captures.
+- B&B 310388 #17 (Eric lineup, Oct 27, 2012) + B&B 396222 full thread (read live via
+  browser.open, 2026-11-26).
+- barbieredifigaro.nl TFS category + products 1772/1785/1788 (fetched live 2026-11-26).
+- catalog.db + catalog_merged/soap.json + matched_2017.json (2017 whollykaw row).

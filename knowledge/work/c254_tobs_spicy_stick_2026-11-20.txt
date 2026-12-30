@@ -1,0 +1,48 @@
+# (c4-narrow-254)/(c4-narrow-255) — TOBS Spicy Sandalwood launch + Sandalwood stick status
+Run 2026-11-20 ~05:06 CST. Sources: maker Shopify catalog tayloroldbondst.co.uk/products.json
+(p1–p3, 388 products, live 2026-11-20, saved knowledge/work/tobs_products_p1..p3.json); retailer listings
+(Target, Ulta, The English Shaving Company, YourShaving, Cuchilleria Moreno, barbieriuniti,
+Beard & Blade AU, Mootes, Brighton Group); B&B 438920 (stick review, 2014-12-29);
+scouthealthapp Amazon mirror (price as of 2026-11-19); dataset census 241,459 rows, max 2026-11-18.
+
+## (c4-narrow-254) RESOLVED — Spicy Sandalwood = cream-only, launched July 2026
+- Maker catalog carries EXACTLY ONE Spicy Sandalwood product:
+  '*NEW* Spicy Sandalwood Shaving Cream Bowl 150g', created 2026-07-10T15:02:26+01:00,
+  published 2026-07-15T11:16:00+01:00, £14.95, available:true.
+  Launch pinned to July 2026 (created + published + '*NEW*' title; the 2019-08-18/19
+  created_at dates on the rest of the catalog are the store-migration dates, not launches —
+  Spicy Sandalwood's 2026-07-10 is a genuine post-migration listing).
+- No Spicy Sandalwood soap, aftershave, cologne, or any other format on the maker site
+  (full 388-product catalog grep). Ulta's full TOBS brand page lists no Spicy Sandalwood
+  aftershave/cologne; Target's 18 TOBS results list only the cream bowl.
+- The barbieriuniti.com 'Taylor Spicy Sandalwood Shaving Soap 150g' (€20, in stock) is a
+  RETAILER MISLABEL of the cream bowl (same 150g bowl, same note set) — same pattern as
+  the 249 lesson: retailer 'soap' label loses to the maker catalog. Do NOT create a
+  Spicy Sandalwood soap entry on it.
+- Corroboration: The English Shaving Company 'A new addition'; Target 'New at target';
+  first dataset string throwa-waaaay 2026-10-27 ('Tobs new "spicy" sandalwood...').
+  Dataset census 'spicy sandalwood' full-corpus: 8 rows, 7 are false positives
+  (Zingari/Cyril Salter/DG Persephone/Hearth & Altar notes); only the 2026-10-27 row
+  is the TOBS product.
+- Scent notes (maker/retailer consensus): fougère; top pink pepper/geranium/lavender/
+  rosemary/amber; heart carnation/fern/orange blossom; base patchouli/sandalwood/
+  vetiver/powdery musk/rockrose. Distinct from classic Sandalwood (different note set).
+- Catalog: entry OWED — soap/taylor-of-old-bond-street-spicy-sandalwood (cream, 2026 launch).
+
+## (c4-narrow-255) RESOLVED — Sandalwood shaving stick = maker-delisted; no other scent ever had one
+- Maker catalog (388 products) has ZERO shaving sticks of any scent. The only 'stick'
+  products are deodorant sticks (Sandalwood/Oud/Tobacco Leaf). The Sandalwood shaving
+  stick is maker-delisted = discontinued at maker level. Exact delist date unpinned
+  (Wayback on the maker product page could bracket it — narrow lead).
+- Still buyable ONLY as third-party remainder: Amazon listing $27.95, LimitedAvailability
+  (scouthealthapp mirror, price as of 2026-11-19 5:17 PM PST). Absent from
+  Ulta / Target / Bib & Tucker (249 run). No discontinuation announcement found.
+- No other scent ever had a shaving stick: full maker-catalog grep + all retailer
+  listings checked in 249 + web search surface only Sandalwood sticks. The 2014–2015
+  maker newsletter launched sticks only within the Sandalwood range ('Shaving Sticks'
+  plural is generic within that range announcement).
+- Stick facts (B&B 438920, 2014-12-29): 2.5 oz roll-up tube, ~$13–14 at launch,
+  'mild hard/soft cream form'. Dataset: 5 stick rows / 2 authors (249 run).
+- Catalog: the three-way Sandalwood split (249) stands; the stick leg is a
+  discontinued product, not a live SKU. Do NOT treat Amazon remainder listings as
+  maker availability.

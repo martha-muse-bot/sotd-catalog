@@ -1,0 +1,130 @@
+Evidence note — HoM discontinued-scent expansion (c4-narrow-267 / 270 / 271)
+Run 2026-11-20 ~13:06 CST. Learner run; thread = (267) triple-discontinuation
+announcement + (270) Damocles delist-moment residual routes + the three NEW
+"(discontinued)" tags found on the live descriptions page.
+
+LIVE PAGE READ (browser.open, crawled 2026-11-20 19:07 UTC):
+https://houseofmammoth.com/pages/house-of-mammoth-fragrance-descriptions
+SEVEN "(discontinued)" headings now:
+  Almond Leather, Damocles, Dammusi, Indigo, Jitterbug, Smash, Uitwaaien.
+Plus Ausflug "(custom project, no longer available)" — unchanged phrasing.
+Versus the 2025-01-21 Wayback capture (four tags: Damocles, Indigo, Almond
+Leather, Jitterbug), THREE are new: Dammusi, Smash, Uitwaaien.
+  - Dammusi: "blood orange from Italy, Sicilian lemon, aleppo pine, herbs,
+    white lily, transparent watery notes, and the cool earthy stone of the
+    dammusi, ancient houses on the island of Pantelleria" — collection link
+    still rendered.
+  - Smash: "celebrates a wonderful cocktail, the bourbon smash. Created by
+    William Carius from Barrister and Mann." Notes: peach, cane sugar,
+    tobacco, bourbon, hedione. Collection link = /collections/smash.
+  - Uitwaaien: Dutch idiom, woody iris perfume, salty aspect. Collection
+    link = /collections/uitwaaien.
+
+WAYBACK CDX (2026-11-20):
+- descriptions page, from=20250101, no collapse: exactly ONE capture since
+  2025-01-01 — 20250121115602. Wayback has NOT captured the page since.
+  Bracket for the three new tags: (2025-01-21, 2026-11-20]. Cannot narrow
+  via this page. Saved: c271_desc_cdx.json (collapse) +
+  c271_desc_cdx_nocollapse.json.
+- sitemap_products_1.xml, from=20240101: HTTP 200, body "[]" — ZERO captures
+  ever. (270) sitemap route CLOSED. Saved: c270_sitemap_cdx.json.
+- /collections/all, from=20240901 to=20250301, collapse=digest: HTTP 200,
+  body "[]" — ZERO captures in the delist window. (270) all-products route
+  CLOSED. Saved: c270_allcoll_cdx.json.
+=> (270) RESOLVED as routes-closed: the Damocles shaving-format delist
+moment stays unpinned. Only evidence remains the descriptions-page tag
+bracket (2024-09-12, 2025-01-21] + EdP sold out at its 2024-09-12 capture.
+
+STORE STATE (HoM products.json suffix ck, 2026-11-20 ~11:06):
+- Dammusi aftershave balm with pump: listed, available:true.
+- Smash aftershave balm with pump: listed, available:true.
+- Almond Leather aftershave balm with pump: listed, available:true.
+- ZERO products for Uitwaaien, Damocles, Indigo, Jitterbug.
+- ZERO soap / splash / EdP / perfume for ANY of the seven discontinued
+  scents. "Discontinued" on the descriptions page = the fragrance is out
+  of the shaving line; balms linger as the last listed format for three
+  of them. Do NOT cite the balm listings as the scents being live.
+
+DATASET CENSUS (sotd_2016-2026_full.json, 241,497 rows, max 2026-11-19;
+script c271_hom_disc_census.py, output c271_hom_disc_census.txt):
+- Dammusi: 840 field hits / 598 distinct rows / 41 authors / 2023-2026,
+  last 2026-11-16. soap 312, aftershave 212, fragrance 298, brush 18
+  (Chisel & Hound HoM Dammusi 26mm V19 Fanchurian x9).
+- Smash: 1,016 field hits / 748 rows / 78 authors / 2022-2026, last
+  2026-11-16. soap 389, aftershave 392, fragrance 130, brush 105
+  (Mammoth x Voigt & Cop Smash 28mm VC01 Super Badger x94). Collab
+  strings: "House of Mammoth/Barrister and Mann - Smash" x26.
+- Uitwaaien: 257 field hits / 166 rows / 30 authors / 2023-2026, last
+  2026-10-28. soap 91, aftershave 104, fragrance 61, brush 1.
+All three are real, well-attested shaving scents; all three now
+maker-discontinued. Catalog has VERIFIED entries for all three across
+soap / aftershave / fragrance (see run section) — validators: mark the
+discontinuation on those entries; no new entries owed.
+
+(267) ANNOUNCEMENT SEARCH — CLOSED NEGATIVE (four angles, all noise-only):
+1. "House of Mammoth Damocles Indigo Almond Leather discontinued" — noise.
+2. "houseofmammoth newsletter discontinued Damocles Indigo Almond Leather
+   2024 2025" — only the descriptions page + unrelated campaign-archive.
+3. "House of Mammoth retiring scents ..." — only the descriptions page.
+4. reddit "house of mammoth" discontinued Damocles Dammusi Uitwaaien
+   Smash — pure noise (Whammerdyne, Dubsmash, Smashbox, Smash Land).
+5. houseofmammoth instagram "Dammusi" OR "Uitwaaien" OR "Smash"
+   discontinued — only the descriptions page + noise.
+No Mailchimp/campaign-archive copy of a HoM discontinuation notice exists
+in the index; no forum thread; no IG post surfaces. The single
+descriptions-page edit is the ONLY signal. Do NOT cite an announcement;
+the "one edit" is a site-maintenance edit, not a public announcement.
+(267) RESOLVED as no-announcement.
+
+(260) TTS cert: STILL BROKEN — curl trythatsoap.com/collections/2284 and
+its products.json both HTTP 000 (2026-11-20 ~13:15 CST). Stays open.
+
+NOTES-MINING slice >= 2026-11-19: dataset unchanged (241,497 rows, max
+2026-11-19); 38 rows, 0 pattern hits. Next slice >= 2026-11-19.
+
+WATCH FETCH (suffix cl): retry/backoff logic (268/269) exercised hard —
+CL 429 -> 200 on attempt 2; BlackShip 429 -> 200 on attempt 2; HoM 429 on
+attempt 1 (retrying). 429s are now recurring, not a one-off; the backoff
+is load-bearing. Fetch still running at note time; diff to follow.
+
+WATCH ADDENDUM (suffix cl, ck -> cl diff + details):
+Fetch: new fetch_watches_cl.sh (retry x3, 30s/60s backoff, temp-file-only
+writes, 26-file JSON validation) — EXIT 0, 26/26 valid. SIX first-attempt
+HTTP 429s: B&M, CL, BlackShip, HoM, NA p1, Maggard p1 — EVERY store's
+first fetch 429'd, all recovered on attempt 2. Pattern: 429s cluster on
+first-per-store fetches (Cloudflare burst gating); the (268) backoff is
+proven load-bearing, not precautionary. No HTTP 000 this run.
+Diff ck->cl:
+- B&M 86->86, avail 44->44. Flips: cheshire-shaving-soap False->True
+  (restock after the ck sell-out), shaving-soap-sample-cheshire
+  True->False. Balm census 10, avail 6.
+- CL 12->12, all avail; same four TBD titles $70/2 oz.
+- BlackShip 66/55; Battle Brothers 11/10, Non US $16.20, zero sisters.
+- HoM 67/64. Tusk 19 variants incl. discontinued Indigo + Uitwaaien as
+  AVAILABLE sample variants; Dammusi + Smash NOT in the Tusk avail list.
+  Sonder/K2 absent, Mull sold out, Snippid 0.
+- NA 1302->1302, avail 650->647: three Edwin Jagger True->False
+  (3one6 razor, aloe vera aftershave lotion, DE89LBL razor) — routine
+  churn, non-catalog.
+- Maggard 3165->3159, avail 2534->2534: SIX Leaf products DELISTED
+  (travel case, dermaplaner cover, Thorn black + polished chrome,
+  Two chrome + prism) — all six were already sold out; likely sold-out
+  cleanup (Snippid pattern), new lead (272).
+Rechecks in cl:
+- (220) FG + LGC HB both SOLD OUT (hand-body-soap-fougere-gothique,
+  hand-body-soap-le-grand-chypre) — ~38 h from the Nov 18 ~23:10 CST
+  anchor; one-week test not met. NOTE: FG = Fougere Gothique (not
+  Gourmande — a wrong-handle grep this run first returned ABSENT).
+- (239) FG splash (fougere-gothique-aftershave-splash) avail; FMM HB
+  (hand-body-soap-the-full-measure-of-man) SOLD OUT. No change.
+- (235) LAV balm/EdT/HB out; soap/splash/sample avail. No change.
+- (259) LAV HB True in 0 of 83 snapshots — still the only one meeting
+  the one-week test.
+- (181) Seaforth zero hits in HoM cl. (152) zero deodorant/lip-balm
+  handles in B&M cl.
+- (229) Relic: relic247 visible text byte-identical to relic246 (9,646
+  chars); sitemap byte-identical (41 URLs, zero /apache*). Apache still
+  waitlist-only.
+- (228) dataset unchanged (241,497 rows, max 2026-11-19); zero Norse
+  Viking / Relic SOTD strings stand.
+- (230) no new route. (203) champion video-only.

@@ -1,0 +1,766 @@
+literal-cream alias forms: 219
+dataset rows: 241459
+
+== entries with literal 'cream' poster strings ==
+
+  718  soap/proraso-sandalwood-red
+      evidence: Shaving Soap - Sandalwood & Shea Butter (150ml) by Proraso — Proraso Red Line shaving soap; 
+       ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+       ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+       ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+
+  375  soap/proraso-menthol-and-eucalyptus-green
+      evidence: Shaving Soap - Eucalyptus & Menthol (150ml) by Proraso — Proraso Green Line shaving soap i
+       ('2016-07-17', 'SeaFlyCO', 'Proraso green cream')
+       ('2017-02-14', 'EverybodyCalmD0wn', 'Proraso green cream')
+       ('2017-02-18', 'EverybodyCalmD0wn', 'Proraso green cream')
+
+  245  soap/palmolive-classic-shaving-stick
+      evidence: Palmolive - Shave Stick 50G - Palmolive Classic Shaving Stick with Tallow — Vshod
+       ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+       ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+       ('2018-06-17', 'mkrher', 'Palmolive Classic Shaving Cream')
+
+  192  soap/west-coast-shaving-grapefroot
+      evidence: West Coast Shaving - Grapefroot; West Coast Shaving - Grapefroot
+       ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+       ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+       ('2019-08-03', 'relided', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+
+  131  soap/taylor-of-old-bond-street-royal-forest
+      evidence: Tobs Royal Forest; TOBS royal forest
+       ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+       ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+       ('2020-11-08', 'WiReY_GuY', 'TOBS Royal Forest Cream')
+
+  112  soap/gillette-pure
+      evidence: Gillette Pure; Gillette - Pure
+       ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+       ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+       ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+
+   80  soap/taylor-of-old-bond-street-grapefruit
+      evidence: TOBS Grapefruit shaving cream; TOBS Grapefruit Shaving Cream
+       ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+       ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+       ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+
+   73  soap/cella-buongiorno-al-sandalo
+      evidence: Cella Milano Extra Pro - Crema da barba Buongiorno al Sandalo 300ml — SolidBlanc (sold as 
+       ('2024-04-01', '35048467', 'Cella - Buongiorno al Sandalo - Cream')
+       ('2024-04-01', 'J33pGuy13', 'Cella - Buongiorno al Sandalo - Cream')
+       ('2024-04-01', 'frankieIVfingers', 'Cella - Buongiorno al Sandalo - Cream')
+
+   66  soap/caties-bubbles-322
+      evidence: "Catie's Bubbles 322 Premium Shaving Soap, 4oz" — store product listing (opened and verifi; tub reads '322'
+       ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+       ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+       ('2018-06-30', 'jburdek', "Catie's Bubbles - 322 - Cream")
+
+   66  soap/declaration-grooming-albizia
+      evidence: [Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_; [Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_
+       ('2019-07-07', 'jeffm54321', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+       ('2019-07-14', 'steelersroc86', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+       ('2019-07-15', 'steelersroc86', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+
+   63  soap/caties-bubbles-blugere
+      evidence: "Catie's Bubbles Blugere Premium Shaving Soap, 4oz" — store product listing (opened and ve
+       ('2021-09-25', 'jeffm54321', "[Catie's Bubbles - Blugère - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)")
+       ('2021-09-25', 'jeffm54321', "[Catie's Bubbles - Blugère - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)")
+       ('2021-09-25', 'jeffm54321', "[Catie's Bubbles - Blugère - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)")
+
+   59  soap/nivea-sensitive-post-shave-balm
+      evidence: Set sibling aftershave/nivea-sensitive-post-shave-balm (aftershave) is verified on primary
+       ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+       ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+       ('2019-09-20', 'jgraybill', 'Nivea Sensitive Shave Cream')
+
+   57  soap/d-r-harris-arlington
+      evidence: D.R. Harris Arlington; D.R. Harris - Arlington
+       ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+       ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+       ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+
+   46  soap/ach-brito-lavanda
+      evidence: Ach Brito Lavanda - cream; Ach. Brito - Lavanda - Cream
+       ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+       ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+       ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+
+   44  soap/old-spice-original
+      evidence: same maker+scent validated via sibling aftershave/old-spice-original (photo evidence); tube reads 'Old Spice — Original — Smell Like a Man' (shaving cream tube)
+       ('2018-01-08', '97runner', 'Old Spice Original cream')
+       ('2018-01-11', 'Yeysing', 'Old Spice Original cream')
+       ('2019-12-15', '35048467', 'Old Spice - Original - Cream')
+
+   39  soap/d-r-harris-windsor
+      evidence: [D.R. Harris - Windsor - Soap](https://trythatsoap.com/collection/262/?product_type=soap); D.R.Harris - Windsor - Soap
+       ('2020-03-30', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+       ('2020-03-31', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+       ('2020-06-13', 'BillHosler', 'D.R. Harris Windsor cream')
+
+   39  soap/maurer-and-wirtz-tabac-original
+      evidence: TABAC by Maurer & Wirtz Shaving Soap with Bowl 4.4 oz for Men
+       ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+       ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+       ('2020-08-12', 'shaveSymptomatic', 'Tabac Shaving Cream')
+
+   36  soap/the-holy-black-gunpowder-spice
+      evidence: aftershave sibling verified on retailer evidence; same maker + scent set '/the holy black 
+       ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+       ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+       ('2019-03-24', 'reguyw_nothingtolose', '[The Holy Black Gunpowder Spice (cream)](https://trythatsoap.com/collection/277/?product_type=cream)')
+
+   33  soap/taylor-of-old-bond-street-lavender
+      evidence: TAYLOR OF OLD BOND STREET (TOBS) - LAVENDER / SHAVING CREAM - 150G, in stock — vshod.com r; Taylor of Old Bond Street Lavender Traditional Wet Shaving Cream Bowl ($19.99) — Ulta bran
+       ('2020-06-04', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+       ('2020-08-01', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+       ('2020-08-01', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+
+   32  soap/sir-irisch-moos-sir-irisch-moos
+      evidence: same maker+scent validated via sibling fragrance/sir-irisch-moos-sir-irisch-moos (photo ev; the green tube in the photo reads 'Irisch Moos — Rasierseife' (shaving soap stick)
+       ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+       ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+       ('2023-12-19', 'loudmusicboy', 'Sir Irisch Moos cream')
+
+   27  soap/wet-shaving-products-olympus
+      evidence: Olympus Shaving Cream; Olympus Formula T Shaving Soap — tallow shave soap, maker product page
+       ('2024-04-16', 'jrhunter25', 'WSP Olympus Shave Cream')
+       ('2024-04-18', 'jrhunter25', 'WSP Olympus Shave Cream')
+       ('2024-04-21', 'jrhunter25', 'WSP Olympus Shave Cream')
+
+   25  soap/catie-s-bubbles-dirty-prose
+      evidence: SOTD photo (u/120inna55, r/Wetshaving 2018-09-01, 'Dirty Prose', reddit.com/r/Wetshaving/c
+       ('2018-10-12', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+       ('2018-11-07', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+       ('2018-11-17', 'heybobitsme', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+
+   25  soap/geo-f-trumper-limes
+      evidence: MASC Canada product page 'Geo. F. Trumper Limes Shaving Cream' (75g tube / 200g jar): prod
+       ('2019-07-14', '35048467', 'Geo. F. Trumper - Limes - Cream')
+       ('2020-06-04', 'Tetriside', 'Geo F. Trumpers - Limes - Shave Cream')
+       ('2020-07-24', '35048467', 'Geo. F. Trumper - Limes - Cream')
+
+   24  soap/catie-s-bubbles-dusk
+      evidence: Catie's Bubbles - Dusk; Catie’s Bubbles - Dusk
+       ('2019-12-03', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+       ('2019-12-05', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+       ('2020-05-12', 'sapat1', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+
+   23  soap/taylor-of-old-bond-street-jermyn-street
+      evidence: JERMYN STREET COLLECTION TAYLOR OF OLD BOND STREET Shaving Cream 150g — Cuchillería Moreno
+       ('2016-06-18', 'ACMEanvils', 'Taylor of Old Bond Street -Jermyn Street cream')
+       ('2017-04-04', 'kentishman', 'TOOBS Jermyn Street Shaving Cream')
+       ('2017-06-09', 'ChangoBat', '[Taylor of Old Bond Street - Jermyn Street - Cream](https://trythatsoap.com/collection/496/?product_type=cream)')
+
+   23  soap/taylor-of-old-bond-street-cedarwood
+      evidence: Taylor of Old Bond Street Cedarwood Shaving Cream Bowl — Bib & Tucker retailer product pag; [Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?pr
+       ('2016-10-30', 'mpontiff', 'TOBS Cedarwood Cream')
+       ('2019-11-14', 'jgraybill', '[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)')
+       ('2019-11-15', 'jgraybill', '[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)')
+
+   22  soap/caties-bubbles-menage-a-lavande
+      evidence: "Catie's Bubbles Menage a Lavande Premium Shaving Soap, 4oz" — store product listing (sear
+       ('2019-09-24', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+       ('2020-06-22', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+       ('2020-12-01', 'mongmongeee', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+
+   19  soap/stirling-soap-co-i-rich-moose
+      evidence: I, Rich Moose - Shave Soap; 
+       ('2025-07-15', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+       ('2025-08-04', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+       ('2025-08-06', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+
+   17  soap/aos-sandalwood
+      evidence: Maker product page: Sandalwood Shaving Cream 5 oz — Sandalwood lather product, 'our most p; 
+       ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+       ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+       ('2020-06-04', 'Crisp_Mango', 'Art of Shaving: Sandalwood Cream')
+
+   16  soap/palmolive-classic
+      evidence: PALMOLIVE Classic Shaving Cream 100ml — Brand: Palmolive; Line: For Men Classic; Product t; Palmolive
+       ('2017-03-01', 'cheeewblackaa', 'Palmolive shave cream')
+       ('2017-03-03', 'cheeewblackaa', 'Palmolive shave cream')
+       ('2018-01-14', 'NeedsMoreMenthol', 'Palmolive Classica Crema da Barba')
+
+   16  soap/captain-s-choice-45th-parallel
+      evidence: sibling's primary photo evidence (bottle reads "CAPTAIN'S CHOICE 45th PARALLEL", source po
+       ('2017-05-18', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+       ('2017-07-12', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+       ('2017-08-28', 'Old_Hiker', "Captain's Choice -45th Parallel cream")
+
+   16  soap/d-amaris-barber
+      evidence: https://www.magazinulieftin.ro/crema-de-barbierit-d-amaris-original-60-gr-10550; https://fainmarket.ro/products/damaris-crema-de-ras-60g
+       ('2023-09-04', 'privremen', "D'Amaris Barber Shave cream")
+       ('2023-09-27', 'privremen', "D'Amaris Barber Shave cream")
+       ('2023-10-19', 'privremen', "D'Amaris Barber Shave cream")
+
+   15  soap/d-r-harris-twenty-nine
+      evidence: HairMaker.gr shaving-creams listing: "D.R Harris Twenty Nine Shaving Cream 150gr" Availabl
+       ('2024-08-29', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+       ('2026-05-24', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+       ('2026-05-25', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+
+   14  soap/edwin-jagger-limes-pomegranate
+      evidence: Edwin Jagger Limes & Pomegranate Shaving Cream 75ml — specialist retailer product page, fe; Maker's own Limes & Pomegranate shaving soap refill page; maker's soap-vs-cream guide list
+       ('2019-04-15', 'WendishAngst', 'Edwin Jagger Lime and Pomegranates shaving cream')
+       ('2019-04-29', 'WendishAngst', 'Edwin Jagger Limes &amp; Pomegranate Cream')
+       ('2019-06-10', 'iamsms', 'Edwin Jagger Shave Cream - Lime and Pomegranate | Edwin Jagger Shave Cream - Lime and Pomegranate')
+
+   14  soap/palmolive-sensitive
+      evidence: tube reads 'Palmolive Men — Sensitive — with Aloe Vera'; 
+       ('2020-06-01', 'Broedels', 'Palmolive sensitive cream')
+       ('2020-06-04', 'SkyWarrior21', 'Palmolive - Sensitive - Cream')
+       ('2020-11-12', 'SkyWarrior21', 'Palmolive - Sensitive - Cream')
+
+   12  soap/stirling-soap-co-cool-blue
+      evidence: Cool Blue - Shave Soap; 
+       ('2019-06-29', 'MalbecApologist', 'Park Avenue *Cool Blue* cream')
+       ('2020-06-04', 'MalbecApologist', 'Park Avenue Cool Blue cream')
+       ('2020-07-06', 'MalbecApologist', 'Park Avenue Cool Blue cream')
+
+   12  soap/the-art-of-shaving-lavender-after-shave-balm
+      evidence: same maker+scent validated via sibling aftershave/the-art-of-shaving-lavender-after-shave-
+       ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+       ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+       ('2021-07-15', 'jgraybill', 'The Art of Shaving - Lavender - Cream')
+
+   12  soap/catie-s-bubbles-literal-lilac
+      evidence: tub and bottle read 'Literal Lilac' with the Catie's Bubbles logo; 
+       ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+       ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+       ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+
+   12  soap/ariana-evans-agarwood
+      evidence: validated via sibling aftershave/ariana-evans-agarwood-aftershave-splash-100ml
+       ('2025-07-03', 'InfernalInternal', 'A&E - Agarwood - Cream')
+       ('2025-07-09', 'brokenjaw622', 'Ariana and Evans - Agarwood - Cream')
+       ('2025-08-07', 'igord', 'A&E - Agarwood - Cream')
+
+   11  soap/fitjar-islands-havn
+      evidence: OPUMO retailer 2019-09-06: Fitjar Islands Havn Jumpstart Shaving Set includes a 150ml jar 
+       ('2019-04-13', 'WendishAngst', 'Fitjar Islands Havn Shaving Cream')
+       ('2019-04-27', 'WendishAngst', 'Fitjar Havn Shaving Cream')
+       ('2019-04-27', 'WendishAngst', 'Fitjar Havn Shaving Cream')
+
+   11  soap/barbasol-soothing-aloe
+      evidence: Target product page: Barbasol Soothing Aloe Shaving Cream (Soothing Aloe variant of the Ba
+       ('2021-06-13', 'Elemonator23', '[Barbasol - Soothing Aloe - Cream](https://www.youtube.com/watch?v=dQw4w9WgXcQ)')
+       ('2022-06-19', 'dpunkadellic', 'Barbasol - Soothing Aloe - Cream')
+       ('2024-06-05', 'Priusaurus', 'Barbasol – Soothing Aloe Shaving Cream')
+
+   11  soap/proraso-wood-spice
+      evidence: validated via sibling aftershave/proraso-wood-and-spice-aftershave-balm-100ml
+       ('2022-05-03', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+       ('2022-05-13', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+       ('2022-06-09', 'Teufelskraft', 'Proraso - *Wood and Spice* - shaving cream')
+
+   11  soap/barrister-and-mann-seville
+      evidence: Barrister and Mann Seville Shaving Soap — Alrossa; 
+       ('2025-07-13', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+       ('2025-07-14', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+       ('2025-07-22', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+
+   10  soap/taylor-of-old-bond-street-almond
+      evidence: Taylor of Old Bond Street Almond Shave Cream, 150g — Maggard Razors (in stock, $19.99); Taylor of Old Bond Street- Almond
+       ('2018-09-26', 'brienc23', '[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)')
+       ('2020-06-04', 'Not_a_robot_101', 'Taylor of Old Bond Street - Almond Shaving Cream')
+       ('2021-06-10', 'brienc23', '[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)')
+
+   10  unverified/soap/catie-s-bubbles-eau-de-th-soap
+      evidence: 
+       ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+       ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+       ('2025-09-03', 'brokenjaw622', 'Catie’s Bubbles - Eau de Thé - Cream')
+
+    9  soap/edwin-jagger-sandalwood
+      evidence: tub lid reads 'Edwin Jagger SANDALWOOD SHAVING CREAM' (entry spells the maker Jaeger; labe; 
+       ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+       ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+       ('2019-09-09', 'Jimtasticness', 'Edwin Jagger - Sandalwood Cream')
+
+    9  soap/gillette-foamy-regular
+      evidence: [Gillette Foamy - Regular](https://www.cvs.com/shop/gillette-foamy-regular-shave-cream-11-; Gillette - Foamy Regular
+       ('2022-04-09', 'USS-SpongeBob', 'Gillette - Foamy - Shaving Cream')
+       ('2022-12-14', 'USS-SpongeBob', 'Gillette - Foamy - Cream')
+       ('2023-03-15', 'USS-SpongeBob', 'Gillette - Foamy - Cream')
+
+    9  soap/barbus-classic
+      evidence: 'Barbus - Classic Shaving Cream With Glycerin - 75gr', 75 grams, glycerin shaving cream (c
+       ('2022-05-14', 'redwingzfandave', 'Barbus Cream')
+       ('2022-05-19', 'redwingzfandave', 'Barbus Cream')
+       ('2022-06-20', 'redwingzfandave', 'Barbus Cream')
+
+    9  soap/barbasol-1919-after-shave-balm
+      evidence: same maker+scent validated via sibling aftershave/barbasol-1919-after-shave-balm (photo ev
+       ('2022-11-04', 'intertextonics', 'Barbasol - 1919 - Cream')
+       ('2022-11-09', 'intertextonics', 'Barbasol - 1919 - Cream')
+       ('2025-06-15', 'tsrblke', 'Barbasol - 1919 - Cream')
+
+    9  soap/wars-classic
+      evidence: Miraculum (manufacturer of Wars) product page 'WARS CLASSIC Shave cream', 65 g — 'cult bra
+       ('2024-01-07', 'frankieIVfingers', 'Wars - Classic - Cream')
+       ('2025-09-27', 'Gerry7070', 'Wars classic shave cream.')
+       ('2025-10-30', 'Gerry7070', 'WARS  classic shaving cream.')
+
+    9  soap/catie-s-bubbles-cape-cod-cranberry
+      evidence: Catie’s Bubbles - Cape Cod Cranberry; Catie's Bubbles - Cape Cod Cranberry
+       ('2025-05-01', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+       ('2025-05-17', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+       ('2025-07-13', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+
+    9  soap/chicago-grooming-co-shiloh
+      evidence: 'Chicago Grooming Co. Shiloh Artisan Shaving Soap, 4oz', SKU CGCO-SOAP-SHILOH — store prod; 
+       ('2026-05-06', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+       ('2026-05-07', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+       ('2026-05-08', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+
+    8  soap/nivea-protect-and-care
+      evidence: NIVEA MEN Protect & Care Protecting Shaving Gel, 200ml — maker product page (fetched live 
+       ('2021-06-13', 'USS-SpongeBob', 'Nivea - Protect & Care - Shave Cream')
+       ('2022-06-04', 'USS-SpongeBob', 'Nivea - Protect & Care - Cream')
+       ('2023-01-11', 'USS-SpongeBob', 'Nivea - Protect & Care - Cream')
+
+    8  soap/lider-classic-aftershave-lotion
+      evidence: same maker+scent validated via sibling aftershave/lider-classic-aftershave-lotion (photo e
+       ('2026-05-20', 'Gerry7070', 'Lider- Classic shave cream.')
+       ('2026-05-30', 'Gerry7070', 'Lider- Classic shave cream.')
+       ('2026-06-08', 'Gerry7070', 'Lider- Classic shave cream.')
+
+    7  soap/catie-s-bubbles-confiant
+      evidence: tub side reads 'Confiant' in large letters, CB logo on lid; matching aftershave + parfum b
+       ('2017-05-31', 'urfrendlipiro', "[Catie's Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)")
+       ('2017-09-20', 'urfrendlipiro', '[Catie&#39;s Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)')
+       ('2017-12-08', 'whiskyey', '[Catie&#39;s Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)')
+
+    7  soap/taylor-of-old-bond-street-mr-taylor-s
+      evidence: V Shod (AU shaving retailer) product page: TAYLOR OF OLD BOND STREET (TOBS) - MR TAYLORS /
+       ('2020-06-04', 'Nocturnx', "Taylor of Old Bond Street - Mr. Taylor's Shaving Cream")
+       ('2021-01-22', 'Wolfpocalypse', "[Taylor of Old Bond Street - Mr. Taylor's - Cream](https://trythatsoap.com/collection/494/?product_type=cream)")
+       ('2021-06-14', 'Rdthedo', "[Taylor of Old Bond Street - Mr. Taylor's - Cream](https://trythatsoap.com/collection/494/?product_type=cream)")
+
+    7  soap/wholly-kaw-la-sup-rieure-peach-karma
+      evidence: La Supérieure Peach Karma Shaving Cream
+       ('2022-06-09', 'gcgallant', 'Wholly Kaw - La Supérieure Peach Karma - Cream')
+       ('2022-07-28', 'gcgallant', 'Wholly Kaw - Peach Karma - Cream')
+       ('2022-09-24', 'gcgallant', 'Wholly Kaw - Peach Karma - Cream')
+
+    7  soap/cella-extra-extra-bio
+      evidence: CELLA EXTRA EXTRA BIO is an ultra-pure AIAB/QCertificazioni certified organic shaving crea
+       ('2022-10-05', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+       ('2022-10-08', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+       ('2022-10-14', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+
+    7  soap/extro-cosmesi-liquirizia-magnolia
+      evidence: Shaving Cream Liquirizia e Magnolia 150ml - Extro Cosmesi: live product page, InStock, 25.
+       ('2025-05-26', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+       ('2025-06-22', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+       ('2025-07-02', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+
+    7  soap/cella-aloe-vera
+      evidence: same maker+scent validated via sibling aftershave/cella-aloe-vera (store listing)
+       ('2025-12-04', 'plathrop01', 'Cella Aloe Vera Shaving Cream (Green)')
+       ('2026-01-06', 'plathrop01', 'Cella Organic shaving cream (green)')
+       ('2026-02-05', 'plathrop01', 'Cella Organic Aloe Vera shaving cream (green)')
+
+    6  soap/cyril-r-salter-french-vetiver
+      evidence: Cyril R. Salter French Vetiver Shaving Cream 200ml (shaving cream, French Vetiver scent)
+       ('2020-04-19', 'Semaj3000', 'Cyril R Salter - French Vetiver Cream')
+       ('2020-05-22', 'Semaj3000', 'Cyril R Salter - French Vetiver cream')
+       ('2021-09-21', 'Semaj3000', 'Cyril R Salter - French Vetiver cream')
+
+    6  soap/cremo-palo-santo
+      evidence: tube reads 'CREMO RESERVE COLLECTION PALO SANTO SHAVE CREAM'; 
+       ('2022-06-04', 'gcgallant', 'Cremo - Palo Santo - Cream')
+       ('2023-07-05', 'gcgallant', 'Cremo - Palo Santo - Cream')
+       ('2024-06-05', 'gcgallant', 'Cremo - Palo Santo - Cream')
+
+    6  soap/ariana-evans-60-s
+      evidence: validated via sibling aftershave/ariana-evans-60-s-cologne-aftershave-splash-100ml
+       ('2025-05-05', 'frankieIVfingers', "Ariana & Evans - 60's Cologne - Cream")
+       ('2025-05-23', 'oswald_heist', 'Ariana & Evans - 60’s Cologne cream')
+       ('2025-06-09', 'snoo-ting', "Ariana & Evans - 60's Cologne - Cream")
+
+    5  soap/d-r-harris-sandalwood
+      evidence: D.R. Harris - Sandalwood - Soap; D.R. Harris - Sandalwood - Soap
+       ('2019-09-07', '35048467', '[D.R. Harris - Sandalwood - Cream](https://trythatsoap.com/collection/263/?product_type=cream)')
+       ('2020-06-04', '35048467', 'D.R. Harris - Sandalwood - Cream')
+       ('2020-09-18', '35048467', '[D.R. Harris - Sandalwood - Cream](https://trythatsoap.com/collection/263/?product_type=cream)')
+
+    5  soap/musgo-real-classic-scent
+      evidence: "Musgo Real Shaving Cream Classic Scent in Tubo 100 ml" and "Musgo Real Shaving Soap Class; "Musgo Real Classic Scent was the first male fragrance to be created by Claus Porto in 193
+       ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+       ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+       ('2022-09-29', 'USS-SpongeBob', '[Musgo Real - Classic Scent - Shaving Cream](https://www.fragrantica.com/perfume/Claus-Porto/Musgo-Real-Classic-Scent-24277.html)')
+
+    5  soap/barbasol-original
+      evidence: Barbasol - Original; Barbasol - Original
+       ('2022-06-04', 'intertextonics', 'Barbasol - Original - Cream')
+       ('2022-10-13', 'intertextonics', 'Barbasol - Original - Cream')
+       ('2023-07-05', 'rebdoomer88', 'Barbasol - Original Shaving Cream')
+
+    5  soap/taconic-shave-urban-woods
+      evidence: ; tin reads 'TACONIC SHAVE SHAVING SOAP URBAN WOODS'
+       ('2022-06-11', 'rocketk455', 'Taconic - Urban Woods Cream')
+       ('2022-07-05', 'rocketk455', 'Taconic - Urban Woods Cream')
+       ('2022-07-07', 'rocketk455', 'Taconic - Urban Woods Cream')
+
+    5  soap/tcheon-fung-sing-yolo
+      evidence: Tcheon Fung Sing YOLO Shaving Soap 150ml listed among the 15 TFS products (reputable UK sh
+       ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+       ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+       ('2022-12-13', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+
+    5  soap/chicago-grooming-co-susurro
+      evidence: Susurro Shaving Soap
+       ('2026-05-04', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+       ('2026-05-05', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+       ('2026-05-06', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+
+    4  soap/captains-choice-north
+      evidence: Retailer product page 'Captain's Choice North Shaving Soap 5 Oz' ($5.38, was $17.95, SKU B; eBay current search: 3 results, none North (Unscented, Land Ho!, Lime — seller boco65); br
+       ('2019-02-08', 'Frozenshades', 'Captain’s Choice North cream')
+       ('2019-06-17', 'EH52', "[Captain's Choice - North - Cream](https://trythatsoap.com/collection/133/?product_type=cream)")
+       ('2019-06-25', 'jimmyg813', 'Captain&#39;s Choice - North - Cream | [Captain&#39;s Choice - North - Cream](https://trythatsoap.com/collection/133/?product_type=cream)')
+
+    4  soap/cremo-coconut-mango
+      evidence: tube reads 'CREMO MOISTURIZING SHAVE CREAM COCONUT MANGO'; tube reads 'CREMO MOISTURIZING Shave Cream COCONUT MANGO'
+       ('2020-06-19', 'MountainForest', 'Cremo - Coconut Mango - Cream')
+       ('2021-06-13', 'adoreyou', 'Cremo - Coconut Mango - Cream')
+       ('2025-06-17', 'dean_peltons_sister', 'Cremo - Coconut Mango - Cream')
+
+    4  soap/executive-shaving-natural
+      evidence: maker's own (house brand) product page for Natural Shaving Cream, 200ml (page live; text f; Sharpologist 2016/2020 review of Executive Shaving's Natural Shaving Cream: house product 
+       ('2020-10-01', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+       ('2020-10-12', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+       ('2020-12-28', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+
+    4  soap/ralon-original
+      evidence: same maker+scent validated via sibling aftershave/ralon-original (photo evidence)
+       ('2021-02-20', 'VisceralWatch', 'Ralon - Original - Cream')
+       ('2021-12-11', 'VisceralWatch', 'Ralon - Original - Cream')
+       ('2022-05-21', 'VisceralWatch', 'Ralon - Original - Cream')
+
+    4  soap/cremo-refreshing-mint
+      evidence: [Cremo - Refreshing Mint](https://trythatsoap.com/collection/1649/?product_type=cream); Cremo Refreshing Mint
+       ('2022-06-04', 'Engineered_Shave', 'Cremo – Refreshing Mint Shave Cream')
+       ('2022-06-04', 'Engineered_Shave', 'Cremo – Refreshing Mint Shave Cream')
+       ('2022-06-09', 'Engineered_Shave', 'Cremo - Refreshing Mint Shave Cream')
+
+    4  soap/mondial-sandalo
+      evidence: Crème de rasage Mondial 1908 Bois de santal 150ml (Mondial 1908 sandalwood shaving cream, ; Mondial - Crema da Barba Sandalo con ciotola in legno - 140 ml (Mondial sandalwood shaving
+       ('2024-07-14', '35048467', 'Mondial - Sandalo - Cream')
+       ('2024-10-09', '35048467', 'Mondial - Sandalo - Cream')
+       ('2025-06-11', '35048467', 'Mondial - Sandalo - Cream')
+
+    4  soap/extro-cosmesi-caffe
+      evidence: Maker product page 'CREMA DA BARBA CAFFÈ 150 ML.' (€25.80, out of stock); photo of black 1; Retailer listing 'Crème de rasage "Caffé" EXTRO Cosmesi' (€26.90, out of stock); thumbnail
+       ('2025-06-19', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+       ('2025-07-31', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+       ('2025-10-10', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+
+    4  soap/noble-otter-barrbarr
+      evidence: BarrBarr Shave Soap – Noble Otter (maker's own product page; brand styles it 'BarrBarr'); tub reads 'Barrbarr — Shave Soap'
+       ('2025-07-31', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+       ('2025-09-03', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+       ('2025-11-22', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+
+    3  soap/coates-original-lavender
+      evidence: group photo of all six Coate's tubes; Lavender tube reads 'COATE'S ORIGINAL LAVENDER SHAVI
+       ('2016-06-09', 'beslayed', '[Coates](http://www.coatescream.com/) Original Lavender shaving cream')
+       ('2017-02-22', 'Matuhg', "Coate's Lavender Shaving Cream")
+       ('2017-03-14', 'jdubba', "Coate's Shaving Cream &mdash; *Original Lavender")
+
+    3  soap/the-art-of-shaving-oud
+      evidence: same maker+scent validated via sibling aftershave/the-art-of-shaving-oud-after-shave-balm 
+       ('2017-03-13', 'TheManWhoDoneIt', 'Art Of Shaving - Oud (Cream)')
+       ('2024-05-18', 'Impressive_Donut114', 'Art of Shaving – Oud – Cream')
+       ('2024-05-19', 'Impressive_Donut114', 'Art of Shaving - Oud - Cream')
+
+    3  soap/proraso-white
+      evidence: PRORASO (White) Shaving Soap for Sensitive Skin with Menthol Green Tea and Oatmeal
+       ('2018-08-31', 'Timotheus2443', 'Proraso White Shaving Cream')
+       ('2020-09-30', 'wonkynerddude', 'Proraso White shaving cream')
+       ('2025-06-13', 'temnomenos', 'Proraso - White\xa0 - Shaving Cream')
+
+    3  soap/d-r-harris-almond
+      evidence: D.R. Harris & Co Almond Mahogany Shaving Soap & Bowl 100g — traditional, solid white almon
+       ('2021-05-31', 'MrLamper1', 'D R Harris, Almond cream')
+       ('2022-06-20', 'MrLamper1', '[D.R. Harris - Almond - Cream](https://trythatsoap.com/collection/258/?product_type=cream)')
+       ('2022-06-20', 'BVsaPike', '[D.R. Harris - Almond - Cream](https://trythatsoap.com/collection/258/?product_type=cream)')
+
+    3  soap/d-r-harris-marlborough
+      evidence: D.R. Harris & Co Marlborough Mahogany Shaving Soap & Bowl 100g — Naked Armor (triple-mille; D.R. Harris Marlborough
+       ('2021-06-10', 'ShavingInCT', '[D.R. Harris - Marlborough - Cream](https://trythatsoap.com/collection/261/?product_type=cream)')
+       ('2025-07-19', '35048467', 'D.R. Harris - Marlborough - Cream')
+       ('2026-11-08', 'Gerry7070', 'D.R. Harris - Marlborough cream.')
+
+    3  soap/barbasol-sensitive-skin
+      evidence: The Razor Company (reputable wet-shaving retailer) collection page names "Barbasol Sensiti
+       ('2021-06-13', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+       ('2022-06-04', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+       ('2025-06-18', 'TheStallionPartThree', 'Barbasol - Sensitive Skin - Cream')
+
+    3  soap/cremo-bourbon-vanilla
+      evidence: tube reads 'CREMO ORIGINAL SHAVE CREAM BOURBON VANILLA'; 
+       ('2022-04-30', 'Zimora', 'Cremo Bourbon Vanilla shave cream')
+       ('2022-06-04', 'Zimora', '[Cremo - Bourbon - Cream](https://trythatsoap.com/collection/1651/?product_type=cream)')
+       ('2022-06-04', 'Eructate', 'Cremo - Bourbon Vanilla - Cream')
+
+    3  soap/bolero-men-s-after-shave-lotion-cedar-wood-eucalyptus
+      evidence: same maker+scent validated via sibling aftershave/bolero-men-s-after-shave-lotion-cedar-wo
+       ('2022-06-04', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+       ('2023-07-28', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+       ('2024-06-05', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+
+    3  soap/crabtree-evelyn-west-indian-lime
+      evidence: Crabtree & Evelyn West Indian Lime Shaving Cream 100g listed InStock at 28.03 GBP — primar; maker-era West Indian Lime mens collection listing includes "Shave Soap in a Bowl 100g ($2
+       ('2022-12-27', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+       ('2026-06-03', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+       ('2026-10-14', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+
+    3  soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml
+      evidence: Proraso - Shaving Soap in a Bowl, Sensitive Skin, 5.2 oz (150 ml); Maker's own US store: 'Shaving Soap in a Bowl for Sensitive Skin' 5.2 oz, in stock; white/
+       ('2024-06-12', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+       ('2024-10-10', 'KerblimeySkal', 'Proraso - Shaving Cream Tube: Sensitive Skin')
+       ('2025-06-13', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+
+    3  soap/ariana-evans-ariana-evans-60s
+      evidence: validated via sibling aftershave/ariana-evans-60-s-cologne-aftershave-splash-100ml
+       ('2025-04-27', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+       ('2025-04-28', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+       ('2026-10-26', 'OutlawDan86', 'Ariana & Evans - 60s Cologne Shaving Cream')
+
+    3  soap/catie-s-bubbles-m-nage-lavande
+      evidence: validated via sibling aftershave/catie-s-bubbles-m-nage-lavande
+       ('2025-05-14', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+       ('2025-05-27', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+       ('2026-06-04', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+
+    3  soap/aveeno-therapeutic-shave-gel
+      evidence: Aveeno Active Naturals Skin Relief Shave Gel product page (well.ca, Canadian health/beauty
+       ('2025-06-15', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+       ('2025-06-18', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+       ('2025-06-18', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+
+    3  soap/spearhead-shaving-company-black-watch
+      evidence: Seaforth! | Black Watch Shaving Soap
+       ('2025-09-30', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+       ('2025-11-29', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+       ('2026-01-15', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+
+    3  soap/catie-s-bubbles-greek-fire
+      evidence: ; SOTD photo: open blue tub, black lid clearly readable as 'RAZOR & BRUSH (EST. 2010)' + 'GR
+       ('2026-01-17', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+       ('2026-03-23', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+       ('2026-06-18', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+
+    3  soap/proraso-rinfrescante-balm
+      evidence: same maker+scent validated via sibling aftershave/proraso-rinfrescante-balm (photo evidenc
+       ('2026-05-26', 'arcaderehab', 'Proraso - Rinfrescante - Cream')
+       ('2026-07-24', 'arcaderehab', 'Proraso Rinfrescante Cream')
+       ('2026-09-15', 'arcaderehab', 'Proraso - Rinfrescante - Cream')
+
+    3  soap/chicago-grooming-co-smoke-on-the-water
+      evidence: Smoke on the Water Shaving Soap; 
+       ('2026-06-15', 'hugbckt', 'Chicago Grooming Co. - Smoke on the Water (Cream)')
+       ('2026-07-01', 'Just_Bit2698', 'Chicago Grooming  - Soap On The Water - Cream')
+       ('2026-10-18', '_walden_', 'Chicago Grooming Co. - Smoke on the Water - Cream')
+
+    2  soap/st-james-of-london-lavender-geranium
+      evidence: tube reads 'LAVENDER & GERANIUM SENSITIVE SKIN SHAVING CREAM St James of London'
+       ('2018-01-14', 'Mesingw', 'St. James of London Lavender Geranium Shave Cream (sample)')
+       ('2018-06-21', 'Zosomeone', 'St. James of London Lavender &amp; Geranium | [St. James of London - Lavender &amp; Geranium - Cream](https://trythatsoap.com/collection/776/?product_type=cream)')
+
+    2  soap/captain-s-choice-sandalwood
+      evidence: Captain’s Choice - Sandalwood; Captain’s Choice – Sandalwood
+       ('2019-01-30', 'Old_Hiker', 'Captain’s Choice - Sandalwood cream')
+       ('2026-06-12', 'mpark6288', 'Captain’s Choice - Sandalwood - Cream')
+
+    2  soap/taylor-of-old-bond-street-st-james
+      evidence: Retailer product page: 'Taylor of Old Bond Street, St. James Shaving cream' 150g, St. Jame
+       ('2020-06-21', 'Lloyd--Christmas', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+       ('2022-06-29', 'imblasted', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+
+    2  soap/taylor-of-old-bond-street-coconut
+      evidence: ; Product listing: "Taylor of Old Bond Street Coconut Shaving Cream 150g", Regular price $29
+       ('2020-06-22', 'mammothben', '[Taylor of Old Bond Street - Coconut - Cream](https://trythatsoap.com/collection/498/?product_type=cream)')
+       ('2022-06-13', 'luvmy07subie', 'Taylor of Old Bond Street - Coconut - Cream')
+
+    2  soap/st-james-of-london-mandarin-patchouli
+      evidence: ; Maker product page: 'Mandarin & Patchouli Shave Cream Jar', 5.07 oz / 150ml double-wall gl
+       ('2022-11-18', 'MrNemo636', 'St James of London - Mandarin and Patchouli Shaving Cream')
+       ('2022-12-06', 'MrNemo636', 'St. James of London - Mandarin & Patchouli Shave Cream')
+
+    2  unverified/soap/ariana-evans-sandalwood
+      evidence: 
+       ('2025-07-15', '35048467', 'Ariana and Evans - Sandalwood - Cream')
+       ('2026-02-12', 'frankieIVfingers', 'Ariana & Evans - Sandalwood - Cream')
+
+    2  soap/stirling-soap-co-scots-pine-sheep
+      evidence: Scots Pine Sheep - Shave Soap — Stirling Soap Co. (maker's own page); 
+       ('2025-07-16', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+       ('2025-07-25', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+
+    2  soap/noble-otter-orbit
+      evidence: Noble Otter Orbit Shave Soap 4oz | The Razor Company
+       ('2025-07-24', 'mpark6288', 'Noble Otter - Orbit - Cream')
+       ('2025-07-26', 'mpark6288', 'Noble Otter - Orbit - Cream')
+
+    2  soap/noble-otter-hamam
+      evidence: Hamam Shave Soap – Noble Otter (maker's page TITLES it 'Hamam'; the page body and URL slug; Noble Otter Hamami Shave Soap 4oz | The Razor Company (retailer titles it 'Hamami'; The En
+       ('2025-11-10', 'mpark6288', 'Noble Otter - Hamami - Cream')
+       ('2025-11-11', 'mpark6288', 'Noble Otter - Hamami - Cream')
+
+    2  soap/catie-s-bubbles-colonia
+      evidence: Catie’s Bubbles - Colonia - Soap; Catie's Bubbles - Colonia - Soap
+       ('2026-02-15', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+       ('2026-03-07', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+
+    2  soap/taylor-of-old-bond-street-tobacco-leaf
+      evidence: Ulta Beauty brand page lists "Taylor of Old Bond Street Tobacco Leaf Traditional Wet Shavi
+       ('2026-05-29', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+       ('2026-10-20', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+
+    1  soap/taylor-of-old-bond-street-natural
+      evidence: Taylor of Old Bond Street Natural Shaving Cream 150g — The English Shaving Company (in sto
+       ('2016-06-12', 'STG210', 'TOBS natural shave cream')
+
+    1  soap/taconic-shave-tequila-lime
+      evidence: sample tub reads 'Taconic Shave TEQUILA LIME'
+       ('2017-06-14', 'Eric--M', 'Teconic Tequila Lime shaving cream')
+
+    1  soap/elvado-lake-of-the-woods
+      evidence: Razor Emporium: 'Elvado Brush & Brushless Shaving Cream - Lake of the Woods', SKU Elvado00
+       ('2018-01-21', 'absolut247', 'Elvado - Lake of the Woods Shaving Cream')
+
+    1  soap/kool-monsoon
+      evidence: Established learner fact: 'Kool' = Kool Shave Cream (Bangladeshi brand; 'Kool 3D', 'Frosty
+       ('2018-06-13', 'iamsms', 'Kool Shave Cream \\- Monsoon | Kool Shave Cream \\- Monsoon')
+
+    1  soap/catie-s-bubbles-blug-re
+      evidence: validated via sibling aftershave/caties-bubbles-blugere
+       ('2020-06-04', 'verdadkc', 'Caties Bubbles - Blugère - cream')
+
+    1  soap/midnight-two-the-study
+      evidence: tub lid reads 'MIDNIGHT & TWO THE STUDY SHAVING SOAP'
+       ('2020-06-22', 'Zosomeone', '[Midnight &amp; Two - The Study - Cream](https://trythatsoap.com/collection/769/?product_type=cream)')
+
+    1  soap/gentlemans-face-care-club-bergamot-neroli
+      evidence: maker product page 'Shaving Cream – Bergamot & Neroli', £10.49, 150ml pot, InStock, 5.00/5
+       ('2022-01-07', 'Scorpio93x', 'Gentleman face care club - bergamot & neroli shaving cream')
+
+    1  soap/scottish-beard-after-shave
+      evidence: same maker+scent validated via sibling aftershave/scottish-beard-after-shave (photo eviden
+       ('2022-02-04', 'djundjila', 'Scottish Beard Shaving Cream')
+
+    1  soap/gillette-venus-pure-deep-sea-minerals
+      evidence: tube reads 'PURE by Venus DEEP SEA MINERALS SHAVE CREAM'
+       ('2022-06-04', 'RedMosquitoMM', 'Gillette Venus - PURE Deep Sea Minerals Shave Cream')
+
+    1  soap/st-james-of-london-sandalwood-and-bergamot
+      evidence: ; 
+       ('2022-06-09', 'grindermonk', 'St James of London - Sandalwood & Bergamot Shave Cream')
+
+    1  soap/the-art-of-shaving-after-shave-balm-unscented
+      evidence: same maker+scent validated via sibling aftershave/the-art-of-shaving-after-shave-balm-unsc
+       ('2022-06-09', 'Jimtasticness', 'Art of Shaving - Shaving Cream unscented')
+
+    1  soap/elvado-pacific-coast-kahuna
+      evidence: tub reads 'Elvado Pacific Coast Kahuna'
+       ('2022-06-28', 'hugbckt', '[Elvado - Pacific Coast Kahuna - Cream](https://trythatsoap.com/collection/914/?product_type=cream)')
+
+    1  soap/extro-cosmesi-fra-rinik
+      evidence: New England Shaving Company (US wet-shaving retailer) product listing "Extro - FraRinik Sh
+       ('2022-06-30', 'Teufelskraft', 'Extró Cosmesi - *FraRinik* - shaving cream')
+
+    1  soap/extro-cosmesi-pirata
+      evidence: maker store page lists 'crema da barba pirata 150 ml' — shaving cream with royal jelly and
+       ('2022-10-24', 'Sensitive-Jump-3041', 'Extro Cosmesi – Pirata – Shaving Cream')
+
+    1  soap/mastro-miche-peach-and-ice
+      evidence: ; packet label reads 'MASTRO MICHE PEACH AND ICE'
+       ('2022-10-27', 'Tondere', "Mastro Miche' - Peach & Ice - Cream")
+
+    1  soap/carnavis-richardson-porch-drinks
+      evidence: [Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Soap](https://trythatsoap.com/coll; [Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Soap](https://trythatsoap.com/coll
+       ('2022-11-17', 'J33pGuy13', "[Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Cream](https://trythatsoap.com/collection/742/?product_type=soap)")
+
+    1  soap/catie-s-bubbles-luxury-shaving-soap-samples-2oz
+      evidence: Catie's Bubbles Luxury Shaving Soap Samples, 2oz
+       ('2022-11-18', 'Old_Hiker', 'Catie’s Bubbles - Maggard Meet Exclusive luxury shaving cream')
+
+    1  soap/macduffs-soap-company-morning-ritual
+      evidence: Macduffs Soap Company | Morning Ritual
+       ('2024-05-01', 'J33pGuy13', 'MacDuffs Soap Co. - Morning Ritual - - Cream')
+
+    1  soap/pacific-shaving-co-caffeinated-after-shave
+      evidence: same maker+scent validated via sibling aftershave/pacific-shaving-co-caffeinated-after-sha
+       ('2024-06-12', 'Impressive_Donut114', 'Pacific Shaving – Caffeinated Shave Cream')
+
+    1  soap/summer-break-soaps-valedictorian
+      evidence: Valedictorian Shaving Soap; tub reads 'Summer Break Valedictorian Shaving Soap' beside Valedictorian aftershave bottle
+       ('2024-09-18', 'InfernalInternal', 'Summer Break Soaps - Valedictorian - Cream')
+
+    1  soap/nanny-s-silly-soaps-moroccan-sands
+      evidence: small tub label reads 'NSS MOROCCAN'
+       ('2025-06-25', 'TheStallionPartThree', 'Nanny’s Silly Soaps - Moroccan Sands - Cream')
+
+    1  soap/noble-otter-neon-sun
+      evidence: Noble Otter Neon Sun Shave Soap 4oz | The Razor Company — Limited Edition; NO Neon Sun
+       ('2025-07-10', 'mpark6288', 'Noble Otter - Neon Sun - Cream')
+
+    1  soap/noble-otter-monarch
+      evidence: Monarch Shave Soap – Noble Otter (maker's own product page)
+       ('2025-07-21', 'mpark6288', 'Noble Otter - Monarch - Cream')
+
+    1  soap/barrister-and-mann-samhain
+      evidence: Beard & Blade retailer product page — Barrister and Mann Samhain Shaving Soap 118ml, Limit
+       ('2025-12-11', 'FireDragonMonkey', 'Barrister and Mann - Samhain - Cream')
+
+    1  unverified/soap/warrior-kingdom-shaving-cream-peppermint-eucalyptus
+      evidence: 
+       ('2025-12-20', 'schontzm', 'Warrior Kingdom Shaving Cream - Peppermint Eucalyptus')
+
+    1  soap/catie-s-bubbles-verdigris-premium
+      evidence: Catie’s Bubbles | Verdigris Premium Shaving Soap
+       ('2026-05-06', 'brokenjaw622', 'Catie’s Bubbles  - Verdigris  - Cream')
+
+    1  soap/chicago-grooming-co-bonaire
+      evidence: Bonaire Shaving Soap
+       ('2026-05-11', 'brokenjaw622', 'Chicago Grooming CO - Bonaire Cream - Cream')
+
+    1  soap/chicago-grooming-co-montrose-beach
+      evidence: Montrose Beach Shaving Soap; 
+       ('2026-05-14', 'snoo-ting', 'Chicago Grooming Co. - Montrose Beach - Cream')
+
+    1  soap/fine-accoutrements-american-blend
+      evidence: same maker+scent validated via sibling aftershave/fine-accoutrements-american-blend (photo
+       ('2026-05-19', 'frankieIVfingers', 'Fine Accouterments - American Blend - Cream')
+
+    1  soap/black-ship-grooming-co-anne-bonny
+      evidence: Anne Bonny
+       ('2026-06-06', 'brokenjaw622', 'Black Ship Grooming Co - Anne Bonny - Cream')
+
+    1  unverified/soap/osma-tradition-shaving-cream-citrus
+      evidence: 
+       ('2026-06-27', 'Just_Bit2698', 'Osma Tradition Shaving Cream - Citrus')
+
+    1  soap/black-ship-grooming-co-ghost-ship
+      evidence: tub reads 'GHOST SHIP' and 'BLACK SHIP Grooming Co' (sheet0 cell8); 
+       ('2026-07-14', 'RedMosquitoMM', 'Black Ship Grooming Co. - Ghost Ship - Shaving Cream Soap')
+
+    1  soap/big-als-citron
+      evidence: tub lid reads "Big Al's Shaving Soap" and 'Citron'
+       ('2026-10-06', 'Tarpondoc', 'Big ALS - Citron - Cream')
+
+    1  soap/cremo-original-moisturizing-classic-formula
+      evidence: tube reads 'CREMO SHAVE CREAM ORIGINAL MOISTURIZING CLASSIC FORMULA'
+       ('2026-10-11', 'arcaderehab', 'Cremo - Original Moisturizing Classic Formula - Cream')
+
+    1  soap/cella-extra-pro-riserva-fresco
+      evidence: Retailer product page: Cella Milano Extra Pro Riserva Fresco 300ml professional shaving cr
+       ('2026-10-13', 'plathrop01', 'Cella Professionale Riserva Fresco shaving cream')
+
+entries with literal-cream matches: 140 of 140
+saved c244_census2.json

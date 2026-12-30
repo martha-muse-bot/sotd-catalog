@@ -1,0 +1,13 @@
+== bm_products.json: old 98 products / new 98
+  flips: 0
+  B&M available: 56/98
+== cl_products.json: old 12 products / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+== wwbw_products.json: old 118 products / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 products / new 250
+  flips: 0
+== st_p2.json: old 250 products / new 250
+  flips: 0

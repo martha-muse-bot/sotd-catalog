@@ -1,0 +1,29 @@
+== NA retry ==
+nakedarmor_products_2026-11-24ej_p6.json attempt 1: HTTP 403 9116B json=no
+nakedarmor_products_2026-11-24ej_p6.json attempt 2: HTTP 000 0B json=no
+nakedarmor_products_2026-11-24ej_p6.json attempt 3: HTTP 403 6382B json=no
+FAILED: nakedarmor_products_2026-11-24ej_p6.json after 3 attempts
+nakedarmor_products_2026-11-24ej_p7.json attempt 1: HTTP 403 7747B json=no
+nakedarmor_products_2026-11-24ej_p7.json attempt 2: HTTP 403 9120B json=no
+nakedarmor_products_2026-11-24ej_p7.json attempt 3: HTTP 403 9106B json=no
+FAILED: nakedarmor_products_2026-11-24ej_p7.json after 3 attempts
+== Maggard retry ==
+maggardrazors_products_2026-11-24ej_p1.json attempt 1: HTTP 403 5037B json=no
+maggardrazors_products_2026-11-24ej_p1.json attempt 2: HTTP 000 0B json=no
+maggardrazors_products_2026-11-24ej_p1.json attempt 3: HTTP 000 0B json=no
+FAILED: maggardrazors_products_2026-11-24ej_p1.json after 3 attempts
+Maggard p1 FAILED again - skipping p2-p14
+== VALIDATE ej ==
+files: 10
+bad: none
+validate exit: 1
+306385 barristerandmann_products_2026-11-24ej.json
+102323 battlebrothers_products_2026-11-24ej.json
+213747 blackshipgroomingco_products_2026-11-24ej.json
+29443 chatillonlux_products_2026-11-24ej.json
+349464 houseofmammoth_products_2026-11-24ej.json
+1317084 nakedarmor_products_2026-11-24ej_p1.json
+1256123 nakedarmor_products_2026-11-24ej_p2.json
+954865 nakedarmor_products_2026-11-24ej_p3.json
+1343999 nakedarmor_products_2026-11-24ej_p4.json
+1538528 nakedarmor_products_2026-11-24ej_p5.json

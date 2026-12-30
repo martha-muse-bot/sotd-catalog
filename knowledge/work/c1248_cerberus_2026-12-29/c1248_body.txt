@@ -1,0 +1,56 @@
+numbers present: [1, 2, 4, 5, 6, 7, 8, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 2, 5, 6, 7, 8, 9, 12, 13, 14, 15, 17, 18]
+missing in 1..max: [3, 11]
+
+=== BODY of first listing ===
+Cerberus As the latest work from OUMO Lab, Cerberus remains in active development and refinement. Yet it already carries a high degree of maturity. The final tuning will be completed through real-world feedback from users around the globe. A new structure Cerberus is a reimagining of the shaving brush itself. It uses a multi-knot structure to enhance performance, breaking away from the conventional single-knot design. The concept was conceived years ago, but long remained impossible to realize due to limitations in machining precision. With upgraded equipment and evolving craftsmanship at OUMO, precision CNC machining has made the complex structure achievable — and an idea born years ago has finally been realized as a finished product. On the experience We make no performance claims, so as not to bias your judgment with preconceived expectations. Cerberus is meant to be experienced firsthand. Unlike other OUMO products, Cerberus does not currently offer custom adjustment of knot size or loft. Each Cerberus will be set with the loft we determine best suited to its structure before it ships. Specifications and knots All three openings currently measure 15mm in diameter. The following knots are available: Manchuria Tyrant Origin Zhuque Kirin Emperor Silk On lead time Cerberus remains internally classified as an experimental-grade product. After you place an order, the required knots are individually made and tuned, which is why the lead time is approximately 15 business days. If your order coincides with the Chinese New Year holiday, the lead time will be extended considerably — our holiday closure runs approximately 16–20 days. Please take this production window into full consideration before ordering.
+
+=== variant options ===
+option1 ['Emperor', 'Kirin', 'Manchuria', 'Origin', 'Silk', 'Tyrant', 'Zhuque']
+option2 ['Bulb', 'Fan']
+option3 ['2', '4', '5']
+
+=== variant titles sample ===
+  Manchuria / Bulb / 2 250.76 True
+  Manchuria / Bulb / 4 250.76 True
+  Manchuria / Bulb / 5 250.76 True
+  Manchuria / Fan / 2 250.76 True
+  Manchuria / Fan / 4 250.76 True
+  Manchuria / Fan / 5 250.76 True
+  Tyrant / Bulb / 2 358.78 True
+  Tyrant / Bulb / 4 358.78 True
+
+=== do all 29 share identical variant sets? ===
+oumo-lab-cerberus-beacon-tower-2 identical-variants
+oumo-lab-cerberus-beacon-tower-4 identical-variants
+oumo-lab-cerberus-beacon-tower-5 identical-variants
+oumo-lab-cerberus-beacon-tower-6 identical-variants
+oumo-lab-cerberus-beacon-tower-7 identical-variants
+oumo-lab-cerberus-beacon-tower-8 identical-variants
+oumo-lab-cerberus-beacon-tower-10 identical-variants
+oumo-lab-cerberus-beacon-tower-12 identical-variants
+oumo-lab-cerberus-beacon-tower-13 identical-variants
+oumo-lab-cerberus-beacon-tower-14 identical-variants
+oumo-lab-cerberus-beacon-tower-15 identical-variants
+oumo-lab-cerberus-beacon-tower-16 identical-variants
+oumo-lab-cerberus-beacon-tower-17 identical-variants
+oumo-lab-cerberus-beacon-tower-18 identical-variants
+oumo-lab-cerberus-beacon-tower-19 identical-variants
+oumo-lab-cerberus-beacon-tower-20 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-2 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-5 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-6 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-7 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-8 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-9 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-12 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-13 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-14 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-15 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-17 identical-variants
+oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-18 identical-variants
+
+=== images count === 4
+first image src: https://cdn.shopify.com/s/files/1/0610/4586/6737/files/DSC7542.jpg?v=1798101025
+
+=== tags across all === ['Cerberus']
+=== product_type across all === ['']

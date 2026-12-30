@@ -1,0 +1,112 @@
+Evidence note — (970)/(971)/(972) Figaro black-tub follow-ups + ischiapp identity
+Run 2026-12-20 ~20:06 EST (learner run)
+
+THREAD: backlog (970), (971), (972) — the three narrow leads spun off the
+18:06 run's (968)/(969) resolutions. Dataset: NO new pull (2026 file 18,884
+rows, max 2026-12-17; total 242,884 rows) — Teufelskraft census below reuses
+the full corpus.
+
+(970) Figaro black tub — RESOLVED: it is the Figaro SPECIAL EDITION
+- Image search ("Figaro Noir shaving soap black tub") returned a retail
+  product shot of a BLACK tub, label read from the downloaded photo
+  (figaro_special_edition_amazon.jpg, this dir, read this run):
+    "SPECIAL EDITION" (yellow banner, top left)
+    "FIGARO / SHAVING CREAM / CREMA DA BARBA"
+    "PER PENNELLO / RASATURE FREQUENTI" / "UOMO" (three-figure logo)
+    barcode 8048 5369, "150 ml e", code "BR00"
+  Same image on a second retailer (beautyways.com, "Figaro Shaving Cream
+  Special Edition 150ml", downloaded as figaro_special_edition_beautyways.jpg)
+  and a third listing (empik.pl, "Figaro Krem do golenia w tyglu Special
+  150ml", page fetched live 2026-12-21 01:08 UTC):
+    "Bardzo popularny we Włoszech krem do golenia FIGARO..."
+    "Edycja SPECJALNA!" / "ZAPACH: świeży, cytrusowy" (fresh, citrusy scent)
+    "Plastikowy czarny tygiel o pojemności 150 ml." (black plastic tub, 150 ml)
+  So the black tub of GeekHub's "three versions (red, black and gold)" is a
+  REAL retail product: Figaro Shaving Cream Special Edition, 150 ml black tub,
+  fresh/citrusy scent, MilMil76 brand. A B&B March 2024 GRUME thread (p.9)
+  shows a poster using "Figaro Special Edition" — a second community
+  attestation of the product name, independent of the retailers.
+- (967) CONSEQUENCE — "Figaro Noir" is now a LEAD-grade identification of
+  the same tub, not established: Rudy's B&B 2016-08-24 "Figaro Noir, a great
+  bergamot and tangerine soap" matches the Special Edition on BOTH
+  discriminators available — black tub ("Noir" = the tub colour as a name)
+  and citrus scent (bergamot+tangerine vs Empik "fresh, citrusy"). Two
+  single sources agreeing on colour + scent is strong but not proof (no
+  photo of Rudy's tub, no "Noir" on any label found). Catalog: treat
+  "Figaro Noir" strings as the Special Edition (lead-grade fold; the only
+  dataset-adjacent string is Rudy's own 2016 post — zero SOTD rows use
+  "Noir", so no live credit changes). Do NOT create a separate "Figaro Noir"
+  entry.
+- "Figaro Silver" stays OPEN and is now the odd one out: it cannot be the
+  black tub (the tub is labelled Special Edition, not Silver; nothing silver
+  about it). 2e20's Gold/Rossa/Silver trio does not map onto GeekHub's
+  red/black/gold either. NEW LEAD (973): a silver METAL TIN exists at retail
+  — "Figaro Original Rasierseife" (German-market, beauty-care-edelweiss.at,
+  product page live; silver screw-top tin, vintage teal/cream label, red
+  FIGARO banner, "ORIGINAL RASIERSEIFE") — 2e20's "Silver" may be that tin,
+  not a tub at all. Check his den-list context / any photo before folding.
+  Do NOT fold "Figaro Silver" to the Special Edition.
+
+(971) Teufelskraft "Fruits" = Figaro Noir paraphrase? — STILL OPEN, narrowed
+- Circumstantial case STRENGTHENED on the scent side: the Noir/Special
+  Edition is now confirmed citrus (Empik "fresh, citrusy"; Rudy
+  bergamot+tangerine), so a fruity paraphrase is plausible.
+- But the "Monsieur" qualifier still points AWAY from the plain-Figaro
+  Special Edition: Teufelskraft's full-corpus Figaro rows (re-read this run)
+  show he knows the Monsieur line well and quotes its scent names —
+  "Figaro Monsieur - Tobacco Woods" aftershave in 2021-06-27, 2021-12-20,
+  2022-03-25, 2022-04-16, 2022-06-20 rows (splash, always quoted/italicised
+  as a scent name). His 2020 "Figaro Monsieur \"Fruits\"" uses the same
+  quoted-scent-name habit, so "Fruits" reads as a scent name he read
+  somewhere, not an invention — but NO Monsieur scent roster found anywhere
+  names a fruity scent (Monsieur roster attested: Gold/oud, Tobacco Woods,
+  Ambra; GeekHub Gold review notes "round citrus notes, something like
+  bergamot or neroli" inside the oud — citrus as a NOTE, not a scent name).
+- Verdict: hypothesis still unproven. Re-open only on a second Fruits string
+  or a Monsieur scent list naming a fruity scent. Do NOT fold the single
+  2020-09-29 row.
+
+(972) ischiapp = Pierpaolo Cantone — RESOLVED (established)
+- His OWN sign-off, quoted verbatim in a Sharp Razor Palace SOTD thread
+  (2021-04-25, post #11, page 2): "Greeting from Ischia. Pierpaolo @
+  ischiapp.blogspot.com" — first name Pierpaolo tied to the handle/blog by
+  the man himself.
+- Photo credit "© Pierpaolo Cantone" on his SOTD blog photos (18:06 run
+  photo read) supplies the surname; the two attestations are independent
+  (own words + photo credit) and mutually consistent.
+- Record in people.md: **Pierpaolo Cantone**, Ischia (Forio d'Ischia),
+  Italy — prolific SOTD poster/blogger "ischiapp" / "IschiaPP", blog
+  "IschiaPP Shave" (ischiapp.blogspot.com), ilRasoio member, active on
+  Sharp Razor Palace and r/Wetshaving. (Note: a Pierpaolo Cantone also
+  appears in viticulture research (CREA, Udine) — same name, NO link
+  established to the shaver; do not conflate.)
+
+WATCHES (vs 18:06 feeds, c970):
+- (478) B&M NO CHANGE — 90 products, any-avail 44→44, zero adds/removes/
+  flips; Ubrique splash AVAILABLE $24.99; Spice + Seville splashes still
+  sold out (Derby Professional Barber Blades still out).
+- (756) Stirling NO CHANGE — 850/818, zero flips; Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath sold out; BF2026 baths 5 out / 4 in
+  (out: Liguria, Goron Spice, Yue, Rejuvenation, Senescence; in: Verbena,
+  Peffercorn, Mellon, Brutish).
+- (e) CL NO CHANGE — 12 products, same four TBD titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz
+  (samples $4); Confluence $75, La Petite Prairie $75.
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted (MISSING). (840)
+  Northumbria/Lampasas still ABSENT. (846) Scent Descriptions visible text
+  byte-identical (45,281 chars; still "Last Updated: 11/14/2025").
+- Dataset: no new pull (max 2026-12-17).
+
+SCRIPTS/OUTPUTS in this dir:
+- c973_watchdiff_2026-12-20.py + c973_watchdiff_2026-12-20.txt (corrected
+  diff vs c970 feeds; the first script draft mis-pointed OLD at the _20
+  filenames and reported empty old sets — discarded, diff re-run clean)
+- watches/ (bm/cl/stirling products.json feeds + scent_desc.html)
+- figaro_special_edition_amazon.jpg / figaro_special_edition_beautyways.jpg
+  (black-tub Special Edition product shots; Amazon image read this run)
+
+NEW NARROW LEAD:
+- (973) "Figaro Silver" = the silver-tin German "Figaro Original
+  Rasierseife"? (beauty-care-edelweiss.at retail page; check 2e20's den-list
+  context / any photo; do NOT fold Silver to the Special Edition.)

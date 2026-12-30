@@ -1,0 +1,139 @@
+# Run 2026-12-27 ~21:06 CST — (1185) TFS maker codes "P-671" / "T-671": full-catalogue label census
+Thread pulled: backlog (1185) — TFS code letters: "T-671" (5.11) vs "P-671" (Domino): what do T/P denote, and are there other letter codes in the TFS catalogue?
+Standing watch rechecked: (1155) B&M .js re-sweep only (CL/WWBW/Stirling done 19:06, 2 h ago).
+
+## (1185) RESOLVED as far as text/web routes go — census complete, letter meaning UNPINNED [catalog]
+Method: every TFS label in the current 40-product catalogue was read off the
+distributor/retailer product images (Rasoigoodfellas CDN, cdn.d-tech-srl.com;
+33 images saved in this dir). RG brand page + BU category page (exclusive
+worldwide distributor) live-read 2026-12-28 03:08–03:21 UTC; RG/BU product
+pages for V, Domino, 5.11, Credenal read live; dataset strict census
+(~5M rows, sotd_2016–2026_full.json); web searches EN + IT ×4.
+
+### The census — exactly TWO codes exist in the whole catalogue
+- **P-671:** Domino (soap + AS), V (soap + AS), Soap Opera Credenal (soap + AS).
+  Read off the labels: Domino soap/AS "P-671" top-centre; V soap/AS "P-671"
+  top-centre; Credenal soap "P-671" bottom-centre, AS "P-671" bottom-centre.
+  Trade names: RG "Domino formula P-671" / "V formula P-671"; BU "Domino
+  P-671 formula" / "V P-671".
+- **T-671:** 5.11 (soap + AS). Read off the La Barbería images 19:06 run
+  (tfs_511_soap.webp / tfs_511_as.webp, c1181 dir); RG 5.11 soap page
+  carries NO code in its text — label-only.
+- **No letter-number code on any other TFS product** (label-read this run):
+  Calypso soap+AS, Yolo soap+AS, Stupefacente soap+AS, Kathmandu soap+AS
+  (label carries "2024" in the same top slot), 80th soap+AS, 75th soap+AS,
+  Torino Forti Sensazioni soap+AS, Barbose Mattino/Pomeriggio/Sera soap+AS,
+  Vecchia Torino soap/AS/EdP ("dal 1945" in the slot), Annuendo soap,
+  Saturno AS, witch hazel, almond cream 125 ml + 1 kg panetto, Soap Opera
+  travel kit. AS census: 10 of 16 AS labels read (Domino, V, 5.11, Credenal,
+  FSZ, Calypso, Kathmandu, 75th, Yolo, Saturno); the 6 unread AS
+  (Stupefacente, 80th, Barbose x3, Vecchia) mirror their code-free soaps'
+  artwork in the same design family — recorded as sampled, not fully read.
+- **Posters never cite the codes:** strict dataset grep (P-671|T-671|P 671|
+  T 671|P671|T671|Domino P|V P-671) over ~5M rows = 2 hits, both false
+  positives ("domino playing gentlemen", 2019; B&B URL "#post-6713036",
+  2021). The codes live only on labels + trade copy, never in SOTD strings.
+
+### What the code is NOT (elimination, established)
+- **NOT the soap base.** Domino and 5.11 share an IDENTICAL base INCI
+  (Aqua, Stearic Acid, Cocos Nucifera Oil, Ricinus Communis Seed Oil,
+  Parfum, Potassium Hydroxide, Juglans Regia Seed Oil / Hydrogenated
+  Vegetable Oil / Tocopherol [Walnut Butter], Oryza Sativa Bran Oil,
+  Calamine, Sodium Hydroxide — RG Domino page + BU Domino page, verbatim
+  agreement; 5.11 RG page identical except parfum allergens) yet carry
+  different letters (P vs T). Conversely V and Credenal share P-671 with
+  Domino on DIFFERENT bases: V = rosehip oil + white castor oil + coconut
+  oil + calamine (RG V page + BU V page, two-source); Credenal = peach
+  butter + mango butter + witch hazel extract + argan + castor + coconut,
+  NO walnut/rice-bran/calamine (RG Credenal page full INCI).
+  NOTE: RG's per-product "formula" prose CONTRADICTS itself — Domino's
+  page ("Le materie prime della formula P-671" = walnut/rice-bran) vs V's
+  page ("La formula P-671 impiega olio di rosa mosqueta...") describe
+  different bases under the same code. RG copy is generated per product;
+  trust the INCI lists, not the prose headers.
+- **NOT the fragrance.** Four different scent pyramids across two codes:
+  Domino osmanthus/green bergamot / patchouli / amber+precious woods
+  (chypre; RG + BU agree); V floral + woody families only, no pyramid
+  found (RG + BU); Credenal amber/sandalwood/juniper berries/ginger/
+  petit grain/rosemary (RG); 5.11 fruity-floral-spicy (RG + La Barbería
+  agree). No shared fragrance.
+- **NOT an era marker.** P-671 products cluster COD 02036–02296 (V, Credenal
+  AS 02210, Domino) but FSZ (COD 02470, no code) sits between them and
+  5.11 (02715); no clean era split.
+- The code IS a scent-line marker: identical on a scent's soap and AS
+  (all four scents confirmed on both formats). The trade (RG + BU) calls
+  it a "formula" in product names — i.e. TFS's own formula name for the
+  scent line — but its contents are neither the base recipe nor the scent.
+
+### Letter meaning: UNPINNED
+No maker, distributor, retailer, forum, or database source expands P or T
+or explains 671. Web searches (EN/IT, "formula P-671", "P-671"/"T-671" +
+Tcheon Fung Sing) return only retailer listings; zero forum discussion
+(B&B/DFS search rounds return TFS-thread noise only); maker site
+tcheonfungsing.com DNS-dead; Wayback has one placeholder homepage capture
+only (2024-11-16). Hypotheses considered and NOT adopted: base (refuted
+above), fragrance (refuted above), theme (V and 5.11 are BOTH Guy Fawkes
+themed yet differ in letter), era (refuted above), perfumer initial /
+supplier code (no source names any TFS perfumer or fragrance supplier).
+Residual routes: maker-direct (TFS socials/email — live-browser job),
+a TFS label back-panel photo showing a longer code/registration string.
+Do NOT cite any letter expansion until one lands.
+
+### Catalog guidance [catalog]
+- "Domino P-671", "V P-671", "5.11 T-671" are the trade's full names; the
+  code is part of the product name in RG/BU/TESC listings. Bare "Domino"
+  folds to Domino P-671 (already recorded). Bare "V" is AMBIGUOUS — never
+  fold a bare "V" string to V P-671 without a TFS marker (zero dataset
+  rows for V P-671 in any case; watch-only).
+- NEVER treat P-671/T-671 as a base tag or a fragrance tag: a future
+  "X P-671" string would NOT imply Domino's base or scent. The code
+  identifies only these four products.
+- V identity (new): "V" is a V for Vendetta-themed scent — Guy Fawkes mask
+  figure on the label, quote "...non c'è che da guardarsi allo specchio"
+  ("...there's nothing to do but look at yourself in the mirror"), floral
+  + woody, P-671. EANs: soap 8004214002036 (COD 02036), AS 8004214002043
+  (COD 02043). Zero dataset rows; watch-only. Thematic link to 5.11 (Guy
+  Fawkes Night, 5 November) noted — same theme, different code letter.
+- Credenal soap EAN/COD still unpinned (AS 8004214002210 / COD 02210
+  known; soap COD not on RG/BU pages read) — new lead (1188).
+- V full pyramid unpinned (families only: Floral, Woody) — new lead (1187).
+- Domino/5.11 base equivalence recorded: same INCI except parfum
+  allergens (Domino: Linalool; 5.11: Coumarin, Pogostemon Cablin Oil,
+  Tetramethyl Acetyloctahydronaphthalenes, Vanillin). Base = walnut butter
+  + coconut + castor + rice bran + calamine.
+- Annuendo base (bonus label read): "nuova formula LANOLINA e BURRO DI
+  KARITÉ" (lanolin + shea butter) — a fourth TFS base family; EAN
+  8004214000896 (BU). 75th soap label typo noted: "150ml e 1,69 oz"
+  (should be 5 oz) — label error, not a size variant.
+
+### Corroboration (not new)
+- N.A.S.A. = "New Age Shaving Action" — INDEPENDENTLY corroborated by the
+  Saturno AS label read this run (arc text "New Age Shaving Action" over
+  Saturn; "TFS AFTERSHAVE SATURNO 100 ML"); the expansion was already
+  established 2026-12-18 (product_lines.md (924)/(928)). No change.
+
+### Label-image inventory (this dir, all cdn.d-tech-srl.com, 700x700 JPEG)
+domino_soap, domino_as, v_soap, v_as, 511_soap, 511_as, calypso_soap,
+calypso_as, yolo_soap, yolo_as, stupefacente_soap, stupefacente_as,
+vecchia_soap, vecchia_edp, vecchia_as, kathmandu_soap, kathmandu_as,
+anniv75_soap, anniv75_as, anniv80_soap, anniv80_as, fsz_soap, fsz_as,
+mattino_soap, mattino_as, pomeriggio_soap, pomeriggio_as, sera_soap,
+sera_as, credenal_soap, credenal_as, annuendo_soap, saturno_as.
+(5.11 label webps live in c1181 dir.) CDN fetch quirk: rapid sequential
+curl = empty reply (52); HTTP/1.1 + browser UA + Referer + 3 s sleep works.
+
+## (1155) RECHECKED, still open [catalog]
+B&M .js re-sweep, 16 targets, 0 fails, none qty>0. Only delta vs 19:06:
+package protection Tier 2 −1640 → −1641 (one more order against zero
+stock). All 15 other targets SAME (incl. Seville −14, Bay Rum −8, Fougère
+Gothique −9, Leviathan balm −2). Orders keep landing against zero stock —
+live backorder flow. Script: c1185_bm_js_resweep_curl.py/.txt/.json
+(baseline c1181 json).
+
+## (1092)/(1175)/(1186) NOT rechecked this run
+(1092) LG 2026 winner + (1175) + (1186) 5.11 launch date: no new evidence
+sought; (1186) stays open, adjacent to this thread but not pulled.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, 24 still
+missing per the Dec 22 keeper ruling.

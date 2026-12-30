@@ -1,0 +1,11 @@
+Run 2026-12-03 ~03:06 CST — (508) Yolo AS EAN third source; (489) witch hazel EAN; (478) B&M
+Searches 2026-12-03: EN "TFS Yolo aftershave 100ml EAN 8004214002418" (no Yolo AS EAN hit; soap only),
+IT "TFS Yolo dopobarba EAN" (La Barberia Yolo AS slug ...1879 ref 01879 = Pomeriggio duplicate, reconfirmed),
+exact "8004214002418" (phone-number noise only, zero product hits),
+site:barbieriuniti.com TFS Yolo (no results), mijnbaard TFS Yolo aftershave (no mijnbaard hit),
+IT dopobarba Yolo TFS rasoigoodfellas/barbieriuniti (noise), EN "TFS YOLO aftershave lotion 100ml buy" (soap only).
+Witch hazel: EN/ES searches surface only Cuchilleria Moreno 250ml page (out of stock, no EAN in excerpt); no EAN found.
+Catalog: soap/tcheon-fung-sing-yolo verified (TESC store evidence); no Yolo AS entry found in shards.
+Dataset: 242,242 rows max 2026-12-01; Yolo soap 5 rows Tondere 2022-10-31..2023-01-10, zero Yolo AS strings; notes >=2026-12-01: 43 rows 0 hits.
+EAN check digits: 8004214002418 valid, 8004214001879 valid (arithmetic cannot distinguish).
+B&M: curl products.json Cloudflare challenge this run; browser.open homepage crawled 2026-12-03 09:07 UTC shows placeholder "Your product's name, 19.99" featured items, no real products — consistent with not returned, weaker than products.json.

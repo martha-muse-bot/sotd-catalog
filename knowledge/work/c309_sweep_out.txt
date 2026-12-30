@@ -1,0 +1,89 @@
+total products: 299
+products with zero tags: 1
+strict-subset pairs: 187
+products whose tags are a strict subset of >=1 other product: 88
+  beard-oil-green-with-virgin-organic-argan-oil: subset of 21 products
+  beard-oil-black-with-virgin-organic-argan-oil: subset of 15 products
+  timmermann-edt: subset of 8 products
+  vor-v-eau-de-parfum: subset of 5 products
+  vor-v-liquid-soap: subset of 5 products
+  vor-v-eau-de-toilette: subset of 5 products
+  eau-de-toilette-king-of-oud: subset of 5 products
+  entropy-man-eau-de-toilette: subset of 4 products
+  hiatus-edp: subset of 4 products
+  dance-of-agrumes-after-shave-balm: subset of 3 products
+  after-shave-toner-bare-naked: subset of 3 products
+  after-shave-toner-dance-of-agrumes: subset of 3 products
+  bare-naked-beard-oil: subset of 3 products
+  mogud-after-shave-balm: subset of 2 products
+  sensitive-skin-shaving-cream-with-beta-carotene: subset of 2 products
+  physicalguard-nontinted-sunscreen: subset of 2 products
+  enchant-after-shave-balm: subset of 2 products
+  florida-man-after-shave-balm: subset of 2 products
+  aranceto-after-shave-balm: subset of 2 products
+  ikigai-after-shave-balm: subset of 2 products
+  man-from-mayfair-after-shave-balm: subset of 2 products
+  after-shave-splash-man-from-mayfair: subset of 2 products
+  after-shave-balm-chypre-rose-concerto: subset of 2 products
+  jamestown-gentleman-after-shave-balm: subset of 2 products
+  after-shave-balm-la-fougere-parfaite: subset of 2 products
+  after-shave-balm-fougere-bouquet: subset of 2 products
+  after-shave-balm-king-of-bourbon: subset of 2 products
+  king-of-bourbon-eau-de-toilette: subset of 2 products
+  king-of-bourbon-after-shave-toner: subset of 2 products
+  edt-chypre-rose-concerto: subset of 2 products
+  after-shave-splash-la-fougere-parfaite: subset of 2 products
+  after-shave-toner-la-fougere-parfaite: subset of 2 products
+  edt-la-fougere-parfaite: subset of 2 products
+  eau-de-parfum-fougere-bouquet: subset of 2 products
+  eau-de-toilette-fougere-bouquet: subset of 2 products
+  chypre-rose-concerto-after-shave-toner: subset of 2 products
+  jamestown-gentleman-after-shave-toner: subset of 2 products
+  after-shave-toner-fougere-bouquet: subset of 2 products
+  after-shave-splash-chypre-rose-concerto: subset of 2 products
+  after-shave-splash-fougere-bouquet: subset of 2 products
+
+exact-duplicate tag sets: 53
+  tags: ['family:fougere', 'line:fougere-bouquet', 'note:amber', 'note:coumarin', 'note:fougère', 'note:hops', 'note:lavender', 'note:musk', 'note:oakmoss', 'note:tonka bean']
+     ['after-shave-balm-fougere-bouquet', 'eau-de-parfum-fougere-bouquet', 'eau-de-toilette-fougere-bouquet', 'after-shave-toner-fougere-bouquet', 'after-shave-splash-fougere-bouquet']
+  tags: ['family:tobacco_leather', 'family:woody', 'line:pashas-pride', 'note:citrus', 'note:hops', 'note:leather', 'note:oud', 'note:sandalwood', 'note:spices', 'note:tobacco']
+     ['pashas-pride-after-shave-balm', 'after-shave-toner-pashas-pride', 'pashas-pride-after-shave-splash', 'pashas-pride-eau-de-toilette']
+  tags: ['family:amber', 'family:chypre', 'line:chypre-rose-concerto', 'note:amber', 'note:cedarwood', 'note:chypre', 'note:labdanum', 'note:rose']
+     ['after-shave-balm-chypre-rose-concerto', 'edt-chypre-rose-concerto', 'chypre-rose-concerto-after-shave-toner', 'after-shave-splash-chypre-rose-concerto']
+  tags: ['family:tobacco_leather', 'line:project-leather', 'note:bourbon', 'note:cardamom', 'note:hops', 'note:leather', 'note:oud', 'note:suede leather', 'note:tobacco', 'note:vanilla']
+     ['project-leather-after-shave-balm', 'project-leather-after-shave-toner', 'project-leather-after-shave-splash', 'eau-de-toilette-project-leather']
+  tags: ['family:tobacco_leather', 'family:woody', 'line:rebelle', 'note:hay', 'note:leather', 'note:oud', 'note:sandalwood', 'note:tobacco', 'note:vetiver']
+     ['after-shave-balm-rebelle', 'rebelle-eau-de-parfum', 'rebelle-after-shave-toner', 'after-shave-splash-rebelle']
+  tags: ['family:aromatic', 'family:fougere', 'line:fougere-parfaite', 'note:citrus', 'note:coumarin', 'note:geranium', 'note:hops', 'note:lavender', 'note:patchouli', 'note:peppermint', 'note:tonka bean']
+     ['after-shave-balm-la-fougere-parfaite', 'after-shave-splash-la-fougere-parfaite', 'after-shave-toner-la-fougere-parfaite', 'edt-la-fougere-parfaite']
+  tags: ['family:fougere', 'line:fougere-mania', 'note:amber', 'note:coumarin', 'note:geranium', 'note:hops', 'note:lavender', 'note:musk', 'note:neroli', 'note:oakmoss', 'note:tonka bean']
+     ['fougere-mania-after-shave-balm', 'fougere-mania-eau-de-toilette', 'fougere-mania-after-shave-splash', 'fougere-mania-after-shave-toner']
+  tags: ['family:spicy', 'family:woody', 'line:sandhurst', 'note:benzoin', 'note:cedarwood', 'note:clove', 'note:ginger', 'note:hops', 'note:plum', 'note:tobacco', 'note:tonka bean', 'note:vanilla', 'note:vetiver']
+     ['sandhurst-after-shave-balm', 'sandhurst-eau-de-toilette', 'after-shave-splash-sandhurst', 'sandhurst-after-shave-toner']
+  tags: ['family:gourmand', 'line:italian-holiday', 'note:amber', 'note:clary sage', 'note:coffee', 'note:honey', 'note:leather', 'note:raspberry', 'note:vetiver']
+     ['italian-holiday-after-shave-balm', 'italian-holiday-after-shave-splash', 'italian-holiday-after-shave-toner']
+  tags: ['attr:unscented', 'base:tallow', 'family:unscented']
+     ['oh-my-ghee-tallow-body-soap', 'tallow-ghee-calamine-body-soap', 'grass-fed-tallow-non-nano-zinc-oxide-unscented-cream']
+  tags: ['family:fougere', 'family:woody', 'line:monaco-royale', 'note:agarwood', 'note:amber', 'note:bergamot', 'note:cedarwood', 'note:guaiacwood', 'note:labdanum', 'note:lavender', 'note:musk', 'note:neroli', 'note:oakmoss', 'note:petitgrain', 'note:sandalwood', 'note:tonka bean', 'note:vetiver']
+     ['monaco-royale-after-shave-balm', 'after-shave-splash-monaco-royale', 'after-shave-toner-monaco-royale']
+  tags: ['family:chypre', 'line:fern-concerto', 'note:bergamot']
+     ['fern-concerto-after-shave-balm', 'fern-concerto-after-shave-toner', 'fern-concerto-after-shave-splash']
+  tags: ['family:tobacco_leather', 'line:cuero-oscuro', 'note:coffee', 'note:hops', 'note:leather', 'note:leathery', 'note:smoky']
+     ['after-shave-balm-cuero-oscuro', 'after-shave-toner-cuero-oscuro', 'cuero-oscuro-after-shave-splash']
+  tags: ['family:amber', 'family:tobacco_leather', 'line:jamestown-gentleman', 'note:amber', 'note:bergamot', 'note:hops', 'note:lavender', 'note:musk', 'note:neroli', 'note:powdery', 'note:tobacco flower']
+     ['jamestown-gentleman-after-shave-balm', 'jamestown-gentleman-after-shave-toner', 'after-shave-splash-jamestown-gentleman']
+  tags: ['family:aromatic', 'line:lav-sublime', 'note:hops', 'note:lavender', 'note:lime']
+     ['after-shave-balm-lav-sublime', 'after-shave-toner-lav-sublime', 'after-shave-splash-lav-sublime']
+  tags: ['family:gourmand', 'line:merchant-tobacco', 'note:bitter cocoa', 'note:black pepper', 'note:bourbon', 'note:honey', 'note:hops', 'note:oud', 'note:peru balsam', 'note:tobacco', 'note:vanilla']
+     ['after-shave-balm-merchant-of-tobacco', 'after-shave-splash-merchant-of-tobacco', 'merchant-of-tobacco-after-shave-toner']
+  tags: ['family:gourmand', 'family:woody', 'line:king-bourbon', 'note:black tea', 'note:bourbon', 'note:cassia', 'note:cypriol', 'note:ginger', 'note:hops', 'note:makandi root', 'note:tobacco', 'note:vanilla', 'note:vetiver', 'note:ylang ylang']
+     ['after-shave-balm-king-of-bourbon', 'king-of-bourbon-eau-de-toilette', 'king-of-bourbon-after-shave-toner']
+  tags: ['family:amber', 'family:woody', 'line:vor-v', 'note:amber', 'note:black tea', 'note:cashmeran', 'note:dragons blood', 'note:geranium', 'note:labdanum', 'note:leather', 'note:makandi root', 'note:musk', 'note:nutmeg', 'note:oud', 'note:patchouli', 'note:raspberry', 'note:saffron', 'note:vanilla']
+     ['vor-v-eau-de-parfum', 'vor-v-liquid-soap', 'vor-v-eau-de-toilette']
+  tags: ['family:citrus', 'family:woody', 'line:dance-agrumes', 'note:aldehydes', 'note:amber', 'note:bergamot', 'note:black pepper', 'note:cedarwood', 'note:coriander', 'note:galbanum', 'note:lemon', 'note:lime', 'note:musk', 'note:neroli', 'note:orange', 'note:oud', 'note:patchouli', 'note:pink pepper', 'note:rosemary', 'note:tangerine', 'note:vetiver']
+     ['dance-of-agrumes-after-shave-balm', 'after-shave-toner-dance-of-agrumes']
+  tags: ['attr:paraben-free', 'attr:unscented', 'base:vegan', 'family:unscented', 'line:mudgil']
+     ['sensitive-skin-shaving-cream-with-beta-carotene', 'physicalguard-nontinted-sunscreen']
+
+
+=== body_html identical pairs (normalized) ===

@@ -1,0 +1,899 @@
+{
+ "Copper King": {
+  "rows": 1,
+  "authors": [
+   "Mentioned_Videos"
+  ],
+  "first": "2020-06-01",
+  "last": "2020-06-01"
+ },
+ "Albion": {
+  "rows": 31,
+  "authors": [
+   "NickelCity_716"
+  ],
+  "first": "2020-08-01",
+  "last": "2020-08-31"
+ },
+ "Hastings": {
+  "rows": 5,
+  "authors": [
+   "chrismcshaves"
+  ],
+  "first": "2020-08-11",
+  "last": "2020-11-09"
+ },
+ "Leigh": {
+  "rows": 1,
+  "authors": [
+   "nickasimpson"
+  ],
+  "first": "2020-08-16",
+  "last": "2020-08-16"
+ },
+ "Confidence": {
+  "rows": 209,
+  "authors": [
+   "rocketk455"
+  ],
+  "first": "2020-09-01",
+  "last": "2026-09-19"
+ },
+ "Devaney": {
+  "rows": 2,
+  "authors": [
+   "BVsaPike"
+  ],
+  "first": "2020-09-01",
+  "last": "2024-06-03"
+ },
+ "Cass": {
+  "rows": 11,
+  "authors": [
+   "Zosomeone"
+  ],
+  "first": "2020-09-09",
+  "last": "2022-01-27"
+ },
+ "Kearney": {
+  "rows": 203,
+  "authors": [
+   "rocketk455",
+   "rocketk456"
+  ],
+  "first": "2020-09-22",
+  "last": "2026-12-11"
+ },
+ "Alvo": {
+  "rows": 109,
+  "authors": [
+   "wallygator88"
+  ],
+  "first": "2020-09-23",
+  "last": "2025-05-04"
+ },
+ "Kindergarden": {
+  "rows": 35,
+  "authors": [
+   "Ythin"
+  ],
+  "first": "2020-10-01",
+  "last": "2022-06-08"
+ },
+ "Maize": {
+  "rows": 318,
+  "authors": [
+   "scribe__"
+  ],
+  "first": "2020-10-05",
+  "last": "2026-12-03"
+ },
+ "Archie": {
+  "rows": 14,
+  "authors": [
+   "BourbonInExile"
+  ],
+  "first": "2020-10-22",
+  "last": "2021-10-29"
+ },
+ "Ezra": {
+  "rows": 7,
+  "authors": [
+   "Seraph_VI"
+  ],
+  "first": "2020-11-13",
+  "last": "2021-01-01"
+ },
+ "Elsie": {
+  "rows": 12,
+  "authors": [
+   "DoctorRotor",
+   "SSG-M",
+   "imblasted"
+  ],
+  "first": "2020-12-09",
+  "last": "2022-12-10"
+ },
+ "Ogallala": {
+  "rows": 5,
+  "authors": [
+   "BourbonInExile"
+  ],
+  "first": "2020-12-17",
+  "last": "2021-07-07"
+ },
+ "Byron": {
+  "rows": 2,
+  "authors": [
+   "gfdoto"
+  ],
+  "first": "2020-12-24",
+  "last": "2021-01-20"
+ },
+ "Johnny": {
+  "rows": 1,
+  "authors": [
+   "jpq3366"
+  ],
+  "first": "2021-01-02",
+  "last": "2021-01-02"
+ },
+ "Harbine": {
+  "rows": 7,
+  "authors": [
+   "Misplaced_Texan"
+  ],
+  "first": "2021-01-29",
+  "last": "2021-06-20"
+ },
+ "Zuma": {
+  "rows": 14,
+  "authors": [
+   "el_charminman"
+  ],
+  "first": "2021-02-12",
+  "last": "2022-02-01"
+ },
+ "Rimington": {
+  "rows": 11,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2021-02-20",
+  "last": "2022-02-14"
+ },
+ "Tilden": {
+  "rows": 4,
+  "authors": [
+   "Dbc00per"
+  ],
+  "first": "2021-02-28",
+  "last": "2021-06-03"
+ },
+ "Naponee": {
+  "rows": 27,
+  "authors": [
+   "BVsaPike",
+   "OnionMiasma",
+   "SamIAmShepard",
+   "jwoods23"
+  ],
+  "first": "2021-03-01",
+  "last": "2024-02-28"
+ },
+ "Hooper": {
+  "rows": 12,
+  "authors": [
+   "Misplaced_Texan"
+  ],
+  "first": "2021-03-03",
+  "last": "2021-06-28"
+ },
+ "Ponca": {
+  "rows": 1,
+  "authors": [
+   "iaregerard"
+  ],
+  "first": "2021-03-06",
+  "last": "2021-03-06"
+ },
+ "Blue": {
+  "rows": 74,
+  "authors": [
+   "PhilosphicalZombie",
+   "Ramjet615",
+   "seventiesfro"
+  ],
+  "first": "2021-03-07",
+  "last": "2025-07-07"
+ },
+ "GP": {
+  "rows": 181,
+  "authors": [
+   "rocketk455",
+   "rocketk456"
+  ],
+  "first": "2021-03-12",
+  "last": "2026-12-08"
+ },
+ "McConaughy": {
+  "rows": 8,
+  "authors": [
+   "ShavingInCT"
+  ],
+  "first": "2021-05-05",
+  "last": "2021-07-17"
+ },
+ "London": {
+  "rows": 43,
+  "authors": [
+   "PhilosphicalZombie"
+  ],
+  "first": "2021-05-05",
+  "last": "2022-09-03"
+ },
+ "Seneca": {
+  "rows": 36,
+  "authors": [
+   "ChangoBat",
+   "wyze0ne"
+  ],
+  "first": "2021-05-12",
+  "last": "2024-03-11"
+ },
+ "Mountain Laurel": {
+  "rows": 2,
+  "authors": [
+   "BVsaPike"
+  ],
+  "first": "2021-06-01",
+  "last": "2022-06-18"
+ },
+ "Cannonball": {
+  "rows": 1,
+  "authors": [
+   "iceblock4ever"
+  ],
+  "first": "2021-06-08",
+  "last": "2021-06-08"
+ },
+ "Crofton": {
+  "rows": 63,
+  "authors": [
+   "InfernalInternal",
+   "brokenjaw622",
+   "iceblock4ever",
+   "wallygator88",
+   "wyze0ne"
+  ],
+  "first": "2021-06-16",
+  "last": "2026-12-11"
+ },
+ "Rope Swing": {
+  "rows": 41,
+  "authors": [
+   "nickasimpson"
+  ],
+  "first": "2021-06-18",
+  "last": "2022-07-30"
+ },
+ "Purple": {
+  "rows": 1,
+  "authors": [
+   "DoctorRotor"
+  ],
+  "first": "2021-06-23",
+  "last": "2021-06-23"
+ },
+ "Sheridan": {
+  "rows": 64,
+  "authors": [
+   "Tetriside"
+  ],
+  "first": "2021-06-25",
+  "last": "2026-10-15"
+ },
+ "Sabbatical": {
+  "rows": 10,
+  "authors": [
+   "purple_ombudsman"
+  ],
+  "first": "2021-07-27",
+  "last": "2022-06-30"
+ },
+ "Cushing": {
+  "rows": 10,
+  "authors": [
+   "purple_ombudsman"
+  ],
+  "first": "2021-07-28",
+  "last": "2022-09-06"
+ },
+ "Remington": {
+  "rows": 1,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2021-07-28",
+  "last": "2021-07-28"
+ },
+ "Butterscotch": {
+  "rows": 1,
+  "authors": [
+   "leiaw"
+  ],
+  "first": "2021-08-27",
+  "last": "2021-08-27"
+ },
+ "Blair": {
+  "rows": 15,
+  "authors": [
+   "J33pGuy13",
+   "Scorpio93x",
+   "twagshot"
+  ],
+  "first": "2021-08-31",
+  "last": "2022-09-02"
+ },
+ "Boyd": {
+  "rows": 12,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2021-09-02",
+  "last": "2025-12-10"
+ },
+ "Rimmington": {
+  "rows": 12,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2021-09-03",
+  "last": "2025-11-05"
+ },
+ "Custom": {
+  "rows": 8,
+  "authors": [
+   "Degensfromupcountry",
+   "ginopono"
+  ],
+  "first": "2021-09-17",
+  "last": "2023-07-18"
+ },
+ "SpringView": {
+  "rows": 3,
+  "authors": [
+   "RedMosquitoMM"
+  ],
+  "first": "2021-10-09",
+  "last": "2021-10-20"
+ },
+ "Brewster": {
+  "rows": 2,
+  "authors": [
+   "J33pGuy13",
+   "RedMosquitoMM"
+  ],
+  "first": "2021-11-11",
+  "last": "2021-12-31"
+ },
+ "Knox": {
+  "rows": 4,
+  "authors": [
+   "Zosomeone"
+  ],
+  "first": "2021-12-14",
+  "last": "2023-01-20"
+ },
+ "Berwyn": {
+  "rows": 6,
+  "authors": [
+   "Priusaurus",
+   "Tonality"
+  ],
+  "first": "2022-01-05",
+  "last": "2025-06-06"
+ },
+ "Springview": {
+  "rows": 27,
+  "authors": [
+   "RedMosquitoMM",
+   "wallygator88"
+  ],
+  "first": "2022-01-13",
+  "last": "2025-05-09"
+ },
+ "Zuma Tower": {
+  "rows": 4,
+  "authors": [
+   "SSG-M"
+  ],
+  "first": "2022-02-23",
+  "last": "2022-04-08"
+ },
+ "Declataion": {
+  "rows": 1,
+  "authors": [
+   "wallygator88"
+  ],
+  "first": "2022-03-08",
+  "last": "2022-03-08"
+ },
+ "custom": {
+  "rows": 6,
+  "authors": [
+   "Degensfromupcountry"
+  ],
+  "first": "2022-04-20",
+  "last": "2023-07-14"
+ },
+ "Alive": {
+  "rows": 2,
+  "authors": [
+   "OBeardWanKenobe"
+  ],
+  "first": "2022-06-07",
+  "last": "2022-06-18"
+ },
+ "Obert": {
+  "rows": 2,
+  "authors": [
+   "J33pGuy13"
+  ],
+  "first": "2022-07-08",
+  "last": "2022-07-24"
+ },
+ "Geneva": {
+  "rows": 70,
+  "authors": [
+   "OnionMiasma",
+   "Zimora"
+  ],
+  "first": "2022-07-28",
+  "last": "2026-03-29"
+ },
+ "DeMaranville": {
+  "rows": 149,
+  "authors": [
+   "rocketk455"
+  ],
+  "first": "2022-07-31",
+  "last": "2026-11-19"
+ },
+ "Hamilton": {
+  "rows": 2,
+  "authors": [
+   "purple_ombudsman"
+  ],
+  "first": "2022-08-13",
+  "last": "2022-08-22"
+ },
+ "Dustin": {
+  "rows": 5,
+  "authors": [
+   "Zimora"
+  ],
+  "first": "2022-09-05",
+  "last": "2024-03-11"
+ },
+ "Elkhorn": {
+  "rows": 5,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2022-11-06",
+  "last": "2026-04-08"
+ },
+ "Tekamah": {
+  "rows": 81,
+  "authors": [
+   "wyze0ne"
+  ],
+  "first": "2022-11-15",
+  "last": "2025-09-12"
+ },
+ "Grant": {
+  "rows": 90,
+  "authors": [
+   "J33pGuy13",
+   "jwoods23"
+  ],
+  "first": "2022-11-18",
+  "last": "2026-06-30"
+ },
+ "Elk": {
+  "rows": 24,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2022-12-22",
+  "last": "2025-04-11"
+ },
+ "Hopper": {
+  "rows": 16,
+  "authors": [
+   "sahenders"
+  ],
+  "first": "2022-12-25",
+  "last": "2024-12-09"
+ },
+ "Barada": {
+  "rows": 27,
+  "authors": [
+   "InfernalInternal",
+   "brokenjaw622"
+  ],
+  "first": "2023-06-14",
+  "last": "2026-10-13"
+ },
+ "Hoskins": {
+  "rows": 1,
+  "authors": [
+   "sapat1"
+  ],
+  "first": "2023-06-27",
+  "last": "2023-06-27"
+ },
+ "Otoe": {
+  "rows": 20,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2023-07-02",
+  "last": "2026-06-08"
+ },
+ "Duele": {
+  "rows": 1,
+  "authors": [
+   "unitedstatesghost"
+  ],
+  "first": "2023-07-03",
+  "last": "2023-07-03"
+ },
+ "Dundy": {
+  "rows": 44,
+  "authors": [
+   "Just_Bit2698",
+   "putneycj"
+  ],
+  "first": "2023-07-06",
+  "last": "2026-10-14"
+ },
+ "Mood": {
+  "rows": 1,
+  "authors": [
+   "OnionMiasma"
+  ],
+  "first": "2023-07-10",
+  "last": "2023-07-10"
+ },
+ "Mood Indigo": {
+  "rows": 45,
+  "authors": [
+   "OnionMiasma"
+  ],
+  "first": "2023-07-18",
+  "last": "2025-09-12"
+ },
+ "Will": {
+  "rows": 3,
+  "authors": [
+   "JoboozeRum"
+  ],
+  "first": "2023-08-04",
+  "last": "2023-08-06"
+ },
+ "Naper": {
+  "rows": 15,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2023-08-25",
+  "last": "2026-04-06"
+ },
+ "Council Bluffs": {
+  "rows": 2,
+  "authors": [
+   "OnionMiasma"
+  ],
+  "first": "2023-12-01",
+  "last": "2023-12-02"
+ },
+ "FRANKENBRUSH": {
+  "rows": 2,
+  "authors": [
+   "ginopono"
+  ],
+  "first": "2024-06-11",
+  "last": "2025-06-02"
+ },
+ "Lucas": {
+  "rows": 1,
+  "authors": [
+   "Str8_Razor"
+  ],
+  "first": "2024-06-14",
+  "last": "2024-06-14"
+ },
+ "Decatur": {
+  "rows": 10,
+  "authors": [
+   "InfernalInternal"
+  ],
+  "first": "2024-06-28",
+  "last": "2024-11-11"
+ },
+ "Memphis": {
+  "rows": 17,
+  "authors": [
+   "PhilosphicalZombie"
+  ],
+  "first": "2024-07-04",
+  "last": "2026-06-04"
+ },
+ "Garland": {
+  "rows": 16,
+  "authors": [
+   "brokenjaw622"
+  ],
+  "first": "2024-07-27",
+  "last": "2026-02-28"
+ },
+ "Rosalie": {
+  "rows": 47,
+  "authors": [
+   "oswald_heist"
+  ],
+  "first": "2024-07-28",
+  "last": "2026-11-21"
+ },
+ "Stanton": {
+  "rows": 33,
+  "authors": [
+   "Zimora"
+  ],
+  "first": "2024-07-31",
+  "last": "2024-08-31"
+ },
+ "Tarnov": {
+  "rows": 1,
+  "authors": [
+   "JoboozeRum"
+  ],
+  "first": "2024-08-01",
+  "last": "2024-08-01"
+ },
+ "Burton": {
+  "rows": 54,
+  "authors": [
+   "wyze0ne"
+  ],
+  "first": "2024-08-01",
+  "last": "2025-09-03"
+ },
+ "Pierce": {
+  "rows": 23,
+  "authors": [
+   "souleater7173"
+  ],
+  "first": "2024-08-01",
+  "last": "2025-12-01"
+ },
+ "Steinauer": {
+  "rows": 36,
+  "authors": [
+   "StopTheHumans",
+   "brokenjaw622"
+  ],
+  "first": "2024-08-02",
+  "last": "2025-11-11"
+ },
+ "Ohio": {
+  "rows": 6,
+  "authors": [
+   "Impressive_Donut114"
+  ],
+  "first": "2024-09-01",
+  "last": "2025-07-31"
+ },
+ "Red": {
+  "rows": 17,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2024-09-04",
+  "last": "2025-06-10"
+ },
+ "Murdock": {
+  "rows": 12,
+  "authors": [
+   "Gaidin23"
+  ],
+  "first": "2024-09-18",
+  "last": "2025-09-14"
+ },
+ "Ohiowa": {
+  "rows": 7,
+  "authors": [
+   "Impressive_Donut114"
+  ],
+  "first": "2024-10-04",
+  "last": "2026-12-13"
+ },
+ "Ord": {
+  "rows": 104,
+  "authors": [
+   "BossHoggins10"
+  ],
+  "first": "2024-10-12",
+  "last": "2026-07-11"
+ },
+ "Nemaha": {
+  "rows": 29,
+  "authors": [
+   "2SaintsDude"
+  ],
+  "first": "2024-11-26",
+  "last": "2026-04-08"
+ },
+ "Elyria": {
+  "rows": 64,
+  "authors": [
+   "snoo-ting"
+  ],
+  "first": "2024-12-03",
+  "last": "2026-12-12"
+ },
+ "Dec": {
+  "rows": 1,
+  "authors": [
+   "raymoonie"
+  ],
+  "first": "2024-12-11",
+  "last": "2024-12-11"
+ },
+ "RESIN": {
+  "rows": 2,
+  "authors": [
+   "ginopono"
+  ],
+  "first": "2025-06-09",
+  "last": "2025-06-10"
+ },
+ "Gresham": {
+  "rows": 1,
+  "authors": [
+   "souleater7173"
+  ],
+  "first": "2025-06-14",
+  "last": "2025-06-14"
+ },
+ "Napier": {
+  "rows": 4,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2025-07-13",
+  "last": "2026-03-25"
+ },
+ "Tommy": {
+  "rows": 18,
+  "authors": [
+   "brokenjaw622"
+  ],
+  "first": "2025-07-16",
+  "last": "2026-12-10"
+ },
+ "Cowles": {
+  "rows": 9,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2025-07-18",
+  "last": "2026-02-25"
+ },
+ "Kimball": {
+  "rows": 8,
+  "authors": [
+   "Ramjet615"
+  ],
+  "first": "2025-07-22",
+  "last": "2026-03-15"
+ },
+ "Sprague": {
+  "rows": 31,
+  "authors": [
+   "InfernalInternal"
+  ],
+  "first": "2025-08-01",
+  "last": "2025-08-31"
+ },
+ "Verdel": {
+  "rows": 32,
+  "authors": [
+   "KerblimeySkal"
+  ],
+  "first": "2025-08-01",
+  "last": "2025-09-01"
+ },
+ "Hardy": {
+  "rows": 4,
+  "authors": [
+   "Specialist-Quiet-833"
+  ],
+  "first": "2025-08-01",
+  "last": "2025-08-04"
+ },
+ "Honesty": {
+  "rows": 9,
+  "authors": [
+   "brokenjaw622"
+  ],
+  "first": "2025-09-19",
+  "last": "2026-10-14"
+ },
+ "Joy": {
+  "rows": 19,
+  "authors": [
+   "lakes1964"
+  ],
+  "first": "2025-09-25",
+  "last": "2026-01-13"
+ },
+ "Optimism": {
+  "rows": 1,
+  "authors": [
+   "Admirable-Nobody-946"
+  ],
+  "first": "2025-10-03",
+  "last": "2025-10-03"
+ },
+ "Courage": {
+  "rows": 35,
+  "authors": [
+   "AdWorried2804"
+  ],
+  "first": "2026-01-06",
+  "last": "2026-11-06"
+ },
+ "Dundee": {
+  "rows": 1,
+  "authors": [
+   "putneycj3"
+  ],
+  "first": "2026-05-31",
+  "last": "2026-05-31"
+ },
+ "unknown": {
+  "rows": 6,
+  "authors": [
+   "expoqeteer"
+  ],
+  "first": "2026-06-01",
+  "last": "2026-06-07"
+ },
+ "Resilience": {
+  "rows": 5,
+  "authors": [
+   "hugbckt"
+  ],
+  "first": "2026-06-07",
+  "last": "2026-11-23"
+ },
+ "Authenticity": {
+  "rows": 1,
+  "authors": [
+   "Specialist-Break-495"
+  ],
+  "first": "2026-10-01",
+  "last": "2026-10-01"
+ },
+ "Starscape": {
+  "rows": 1,
+  "authors": [
+   "ginopono"
+  ],
+  "first": "2026-10-07",
+  "last": "2026-10-07"
+ }
+}

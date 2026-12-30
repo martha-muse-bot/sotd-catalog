@@ -1,0 +1,62 @@
+K1986 total rows: 559 first: 2019-02-21 last: 2023-04-27
+June-July 2020 rows (LG 2020 window): 55
+  2020-06-01 | soap: Chiseled Face - Trade Winds | Today was the first time using a CFG soap base. Th
+  2020-06-02 | soap: Barrister and Mann - Reserve Waves - Soap | [Barrister and Mann - Reserve Waves 
+  2020-06-03 | soap: Noble Otter - Thé Noir et Vanille - Soap | [Noble Otter - Thé Noir et Vanille - 
+  2020-06-04 | soap: [Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-
+  2020-06-05 | soap: ILG Fun Soap
+  2020-06-06 | soap: [Zingari - The Magician - Soap](https://trythatsoap.com/collection/1342/?product
+  2020-06-07 | soap: [Col. Conk - Lime - Soap](https://trythatsoap.com/collection/800/?product_type=s
+  2020-06-08 | soap: [CBL Barbershop - Soap](https://cblsoap.com/product/cbl-barbershop/)
+  2020-06-09 | soap: [Oleo Soapworks - Shiloh - Soap](https://trythatsoap.com/collection/955/?product
+  2020-06-10 | soap: [Declaration Grooming - Sellout - Soap](https://trythatsoap.com/collection/1148/
+  2020-06-11 | soap: [Declaration Grooming - Bandwagon - Soap](https://trythatsoap.com/collection/699
+  2020-06-12 | soap: Barrister and Mann Fireside - Soap
+  2020-06-13 | soap: Maggard Razors - Limes &amp; Bergamot - Soap
+  2020-06-14 | soap: [Declaration Grooming - Chaipre - Soap](https://trythatsoap.com/collection/1168/
+  2020-06-15 | soap: [Australian Private Reserve/Storybook Soapworks - Fresca Intensa - Soap](https:/
+  2020-06-16 | soap: [Summer Break Soaps - Prom King - Soap](https://trythatsoap.com/collection/1917/
+  2020-06-17 | soap: Mammoth Tusk Leather - Soap
+  2020-06-18 | soap: [Wholly Kaw - King of Oud - Soap](https://trythatsoap.com/collection/813/?produc
+  2020-06-19 | soap: Gillette Series - Shave Gel
+  2020-06-20 | soap: [Chatillon Lux/Declaration Grooming - 88 Chestnut Street - Soap](https://trythat
+  2020-06-21 | soap: [Proraso - Menthol and Eucalyptus - Soap](https://trythatsoap.com/collection/187
+  2020-06-22 | soap: [Catie's Bubbles - Pine Barrens - Soap](https://trythatsoap.com/collection/720/?
+  2020-06-23 | soap: [Southern Witchcrafts - Samhain - Soap](https://trythatsoap.com/collection/1513/
+  2020-06-24 | soap: [Stirling Soap Co. - Bergamot Lavender - Soap](https://trythatsoap.com/collectio
+  2020-06-25 | soap: [Siliski Soap - Santa's Pipe - Soap](https://trythatsoap.com/collection/1046/?pr
+  2020-06-26 | soap: [Noble Otter - Orbit - Soap](https://trythatsoap.com/collection/1194/?product_ty
+  2020-06-27 | soap: [Mickey Lee Soapworks - The Drunken Goat - Soap](https://trythatsoap.com/collect
+  2020-06-28 | soap: [Australian Private Reserve - Passione - Soap](https://trythatsoap.com/collectio
+  2020-06-29 | soap: [The Sudsy Soapery/Chatillon Lux - Lemon Rose Chypre - Soap](https://trythatsoap
+  2020-06-30 | soap: [Chatillon Lux/Declaration Grooming - Admiral - Soap](https://trythatsoap.com/co
+  2020-07-01 | soap: [Noble Otter - Orbit - Soap](https://trythatsoap.com/collection/1194/?product_ty
+  2020-07-02 | soap: [Declaration Grooming - After the Rain - Soap](https://trythatsoap.com/collectio
+  2020-07-03 | soap: [Chatillon Lux/Declaration Grooming - TSM Fougère - Soap](https://trythatsoap.co
+  2020-07-04 | soap: [Barrister and Mann - Behold the Whatsis - Soap](https://trythatsoap.com/collect
+  2020-07-05 | soap: [Declaration Grooming - Trismegistus - Soap](https://trythatsoap.com/collection/
+  2020-07-06 | soap: Siliski - Tester Sample
+  2020-07-07 | soap: [Noble Otter - Thé Noir et Vanille - Soap](https://trythatsoap.com/collection/98
+  2020-07-09 | soap: [Declaration Grooming - After the Rain - Soap](https://trythatsoap.com/collectio
+  2020-07-10 | soap: [Barrister and Mann - Behold the Whatsis - Soap](https://trythatsoap.com/collect
+  2020-07-12 | soap: Spearhead Experimental 20.1.
+  2020-07-13 | soap: [Declaration Grooming - Dayman - Soap](https://trythatsoap.com/collection/2079/?
+  2020-07-14 | soap: Mammoth Soaps - Restore - Soap
+  2020-07-15 | soap: [Declaration Grooming - Chaipre - Soap](https://trythatsoap.com/collection/1168/
+  2020-07-16 | soap: [Chatillon Lux/Declaration Grooming - TSM Fougère - Soap](https://trythatsoap.co
+  2020-07-17 | soap: [Declaration Grooming - Southern Paradise - Soap](https://trythatsoap.com/collec
+  2020-07-18 | soap: [Barrister and Mann - Reserve Waves - Soap](https://trythatsoap.com/collection/1
+  2020-07-20 | soap: [Barrister and Mann - Behold the Whatsis - Soap](https://trythatsoap.com/collect
+  2020-07-21 | soap: Spearhead Experimental 20.1A
+  2020-07-22 | soap: [Chatillon Lux/Declaration Grooming - 88 Chestnut Street - Soap](https://trythat
+  2020-07-23 | soap: [Declaration Grooming - Dayman - Soap](https://trythatsoap.com/collection/2079/?
+  2020-07-24 | soap: [Declaration Grooming - Dirtyver - Soap](https://trythatsoap.com/collection/1099
+  2020-07-26 | soap: [Barrister and Mann - Behold the Whatsis - Soap](https://trythatsoap.com/collect
+  2020-07-27 | soap: [Barrister and Mann - Behold the Whatsis - Soap](https://trythatsoap.com/collect
+  2020-07-28 | soap: [Spearhead Experimental 20.1A](https://spearheadshaving.com/products/20-1-bergam
+  2020-07-30 | soap: [Declaration Grooming - Contemplation - Soap](https://trythatsoap.com/collection
+--- 2019-10-17 : [Oct. 17, 2019 - Nocturne Repeat](https://i.imgur.com/mvdQphS.jpg)** Camping long weekend and a runny nose kept me away from shaving for a few days. Felt good to get back to it! The Glissant base makes for an excellent lather, especially when the Marco method of lathering is used. Karve/Nacet is a combo that works very well. I was able to take the blade to 66 shaves the last time I used these two together but I won&#39;t push it as much this time. That being said, few days of growth were not an 
+--- 2020-06-08 : [June 8, 2020 - Late Night LG Entry](https://i.imgur.com/gZMq0Mf.jpg)** Generosity is one of the best things about this hobby. The &#39;PIF&#39; concept was new to me until I came to r/ws and I think it&#39;s one of the aspects of this sub that made me stick around. More so, it made me start participating and enjoying the hobby more and as I started to get more active, I started meeting the generous good folks around here who were always willing to help me learn. I appreciate that generosity a l
+--- 2020-11-13 : [Nov. 13, 2020 - Friday Firefighter](https://i.imgur.com/c39yt2e.jpg)** Haven't posted for a while. This set came in yesterday so of course I had to use it today - enjoyed this scent right at first sniff! It's calming and clean smelling and I don't see this being offensive in an office environment. First go with the NO V3 base today. I appreciate the smooth pour of soap in the tub - it makes for easy loading. The shave itself wasn't as good as the V1 soap that I'm used to. I think I under-loaded
+--- 2020-11-21 : [Nov. 21, 2020 - Weekend Vetiver](https://i.imgur.com/hawM2PU.jpg)** Another fantastic shave today - Dirtyver smells lovely while shaving. The scent strength is great throughout the shave. Icarus base was excellent today and I absolutely love the feel of this brush. First use of Vetiverissimo - love the woody spice I get from it. This one is a winner for my nose (thanks u/dganjo for the sample!). The frag didn't seem to last long on my skin but I probably didn't get enough on. Have a great weeke
+--- 2020-12-03 : [Dec. 3, 2020 - Starting the Day with Nightman](https://i.imgur.com/otv7YpY.jpg)** Good combination of scents today. I like the Azzaro sample and it pairs well with Nightman. Gotta say the frag doesn't quite last that long on my skin. Nice fresh scent won't offend in an office setting. Used the AJ after a long time and it's a nice, smooth razor. I find it easy to find the sweet spot for angle and it gives me very close shaves. Have a good Thursday folks.

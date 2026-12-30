@@ -1,0 +1,64 @@
+corpus rows: 242991
+4dogwood rows (any field): 17
+authors: Counter({'Letitroll13': 16, 'aymanem': 1})
+years: Counter({'2026': 9, '2025': 7, '2018': 1})
+---- 2018-02-08 aymanem
+   brush: 'Dogwood Abyss Phandle w/B4'
+   notes: "[Barrbarr SOTD] (https://imgur.com/a/LfcHX)\n-\n-\n-\n-\n-\nSince /u/phteven_j decided to [hype up the new declaration B4 knots] (https://www.reddit.com/r/Wetshaving/comments/7w1opm/first_impression_declaration_b4_jefferson_blue/) I figured I'd break my rotation to use my B4 Dogwoods Abyss created by him. I am a huge fan of Declaration and all of Scott's brushes, but I really think phteven's brushes are wetshaving's best kept secret. His brushes are a bit larger than the Jefferson models and it gives the perfect grip and palm cuppage for a super comfortable lather. The best part about all this is that everyone can buy a Dogwood and get it knotted by Scott with B4. Sure, the value is not retained like a declaration, but for the functionalists that just want the opportunity to shave with one of the best knots without competing with the masses, here is a good option. Support your local Artisans!"
+   notes: "[Barrbarr SOTD] (https://imgur.com/a/LfcHX)\n-\n-\n-\n-\n-\nSince /u/phteven_j decided to [hype up the new declaration B4 knots] (https://www.reddit.com/r/Wetshaving/comments/7w1opm/first_impression_declaration_b4_jefferson_blue/) I figured I'd break my rotation to use my B4 Dogwoods Abyss created by him. I am a huge fan of Declaration and all of Scott's brushes, but I really think phteven's brushes are wetshaving's best kept secret. His brushes are a bit larger than the Jefferson models and it gives the perfect grip and palm cuppage for a super comfortable lather. The best part about all this is th"
+---- 2025-04-23 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Apr. 23, 2025**\nHad to use Southern Witchcraft after his announcement today.\nHate to see him close shop but good for him.\nShared from [My Shave Den for iOS](https://apps.apple.com/app/1581646387)'
+---- 2025-05-20 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'May. 20, 2025**'
+---- 2025-09-07 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Sep. 14, 2025**'
+---- 2025-09-18 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Sep. 18, 2025**'
+---- 2025-11-24 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Nov. 24, 2025**'
+---- 2025-12-04 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Dec. 4, 2025**\nA little sentimental using DG Muse scent.'
+---- 2025-12-18 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Dec. 18, 2025**\nDid not like this blade at all.'
+---- 2026-03-11 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Mar. 11, 2026**\nMy last SW. Bummer.\nSo enjoyed that brand for everything when I was first starting out.'
+---- 2026-04-08 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Apr. 8, 2026**'
+---- 2026-06-10 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Jun. 10, 2026**'
+---- 2026-07-17 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Jul. 17, 2026**\nDown to a very small death ring on the Muse.'
+---- 2026-07-29 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Jul. 29, 2026**'
+---- 2026-09-02 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Sep. 2, 2026**'
+---- 2026-10-09 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'Oct. 9, 2026**'
+---- 2026-11-23 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'SOTD: 11/23/2026'
+---- 2026-12-16 Letitroll13
+   brush: '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+   notes: 'SOTD: 12/16/2026'
+
+Letitroll13 Dogwood rows (any field): 68
+years: Counter({'2026': 40, '2025': 28})
+  24x 'Dogwood 30mm Synthetic  Orange/White'
+  16x '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+  14x 'Dogwood 28mm  Green/White Super High Density  Badger'
+  13x '3Dogwood w/ DG B12 Butterscotch  2 Band Badger'
+  1x 'Dogwood 28mm Green/White Super High Density Badger'

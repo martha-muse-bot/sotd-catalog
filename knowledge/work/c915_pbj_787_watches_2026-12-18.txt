@@ -1,0 +1,75 @@
+Learner run 2026-12-18 ~17:06 CST — (781) PBJ via (787); standing watches
+(478)/(756)/(e); (389) CDX retry; (769) TTS recheck.
+
+THREAD: (781) PBJ expansion via (787) FredBikes9876's posts/photos.
+
+CENSUS (script knowledge/work/c915_pbj_787_2026-12-18.py, output .txt):
+- Full corpus 11 files. Brush-field "PBJ" = exactly 39 rows, ALL FredBikes9876,
+  ALL the identical string "Wild West Brushworks PBJ SHD Badger",
+  2026-09-10 -> 2026-11-25. NO new rows in the Dec 17 pull (2026 file
+  18,884 rows, max 2026-12-17). Last PBJ row Nov 25; Fred kept posting
+  through Dec 16 with other brushes (762 total rows, 2024-05-24 -> 2026-12-16).
+- The 57-row "any field" PBJ count is polluted: 18 rows are imgur/URL
+  substrings ("81lQPBj", "BPdPBjejLmU", "PBjUdUM" etc.) — never cite 57.
+- Fred's notes: only ONE brush-specific note in all 39 rows, 2026-09-18,
+  verbatim: "My favorite thing about this Wild West Brushworks brush is
+  the handle. It is the most comfortable handle I have, and I rely like
+  the colors. It also has a substantial feel weight-wise which I also
+  prefer. However, even though it probably has a way to go before it is
+  fully broken in, the SHD badger knot is a touch too scritchy for me."
+  ("rely like" = evident typo for "really like".) No color names anywhere.
+- Sep 13 note: "after only three uses, I think it will soften up a touch
+  more as it breaks in" — first dataset row Sep 10, 2026; acquisition just
+  before Sep 10. No purchase/maiden narration in any row.
+- Fred NEVER names Derek/Wheeler and NEVER glosses PBJ in any of his 762
+  rows (full-corpus grep for wild west/derek/wheeler/pbj across his rows:
+  hits are exactly the 39 PBJ brush rows, no other sentence).
+- PHOTO ROUTE EXHAUSTED: the 39 PBJ rows carry NO SOTD photo links. The
+  8 imgur album URLs in 5 rows (Oct 7 qiZhlcs, Oct 17 TdDeBrF, Oct 23
+  c2THqwX/ZKhRekZ/RRRkMIG/f0L93wO, Oct 26 hgNlDz3/t9y8XRg, Oct 31
+  UtxO5Xm/dXohgM9) are all off-topic (soap label, Christmas cactus,
+  Google/Gemini screenshots, Hallows cover art) — none shows the brush.
+  Every PBJ note ends "$discord": his SOTD photos go to Discord, not into
+  the dataset. No photo of the PBJ handle exists in the dataset.
+- WEB: zero trace. "Wild West Brushworks" PBJ / FredBikes9876 PBJ searches:
+  no PBJ hit anywhere. B&B/Daily Lather hits confirm the maker's other
+  colorway names (Volcanic Ash, Solar Flare, Invasion, Blue Meltdown) but
+  never PBJ. Etsy shop URL never surfaced in search (only "wildwestbrushworks
+  on Etsy" mentions); Etsy text fetch 403s per prior runs.
+- VERDICT: (787) RESOLVED as EXHAUSTED (negative). (781) stays UNEXPANDED.
+  Remaining routes only: (915) live-browser read of the Wild West
+  Brushworks Etsy shop for a PBJ listing; (916) a future Fred post that
+  names the colors or links a photo of the brush. The "peanut butter &
+  jelly colors" reading stays a GUESS, never cite. Never auto-apply.
+  PBJ stays a single-author handle colorway name (lead-grade), most
+  comfortable handle per its owner, colors liked but unnamed.
+
+WATCHES (script knowledge/work/c915_watchdiff_2026-12-18.py, feeds in
+knowledge/work/c915_watches/; diff vs 15:06 feeds):
+- (478) B&M NO CHANGE: 90 products / 46 avail, 0 changes. Spice splash
+  still sold out ($24.99); Ubrique splash AVAILABLE $24.99. Lavanille
+  sample handle is shaving-soap-sample-lavanille, available:true (prior
+  guessed handle was wrong; no delist).
+- (756) Stirling TWO routine flips only: Naked & Smooth bath soap +
+  Unscented body butter sold out -> in stock; 850 products, avail 821->823.
+  Goron Spice unchanged (soap/splash/balm/EdT in stock, bath soap sold out).
+  Liguria bath soap still sold out (flipped 15:06); Peffercorn all 5 formats
+  in stock; Rejuvenation bath still sold out.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true, $70/2 oz; Confluence $75, La Petite Prairie $75.
+  Stall ~8+ weeks.
+- (389) CDX RETRY INCONCLUSIVE (again): all four Stirling balm/oil handles
+  (Executive Man + Sandalwood, balm + oil) returned empty in the Jul 8 ->
+  Dec 18, 2026 window, BUT the control query (stirlingsoap.com homepage,
+  same window) also returned HTTP 000 / 0 bytes — IA unreachable from the
+  sandbox, not a confirmed-empty window. Bracket stands
+  (2025-06-20 -> 2026-12-18). STILL OPEN.
+- (769) TTS STILL SINKHOLED: trythatsoap.com resolves to 198.18.105.216
+  (sandbox DNS sinkhole), curl 000 both schemes. Uncheckable from text
+  sandbox; live-browser route only.
+- (754)/(755)/(757)/(758) NOT rechecked: no new dataset pull (max still
+  2026-12-17); nothing new to check against.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17; Dec 18 pull due
+2026-12-19 09:15 CST).

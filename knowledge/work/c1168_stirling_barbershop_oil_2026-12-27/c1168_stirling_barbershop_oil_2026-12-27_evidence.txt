@@ -1,0 +1,143 @@
+# Evidence note — (1168) Stirling "Barbershop Oil" — run 2026-12-27 ~23:06 CST
+
+Thread pulled: backlog (1168) — "Stirling Soap Company Barbershop Oil"
+(jadedfaith7, 2026-04-30): distinct Barbershop-scent beard oil, or the
+unscented oil used alongside Barbershop soap?
+
+## Verdict: RESOLVED — neither. It is the Barbershop-scented dual-use oil.
+
+Maker page (live read 2026-12-28 05:09 UTC via browser.open):
+- https://stirlingsoap.com/products/barbershop-beard-pre-shave-oil
+- Title: "Barbershop - Beard & Pre-Shave Oil" — Stirling Soap Company
+- Price $14.95, Availability InStock, 2 oz, rating 4.86/5 (14 reviews)
+- Product description (verbatim): "A dual purpose softener and
+  conditioner. A blend of premium oils to help condition and nourish
+  your beard when you want to keep it and make it look great, and also
+  soften and prepare it and your face when the time comes to shave it off."
+- Ingredients: castor, argan, grapeseed, jojoba, meadowfoam, olive,
+  pumpkin seed, sunflower, sweet almond oils + Parfum + Vitamin E.
+
+So Stirling sells ONE oil per scent, dual-purpose by design. The lead's
+two hypotheses are both wrong: it is not a beard-oil-only product, and
+it is not the unscented oil (which exists as its own product —
+"Unscented - Beard & Pre-Shave Oil", $14.95, InStock, 2 oz, 4.83/5
+(23 reviews), live read same run).
+
+## Dataset evidence (full corpus, 242,991 rows, max 2026-12-20)
+
+- jadedfaith7 2026-04-30: THREE rows, same thread 1sznhtr, comment_id
+  null, all in sotd_2026_full.json — one shave rendered three times:
+  (a) raw preshave "Stirling Soap Company Barbershop Oil";
+  (b)+(c) two identical renders, preshave "Stirling Soap Company -
+  Barbershop - Preshave". All other fields identical (Razorock Game
+  Changer .76-OC, Astra Green, Techichi Tuxedo Beehive, Stirling
+  Arance Mandarini puck, B&M Nordost + Stirling Unscented Balm).
+  The two "Preshave" renders name the SAME product as the "Oil" row —
+  the render drops the word "oil", it is not a different product.
+- FredBikes9876 2024-10-20 notes: "Stirling's barbershop beard oil
+  and balm" — the same product used as a beard oil (paired with Noble
+  Otter Barrbarr). Confirms the dual use in the wild.
+- Corroborating dual-name strings: pencilneckgeekster 2020-06-23 links
+  https://www.stirlingsoap.com/products/deep-blue-sea-beard-pre-shave-oil
+  (slug already "beard-pre-shave-oil" by June 2020); Civilized_Pirate
+  2019-09-19 "Stirling unscented pre-shave & beard oil"; ItchyPooter
+  2017-07-21 "Stirling - Baker Street pre-shave/beard oil".
+- Preshave-oil strings by year (Stirling Barbershop preshave oil):
+  wawmbocawmbo 2018-05-07, EldrormR 2019-02-08, CosmoBarber
+  2021-05-21 / 2022-02-07 / 2022-02-08 / 2022-03-04 — all the same
+  dual-use product in preshave use.
+
+## Catalog check (catalog.db, 2026-12-27)
+
+- Stirling Barbershop exists as soap, aftershave, fragrance (all
+  verified) — but there is NO oil entry for ANY Stirling scent.
+  The only "oil" hits are unverified multi-product clusters that
+  mention beard oil in passing.
+- CATALOG GAP: the whole Beard & Pre-Shave Oil line (36 products,
+  see below) has zero catalog entries. Barbershop first.
+
+## Stirling oil-line census (maker products.json p1–p4, live curl
+## 2026-12-28 ~05:15 UTC — the (756) bot wall is DOWN this run)
+
+- Store total 850 products (250+250+250+100); availability
+  p1 240/250, p2 244/250, p3 239/250, p4 98/100.
+- Beard & Pre-Shave Oil products: 36 (p1: 11, p2: 25, p3: 0, p4: 0),
+  ALL $14.95, ALL available:true. Handles all end
+  "-beard-pre-shave-oil".
+- Scents (alphabetical): Alighieri, Arkadia, Autumn Glory, Baker
+  Street, Barbershop, Bay Rum, Bergamot Lavender, Bonafide, British
+  Leather, Carmichael, Campania, Christmas Eve, Coniferous, Cool Blue,
+  Deep Blue Sea, Deton-8, Duke, Executive Man, Friends to the End,
+  Haverford, I Rich Moose, Margaritas in the Arctic, Mountain Man,
+  Oro Valley, Ozark Mountain, Piacenza, Ramblin' Man, Sandpiper,
+  Sharp Dressed Man, Stirling Black, Stirling Clubman, Stirling
+  Gentleman, Stirling Spice, Unscented. (36 total: 35 scents +
+  Unscented.)
+
+## Corrections to earlier runs
+
+- CORRECTION to the (388) Dec-27 correction in product_lines.md:
+  its "2026 = 5 field rows / 4 posts" is WRONG on rows — the Apr 30
+  Barbershop shave is THREE dataset rows (raw + 2 renders), and the
+  two renders contain no word "oil", so the (388) \boil\b census
+  caught only the raw one. Corrected 2026 oil count: 7 field rows /
+  4 posts (Apr 10 Campania 1, Apr 30 Barbershop 3, May 17 Island Man
+  2, Oct 19 Island Man 1). THIRD method trap: rendered "Preshave"
+  strings lack the word "oil" and evade \boil\b censuses — count
+  posts AND rows, and search "preshave" alongside "oil" for Stirling.
+- The (388) "no buyer-side narration" verdict STANDS (no new
+  narration found in this run's rows).
+
+## Watches (OLD = c1181 2026-12-27 19:06 feeds)
+
+- (478) B&M 98/58, ZERO flips (Spice splash out $24.99 — correct
+  handle 'barristers-reserve-spice-aftershave-splash'; Seville splash
+  out $24.99 — handle 'seville-aftershave'; Seville balm in $21.99;
+  Ubrique splash in $24.99 — handle 'ubrique-aftershave-splash';
+  Dorco Prime Platinum (10) out $1.49 — handle
+  'dorco-prime-platinum-de-blades-10'). Shared updated_at
+  2026-12-28T00:10:46-05:00 (Shopify bulk touch). NOTE: products.json
+  variants carry NO inventory_quantity key — a naive qty<=0 filter
+  on this feed lists all 56 available products as "zero stock";
+  that section of the first watchdiff run is an artifact and is
+  DISCARDED. Quantity-level truth needs the .js resweep (1155),
+  NOT re-run this run (last-good c1185).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all
+  available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling CHECKED — bot wall DOWN: p1 250/240, identical to
+  last-good c1137 (250/240). First good Stirling feed after a day
+  of Cloudflare failures (Dec 27 runs all UNCHECKED).
+- (1092) LG 2026 winner NOT rechecked (checked 21:06 today — still
+  Episode 4).
+
+## New narrow leads
+
+- (1190) Stirling oil-line dataset census: which of the 36 Beard &
+  Pre-Shave Oil scents have dataset attestations (attested so far:
+  Barbershop, Deep Blue Sea, Sandpiper, Baker Street, Executive Man,
+  Mountain Man, Haverford, Island Man, Campania) and which have zero
+  rows — catalog entry build order for the oil line (36 entries owed,
+  Barbershop first).
+- (1191) jadedfaith7's 2026-04-30 shave is 3 dataset rows (raw + 2
+  identical renders, same thread 1sznhtr, comment_id null) — dataset
+  dedup gap: one shave triple-counted. How widespread are
+  triple-render rows? (Pipeline question, not catalog.)
+- (1192) Stirling oil retitle date: dataset strings 2017–2019 say
+  "pre-shave oil" only; the "beard-pre-shave-oil" slug is live by
+  June 2020. When did the maker retitle "Pre-Shave Oil" to "Beard &
+  Pre-Shave Oil"? Wayback on a product page.
+
+## Files in this dir
+
+- c1168_census.py/.txt — barbershop+oil (47 rows) and Stirling+oil
+  (2,777 rows, too broad — blob-level) censuses; jadedfaith7 row.
+- c1168_followup.py/.txt — Stirling + beard-oil census (229 rows,
+  notes-field heavy); jadedfaith7 all 3 rows; FredBikes9876 full row.
+- c1168_fetch_watches.py, c1168_watchdiff.py/.txt — watch fetch +
+  diff (OLD = c1181 feeds). WARNING: c1168_watchdiff.txt contains the
+  DISCARDED "available-but-zero-stock: 56" section — an artifact of
+  missing inventory_quantity keys; never cite it.
+- watches/bm_products.json, cl_products.json, wwbw_products.json,
+  st_p1.json, st_p2.json, st_p3.json, st_p4.json — fresh feeds
+  2026-12-28 ~05:15 UTC.

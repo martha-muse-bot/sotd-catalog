@@ -1,0 +1,150 @@
+Evidence note — (906)/(907)/(908)/(909) TFS La Barbería sightings + bonus TFS finds + store watches
+Run 2026-12-18 ~15:06 CST (learner run)
+
+THREAD: the four TFS leads spun off the 13:06 run — (906) TFS "5.11" soap + AS,
+(907) TFS Stupefacente soap + AS, (908) TFS Domino P-671 AS, (909) 75th soap EAN —
+dataset census + catalog shard check + live retail verification.
+
+DATASET CENSUS (full corpus, 11 files, 242,884 rows; 2026 file 18,884 rows, max
+2026-12-17 — NO new pull since the 11:06 run; script
+knowledge/work/c910_tfs_census_2026-12-18.py (+ output .txt)):
+- (906) TFS 5.11: ZERO genuine rows. All 7 corpus "5.11" hits are date formats
+  in notes prose (5.11.2020, 05.11.24, 2025.5.11, etc.). No soap/AS/fragrance
+  field row ever names the product.
+- (907) TFS Stupefacente: ZERO rows corpus-wide (all fields).
+- (908) TFS Domino P-671: 21 genuine soap/AS-field rows, 3 authors, 2022–2023:
+  soap 10 rows / 2 authors (datomas x7, 2023-02-26 -> 2023-07-28; privremen x3,
+  2023-08-29 -> 2023-10-11); AS 12 rows / 3 authors (duki92 x1, 2022-06-03 bare
+  "Domino"; datomas x7, 2023-02-26 -> 2023-07-28; privremen x4, 2023-09-17 ->
+  2023-12-14). All bare "Domino" — the full "Domino P-671" name NEVER appears
+  in the dataset. First use duki92 2022-06-03 (AS); last privremen 2023-12-14.
+  NAME-COLLISION WARNING: Made-upDreams 2019 "Domino cream (from Macedonia)"
+  is a DIFFERENT product (Macedonian cream, notes field) — never fold into TFS
+  Domino. (The other 2017–2025 "domino" notes hits are dominoes-game / dog /
+  song-joke false positives.)
+- (909) 75th soap: unchanged from the 13:06 run — exactly ONE corpus row
+  (Maffaxxx 2021-10-29, soap field).
+- BONUS CENSUS: TFS Calypso — ZERO genuine rows (all 40+ "Calypso" hits are
+  Black Ship Grooming Calypso's Curse; 2025 "Barrister and Mann Calypsos" is
+  B&M). TFS Torino Forti Sensazioni — exactly ONE row (_curunir 2023, soap
+  field "Tcheon Fung Sing - Torino Forti Sensazioni"), ZERO AS rows. TFS
+  Vecchia Torino EdT — exactly ONE row (Teufelskraft 2021, fragrance field,
+  sample).
+
+RETAIL EVIDENCE (La Barbería Shop, live reads 2026-12-18 21:07–21:11 UTC;
+search page https://www.labarberiashop.com/en/module/iqitsearch/searchiqit?s=tfs&resultsPerPage=36&order=product.reference.asc — 26 TFS items):
+- (906) TFS "5.11" Shaving Soap 150 ml — ref J-TFS-5.11, €15.90, "- New" badge.
+  STOCK FLIP: In Stock at the 13:06 run's live read (~19:10 UTC) -> OUT OF
+  STOCK at 21:07 UTC this run (~2h window; the search index itself captured
+  both states in two crawls). AS Lotion 100 ml — ref L-TFS-5.11, €19.90, In
+  Stock, "- New" badge. Copy (both): fruity/floral/spicy; soap formula
+  walnut butter + coconut/castor/rice-bran oils; AS alcohol + menthol.
+  No second retailer found in web search (La Barbería only); ScentVerdict's
+  TFS brand page lists "5/11" among its 14 TFS perfumes ("the layered fruit
+  and spice of 5/11") — a 5.11 fragrance (EdP/EdC) may exist alongside the
+  shaving pair (new lead 913).
+- (907) TFS Stupefacente Shaving Soap 150 ml — ref TFS-02654, €15.90, In Stock.
+  AS 100 ml — ref TFS-02661, €15.50, In Stock. Copy: fresh green — Sicilian
+  lemon / lily of the valley / thyme top; cannabis accord / heliotrope /
+  lavender / eucalyptus heart; pine / coumarin base; soap = coconut + castor
+  oils, mango + shea butters, argan oil; AS = alcohol + menthol. "Inspired by
+  the energy and atmosphere of a rock concert" (My-Beard). SECOND RETAIL
+  SOURCES: The English Shaving Company lists the soap (£14.00, InStock);
+  My-Beard.com lists soap + AS (€15.95 AS, InStock). RETAILER-COPY
+  CONTRADICTION (lead-grade, cite neither way): the soap page FAQ says the
+  current published INCI does NOT list Cannabis Sativa Seed Oil; the AS page
+  says the matching soap IS "marketed with Cannabis Sativa Seed Oil in its
+  formulation".
+- (908) TFS Domino P-671 AS 100 ml — ref 01879, €15.90, In Stock. Copy:
+  osmanthus + green bergamot / patchouli heart / amber + precious woods;
+  alcohol + menthol; "designed to match Domino P-671 Shaving Cream".
+  Domino Shaving Cream 150 ml — ref 02289, €15.90, In Stock (nut butter +
+  rice husk oil + castor oil + calamine). REF-REUSE CONFIRMED A THIRD TIME:
+  ref 01879 is shared by Yolo AS, Pomeriggio AS, AND Domino AS — never cite
+  01879 as a Domino EAN suffix. SECOND RETAIL SOURCE: The English Shaving
+  Company lists "Tcheon Fung Sing Domino P-671 Shaving Soap 150ml" (£14.00,
+  InStock) — the full P-671 name is retailer-attested even though the dataset
+  only ever says bare "Domino".
+- (909) RESOLVED — 75th soap EAN = 8004214001916, CONFIRMED by the product-page
+  slug: https://www.labarberiashop.com/en/home/1132-tfs-75th-anniversary-witch-hazel-oak-shaving-soap-150-mlr-8004214001916.html
+  (live read 21:09 UTC). The product page also gives the full INCI (mango,
+  cupuacu/Theobroma grandiflorum, shea butters; Hamamelis virginiana leaf
+  extract; no tallow) and the "150gr" title vs the search page's "150 ml".
+- SLUG RULE CONFIRMED TWICE MORE (TFS-xxxxx refs): Stupefacente soap slug
+  ends 8004214002654 (= TFS-02654); Stupefacente AS slug ends 8004214002661
+  (= TFS-02661). The La Barberia slug rule (numeric ref -> EAN 800421400xxxx)
+  now holds on four products (75th soap ...1916, 75th AS ...1923, Stupefacente
+  soap ...2654, Stupefacente AS ...2661).
+- BONUS RETAIL: TFS Calypso Shaving Soap 150 ml €15.90 In Stock + Calypso
+  After Shave Lotion 100 ml €19.90 In Stock (citrus/tropical; AS copy: "An
+  ideal companion to TFS Calypso Shaving Soap"). TFS Torino Forti Sensazioni
+  Shaving Soap 150 ml ref TFS-FSZ-SP €15.90 IN STOCK + AS 100 ml ref TFS-FSZ
+  €15.50 In Stock (bergamot/orchid/woods soap; fresh floral & woody AS).
+  TESC (The English Shaving Company) TFS brand page — 16 products incl.
+  Domino P-671, Stupefacente, Kathmandu, YOLO, Mattino/Pomeriggio/Sera,
+  Credenal, Mastro Miche 'Annuendo', Ciotola Rossa, Rasozero variants —
+  second retail source for the TFS line generally. TESC brand copy: founder
+  Tcheon Fung Sing, born in China, moved to Italy 1930; daughter Gabriella
+  Tcheon; "subsequently his granddaughter Paola Barile who makes the soaps
+  today" — CONFLICTS with the lineages.md Nov 22 entry ("niece Paola
+  Barile"). New lead (912): resolve granddaughter vs niece with a second
+  source; cite neither until then.
+
+CATALOG STATE (catalog_merged shards, read 2026-12-18; script
+knowledge/work/c910_tfs_catalog_2026-12-18.txt):
+- Soap: 37 TFS entries; 7 verified (Crema Purissima per Barba, Yolo, Kathmandu,
+  Rasozero Pelli Delicate, Farinik, Tabacco Verde, Nasa Marte). NO 5.11, NO
+  Stupefacente, NO Domino, NO Calypso, NO 75th soap, NO Torino Forti
+  Sensazioni soap entry. 80th soap = corroborated (unverified/soap/tfs-80-years-anniversary).
+  Vecchia Torino soap = unverified cluster only.
+- Aftershave: 5 TFS entries; 2 verified (Witch Hazel, Nasa Marte). An
+  unverified/aftershave/domino cluster EXISTS (bare "Domino" — the 21 dataset
+  rows have a home). NO 5.11, NO Stupefacente, NO 75th, NO 80th, NO Calypso,
+  NO Torino Forti Sensazioni AS entry.
+- Fragrance: Vecchia Torino EdP sample = unverified cluster only (1 dataset row).
+- HARVEST VERDICT [catalog]: SIX TFS entries owed on retail evidence (all
+  La Barberia + second source where noted): 5.11 soap + AS (La Barberia only,
+  "- New", zero dataset rows — harvest for the (484) decision, not
+  dataset-driven); Stupefacente soap + AS (La Barberia + TESC + My-Beard,
+  EANs ...2654 / ...2661, zero dataset rows); Domino soap + AS (La Barberia +
+  TESC, 21 dataset rows bare "Domino" — the AS entry is the (908) ask; the
+  soap entry pairs with it; full name "Domino P-671" is retailer-attested).
+  Plus the already-owed anniversary pair (479): 75th soap (EAN ...1916 now
+  confirmed) + 75th AS. Plus two more harvest candidates surfaced this run:
+  Calypso soap + AS (zero dataset rows) and Torino Forti Sensazioni soap + AS
+  (soap 1 row). Total TFS harvest queue now: 75th pair (2), 80th AS (1),
+  5.11 pair (2), Stupefacente pair (2), Domino pair (2), Calypso pair (2),
+  Torino Forti Sensazioni pair (2) = 13 entries, all for the (484) decision.
+
+WATCHES (live products.json, 2026-12-18 ~15:06 CST, all HTTP 200; raw feeds
+knowledge/work/bm_products_2026-12-18_15.json, cl_products_2026-12-18_15.json,
+st1-4_products_2026-12-18_15.json; diff script c910_watchdiff_2026-12-18.py):
+- (478) B&M — NO CHANGE: 90 products / 46 any-avail, zero flips vs 13:06.
+  Ubrique Aftershave Splash AVAILABLE $24.99; Spice splash sold out
+  (barristers-reserve-spice-aftershave-splash False); Spice balm/EdT/HB
+  available; shaving-soap-sample-spice False.
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four "To Be
+  Discontinued" titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true, $70/2 oz (samples $4). Stall ~8+
+  weeks.
+- (756) Stirling — 850 products, any-avail 822 -> 821, ONE flip: Liguria bath
+  soap True -> False (sold out). Goron Spice UNCHANGED (soap/splash/balm/EdT
+  in stock; bath soap sold out). Rejuvenation bath soap still sold out;
+  Peffercorn all 5 formats in stock. Liguria splash/balm/EdT/soap in stock.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17).
+
+NEW LEADS: (910) TFS Calypso soap + AS — launch date unpinned (image ids
+4454–4456 vs the 4000-series suggest newer than the Barbose line; check
+Wayback first-capture / second retailer); (911) TFS Vecchia Torino EdT —
+1 fragrance row (Teufelskraft 2021, sample); retail check owed (still sold?
+ScentVerdict lists 14 TFS perfumes — read the brand page); (912) Paola
+Barile granddaughter vs niece — TESC says granddaughter, lineages.md Nov 22
+says niece; resolve with a second source; (913) TFS 5.11 fragrance — does a
+5.11 EdP/EdC exist (ScentVerdict "5/11" among 14 TFS perfumes)? Read the
+ScentVerdict TFS brand page; (914) TFS Torino Forti Sensazioni pair —
+harvest candidate for (484) (soap 1 dataset row, AS 0; retail live both).
+
+METHOD NOTE: an unquoted "B&M" argument in a shell diff call backgrounds the
+command at the "&" — quote it or use "BM" as the label. (Bit this run once;
+the B&M diff itself completed.)

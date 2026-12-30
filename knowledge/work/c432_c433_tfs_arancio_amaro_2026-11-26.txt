@@ -1,0 +1,67 @@
+Evidence note — (c4-narrow-432) TFS "Arancio Amaro" strings + (c4-narrow-433) Cuore di Lavanda residual
+Learner run 2026-11-26 ~11:06 CST. Sources: dataset full-corpus census (sotd_20*_full.json,
+241,760 rows, max thread_date 2026-11-25); web searches EN+IT; BdF TFS category page
+(barbieredifigaro.nl/tcheon-fung-sing-203356736, live read 2026-11-26); B&B threads via
+search excerpts (310388 Eric lineup, 396222 scent translations, 535789 irritation thread,
+334948, 382280).
+
+(432) DATASET — "arancio" census (81 rows; TFS-relevant only):
+- "TFS Arancio Amaro or Bitter Orange per Google translate" — whollykaw, 2016-06-04, soap.
+- "TFS Arancio Amaro" — whollykaw, 2017-06-13, soap.
+- "TFS  Aroma Intenso Arancio Amaro" — razorbeeks, 2020-12-23, soap (imgur album link).
+- "Tcheon Fung Sing - Cannella Arancio Amaro" — PhilosophicalZombie ×4, 2021 (Apr 16, Jun 5,
+  Sep 6, Nov 7); two with a Pasteur product link
+  (pasteurshaving.com/product/tcheon-fung-sing-cannella-arancio-amaro-shaving-soap-100ml/).
+  Jun 5 note: "The Cannella Arancio Amaro soap to me smells like a cookie I can get from a
+  local Italian deli." Sep 6 note: "The TFS soap is very lightly scented and is a bit old".
+- All other "arancio" rows are Sapone di Paolo Arancione (different maker, verified entries
+  soap/sapone-di-paolo-arancione + aftershave/sapone-di-paolo-arancione-balm) — never fold
+  TFS "Arancio Amaro" into those.
+- "cannella" rows: exactly the same 4 PhilosophicalZombie rows above. "freschezza": 0 rows.
+  "cuore di lavanda": 0 rows.
+
+(432) WEB — no standalone "Arancio Amaro" scent exists:
+- Eric's Oct 27, 2012 TFS lineup post (B&B 310388 #17): 11 scents; the only Arancio entry is
+  "Cannella e Arancio Amaro: Refill, Luxury jar." No plain "Arancio Amaro" in the lineup.
+- B&B 535789 (irritation thread), poster Bouki: "Tcheon Fung Sing Arancio Amaro (Linea
+  Intenso): straight up cinnamon set me on fire." — the short-named product IS the cinnamon
+  one. Decisive against the cinnamon-free-scent hypothesis.
+- BdF live TFS category page (read 2026-11-26): "TFS Aftershave Balm Arancio Amaro Forte
+  100ml" €11,95, live product title; and the Trio bundle copy names "de Aranacio Amaro"
+  (typo for Arancio) alongside Ginestra di Taormina and Zagara e Gelsomino — the retailer's
+  own short name for the Cannella scent's balm. barbearclassico.com lists the same balm as
+  "TFS Aftershave Balm Arancio Amaro".
+- No retailer anywhere lists a standalone "Arancio Amaro" SOAP; Pasteur lists the soap as
+  "Cannella Arancio Amaro". Multiple B&B posters use "TFS Arancio Amaro" for the soap
+  (568241 p.982 #19,625; p.1300 #25,993; 610195 p.4 2021-07-06).
+- "Aroma Intenso" / "Linea Intenso" = TFS's strong-scent line (B&B 382280: "the newer line
+  of aroma intenso"; 310388 lists Bergamotto Neroli / Tabacco Verde / Zagara e Gelsomino
+  "aroma intenso"). razorbeeks' string = the same product with the line descriptor.
+  whollykaw's "or Bitter Orange per Google translate" = he translated the label text
+  (consistent with a jar labeled "Arancio Amaro" or with him quoting the tail of the full
+  name — either way the same product).
+- Spelling note: B&B 396222 writes "cannella arancio amara" (feminine); the scent name is
+  "Cannella e Arancio Amaro" (masculine) per the lineup post + Pasteur. Do not create an
+  "Arancio Amara" variant.
+
+(432) CATALOG — no Cannella Arancio Amaro entry exists yet (checked catalog_merged soap +
+aftershave shards 2026-11-26): the two short-form clusters sit as separate unverified
+entries: unverified/soap/tfs-arancio-amaro-or-bitter-orange-per-google-translate (whollykaw
+2016) and unverified/soap/tfs-aroma-intenso-arancio-amaro (razorbeeks 2020). The 2017
+whollykaw "TFS Arancio Amaro" string is not visibly its own cluster (check the validator
+queue). VERDICT: all three short strings fold to the Cannella e Arancio Amaro entry when
+created; "Arancio Amaro" (+ "Aroma Intenso Arancio Amaro") are aliases of that entry, never
+a separate product. The balm sold as "Arancio Amaro Forte" is the same scent's aftershave
+balm (retail short name).
+
+(433) RESOLVED — Freschezza Polare stands; Cuore di Lavanda RETIRED as the alternative.
+Second voice obtained from Eric's own lineup notes (B&B 310388, search excerpt):
+- "Freschezza Polare: Refill, Luxury jar." — and B&B 334948 warns "avoid Freschezza Polare
+  for its menthol"; B&B 310388 calls it "a fresh, clean, green scent" — the May 2012 sample
+  was described as "fresh" / SMN-like in warm-weather context. Menthol + fresh fits.
+- "Cuore di Lavanda: Refill, Luxury jar. (with hazelnut oil for sensitive skin)" — and B&B
+  396222: "The heart of lavender fougere is very light in scent but a bit musky" + "contains
+  hazelnut oil for sensitive skin". Musky + light contradicts the sample's "fresh" description.
+  Cuore di Lavanda is a real TFS scent (name confirmed) but NOT the May 2012 sample.
+- The (431) reading (Soap 1 = Freschezza Polare) is now confirmed, not merely by elimination.
+  No further voice needed; (433) closed.

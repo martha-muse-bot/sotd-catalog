@@ -1,0 +1,116 @@
+Evidence note — Run 2026-12-25 ~00:06 EST — (1107) WWBW purple family RESOLVED
+================================================================================
+Thread: backlog (1107) — Amethyst vs Amethyst Geode vs Amethyst Realm photo
+comparison (spun off the 2026-12-24 22:06 (1102)/(1103)/(1104) run).
+
+Maker store feed: wildwestbrushworks.com/products.json, live re-fetch
+2026-12-25 ~00:06 EST. NOTE: urllib 403'd this run (first time for WWBW);
+curl --compressed with Firefox UA + Referer worked first try (200, 36,249
+bytes). 118 products, unchanged.
+
+The four purple listings (all sold out, avail False):
+- Amethyst | handle amethyst | created 2026-08-16T15:53:56-07:00 | $85.00
+  | 73mm, socket 28mm | 8 images (rn-image_picker temp names + KKNOTS_1/KNOTS_2)
+- Amethyst Realm | handle red-crush-copy | created 2026-10-05T17:15:55-07:00
+  | $75.00 | 68mm, socket 28mm | 6 images (rn-image_picker temp names)
+- Amethyst Geode | handle amethyst-geode | created 2026-10-21T16:33:07-07:00
+  | $70.00 | 70mm, socket 28mm | 7 images (rn-image_picker temp names)
+- Amethyst Geode | handle amethyst-geode-1 | created 2026-10-30T18:01:31-07:00
+  | $70.00 | 66mm, socket 28mm | 6 images (numeric 10000268xx filenames)
+
+Photos downloaded (first 3 of each listing): photos/amethyst_{0,1,2}.jpg,
+photos/realm_{0,1,2}.jpg, photos/geode_a_{0,1,2}.jpg (Oct 21 listing),
+photos/geode_b_{0,1,2}.jpg (Oct 30 listing). Lead + second photos read
+directly this run.
+
+Photo comparison (maker's own listing photos):
+- Amethyst (amethyst_0): waisted shape; ALL-OVER vivid purple + royal-blue
+  + black glitter swirl, top to base. Same palette as the (1104) finding.
+- Amethyst Realm (realm_0, realm_1): collared shape (ledge below the knot,
+  ringed base); TWO-ZONE construction — top cup nearly black with fine
+  glitter, base a vivid BLUE-purple marbled swirl (blue-dominant, metallic
+  shimmer). realm_1 (darker exposure) confirms the blue base, black top.
+- Amethyst Geode A (geode_a_0, geode_a_1): collared shape; near-black top
+  cup, base a deep-purple MAGENTA-glitter starfield — backlit second shot
+  (geode_a_1, right half) shows the base glowing magenta/pink glitter
+  against black. No blue marbling anywhere.
+- Amethyst Geode B (geode_b_0): collared shape; same construction as A —
+  near-black top, deep-purple glitter base (slightly more violet than A,
+  normal pour variation). Same colourway as A, second pour/handle.
+
+Verdict — THREE DISTINCT colourways, established by maker-photo comparison:
+1. Amethyst = vivid purple + royal-blue + black glitter swirl, all-over,
+   waisted shape. (The "Amethyst Water" re-pour per (1104).)
+2. Amethyst Realm = dark/black glitter top + vivid BLUE-purple marbled
+   swirl base, collared shape. Distinct from Amethyst (Realm's top is
+   solid dark; its base is blue-dominant marble, not all-over swirl) and
+   from Geode (Realm's base is blue marble; Geode's is dark purple/magenta
+   glitter starfield with no blue).
+3. Amethyst Geode = dark purple/magenta glitter starfield base + near-black
+   top, collared shape; the TWO listings are the SAME colourway in two
+   pours/handles (70mm Oct 21 vs 66mm Oct 30). Feeds (1106): Geode is a
+   CONFIRMED same-colourway duplicate-title pair, not two colourways.
+
+Catalog guidance:
+- Three separate colourway entries when/if dataset rows appear; never fold
+  Geode or Realm strings into Amethyst on the shared word "Amethyst".
+- The two Geode listings fold to ONE Geode entry (pour/handle = attribute);
+  never fold a string to a specific Geode listing without a photo match.
+- Bare "Amethyst" strings must NOT be folded to WWBW without a WWBW
+  qualifier — see census below.
+
+Dataset census (full corpus, sotd_2016–2026_full.json, 242,991 rows,
+max 2026-12-20; c1109_census.py/.txt, c1109_followup.py/.txt):
+- "Amethyst Geode": ZERO hits corpus-wide (any field).
+- "Amethyst Realm": ZERO hits corpus-wide (any field).
+- "Amethyst Water": 36 hits, 1 author (tim33z, brush field) — the (1104)
+  fold; unchanged.
+- Bare "amethyst": 364 hits, 24 authors — HEAVILY polluted by other makers:
+  AKA Brushworks "Amethyst Watchman" 108 rows (100 + 8 spellings),
+  Declaration "Dark Amethyst" ~120 rows (83 + 12 + 6 + 5 + 5 + 5 + ...),
+  Chisel & Hound "Amethyst" 13 rows (8 + 5). WWBW-qualified amethyst rows
+  = exactly the 36 "Amethyst Water" rows. Zero bare-"Amethyst" WWBW rows.
+- No entries owed for Geode or Realm on store listings alone; watch for
+  first SOTD rows (both sold out since Oct 2026, so first rows would be
+  ownership/destash posts).
+
+Slug-copy-chain note for (1108): Amethyst Realm's handle is
+"red-crush-copy" — Realm was built by duplicating the Red Crush listing
+(both collared shape). Realm's creation (Oct 5) postdates Red Crush's
+(2026-09-?? per the 22:06 slug audit, Red Crush handle cuau-copy-1).
+Does NOT date the pour — copy chain only.
+
+Watches — ALL NO CHANGE vs 2026-12-24 22:06 feeds (c1109_fetch_watches.py,
+c1109_watchdiff.py/.txt; OLD = c1106 watches):
+- (478) B&M 90 products / 43 available, zero flips. Spice splash out
+  $24.99; Seville splash out / balm in $21.99; Ubrique splash in $24.99;
+  Lavanille sample in $3.99; Dorco Prime Platinum DE Blades (10) out $1.49.
+- (e) CL 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118 products / 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240, zero flips. (1101) BF2026 bath: Liguria IN
+  (restock holds), Verbena/Peffercorn/Mellon/Brutish in; Goron Spice/Yue/
+  Rejuvenation/Senescence still out — no further movement.
+- Method notes: WWBW urllib 403 this run (curl fallback worked); Stirling
+  urllib IncompleteRead'd (known) — curl --compressed worked first try.
+  The watchdiff B&M handle list is FIXED this run: dorco handle corrected
+  to dorco-prime-platinum-de-blades-10 (the 22:06 "MISSING" line was the
+  stale handle, not a delist — verified directly in the fresh feed).
+  Never cite a 403 as a delist.
+
+New narrow leads spun off (curiosity-compounds):
+- (1109) Red Crush vs Amethyst Realm — Realm was copied from the Red Crush
+  listing (slug red-crush-copy); photo-compare Red Crush vs Realm: same
+  collared shape? Red Crush palette (red, presumably) vs Realm's
+  blue-purple — is Red Crush the red sibling of the same blank family?
+- (1110) Geode/Realm first-row watch — both sold out since Oct 2026;
+  watch for first SOTD rows (ownership posts) and whether posters shorten
+  them to bare "Geode"/"Realm" (collision: "Realm" is also a soap word).
+- (1111) WWBW purple-family naming pattern — Amethyst / Realm / Geode are
+  three distinct pours sharing the "Amethyst" word; check whether other
+  WWBW colourway families share a lead word the same way (e.g. the
+  -opelli riffs, Bronze Spring x5) and whether any dataset string has
+  already been folded across them.
+
+Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22
+still missing per the Dec 22 keeper ruling.

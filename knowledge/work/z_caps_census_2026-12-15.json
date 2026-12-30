@@ -1,0 +1,5020 @@
+{
+ "tokens": [
+  [
+   "L3",
+   46,
+   [
+    "pi-rho"
+   ]
+  ],
+  [
+   "PIGSY-2",
+   44,
+   [
+    "pi-rho"
+   ]
+  ],
+  [
+   "A1",
+   40,
+   [
+    "Confident_Media_4304",
+    "Mister_Steve_820",
+    "PhilosphicalZombie",
+    "bmac92",
+    "brokenjaw622",
+    "gcgallant",
+    "igord",
+    "seanpjohns"
+   ]
+  ],
+  [
+   "YAQI",
+   38,
+   [
+    "Confident_Media_4304",
+    "Reinhold83",
+    "igord",
+    "nofun"
+   ]
+  ],
+  [
+   "PERMA-SHARP",
+   31,
+   [
+    "Just_Bit2698"
+   ]
+  ],
+  [
+   "RESIN",
+   20,
+   [
+    "Engineered_Shave"
+   ]
+  ],
+  [
+   "BIC",
+   19,
+   [
+    "FireDragonMonkey",
+    "Just_Bit2698",
+    "rocketk455",
+    "rodjak",
+    "scribe__"
+   ]
+  ],
+  [
+   "AS-D2",
+   17,
+   [
+    "35048467",
+    "gcgallant",
+    "plathrop01"
+   ]
+  ],
+  [
+   "PBJ",
+   17,
+   [
+    "FredBikes9876"
+   ]
+  ],
+  [
+   "AM",
+   15,
+   [
+    "bmac92"
+   ]
+  ],
+  [
+   "T3",
+   14,
+   [
+    "35048467",
+    "Impressive_Donut114",
+    "Letitroll13",
+    "Raz0r-",
+    "arcaderehab",
+    "geneaut"
+   ]
+  ],
+  [
+   "R94",
+   13,
+   [
+    "Gerry7070",
+    "sahenders"
+   ]
+  ],
+  [
+   "R2002-S",
+   13,
+   [
+    "mpark6288",
+    "plathrop01"
+   ]
+  ],
+  [
+   "WR2-SB",
+   13,
+   [
+    "AdWorried2804",
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "OC-SS",
+   12,
+   [
+    "sahenders"
+   ]
+  ],
+  [
+   "WRH2",
+   12,
+   [
+    "AdWorried2804",
+    "gcgallant"
+   ]
+  ],
+  [
+   "I1",
+   11,
+   [
+    "35048467",
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "WWII",
+   11,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "GOAT",
+   11,
+   [
+    "LarskiTheSage"
+   ]
+  ],
+  [
+   "E2",
+   10,
+   [
+    "Old_Hiker",
+    "snoo-ting"
+   ]
+  ],
+  [
+   "R41",
+   9,
+   [
+    "Gerry7070",
+    "brokenjaw622",
+    "igord",
+    "rodjak"
+   ]
+  ],
+  [
+   "MDC",
+   9,
+   [
+    "Gerry7070"
+   ]
+  ],
+  [
+   "B10",
+   9,
+   [
+    "Tetriside",
+    "rocketk455"
+   ]
+  ],
+  [
+   "C5",
+   8,
+   [
+    "35048467",
+    "Old_Hiker",
+    "anchovie7468",
+    "snoo-ting"
+   ]
+  ],
+  [
+   "OSMA",
+   8,
+   [
+    "Adri_CS"
+   ]
+  ],
+  [
+   "KEPKINH",
+   8,
+   [
+    "Adri_CS"
+   ]
+  ],
+  [
+   "L4",
+   8,
+   [
+    "glink48",
+    "snoo-ting"
+   ]
+  ],
+  [
+   "T2",
+   8,
+   [
+    "oswald_heist",
+    "plathrop01"
+   ]
+  ],
+  [
+   "RAINBOW",
+   7,
+   [
+    "Engineered_Shave"
+   ]
+  ],
+  [
+   "V31",
+   7,
+   [
+    "Environmental-Gap380",
+    "cubskru",
+    "partyman97_3"
+   ]
+  ],
+  [
+   "V8",
+   7,
+   [
+    "brokenjaw622",
+    "jimm262",
+    "oswald_heist"
+   ]
+  ],
+  [
+   "GPDG",
+   7,
+   [
+    "Reinhold83"
+   ]
+  ],
+  [
+   "BLS3",
+   7,
+   [
+    "Kelvinator_61"
+   ]
+  ],
+  [
+   "EZ1",
+   6,
+   [
+    "Kelvinator_61"
+   ]
+  ],
+  [
+   "V20",
+   6,
+   [
+    "tsrblke"
+   ]
+  ],
+  [
+   "C7",
+   6,
+   [
+    "35048467",
+    "Violanza",
+    "loudmusicboy"
+   ]
+  ],
+  [
+   "ST-3",
+   6,
+   [
+    "RenegadeLamp",
+    "hugbckt"
+   ]
+  ],
+  [
+   "WECK",
+   6,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "VDH",
+   6,
+   [
+    "Dogfeeder5433"
+   ]
+  ],
+  [
+   "CX",
+   5,
+   [
+    "Just_Bit2698",
+    "brokenjaw622",
+    "jbird996"
+   ]
+  ],
+  [
+   "ST-2",
+   5,
+   [
+    "expoqeteer",
+    "nofun"
+   ]
+  ],
+  [
+   "B13",
+   5,
+   [
+    "35048467",
+    "brokenjaw622",
+    "souleater7173"
+   ]
+  ],
+  [
+   "GP",
+   5,
+   [
+    "rocketk455"
+   ]
+  ],
+  [
+   "G20",
+   5,
+   [
+    "Just_Bit2698",
+    "merikus"
+   ]
+  ],
+  [
+   "I2",
+   5,
+   [
+    "AdWorried2804",
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "B18",
+   5,
+   [
+    "truebill47"
+   ]
+  ],
+  [
+   "VC01",
+   5,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "PRO",
+   5,
+   [
+    "Beevis2020",
+    "Confident_Media_4304",
+    "anchovie7468",
+    "coco_for_cocoapuffs"
+   ]
+  ],
+  [
+   "M150801-B1",
+   5,
+   [
+    "Kelvinator_61"
+   ]
+  ],
+  [
+   "M4",
+   5,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "CHH",
+   5,
+   [
+    "Gerry7070",
+    "rodjak"
+   ]
+  ],
+  [
+   "ST-1",
+   4,
+   [
+    "sandstorm99"
+   ]
+  ],
+  [
+   "SPF",
+   4,
+   [
+    "Tetriside"
+   ]
+  ],
+  [
+   "B8",
+   4,
+   [
+    "Just_Bit2698",
+    "sahenders"
+   ]
+  ],
+  [
+   "MG",
+   4,
+   [
+    "Violanza"
+   ]
+  ],
+  [
+   "DIY",
+   4,
+   [
+    "IAmOdysseusTheSoap",
+    "yamad"
+   ]
+  ],
+  [
+   "FYP",
+   4,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "V24",
+   4,
+   [
+    "brokenjaw622",
+    "jimm262"
+   ]
+  ],
+  [
+   "HI-BRUSH",
+   4,
+   [
+    "seanpjohns"
+   ]
+  ],
+  [
+   "JPG",
+   4,
+   [
+    "rocketk455",
+    "tsrblke"
+   ]
+  ],
+  [
+   "H1",
+   4,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "G1",
+   4,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "H4",
+   4,
+   [
+    "Mister_Steve_820",
+    "gcgallant"
+   ]
+  ],
+  [
+   "NYC",
+   4,
+   [
+    "EldrormR"
+   ]
+  ],
+  [
+   "DEEP",
+   4,
+   [
+    "loudmusicboy"
+   ]
+  ],
+  [
+   "REX",
+   4,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "MON",
+   3,
+   [
+    "coco_for_cocoapuffs"
+   ]
+  ],
+  [
+   "Q2",
+   3,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "AL-13",
+   3,
+   [
+    "plathrop01"
+   ]
+  ],
+  [
+   "CH2",
+   3,
+   [
+    "jimm262"
+   ]
+  ],
+  [
+   "YEOSS",
+   3,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "DC",
+   3,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "G6",
+   3,
+   [
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "V29",
+   3,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "V3",
+   3,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "V28",
+   3,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "V4",
+   3,
+   [
+    "Just_Bit2698",
+    "yamad"
+   ]
+  ],
+  [
+   "DLC",
+   3,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "B26",
+   3,
+   [
+    "scribe__"
+   ]
+  ],
+  [
+   "V14",
+   3,
+   [
+    "oswald_heist"
+   ]
+  ],
+  [
+   "R95",
+   3,
+   [
+    "oswald_heist"
+   ]
+  ],
+  [
+   "RENEGADE",
+   3,
+   [
+    "2SaintsDude"
+   ]
+  ],
+  [
+   "RC",
+   3,
+   [
+    "jimm262"
+   ]
+  ],
+  [
+   "V3M",
+   3,
+   [
+    "DeanGillBerry"
+   ]
+  ],
+  [
+   "BBS-0",
+   3,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "T8",
+   2,
+   [
+    "rocketk455"
+   ]
+  ],
+  [
+   "ISHTAR",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "BFM",
+   2,
+   [
+    "EldrormR",
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "V26",
+   2,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "DRANKS",
+   2,
+   [
+    "FredBikes9876"
+   ]
+  ],
+  [
+   "CO",
+   2,
+   [
+    "brokenjaw622",
+    "partyman97_3"
+   ]
+  ],
+  [
+   "KERKINH",
+   2,
+   [
+    "Adri_CS"
+   ]
+  ],
+  [
+   "R2",
+   2,
+   [
+    "Letitroll13"
+   ]
+  ],
+  [
+   "WR2-DC",
+   2,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "RSC",
+   2,
+   [
+    "expoqeteer"
+   ]
+  ],
+  [
+   "EPEE",
+   2,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "P2",
+   2,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "SE-XL",
+   2,
+   [
+    "Just_Bit2698"
+   ]
+  ],
+  [
+   "DOVO",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "NATURE",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "SHD2",
+   2,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "BHANG",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "MD",
+   2,
+   [
+    "Gerry7070"
+   ]
+  ],
+  [
+   "X3",
+   2,
+   [
+    "Current_Leader_4502",
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "SB-129",
+   2,
+   [
+    "pi-rho"
+   ]
+  ],
+  [
+   "M2",
+   2,
+   [
+    "Current_Leader_4502",
+    "WiReY_GuY"
+   ]
+  ],
+  [
+   "SXM",
+   2,
+   [
+    "arcaderehab"
+   ]
+  ],
+  [
+   "C3",
+   2,
+   [
+    "LarskiTheSage",
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "B20",
+   2,
+   [
+    "ElderberryKnight"
+   ]
+  ],
+  [
+   "MSC",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "V9",
+   2,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "B33",
+   2,
+   [
+    "Impressive_Donut114",
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "B25",
+   2,
+   [
+    "hugbckt"
+   ]
+  ],
+  [
+   "TABAC",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "M32",
+   2,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "S10049",
+   2,
+   [
+    "plathrop01"
+   ]
+  ],
+  [
+   "Y4",
+   2,
+   [
+    "Confident_Media_4304",
+    "gcgallant"
+   ]
+  ],
+  [
+   "PB",
+   2,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "H3",
+   2,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "E4",
+   2,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "BR-1",
+   2,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "SIAM",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "ISS",
+   2,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "ST3",
+   2,
+   [
+    "Violanza"
+   ]
+  ],
+  [
+   "B30",
+   2,
+   [
+    "rocketk455"
+   ]
+  ],
+  [
+   "ARKO",
+   2,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "N3C",
+   2,
+   [
+    "rodjak"
+   ]
+  ],
+  [
+   "APEX",
+   2,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "CK-6",
+   2,
+   [
+    "Mister_Steve_820"
+   ]
+  ],
+  [
+   "V13",
+   2,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "H40",
+   2,
+   [
+    "Old_Hiker",
+    "anchovie7468"
+   ]
+  ],
+  [
+   "MERIDIAN",
+   2,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "DR",
+   2,
+   [
+    "Gerry7070",
+    "Raz0r-"
+   ]
+  ],
+  [
+   "EIGENGRAU",
+   2,
+   [
+    "SamIAmShepard"
+   ]
+  ],
+  [
+   "APEX-AL",
+   2,
+   [
+    "hugbckt"
+   ]
+  ],
+  [
+   "DURDAN",
+   2,
+   [
+    "Just_Bit2698"
+   ]
+  ],
+  [
+   "FCS",
+   2,
+   [
+    "B_S80"
+   ]
+  ],
+  [
+   "V30",
+   2,
+   [
+    "Just_Bit2698",
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "B07",
+   2,
+   [
+    "Old_Hiker"
+   ]
+  ],
+  [
+   "LVL",
+   1,
+   [
+    "jwoods23"
+   ]
+  ],
+  [
+   "SSL",
+   1,
+   [
+    "jwoods23"
+   ]
+  ],
+  [
+   "BORNTOSTANDOUT",
+   1,
+   [
+    "bmac92"
+   ]
+  ],
+  [
+   "BOSS",
+   1,
+   [
+    "Just_Bit2698"
+   ]
+  ],
+  [
+   "CC",
+   1,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "F4",
+   1,
+   [
+    "OutlawDan86"
+   ]
+  ],
+  [
+   "B9B",
+   1,
+   [
+    "chronnoisseur42O"
+   ]
+  ],
+  [
+   "S3",
+   1,
+   [
+    "sgrdddy"
+   ]
+  ],
+  [
+   "LITTLE",
+   1,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "SUGAR",
+   1,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "SOAP",
+   1,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "SHADY",
+   1,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "HOLLER",
+   1,
+   [
+    "partyman97_3"
+   ]
+  ],
+  [
+   "K2",
+   1,
+   [
+    "Mister_Steve_820"
+   ]
+  ],
+  [
+   "AK47",
+   1,
+   [
+    "bmac92"
+   ]
+  ],
+  [
+   "BIG",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "RED",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "MK-ULTRA",
+   1,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "EG380",
+   1,
+   [
+    "Environmental-Gap380"
+   ]
+  ],
+  [
+   "LM-1",
+   1,
+   [
+    "sahenders"
+   ]
+  ],
+  [
+   "SHAVE",
+   1,
+   [
+    "Dogfeeder5433"
+   ]
+  ],
+  [
+   "OIL",
+   1,
+   [
+    "Dogfeeder5433"
+   ]
+  ],
+  [
+   "A1R",
+   1,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "SGD",
+   1,
+   [
+    "AdventureAhead"
+   ]
+  ],
+  [
+   "WHACK",
+   1,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "Q1",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "P076",
+   1,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "XXV",
+   1,
+   [
+    "B_S80"
+   ]
+  ],
+  [
+   "RAD",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "MOARTEEN",
+   1,
+   [
+    "Marquis90"
+   ]
+  ],
+  [
+   "MECCA",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "BLADE",
+   1,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "F52",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "BBS-1",
+   1,
+   [
+    "sgrdddy"
+   ]
+  ],
+  [
+   "R1",
+   1,
+   [
+    "jfim88"
+   ]
+  ],
+  [
+   "ROSE",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "HOM",
+   1,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "F25",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "PL13",
+   1,
+   [
+    "Violanza"
+   ]
+  ],
+  [
+   "T4",
+   1,
+   [
+    "Tetriside"
+   ]
+  ],
+  [
+   "DELIGHT",
+   1,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "SSRH2",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "KIKC",
+   1,
+   [
+    "RandomStuff3829"
+   ]
+  ],
+  [
+   "S10077",
+   1,
+   [
+    "redwingzfandave"
+   ]
+  ],
+  [
+   "LG24",
+   1,
+   [
+    "jimm262"
+   ]
+  ],
+  [
+   "KENT",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "GDPG",
+   1,
+   [
+    "Reinhold83"
+   ]
+  ],
+  [
+   "KC",
+   1,
+   [
+    "Glass_Procedure7497"
+   ]
+  ],
+  [
+   "SPEICK",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "ORION",
+   1,
+   [
+    "2SaintsDude"
+   ]
+  ],
+  [
+   "CWS",
+   1,
+   [
+    "Dogfeeder5433"
+   ]
+  ],
+  [
+   "MOW",
+   1,
+   [
+    "Kelvinator_61"
+   ]
+  ],
+  [
+   "MK",
+   1,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "CH3",
+   1,
+   [
+    "jimm262"
+   ]
+  ],
+  [
+   "M07",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "LEA",
+   1,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "BOD",
+   1,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "REB",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "SCS",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "JAWS",
+   1,
+   [
+    "ElderberryKnight"
+   ]
+  ],
+  [
+   "XXX",
+   1,
+   [
+    "silverlifter"
+   ]
+  ],
+  [
+   "NOM",
+   1,
+   [
+    "Kammander-Kim"
+   ]
+  ],
+  [
+   "ROMA",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "APSCO",
+   1,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "LDA",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "BRUT",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "ZEUS",
+   1,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "SB90",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "RBVIOL0",
+   1,
+   [
+    "PhilosphicalZombie"
+   ]
+  ],
+  [
+   "COCKBITE",
+   1,
+   [
+    "Admirable-Nobody-946"
+   ]
+  ],
+  [
+   "WR4",
+   1,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "WRH3",
+   1,
+   [
+    "gcgallant"
+   ]
+  ],
+  [
+   "CX-316L",
+   1,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "ANDROMEDA",
+   1,
+   [
+    "2SaintsDude"
+   ]
+  ],
+  [
+   "RKY",
+   1,
+   [
+    "Environmental-Gap380"
+   ]
+  ],
+  [
+   "MTN",
+   1,
+   [
+    "Environmental-Gap380"
+   ]
+  ],
+  [
+   "G4",
+   1,
+   [
+    "Just_Bit2698"
+   ]
+  ],
+  [
+   "R6",
+   1,
+   [
+    "truebill47"
+   ]
+  ],
+  [
+   "XLNT",
+   1,
+   [
+    "anchovie7468"
+   ]
+  ],
+  [
+   "BARBERSHOP",
+   1,
+   [
+    "Beevis2020"
+   ]
+  ],
+  [
+   "FOMO",
+   1,
+   [
+    "tsrblke"
+   ]
+  ],
+  [
+   "ERN",
+   1,
+   [
+    "snoo-ting"
+   ]
+  ],
+  [
+   "M3",
+   1,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "FOSSCO",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "YSL",
+   1,
+   [
+    "AdWorried2804"
+   ]
+  ],
+  [
+   "SR",
+   1,
+   [
+    "yamad"
+   ]
+  ],
+  [
+   "SAITO",
+   1,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "SK3",
+   1,
+   [
+    "silverlifter"
+   ]
+  ],
+  [
+   "INOX",
+   1,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "VC",
+   1,
+   [
+    "Gerry7070"
+   ]
+  ],
+  [
+   "EIEIO",
+   1,
+   [
+    "igord"
+   ]
+  ],
+  [
+   "V19",
+   1,
+   [
+    "oswald_heist"
+   ]
+  ],
+  [
+   "SIR",
+   1,
+   [
+    "Environmental-Gap380"
+   ]
+  ],
+  [
+   "FITD",
+   1,
+   [
+    "B_S80"
+   ]
+  ],
+  [
+   "V17",
+   1,
+   [
+    "RedMosquitoMM"
+   ]
+  ],
+  [
+   "F400",
+   1,
+   [
+    "Confident_Media_4304"
+   ]
+  ],
+  [
+   "TATARA",
+   1,
+   [
+    "W5IEM"
+   ]
+  ],
+  [
+   "SCOTS",
+   1,
+   [
+    "35048467"
+   ]
+  ],
+  [
+   "NEO",
+   1,
+   [
+    "plathrop01"
+   ]
+  ],
+  [
+   "V23",
+   1,
+   [
+    "brokenjaw622"
+   ]
+  ],
+  [
+   "GT",
+   1,
+   [
+    "Just_Bit2698"
+   ]
+  ]
+ ],
+ "examples": {
+  "L3": [
+   [
+    "razor",
+    "RazoRock - Superslant - L3++",
+    "pi-rho",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "RazoRock - Superslant - L3++",
+    "pi-rho",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "RazoRock - Superslant - L3++",
+    "pi-rho",
+    "2026-10-31"
+   ]
+  ],
+  "PIGSY-2": [
+   [
+    "brush",
+    "Oumo - Exceed \u58f9 Classic w/ PIGSY-2 29mm Boar",
+    "pi-rho",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Oumo - Exceed \u58f9 Classic w/ PIGSY-2 29mm Boar",
+    "pi-rho",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Oumo - Exceed \u58f9 Classic w/ PIGSY-2 29mm Boar",
+    "pi-rho",
+    "2026-11-02"
+   ]
+  ],
+  "A1": [
+   [
+    "brush",
+    "Wald Shaving Haunter Nimbus A1 Synthetic Fan",
+    "Mister_Steve_820",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Wald - A1 29mm Synthetic",
+    "bmac92",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Wald Stratos Goldvein 29mm A1 Fan",
+    "gcgallant",
+    "2026-11-03"
+   ]
+  ],
+  "YAQI": [
+   [
+    "razor",
+    "YAQI cobbed black matte",
+    "Reinhold83",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "YAQI cobbed blue",
+    "Reinhold83",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "YAQI cobbed black matte",
+    "Reinhold83",
+    "2026-11-05"
+   ]
+  ],
+  "PERMA-SHARP": [
+   [
+    "blade",
+    "Gillette  PERMA-SHARP",
+    "Just_Bit2698",
+    "2026-11-02"
+   ],
+   [
+    "blade",
+    "Gillette  PERMA-SHARP",
+    "Just_Bit2698",
+    "2026-11-03"
+   ],
+   [
+    "blade",
+    "Gillette  PERMA-SHARP",
+    "Just_Bit2698",
+    "2026-11-04"
+   ]
+  ],
+  "RESIN": [
+   [
+    "brush",
+    "Cayuen Abalone w/ 28mm Timberwolf Synthetic.  $RESIN",
+    "Engineered_Shave",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Cayuen Abalone w/ 28mm Timberwolf Synthetic.  $RESIN",
+    "Engineered_Shave",
+    "2026-11-03"
+   ],
+   [
+    "brush",
+    "Cayuen Abalone w/ 28mm Timberwolf Synthetic.  $RESIN",
+    "Engineered_Shave",
+    "2026-11-04"
+   ]
+  ],
+  "BIC": [
+   [
+    "blade",
+    "BIC - Chrome Platinum",
+    "rocketk455",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "BIC Metal",
+    "FireDragonMonkey",
+    "2026-11-11"
+   ],
+   [
+    "razor",
+    "BIC Metal",
+    "FireDragonMonkey",
+    "2026-11-13"
+   ]
+  ],
+  "AS-D2": [
+   [
+    "razor",
+    "Feather - AS-D2",
+    "35048467",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "Feather - AS-D2",
+    "35048467",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Feather - AS-D2",
+    "35048467",
+    "2026-10-31"
+   ]
+  ],
+  "PBJ": [
+   [
+    "brush",
+    "Wild West Brushworks PBJ SHD Badger",
+    "FredBikes9876",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Wild West Brushworks PBJ SHD Badger",
+    "FredBikes9876",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Wild West Brushworks PBJ SHD Badger",
+    "FredBikes9876",
+    "2026-11-03"
+   ]
+  ],
+  "AM": [
+   [
+    "aftershave",
+    "Osma - Alum | Chicago Grooming Co - Unscented | CeraVe - AM Facial Moisturizing Lotion with Sunscreen",
+    "bmac92",
+    "2026-11-01"
+   ],
+   [
+    "aftershave",
+    "Osma - Alum | Chicago Grooming Co - Unscented | CeraVe - AM Facial Moisturizing Lotion with Sunscreen",
+    "bmac92",
+    "2026-11-06"
+   ],
+   [
+    "aftershave",
+    "Osma - Alum | Chicago Grooming Co - Unscented | CeraVe - AM Facial Moisturizing Lotion with Sunscreen",
+    "bmac92",
+    "2026-11-09"
+   ]
+  ],
+  "T3": [
+   [
+    "brush",
+    "Simpson - Trafalgar T3",
+    "geneaut",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Simpson - Trafalgar T3",
+    "geneaut",
+    "2026-11-06"
+   ],
+   [
+    "brush",
+    "Simpson - Trafalgar T3",
+    "35048467",
+    "2026-11-09"
+   ]
+  ],
+  "R94": [
+   [
+    "razor",
+    "M\u00fchle - Rocca R94.",
+    "Gerry7070",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "M\u00fchle Rocca R94",
+    "sahenders",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "M\u00fchle - Rocca R94.",
+    "Gerry7070",
+    "2026-11-11"
+   ]
+  ],
+  "R2002-S": [
+   [
+    "brush",
+    "Yaqi Lucky Dice R2002-S",
+    "mpark6288",
+    "2026-11-03"
+   ],
+   [
+    "brush",
+    "Yaqi Lucky Dice R2002-S",
+    "mpark6288",
+    "2026-11-05"
+   ],
+   [
+    "brush",
+    "Yaqi Lucky Dice R2002-S",
+    "mpark6288",
+    "2026-11-08"
+   ]
+  ],
+  "WR2-SB": [
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-05"
+   ],
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-10"
+   ]
+  ],
+  "OC-SS": [
+   [
+    "blade",
+    "Gillette 7'OC-SS",
+    "sahenders",
+    "2026-10-30"
+   ],
+   [
+    "blade",
+    "Gillette 7'OC-SS",
+    "sahenders",
+    "2026-10-31"
+   ],
+   [
+    "blade",
+    "Gillette 7'OC-SS",
+    "sahenders",
+    "2026-11-12"
+   ]
+  ],
+  "WRH2": [
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-05"
+   ],
+   [
+    "razor",
+    "Wolfman - WR2-SB - 1.00 mm gap, SS, Basic Brushed Head w/ Wolfman - WRH2 - 90mm, SS, Basic Brushed Handle",
+    "AdWorried2804",
+    "2026-11-10"
+   ]
+  ],
+  "I1": [
+   [
+    "razor",
+    "Schick Type I1",
+    "Old_Hiker",
+    "2026-11-05"
+   ],
+   [
+    "razor",
+    "Schick Type I1",
+    "Old_Hiker",
+    "2026-11-23"
+   ],
+   [
+    "razor",
+    "Schick - Type I1",
+    "35048467",
+    "2026-12-01"
+   ]
+  ],
+  "WWII": [
+   [
+    "razor",
+    "Gillette - Tech (WWII Black Bakelite)",
+    "35048467",
+    "2026-11-10"
+   ],
+   [
+    "razor",
+    "Gillette - Tech (WWII Black Bakelite)",
+    "35048467",
+    "2026-11-11"
+   ],
+   [
+    "razor",
+    "Gillette - Tech (WWII Black Bakelite)",
+    "35048467",
+    "2026-11-12"
+   ]
+  ],
+  "GOAT": [
+   [
+    "razor",
+    "RazoRock - GOAT",
+    "LarskiTheSage",
+    "2026-11-10"
+   ],
+   [
+    "razor",
+    "RazoRock - GOAT",
+    "LarskiTheSage",
+    "2026-11-12"
+   ],
+   [
+    "razor",
+    "RazoRock - GOAT",
+    "LarskiTheSage",
+    "2026-11-18"
+   ]
+  ],
+  "E2": [
+   [
+    "razor",
+    "Schick Type E2",
+    "Old_Hiker",
+    "2026-11-07"
+   ],
+   [
+    "razor",
+    "Schick Type E2",
+    "snoo-ting",
+    "2026-11-16"
+   ],
+   [
+    "razor",
+    "Schick Type E2",
+    "snoo-ting",
+    "2026-11-17"
+   ]
+  ],
+  "R41": [
+   [
+    "razor",
+    "M\u00fchle R41",
+    "rodjak",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Muhle R41",
+    "igord",
+    "2026-11-06"
+   ],
+   [
+    "razor",
+    "M\u00fchle R41",
+    "rodjak",
+    "2026-11-08"
+   ]
+  ],
+  "MDC": [
+   [
+    "soap",
+    "MDC - Vetyver sample.",
+    "Gerry7070",
+    "2026-11-03"
+   ],
+   [
+    "soap",
+    "MDC - Magellan.",
+    "Gerry7070",
+    "2026-11-09"
+   ],
+   [
+    "soap",
+    "MDC- Foug\u00e8re.",
+    "Gerry7070",
+    "2026-11-13"
+   ]
+  ],
+  "B10": [
+   [
+    "brush",
+    "Summer Break - Kearney B10",
+    "rocketk455",
+    "2026-11-05"
+   ],
+   [
+    "brush",
+    "Summer Break - Kearney B10",
+    "rocketk455",
+    "2026-11-13"
+   ],
+   [
+    "brush",
+    "Summer Break - Kearney B10",
+    "rocketk455",
+    "2026-11-20"
+   ]
+  ],
+  "C5": [
+   [
+    "brush",
+    "Semogue \u2013 Torga C5 Onyx",
+    "anchovie7468",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Semogue - Torga C5 24mm Boar",
+    "snoo-ting",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Semogue - Torga C5 24mm Boar",
+    "snoo-ting",
+    "2026-11-11"
+   ]
+  ],
+  "OSMA": [
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | KERKINH - Erebus After Shave Lotion",
+    "Adri_CS",
+    "2026-10-31"
+   ],
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | Stirling Soap Co. - Arkadia After Shave Lotion",
+    "Adri_CS",
+    "2026-11-06"
+   ],
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | Stirling Soap Co. - Arkadia After Shave Lotion",
+    "Adri_CS",
+    "2026-11-10"
+   ]
+  ],
+  "KEPKINH": [
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | KERKINH - Erebus After Shave Lotion",
+    "Adri_CS",
+    "2026-10-31"
+   ],
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | Stirling Soap Co. - Arkadia After Shave Lotion",
+    "Adri_CS",
+    "2026-11-06"
+   ],
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | Stirling Soap Co. - Arkadia After Shave Lotion",
+    "Adri_CS",
+    "2026-11-10"
+   ]
+  ],
+  "L4": [
+   [
+    "razor",
+    "Blackland Era (L4 Plate)",
+    "glink48",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "Gillette Slim Adjustable (L4, 1966)",
+    "snoo-ting",
+    "2026-11-08"
+   ],
+   [
+    "razor",
+    "Blackland Era (L4 Plate)",
+    "glink48",
+    "2026-11-12"
+   ]
+  ],
+  "T2": [
+   [
+    "brush",
+    "Simpson Trafalgar T2 Synthetic",
+    "plathrop01",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Simpson - Trafalgar T2 24mm synthetic",
+    "oswald_heist",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Simpson - Trafalgar T2 24mm synthetic",
+    "oswald_heist",
+    "2026-11-12"
+   ]
+  ],
+  "RAINBOW": [
+   [
+    "razor",
+    "Henson Ti22 +++, polished, tattooed  $CNC  $RAINBOW  (\"Dark Mechanicus Razor\").",
+    "Engineered_Shave",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "Henson Ti22 +++, polished, tattooed  $CNC  $RAINBOW  (\"Dark Mechanicus Razor\").",
+    "Engineered_Shave",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Henson Ti22 +++, polished, tattooed  $CNC  $RAINBOW  (\"Dark Mechanicus Razor\").",
+    "Engineered_Shave",
+    "2026-11-01"
+   ]
+  ],
+  "V31": [
+   [
+    "brush",
+    "Chisel and Hound Firepit Handle w/ V31",
+    "partyman97_3",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Chisel and Hound Firepit Handle w/ V31",
+    "partyman97_3",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Chisel and Hound Firepit Handle w/ V31",
+    "partyman97_3",
+    "2026-11-03"
+   ]
+  ],
+  "V8": [
+   [
+    "brush",
+    "Chisel & Hound McCann Redux W/ TnS Tip V8 Badger",
+    "jimm262",
+    "2026-11-04"
+   ],
+   [
+    "brush",
+    "Summer Break Soaps \u201cTommy\u201d 28mm V8 Badger Badger",
+    "brokenjaw622",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Chisel & Hound McCann Redux W/ TnS Tip V8 Badger",
+    "jimm262",
+    "2026-11-11"
+   ]
+  ],
+  "GPDG": [
+   [
+    "blade",
+    "Personna GPDG",
+    "Reinhold83",
+    "2026-11-06"
+   ],
+   [
+    "blade",
+    "Personna GPDG",
+    "Reinhold83",
+    "2026-11-07"
+   ],
+   [
+    "blade",
+    "Personna GPDG",
+    "Reinhold83",
+    "2026-11-16"
+   ]
+  ],
+  "BLS3": [
+   [
+    "brush",
+    "Paragon Shaving BLS3 Rav 25mm Black Synthetic knot - new \ud83d\ude04",
+    "Kelvinator_61",
+    "2026-11-20"
+   ],
+   [
+    "brush",
+    "Paragon Shaving BLS3 Rav 25mm Black Synthetic knot",
+    "Kelvinator_61",
+    "2026-11-21"
+   ],
+   [
+    "brush",
+    "Paragon Shaving BLS3 Rav 25mm Black Synthetic knot",
+    "Kelvinator_61",
+    "2026-11-24"
+   ]
+  ],
+  "EZ1": [
+   [
+    "razor",
+    "Razorock EZ1 standard aluminum",
+    "Kelvinator_61",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "Razorock EZ1 standard aluminum",
+    "Kelvinator_61",
+    "2026-11-29"
+   ],
+   [
+    "razor",
+    "Razorock EZ1 standard aluminum",
+    "Kelvinator_61",
+    "2026-12-01"
+   ]
+  ],
+  "V20": [
+   [
+    "brush",
+    "Chisel and Hound - Bangalore V20 26mm Badger",
+    "tsrblke",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Chisel and Hound - Bangalore V20 26mm Badger",
+    "tsrblke",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Chisel and Hound - Bangalore V20 26mm Badger",
+    "tsrblke",
+    "2026-11-03"
+   ]
+  ],
+  "C7": [
+   [
+    "brush",
+    "Semogue C7 Pegasus Boar",
+    "loudmusicboy",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Semogue C7 Pegasus Boar",
+    "loudmusicboy",
+    "2026-11-06"
+   ],
+   [
+    "brush",
+    "Semogue C7 Pegasus Boar",
+    "loudmusicboy",
+    "2026-11-07"
+   ]
+  ],
+  "ST-3": [
+   [
+    "brush",
+    "Oumo 25mm ST-3",
+    "RenegadeLamp",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Oumo 25mm ST-3",
+    "RenegadeLamp",
+    "2026-11-05"
+   ],
+   [
+    "brush",
+    "EldrormR Industries Rubberset 400 w/ Oumo Super Fiber ST-3 EX Bulb 25mm",
+    "hugbckt",
+    "2026-11-25"
+   ]
+  ],
+  "WECK": [
+   [
+    "razor",
+    "WECK \u2013 Sextoblade \u2013 Red Scales",
+    "anchovie7468",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "WECK \u2013 Sextoblade \u2013 Glitter Scales",
+    "anchovie7468",
+    "2026-11-11"
+   ],
+   [
+    "razor",
+    "WECK \u2013 Sextoblade \u2013 Red Scales",
+    "anchovie7468",
+    "2026-11-18"
+   ]
+  ],
+  "VDH": [
+   [
+    "soap",
+    "VDH shave Butter",
+    "Dogfeeder5433",
+    "2026-11-18"
+   ],
+   [
+    "soap",
+    "VDH Shave Butter",
+    "Dogfeeder5433",
+    "2026-11-25"
+   ],
+   [
+    "soap",
+    "VDH Shave Butter",
+    "Dogfeeder5433",
+    "2026-11-28"
+   ]
+  ],
+  "CX": [
+   [
+    "razor",
+    "Carbon - CX-Ti Mild(-) Plate",
+    "jbird996",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "Carbon Shaving Co CX-Fuso ++Plate with Mokume-Gane",
+    "brokenjaw622",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "Carbon Shaving Co CX-Fuso ++Plate with Mokume-Gane",
+    "brokenjaw622",
+    "2026-11-16"
+   ]
+  ],
+  "ST-2": [
+   [
+    "brush",
+    "Rad Dinosaur Creations - 26 mm Oumo ST-2",
+    "expoqeteer",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Oumo Warhammer Universe ST-2",
+    "nofun",
+    "2026-11-12"
+   ],
+   [
+    "brush",
+    "Oumo Warhammer Universe ST-2",
+    "nofun",
+    "2026-11-30"
+   ]
+  ],
+  "B13": [
+   [
+    "brush",
+    "Dogwood Handcrafts - Good Gully - B13",
+    "35048467",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Dogwood Handcrafts - Good Gully - B13",
+    "35048467",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Declaration Grooming  Sonder 28mm B13 Badger",
+    "brokenjaw622",
+    "2026-11-09"
+   ]
+  ],
+  "GP": [
+   [
+    "brush",
+    "Summer Break - GP B11",
+    "rocketk455",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "Summer Break - GP B11",
+    "rocketk455",
+    "2026-11-14"
+   ],
+   [
+    "brush",
+    "Summer Break - GP B11",
+    "rocketk455",
+    "2026-11-24"
+   ]
+  ],
+  "G20": [
+   [
+    "bowl",
+    "Georgetown Pottery - G20",
+    "merikus",
+    "2026-10-31"
+   ],
+   [
+    "bowl",
+    "Georgetown  G20 Scuttle",
+    "Just_Bit2698",
+    "2026-11-28"
+   ],
+   [
+    "bowl",
+    "Georgetown G20 Scuttle",
+    "Just_Bit2698",
+    "2026-11-29"
+   ]
+  ],
+  "I2": [
+   [
+    "razor",
+    "Gillette - Slim Adjustable - TTO (I2 - 1963 Q2)",
+    "AdWorried2804",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Schick Type I2 Hydro-magic",
+    "Old_Hiker",
+    "2026-11-06"
+   ],
+   [
+    "razor",
+    "Gillette - Slim Adjustable - TTO (I2 - 1963 Q2)",
+    "AdWorried2804",
+    "2026-11-06"
+   ]
+  ],
+  "B18": [
+   [
+    "brush",
+    "Dogwood hybrid / Declaration B18 28mm",
+    "truebill47",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Dogwood hybrid / Declaration B18 28mm",
+    "truebill47",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Dogwood hybrid / Declaration B18 28mm",
+    "truebill47",
+    "2026-11-24"
+   ]
+  ],
+  "VC01": [
+   [
+    "brush",
+    "Mammoth x Voigt & Cop Smash 28mm VC01 Super Badger",
+    "RedMosquitoMM",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Mammoth x Voigt & Cop Smash 28mm VC01 Super Badger",
+    "RedMosquitoMM",
+    "2026-11-09"
+   ],
+   [
+    "brush",
+    "Mammoth x Voigt & Cop Smash 28mm VC01 Super Badger",
+    "RedMosquitoMM",
+    "2026-11-16"
+   ]
+  ],
+  "PRO": [
+   [
+    "blade",
+    "AccuTec PRO Premium",
+    "coco_for_cocoapuffs",
+    "2026-11-03"
+   ],
+   [
+    "blade",
+    "Accutec PRO",
+    "Confident_Media_4304",
+    "2026-11-09"
+   ],
+   [
+    "brush",
+    "Stirling PRO Synthetic",
+    "anchovie7468",
+    "2026-11-11"
+   ]
+  ],
+  "M150801-B1": [
+   [
+    "brush",
+    "Yaqi M150801-B1 24mm Silvertip Badger knot",
+    "Kelvinator_61",
+    "2026-11-04"
+   ],
+   [
+    "brush",
+    "Yaqi M150801-B1 24mm silvertip badger knot",
+    "Kelvinator_61",
+    "2026-11-13"
+   ],
+   [
+    "brush",
+    "Yaqi M150801-B1 24mm Silvertip Badger knot",
+    "Kelvinator_61",
+    "2026-11-23"
+   ]
+  ],
+  "M4": [
+   [
+    "brush",
+    "Turn-N-Shave - Sorby - Red, Blue and Grey Resin Handle w/ Turn-N-Shave - M4 - 26mm Two-Band Badger Fan Knot",
+    "AdWorried2804",
+    "2026-11-05"
+   ],
+   [
+    "brush",
+    "Turn-N-Shave - Sorby - Red, Blue and Grey Resin Handle w/ Turn-N-Shave - M4 - 26mm Two-Band Badger Fan Knot",
+    "AdWorried2804",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Turn-N-Shave - Sorby - Red, Blue and Grey Resin Handle w/ Turn-N-Shave - M4 - 26mm Two-Band Badger Fan Knot",
+    "AdWorried2804",
+    "2026-11-18"
+   ]
+  ],
+  "CHH": [
+   [
+    "aftershave",
+    "CeraVe- Moisturising lotion. | CHH - Tobacco ASL.",
+    "Gerry7070",
+    "2026-11-11"
+   ],
+   [
+    "aftershave",
+    "CHH Tobacco | Lea - After Shave Balsam 3 in 1",
+    "rodjak",
+    "2026-11-15"
+   ],
+   [
+    "aftershave",
+    "CeraVe- Moisturising lotion. | CHH - Tobacco ASL.",
+    "Gerry7070",
+    "2026-11-15"
+   ]
+  ],
+  "ST-1": [
+   [
+    "brush",
+    "Oumo ST-1 26mm synthetic knot",
+    "sandstorm99",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Oumo ST-1 26mm synthetic knot",
+    "sandstorm99",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Oumo ST-1 26mm synthetic knot",
+    "sandstorm99",
+    "2026-11-03"
+   ]
+  ],
+  "SPF": [
+   [
+    "aftershave",
+    "Lucky Tiger - Aftershave and Toner | Equate - Daily Moisturizer w/ SPF",
+    "Tetriside",
+    "2026-11-01"
+   ],
+   [
+    "aftershave",
+    "Lucky Tiger - Aftershave and Toner | Equate - Daily Moisturizer w/ SPF",
+    "Tetriside",
+    "2026-11-02"
+   ],
+   [
+    "aftershave",
+    "Lucky Tiger - Aftershave and Toner | Equate - Daily Moisturizer w/ SPF",
+    "Tetriside",
+    "2026-11-20"
+   ]
+  ],
+  "B8": [
+   [
+    "brush",
+    "Declaration Grooming  B8 Corona  Badger",
+    "Just_Bit2698",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Declaration Grooming  B8 Corona  Badger",
+    "Just_Bit2698",
+    "2026-11-12"
+   ],
+   [
+    "brush",
+    "Declaration Grooming  B8 Corona  Badger",
+    "Just_Bit2698",
+    "2026-11-21"
+   ]
+  ],
+  "MG": [
+   [
+    "blade",
+    "Kai Captain Titan Mild Protouch MG",
+    "Violanza",
+    "2026-11-02"
+   ],
+   [
+    "blade",
+    "Kai Captain Titan Mild Protouch MG",
+    "Violanza",
+    "2026-11-05"
+   ],
+   [
+    "blade",
+    "Kai  Captain Titan Mild Protouch MG",
+    "Violanza",
+    "2026-11-14"
+   ]
+  ],
+  "DIY": [
+   [
+    "soap",
+    "Stirling - Lime (DIY Shave Stick)",
+    "yamad",
+    "2026-11-06"
+   ],
+   [
+    "soap",
+    "Stirling - Lime (DIY Shave Stick)",
+    "yamad",
+    "2026-11-26"
+   ],
+   [
+    "soap",
+    "Stirling - Lime (DIY Shave Stick)",
+    "IAmOdysseusTheSoap",
+    "2026-11-29"
+   ]
+  ],
+  "FYP": [
+   [
+    "brush",
+    "Rad Dinosaur Creations \"Ribbed FYP\" - High Mountain Rex Silvertip 26mm Badger",
+    "snoo-ting",
+    "2026-11-06"
+   ],
+   [
+    "brush",
+    "Rad Dinosaur Creations \"Ribbed FYP\" - High Mountain Rex Silvertip 26mm Badger",
+    "snoo-ting",
+    "2026-11-14"
+   ],
+   [
+    "brush",
+    "Rad Dinosaur Creations \"Ribbed FYP\" - High Mountain Rex Silvertip 26mm Badger",
+    "snoo-ting",
+    "2026-11-21"
+   ]
+  ],
+  "V24": [
+   [
+    "brush",
+    "Chisel & Hound Vintage V24 Badger",
+    "jimm262",
+    "2026-11-08"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Multiplicity V24 Badger",
+    "brokenjaw622",
+    "2026-11-13"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Ausflug 26mm V24 Badger",
+    "brokenjaw622",
+    "2026-11-24"
+   ]
+  ],
+  "HI-BRUSH": [
+   [
+    "brush",
+    "Omega 0146138 HI-BRUSH, 25mm Synthetic Shaving Brush",
+    "seanpjohns",
+    "2026-11-09"
+   ],
+   [
+    "brush",
+    "Omega 0146138 HI-BRUSH, 25mm Synthetic Shaving Brush",
+    "seanpjohns",
+    "2026-11-18"
+   ],
+   [
+    "brush",
+    "Omega 0146138 HI-BRUSH, 25mm Synthetic Shaving Brush",
+    "seanpjohns",
+    "2026-11-23"
+   ]
+  ],
+  "JPG": [
+   [
+    "fragrance",
+    "JPG - Le Male",
+    "tsrblke",
+    "2026-11-12"
+   ],
+   [
+    "fragrance",
+    "JPG - Le Male",
+    "tsrblke",
+    "2026-11-22"
+   ],
+   [
+    "fragrance",
+    "JPG - Le Male",
+    "rocketk455",
+    "2026-12-04"
+   ]
+  ],
+  "H1": [
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-13"
+   ],
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-14"
+   ],
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-28"
+   ]
+  ],
+  "G1": [
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-13"
+   ],
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-14"
+   ],
+   [
+    "razor",
+    "Schick - Injector - Type M Variant D2,H1,G1 (1968 - 1973)",
+    "AdWorried2804",
+    "2026-11-28"
+   ]
+  ],
+  "H4": [
+   [
+    "razor",
+    "Gillette Slim Aristocrat H4 (**setting:** 5)",
+    "gcgallant",
+    "2026-11-15"
+   ],
+   [
+    "razor",
+    "Gillette Slim Aristocrat H4 (**setting:** 5)",
+    "gcgallant",
+    "2026-11-21"
+   ],
+   [
+    "brush",
+    "Turn-N-Shave \u2013 Galaxy Skew 28mm (H4 Hand-Tied Badger) \ud83c\uddfa\ud83c\uddf8",
+    "Mister_Steve_820",
+    "2026-11-24"
+   ]
+  ],
+  "NYC": [
+   [
+    "soap",
+    "MacDuffs NYC Odyssey",
+    "EldrormR",
+    "2026-11-22"
+   ],
+   [
+    "aftershave",
+    "MacDuffs NYC Odyssey splash",
+    "EldrormR",
+    "2026-11-22"
+   ],
+   [
+    "soap",
+    "MacDuffs NYC Odyssey",
+    "EldrormR",
+    "2026-11-23"
+   ]
+  ],
+  "DEEP": [
+   [
+    "aftershave",
+    "Nivea - DEEP Comforting Post Shave Lotion | Zingari Man - Hydration Potion",
+    "loudmusicboy",
+    "2026-12-02"
+   ],
+   [
+    "aftershave",
+    "Nivea - DEEP Comforting Post Shave Lotion | Zingari Man - Hydration Potion",
+    "loudmusicboy",
+    "2026-12-03"
+   ],
+   [
+    "aftershave",
+    "Nivea - DEEP Comforting Post Shave Lotion | Zingari Man - Hydration Potion",
+    "loudmusicboy",
+    "2026-12-04"
+   ]
+  ],
+  "REX": [
+   [
+    "fragrance",
+    "REX 1988 EDT Spritz",
+    "anchovie7468",
+    "2026-12-12"
+   ],
+   [
+    "soap",
+    "REX Shaving 1988",
+    "anchovie7468",
+    "2026-12-13"
+   ],
+   [
+    "aftershave",
+    "REX Shaving 1988 Splash",
+    "anchovie7468",
+    "2026-12-13"
+   ]
+  ],
+  "MON": [
+   [
+    "razor",
+    "C-MON Special 5/8 Hollow Ground Square Point",
+    "coco_for_cocoapuffs",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "C-MON Special 5/8 Hollow Ground Square Point",
+    "coco_for_cocoapuffs",
+    "2026-11-21"
+   ],
+   [
+    "razor",
+    "C-MON Special 5/8 Hollow Ground Square Point",
+    "coco_for_cocoapuffs",
+    "2026-12-04"
+   ]
+  ],
+  "Q2": [
+   [
+    "razor",
+    "Gillette - Slim Adjustable - TTO (I2 - 1963 Q2)",
+    "AdWorried2804",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Gillette - Slim Adjustable - TTO (I2 - 1963 Q2)",
+    "AdWorried2804",
+    "2026-11-06"
+   ],
+   [
+    "razor",
+    "Gillette - Slim Adjustable - TTO (I2 - 1963 Q2)",
+    "AdWorried2804",
+    "2026-11-19"
+   ]
+  ],
+  "AL-13": [
+   [
+    "razor",
+    "Henson AL-13++ medium",
+    "plathrop01",
+    "2026-11-01"
+   ],
+   [
+    "razor",
+    "Henson AL-13++ medium",
+    "plathrop01",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "Henson AL-13++ medium",
+    "plathrop01",
+    "2026-11-05"
+   ]
+  ],
+  "CH2": [
+   [
+    "brush",
+    "Simpson CH2 Super Badger",
+    "jimm262",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Simpson CH2 Super Badger",
+    "jimm262",
+    "2026-11-18"
+   ],
+   [
+    "brush",
+    "Simpson CH2 Super Badger",
+    "jimm262",
+    "2026-11-30"
+   ]
+  ],
+  "YEOSS": [
+   [
+    "razor",
+    "Joseph Wostenholm & Sons \u2720EBRO\u2720 (YEOSS custom)",
+    "igord",
+    "2026-11-02"
+   ],
+   [
+    "razor",
+    "Wade & Butcher \u201cAmerican Razor\u201d (YEOSS custom)",
+    "igord",
+    "2026-11-18"
+   ],
+   [
+    "razor",
+    "Joseph Wostenholm & Sons \u2720EBRO\u2720 (YEOSS custom)",
+    "igord",
+    "2026-12-11"
+   ]
+  ],
+  "DC": [
+   [
+    "razor",
+    "Timeless Ti95 .95 DC Matte",
+    "RedMosquitoMM",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "Timeless Ti95 .95 DC Matte",
+    "RedMosquitoMM",
+    "2026-11-24"
+   ],
+   [
+    "razor",
+    "Timeless Ti95 .95 DC Matte",
+    "RedMosquitoMM",
+    "2026-12-09"
+   ]
+  ],
+  "G6": [
+   [
+    "razor",
+    "Schick Type G6",
+    "Old_Hiker",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "Schick Type G6",
+    "Old_Hiker",
+    "2026-11-21"
+   ],
+   [
+    "razor",
+    "Schick Type G6",
+    "Old_Hiker",
+    "2026-11-22"
+   ]
+  ],
+  "V29": [
+   [
+    "brush",
+    "Chisel & Hound Bordeaux 26mm V29 Fanchurian",
+    "gcgallant",
+    "2026-11-04"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Bordeaux 26mm V29 Fanchurian",
+    "gcgallant",
+    "2026-11-12"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Brownstone 26mm V29 Fanchurian",
+    "gcgallant",
+    "2026-12-03"
+   ]
+  ],
+  "V3": [
+   [
+    "razor",
+    "RazoRock Hawk V3",
+    "snoo-ting",
+    "2026-11-04"
+   ],
+   [
+    "razor",
+    "RazoRock Hawk V3",
+    "snoo-ting",
+    "2026-11-05"
+   ],
+   [
+    "razor",
+    "RazoRock Hawk V3",
+    "snoo-ting",
+    "2026-11-16"
+   ]
+  ],
+  "V28": [
+   [
+    "brush",
+    "Chisel & Hound Coastal Hive 26mm V28 Fanchurian  Badger",
+    "brokenjaw622",
+    "2026-11-06"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Wax Drip 26mm V28 Badger",
+    "brokenjaw622",
+    "2026-11-17"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Coastal Hive 26mm V28 Fanchurian  Badger",
+    "brokenjaw622",
+    "2026-12-01"
+   ]
+  ],
+  "V4": [
+   [
+    "brush",
+    "Lutin Brushworks - V4 Badger with Maple Handle 26mm Badger",
+    "yamad",
+    "2026-11-10"
+   ],
+   [
+    "brush",
+    "Lutin Brushworks - V4 Badger with Maple Handle 26mm Badger",
+    "yamad",
+    "2026-11-21"
+   ],
+   [
+    "brush",
+    "Lutin Brushworks  V4 26mm Maple  Badger",
+    "Just_Bit2698",
+    "2026-11-23"
+   ]
+  ],
+  "DLC": [
+   [
+    "razor",
+    "RazoRock Lupo DLC",
+    "snoo-ting",
+    "2026-11-12"
+   ],
+   [
+    "razor",
+    "RazoRock Lupo DLC",
+    "snoo-ting",
+    "2026-11-22"
+   ],
+   [
+    "razor",
+    "RazoRock Lupo DLC",
+    "snoo-ting",
+    "2026-12-11"
+   ]
+  ],
+  "B26": [
+   [
+    "brush",
+    "Zenith B26 Retro Boar",
+    "scribe__",
+    "2026-11-16"
+   ],
+   [
+    "brush",
+    "Zenith B26 Retro Boar",
+    "scribe__",
+    "2026-11-29"
+   ],
+   [
+    "brush",
+    "Zenith B26 Retro Boar",
+    "scribe__",
+    "2026-12-05"
+   ]
+  ],
+  "V14": [
+   [
+    "brush",
+    "Trotter Handcrafts \"Matte Cornflower Blue\" w/ 26mm V14 Fanchurian",
+    "oswald_heist",
+    "2026-11-19"
+   ],
+   [
+    "brush",
+    "Trotter Handcrafts \"Matte Cornflower Blue\" w/ 26mm V14 Fanchurian",
+    "oswald_heist",
+    "2026-11-20"
+   ],
+   [
+    "brush",
+    "Trotter Handcrafts \"Matte Cornflower Blue\" w/ 26mm V14 Fanchurian",
+    "oswald_heist",
+    "2026-11-27"
+   ]
+  ],
+  "R95": [
+   [
+    "razor",
+    "Muhle Rocca R95",
+    "oswald_heist",
+    "2026-11-27"
+   ],
+   [
+    "razor",
+    "Muhle Rocca R95",
+    "oswald_heist",
+    "2026-12-01"
+   ],
+   [
+    "razor",
+    "Muhle Rocca R95",
+    "oswald_heist",
+    "2026-12-04"
+   ]
+  ],
+  "RENEGADE": [
+   [
+    "soap",
+    "Wholly Kaw - RENEGADE Soap",
+    "2SaintsDude",
+    "2026-11-29"
+   ],
+   [
+    "aftershave",
+    "Wholly Kaw - RENEGADE Splash | Wholly Kaw - RENEGADE Balm",
+    "2SaintsDude",
+    "2026-11-29"
+   ],
+   [
+    "aftershave",
+    "Wholly Kaw - RENEGADE Splash | Wholly Kaw - RENEGADE Balm",
+    "2SaintsDude",
+    "2026-11-29"
+   ]
+  ],
+  "RC": [
+   [
+    "brush",
+    "Chisel & Hound RC Zebra w/ 26mm v23 Fanchurian Badger",
+    "jimm262",
+    "2026-12-02"
+   ],
+   [
+    "brush",
+    "Chisel & Hound RC Zebra w/ 26mm v23 Fanchurian Badger",
+    "jimm262",
+    "2026-12-02"
+   ],
+   [
+    "brush",
+    "Chisel & Hound RC Zebra w/ 26mm v23 Fanchurian Badger",
+    "jimm262",
+    "2026-12-07"
+   ]
+  ],
+  "V3M": [
+   [
+    "razor",
+    "Maggard V3M",
+    "DeanGillBerry",
+    "2026-12-02"
+   ],
+   [
+    "razor",
+    "Maggard V3M",
+    "DeanGillBerry",
+    "2026-12-04"
+   ],
+   [
+    "razor",
+    "Maggard V3M",
+    "DeanGillBerry",
+    "2026-12-07"
+   ]
+  ],
+  "BBS-0": [
+   [
+    "razor",
+    "Personna - New Angle 70 (BBS-0)",
+    "35048467",
+    "2026-12-11"
+   ],
+   [
+    "razor",
+    "Personna - New Angle 70 (BBS-0)",
+    "35048467",
+    "2026-12-12"
+   ],
+   [
+    "razor",
+    "Personna - New Angle 70 (BBS-0)",
+    "35048467",
+    "2026-12-13"
+   ]
+  ],
+  "T8": [
+   [
+    "razor",
+    "Trowell - T8",
+    "rocketk455",
+    "2026-10-30"
+   ],
+   [
+    "razor",
+    "Trowell - T8",
+    "rocketk455",
+    "2026-11-20"
+   ]
+  ],
+  "ISHTAR": [
+   [
+    "fragrance",
+    "Abbate Y La Mantia \u2013 ISHTAR",
+    "anchovie7468",
+    "2026-10-30"
+   ],
+   [
+    "fragrance",
+    "Abbate Y La Mantia ISHTAR",
+    "anchovie7468",
+    "2026-11-17"
+   ]
+  ],
+  "BFM": [
+   [
+    "brush",
+    "Muninn Woodworks \"BFM\" 50mm Motherlode",
+    "RedMosquitoMM",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Muninn Woodworks BFM",
+    "EldrormR",
+    "2026-11-09"
+   ]
+  ],
+  "V26": [
+   [
+    "brush",
+    "Chisel & Hound Raven 26mm V26 Fanchurian",
+    "gcgallant",
+    "2026-10-30"
+   ],
+   [
+    "brush",
+    "Chisel & Hound FuDao Faded 26mm V26 Fanchurian",
+    "gcgallant",
+    "2026-12-12"
+   ]
+  ],
+  "DRANKS": [
+   [
+    "soap",
+    "Catie\u2019s Bubbles - DRANKS (prem) - Croap",
+    "FredBikes9876",
+    "2026-10-30"
+   ],
+   [
+    "aftershave",
+    "Catie\u2019s Bubbles - DRANKS (prem) - Aftershave | Neutrogena - Hydro Boost",
+    "FredBikes9876",
+    "2026-10-30"
+   ]
+  ],
+  "CO": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ],
+   [
+    "soap",
+    "Chicago Grooming CO - Bonaire Vegan Cream - Puck",
+    "brokenjaw622",
+    "2026-11-06"
+   ]
+  ],
+  "KERKINH": [
+   [
+    "soap",
+    "KERKINH - Erebus",
+    "Adri_CS",
+    "2026-10-31"
+   ],
+   [
+    "aftershave",
+    "OSMA alum | KEPKINH Witch Hazel Facial Toner | KERKINH - Erebus After Shave Lotion",
+    "Adri_CS",
+    "2026-10-31"
+   ]
+  ],
+  "R2": [
+   [
+    "razor",
+    "ATT OC R2",
+    "Letitroll13",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "ATT OC R2",
+    "Letitroll13",
+    "2026-11-02"
+   ]
+  ],
+  "WR2-DC": [
+   [
+    "razor",
+    "Wolfman Razors WR2-DC 0.95 SB / 1.25 OC",
+    "RedMosquitoMM",
+    "2026-10-31"
+   ],
+   [
+    "razor",
+    "Wolfman Razors WR2-DC 0.95 SB / 1.25 OC",
+    "RedMosquitoMM",
+    "2026-11-30"
+   ]
+  ],
+  "RSC": [
+   [
+    "brush",
+    "RSC - \"The Traveler\" - 26 mm AP Shave Co G5C | RSC - \"On the Road Again\" - 25 mm M\u00fchle STF | a Maggard 18 mm T",
+    "expoqeteer",
+    "2026-10-31"
+   ],
+   [
+    "brush",
+    "RSC - \"The Traveler\" - 26 mm AP Shave Co G5C | RSC - \"On the Road Again\" - 25 mm M\u00fchle STF | a Maggard 18 mm T",
+    "expoqeteer",
+    "2026-10-31"
+   ]
+  ],
+  "EPEE": [
+   [
+    "soap",
+    "Seaforth - EPEE",
+    "partyman97_3",
+    "2026-11-01"
+   ],
+   [
+    "aftershave",
+    "Seaforth - EPEE",
+    "partyman97_3",
+    "2026-11-01"
+   ]
+  ],
+  "P2": [
+   [
+    "brush",
+    "Prometheus Handcrafts \"Liquid Rainbow\" 28mm Prometheus P2",
+    "RedMosquitoMM",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Prometheus Handcrafts \"Liquid Rainbow\" 28mm Prometheus P2",
+    "RedMosquitoMM",
+    "2026-11-10"
+   ]
+  ],
+  "SE-XL": [
+   [
+    "brush",
+    "Stirling/Zenith 510 SE-XL Boar (31mm)",
+    "Just_Bit2698",
+    "2026-11-01"
+   ],
+   [
+    "brush",
+    "Stirling/Zenith 510 SE-XL Boar (31 mm)",
+    "Just_Bit2698",
+    "2026-11-17"
+   ]
+  ],
+  "DOVO": [
+   [
+    "razor",
+    "DOVO \u2013 Runde Sache \u2013 Red Scales",
+    "anchovie7468",
+    "2026-11-02"
+   ],
+   [
+    "razor",
+    "DOVO \u2013 Runde Sache \u2013 Red Scales",
+    "anchovie7468",
+    "2026-11-03"
+   ]
+  ],
+  "NATURE": [
+   [
+    "soap",
+    "Martin de Candre NATURE",
+    "anchovie7468",
+    "2026-11-02"
+   ],
+   [
+    "soap",
+    "Martin de Candre NATURE",
+    "anchovie7468",
+    "2026-11-23"
+   ]
+  ],
+  "SHD2": [
+   [
+    "brush",
+    "Dogwood Handcrafts  Green White Swirl 26mm SHD2 Band Bulb Badger",
+    "brokenjaw622",
+    "2026-11-02"
+   ],
+   [
+    "brush",
+    "Dogwood Handcrafts  Green White Swirl 26mm SHD2 Band Bulb Badger",
+    "brokenjaw622",
+    "2026-12-12"
+   ]
+  ],
+  "BHANG": [
+   [
+    "soap",
+    "Arian & Evans BHANG",
+    "anchovie7468",
+    "2026-11-03"
+   ],
+   [
+    "soap",
+    "Ariana & Evans BHANG",
+    "anchovie7468",
+    "2026-11-17"
+   ]
+  ],
+  "MD": [
+   [
+    "razor",
+    "Gillette - Rocket MD 1953 (England).",
+    "Gerry7070",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "Gillette - Rocket MD 1953 (England).",
+    "Gerry7070",
+    "2026-11-23"
+   ]
+  ],
+  "X3": [
+   [
+    "brush",
+    "Simpson Commodore X3 Badger",
+    "Current_Leader_4502",
+    "2026-11-03"
+   ],
+   [
+    "razor",
+    "iKon X3",
+    "RedMosquitoMM",
+    "2026-11-18"
+   ]
+  ],
+  "SB-129": [
+   [
+    "soap",
+    "Stirling Soap Co. - SB-129",
+    "pi-rho",
+    "2026-11-04"
+   ],
+   [
+    "soap",
+    "Stirling Soap Co. - SB-129",
+    "pi-rho",
+    "2026-11-05"
+   ]
+  ],
+  "M2": [
+   [
+    "razor",
+    "Schick Adjustable M2",
+    "Current_Leader_4502",
+    "2026-11-04"
+   ],
+   [
+    "brush",
+    "Milton M2",
+    "WiReY_GuY",
+    "2026-11-10"
+   ]
+  ],
+  "SXM": [
+   [
+    "soap",
+    "Scipio Soap - SXM - Croap",
+    "arcaderehab",
+    "2026-11-05"
+   ],
+   [
+    "soap",
+    "Scipio Soap - SXM - Croap",
+    "arcaderehab",
+    "2026-12-05"
+   ]
+  ],
+  "C3": [
+   [
+    "brush",
+    "Semogue Galahad C3 Premium boar",
+    "Old_Hiker",
+    "2026-11-06"
+   ],
+   [
+    "brush",
+    "Semogue - Pharos C3 Horse",
+    "LarskiTheSage",
+    "2026-11-10"
+   ]
+  ],
+  "B20": [
+   [
+    "blade",
+    "Schick Proline B20",
+    "ElderberryKnight",
+    "2026-11-07"
+   ],
+   [
+    "blade",
+    "Schick Proline B20",
+    "ElderberryKnight",
+    "2026-11-22"
+   ]
+  ],
+  "MSC": [
+   [
+    "fragrance",
+    "MSC Vintage Lapidus Aftershave",
+    "anchovie7468",
+    "2026-11-07"
+   ],
+   [
+    "fragrance",
+    "MSC Vintage Lapidus Aftershave",
+    "anchovie7468",
+    "2026-11-30"
+   ]
+  ],
+  "V9": [
+   [
+    "brush",
+    "Summer Break Soaps Crofton w/26mm TnS Tip V9 Badger",
+    "brokenjaw622",
+    "2026-11-08"
+   ],
+   [
+    "brush",
+    "Summer Break Soaps Crofton w/26mm TnS Tip V9 Badger",
+    "brokenjaw622",
+    "2026-12-11"
+   ]
+  ],
+  "B33": [
+   [
+    "brush",
+    "Zenith B33",
+    "Old_Hiker",
+    "2026-11-09"
+   ],
+   [
+    "brush",
+    "Zenith B33",
+    "Impressive_Donut114",
+    "2026-11-09"
+   ]
+  ],
+  "B25": [
+   [
+    "brush",
+    "Zenith - B25 Boar, Olive Wood Handle",
+    "hugbckt",
+    "2026-11-09"
+   ],
+   [
+    "brush",
+    "Zenith - B25 Boar, Olive Wood Handle",
+    "hugbckt",
+    "2026-11-14"
+   ]
+  ],
+  "TABAC": [
+   [
+    "soap",
+    "TABAC Cream",
+    "anchovie7468",
+    "2026-11-10"
+   ],
+   [
+    "fragrance",
+    "TABAC EDT Spritz",
+    "anchovie7468",
+    "2026-11-10"
+   ]
+  ],
+  "M32": [
+   [
+    "razor",
+    "Schick M32",
+    "snoo-ting",
+    "2026-11-10"
+   ],
+   [
+    "razor",
+    "Schick M32",
+    "snoo-ting",
+    "2026-11-10"
+   ]
+  ],
+  "S10049": [
+   [
+    "brush",
+    "Omega S10049 synthetic",
+    "plathrop01",
+    "2026-11-12"
+   ],
+   [
+    "brush",
+    "Omega S10049 synthetic",
+    "plathrop01",
+    "2026-11-26"
+   ]
+  ],
+  "Y4": [
+   [
+    "razor",
+    "Gillette Super Speed Y4",
+    "gcgallant",
+    "2026-11-12"
+   ],
+   [
+    "razor",
+    "Gillette Super Speed Original Y4",
+    "Confident_Media_4304",
+    "2026-11-23"
+   ]
+  ],
+  "PB": [
+   [
+    "brush",
+    "Made Rite - 500 PB (Oumo - 26mm SHD)",
+    "35048467",
+    "2026-11-13"
+   ],
+   [
+    "brush",
+    "Made Rite - 500 PB (Oumo - 26mm SHD)",
+    "35048467",
+    "2026-12-03"
+   ]
+  ],
+  "H3": [
+   [
+    "razor",
+    "Gillette Slim Adjustable Prospector H3",
+    "Confident_Media_4304",
+    "2026-11-13"
+   ],
+   [
+    "razor",
+    "Gillette Slim Adjustable - Prospector H3",
+    "Confident_Media_4304",
+    "2026-12-11"
+   ]
+  ],
+  "E4": [
+   [
+    "razor",
+    "Gillette Fatboy E4 (**setting:** 5)",
+    "gcgallant",
+    "2026-11-13"
+   ],
+   [
+    "razor",
+    "Gillette Fatboy E4 (**setting:** 5)",
+    "gcgallant",
+    "2026-11-21"
+   ]
+  ],
+  "BR-1": [
+   [
+    "razor",
+    "Blutt Rasur BR-1",
+    "gcgallant",
+    "2026-11-14"
+   ],
+   [
+    "razor",
+    "Blutt Rasur BR-1 (**setting:** 0.99 Plate)",
+    "gcgallant",
+    "2026-11-22"
+   ]
+  ],
+  "SIAM": [
+   [
+    "fragrance",
+    "Ariana & Evans SIAM Aftershave",
+    "anchovie7468",
+    "2026-11-15"
+   ],
+   [
+    "fragrance",
+    "Ariana & Evans SIAM Aftershave",
+    "anchovie7468",
+    "2026-11-28"
+   ]
+  ],
+  "ISS": [
+   [
+    "brush",
+    "Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger",
+    "brokenjaw622",
+    "2026-11-15"
+   ],
+   [
+    "brush",
+    "Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger",
+    "brokenjaw622",
+    "2026-11-25"
+   ]
+  ],
+  "ST3": [
+   [
+    "brush",
+    "Oumo Compass ST3 27mm SHD",
+    "Violanza",
+    "2026-11-16"
+   ],
+   [
+    "brush",
+    "Oumo Compass ST3 27mm SHD",
+    "Violanza",
+    "2026-11-23"
+   ]
+  ],
+  "B30": [
+   [
+    "brush",
+    "Zenith - B30 Boar",
+    "rocketk455",
+    "2026-11-17"
+   ],
+   [
+    "brush",
+    "Zenith - B30 Boar",
+    "rocketk455",
+    "2026-11-28"
+   ]
+  ],
+  "ARKO": [
+   [
+    "soap",
+    "ARKO Shave Stick",
+    "anchovie7468",
+    "2026-11-18"
+   ],
+   [
+    "soap",
+    "ARKO Shave Stick",
+    "anchovie7468",
+    "2026-12-11"
+   ]
+  ],
+  "N3C": [
+   [
+    "brush",
+    "Boti N3C Synthetic 28mm",
+    "rodjak",
+    "2026-11-19"
+   ],
+   [
+    "brush",
+    "Boti N3C Synthetic 28mm",
+    "rodjak",
+    "2026-11-21"
+   ]
+  ],
+  "APEX": [
+   [
+    "soap",
+    "The Cajun Blade APEX",
+    "igord",
+    "2026-11-20"
+   ],
+   [
+    "aftershave",
+    "The Cajun Blade APEX | La Roche-Posay Toleriane Double Repair Face Moisturizer",
+    "igord",
+    "2026-11-20"
+   ]
+  ],
+  "CK-6": [
+   [
+    "soap",
+    "Phoenix Artisan Accoutrements \u2013 Witchcraft (CK-6 Formula) | The 26mm Perihelion knot in the Doppler! whipped t",
+    "Mister_Steve_820",
+    "2026-11-21"
+   ],
+   [
+    "soap",
+    "Phoenix Artisan Accoutrements \u2013 Witchcraft (CK-6 Formula) | The 26mm Perihelion knot in the Doppler! whipped t",
+    "Mister_Steve_820",
+    "2026-11-21"
+   ]
+  ],
+  "V13": [
+   [
+    "brush",
+    "Chisel & Hound Lost Nativ 26mm Fanchurian V13",
+    "gcgallant",
+    "2026-11-22"
+   ],
+   [
+    "brush",
+    "Chisel & Hound Lost Nativ 26mm Fanchurian V13",
+    "gcgallant",
+    "2026-12-04"
+   ]
+  ],
+  "H40": [
+   [
+    "brush",
+    "Ever-Ready H40 w/24mm Elite Manchurian",
+    "Old_Hiker",
+    "2026-11-27"
+   ],
+   [
+    "brush",
+    "Ever-Ready H40 Vintage BOAR",
+    "anchovie7468",
+    "2026-12-11"
+   ]
+  ],
+  "MERIDIAN": [
+   [
+    "soap",
+    "American Vintage MERIDIAN",
+    "igord",
+    "2026-11-30"
+   ],
+   [
+    "aftershave",
+    "American Vintage MERIDIAN | La Roche-Posay Toleriane Double Repair Face Moisturizer",
+    "igord",
+    "2026-11-30"
+   ]
+  ],
+  "DR": [
+   [
+    "soap",
+    "DR. Harris - Arlington soap.",
+    "Gerry7070",
+    "2026-11-30"
+   ],
+   [
+    "soap",
+    "DR Harris Marlborough",
+    "Raz0r-",
+    "2026-12-11"
+   ]
+  ],
+  "EIGENGRAU": [
+   [
+    "soap",
+    "Barrister and Mann - EIGENGRAU",
+    "SamIAmShepard",
+    "2026-12-03"
+   ],
+   [
+    "aftershave",
+    "Barrister and Mann - EIGENGRAU",
+    "SamIAmShepard",
+    "2026-12-03"
+   ]
+  ],
+  "APEX-AL": [
+   [
+    "razor",
+    "Aylsworth APEX-AL",
+    "hugbckt",
+    "2026-12-03"
+   ],
+   [
+    "razor",
+    "Aylsworth APEX-AL",
+    "hugbckt",
+    "2026-12-07"
+   ]
+  ],
+  "DURDAN": [
+   [
+    "razor",
+    "Atelier DURDAN La Faulx - Stainless",
+    "Just_Bit2698",
+    "2026-12-04"
+   ],
+   [
+    "razor",
+    "Atelier DURDAN La Faulx - Stainless",
+    "Just_Bit2698",
+    "2026-12-13"
+   ]
+  ],
+  "FCS": [
+   [
+    "soap",
+    "FCS - Motherfucker",
+    "B_S80",
+    "2026-12-05"
+   ],
+   [
+    "aftershave",
+    "FCS - Motherfucker AS; Proraso balm",
+    "B_S80",
+    "2026-12-05"
+   ]
+  ],
+  "V30": [
+   [
+    "brush",
+    "Chisel & Hound  Old Gold V30 Fanchurian Badger",
+    "Just_Bit2698",
+    "2026-12-06"
+   ],
+   [
+    "brush",
+    "Chisel & Hound BrokenJar 26mm V30 Badger",
+    "brokenjaw622",
+    "2026-12-08"
+   ]
+  ],
+  "B07": [
+   [
+    "brush",
+    "Zenith B07",
+    "Old_Hiker",
+    "2026-12-06"
+   ],
+   [
+    "brush",
+    "Zenith B07",
+    "Old_Hiker",
+    "2026-12-07"
+   ]
+  ],
+  "LVL": [
+   [
+    "razor",
+    "Blackland Era SB LVL 3",
+    "jwoods23",
+    "2026-10-30"
+   ]
+  ],
+  "SSL": [
+   [
+    "fragrance",
+    "Spearhead - Seaforth! Sea Spice Lime | I picked one note to link each of these in a little progression of scen",
+    "jwoods23",
+    "2026-10-30"
+   ]
+  ],
+  "BORNTOSTANDOUT": [
+   [
+    "fragrance",
+    "BORNTOSTANDOUT - Naked Neroli",
+    "bmac92",
+    "2026-10-30"
+   ]
+  ],
+  "BOSS": [
+   [
+    "brush",
+    "Chisel & Hound - Witch\u2019s Broom BOSS Synthetic",
+    "Just_Bit2698",
+    "2026-10-30"
+   ]
+  ],
+  "CC": [
+   [
+    "razor",
+    "GEM Damaskeene CC (1912-1920)",
+    "gcgallant",
+    "2026-10-30"
+   ]
+  ],
+  "F4": [
+   [
+    "razor",
+    "Gillette 195 Asjustable F4",
+    "OutlawDan86",
+    "2026-10-30"
+   ]
+  ],
+  "B9B": [
+   [
+    "brush",
+    "Summer Break Soaps B9B",
+    "chronnoisseur42O",
+    "2026-10-30"
+   ]
+  ],
+  "S3": [
+   [
+    "razor",
+    "Gillette - Tech, Psycho 1972 (S3)",
+    "sgrdddy",
+    "2026-10-30"
+   ]
+  ],
+  "LITTLE": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ]
+  ],
+  "SUGAR": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ]
+  ],
+  "SOAP": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ]
+  ],
+  "SHADY": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ]
+  ],
+  "HOLLER": [
+   [
+    "soap",
+    "LITTLE SUGAR SOAP CO. - SHADY HOLLER",
+    "partyman97_3",
+    "2026-10-31"
+   ]
+  ],
+  "K2": [
+   [
+    "soap",
+    "The Club Fruit de la Passion K2 Shave Soap",
+    "Mister_Steve_820",
+    "2026-10-31"
+   ]
+  ],
+  "AK47": [
+   [
+    "brush",
+    "bmac's bucket - AKA Brushworx AK47 knot",
+    "bmac92",
+    "2026-10-31"
+   ]
+  ],
+  "BIG": [
+   [
+    "brush",
+    "Alpha Shaving \u2013 BIG RED",
+    "anchovie7468",
+    "2026-10-31"
+   ]
+  ],
+  "RED": [
+   [
+    "brush",
+    "Alpha Shaving \u2013 BIG RED",
+    "anchovie7468",
+    "2026-10-31"
+   ]
+  ],
+  "MK-ULTRA": [
+   [
+    "fragrance",
+    "Clandestine Laboratories - MK-ULTRA - EdP",
+    "RedMosquitoMM",
+    "2026-10-31"
+   ]
+  ],
+  "EG380": [
+   [
+    "brush",
+    "EG380 - Muddler 20mm Synthetic | ](https://imgur.com/a/iLGleLR)",
+    "Environmental-Gap380",
+    "2026-10-31"
+   ]
+  ],
+  "LM-1": [
+   [
+    "brush",
+    "Farvour Turn Craft *Harvest Moon* 27mm Lotus Manchurian (LM-1) Badger Knot",
+    "sahenders",
+    "2026-10-31"
+   ]
+  ],
+  "SHAVE": [
+   [
+    "preshave",
+    "Wildflower SHAVE OIL (Personal Care)",
+    "Dogfeeder5433",
+    "2026-11-01"
+   ]
+  ],
+  "OIL": [
+   [
+    "preshave",
+    "Wildflower SHAVE OIL (Personal Care)",
+    "Dogfeeder5433",
+    "2026-11-01"
+   ]
+  ],
+  "A1R": [
+   [
+    "razor",
+    "Parker A1R Travel Razor",
+    "Confident_Media_4304",
+    "2026-11-06"
+   ]
+  ],
+  "SGD": [
+   [
+    "brush",
+    "Dogwood SGD",
+    "AdventureAhead",
+    "2026-11-06"
+   ]
+  ],
+  "WHACK": [
+   [
+    "soap",
+    "Talent Soap Factory - WHACK mICE - Soap",
+    "snoo-ting",
+    "2026-11-06"
+   ]
+  ],
+  "Q1": [
+   [
+    "razor",
+    "Gillette - Super Speed - Red Tip, TTO (E1 - 1959 Q1)",
+    "AdWorried2804",
+    "2026-11-07"
+   ]
+  ],
+  "P076": [
+   [
+    "razor",
+    "Haircut & Shave Co P076 Ti",
+    "gcgallant",
+    "2026-11-08"
+   ]
+  ],
+  "XXV": [
+   [
+    "fragrance",
+    "Amouage - Jubilation Man XXV",
+    "B_S80",
+    "2026-11-09"
+   ]
+  ],
+  "RAD": [
+   [
+    "brush",
+    "RAD Dinosaur Creations \u2013 Raptor",
+    "anchovie7468",
+    "2026-11-09"
+   ]
+  ],
+  "MOARTEEN": [
+   [
+    "razor",
+    "Koraat - MOARTEEN",
+    "Marquis90",
+    "2026-11-09"
+   ]
+  ],
+  "MECCA": [
+   [
+    "razor",
+    "T Noonan & Sons \u2013 MECCA Straight",
+    "anchovie7468",
+    "2026-11-10"
+   ]
+  ],
+  "BLADE": [
+   [
+    "blade",
+    "BLADE (#)",
+    "RedMosquitoMM",
+    "2026-11-10"
+   ]
+  ],
+  "F52": [
+   [
+    "fragrance",
+    "Aficionado - F52 - EdP (Maison Francis Kurkdjian Baccarat Rouge 540 dupe)",
+    "AdWorried2804",
+    "2026-11-13"
+   ]
+  ],
+  "BBS-1": [
+   [
+    "razor",
+    "Los Angeles Shaving Soap Co - BBS-1** Ti",
+    "sgrdddy",
+    "2026-11-13"
+   ]
+  ],
+  "R1": [
+   [
+    "razor",
+    "Ascender Skyline R1",
+    "jfim88",
+    "2026-11-15"
+   ]
+  ],
+  "ROSE": [
+   [
+    "soap",
+    "Martin de Candre ROSE Sample",
+    "anchovie7468",
+    "2026-11-16"
+   ]
+  ],
+  "HOM": [
+   [
+    "brush",
+    "Chisel & Hound HOM You & I (Will Die) 26mm Maggard Tuxedo",
+    "brokenjaw622",
+    "2026-11-16"
+   ]
+  ],
+  "F25": [
+   [
+    "fragrance",
+    "Aficionado - F25 - EdP (Guy Laroche Drakkar dupe)",
+    "AdWorried2804",
+    "2026-11-19"
+   ]
+  ],
+  "PL13": [
+   [
+    "razor",
+    "3D-printed Henson PL13; Karve Overlander Brass",
+    "Violanza",
+    "2026-11-19"
+   ]
+  ],
+  "T4": [
+   [
+    "brush",
+    "ShoreShave Burnt Orange, Tangerine, PearlSwirl T4 Fan 26 mm",
+    "Tetriside",
+    "2026-11-20"
+   ]
+  ],
+  "DELIGHT": [
+   [
+    "aftershave",
+    "Southern Witchcrafts - Druantia - Aftershave | Barrister and Mann - O, DELIGHT! - Balm",
+    "35048467",
+    "2026-11-21"
+   ]
+  ],
+  "SSRH2": [
+   [
+    "razor",
+    "Above The Tie - [Windsor SSRH2](https://imgur.com/a/gzvExWM), OC Base Plate, DE  - (original version not Winds",
+    "PhilosphicalZombie",
+    "2026-11-21"
+   ]
+  ],
+  "KIKC": [
+   [
+    "brush",
+    "KIKC synthetic brush",
+    "RandomStuff3829",
+    "2026-11-22"
+   ]
+  ],
+  "S10077": [
+   [
+    "brush",
+    "Omega S-Brush Synthetic S10077 Green",
+    "redwingzfandave",
+    "2026-11-23"
+   ]
+  ],
+  "LG24": [
+   [
+    "brush",
+    "Aurora Grooming LG24 Synth (24mm?)",
+    "jimm262",
+    "2026-11-23"
+   ]
+  ],
+  "KENT": [
+   [
+    "soap",
+    "KENT Luxury Shaving Soap",
+    "anchovie7468",
+    "2026-11-24"
+   ]
+  ],
+  "GDPG": [
+   [
+    "blade",
+    "Feather (2) Personna GDPG",
+    "Reinhold83",
+    "2026-11-24"
+   ]
+  ],
+  "KC": [
+   [
+    "razor",
+    "KC Gillette",
+    "Glass_Procedure7497",
+    "2026-11-25"
+   ]
+  ],
+  "SPEICK": [
+   [
+    "soap",
+    "SPEICK Shave Cream",
+    "anchovie7468",
+    "2026-11-25"
+   ]
+  ],
+  "ORION": [
+   [
+    "aftershave",
+    "Grooming Dept - Laundry II Splash | Strike Gold Shave - ORION EDP",
+    "2SaintsDude",
+    "2026-11-25"
+   ]
+  ],
+  "CWS": [
+   [
+    "aftershave",
+    "-CWS.   -Alum Block. -Thayers Unscented",
+    "Dogfeeder5433",
+    "2026-11-25"
+   ]
+  ],
+  "MOW": [
+   [
+    "soap",
+    "MOW / Yaqi Blur 2.0 shave soap",
+    "Kelvinator_61",
+    "2026-11-26"
+   ]
+  ],
+  "MK": [
+   [
+    "razor",
+    "C.V. Heljestrand MK 10 13/16 Half Hollow Square Point",
+    "gcgallant",
+    "2026-11-26"
+   ]
+  ],
+  "CH3": [
+   [
+    "brush",
+    "Simpson Butterscotch CH3  Manchurian Badger",
+    "jimm262",
+    "2026-11-26"
+   ]
+  ],
+  "M07": [
+   [
+    "fragrance",
+    "Auralei - M07 - EdP (Chanel Bleu de Chanel)",
+    "AdWorried2804",
+    "2026-11-26"
+   ]
+  ],
+  "LEA": [
+   [
+    "soap",
+    "LEA - Classic - Soap",
+    "35048467",
+    "2026-11-27"
+   ]
+  ],
+  "BOD": [
+   [
+    "fragrance",
+    "BOD Man - Black - Eau de Cologne",
+    "35048467",
+    "2026-11-27"
+   ]
+  ],
+  "REB": [
+   [
+    "razor",
+    "Simple Clean Shave (REB Engineering & Machine, LLC) - [SCS Model A](https://imgur.com/a/e6NGdYa)",
+    "PhilosphicalZombie",
+    "2026-11-27"
+   ]
+  ],
+  "SCS": [
+   [
+    "razor",
+    "Simple Clean Shave (REB Engineering & Machine, LLC) - [SCS Model A](https://imgur.com/a/e6NGdYa)",
+    "PhilosphicalZombie",
+    "2026-11-27"
+   ]
+  ],
+  "JAWS": [
+   [
+    "razor",
+    "RazoRock Game Changer 84 JAWS",
+    "ElderberryKnight",
+    "2026-11-27"
+   ]
+  ],
+  "XXX": [
+   [
+    "soap",
+    "Razorock XXX",
+    "silverlifter",
+    "2026-11-27"
+   ]
+  ],
+  "NOM": [
+   [
+    "brush",
+    "NOM synthetic",
+    "Kammander-Kim",
+    "2026-11-28"
+   ]
+  ],
+  "ROMA": [
+   [
+    "brush",
+    "Omega ROMA Small Synthetic",
+    "anchovie7468",
+    "2026-11-28"
+   ]
+  ],
+  "APSCO": [
+   [
+    "brush",
+    "Rad Dinosaur Creations -Barista- 26mm APSCO Synbad",
+    "brokenjaw622",
+    "2026-11-28"
+   ]
+  ],
+  "LDA": [
+   [
+    "aftershave",
+    "Maria Teresa & Proenca, LDA - [\"444\"](https://i.imgur.com/uH8rIdG.jpg)",
+    "PhilosphicalZombie",
+    "2026-11-28"
+   ]
+  ],
+  "BRUT": [
+   [
+    "fragrance",
+    "BRUT Aftershave",
+    "anchovie7468",
+    "2026-11-29"
+   ]
+  ],
+  "ZEUS": [
+   [
+    "soap",
+    "Hearth and Altar ZEUS - High Olympus Fougere",
+    "Confident_Media_4304",
+    "2026-11-29"
+   ]
+  ],
+  "SB90": [
+   [
+    "razor",
+    "Above The Tie - [Calypso Blue V2 SB90](https://imgur.com/aPrk1dg), DE",
+    "PhilosphicalZombie",
+    "2026-11-30"
+   ]
+  ],
+  "RBVIOL0": [
+   [
+    "aftershave",
+    "Saponificio Bignoli - [Liquiriza E. Menta](https://imgur.com/RBVIOL0)",
+    "PhilosphicalZombie",
+    "2026-11-30"
+   ]
+  ],
+  "COCKBITE": [
+   [
+    "soap",
+    "Stirling Soap Co. - COCKBITE soap",
+    "Admirable-Nobody-946",
+    "2026-11-30"
+   ]
+  ],
+  "WR4": [
+   [
+    "razor",
+    "Wolfman Razors WR4/WRH3",
+    "gcgallant",
+    "2026-11-30"
+   ]
+  ],
+  "WRH3": [
+   [
+    "razor",
+    "Wolfman Razors WR4/WRH3",
+    "gcgallant",
+    "2026-11-30"
+   ]
+  ],
+  "CX-316L": [
+   [
+    "razor",
+    "Carbon CX-316L/Web",
+    "Confident_Media_4304",
+    "2026-12-01"
+   ]
+  ],
+  "ANDROMEDA": [
+   [
+    "aftershave",
+    "Wholly Kaw - New York Splash | Strike Gold - ANDROMEDA EDP",
+    "2SaintsDude",
+    "2026-12-02"
+   ]
+  ],
+  "RKY": [
+   [
+    "aftershave",
+    "345 Soap Co - RKY MTN Tree Line",
+    "Environmental-Gap380",
+    "2026-12-02"
+   ]
+  ],
+  "MTN": [
+   [
+    "aftershave",
+    "345 Soap Co - RKY MTN Tree Line",
+    "Environmental-Gap380",
+    "2026-12-02"
+   ]
+  ],
+  "G4": [
+   [
+    "brush",
+    "Alpha Shaving Works Classic G4 Synthetic (28 mm)",
+    "Just_Bit2698",
+    "2026-12-03"
+   ]
+  ],
+  "R6": [
+   [
+    "razor",
+    "Rockwell 6C (R6)",
+    "truebill47",
+    "2026-12-04"
+   ]
+  ],
+  "XLNT": [
+   [
+    "razor",
+    "Wadsworth Razor Company XLNT",
+    "anchovie7468",
+    "2026-12-04"
+   ]
+  ],
+  "BARBERSHOP": [
+   [
+    "brush",
+    "Vintage Boar Brush (\"BARBERSHOP\" Pure Bristle Austria)",
+    "Beevis2020",
+    "2026-12-04"
+   ]
+  ],
+  "FOMO": [
+   [
+    "fragrance",
+    "Chicago Grooming Co. -  FOMO",
+    "tsrblke",
+    "2026-12-05"
+   ]
+  ],
+  "ERN": [
+   [
+    "razor",
+    "ERN 207 (13/16\", full hollow, round point) (2)",
+    "snoo-ting",
+    "2026-12-05"
+   ]
+  ],
+  "M3": [
+   [
+    "brush",
+    "Dubl Duck M3 - 24mm boar",
+    "Confident_Media_4304",
+    "2026-12-05"
+   ]
+  ],
+  "FOSSCO": [
+   [
+    "fragrance",
+    "Stirling Soap Co. - FOSSCO Musc - EdT (Frederic Malle Musc Ravageur dupe)",
+    "AdWorried2804",
+    "2026-12-05"
+   ]
+  ],
+  "YSL": [
+   [
+    "fragrance",
+    "Parfvm - Inspired by La Nuit - EdP (YSL La Nuit de L'Homme dupe)",
+    "AdWorried2804",
+    "2026-12-06"
+   ]
+  ],
+  "SR": [
+   [
+    "razor",
+    "Feather Artist Club SR - Folding",
+    "yamad",
+    "2026-12-06"
+   ]
+  ],
+  "SAITO": [
+   [
+    "razor",
+    "SAITO SK\u5f0f 2",
+    "igord",
+    "2026-12-07"
+   ]
+  ],
+  "SK3": [
+   [
+    "razor",
+    "Ry\u016bichi Sait\u014d SK3 13/16 Quarter Hollow",
+    "silverlifter",
+    "2026-12-07"
+   ]
+  ],
+  "INOX": [
+   [
+    "razor",
+    "Puma No. 68 - INOX Special",
+    "igord",
+    "2026-12-08"
+   ]
+  ],
+  "VC": [
+   [
+    "razor",
+    "Valet- VC 3 1935- 40.",
+    "Gerry7070",
+    "2026-12-08"
+   ]
+  ],
+  "EIEIO": [
+   [
+    "soap",
+    "Adopted Acres The Stockyard Barber EIEIO Base",
+    "igord",
+    "2026-12-10"
+   ]
+  ],
+  "V19": [
+   [
+    "brush",
+    "Chisel & Hound \u201cDrake\u201d w/ 26mm V19",
+    "oswald_heist",
+    "2026-12-10"
+   ]
+  ],
+  "SIR": [
+   [
+    "aftershave",
+    "SIR - Irisch Moos",
+    "Environmental-Gap380",
+    "2026-12-10"
+   ]
+  ],
+  "FITD": [
+   [
+    "fragrance",
+    "Dr Jon\u2019s - FITD EdT",
+    "B_S80",
+    "2026-12-11"
+   ]
+  ],
+  "V17": [
+   [
+    "brush",
+    "Grizzly Bay ChubCubXL \u201cCleanSlate\u201d 26mm V17 Fanchurian",
+    "RedMosquitoMM",
+    "2026-12-11"
+   ]
+  ],
+  "F400": [
+   [
+    "brush",
+    "Razorock - F400 Plissoft 34mm",
+    "Confident_Media_4304",
+    "2026-12-12"
+   ]
+  ],
+  "TATARA": [
+   [
+    "razor",
+    "TATARA Masamune",
+    "W5IEM",
+    "2026-12-12"
+   ]
+  ],
+  "SCOTS": [
+   [
+    "fragrance",
+    "Spearhead Shaving Company - 3 SCOTS - Eau de Toilette",
+    "35048467",
+    "2026-12-13"
+   ]
+  ],
+  "NEO": [
+   [
+    "brush",
+    "M\u00fchle NEO synthetic",
+    "plathrop01",
+    "2026-12-13"
+   ]
+  ],
+  "V23": [
+   [
+    "brush",
+    "Chisel & Hound Bocote Lilly V23  Badger",
+    "brokenjaw622",
+    "2026-12-13"
+   ]
+  ],
+  "GT": [
+   [
+    "brush",
+    "Omega  Elite - GT Series",
+    "Just_Bit2698",
+    "2026-12-13"
+   ]
+  ]
+ }
+}

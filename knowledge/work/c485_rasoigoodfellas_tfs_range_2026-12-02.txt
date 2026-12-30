@@ -1,0 +1,42 @@
+Evidence note — Run 2026-12-02 ~11:06 CST (learner, suffix fs)
+Thread: (c4-narrow-485) Rasoigoodfellas TFS range EAN sweep vs BU 40
+PLUS: standing watch cycle fr -> fs; rechecks (478); notes-mining
+
+== (485) RESOLVED [catalog] ==
+Brand page https://www.rasoigoodfellas.com/categoria/marchi/t-f-s-torino/
+(live 2026-12-02): "1-32 di 40 risultati" = 40 TFS products, matching BU 40.
+Page1 32 enumerated in product_lines.md run section. Remaining 8 inferred
+by elimination vs BU (Forti soap, Annuendo, 75th AS, Saturno AS, Vecchia
+cologne, witch hazel, Vecchia hand soap, Vecchia beard shampoo) — lead 493.
+
+EANs (live retailer pages 2026-12-02, COD=last5):
+5/11 AS 8004214002722; Vecchia AS 8004214001558; Vecchia EdP 8004214002227;
+Forti Sensazioni AS 8004214002487; Soap Opera Credental AS 8004214002210;
+Calypso AS 8004214002708; Yolo AS 8004214002418; V P-671 AS 8004214002043;
+almond 125ml 8004214000018 (confirms 483).
+Kathmandu AS CONFLICT: header 8004214002647/COD02647 vs table 8004214001497 (492).
+Soap pages (5/11, Vecchia, Kathmandu, Credental, 75th, travel kit) + Domino AS:
+no EAN in text crawl.
+
+Credental spelling settled (RG titles/slugs + BU alt; BU title Credenal typo).
+Zero dataset strings credental/credenal. Soap Opera = 76th anniv line.
+Almond Q&A 2024-10-28: Figaro same-company premise (lead); 1kg vs bowl
+practically same, bowl adds potassium carbonate (feeds 488).
+
+Dataset: 242,017 rows max 2026-12-01 (grew from 241,760/2026-11-25).
+Notes slice >=2026-11-25: 301 rows, 1 hit pi-rho 2026-11-28 Goron Spice lead (491).
+Catalog: TFS Witch Hazel now verified AS entry; Vecchia soap cluster unverified.
+
+== Watches fr->fs ==
+27 fs files HTTP 200, fetch exit 0. Three sell-outs True->False:
+NA thiers-issard pocket knife; Maggard SV 80th soap 150g; Maggard
+Haslinger Sandelholz bath soap. Rest NO CHANGE (B&M 1/1, CL 12/12,
+BlackShip 78/70, BattleBros 11/10, HoM 70/64, TBS 220/181,
+NA 1302/571, Maggard 3148/2419).
+(478) B&M NOT returned: gift card only, updated_at 2026-12-02T12:09:17-05:00.
+Rechecks: Sonder soap+EdP avail; 46C absent (23 Merkur); Seaforth 0;
+MR14 kit avail; Scots Pine splash+sheep soap sold out, balm avail;
+CF 1; Scott Street 4; CF beard balm stick absent; NA Figarose/Samhain sold out.
+
+New leads: (491) Goron Spice verify; (492) Kathmandu AS EAN conflict;
+(493) RG page2 confirm inferred 8 + witch hazel EAN.

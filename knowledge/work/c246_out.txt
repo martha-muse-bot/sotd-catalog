@@ -1,0 +1,194 @@
+== sibling check ==
+
+unverified/soap/speick-men | corroborated | Shave Cream | scent_key=None
+   siblings: [('unverified/soap/speick-foam', 'unverified', None), ('unverified/soap/speick-men', 'corroborated', 'Shave Cream'), ('unverified/soap/speick-men-rasiercreme-german', 'unverified', None), ('unverified/soap/speick-original-soap', 'unverified', None), ('unverified/soap/speick-sanfte-rasur-cream', 'unverified', None), ('unverified/soap/speick-speick-men-rasiercreme-shaving-cream', 'unverified', None), ('unverified/soap/speick-speick-original-shaving-cream-basically-i-wanted-to-see-if-i-can-use-it-w', 'unverified', None)]
+   soap aliases (1):
+      [Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)
+
+soap/catie-s-bubbles-revolution-luxury-cream | verified | | Revolution Luxury Cream | scent_key='revolution luxury'
+   siblings: [('soap/catie-s-bubbles-revolution-luxury-cream', 'verified', '| Revolution Luxury Cream')]
+   soap aliases (3):
+      Catie’s Bubbles - Revolution  - Soap
+      Catie's Bubbles - Revolution - Soap
+      [Catie&#39;s Bubbles - Revolution - Soap](https://trythatsoap.com/collection/976/?product_type=soap)
+
+soap/moon-soaps-amaretto-speciale-shaving-cream-6oz | verified | Amaretto Speciale Shaving Cream 6oz | scent_key='amaretto speciale 6oz'
+   siblings: [('soap/moon-soaps-amaretto-speciale-shaving-cream-6oz', 'verified', 'Amaretto Speciale Shaving Cream 6oz')]
+   soap aliases (4):
+      [Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)
+      Moon Soaps - Amaretto Speciale - Soap
+      Moon Soaps - Amaretto  - Soap
+      Moon Soaps - Amaretto - Soap
+
+soap/moon-soaps-tobacco-flower-shaving-cream-6oz | verified | Tobacco Flower Shaving Cream 6oz | scent_key='tobacco flower 6oz'
+   siblings: [('soap/moon-soaps-tobacco-flower-shaving-cream-6oz', 'verified', 'Tobacco Flower Shaving Cream 6oz')]
+   soap aliases (1):
+      [Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)
+
+soap/london-oatcake-almond-cream | verified | Almond Cream | scent_key='almond'
+   siblings: [('soap/london-oatcake-almond-cream', 'verified', 'Almond Cream')]
+   soap aliases (2):
+      [Oatcake - Almond Cream - Soap](https://trythatsoap.com/collection/1685/?product_type=soap)
+      Oatcake Almond Cream Shave Soap
+
+soap/nuavia-pannacrema-verde | verified | Pannacrema Verde | scent_key='panna verde'
+   siblings: [('soap/nuavia-pannacrema-verde', 'verified', 'Pannacrema Verde')]
+   soap aliases (1):
+      [Pannacrema - Nuavia Verde - Soap](https://trythatsoap.com/collection/2283/?product_type=soap)
+
+soap/nuavia-pannacrema-rossa | verified | Pannacrema Rossa | scent_key='panna rossa'
+   siblings: [('soap/nuavia-pannacrema-rossa', 'verified', 'Pannacrema Rossa')]
+   soap aliases (1):
+      [Pannacrema - Nuavia Rossa - Soap](https://trythatsoap.com/collection/2282/?product_type=soap)
+
+soap/nuavia-pannacrema-nera | verified | Pannacrema Nera | scent_key='panna nera'
+   siblings: [('soap/nuavia-pannacrema-nera', 'verified', 'Pannacrema Nera')]
+   soap aliases (1):
+      PannaCrema - Nuavia Nera - Soap
+
+literal-soap alias forms: 11
+    'speick men soap' -> ['unverified/soap/speick-men']
+    'catie s bubbles revolution soap' -> ['soap/catie-s-bubbles-revolution-luxury-cream', 'soap/catie-s-bubbles-revolution-luxury-cream']
+    'catie 39 s bubbles revolution soap' -> ['soap/catie-s-bubbles-revolution-luxury-cream']
+    'moon soaps amaretto speciale soap' -> ['soap/moon-soaps-amaretto-speciale-shaving-cream-6oz', 'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz']
+    'moon soaps amaretto soap' -> ['soap/moon-soaps-amaretto-speciale-shaving-cream-6oz', 'soap/moon-soaps-amaretto-speciale-shaving-cream-6oz']
+    'moon soaps tobacco flower soap' -> ['soap/moon-soaps-tobacco-flower-shaving-cream-6oz']
+    'oatcake almond cream soap' -> ['soap/london-oatcake-almond-cream']
+    'oatcake almond cream shave soap' -> ['soap/london-oatcake-almond-cream']
+    'pannacrema nuavia verde soap' -> ['soap/nuavia-pannacrema-verde']
+    'pannacrema nuavia rossa soap' -> ['soap/nuavia-pannacrema-rossa']
+    'pannacrema nuavia nera soap' -> ['soap/nuavia-pannacrema-nera']
+
+== TOBS soap entries (29) ==
+   soap/taylor-of-old-bond-street-almond | verified | Almond | aliases: 6
+   soap/taylor-of-old-bond-street-avocado-shaving-cream | verified | Avocado Shaving Cream | aliases: 6
+   soap/taylor-of-old-bond-street-cedarwood | verified | Cedarwood | aliases: 8
+   soap/taylor-of-old-bond-street-coconut | verified | Coconut | aliases: 4
+   soap/taylor-of-old-bond-street-eton-college-aftershave | verified | Eton College Aftershave | aliases: 1
+   soap/taylor-of-old-bond-street-eton-college-shaving-cream | verified | Eton College Shaving Cream | aliases: 10
+   soap/taylor-of-old-bond-street-grapefruit | verified | Grapefruit | aliases: 9
+   soap/taylor-of-old-bond-street-grapefruit-shaving-cream | verified | Grapefruit Shaving Cream | aliases: 2
+   soap/taylor-of-old-bond-street-jermyn-street | verified | Jermyn Street | aliases: 18
+   soap/taylor-of-old-bond-street-lavender | verified | Lavender | aliases: 9
+   soap/taylor-of-old-bond-street-lemon-and-lime-shaving-cream | verified | Lemon and Lime Shaving Cream | aliases: 1
+   soap/taylor-of-old-bond-street-lime-zest | verified | Lime Zest | aliases: 3
+   soap/taylor-of-old-bond-street-mr-taylor-s | verified | Mr Taylor's | aliases: 3
+   soap/taylor-of-old-bond-street-natural | verified | Natural | aliases: 3
+   soap/taylor-of-old-bond-street-organic-shaving-cream | verified | Organic Shaving Cream | aliases: 2
+   soap/taylor-of-old-bond-street-oud-shaving-cream | verified | Oud Shaving Cream | aliases: 3
+   soap/taylor-of-old-bond-street-peppermint-shaving-cream | verified | Peppermint Shaving Cream | aliases: 9
+   soap/taylor-of-old-bond-street-rose-shaving-cream | verified | Rose Shaving Cream | aliases: 4
+   soap/taylor-of-old-bond-street-royal-forest | verified | Royal Forest | aliases: 15
+   soap/taylor-of-old-bond-street-sandalwood | verified | Sandalwood | aliases: 25
+   soap/taylor-of-old-bond-street-st-james | verified | St. James | aliases: 9
+   soap/taylor-of-old-bond-street-tobacco-leaf | verified | Tobacco Leaf | aliases: 3
+   unverified/soap/taylor-of-old-bond-street-eton-puck | unverified | None | aliases: 1
+   unverified/soap/taylor-of-old-bond-street-grape-fruit | unverified | None | aliases: 1
+   unverified/soap/taylor-of-old-bond-street-grapefruit-4-30 | unverified | None | aliases: 1
+   unverified/soap/taylor-of-old-bond-street-platinum-collection-cream | unverified | None | aliases: 1
+   unverified/soap/taylor-of-old-bond-street-tobs-royal-forest-shaving-cream | unverified | None | aliases: 2
+   unverified/soap/taylor-s-of-old-bond-street-shaving-shop-cream | unverified | None | aliases: 2
+   unverified/soap/taylors-of-old-bond-street-shaving-shop-cream | unverified | None | aliases: 1
+
+dataset rows: 241459
+
+== 246: entries with literal-'soap' poster strings ==
+
+   46  soap/moon-soaps-amaretto-speciale-shaving-cream-6oz
+       ('2020-12-06', 'DoctorRotor', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+       ('2020-12-06', 'DoctorRotor', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+       ('2021-06-27', 'DoctorRotor', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+       ('2021-06-27', 'DoctorRotor', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+       ('2021-08-25', 'intertextonics', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+       ('2021-08-25', 'intertextonics', '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)')
+
+   16  soap/nuavia-pannacrema-verde
+       ('2020-06-18', 'verdadkc', 'PannaCrema - Nuàvia  Verde - soap')
+       ('2021-07-12', 'VisceralWatch', '[Pannacrema - Nuavia Verde - Soap](https://trythatsoap.com/collection/2283/?product_type=soap)')
+       ('2021-10-05', 'WiReY_GuY', '[Pannacrema - Nuavia Verde - Soap](https://trythatsoap.com/collection/2283/?product_type=soap)')
+       ('2022-07-15', 'gcgallant', 'PannaCrema - Nuàvia Verde - Soap')
+       ('2022-07-16', 'gcgallant', 'PannaCrema - Nuàvia Verde - Soap')
+       ('2022-09-07', 'gcgallant', 'PannaCrema - Nuàvia Verde - Soap')
+
+   14  soap/catie-s-bubbles-revolution-luxury-cream
+       ('2019-06-30', 'reguyw_nothingtolose', "[Catie's Bubbles - Revolution - Soap](https://trythatsoap.com/collection/976/?product_type=soap)")
+       ('2019-06-30', 'reguyw_nothingtolose', "[Catie's Bubbles - Revolution - Soap](https://trythatsoap.com/collection/976/?product_type=soap)")
+       ('2019-08-09', 'NoPantsJake', '[Catie&#39;s Bubbles - Revolution - Soap](https://trythatsoap.com/collection/976/?product_type=soap)')
+       ('2020-07-04', 'Steves_Shaves', 'Catie’s Bubbles Revolution - Soap')
+       ('2020-07-04', 'Steves_Shaves', 'Catie’s Bubbles Revolution - Soap')
+       ('2021-07-04', 'hairykopite', '[Catie&#39;s Bubbles - Revolution - Soap](https://trythatsoap.com/collection/976/?product_type=soap)')
+
+   14  soap/london-oatcake-almond-cream
+       ('2019-10-02', 'Dank_McDankerson', 'Oatcake Almond Cream Shave Soap')
+       ('2019-11-27', 'Dank_McDankerson', '[Oatcake - Almond Cream (Soap)](https://www.etsy.com/listing/641763889/almond-cream-shaving-soap-100g?ref=shop_home_active_6)')
+       ('2019-12-12', 'Dank_McDankerson', '[Oatcake - Almond Cream - Soap](https://trythatsoap.com/collection/1685/?product_type=soap)')
+       ('2019-12-19', 'Dank_McDankerson', '[Oatcake - Almond Cream - Soap](https://trythatsoap.com/collection/1685/?product_type=soap)')
+       ('2020-01-12', 'Dank_McDankerson', '[Oatcake - Almond Cream - Soap](https://trythatsoap.com/collection/1685/?product_type=soap)')
+       ('2020-02-11', 'Dank_McDankerson', '[Oatcake - Almond Cream - Soap](https://trythatsoap.com/collection/1685/?product_type=soap)')
+
+    4  unverified/soap/speick-men
+       ('2021-06-13', 'MorrRedd', '[Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)')
+       ('2021-10-13', 'VisceralWatch', '[Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)')
+       ('2022-08-24', 'TheFlow78', '[Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)')
+       ('2022-10-01', 'TheFlow78', '[Speick - Men - Soap](https://trythatsoap.com/collection/2284/?product_type=soap)')
+
+    4  soap/moon-soaps-tobacco-flower-shaving-cream-6oz
+       ('2022-03-11', 'Tetriside', '[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)')
+       ('2022-04-09', 'intertextonics', '[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)')
+       ('2022-04-13', 'intertextonics', '[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)')
+       ('2023-09-26', 'sahenders', 'Moon Soaps - Tobacco Flower - Soap')
+
+    4  soap/nuavia-pannacrema-nera
+       ('2024-02-13', 'gcgallant', 'PannaCrema - Nuàvia Nera - Soap')
+       ('2024-02-24', 'gcgallant', 'PannaCrema - Nuàvia Nera - Soap')
+       ('2024-03-18', 'gcgallant', 'PannaCrema - Nuàvia Nera - Soap')
+       ('2024-03-20', 'J33pGuy13', 'PannaCrema - Nuavia Nera - Soap')
+
+    2  soap/nuavia-pannacrema-rossa
+       ('2021-06-09', 'DoctorRotor', '[Pannacrema - Nuavia Rossa - Soap](https://trythatsoap.com/collection/2282/?product_type=soap)')
+       ('2022-11-10', 'J33pGuy13', '[Pannacrema - Nuavia Rossa - Soap](https://trythatsoap.com/collection/2282/?product_type=soap)')
+
+entries with literal-soap matches: 8 of 8
+
+== 247: TOBS soap/puck/refill strings ==
+distinct strings: 35  total rows: 67
+     8  'tobs sandalwood soap'  e.g. ('2022-01-24', 'simplepleashures', 'TOBS Sandalwood soap')
+     7  'taylor of old bond street sandalwood soap'  e.g. ('2021-06-18', 'dpunkadellic', 'Taylor of Old Bond Street - Sandalwood - Soap')
+     6  'taylors of old bond street sandalwood soap'  e.g. ('2025-11-29', 'Gerry7070', 'Taylors Of Old Bond Street - Sandalwood Soap')
+     3  'tobs cedarwood shaving cream w williams mug shaving soap'  e.g. ('2021-08-20', 'gotham77', 'TOBS Cedarwood Shaving Cream w/Williams Mug Shaving Soap')
+     3  'tobs avocado soap'  e.g. ('2022-10-06', 'gorgbob', 'TOBS - Avocado - Soap')
+     3  'tobs grapefruit soap'  e.g. ('2023-07-22', 'blipsnchitz7', 'TOBS - Grapefruit - Soap')
+     2  'taylor of old bond street sandalwood shave soap stick'  e.g. ('2021-07-22', 'gotham77', 'Taylor of Old Bond Street Sandalwood Shave Soap Stick')
+     2  'tobs sandalwood shaving cream w williams mug shaving soap'  e.g. ('2021-08-28', 'gotham77', 'TOBS Sandalwood shaving cream w/Williams Mug shaving soap')
+     2  'tobs lime zest shaving cream w williams mug shaving soap'  e.g. ('2021-09-01', 'gotham77', 'TOBS Lime Zest shaving cream w/Williams Mug shaving soap')
+     2  'tobs sandalwood shave soap stick'  e.g. ('2021-10-11', 'gotham77', 'TOBS Sandalwood Shave Soap Stick')
+     2  'tobs sandalwood soap w tobs sandalwood cream'  e.g. ('2022-04-03', 'simplepleashures', 'TOBS Sandalwood soap w/TOBS Sandalwood cream')
+     2  'tobs peppermint soap'  e.g. ('2022-10-10', 'gorgbob', 'TOBS - Peppermint - Soap')
+     2  'taylor of old bondstreet the st james collection soap'  e.g. ('2023-01-07', 'guy___________', 'Taylor Of Old Bondstreet  - The St James Collection  - Soap')
+     2  'taylor of bond street sandalwood soap'  e.g. ('2023-07-13', 'LazyAssassin_', 'Taylor of Bond Street - Sandalwood - Soap')
+     1  'taylor of old bond street sandalwood shaving soap'  e.g. ('2019-03-24', 'shadowman-12', 'Taylor of Old Bond Street Sandalwood shaving soap')
+     1  'tobs sandalwood hard soap'  e.g. ('2020-04-04', 'lboothby', 'TOBS Sandalwood hard soap')
+     1  'taylor of old bond street lemon and lime cream tobs lemon and lime i 39 ve got a thing for citrus and the only cure is more i used a shaving cream when i started using de razors but after so many years of shaving i 39 ve forgotten how well cream lathers it 39 s a much denser lather than what i 39 m used to with soap while i don 39 t think i 39 ll be reaching for tobs every day i will most definitely be keeping shaving creams in my collection more now it 39 s pleasant clean and lathers well'  e.g. ('2020-06-04', 'fyzbyt', '[Taylor of Old Bond Street - Lemon and Lime - Cream](https://trythatsoap.com/collection/492/?product_type=cream) | ToBS Lemon and Lime. I&#39;ve got a thing for citrus, and the only cure is MORE.I used a shaving cream when i started using DE razors, but after so many years of shaving i&#39;ve forgotten how well cream lathers. It&#39;s a much denser lather than what I&#39;m used to with soap. While i don&#39;t think I&#39;ll be reaching for ToBS every day, I will most definitely be keeping shaving creams in my collection more now. It&#39;s pleasant, clean and lathers well.')
+     1  'declaration grooming albizia cre ctapt the hol catie s bubbles talbot shaving inchcolm luxury cream soap catie s bubbles dirty prose gillette pure speick obsessive soap perfectionist chypre cream west coast shaving grapefroot cream alexander simpson bay rum ultra glide shav palmolive sensitive cream taylor of old bond street royal forest cream west coast shaving grapefroot cream barbasol cream fendrihan shaving cream bergamot catie s bubbles 322 proraso sandalwood cream taconic bay rum cream the body shop maca root declaration grooming sellout soap'  e.g. ('2020-06-04', 'Mentioned_Videos', "Declaration Grooming - Albizia - Cre... | CTAPT | The Hol... | Catie's Bubbles/Talbot Shaving Inchcolm Luxury Cream Soap | Catie's Bubbles - Dirty Prose | Gillette Pure | Speick | Obsessive Soap Perfectionist - Chypre Cream | West Coast Shaving - Grapefroot - Cream | Alexander Simpson Bay Rum Ultra Glide Shav... | Palmolive - Sensitive - Cream | Taylor of Old Bond Street - Royal Forest - Cream | West Coast Shaving - Grapefroot - Cream | Barbasol Cream | Fendrihan Shaving Cream - Bergamot | Catie's Bubbles - 322 - ... | Proraso - Sandalwood - Cream | Taconic - Bay Rum - Cream | The Body Shop Maca Root | Declaration Grooming - Sellout - Soap")
+     1  'taylor of old bond street jermyn street cream taylor of old bond street jermyn st the scent on jermyn st is fantastic i don t know if i ve ever tried a fougere soap cream before and this was a home run lathered quick but can t speak on the protection yet but damn that lemon lime neroli combo was doing it for me 21 29'  e.g. ('2020-06-21', 'reddeckwinning', '[Taylor of Old Bond Street - Jermyn Street - Cream](https://trythatsoap.com/collection/496/?product_type=cream) | Taylor of Old Bond Street - Jermyn St.  The scent on Jermyn St is fantastic.  I don’t know if I’ve ever tried a fougere soap/cream before and this was a home run.  Lathered quick but can’t speak on the protection yet.  But damn, that lemon/lime/neroli combo was doing it for me. | 21/29.')
+     1  'taylor of old bond street sandalwood hard soap'  e.g. ('2020-09-24', 'kaesees', 'Taylor of Old Bond Street Sandalwood (hard soap)')
+     1  'tobs grapefruit cream w williams mug soap'  e.g. ('2021-08-21', 'gotham77', 'TOBS Grapefruit cream w/Williams Mug soap')
+     1  'tobs lime zest shaving cream w williams mug shave soap'  e.g. ('2021-08-27', 'gotham77', 'TOBS Lime Zest shaving cream w/Williams Mug Shave Soap')
+     1  'tobs grapefruit shaving cream w williams mug shaving soap'  e.g. ('2021-09-11', 'gotham77', 'TOBS Grapefruit shaving cream w/Williams Mug shaving soap')
+     1  'tobs sandalwood soap w proraso barbe dure sandalwood shea butter cream'  e.g. ('2021-10-02', 'gotham77', 'TOBS Sandalwood soap w/Proraso Barbe Dure Sandalwood & Shea Butter cream')
+     1  'tobs sandalwood soap stick'  e.g. ('2021-10-08', 'gotham77', 'TOBS Sandalwood Soap Stick')
+     1  'house of mammoth sonder soap taylor of old bond street grapefruit cream'  e.g. ('2022-09-26', 'CHR-Enthusiast', '[House of Mammoth - Sonder - Soap](https://trythatsoap.com/collection/1189/?product_type=soap) | [Taylor of Old Bond Street - Grapefruit - Cream](https://trythatsoap.com/collection/499/?product_type=cream)')
+     1  'taylor of old bond street sandlewood soap'  e.g. ('2022-12-29', 'rocksalt131', 'Taylor Of Old Bond Street  - Sandlewood  - Soap')
+     1  'taylor of old bondstreet mr taylor s soap'  e.g. ('2023-04-23', 'guy___________', 'Taylor Of Old Bondstreet  - Mr. Taylor’s  - Soap')
+     1  'tobs almond shaving cream soap'  e.g. ('2023-07-19', 'blipsnchitz7', 'TOBS - Almond Shaving Cream - Soap')
+     1  'taylor of old bond street lavender soap'  e.g. ('2023-07-27', 'dpunkadellic', 'Taylor Of Old Bond Street - Lavender - Soap')
+
+== 248: YOLO soap-field strings ==
+rows: 5
+   ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream', '')
+   ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream', '[Fitocose - Azulene - Balm](https://fitocose.it/prodotto/temi/balsamo-dopo-barba-allazulene-organic-natural-standard/)')
+   ('2022-12-13', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream', 'Fitocose - Sweetshrub - Lotion')
+   ('2022-12-13', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream', 'Fitocose - Sweetshrub - Lotion')
+   ('2023-01-10', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream', 'Fitocose - Calicanto - Lotion')
+
+saved c246_census.json

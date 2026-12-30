@@ -1,0 +1,23 @@
+oumo_products_p1.json: HTTP 200 2537941 bytes
+  page 1: 250 products
+oumo_products_p2.json: HTTP 200 5970830 bytes
+  page 2: 250 products
+oumo_products_p3.json: HTTP 200 1712476 bytes
+  page 3: 92 products
+oumo_products_p4.json: HTTP 200 15 bytes
+  page 4: 0 products
+OUMO TOTAL: 592 products
+oumo_sitemap.xml: HTTP 200 992 bytes
+sitemap_products.xml: HTTP 404 0 bytes
+sitemap_pages.xml: HTTP 404 0 bytes
+sitemap_collections.xml: HTTP 404 0 bytes
+sitemap_articles.xml: HTTP 404 0 bytes
+carry_says_atom.xml: HTTP 200 155945 bytes
+update_log_atom.xml: HTTP 404 0 bytes
+bm_products.json attempt 1: HTTP 200 json=True n=98
+cl_products.json attempt 1: HTTP 200 json=True n=12
+wwbw_products.json attempt 1: HTTP 200 json=True n=118
+st_p1.json attempt 1: HTTP 200 json=True n=250
+st_p2.json attempt 1: HTTP 200 json=True n=250
+st_p3.json attempt 1: HTTP 200 json=True n=250
+st_p4.json attempt 1: HTTP 200 json=True n=100

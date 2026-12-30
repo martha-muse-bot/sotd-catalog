@@ -1,0 +1,164 @@
+# Run 2026-12-21 ~04:06 EST — (980) domestic Barbon INCI NARROWED (maker SDS route); (982) folded; watches [catalog]
+
+Thread: backlog (980) domestic Barbon tube back-label INCI (prunastri vs
+furfuracea — market split vs formula change over time) + (982) "Caola cream
+now contains fragrances and oakmoss" follow-up, both spun off the 2026-12-21
+~02:06 run's (976) export-cream identification.
+
+## 1. The question
+The 02:06 run established the export ("Caola") cream's label INCI carries
+Evernia furfuracea (tree moss), NO Evernia prunastri (oakmoss) — the "no
+Oakmoss extract" half of Lather and Razors' B&B 273653 claim is label-verified.
+The other half — domestic Barbon DOES contain oakmoss — rested ONLY on his
+follow-up post: "Both barbon and figaro creams contains oakmoss, known as
+evernia prunastri." (980) asked for a domestic Barbon tube back-label INCI
+read. (982) asked about the same poster's follow-up sentence: "Caola cream
+now contains fragrances and oakmoss" — which contradicts the current export
+label if read as cream-level.
+
+## 2. The SDS route — maker INCI for the whole CAOLA shaving line [catalog]
+Ten search rounds (EN/HU/DE/RO, retailer + SDS + label-photo angles). No
+domestic Barbon cream INCI exists anywhere in the text-sandbox-able web — no
+cream SDS, no retailer INCI, no label photo. BUT the maker's own safety data
+sheets (BIZTONSÁGI ADATLAP, CAOLA ZRt.) are indexed for the rest of the line,
+and they settle the lichen question for every product EXCEPT the cream:
+
+| Product | SDS version(s) | INCI lichen |
+|---|---|---|
+| Barbon after shave 100 ml | v1.0 2017-05-25 (Rossmann cache); v4.0 2019-10-24 (coop.hu) | **Evernia Prunastri Extract** — LAST ingredient |
+| Barbon pre shave 100 ml | v3.0 2017-05-10 (magneticaruhazak.hu); v4.0 2019-10-24 (coop.hu) | **Evernia Prunastri Extract** — LAST ingredient |
+| Barbon borotvahab (shaving foam) aerosol 200 ml | v4.0 2019-10-24 (colibri90.hu); v5.0 2020-10-08 (coop.hu) | NO Evernia of either kind |
+| Figaró after shave 100 ml | v2.0 2017-05-25 (per 00:06 run); v3.0 2019-10-24 (vegyinagyker.hu) | NO Evernia of either kind |
+
+Full INCI, maker SDS:
+- Barbon AS (v4.0 2019-10-24, verified verbatim by browser.open this run,
+  coop.hu barbon-after-shave-bta-4.0.pdf): Aqua, Alcohol, Glycerin, Propylene
+  Glycol, Allantoin, Menthol, Urea, Parfum, PEG-40 Hydrogenated Castor Oil,
+  CI 42090, CI 19140, Coumarin, Limonene, Evernia Prunastri Extract.
+- Barbon pre-shave (v4.0 2019-10-24, search-verbatim): Alcohol, Aqua,
+  Isopropyl Myristate, Menthol, Parfum, CI.75815, CI.42090, Coumarin,
+  Limonene, Evernia Prunastri Extract.
+- Barbon foam (v4.0 2019-10-24, search-verbatim): Aqua, Stearic Acid,
+  Palmitic Acid, Triethanolamine, Butane, Isobutane, Glycerin, Propane,
+  Laureth-23, Sodium Lauryl Sulfate, Aloe Barbadensis Leaf Extract, Sodium
+  Benzoate, Parfum, Methylparaben, Coumarin, Linalool.
+- Figaró AS (v3.0 2019-10-24, verified verbatim by browser.open this run,
+  vegyinagyker.hu Figaro_after_shave_BTA_3.0.pdf): Aqua, Alcohol, Glycerin,
+  Parfum, Menthol, Coumarin.
+
+## 3. Verdict: (980) NARROWED, not resolved [catalog]
+- The poster's oakmoss claim is now MAKER-CORROBORATED for the Barbon
+  alcohol products: the domestic Barbon after shave and pre-shave BOTH
+  carry Evernia prunastri on the maker's own SDS, in two versions each
+  (2017 + 2019), stable across the HQ move (Budapest → Diósd). The
+  "domestic Barbon contains oakmoss" half is no longer single-source —
+  it is established for the AS and pre-shave.
+- The CREAM itself is still unpinned. The lichen is NOT line-wide: the
+  Barbon foam has no lichen and the Figaró AS has no lichen, so the
+  poster's blanket "both barbon and figaro creams contains oakmoss" cannot
+  be read as line truth — and its Figaró half is now directly contradicted
+  in the only Figaró product with a maker INCI (the AS; the Figaró creams
+  have no SDS either). The cream claim stays single-community-source LEAD,
+  now weakened.
+- The market-split reading (domestic cream = prunastri, export cream =
+  furfuracea) is still the best fit, but the temporal alternative is now
+  LIVE, not just a hedge: CAOLA revamped the whole Barbon packaging in 2024
+  ("Classic" added), and the EU expanded mandatory fragrance-allergen
+  labeling from 24 to 81 allergens effective 2026-07-31 (COSMILE) — a
+  prunastri → furfuracea reformulation at the revamp would leave current
+  domestic tubes furfuracea too. Only a domestic tube back-label read
+  settles it.
+- Why no cream SDS exists (structural explanation, not a gap in the
+  search): CAOLA issued SDSs for the flammable alcohol products (AS,
+  pre-shave) and the pressurized aerosol (foam) — the hazard classes that
+  trigger SDS distribution through retail chains (Rossmann/COOP/Colibri).
+  The non-hazardous creams plausibly have no SDS at all. Text routes are
+  exhausted: 10 search rounds (EN/HU/DE/RO), Open Beauty Facts site:
+  query (zero), whatsinmyjar/skincarisma/incidecoder/cosdna (no Barbon
+  page), Hungarian retailers (dm/Rossmann/eMAG — no INCI), eBay (no
+  listing surfaced), Amazon/Pasteur/Shave A Buck (no INCI), Wayback CDX
+  (archive.org "Temporarily Offline" this run — transport failure, retry
+  later for a pre-2024 caola.hu Barbon page, though the maker pages give
+  marketing copy only).
+- Residual routes (new leads 984–985): a domestic Barbon tube back-label
+  photo (owner photo, eBay listing photo, or live-browser retailer read);
+  a post-2024 domestic tube INCI to test the revamp-reformulation
+  hypothesis.
+
+## 4. (982) RESOLVED — folded into (980) [catalog]
+"Caola cream now contains fragrances and oakmoss": best read as LINE-level,
+not cream-level. The maker SDSs confirm prunastri in the Barbon AS and
+pre-shave (2017 + 2019), so the poster was plausibly describing the line's
+alcohol products (or the 2012-era cream). Read as cream-level it contradicts
+the current export label (furfuracea, no prunastri). Do not cite the sentence
+as cream evidence either way; the line-level reading is the reconciled one.
+(982) is closed as folded; the cream question itself stays open under (980).
+
+## 5. Bonus findings (recorded, not catalog-critical)
+- 2021 HEPA Balkan distributor deck (hepabalkan.com Caola.pdf, read live
+  this run): "Barbon shaving foam 85 ml" vs 200 ml in the 2026 deck — the
+  foam size grew 85 → 200 ml at some point between 2021 and 2026 (new
+  narrow lead 986). The deck is marketing copy only (no INCI); it confirms
+  the pre-revamp lineup (AS / pre-shave / foam 85 ml / shave cream 85 ml /
+  Figaro foamy + non-foaming creams + Figaro AS).
+- The same deck's company timeline corroborates the 00:06 run's arc
+  (1831 founding, 1961 CAOLA brand, 2020 new majority owner) — no new
+  dates.
+- EU allergen-label context (COSMILE/CompoAtlas, checked 2026-12-13):
+  prunastri = Annex III entry 91, furfuracea = entry 92; both must be
+  named above 0.001% leave-on / 0.01% rinse-off. The export label names
+  furfuracea, so the export cream's tree-moss content is above the
+  rinse-off threshold — it is a real formula ingredient, not a trace.
+
+## 6. Watches [catalog] (watchdiff c980_watchdiff_2026-12-21.py/.txt; raw feeds watches/)
+- (478) B&M NO CHANGE (90 products, any-avail 44->44, zero flips; Ubrique
+  splash AVAILABLE $24.99; Spice + Seville splashes sold out).
+- (756) Stirling NO CHANGE (850 products, any-avail 817->817, zero flips;
+  Goron Spice soap/splash/balm/EdT IN STOCK (handles
+  goron-spice-shave-soap-3oz / -aftershave-splash-2oz / -post-shave-balm /
+  -eau-de-toilette-cologne), bath soap sold out; Liguria all 5 formats IN
+  STOCK except bath sold out; Peffercorn all 5 IN STOCK; BF2026 baths 5
+  out / 4 in — unchanged). NOTE: this run's first spot-check used
+  unsuffixed handles (goron-spice-shave-soap etc.) and read MISSING —
+  script error, not a store change; correct suffixed handles verified
+  in the follow-up check. The c977 script's handle list was likewise
+  wrong on the two B&M splashes only; its counts were right.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true;
+  $70/2 oz, samples $4/$5).
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted (MISSING from products.json).
+- (846) Scent Descriptions visible text byte-identical (45,202 chars;
+  still "Last Updated: 11/14/2025"). Raw HTML grew 615,261 → 617,248
+  chars (+1,987) — template/whitespace noise only; visible-text diff is
+  empty. Method note: compare visible text, not raw bytes, for this page.
+- (840) Northumbria/Lampasas still ABSENT.
+- Wayback CDX "Temporarily Offline" this run (archive.org outage) — the
+  c855 grid-fill retry and any CDX-dependent check are transport-blocked,
+  not negative.
+
+## 7. Dataset
+No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+
+## 8. Sources used
+- Maker SDS PDFs (CAOLA ZRt., BIZTONSÁGI ADATLAP): Barbon after shave
+  v1.0 2017-05-25 (cache.rossmann.hu .../2108-d539b8c6-c9b2-3ee3-e053-d610ec0a4631.pdf,
+  search-verbatim) + v4.0 2019-10-24 (coop.hu barbon-after-shave-bta-4.0.pdf,
+  browser.open verbatim 2026-12-21 09:08 UTC); Barbon pre shave v3.0
+  2017-05-10 (magneticaruhazak.hu .../Coala/Barbon%20pre%20shave.pdf,
+  search-verbatim) + v4.0 2019-10-24 (coop.hu barbon-pre-shave-bta-4.0.pdf,
+  search-verbatim); Barbon borotvahab v4.0 2019-10-24 (colibri90.hu
+  Barbon_borotvahab_BTA_4.0.pdf, search-verbatim) + v5.0 2020-10-08
+  (coop.hu barbon-borotvahab-biztonsagi-tajekoztato-5.0.pdf,
+  search-verbatim); Figaró after shave v3.0 2019-10-24 (vegyinagyker.hu
+  Figaro_after_shave_BTA_3.0.pdf, browser.open verbatim 2026-12-21,
+  crawled 2026-11-17).
+- HEPA Balkan 2021 distributor deck (hepabalkan.com Caola.pdf,
+  browser.open 2026-12-21 09:09 UTC) — pre-revamp lineup + foam 85 ml.
+- HEPA Office 2026 deck (hepaoffice.gr Caola-HU_product-range_2026.pdf,
+  search-verbatim) — 2024 revamp + foam 200 ml.
+- B&B 273653 "Hungarian Shaving Creams" (search-verbatim this run) —
+  Lather and Razors' export-cream + oakmoss posts.
+- COSMILE Europe / CompoAtlas Evernia prunastri + furfuracea monographs
+  (search-verbatim; Annex III entries 91/92; checked 2026-12-13).
+- Live B&M/CL/Stirling products.json + Stirling Scent Descriptions page
+  (curl, browser UA, 2026-12-21 ~04:06 EST).

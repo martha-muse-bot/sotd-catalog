@@ -1,0 +1,37 @@
+total rows 243294
+== liguria: 25 rows ==
+authors: {'eaterofworld': 4, 'Aresmsu': 19, 'jfim88': 2}
+  sotd_2018_full.json eaterofworld 2018-07-15 fragrance | AdP Chinotto di Liguria
+  sotd_2018_full.json eaterofworld 2018-07-18 fragrance | AdP Chinotto di Liguria
+  sotd_2018_full.json eaterofworld 2018-09-06 fragrance | ADP Chinotto di Liguria
+  sotd_2018_full.json eaterofworld 2018-10-18 fragrance | ADP Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-06-05 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-06-11 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-07-31 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-08-07 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2019_full.json Aresmsu 2019-08-16 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-09-07 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2019_full.json Aresmsu 2019-09-24 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2019_full.json Aresmsu 2019-10-24 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2019_full.json Aresmsu 2019-11-25 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2019_full.json Aresmsu 2019-12-13 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2020_full.json Aresmsu 2020-01-05 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2020_full.json Aresmsu 2020-01-07 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2020_full.json Aresmsu 2020-01-22 fragrance | Acqua di Parma Chinotto di Liguria edt
+  sotd_2020_full.json Aresmsu 2020-06-03 fragrance | Acqua di Parma Chinotto di Liguria
+  sotd_2020_full.json Aresmsu 2020-06-10 fragrance | Acqua di Parma Cipresso di Liguria edt
+  sotd_2021_full.json Aresmsu 2021-03-25 fragrance | Acqua di Parma - Chinotto di Liguria - EdP
+  sotd_2021_full.json Aresmsu 2021-04-14 fragrance | Acqua di Parma - Chinotto di Liguria - EdT
+  sotd_2021_full.json Aresmsu 2021-06-12 fragrance | Acqua di Parma - Chinotto di Liguria
+  sotd_2021_full.json Aresmsu 2021-06-28 fragrance | Acqua di Parma - Chinotto di Liguria
+  sotd_2026_full.json jfim88 2026-11-15 soap | Lodrino - Aroma de Liguria
+  sotd_2026_full.json jfim88 2026-11-15 aftershave | Lodrino - Aroma de Liguria
+== peffercorn: 0 rows ==
+authors: {}
+notes liguria: 2
+   ('sotd_2020_full.json', 'Aresmsu', '2020-06-03', "(photo achieved before my 22 lb monster cat eclipsed my lighting) * * * * * * * * The judges have correctly assumed that had I desired to try to draw my soap's artwork, I would INDEED have disappointe")
+   ('sotd_2022_full.json', 'brienc23', '2022-06-18', '[June 18, 2022 - MR LG](https://i.imgur.com/K0TjQrK.jpg)** Not the best shave today.  I decided to use my default razor that lives in my shower, which I though I had used at some point in the games so')
+notes peffercorn: 1
+   ('sotd_2023_full.json', 'Impressive_Donut114', '2023-07-11', '[July 11, 2023 – LG23 Day 11: Sunny Days](https://i.imgur.com/ReghNfq.jpg)** Before Ron Burgundy made an ass of himself and spoofed his own inclination of reading inappropriate things on the telepromp')
+2026 rows 18884 max thread_date 2026-12-17
+2026 thread count 413

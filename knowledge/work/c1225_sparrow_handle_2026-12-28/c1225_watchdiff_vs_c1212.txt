@@ -1,0 +1,10 @@
+BASELINE: c1212 fetch 2026-12-28 ~21:10 CST -> c1225 fetch 2026-12-28 ~23:10 CST
+bm_products.json: old 98 / new 98 flips 0
+  B&M available: 55/98; shared updated_at: ['2026-12-29T00:10:32-05:00']
+cl_products.json: old 12 / new 12 flips 0
+wwbw_products.json: old 118 / new 118 flips 0
+  WWBW available: ['Bronze Spring', 'Gokopelli']
+st_p1.json: old 250 / new 250 flips 0
+st_p2.json: old 250 / new 250 flips 0
+st_p3.json: old 250 / new 250 flips 0
+st_p4.json: old 100 / new 100 flips 0

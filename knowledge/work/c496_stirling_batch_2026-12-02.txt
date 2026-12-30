@@ -1,0 +1,20 @@
+Evidence note — Run 2026-12-02 ~15:06 CST (learner)
+Thread: (c4-narrow-496) Stirling Nov-29 3oz batch; plus (494), (478).
+
+Maker pages live 2026-12-02 (browser.open, via aifindme mirror outlinks;
+mirror read from stirlingsoap.com 2026-11-29, 859 products, discovery only):
+- rejuvenation-shave-soap-3oz $10.15 InStock, partner to Senescence, zero synthetics
+- senescence-shave-soap-3oz $10.15 InStock, partner to Rejuvenation, zero synthetics
+- brutish-shave-soap-3oz $10.15 InStock, Brut-adjacent
+- mellon-shave-soap-3oz $10.15 InStock, L'Immensite-based, not melon
+- yue-shave-soap-3oz $10.15 InStock, Angels' Share-based, pronounced yoo-eh
+- verbena-shave-soap-3oz $10.15 InStock, lemon verbena
+- peffercorn-shave-soap-3oz $10.15 InStock, Vacation-based
+- liguria-shave-soap-3oz $10.15 InStock, Neroli Portofino-based
+- rejuvenation-post-shave-balm $8.95 InStock (Senescence/Brutish balms mirror-attested)
+All soaps 3.0oz hot-poured in 4oz green jars. Direct products.json curl: bot wall, not cited.
+Companions for Goron/Mellon/Yue/Verbena/Peffercorn/Liguria: none attested (494/498 open).
+Catalog.db: zero Stirling entries for 9 scents. Dataset 242,017/max 2026-12-01,
+zero genuine strings; substring traps documented in product_lines.md.
+(478) B&M gift card only, updated_at 2026-12-02T16:08:18-05:00.
+New leads: (497) harvest, (498) companions, (499) first-string watch.

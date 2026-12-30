@@ -1,0 +1,137 @@
+# Evidence note — run 2026-12-27 ~07:06 CST — (1161) Menthol current-can barcode; (1157) Classic INCI; watches
+
+## Thread pulled
+Backlog (1161) — Figaro Menthol current-can barcode continuity (post-BMHCA
+reformulation: does the redesigned current can still carry EAN
+8004120083150?); secondary (1157) Classic foam INCI (does Classic contain
+shea?); standing watches (478)/(e)/WWBW/(756)/(1155); (1137) RDC shop-break
+CDX retry; (1092) NOT rechecked (checked 05:06 today, 2h ago — still
+Episode 4 then).
+
+## Sources used
+- Moreno (cuchilleriamoreno.com) Menthol / Sensitive / Argan product pages,
+  live curl fetches this run (moreno_menthol.html 179,180 B; moreno_sensitive.html
+  177,957 B; moreno_argan.html 175,301 B); saved Dec-26 Moreno Classic +
+  NextGen pages re-parsed for INCI (c1156 dir).
+- Moreno can-front photos downloaded + read directly: moreno_menthol_can.png
+  (1000x1000, Aug-2025 media upload), moreno_classic_can.png (1000x1000,
+  Aug-2025 media upload). Alert-era can front re-read for comparison:
+  ../c1160_figaro_ean_2026-12-27/alert_photo1.jpg (2023 alert A12/01430/23).
+- Web search x5: exact EAN "8004120083150"; "Figaro Menthol" EAN/barcode;
+  Classic INCI/shea (EN + IT); "Figaro Classic" + Butyrospermum/shea;
+  milmil76 Figaro catalogo.
+- Barcode databases: Open Beauty Facts API
+  (world.openbeautyfacts.org/api/v0/product/8004120083150.json -> status 0,
+  "product not found"; obf_8004120083150.json, 72 B); ean-search.org (bot-block
+  page, no data); barcodespider.com + upcdatabase.com (curl 52 empty reply).
+- Maker site milmil76.com: curl 52 empty reply (transport-blocked, not negative).
+- Store feeds via urllib+Firefox UA+Referer (c1161_fetch_watches.py) + watchdiff
+  vs c389 05:06 feeds (OLD=/NEW= lines verified in the diff header before citing);
+  B&M .js re-sweep of all 16 zero-stock-continue targets (c1161_bm_js_resweep_curl.py).
+- Wayback CDX, RDC shop home from=20261225 (curl, attempt 1: HTTP 200, `[]` —
+  genuine empty, IA back up).
+
+## Findings
+
+### (1161) ADVANCED, NOT RESOLVED — current cans are a redesign generation [catalog]
+- The current retail Menthol can (Moreno live page, EUR 5.90, InStock; can photo
+  uploaded Aug 2025) is a DIFFERENT front print from the 2023 alert can:
+  - Alert can (A12/01430/23 photo, read this run): Italian-led — "SCHIUMA DA
+    BARBA / PER RASATURE FREQUENTI / SHAVING FOAM / REGULAR SHAVE / UOMO /
+    MENTOLO"; lower band "EFFICACIA / PROTEZIONE / ANTI IRRITAZIONE /
+    DERMATOLOGICAMENTE TESTATO".
+  - Current can (Moreno photo, read this run): English-led — "SHAVING FOAM /
+    REGULAR SHAVE / SCHIUMA DA BARBA / PER RASATURE FREQUENTI / UOMO / MENTHOL";
+    lower band "EFFECTIVENESS / PROTECTION / NO IRRITATION / DERMATOLOGICALLY
+    TESTED"; plus a yellow "200 ml + 200 ml = 400 ml" burst absent from the
+    alert can.
+- The current Classic can (Moreno photo, Aug-2025 upload, read this run) is the
+  SAME redesign family: blue top / red bottom band, English-led "SHAVING FOAM /
+  REGULAR SHAVE / SCHIUMA DA BARBA / PER RASATURE FREQUENTI / UOMO / CLASSIC",
+  same 200+200=400 burst, same English claim band. The redesign spans the line,
+  not one variant — consistent with a post-BMHCA relaunch/reprint generation.
+- CONSEQUENCE for (1161): EAN 8004120083150 is pinned to the 2023 alert can
+  only. The redesigned current can's barcode is UNPINNED — a redesign does not
+  prove a barcode change (EANs routinely survive reprints), but the alert photo
+  can no longer be cited as the current can's barcode. The (1160) "EAN =
+  Menthol" pin stands for the alert-era can; continuity is the open question.
+- Routes exhausted this run: Moreno JSON-LD + page text carry NO GTIN/EAN on
+  any variant page (Menthol/Classic/Sensitive/Argan/NextGen — parsed live);
+  exact-EAN web search returns ONLY recallarchive; Open Beauty Facts has no
+  entry for the EAN; ean-search.org bot-blocks; barcodespider/upcdatabase empty-
+  reply; milmil76.com empty-replies; Moreno galleries carry front photos ONLY
+  (one image per variant), so no back-label read is possible there.
+- Remaining routes (new lead 1169): a CURRENT-can (English-first, 200+200 burst)
+  back-label photo — owner photo, eBay/Amazon listing photo — or a live-browser
+  barcode-database read. Never cite the 2023 alert can for the current barcode.
+
+### (1157) STILL UNPINNED — no Classic INCI anywhere [catalog]
+- Four search rounds (EN + IT, targeted "Figaro Classic" + Butyrospermum/shea):
+  ZERO sources tie Classic to shea. The only Figaro-variant shea attestations
+  are NextGen (below) and Argan-adjacent confusion (the 2016 geekhub Argan INCI
+  has no shea; the B&B "Figaro foam has shea butter in it" post is variant-
+  unpinned — could be NextGen-era or any variant).
+- Moreno INCI pattern, established live this run: ONLY the NextGen page carries
+  an "Ingredients (INCI)" block. Classic / Menthol / Sensitive / Argan pages
+  carry none (parsed from live fetches + saved Dec-26 Classic file).
+- Remaining routes (new lead 1170): Classic can back-label photo (owner/eBay/
+  Amazon), or an Italian retailer/pharmacy that publishes INCI. The makeup.es
+  shea foam (1158) stays variant-unpinned and cannot settle Classic either.
+
+### Figaro variant INCI map, established this run [catalog]
+- NextGen INCI (Moreno, live retailer page; also present verbatim in the saved
+  Dec-26 moreno_nextgen.html — the earlier runs checked JSON-LD only and never
+  parsed the visible INCI block): Aqua, Triethanolamine, Palmitic Acid, Stearic
+  Acid, Butane, Glycerin, Laureth-23, Propane, Isobutane, Parfum, Sodium
+  Silicate, Sodium Lauryl Sulfate, Methylparaben, Butyrospermum Parkii Butter,
+  Limonene, Citrus Aurantium Peel Oil. Shea CONFIRMED for NextGen only.
+- Argan INCI (already established 2016 geekhub review; corroborated by
+  makeupstore.fi): Aqua, Stearic Acid, Triethanolamine, Palmitic Acid, Glycerin,
+  Laureth-23, Butane, Propane, Isobutane, Parfum, Sodium Lauryl Sulphate,
+  Methylparaben, Sodium Silicate, Argania Spinosa Kernel Oil.
+- Classic / Menthol / Sensitive INCI: none published anywhere found.
+- EAN table unchanged: Classic 8003510005284; Menthol 8004120083150 (alert-era
+  can); NextGen 8004120910579; Q10 face cream 8004120082658. Argan + Sensitive
+  EANs still unpinned ((1159) remainder stands).
+
+### Method notes [catalog]
+- Moreno variant pages DO carry INCI in visible text for NextGen — earlier runs'
+  "Moreno lists no INCI" was Classic-only and JSON-LD-only; always parse the
+  visible spec table, not just JSON-LD.
+- A retailer's can photo upload date (Aug 2025) dates the DESIGN's retail
+  presence, not the photo shoot — the English-first design was in retail by
+  Aug 2025 at the latest.
+- 0-byte files are failed fetches, not empty results (the saved makeup.es files
+  from c1156/c1159 are all 0 bytes; (1158) still needs a live read).
+
+## Watches [catalog]
+- (478) B&M 98/58/56, ZERO flips vs 05:06 feeds (Spice splash out $24.99;
+  Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99;
+  Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99); shared
+  updated_at 2026-12-27T08:11:08-05:00.
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true,
+  $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (324,807 bytes) + curl 403
+  Cloudflare challenge page, not a delist; last-good feed c1137 (250/240/238).
+- (1155) RECHECKED, still open: B&M .js re-sweep, 16 targets, 0 fails, ALL SAME
+  as 05:06 — none qty>0 (Ubrique −4, First Snow −4, Fougère Gothique −3,
+  Spice −2, Seville −3, Bay Rum −4 unchanged; package protection Tier 3 −1150
+  unchanged). No new orders landed against the zero stock in the ~2h window;
+  the live backorder flow continues.
+- (1137) RECHECKED, still open: CDX shop from=20261225 = genuine `[]` (HTTP 200,
+  attempt 1) — IA back up, no post-Dec-25 shop-home captures. Live-browser
+  listing read (1148) remains the only route.
+- (1092) NOT rechecked (checked 05:06 today, 2h ago — still Episode 4).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.
+
+## Files in this directory
+moreno_menthol.html, moreno_sensitive.html, moreno_argan.html (live fetches);
+moreno_menthol_can.png, moreno_classic_can.png (retailer can-front photos);
+obf_8004120083150.json ("product not found"); cdx_rdc_shop.json (genuine []);
+c1161_fetch_watches.py, c1161_watchdiff.py/.txt, c1161_bm_js_resweep_curl.py/
+.json/.txt, watches/bm_products.json + cl_products.json + wwbw_products.json
+(st_p1.json is the Cloudflare challenge page, NOT a feed).

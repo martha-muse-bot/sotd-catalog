@@ -1,0 +1,140 @@
+Evidence note — (939) Figaro Monsieur TFS-vs-MilMil76 field separation; (929) ScentVerdict retry
+Run 2026-12-20 ~16:06 EST (learner run)
+
+THREAD: backlog (939) — "Figaro Monsieur TFS-vs-MilMil76 field separation before any fold".
+SECONDARY: (929) ScentVerdict Kathmandu row identity — retry the EDP page (Turnstile).
+
+DATASET CENSUS (full corpus sotd_2016-2026, 242,884 rows, max 2026-12-17):
+- "figaro" any-field: 299 rows. Dominant mass is B&M Figarose (unrelated, ~200 rows).
+- "milmil" any-field: 6 rows, ALL ischiapp notes-field only, zero product-field hits.
+- "monsieur" any-field: 233 rows (mostly Rogue/Guerlain/Chanel "Pour Monsieur" — different products).
+- "Figaro Monsieur" AS/soap-field rows (see c966_census.txt + c966_milmil_figaro_rows.txt):
+  - AS: Gold (MrGreatKing 2017 "Figaro Monsieur Gold (Barbershop)"), Bluice
+    (djanovshaving 2023, Gerry7070 2026 ×7), Tobacco Woods (Teufelskraft
+    2021-2022 ×6, Gerry7070 2026 ×6), bare "Figaro Monsieur splash"
+    (uselessgreggy 2022 ×5), "Figaro Monsieur - aftershave splash"
+    (Teufelskraft 2021).
+  - Soap: jvela91 "Figaro Monsieur Gold" 2020-01-30; Teufelskraft
+    'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)' 2020-09-29.
+  - Notes-field MilMil76: ischiapp "MilMil76 Figaro AS Gel EDT Lotion"
+    2023-12-02; "MilMil76 Figaro AS Gel EDT" 2024-01-17/18/19 (×3);
+    one 2020-04-07 row is a false positive (imgur link text only).
+- "TFS Figaro" soap ×4, ALL purplegiraffe_ 2016: 2016-05-25, 2016-06-14,
+  2016-07-07, 2016-09-03.
+- Bare "Figaro" soap ×3 (macG70 2016-06-20, 2017-05-05, 2017-07-26) +
+  "Figaro Crema de Barba" ×1 (macG70 2017-06-19).
+- "Figaro P160 Tipo Duro" ×1 (hawns 2017-03-03); "Figaro P160" ×1
+  (Hyvasuomi79 2018-05-12); "Figaro P.160" ×2 (Hyvasuomi79 + NoLogonServAvailable,
+  both 2018-06-28).
+- "Figaro Red (TFS Barbe Rosse; same as Razorock Classic)" ×1
+  (76vibrochamp 2019-11-24); "Figaro Red" ×1 (_pxe 2021-03-15).
+
+SOURCES (all read 2026-12-20 ~16:10-16:20 EST):
+1. GeekHub, "Mil Mil 76 Figaro Monsieur 'Gold' Sapone da Barba Shaving Soap
+   Review" (geekhub.pl/en/milmil-76-figaro-monsieur-gold-shaving-soap-review/,
+   text fetch 2026-12-20 21:11 UTC) — VERBATIM: "The maker of the soap under
+   review is the Italian soap works Tcheon Fung Sing, working on commission
+   for Mil Mil 76, a company belonging to the Mirato cosmetics group."
+   Also: red cup = basic "Figaro" soap; gold tub = Figaro Monsieur Gold;
+   soap 125 ml, 102.4 g; scent oud (+ bergamot/neroli); INCI stearic acid,
+   coconut oil, KOH/NaOH, argan oil, menthol.
+2. GeekHub, "Milmil76 Figaro Schiuma da Barba Argan Oil Shaving Foam Review"
+   (2016-03-19; search snippet) — "The maker of the product under review is
+   the Italian company milmil76"; foam made by milmil76 directly.
+3. GeekHub, "Tcheon Fung Sing Ciotola Blu Crema di Barba (Blue Jar): Group
+   Blind Review" (search snippet) — "the well-known and liked Figaro soap,
+   distributed on the market in three versions (red, black and gold
+   packaging) by the company MilMil76."
+4. B&B thread 483637 "Weight vs volume" (search snippet) — "Soaps made by TFS
+   are distributed in different channels. Figaro is distributed by milmil76
+   and there were no underweight issues. ... RazoRock is distributed by
+   Italian Barber and TFS (own brand) is distributed in many different shops
+   all over the world." + "I have bought two soaps/creams from Tcheon Fung
+   Sing – Figaro Monsieur ... mimil76".
+5. TrademarkElite, "FIGARO MONSIEUR EU Trademark Filing & Registration"
+   (search snippet, EUIPO record) — EUTM application 014341151, filed
+   2015-07-08, status Registered, LIVE 2018-10-10; owner MIL MIL 76 S.p.A.;
+   Class 003 (aftershave preparations, shaving soap, after-shave gel, etc.).
+6. PitchBook, "Mirato (Personal Products)" (search snippet) — affiliates list:
+   "Mil Mil 76 | Landiona, Italy | 1976"; Mirato founded 1960, HQ Landiona.
+   Corroborates GeekHub's Mirato-group claim (second source).
+7. B&B thread 392937 "P.160 - ode to an amazing product" (search snippet) —
+   seller firsthand: "This is the very original FIGARO p.160 produced by
+   Elberel Italiana from at least before 1997. Elberel Italiana was acquired
+   in [1997]... The Figaro brand was bought by MilMil76 in 1997 from Elberel,
+   and it could have been then that the retail pack (red tub - originally
+   white with red lid) may have changed formulation, as there are suggestion
+   that the cream was still produced by Elberel for MilMil76 whilst all other
+   products with the Figaro brand (deodorants, shaving foams, etc) are
+   produced directly by MilMil76." + "P.160 has been out of production for
+   almost 5 years now" (~2014 post → ~2009).
+8. wiki-brand.com FIGARO page (search snippet) — "FIGARO is an Italian brand
+   of men's shaving and grooming products, part of Mirato S.p.A."; "The brand
+   was founded in 1997." Weak aggregator; agrees with the B&B 1997 date.
+9. B&B thread 489278 "Figaro Monsieur Gold - Is anyone else a fan?"
+   (search snippet) — Gold 400 ml bottle $25 (Italian Barber, ~2016);
+   "light, powdery" + menthol; "small sample i picked up at Maggards".
+10. B&B thread 582340 FFFMM 2020 (search snippet) — "Figaro Monsieur Ambra
+    Splash ... powdery scent ... like liquid powder".
+11. Cuchilleria Moreno, "After Shave Lotion FIGARO TOBACCO WOOD 100ml"
+    (search snippet) — brand Figaro, 100 ml, Made in Italy; pyramid
+    bergamot/mandarin/ginger/coriander → sandalwood/allspice/saffron/oud →
+    amber/olibanum/tobacco absolute/vanilla; €12.95, OutOfStock.
+12. Catalog check (catalog/catalog.db + catalog_merged shards, 2026-12-20):
+    - ZERO verified Figaro entries. Unverified: soap `unverified/soap/tfs-figaro`;
+      aftershave `figaro-bluice-aftershave`, `figaro-gold-asl`,
+      `figaro-monsieur-aftershave`, `figaro-monsieur-bluice-blue-asl`,
+      `figaro-monsieur-splash`, `figaro-monsieur-tobacco-woods-aftershave`,
+      `figaro-tobacco-woods`; `unverified/aftershave/figaro-monsieur-splash`
+      (brand "Figaro Monsieur", product None). No MilMil76 entries.
+    - Verified `soap/p-160-tipo-morbido` (brand "P.160", product "Tipo Morbido",
+      12 uses / 8 authors / 2016-2019); evidence: Classic Shaving blog
+      2011-01-18, box photos read "P.160 / PROFESSIONAL / SAPONE SPECIALE PER
+      BARBA / TIPO MORBIDO", "discontinued by the manufacturer".
+    - NO Tipo Duro entry anywhere (only verified Tipo Morbido + unverified
+      Razorock P.160 clusters `razorock-pro-2014-p-160`, `rr-p160`).
+    - No "Barbe Rosse" / "Razorock Classic" entry surfaced by the brand/product
+      query (checked — none returned).
+
+(929) ScentVerdict retry (2026-12-20 21:13 UTC):
+- Brand page http://scentverdict.com/brand/tcheon-fung-sing LOADS via text
+  fetch now (76 lines; "All 14 Tcheon Fung Sing perfumes... 9 Favourites, 5
+  Statements"; "Concentrations offered: Eau de Cologne, Eau de Parfum") —
+  Turnstile cleared for the brand page.
+- List page https://scentverdict.com/brand/tcheon-fung-sing/perfumes loads but
+  is JS-rendered: 11 lines, NO perfume names in fetched text.
+- Web search for the Kathmandu perfume page URL returned no scentverdict.com
+  perfume-page result — the URL is not indexed; do NOT guess it.
+- (929) STAYS OPEN, narrowed: next route is a live-browser read of the list
+  page (or the Kathmandu perfume page once its URL is known).
+
+WATCHES (vs 14:06 feeds, c964):
+- (478) B&M NO CHANGE (90/45, zero flips; Ubrique splash AVAILABLE $24.99;
+  Spice + Seville splashes sold out).
+- (756) Stirling NO CHANGE (850/818, zero flips; Goron Spice bath sold out;
+  BF2026 baths 5 out / 4 in).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true).
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted. (840) Northumbria/Lampasas still
+  ABSENT. (846) Scent Descriptions visible text byte-identical (45,283 chars;
+  still "Last Updated: 11/14/2025"; 3-byte raw delta is Shopify chrome only;
+  first fetch returned HTTP 301 with no -L — method note: always curl -L).
+- Dataset: no new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884).
+
+SCRIPTS/OUTPUTS in this dir:
+- c966_census.py + c966_census.txt (figaro/milmil/monsieur census)
+- c966_milmil_figaro_rows.txt (milmil rows + Figaro Monsieur rows)
+- c966_tfs_p160_rows.txt (TFS Figaro / P.160 / bare Figaro rows)
+- c966_watchdiff_2026-12-20.py + c966_watchdiff_2026-12-20.txt
+- watches/ (bm/cl/stirling products.json feeds + scent_desc.html)
+
+NEW NARROW LEADS:
+- (966) Figaro Monsieur "Fruits" — second attestation wanted (retailer
+  listing or second poster); until then no Fruits entry (Teufelskraft-only).
+- (967) Figaro black-tub variant — GeekHub says three versions (red, black,
+  gold); what is the black tub's scent/name? Retailer listing or second source.
+- (968) ischiapp's MilMil76 Figaro AS gel scent — his blog photos
+  (ischiapp.blogspot.com) may show the bottle; live-browser photo read.
+- (969) P.160 Tipo Duro catalog entry check — dataset has hawns 2017
+  "Figaro P160 Tipo Duro" but no catalog entry (only verified Tipo Morbido);
+  validators' entry check.

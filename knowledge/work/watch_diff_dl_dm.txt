@@ -1,0 +1,10 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 67 -> 66
+   FLIP: ('almond-leather-aftershave-balm', 'AVAIL True->False', False)
+NA: 1302 -> 1302 products, avail 643 -> 642
+   FLIP: ('edwin-jagger-limes-pomegranate-shaving-soap-travel-tub-65g-1715006950899', 'AVAIL True->False', False)
+Maggard: 3158 -> 3158 products, avail 2523 -> 2523
+HoM seaforth hits: []

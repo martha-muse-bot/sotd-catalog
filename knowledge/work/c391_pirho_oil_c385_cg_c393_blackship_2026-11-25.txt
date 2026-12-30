@@ -1,0 +1,178 @@
+# Evidence note — Run 2026-11-25 ~01:06 CST
+## (c4-narrow-391) pi-rho's Sep–Nov 2025 Stirling oil run — RESOLVED (no named project)
+
+**Census (full corpus, 241,663 rows; scripts knowledge/work/c391_pirho_oil.py,
+c391_pirho_oil2.py, c391_pirho_oil3.py):**
+- pi-rho: 566 rows, 2025-03-14 → 2026-11-23; daily poster from Aug 2025
+  (29–38 rows/month).
+- Stirling-oil rows: 73, ALL "Stirling Haverford Pre-shave Oil"
+  (68 "Stirling Soap Co. - Haverford Pre-shave Oil" + 4 "Stirling Soap Co -
+  Haverford Pre-shave Oil" + 1 "Stirling Soap Co. - Haverford Preshave Oil").
+  Monthly ROW census: Sep 2025: 23, Oct: 30, Nov: 20. Range 2025-09-01 → 2025-11-20.
+- Burst window (Sep 1–Nov 20): 81 preshave rows, 73 Haverford oil, 8 exceptions
+  (Razor Emporium Pre Shave Stick x2, Proraso White balm samples x3,
+  Suavecito shave cream + hot towel x2, +1 more Proraso White).
+- Preshave rotation BEFORE Sep 2025 (97 rows): Goodfellas Smile Dawn of Glory
+  gel 49, Proraso Blue variants 33, Billy Jealousy x2, RE stick, Suavecito —
+  ZERO Stirling oil.
+- Preshave rotation AFTER Nov 20, 2025 (388 rows): Hattric Classic 83, CF
+  Groomatorium Pre-shave Gel 61, Proraso Blue 52, PAA Black Bot cubes 113
+  combined, Suavecito 14, Hattric Original 11, CF Natural 8, RE stick 5,
+  Cajun Blade Bayou Butter 5 — ZERO Haverford oil ever again.
+- Nov 21, 2025 (first post-burst shave): preshave switches to Proraso Blue,
+  no farewell note for the oil (Nov 20 note is just "Have a good day!").
+
+**His own words (notes):**
+- 2025-06-12: "All my post shave crew is getting close to the end. I'm planning
+  to roll to Stirling Haverford ... Maybe after a sample run." — the run was
+  PLANNED, in his own "roll to" rotation language, ~2.5 months before it started.
+- 2025-09-01 (first oil row): "First shave of Sample September" — the oil
+  starts on day 1 of Sample September; soaps rotate (Tabac, CF Midnight Stag,
+  B&M Roam Two...) while the oil stays constant.
+- 2025-10-17: "Haverford is such a nice tobacco-centric scent."
+- 2025-11-10: "I've decided that the rest of November and probably December
+  will be dedicated to killing Stirling samples. Mainly, so I can get more
+  Stirling samples." — a sample-kill project, NOT an oil project; the oil
+  nevertheless stops 10 days later with no narration.
+- 2025-11-27: "A Haverford trick for Thanksgiving Day." (preshave Proraso —
+  the Haverford reference is the soap, not the oil.)
+- Haverford as his signature scent into 2026: 2026-02-07 "Haverford is much
+  more my kind of scent"; 2026-04-05 "I think Haverford is supposed to be a
+  Fall scent. To me and my nose it's good any day"; 2026-04-15 "I'm about
+  halfway through this tub of Haverford... this will be my workday soap until
+  it's gone"; 2026-04-30 "Yesterday, I killed the Haverford aftershave and
+  balm... about an ounce left of soap, so I estimate about 8 shaves left";
+  2026-05-25/26 tub kill (soap-stretching experiment).
+- Haverford soap use predates the oil run (2025-03-18, 2025-03-20 soap field;
+  Jul 2025 notes: "Haverford party", "lots of Haverford").
+
+**Verdict:** NOT a named project or community challenge — no "3017", no
+challenge name, no project language about the oil anywhere in his notes. It
+is pi-rho's personal daily-driver rotation: a planned "roll to Haverford"
+(Jun 12), executed as a near-exclusive daily preshave Sep 1 – Nov 20, 2025,
+running straight through Sample September, Tabactober, and his Stirling
+sample-kill phase as the constant while soaps rotated. It explains the 2025
+oil census spike (73 of the year's 90 Stirling oil rows). End cause UNPINNED:
+no note says the bottle emptied; bottle-empty after ~80 daily uses is the
+plausible inference only — never cite it as established. The oil never
+returned; Haverford lived on as his signature SOAP into May 2026 (tub kill).
+
+**CORRECTION to the (390) run:** its monthly split "Sep 34, Oct 32, Nov 22"
+does NOT reproduce — Sep 34 exceeds pi-rho's 30 September rows outright.
+Correct ROW census: Sep 23 / Oct 30 / Nov 20 (= 73). The 73 total and the
+verdict stand; only the monthly split is retired.
+
+## (c4-narrow-385) Chicago Grooming maker-side check — RESOLVED: SKIN FOOD
+
+Maker store chicagogrooming.com/products.json, live 2026-11-25 ~01:14 CST,
+119 products (saved knowledge/work/cgc_products_2026-11-25.json).
+All four flipped scents read "Aftershave Skin Food" maker-side (title +
+`skin food` tag); the Maggard "Splash" handles are a MAGGARD RETITLE:
+- Irving Park: handle `irving-park-aftershave-splash`, title "Irving Park
+  Aftershave Skin Food", created 2020-10-04, available:true, $23.00
+- Windy City Barbershop: handle `windy-city-barbershop-aftershave-splash`,
+  title "Windy City Barbershop Aftershave Skin Food", created 2020-10-04,
+  available:FALSE, $23.00
+- Montrose Beach: handle `montrose-beach-aftershave-splash`, title "Montrose
+  Beach Aftershave Skin Food", created 2020-10-04, available:FALSE, $23.00
+- Classic Clean: handle `classic-clean-aftershave-skin-food`, title "Classic
+  Clean Aftershave Skin Food", created 2020-10-04, available:FALSE, $19.00
+Maker-side quirk: three of the four carry `-aftershave-splash` HANDLES with
+"Skin Food" titles — the maker itself mixes the words in handles. Store-wide:
+18 "Skin Food" titles vs 3 "splash" titles (the 3 are "Fresh Shave - soap and
+splash set", "Grounds & Shavings 2026 - soap and splash set", and "Unscented
+Magic Splash"). Catalog guidance: one product per scent, "Skin Food" is the
+maker title; never create duplicate splash entries on the Maggard retitle.
+Bonus: only Irving Park Skin Food is available at the maker; the other three
+are sold out maker-side. Classic Clean $19 vs $23 for the others (older price).
+
+## (c4-narrow-393) Black Ship synthetic brush identity — RESOLVED: house-branded generic
+
+Source: ej snapshot (2026-11-24), product `black-ship-classic-synthetic-
+shaving-brush-black-white-or-red`, created 2026-11-24T22:47:41-05:00,
+published 23:09:35. Title "Black Ship Classic Synthetic Shaving Brush |
+Black, White or Red", vendor "Black Ship Grooming Co.", product_type
+"Shaving Accessories", $24.00, variants Black/White/Red (SKUs
+BSG-SYNBRUSH-BLACK/WHITE/RED), all available:true. Tags: Final Voyage,
+Inventory verified, Synthetic Shaving Brushes.
+Full body copy (verbatim, tags stripped): "Black Ship Classic Synthetic
+Shaving Brush. Bring traditional wet shaving aboard with a classic synthetic
+shaving brush from Black Ship Grooming Co. Designed for building a rich
+lather with your favorite shaving soap, these handsome brushes make an easy
+addition to any shave den or Christmas grooming gift. Choose your handle
+color — Black: Glossy black handle with contrasting two-tone synthetic
+bristles. White: Smooth ivory-white handle with contrasting two-tone
+synthetic bristles. Red: Rich red handle with contrasting two-tone synthetic
+bristles. What you receive: One synthetic shaving brush in your selected
+color. Shaving mug, soap, towel, and other accessories are sold separately
+unless included in a named gift kit. Final Christmas Voyage: Limited
+remaining stock. Once they're gone, they've sailed for good!"
+Verdict: MAKER-BRANDED (Black Ship house brand, BSG SKUs) but a GENERIC
+commodity synthetic — the copy names NO knot size, NO fiber brand/type, NO
+maker, NO country of origin. A brush entry IS owed on maker-listing evidence
+(title + SKUs + price + availability); knot specs stay unpinned. New
+phrasing: "Final Christmas Voyage" (vs the store's "Final Voyage" tag).
+Companion towel (`black-ship-barbershop-striped-shaving-towel-blue-or-green`,
+$3.99, SKUs BSG-TOWEL-BLUE/GREEN, "STOCK THE SHAVE DEN: BUY 5 OR MORE...
+SAVE 25%") is the only other brush/towel handle in the store — no catalog
+product (towels aren't a catalog category). Open narrow lead: is this brush
+the same unit as the synthetic brush in "The Final Shave Station Bundle"
+(created 2026-06-14, $39.99 Complete Lather Bundle with Brush)? Bundle copy
+does not name it; unpinned.
+
+## (c4-narrow-392) NA/Maggard WAF wall — RESOLVED: it was the User-Agent
+
+- ej run (2026-11-24 ~23:06): Chrome UA
+  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko)
+  Chrome/120.0 Safari/537.36" got 403 on NA p6/p7 + Maggard p1 (two passes),
+  while the same UA fetched B&M/CL/BlackShip/BattleBros/HoM clean.
+- This run ~01:15 CST: the ek fetch script (same Chrome UA) got 403 on
+  B&M (403, then 000), CL (403x3), BlackShip (403x2) — the wall had spread
+  to the previously-clean stores.
+- Diagnostic, same minute: curl with DEFAULT UA (no -A) returns HTTP 200
+  on barristerandmann.com/products.json (306,385B), chatillonlux.com/
+  products.json (29,443B), nakedarmor.com/products.json?page=6 (243,598B),
+  maggardrazors.com/products.json?page=1 (1,292,031B), and
+  chicagogroomingco.com/products.json (236,222B, 119 products).
+- The same Chrome UA on CGC got 403 (10,499B challenge page) one minute
+  after a default-UA probe got 200 — UA is the discriminating variable.
+- Verdict: the "WAF wall" is UA-sensitive bot protection, NOT the 2-hourly
+  cadence and NOT an IP ban. Fix applied: fetch_watches_ek.sh now uses
+  curl's default UA (the -A flag removed; header comment records the
+  finding). The ek fetch re-run with default UA: B&M/CL/BlackShip all
+  HTTP 200 first attempt. Method note for future runs: if 403s return,
+  re-test with default UA before declaring a wall; never attribute a
+  403 to cadence without the UA control.
+- Caveat: the ej-run wall may have had a second component (NA/Maggard
+  walled while the other five fetched clean under the SAME Chrome UA that
+  night) — per-store/per-hour bot scoring varies. The UA fix is the
+  actionable finding; the wall is not declared "cadence-caused" either way.
+
+## (c4-narrow-389) Stirling balm/oil price-change timing — RECHECKED, STILL OPEN
+Wayback CDX exact-handle queries, 2026-07-08 → 2026-11-25, both [] (HTTP 200,
+real empties): `executive-man-beard-pre-shave-oil`, `executive-man-post-
+shave-balm`. Bracket stands (2025-06-20 → 2026-11-25); Jul 8 remains the
+working attribution.
+
+## Other rechecks this run
+- (c4-narrow-260) TTS cert STILL BROKEN (curl https://trythatsoap.com/ → HTTP 000).
+- (c4-narrow-229) Relic still waitlist-only: homepage HTTP 200, sitemap 41
+  URLs, zero /apache* (grep count 0).
+- (c4-narrow-374) Almost Heaven re-launch watch: dataset unchanged (241,663
+  rows, max thread_date 2026-11-23) → zero AH uses still.
+- (c4-narrow-379) TBS Black Friday Mystery Free Gift: CHECKED (corrected
+  mid-run — see below): theblackstuff.com/products.json, default UA, HTTP 200,
+  214 products / 159 avail, NO CHANGE vs ei. Mystery gift
+  `black-friday-mystery-gift` still available:true (published 2026-11-24
+  13:48 UTC). Verdict still due after Nov 28, 2026.
+  CORRECTION — TBS is THE BLACK STUFF (theblackstuff.com), NOT The Beard
+  Struggle. An early ek fetch hit thebeardstruggle.com (wrong store: 112
+  products, vendor "The Beard Struggle", zero handle overlap with ei) and
+  was DELETED; the correct fetch replaced it. Side observation from the
+  wrong-store fetch (not our watch): The Beard Struggle published a 10-item
+  "Black Oud" line 2026-11-25 00:40–00:51 CST, all unavailable — a staged
+  launch, not our store.
+- (c4-narrow-220) FG + LGC Hand & Body one-week test due Nov 25 ~23:06 —
+  NOT YET DUE (this run ~01:30); cannot recheck B&M until the ek fetch lands.
+- Dataset: 241,663 rows, max thread_date 2026-11-23 (unchanged). Notes-mining
+  slice >= 2026-11-23: 0 new rows — nothing to mine. Next slice >= 2026-11-23.

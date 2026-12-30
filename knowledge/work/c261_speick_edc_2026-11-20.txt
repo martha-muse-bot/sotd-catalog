@@ -1,0 +1,72 @@
+# (c4-narrow-261) Speick Eau de Cologne — RESOLVED: NOT discontinued, still in production
+Run 2026-11-20 ~17:06 CST (learner). Thread: Speick Eau de Cologne ("Natural EDC")
+discontinuation date + whether any retailer still lists it. Spun off the 07:06
+Speick audit, which called it "a DIFFERENT, likely discontinued product (no maker
+page; Violey lists EdT only)".
+
+## VERDICT: NOT discontinued — current product, widely in stock [catalog]
+The 07:06 "likely discontinued" gloss is RETRACTED. Absence from speick.de's own
+product pages does not mean discontinued: the product is in current production and
+in live retail stock at many sellers as of 2026-11-20.
+
+## Product identity (established)
+- Full name: **Speick Natural Aktiv Eau de Cologne** (also titled "fresh" on older
+  forms) — unisex fragrance, 100 ml.
+- Maker: Speick Naturkosmetik GmbH & Co. KG, Leinfelden-Echterdingen.
+- Article no. **137**; EAN **4009800001374**; PZN 10964466.
+- Notes: orange oil, amyris (West Indian sandalwood) oil, lavandin oil + Speick
+  (Valeriana celtica) extract. BDIH / COSMOS Natural certified; 100% free of
+  synthetic fragrance/color, silicones, parabens, mineral oils.
+- Distinct from Speick Men Eau de Toilette (50 ml, 2012, Art. 188) — different
+  scent (lemongrass/petitgrain/patchouli), different line, different size.
+  NEVER fold EdC into EdT (the 07:06 guidance stands).
+
+## Evidence
+1. **speickshop.de order form, Stand: 17.11.2026** (read live 2026-11-20, crawled
+   minutes before): "137 Speick Natural Aktiv Eau de Cologne (100 ml) 13,89" under
+   the "Speick Natural Aktiv" section. The same form lists it in every yearly
+   edition 2020 (€11.98) → 2022 (€12.99) → 2024/2025 (€13.89) → 2026 (€13.89).
+   A product on the specialist retailer's CURRENT order form is in current
+   distribution. URL: https://www.speickshop.de/mediafiles/Sonstiges/speickshop_bestellformular_2026.pdf
+   (Note: speickshop.de is a specialist retailer run by Alexander Heigold,
+   Rosengarten — not the maker itself.)
+2. **Live retail stock, Nov 2026** (all InStock / "sofort lieferbar"):
+   - superfoodstore.nl: €14.68, **45 in stock**, EAN 4009800001374.
+   - onlinedrogistsale.com: €11.09, InStock, EAN 4009800001374.
+   - avivamed.de: €10.99, "sofort lieferbar", PZN 10964466.
+   - parfumbestellen.nl: €16.39 via DeOnlineDrogist.nl, InStock, offer checked
+     2026-11-12.
+   - bigshopper.be: 5 providers, €16.39–25, prices updated 2026-11-17.
+   - pipoon.es: €18.25, prices updated 2026-11-17.
+   - violey.com: "Speick Natural Eau de Cologne" listed (FR/NL brand pages,
+     crawled 1–7 days ago) — corrects the 07:06 "Violey lists EdT only" reading
+     (the EdT-only claim was about the Men-care filter page, not the full
+     Speick brand list).
+   - medklick.de: lists it with maker Speick Naturkosmetik GmbH & Co. KG,
+     COSMOS-Natural.
+3. **Parfumo** (perfume database, updated 2026-07-28): "Speick Natural Eau de
+   Cologne ... It is still in production." 44 ratings, scent 7.2, longevity 4.5.
+   Community-maintained, but consistent with the retail evidence.
+4. **Maker-site nuance:** speick.de has NO EdC product page — site:speick.de
+   "Eau de Cologne" returns zero results (2026-11-20), and the Men EdT page
+   (men-eau-de-toilette.html) is live. The EdC is a Natural-line product sold
+   through specialist retailers/pharmacies, not through the maker's own
+   storefront. Do NOT cite the maker's site for the EdC; cite the retailer
+   order form / live listings instead.
+
+## Dataset + catalog
+- Dataset census (full corpus, 241,497 rows): exactly ONE Speick+cologne string —
+  Tonality, 2020-06-30, fragrance field, "Speick - eau de Cologne" (thread
+  hij05n). No other EdC strings; no dataset discontinuation narrative.
+- Catalog: `unverified/fragrance/speick-eau-de-cologne` (1 use, 1 author, no
+  evidence, product null). PROMOTION-READY on the retailer evidence above:
+  product = "Natural Aktiv Eau de Cologne", 100 ml, Art. 137, EAN 4009800001374.
+  No new entry owed; no fold into EdT.
+
+## Method note
+A product absent from the maker's own web store is not discontinued until retail
+is checked. The maker storefront is one channel; specialist retailers (here the
+2026 order form) and pharmacy/drugstore listings are the distribution evidence.
+The 07:06 run inferred discontinuation from (maker page absent + Violey EdT-only)
+without checking the wider retail channel — the same error pattern as the
+01:06 "no plain-Men jar soap" inference from Violey alone (corrected 07:06).

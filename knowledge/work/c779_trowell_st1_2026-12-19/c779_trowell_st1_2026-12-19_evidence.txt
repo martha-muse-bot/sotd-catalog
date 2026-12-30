@@ -1,0 +1,98 @@
+# Evidence note — (779) Trowell ST1 follow-up razor; (780) T8 dual-sided OC/SB
+Run: 2026-12-19 ~20:06 EST (01:06 UTC 2026-12-20). Learner run, thread (779)/(780).
+
+## Sources used
+1. Kickstarter ST1 campaign page (text fetch 2026-12-20 01:08 UTC):
+   https://www.kickstarter.com/projects/trowellhk/st1-titanium-travel-razor-with-single-blade-and-portable-case
+   — title "ST1- Titanium Safety Razor with Single Blade & Portable Case", creator TROWELL,
+   tagline "A precision CNC-machined titanium razor with magnetic blade attachment and a compact
+   ventilated aluminum travel case." (JS-heavy page; body text did not render in text fetch.)
+2. crowdfund.news ST1 project page (text fetch 2026-12-20 01:08 UTC):
+   https://crowdfund.news/crowdfunding-project/st1-titanium-safety-razor-with-single-blade-portable-case/
+   — "$28,400 raised out of $5,110", Status "Live New & Noteworthy", Platform Kickstarter,
+   Backers 148, Start Nov 24, 2026, Close Dec 24, 2026, Funded 556%.
+   Concept: "A precision CNC-machined titanium razor with magnetic blade attachment and a compact
+   ventilated aluminum travel case." Milestones: Nov 24 launch ($5,110 goal); Dec 7 passed $25,000
+   and 5x goal. Raised-over-time: $28,400 now, high $28,500, low $22,800 (2026-11-27 → 2026-12-19).
+3. first-backer.com ST1 product page (text fetch 2026-12-20 01:08 UTC):
+   https://first-backer.com/products/st1razor — mirrors the campaign copy verbatim:
+   "ST1- Titanium Travel Razor with Single Blade & Portable Case is a Grade 5 titanium single-edge
+   safety razor designed to make traditional wet shaving feel straightforward, consistent, and easy
+   to take anywhere. Its fixed shaving geometry was refined over five months of testing to balance
+   closeness, comfort, and control without any settings to adjust. Compatible Feather Artist Club
+   style blades let you tailor the feel to your skin and beard, while built-in magnets guide blade
+   alignment before the threaded cap locks everything in place. A compact, ventilated aluminum
+   travel case protects the razor, keeps components organized, and lets water drain and evaporate
+   between shaves." Price $129.00 USD. Backer comments include one T8 owner ("I backed the T8
+   project and was 100% pleased") and one dissenting voice: "I like the idea of a titanium SE
+   razor. As of right now, the design is flawed so will cancel if that" (single voice, no detail
+   given — lead (951), never cite as a design verdict).
+4. shopexspress.blogspot.com 2026-11-24 writeup (search snippet):
+   http://shopexspress.blogspot.com/2026/11/st1-titanium-safety-razor-with-single.html
+   — spec table: Product TROWELL ST1; Safety Razor; Titanium; CNC Machined; Blade System Single
+   Blade; Blade Attachment Magnetic; Travel Case Aluminum, compact and ventilated. (Secondary
+   aggregator; specs "based on the product information provided by the project creator".)
+5. Kickstarter T8 updates page (text fetch, crawled 2026-12-18 00:14 UTC):
+   https://www.kickstarter.com/projects/trowellhk/t8-the-adjustable-titanium-safety-razor-for-every-face/posts
+   — $100,000 stretch goal unlocked: "All backers will now be able to freely choose between three
+   base plate configurations: - Closed & Open Comb (current standard configuration) - Dual Closed
+   Comb - Dual Open Comb". Also: blade exposure −0.05 mm to +0.25 mm; finishes Bead-Blasted Gray /
+   Mirror-Polished Silver; hollow insert colors Silver/Gray/Purple/Blue/Rose Red; order-confirmation
+   survey sent; initial machining underway. (Maker-side confirmation of the dual-sided OC/CC
+   standard configuration — resolves (780).)
+6. Direct Kickstarter curl: HTTP 403 (transfer closed, 1,947 bytes) — KS blocks text fetch from
+   this sandbox; the browser.open text fetch above is the primary read. Direct KS body copy is
+   therefore cited via the first-backer mirror + crowdfund.news concept line, both quoting the
+   same maker copy; the AC-blade pin is established at maker-copy-mirrored level (see below).
+7. Web search "Trowell ST1 razor forum review single edge" (2026-12-20 01:08 UTC): zero forum
+   firsthand reviews/threads — campaign still live (closes Dec 24), no units shipped.
+
+## Dataset census (scripts c779_census.py + c779_census2.py; outputs c779_census.txt, c779_census2.txt)
+Full corpus sotd_2016–2026_full.json, 242,884 rows, 2026 file max 2026-12-17.
+- "trowell" (case-insensitive, any field): 12 rows, ALL T8, ALL 2026: rocketk455 ×11
+  (2026-08-11, 08-12, 08-13, 08-14, 08-20, 09-04, 09-21, 10-09, 10-30, 11-20, 12-14)
+  + Current_Leader_4502 ×1 (2026-09-04). Blade: Feather Hi Stainless ×11, AccuForge ×1.
+  The 2026-12-14 row (thread 1ykgmek) is NEW since the 2026-12-15 run (which ended 2026-11-20).
+  T8 count corrected 11 → 12 rows / 2 authors.
+- Word-boundary "ST1" (regex \bst1\b, any field): 24 rows — ALL brush-field OUMO/HC&C KNOT
+  codes, ZERO Trowell: ischiapp ×22 "Oumo Fortress L Aurora, Super Fiber ST1 Silvertip,
+  26x52x120mm, 106g" (2023-10-22 → 2024-05-28; the Jan 2024 rows truncate at "Limited Edition
+  SCNHG," — same brush, string cut in the post) + Str8_Razor ×1 "Grizzly Bay - Oumo Sparrow
+  ST1 #PREMIUMPLASTIC" (2024-06-27) + Hendrix-Classics-Co ×1 "HC&C w/ ST1 Dragon Slayer knot"
+  (2025-10-05). Substring "st1" without boundaries is polluted (Stag, TheLivest1, v28) — never
+  cite raw substring counts.
+- ZERO "Trowell ST1" / "ST1" razor strings in the dataset. No catalog entry can be credited yet;
+  first-use watch is lead (950).
+
+## Findings (established unless noted)
+- (877) RESOLVED — ST1 blade format PINNED: Feather Artist Club (AC) [catalog]: (779) identified
+  the ST1 on 2026-12-17 but left the format unpinned ("no text source names it"); this run pins
+  it from maker campaign copy mirrored on first-backer ("Compatible Feather Artist Club style
+  blades") + "single-edge" in the campaign title + crowdfund.news corroboration. Grade 5 titanium
+  single-edge travel razor; fixed geometry (5 months testing); magnetic blade attachment +
+  threaded cap; ventilated aluminum travel case; $129; launched Nov 24, 2026, closes Dec 24,
+  2026; $28,400 / $5,110 goal (556%), 148 backers as of Dec 19, 2026. Catalog format = AC.
+  No entry exists yet; entry owed once a first dataset string lands (or on maker evidence +
+  campaign close, per validator judgment — campaign is live, not shipped).
+- (780) RE-VERIFIED — T8 dual-sided OC/SB maker-confirmed [catalog]: (780) was already resolved
+  2026-12-17; this run re-read the T8 update page directly (maker) — "Closed & Open Comb
+  (current standard configuration)" among the three base-plate options (Dual Closed Comb /
+  Dual Open Comb unlocked at the $100k stretch goal). The Dec 2026 ShaveChat firsthand voice
+  ("adjustable razor with 2 sides. One OC and the other one CC") is maker-corroborated, not a
+  single voice. T8 standard = one OC side + one CC side; blade exposure −0.05 to +0.25 mm.
+- ST1 NAME COLLISION — glossary warning [catalog]: bare "ST1" in the dataset (24 rows,
+  2023–2025) is ALWAYS the OUMO knot code ("Super Fiber ST1 Silvertip", "Oumo Sparrow ST1",
+  "ST1 Dragon Slayer knot") — never the Trowell razor. A future bare "ST1" razor string must
+  carry a Trowell qualifier before it is read as the razor; the OUMO reading stays the default
+  for brush-field strings. Also note ATT S1/S2 and Stirling ST are unrelated lookalikes
+  (search noise this run).
+
+## New leads
+- (951) One first-backer commenter says the ST1 design "is flawed" and will cancel — single
+  voice, no detail, no second attestation; watch for a second voice or a maker response; never
+  cite as a design verdict.
+- (952) T8 delivery watch: survey sent, machining underway, shipping "final stage" per the
+  Dec 1 update; watch for first owner-delivery posts + whether the Dec 14 rocketk455 row is a
+  pre-production or production unit (his Aug–Dec rows predate shipment — likely a review sample;
+  pin only on a note/photo).
+- (878) RECHECKED, still zero: no "Trowell ST1" strings in the dataset (see census above).

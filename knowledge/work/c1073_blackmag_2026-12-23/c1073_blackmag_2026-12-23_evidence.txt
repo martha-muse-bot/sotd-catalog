@@ -1,0 +1,93 @@
+# (1073) "black mag" knot identity — evidence note
+Run 2026-12-23 ~22:06 EST. Verdict: RESOLVED — ESTABLISHED.
+
+## Claim
+"Black Mag" / "BlackMag" / "black Maggard synth" in dataset brush strings =
+Maggard Razors' basic black synthetic knot (Plissoft-type, black-dyed fiber),
+sold loose in 22–30mm and as Maggard's own synthetic brushes. NOT a WWBW
+knot, NOT a Dogwood knot, NOT a distinct brand.
+
+## Dataset census (sotd_2016–2026_full.json, 242,991 rows)
+- "black mag" regex, brush field: 116 rows / 21 distinct strings.
+- Genuine "Black Mag" knot rows: 101 rows / 4 authors.
+  - EavestheGiant 83 — "Wild West Dreamsicle 24mm black mag" 56x (2018-07-30..2019-02-23),
+    "Wildwest Creamsicle 26mm Black Mag" 18x (2018-01-29..2018-05-07), "Wild West
+    Dreamsicle 24mm Black mag" 4x (2019), "Wild West dreamsicle 24 mm black mag" 2x
+    (2019-12), "Wildwest Brushworks Creamsicle - 24mm black mag" 1x (2020-06-13),
+    "Grizzly Bay 26mm Black mag" 1x (2018-12-26), "Grizzly Bay Black Mag" 1x (2019-11-07).
+  - ET_Torment 13 — all Dogwood Lavaflow/Lava Flow, 28mm and 30mm, "Black Mag" /
+    "BlackMag synth", 2017-08-15..2020-04-28.
+  - Nex_renegade 2 — "Custom Brass Black Mag" (2017-06-20), "Black Mag Synthetic" (2017-07-20).
+  - wonkynonce 3 — "Standard Black Maggard Synthetic" 2x (2020-03/04), "Black Maggard
+    Synthetic" 1x (2020-04-26).
+- FALSE POSITIVE class (15 rows, excluded): brokenjaw622 "Dogwood Handcrafts Pink
+  And Black Maggard 26mm SHD Fan" 15x (2024-11-08..2026-11-20) — "Pink And Black"
+  are the HANDLE colors, "Maggard SHD Fan" is the knot. "Black" here is the handle,
+  never the knot. Never fold into Black Mag.
+- Notes-field attestations: greatblackowl 2017-11-10 — "I got the Black Mag in 22mm
+  to replace it" (loose-knot purchase, earliest attestation); EavestheGiant
+  2018-01-29 — "I swapped the knot out" (same day his Creamsicle 26mm Black Mag
+  strings begin — a re-knot, consistent with a loose Maggard knot set into the
+  WWBW handle). EavestheGiant 2019-06-09 / 2019-12-19 notes call it a synthetic.
+- Earliest brush-field use: ET_Torment 2017-08-15 (Dogwood Lavaflow 30mm Black Mag).
+- Full corpus "black mag" any-field: 150 rows; the other notes hits are "Black
+  Magic" soap/scent references (Soapy Bathman, Stirling Black Magic Green clone)
+  — unrelated, excluded.
+
+## Establishing evidence (three independent lines)
+1. AUTHOR'S OWN EXPANSION — ET_Torment writes the same Lavaflow brush two ways:
+   "Dogwood Lavaflow w/ 30mm Black Mag synth" (2018-01-17, 2018-01-29, 2017-09-18)
+   AND "30mm black Maggard synth in a Dogwood LavaFlow handle" (2019-01-17) AND
+   "Dogwood Lavaflow w/ 30mm black Maggard synth" (2019-01-30). "Black Mag" =
+   "black Maggard synth" by the author's own hand. wonkynonce's full form
+   "Standard Black Maggard Synthetic" (2020) agrees.
+2. MAKER PAGE — Dogwood Handcrafts, dogwoodhandcrafts.com/brushes/ (read live
+   2026-12-23): "The ready-made knots are purchased from maggardrazors.com."
+   Knot table: "Synthetic" 22/24/26/28/30mm ($8–$12) alongside Tuxedo, Timberwolf,
+   SHD Badger, Boar. "Basic Synthetic" section: "These are the most common option
+   on the market. They are similar to the famous Plisson, but with much more
+   backbone." — image file Maggard-Razors-28mm-Synthetic-Brush-Knot. Dogwood's
+   default synthetic IS Maggard's plain synthetic knot, sold in exactly the
+   28/30mm sizes ET_Torment's Lavaflow strings carry.
+3. RETAILER REVIEWS — geekhub.pl Maggard reviews (2016): Maggard's synthetic
+   brushes use black-dyed Plissoft-type fiber ("hair: synthetic, dyed 'Plissoft'
+   type ('Angel Hair')"); the 22mm bronze-handle model is titled "Black Synthetic".
+   B&B loose-knot threads (609811, 632904, 610737) confirm Maggard sells loose
+   synthetic knots ("I've bought 4 Synthetic knots from them").
+
+## Catalog state (checked 2026-12-23)
+- knot.json (47 entries) has VERIFIED Maggard knots: Black and White Synthetic,
+  SHD Two Band Badger, Two Band Badger — plus verified premium-boar loose knots
+  (24/26/28mm) under brush/. NO plain Maggard basic synthetic (black) knot entry.
+  → a `knot/maggard-razors-synthetic-knot` entry is OWED; "Black Mag" / "BlackMag" /
+  "black Maggard synth" / "Black Maggard Synthetic" are its aliases.
+- brush.json already holds `unverified/brush/dogwood-lavaflow-w-28mm-black-mag-synth`
+  (Dogwood Handcrafts, "Lava Flow 28mm Black Mag synth") — a handle+knot composite;
+  knot half folds to the Maggard synthetic knot, handle half stays Dogwood Lava Flow.
+- Verified `brush/maggard-razors-synthetic-brush` is the full brush (not the loose knot).
+
+## Fold rules [catalog]
+- "Black Mag" / "BlackMag" / "black Maggard synth" / "Black Maggard Synthetic" knot
+  tokens → Maggard basic black synthetic knot family (size as attribute).
+- WWBW Creamsicle/Dreamsicle "black mag" rows (EavestheGiant 81) stay on the
+  Creamsicle colourway entry with knot = Maggard black synthetic (attribute),
+  per the (1069) rule — knot token names the knot IN the handle.
+- EavestheGiant's two Grizzly Bay "Black Mag" rows: same knot in a Grizzly Bay
+  handle; knot half folds to Maggard synthetic, handle half stays Grizzly Bay.
+- NEVER fold brokenjaw622's "Pink And Black Maggard SHD Fan" into Black Mag —
+  "Black" is his handle color; the knot is Maggard SHD Fan.
+- NEVER read "Black Mag" as a WWBW or Dogwood house knot; neither maker sells a
+  knot under that name.
+
+## New narrow lead
+- (1077) Maggard's own loose-knot listing title — read maggardrazors.com's
+  synthetic-knot product page to pin the maker title ("Synthetic Shaving Brush
+  Knot" only, or a "Black" qualifier?) and the 22–30mm size list, so the owed
+  knot entry cites maker copy. (Dogwood's image filename already reads
+  "Maggard-Razors-28mm-Synthetic-Brush-Knot" — the page read is confirmation,
+  not a blocker.)
+
+## Scripts
+- knowledge/work/c1073_blackmag_2026-12-23/c1073_blackmag.py + .txt (any-field census)
+- knowledge/work/c1073_blackmag_2026-12-23/c1073_followup.py + .txt (per-string
+  authors/dates, notes reads, EavestheGiant profile)

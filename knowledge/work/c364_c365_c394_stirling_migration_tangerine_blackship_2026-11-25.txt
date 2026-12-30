@@ -1,0 +1,113 @@
+Evidence note — Run 2026-11-25 ~03:06 CST
+Thread: (c4-narrow-364) Stirling BigCommerce→Shopify migration date (oldest unchecked);
+also (c4-narrow-365) confirmation + image pin, (c4-narrow-394) Black Ship kit mug/alum,
+(c4-narrow-389) recheck, standing watch cycle ek→el + rechecks.
+
+FILES
+- Live Stirling catalog: work/c364_stirling_migration/stirling_p1-4.json (823 products,
+  fetched 2026-11-25 ~03:20 CST, curl default UA, HTTP 200; p5/p6 empty terminators)
+- Wayback homepage snapshots: work/c364_stirling_migration/home_20170228052942.html (BC),
+  home_20170603213652.html (BC), home_20171101095747.html (BC), home_20180304025337.html (Shopify)
+- Aftershave-splash collection snapshots: as_coll_20201112.html (p1, 0 tangerine),
+  as_coll_20201025135041_p2.html (0), as_coll_20210120193957_p2.html (0),
+  as_coll_20201029_p4.html (0), as_coll_20210118032414_p4.html (Tangerine PRESENT, 7 hits)
+- Watch snapshots suffix "el": goal hidden_files/watch-snapshots/*2026-11-25el*.json (27 files,
+  all HTTP 200 first attempt, ZERO 429s); fetch script work/fetch_watches_el.sh (default UA);
+  diff work/watch_diff_ek_el.py + .txt; rechecks work/c301_watch_rechecks_el.py + .txt
+
+(364) MIGRATION — RESOLVED (month-level; exact day unpinned, no live route remains)
+- Live-catalog created_at census (823 products): earliest 2017-07-23 (4 bath soaps),
+  then format-by-format build-up: witch hazel Jul 26-27 (14), oils Aug 13 (11), bath
+  soaps Oct 15 (11) + Dec 21 (8+1), then the Jan 2018 port burst: Jan 4 bath soaps (16),
+  Jan 5 aftershave line (28 splashes + 23 balms + 4 other), Jan 11 all 35 shave soaps,
+  Jan 12 blades/heel balm/shea (12), Jan 15 brushes/shampoo bars/razors (14),
+  Jan 16 body lotions/butters (38), Jan 17 odds (15); straggler Jan 25 island-man-shave-soap.
+  190 products created Jan 2018.
+- Homepage platform reads (direct snapshot fetch, marker counts):
+  2017-02-28 BC (55 "bigcommerce", 0 shopify, BC /shave-soap/ links);
+  2017-06-03 BC (69/0); 2017-11-01 BC (62/0); 2018-03-04 Shopify (165 shopify,
+  cdn.shopify.com, /collections/ links, 0 bigcommerce; shop stirling-soap.myshopify.com,
+  theme Minimal, shop id 21980751).
+- Dataset link evidence (full-corpus notes scan 2017 + 2018): ZERO /products/ links in
+  either year; ONE BC-style link, 2017-12-18 (poster linked
+  stirlingsoap.com/unscented-with-menthol-post-shave-balm/). BC URLs were still the
+  ones posters used in mid-Dec 2017.
+- CDX: BC /shave-soap/ category last capture 2017-04-13; BC almost-heaven-shave/
+  last 2016-05-05; BC product captures as late as 2017-07-04 (arkadia-shave/) and
+  2017-10-07 (baker-street-body-lotion/); first Shopify /products/* capture 2018-06-30
+  (sparse archiving — not a cutover date); /collections/* first captures 2019.
+  Web search "Stirling Soap new website Shopify 2018": no announcement found.
+- VERDICT: migration went live in JANUARY 2018. Bracket (2017-12-18, 2018-03-04];
+  working date = the Jan 4-17, 2018 port burst (catalog essentially complete by
+  Jan 17; Jan 25 straggler). The Jul-Dec 2017 created_at dates are back-office
+  build-up while BC still served customers — NOT the migration.
+- CORRECTIONS: (a) the (377) 11:06 run's "store live by Jul 23, 2017" was already
+  corrected by the (380) 17:06 run (seeding vs move) — this run independently
+  reproduces that correction AND tightens the lower bound Nov 1 -> Dec 18, 2017
+  (poster-link evidence); (b) the lineages.md platform note at the (361) run
+  ("bracket Apr 2017 -> Nov 2019") is superseded — see run-section entry.
+- (380) CORROBORATED + tightened by the same evidence. Exact-day routes exhausted:
+  no Wayback captures Nov 2017-Mar 2018 (homepage or otherwise in-window), no
+  maker announcement found, no poster /products/ links in 2017-2018. Do NOT re-chase
+  without a new angle (e.g. a maker-side statement or a B&B vendor-thread post).
+
+(365) TANGERINE SPLASH — CONFIRMED + NARROWED (independent reproduction of the
+23:06 run's resolution, plus a new pin)
+- Aftershave-splash collection snapshots: p1 Nov 12, 2020 (0 tangerine — but p1 of 4,
+  17 of 28 ported splashes also absent from p1, so p1 alone proves nothing);
+  p2 Oct 25, 2020 (0); p2 Jan 20, 2021 (0); p4 Oct 29, 2020 (0, 8 handles);
+  p4 Jan 18, 2021 Tangerine PRESENT (7 hits): handle tangerine-aftershave-splash-2oz,
+  "Tangerine - Aftershave Splash (2oz)", image
+  tangerine-aftershave-splash-stirling_300x300.jpg?v=1606336597.
+- v=1606336597 = 2020-11-25 20:36:37 UTC — the product image was uploaded Nov 25, 2020.
+- VERDICT: splash returned WITH the soap in the Nov 2020 restock wave. Bracket
+  (2020-10-29, 2020-11-25], image-upload pin Nov 25, 2020; first dataset splash use
+  Jan 23, 2021. Caveat: image-upload dates the asset, not necessarily the listing's
+  publication — the bracket, not the single day, is the established claim. The 2oz
+  handle (vs 100ml for the ported line) is a size-suffix trap; the Jan 2018
+  tangerine-aftershave-splash handle has zero Wayback captures (CDX [] — confirmed
+  again this run), so whether the Nov 2020 listing is a re-creation or a re-publish
+  of the Jan 2018 record is unpinned (no live created_at — scent delisted).
+
+(394) BLACK SHIP KIT MUG + ALUM — RESOLVED + CORRECTION
+- The 01:06 run's premise ("no standalone handles in ek") is WRONG — its own ek
+  snapshot contains both:
+  * grandpas-shaving-mug-1 | "Grandpa's Enamel Shaving Mug with Lid | Vintage Style"
+    | avail:true | created 2018-07-18 — standalone since Jul 2018.
+  * black-ship-3-9-oz-alum-block-in-plastic-case | "Black Ship 3.9 oz Alum Block in
+    Plastic Case" | avail:true | created 2024-12-14 — standalone since Dec 2024.
+- VERDICT: the kit bundles existing standalone inventory (mug + alum + brush + towel
+  + soap). No kit-only components. No entry question remains for either component
+  on this thread (whether the mug/alum deserve catalog entries is a separate
+  validator call — the alum block is a post-shave product per P-24, the mug is
+  hardware/accessory).
+
+(389) STILL OPEN — rechecked 2026-11-25 ~03:30 CST
+- CDX exact-handle queries (from/to params do NOT filter on this endpoint — verified:
+  the call returns ALL captures; timestamps inspected directly). Latest captures:
+  oil 2025-07-26 18:26:58 (17 total), balm 2025-06-20 13:10:16 (14 total). Window
+  Jul 8 -> Nov 25, 2026 genuinely empty. Bracket stands (2025-06-20 -> 2026-11-25);
+  Jul 8 bulk re-publish remains the working attribution.
+
+WATCHES ek->el (2026-11-25 ~01:06 -> ~03:06)
+- ONE flip only: Maggard pre-de-provence-sandalwood-french-bar-soap-250g True->False.
+- All else NO CHANGE: B&M 86/42; CL 12/12 (same four TBD, $70/2 oz); BlackShip 63/54
+  (latest created 2026-11-24T23:25:45 — the kit; no new product tonight);
+  BattleBros 11/10 (Non US $16.20 listed; zero BattleSisters); HoM 70/66; TBS 214/159;
+  NA 1,302/632; Maggard 3,151, avail 2,496->2,495.
+- Rechecks (from el snapshots): (220) FG+LGC HB still sold out — one-week test due
+  Nov 25 ~23:06, NOT YET DUE; (235) Lavanille soap/splash/sample avail, EdT/balm/HB
+  out; (239) FG splash avail (re-published 2026-11-18), FMM HB sold out;
+  (259) Lavanille HB False (Reserve Lavender HB avail True — different product);
+  (303) HoM Sonder soap + EdP avail, splash/balm absent; (274) Merkur 46C still
+  absent (23 Merkur handles); (181) Seaforth zero in HoM el; (152) deo/lip zero in
+  B&M el; (374) AH zero uses (dataset unchanged); (379) TBS mystery gift still
+  listed + avail:true (published 2026-11-24 13:48 UTC) — verdict due after Nov 28;
+  (260) TTS cert STILL BROKEN (curl 000); (229) Relic live (200), sitemap 41 URLs,
+  zero /apache* — still waitlist-only.
+
+DATASET: 241,663 rows, max thread_date 2026-11-23 (unchanged).
+NOTES-MINING slice >= 2026-11-23: 0 new rows — nothing to mine. Next slice >= 2026-11-23.
+
+NEW NARROW LEADS: none this run. Backlog shorter by two items net (3 resolved
+((364), (394), plus (365) confirmed), (389) still open; (380)/(377) corroborated).

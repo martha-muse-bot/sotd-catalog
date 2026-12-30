@@ -1,0 +1,136 @@
+Run 2026-12-21 ~08:06 EST — (977) Figaro DE blades RESOLVED
+Thread: backlog (977) — Figaro DE blades, vintage only; second attestation wanted.
+Run dir: knowledge/work/c988_figaro_blades_2026-12-21/
+
+SOURCES
+1. museum-digital (global.museum-digital.org/object/3406275), read live via browser.open
+   2026-12-21 13:07 UTC. Kunszentmártoni Helytörténeti Múzeum (Kunszentmárton
+   Local History Museum), CC BY-NC-SA, last update 2025/03/20. Verbatim:
+     Title: "Figaro borotvapenge, papír, rozsdamentes acél, gyáripari termék"
+     Description: "Szuper Figaro borotvapenge. Eredeti kék és bézs színű
+       papír csomagolásban."
+       (= Super Figaro razor blade. In original blue and beige paper packaging.)
+     Material/Technique: "Papír, rozsdamentes acél, gyáripari termék"
+       (= Paper, stainless steel, factory-made product)
+     Measurements: H.: 4,7 cm Sz.: 2,5 cm
+   3 images. Pack photo downloaded to this dir as figaro_blade_pack.jpg
+   (6000x4000 JPEG, 597,113 bytes, HTTP 200).
+   NOTE: the record names NO maker and NO date. "Szuper Figaro" is the full
+   product name (Hungarian "Szuper" = Super).
+2. Badger & Blade thread 273653 "Hungarian Shaving Creams" (published
+   2012-02-01, updated 2013-06-25), read live via browser.open 2026-12-21
+   (crawled 2026-12-20 15:15 UTC). Borotva Penge, verbatim:
+     "Haven't been to Hungary in about 6 years, myself, but since I started
+     wet shaving, I've picked up a Hungarian DE Razor from the 50s that came
+     with NOS Figaro blades."
+   (Attachment 242149 in his post is unrecovered by text fetch — photo route
+   is the live browser; the attachment presumably shows the razor/blades.)
+3. Dataset census (this run, sotd_2016–2026_full.json, 242,884 rows):
+   - blade-field "figaro"/"figaró": ZERO hits.
+   - notes-field "figaro": 150 rows, all Italian TFS Figaro soap (incl. the
+     2019-11-24 76vibrochamp "Figaro is, like Proraso, one of those Italian
+     grocery-store brands" note) — no blade mention anywhere.
+   - "szuper" / "super figaro": ZERO rows corpus-wide.
+   - (For scale: the earlier all-file census incl. matched_*.json duplicates
+     found 748 figaro rows / 570,680 rows; the sotd-only count is the citable
+     one: 242,884 rows.)
+4. Catalog check (this run): catalog/catalog_merged/blade.json has ZERO
+   figaro hits — no Figaro blade entry exists. Verified soap entry
+   soap/caola-figaro-foaming-shaving-cream exists (Figaró brand of record).
+   (catalog.db / sotd_catalog.db are empty shells in this checkout — no
+   tables; the shard JSONs are the citable source.)
+5. Web searches (this run): "Figaro razor blades Hungary Caola vintage DE
+   blades" (EN), "Figaro borotvapenge Caola nosztalgia" (HU), "\"Szuper
+   Figaro\" borotvapenge" (HU), "Figaro borotvapenge vatera nosztalgia régi"
+   (HU), "museum-digital Caola borotvapenge Barbon Figaro" (EN). No third
+   attestation found: no vatera.hu listing, no retailer page, no other
+   museum object names Figaro blades. museum-digital search for CAOLA
+   objects: NO hits (only Figaro-opera noise) — no CAOLA cream/Barbon
+   museum objects to cross-check the maker attribution.
+
+FINDINGS (established unless noted)
+- (977) RESOLVED — Figaro DE blades are REAL, second attestation in hand.
+  The museum artifact (Super Figaro blade, stainless, original blue/beige
+  paper pack) + Borotva Penge's firsthand NOS blades with a 1950s Hungarian
+  DE razor are two INDEPENDENT attestations (museum collection vs forum
+  owner). The "second attestation wanted before any blade entry" condition
+  from the (974) run is now SATISFIED.
+- Full product name: "Szuper Figaro" / "Super Figaro" (museum description).
+- Format: DE. Reasoning: Borotva Penge says the blades came with a DE razor;
+  4.7 x 2.5 cm matches a paper-wrapped DE blade (standard DE blade is
+  ~4.3 x 2.2 cm; the museum measurement includes the paper wrapper — the
+  sibling "SUPER NOVA" blade object in the same museum, global.museum-
+  digital.org/object/2132774, carries the IDENTICAL 2.5 x 4.7 cm
+  measurements in grey-blue paper pack, "SUPER NOVA" black lettering).
+- Era: LEAD, not established. Borotva Penge dates the RAZOR to the 1950s,
+  not the blades. The museum record gives no date. CAUTION: the blade is
+  STAINLESS steel ("rozsdamentes acél") — stainless DE blades post-date
+  the early-1960s Wilkinson introduction, so a 1950s blade date is
+  unlikely; 1960s or later is the better bracket. Do NOT cite "1950s
+  Figaro blades" — cite "1950s Hungarian DE razor that came with NOS
+  Figaro blades".
+- Maker attribution: LEAD, not established. The museum record names NO
+  maker; no pack photo shows a CAOLA imprint. Circumstantial case for
+  CAOLA: same "Figaro" brand, same Hungarian shaving market, CAOLA's
+  Figaro/Barbon lines carry 1920s-30s heritage (akta.pro). But "Figaro"
+  is a THREE-way name collision (MilMil76 Italian / Thermae Slovak tin /
+  CAOLA Hungarian) and the blade could in principle be another Hungarian
+  maker's — do NOT record CAOLA as the blade maker until a pack photo or
+  the museum's maker field says so.
+- Catalog: NO entry owed — zero dataset blade strings (blade-field census
+  0/242,884). If a future poster ever shaves with one, the entry would be
+  blade/figaro-super-figaro (brand of record Figaró, CAOLA maker attribute
+  ONLY if the attribution firms up; DE format). Never fold a future
+  "Figaro blade" string into the Italian Figaro soap entries.
+- Sibling find (new lead 989): the same museum holds a "SUPER NOVA"
+  borotvapenge (object 2132774, last update 2026/03/14) — grey-blue paper
+  pack, black "SUPER NOVA" lettering, metal/paper, 2.5 x 4.7 cm — another
+  Hungarian vintage DE blade brand, maker unpinned. Low priority.
+
+NEW NARROW LEADS (curiosity-compounds)
+- (987) Figaro blade dating — stainless points 1960s+; pin via a dated pack
+  photo, the museum's full record (maker/date fields may exist beyond the
+  web summary), or a Hungarian trademark/register entry.
+- (988) CAOLA maker attribution for the blade — a pack photo showing a
+  CAOLA imprint (the downloaded pack photo may itself show it — needs a
+  visual read) or the museum's maker field would settle it.
+- (989) "SUPER NOVA" blade (same museum, object 2132774) — maker? CAOLA
+  or another Hungarian maker? Low priority.
+
+WATCHES (all live fetches 2026-12-21 ~08:06 EST, HTTP 200; diff vs c987
+2026-12-21 06:06 feeds; script c988_watchdiff_2026-12-21.py + output .txt;
+raw feeds in watches/)
+- (478) B&M NO CHANGE: 90 products, any-avail 44->44, all-avail 42->42;
+  zero flips, zero adds/removes. Ubrique splash AVAILABLE $24.99; Spice +
+  Seville splashes sold out.
+- (756) Stirling NO CHANGE: 850 products, any-avail 817->817, all-avail
+  803->803; zero flips. Goron Spice soap/splash/balm/EdT IN STOCK, bath
+  sold out; BF2026 baths 5 out / 4 in (Liguria, Goron Spice, Yue,
+  Rejuvenation, Senescence out; Verbena, Peffercorn, Mellon, Brutish in).
+  Discontinued tag set stable at 8 (agar, Arkadia solid cologne, Campania
+  solid cologne, Dunshire EdT, Eggnog splash + soap, Ozark Mountain solid
+  cologne, The Fresher solid cologne).
+- (e) CL NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash still
+  delisted (MISSING from feed).
+- (846) Scent Descriptions visible text byte-identical (45,281 chars).
+- (840) Northumbria/Lampasas still ABSENT.
+- (919) 5.11 soap OutOfStock / AS InStock; (925) 75th soap InStock / AS
+  OutOfStock — all unchanged (La Barberia canonical labarberiashop.com).
+- (961) gatsby.sg NO CHANGE: shaving page byte-identical to the Dec 20
+  capture (31,841 bytes; cmp vs c963 file = identical); still prints gel
+  185g (foam 190g, AS water 140ml); sold product remains 205g per (831).
+  METHOD NOTE: the first watchdiff run this run was INVALID — a sed
+  rewrite pointed the OLD globs at _08 files in the c987 dir, which do
+  not exist, so old loaded 0 products (spurious "all added"). The script
+  was patched (OLD globs -> _06 files) and re-run; the corrected diff
+  above is the citable one. Always sanity-check old counts > 0.
+- Dataset: no new pull (2026 file 18,884 rows, max 2026-12-17; total
+  242,884 rows).
+
+REPORTING: Routine learning — no report. The (977) resolution settles a
+named backlog mystery (second attestation found), but with zero dataset
+blade strings no catalog entry is owed and no live credit changes; it is
+catalog guidance recorded in the knowledge files.

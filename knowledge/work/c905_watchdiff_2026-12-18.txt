@@ -1,0 +1,51 @@
+== (478) B&M ==
+B&M: old 90 new 90; any-avail 46->46; all-avail 44->44
+  added: []
+  removed: []
+  ubrique-aftershave-splash: avail=True price=['24.99']
+  barristers-reserve-spice-aftershave-splash: avail=False price=['24.99']
+== (e) CL ==
+CL: old 12 new 12; any-avail 12->12; all-avail 12->12
+  added: []
+  removed: []
+  TBD Admiral Eau de Toilette - To Be Discontinued: avail=True
+  TBD Can't Stand the Rain Eau de Toilette - To Be Discontinued: avail=True
+  TBD Envoi Eau de Toilette - To Be Discontinued: avail=True
+  TBD Sunrise on LaSalle Eau de Toilette - To Be Discontinued: avail=True
+== (756) Stirling ==
+Stirling: old 850 new 850; any-avail 821->819; all-avail 801->799
+  added: []
+  removed: []
+  FLIP duchess-body-lotion (Duchess - Body Lotion): True -> False
+  FLIP witchy-woman-body-lotion (Witchy Woman - Body Lotion): True -> False
+  goron-spice-aftershave-splash-2oz: avail=True
+  goron-spice-bath-soap: avail=False
+  goron-spice-eau-de-toilette-cologne: avail=True
+  goron-spice-post-shave-balm: avail=True
+  goron-spice-shave-soap-3oz: avail=True
+  liguria-aftershave-splash-2oz: avail=True
+  liguria-bath-soap: avail=True
+  liguria-eau-de-toilette-cologne: avail=True
+  liguria-post-shave-balm: avail=True
+  liguria-shave-soap-3oz: avail=True
+  peffercorn-aftershave-splash-2oz: avail=True
+  peffercorn-bath-soap: avail=True
+  peffercorn-eau-de-toilette-cologne: avail=True
+  peffercorn-post-shave-balm: avail=True
+  peffercorn-shave-soap-3oz: avail=True
+  rejuvenation-aftershave-splash-2oz: avail=True
+  rejuvenation-bath-soap: avail=False
+  rejuvenation-eau-de-toilette-cologne: avail=True
+  rejuvenation-post-shave-balm: avail=True
+  rejuvenation-shave-soap-3oz: avail=True
+  northumbria-eau-de-toilette: ABSENT
+  northumbria-aftershave-splash-2oz: ABSENT
+  lampasas-aftershave-splash-2oz: ABSENT
+  eggnog-aftershave-splash-2oz: ABSENT
+  eggnog-shave-soap-3oz: ABSENT
+  sb-129-eau-de-toilette: avail=True
+  sb-129-aftershave-splash-2oz: ABSENT
+  sb-129-shave-soap-3oz: ABSENT
+  the-fresher-solid-cologne: avail=True
+  2026 Discontinued Products tag count: 7
+  total products: 850

@@ -1,0 +1,193 @@
+# (1196) Stirling Beard Balm line dataset census — evidence note
+Run 2026-12-28 ~03:06 CST. Thread pulled: backlog (1196) — Stirling Beard Balm line
+census (parallel line to the (1190) oil census — same scents?). Secondary: backlog
+(1195) — the Unscented AMB pool ('Stirling unscented pre shave' — oil or Pre-Shave
+Soap shorthand?). Standing watches (478)/(e)/WWBW/(756) rechecked.
+
+## Sources
+- Maker store feeds live curl 2026-12-28 ~09:15 UTC (Firefox UA + Referer; plain
+  Chrome-UA curl 403s — the bot wall is up again, same as Dec 24):
+  stirlingsoap.com/products.json p1–p4 = 850 products (st_p1.json … st_p4.json).
+- Full-corpus census sotd_2016–2026_full.json (242,991 rows, max 2026-12-20) via
+  c1196_discover.py, c1196_fields.py, c1196_census.py (v1), c1196_census2.py (v2
+  FINAL — v1==v2 numerically; see method traps), c1196_amb.py, c1196_1195.py,
+  c1196_verify.py.
+- Catalog check: catalog/catalog_merged/*.json (grep 'stirling' + 'balm' in id).
+
+## Maker-side line enumeration (established, live 2026-12-28)
+- 46 'Beard Balm' products: 45 scented + 1 'Beard Balm - Sample Pack of 3 (1/2oz
+  Jars)' ($23.00, created 2021-06-23). All scented balms $13.95, 2 variants each,
+  all available except Light-ish Red and West Indies Lime (1 of 2 variants).
+  Full list in c1196_balm_line.json.
+- Balm line = 45 scents vs oil line 36 live (+6 delisted = 42). Overlap: all 36
+  live oil scents + Island Man (balm live, oil delisted) = 37. Balm-only scents
+  (8): Arlen, Light-ish Red, Mediterranean Man, Outdoor Man, Stirling Green,
+  The Fresher, Triumph, West Indies Lime. The 5 other delisted-oil scents (Ben
+  Franklin, Hipster, Agar, Dunshire, Weekend in Malibu) have NO balm listing —
+  balm delists do NOT track oil delists.
+- Sep 17, 2026 'Beard Balm Expansion' batch (tag): British Leather, Cool Blue,
+  Duke, Friends to the End, I, Rich Moose, Outdoor Man, Stirling Clubman,
+  Stirling Spice (8 scents; all created 2026-09-17). Arlen created 2026-10-31
+  (newest balm; no oil counterpart).
+- First balm batch created 2019-11-19 (Baker Street, Barbershop, Bay Rum,
+  Coniferous, Executive Man, Haverford, Mountain Man, Ozark Mountain, Piacenza,
+  Stirling Gentleman, Unscented); second batch 2020-09-04 (Arkadia, Bergamot
+  Lavender, Deep Blue Sea, Margaritas in the Arctic, Sandpiper, Triumph).
+- Post-shave balm is a SEPARATE line: 60 'Post-Shave Balm' products live. Do not
+  conflate with Beard Balm.
+
+## Census results (established; v2 FINAL)
+- TOTAL genuine beard-balm rows: 35. Attested scents: 8 of 50 census scents
+  (45 live + 5 delisted-oil candidates). Zero-balm scents: 42, including ALL 8
+  balm-only scents and ALL 9 Sep-2026 expansion scents and Island Man.
+- Attested (all single-author-equivalent; see pencilneck note):
+  - Stirling Gentleman 14 rows / 2020-05-18 → 2022-01-15 (pencilneckgeekster 12
+    + pencilneckco 2 — SAME PERSON, renamed account; see below)
+  - Barbershop 9 / 2020-06-08 → 2021-01-25 (pencilneckgeekster; incl. maker
+    product-page links)
+  - Deep Blue Sea 4 / 2020-09-27 → 2021-01-31 (pencilneckgeekster)
+  - Sandpiper 3 / 2021-01-09 → 2021-02-19 (pencilneckgeekster)
+  - Mountain Man 2 / 2020-07-27, 2021-02-15 (pencilneckgeekster)
+  - Piacenza 1 / 2020-06-09 (pencilneckgeekster)
+  - Arkadia 1 / 2021-06-07 (Impressive_Donut114; aftershave-field misplaced row)
+  - Bergamot Lavender 1 / 2021-02-16 (pencilneckgeekster)
+- 34 of 35 rows are pencilneckgeekster/co; 1 is Impressive_Donut114. The beard
+  balm line is a ONE-POSTER phenomenon in the dataset (vs oil 1,001 rows /
+  26 scents). Posters do not log beard balm as a shave product — it is a
+  beard-care product used off-routine.
+- pencilneckgeekster → pencilneckco identity (established, dataset): geekster
+  160 rows 2020-05-18 → 2021-03-04; co 39 rows 2021-03-08 → 2023-02-26; ZERO
+  date overlap; same 'Beard:' template. Same person, renamed/new handle.
+  Gentleman's '2 authors' = 1 person. ALL 8 attested balm scents are
+  single-author for build priority.
+- Delisted-oil scents as balm candidates: all ZERO genuine beard-balm rows
+  (Ben Franklin, Hipster, Agar, Dunshire, Weekend in Malibu). Their bare-balm
+  notes lines are post-shave balm ('Balm• Stirling Ben Franklin', Nigelfish90
+  2020; 'Stirling Hipster Balm', glink48 2022; 'the only splash and balm',
+  SasquatchAteMyFamily 2021).
+- Island Man: balm live at maker, ZERO beard-balm rows; its bare-balm notes
+  lines are post-shave ('Stirling Island Man AS Balm', londonexpat 2020;
+  'Aftershave**: Stirling Soap Co. - Island Man - Balm', VisceralWatch 2023).
+
+## The bare-'Balm' ambiguity (established — the census's central finding)
+- Bare 'Stirling <scent> Balm' is used for BOTH lines, and the field is the
+  only disambiguator:
+  - aftershave field: 9,901 bare + 615 post-shave-explicit + 5 beard-explicit
+    segments → POST-SHAVE balm (the 5 beard-explicit are misplaced beard rows).
+  - preshave/other fields: bare balm + 'Beard:' label → beard balm; 'Post
+    Shave 2:' / 'AS/Balm:' labels → post-shave (vicissidude_ 119, Zosomeone).
+  - notes lines ≤160 chars: 247 bare-balm AMB lines (Unscented 153, Executive
+    Man 65, Sharp Dressed Man 3, Barbershop 3, Coniferous 3, others ≤2).
+    Sampled 20 (Unscented 10, Executive Man 10): ALL post-shave — 'Post -
+    Stirling unscented balm' (SoWasR3d ×82), 'Post - Stirling Executive Man
+    Balm' (explosivereddit ×29), 'Additional Care: Stirling Unscented Balm'
+    (robemtnez, alongside a DG aftershave), 'Second Post: Stirling Unscented
+    balm plus Frost Drops' (EldrormR 2025-12-25), razor-burn skin-care use
+    (OnionMiasma 2022). ZERO AMB authors overlap the explicit beard-balm
+    authors. VERDICT: bare 'Stirling X Balm' in notes = POST-SHAVE balm.
+    Never fold an AMB notes line into a beard-balm entry.
+- Discriminators: 'with Menthol' / 'Glacial' / 'Unscented with Menthol' balm
+  strings → post-shave only (no such beard-balm variants exist). 'Beard Balm'
+  explicit token, or a 'Beard:' field label, is REQUIRED for a beard-balm row.
+- 'Stirling Deep Blue Sea Beard Oil + Mountain Man Beard Balm' (pencilneck-
+  geekster 2020-05-28) is the composite trap: the balm belongs to Mountain
+  Man, the oil to Deep Blue Sea. Excluded from both counts by the OTHER_RE
+  guard (oil token in segment) and the v2 balm-before-oil rule; verified by
+  reading the row. v1 and v2 give identical totals (35), so v1 was already
+  correct — the OTHER_RE guard had neutralized the trap.
+
+## (1195) RESOLVED — Unscented AMB pool = Pre-Shave Soap (established)
+- Pool: 217 segments — SoWasR3d 116 preshave-field 'Stirling unscented pre
+  shave' + 62 notes 'Prep - Stirling unscented pre shave' + ohyeahyesmaam 37
+  preshave-field (same bare form) + ~2 others. NO 'balm' or 'oil' token in any.
+- Deciding evidence (author-scoped): SoWasR3d's own 2019-05-26 notes line
+  'Prep - Stirling unscented pre shave soap' — the explicit form of his
+  shorthand; plus his companion lines pairing 'Stirling activated charcoal
+  soap / Grooming Dept Unscented preshave' — his preshave slot pairs a
+  Stirling SOAP with a GD preshave. 'Prep' framing = preparation step, soap
+  is the prep product. The preshave field is the Pre-Shave Soap's home
+  (7,028 field-level 'stirling+oil' rows are mostly the soap, per the oil
+  run). VERDICT: Pre-Shave Soap shorthand. Never fold into an oil entry
+  (no oil token) and never into a balm entry (no balm token).
+- CORRECTION to the (1190) evidence note [catalog]: its '107 Unscented + 9
+  Barbershop AMB rows were beard balm' gloss is LOOSE. The rows it excluded
+  from oil counts were balm rows, but the balm is the POST-SHAVE balm (notes
+  'Post -' framing, aftershave-field home), NOT beard balm; and the SoWasR3d
+  shorthand pool inside the AMB count is Pre-Shave Soap (this run). The oil
+  census's exclusion was still correct (none of them are oil rows) — only the
+  product label was wrong. Never cite the (1190) 'were beard balm' line as
+  evidence that beard balm exists for Unscented/Barbershop beyond the rows
+  counted here (Barbershop 9 genuine, Unscented 0).
+
+## Catalog state (checked 2026-12-28)
+- ZERO verified beard-balm entries anywhere in catalog_merged/*.json. Only 2
+  unverified beard-balm clusters: 'unverified/fragrance/stirling-sandpiper-
+  beard-balm' (MISFILED in fragrance — promote/repoint; Sandpiper has 3
+  genuine rows) and 'unverified/aftershave/l-39-oreal-beard-balm' (L'Oreal,
+  not Stirling).
+- 15 verified Stirling POST-SHAVE balm entries exist (aftershave category):
+  Ozark Mountain, Stirling Gentleman, D-503, Frozen Tundra, Stirling Noir,
+  Coconut Lime, Satsuma, Varen, Gin and Tonic, Unscented, South Padre, Lime,
+  Stirling Blu, Stirling Green, Tea Tree. Note: verified post-shave entries
+  exist for scents with ZERO beard-balm rows (Unscented, Ozark Mountain,
+  Stirling Green) — the lines are independent; never fold across them.
+- 76 unverified 'stirling…balm' clusters are mostly multi-product composites.
+- Build order (maker evidence is primary for existence; dataset rows are the
+  attestation): Gentleman (14) → Barbershop (9) → Deep Blue Sea (4) →
+  Sandpiper (3; promote the existing unverified cluster) → Mountain Man (2) →
+  Piacenza / Arkadia / Bergamot Lavender (1 each). All single-author; the
+  catalog has no beard-balm category either — same category decision as
+  (1197) for oils (preshave? skincare? new 'balm'? — beard balm is beard
+  care, not aftershave; do NOT file under aftershave on the post-shave
+  entries' pattern).
+- (1194) side note: I, Rich Moose balm = 0 rows, AMB-notes 0 — no balm
+  involvement; (1194) stays open (oil AMB renders only).
+
+## Method traps (verified by reading the rows)
+- Bare 'Balm' ≠ beard balm: 9,901 aftershave-field bare segments are post-shave
+  balm; 247 notes AMB lines are post-shave (sampled 20/20). Beard balm needs
+  the explicit token or a 'Beard:' label.
+- Composite 'Oil + Balm' segments mis-credit the first scent (Deep Blue Sea /
+  Mountain Man) — OTHER_RE guard + balm-before-oil rule; verify by reading.
+- 'Stirling Black Cherry' / 'Stirling Vanilla Sandalwood' prefix collisions
+  (same FOLLOW guard as the oil census).
+- v1 vs v2 identical totals — the OTHER_RE guard had already neutralized the
+  composite trap; v2's balm-before-oil rule is belt-and-braces.
+- Field counts: aftershave-field Stirling balm 10,521 segments (9,901 bare +
+  615 psb + 5 beard) vs preshave/other-field 173 (18 bare + 119 psb + 36 beard)
+  — the post-shave line dominates the dataset 60:1 in fielded rows.
+
+## Watches (all NO CHANGE vs 2026-12-28 01:06 feeds)
+- (478) B&M 98 products, zero flips (any-variant-available 58/58; the 01:06
+  run's '56' was a first-variant-basis count — flips=0 is the signal).
+- (e) CL 12 products, zero flips; same four 'To Be Discontinued' titles, all
+  available:true, $70/2 oz.
+- WWBW 118 products, 2 available (Bronze Spring $80, Gokopelli $65), zero flips.
+- (756) Stirling: oil line still 36 (from this run's fresh p1–p4 fetch, 850
+  products); balm line 46 (45 scented + sample pack). No formal Stirling
+  watchdiff this run (01:06 saved p1/p2 only); oil count unchanged is the
+  signal.
+
+## New narrow leads spun off
+- (1198) Post-shave balm line census: 60 live products; 15 verified entries
+  exist for scents NOT in the live 60 (D-503, Frozen Tundra, Stirling Noir,
+  Coconut Lime, Satsuma, Varen, Gin and Tonic, South Padre, Lime, Stirling
+  Blu, Tea Tree) — delisted post-shave scents; which live scents lack entries?
+  (Mirror of (1190)/(1196) for the third Stirling balm-adjacent line.)
+- (1199) Beard-balm category decision: no beard-balm category exists; beard
+  balm is beard care, not aftershave — fold into (1197)'s category decision
+  or decide separately (preshave? skincare? new 'balm'?).
+- (1200) pencilneckgeekster → pencilneckco rename confirmation: dataset shows
+  a clean handoff (160 rows → 2021-03-04; 39 rows 2021-03-08 →) with zero
+  overlap and identical templates — one person, but no out-of-dataset
+  confirmation (profile/bio). Low priority; matters only if a validator
+  needs the multi-author call on Gentleman.
+
+## Files
+- c1196_balm_line.json (45 scented balms + sample pack, maker-side)
+- st_p1.json … st_p4.json (fresh Stirling feed, 850 products)
+- c1196_discover.py, c1196_fields.py, c1196_census.py (v1), c1196_census2.py
+  (v2 FINAL), c1196_results.json, c1196_results_v2.json, c1196_amb.py,
+  c1196_1195.py, c1196_verify.py
+- c1196_fetch_watches.py, c1196_watchdiff.py, watches/bm_products.json +
+  cl_products.json + wwbw_products.json

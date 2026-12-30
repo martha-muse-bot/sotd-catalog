@@ -1,0 +1,61 @@
+# (c4-narrow-287) ROTY 2025 — presenter / full scent notes / FredBikes9876 puck route
+# Learner run 2026-11-21 ~03:06 CST. Evidence note.
+
+## Dataset (sotd_2016-2026_full.json; corpus 241,497 rows, max thread_date 2026-11-19 — unchanged)
+- ROTY 2025 soap rows: exactly 2, both already known from the 01:06 run:
+  1. rocketk455 (maker), 2026-11-01, "Summer Break Soaps - ROTY 2025", notes = date only.
+  2. FredBikes9876, 2026-11-12, "Summer Break Soaps - Lather Games - ROTY 2025 - Puck",
+     notes verbatim: "It makes me proud to report that the LG 2025 soap is a winner. It's hard
+     for me to describe. I especially like that the raspberry note is subtle, but present. It's
+     kind of a cologne-like, woody and clean scent. In some ways it feels familiar, but not
+     completely. I am very tempted to take it with me on my mini road trip this weekend."
+- NO other "ROTY 2025" soap-field strings in the corpus (2 authors total).
+- Catalog: NO ROTY 2025 entry of any status (soap.json / fragrance.json checked 2026-11-21).
+  Verified ROTY soaps exist for 2020/2021/2022/2023/2024; 2024 also attested/unverified clusters.
+
+## Scent notes — PARTIAL, firsthand (FredBikes9876, 2026-11-12)
+- Raspberry (subtle but present) + woody + clean / cologne-like. "Feels familiar, but not
+  completely." No other note names a scent component. Full note list unpinned.
+- Parallel, not identity: the 2021 scent was also described "clean woody" (Cedar/Rosemary/
+  Bergamot/Galbanum) — raspberry is the 2025 differentiator; do NOT fold 2025 into 2021.
+
+## Presenter — STILL UNPINNED
+- No dataset row, web search hit, or djudge read names a 2025 presenter. The presenter is
+  named on the tub lid in prior years (steelersroc86 2020+2021; J33pGuy13 2024), so the
+  route is a tub-lid photo: rocketk455's 2026-11-01 SOTD (Reddit thread 1xkukka) and
+  FredBikes9876's 2026-11-12 SOTD (thread 1xu61vi) — neither dataset row carries an image
+  link; a live-browser read of the Reddit threads is the route. Logged as (c4-narrow-290).
+
+## FredBikes9876 puck route — STILL UNPINNED, routes exhausted
+- His full 2026 history was read: regular SBS user (Cannonball Feb 12 + Apr 22, 2026;
+  Steady Jul 27, 2026) but NO note anywhere says how he got the ROTY 2025 puck — no
+  thank-you, no presenter/PIF/maker mention. Web searches (two angles) return noise only.
+- Context, not evidence: the winner u/coco_for_cocoapuffs is a known generous smush-sender
+  (blipsnchitz7 2025-06-24: "Shout out to u/coco_for_cocoapuffs for sending the smoosh...
+  He also sent me my soap for tomorrow"; Low_Key1782 2025-07-29 similar; Just_Bit2698
+  2026-03-30 "Thanks to u/coco_for_cocoapuffs for the soap sample (and razor)!"). Do NOT
+  assert coco sent Fred the puck on this alone. Logged as (c4-narrow-291).
+
+## Winner context (already established 01:06 run; corroborating color this run)
+- coco_for_cocoapuffs's own 2025-06-29 SOTD post is a JOKE self-award: he declares himself
+  winner of Overall LG, ROTY, Self care, FOF, and "Any other challenge I have missed",
+  with a mock "Conflict of Interest Disclaimer". It is a playful pre-announcement, NOT the
+  official awards — the official award is bmac92's list in the djudge LG 2025 awards
+  thread 2025-06-29 ("ROTY - /u/coco_for_cocoapuffs"). Do not cite the joke post as the
+  award source.
+- Maker identity color: Ramjet615 (djudge LG Jun 6, 2025 thread): "Thanks Kyle, for this
+  and all you do for the Wet shaving community, for the kids you teach, and for the custom
+  scents you craft each year for the ROTY of the Lather Games." — confirms rocketk455 =
+  Kyle (first name) crafts the custom ROTY scent EACH YEAR (annual pattern, maker-side).
+
+## BONUS — Arctic August (new challenge, 2026)
+- Census: 40 rows / 5 authors, ALL 2026, first 2026-07-28 (loudmusicboy). August cold-shave
+  challenge (menthol/cooling-focused; tag $Arctic; runs alongside Austere August /
+  Raw Hoggin / Darkwing). loudmusicboy 2026-07-28 addresses "u/coco_for_cocoapuffs, the
+  mad scientist behind Arctic August" — single source, creator attribution = LEAD.
+- socialkittielynx 2026-08-01 opens with "The frozen tundra has woken me from my
+  hibernation... minty, mentholated" — consistent with a cooling challenge.
+
+## Watches (suffix cs) — see watch_diff_cr_cs.txt / watch_details_cs.txt
+## Notes-mining slice >= 2026-11-19: 38 rows, 0 pattern hits. Dataset unchanged.
+## Relic (229): curl x4 HTTP 000 — still DNS-dead (4th check). TTS (260): 000/000 — cert still broken.

@@ -1,0 +1,10 @@
+Scent Descriptions: 45281 vs 45281 chars, sha c6a0591fb584 vs 8b48920a049e -> NO CHANGE
+TFS tfs511_soap: old (False, False, 9257) new (False, False, 9257) -> NO CHANGE
+TFS tfs511_as: old (False, True, 8000) new (False, True, 8000) -> NO CHANGE
+TFS tfs75_soap: old (False, True, 11001) new (False, True, 11001) -> NO CHANGE
+TFS tfs75_as: old (False, True, 6831) new (False, True, 6831) -> NO CHANGE
+StoneField: 376->376 products; Touque SKUs old 6 new 6; added [] removed []
+Touque WC: touque_wc_2026-12-22_18.json 12
+Touque WC: touque_wc_2026-12-22_20.json 12
+AVSC: 39->39 products, any-avail 34->34; titles added [] removed []
+gatsby: f4a7e7b5ec70 -> f4a7e7b5ec70

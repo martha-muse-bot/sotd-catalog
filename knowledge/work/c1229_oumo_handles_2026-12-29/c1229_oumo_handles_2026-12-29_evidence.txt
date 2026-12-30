@@ -1,0 +1,224 @@
+# Run 2026-12-29 ~01:06 CST — (1229) Oumo handle-list audit remainder RESOLVED; (1228) Hybrid Fan RESOLVED; watches [catalog]
+
+## Thread pulled
+Backlog (1229) — pin the six remaining Dec 12 Oumo handle-list items
+(Babel Nebula, Jupiter's Surface, O4 Venus, Passion, Classic, Universe)
+as model vs colorway vs series, with maker-side + dataset evidence each.
+Secondary: (1228) Hybrid Fan maker-side check; standing watches
+(478)/(e)/WWBW/(756)/(1155)/(1092)/(1223)/(1220)/(1224)/(1215); CDX probe
+for (1230).
+
+## Sources used
+- Live Oumo feed curl 2026-12-29 ~01:10 CST: oumoshavingbrush.com/products.json
+  p1–p4 = 592 products (was 593 on 2026-12-28 21:10 — ONE delist, zero adds).
+- Oumo sitemaps live: sitemap.xml (index), sitemap_products_1.xml (593 URLs,
+  lastmod 2026-12-28T23:09:01-08:00 — lags the feed), sitemap_pages_1.xml (40),
+  sitemap_collections_1.xml (85), sitemap_articles_1.xml (64); Carry Says atom
+  (155,945 bytes); Update Log atom via /blogs/update-log-1.atom (the
+  /blogs/update-log.atom URL 404s — the blog handle is update-log-1).
+  NOTE: plain sitemap_products.xml / sitemap_pages.xml etc. 404 — the live
+  sitemap uses the _1.xml suffixed names with from/to params.
+- Maker blog read (browser.open, crawled 2026-12-29 07:12 UTC): "OUMO Fluid Art
+  Shaving Brush Handle – A New Surface Decoration Process Explained"
+  (Carry, Apr 27, 2023).
+- Full-corpus census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20)
+  via c1229_dataset_census.py + c1229_authors.py/.txt + c1229_authors2.py/.txt.
+  DATE FIELD NOTE: rows carry thread_date, not date — the first census run's
+  empty date ranges were a field-name bug, corrected in the author script.
+- Web searches ×3: "Oumo O4 Venus" (only AndImLars's own djudge posts +
+  B&B 4th-gen-synthetic aside); "Passion Warhammer" Oumo (zero relevant —
+  Games Workshop noise only); Lather Games 2026 winner (still Episode 4).
+- CDX probe ×1: HTTP 503 "Temporarily Offline" — (1230) still blocked.
+- Standing watches: B&M/CL/WWBW/Stirling products.json live curl + watchdiff
+  vs c1225 baseline; B&M .js re-sweep (c1229_bm_js_resweep_curl.py, 16 targets,
+  0 fails) + diff vs c1225 JSON; EdT/splash price census.
+
+## Findings — (1229) all six pinned [catalog]
+
+### Babel Nebula — single-author colorway label, NOT a model
+- Dataset: 20 brush rows, ALL ischiapp, one string 'Oumo Brush, Babel Nebula,
+  Sparrow S1, 27x50x115mm, 93g' (2023: 18, 2024: 2). Maker-side: ZERO hits in
+  the live 592-product feed, products sitemap, Carry Says atom, Update Log atom.
+- His brush = Oumo handle (model unnamed in his string) + Sparrow S-1 27mm knot.
+  "Babel Nebula" is his colorway/finish label for the resin pour (his naming
+  habit: cf. 'Oumo 云山 Element Yunshan', 'Fortress L Aurora').
+- NEVER a handle entry; never fold another author's string to it.
+
+### Jupiter's Surface — Fluid Art FINISH, not a model
+- Maker blog (Carry, Apr 27, 2023, "New process fluid art make the surface
+  of Jupiter possible"): Fluid Art is Oumo's decorative process (encountered
+  end-2022, perfected over ~6 months; "highest colour saturation currently
+  achievable"; any colour/pattern possible; full customization planned).
+  Closing line: "We can finally make the surface of Jupiter." Jupiter = a
+  planet-surface PATTERN the process makes possible.
+- Dataset: 26 Oumo rows, ALL FredBikes9876, ALL 2026, 'Oumo Jupiter's Surface
+  w/ ST2 Synth Fan' = a handle (model unnamed) with the Jupiter-surface Fluid
+  Art finish + ST-2 knot. Other "Jupiter" strings are other makers
+  (Declaration Black Jupiter ×~20, Farvour "Eye of Jupiter" ×10) — never fold.
+- Fold rule: "Jupiter's Surface" in Oumo context = Fluid Art finish attribute;
+  the knot is ST-2.
+
+### O4 Venus — fold rule settled; the "O4" token itself stays UNPINNED
+- Dataset: 202 brush rows, ALL AndImLars, 'Oumo O4 Venus SHD Badger Brush
+  26MM' ×173 / '... 26 MM' ×29 (2022: 3, 2023: 109, 2024: 78, 2025: 12) +
+  ONE 'Oumo 04 Venus SHD Badger Brush 26mm' — the O4/04 spelling flip shows
+  it is HIS label, not a maker code. His notes never mention O4/Venus; his
+  only other brush string is a Van Der Hagen synthetic.
+- Web: only his own djudge posts (Jun 2024, Jun 2025 Lather Games) — no
+  second owner, no maker page. Maker-side: zero "O4" products in the live
+  feed (the 'o4' substring hits are CDN-URL false positives).
+- Venus itself IS a maker handle model — body copy on every Venus listing:
+  "Venus is one of the earliest handle shapes of OUMO. Classic shape with a
+  lot of soft lines, which reminds me of the goddess Venus." 42×65mm,
+  hole 23/24–29/30mm. Dataset Venus: 539 brush rows / 10 authors.
+- Fold: "O4 Venus" → Venus handle + SHD badger 26mm knot; "O4" never a
+  model/variant entry. Residual: what O4 means to AndImLars (his 4th Oumo?
+  an inventory code?) — unpinned, single-author, no live route.
+- B&B aside (not a resolution): Oumo sold a "4th gen synthetic" knot ~2020
+  (B&B 573521 p.5) — but AndImLars's brush is SHD BADGER, so O4 ≠ 4th-gen
+  synthetic. Do not cite the B&B thread for O4.
+
+### Passion (Warhammer) — single-author colorway label
+- Dataset: 108 brush rows, ALL Environmental-Gap380, 'Oumo Passion Warhammer
+  29mm 5th Anniversary Fan' + variants (2022: 10, 2023: 23, 2024: 24,
+  2025: 14, 2026: 37). CORRECTION to the 23:06 run's two-author reading:
+  JohnB413's 12 'passion' rows are "Passionate Pink" (Brad Sears Magistrate /
+  M&F 2XL), NOT Oumo — Passion Warhammer is single-author.
+- Web: zero relevant hits for "Passion Warhammer" (Games Workshop noise only).
+  Maker-side: zero "Passion" titles in the feed.
+- The "5th Anniversary" half IS maker-confirmed: '5th Anniversary Special
+  Edition Handtie badger knot' (created 2022-04-18, 400 pieces, "Finest two
+  band... closest to the touch of the last century", 23–29mm bulb/fan
+  $20.40–$34.00) — his 29mm Fan is a listed variant.
+- Fold: "Passion Warhammer 29mm 5th Anniversary Fan" = Warhammer handle
+  ("Passion" = EG380's resin-colorway label) + 5th Anniversary knot 29mm Fan.
+  Residual lead (1232): CDX/Wayback check for a retired 2022 "Passion"
+  Warhammer listing when IA recovers — would promote the colorway to
+  maker-attested.
+
+### Classic — the plain solid-color SERIES, not a model
+- Maker-side: tag 'Classic' on exactly 48 live products = the Ivory White +
+  Classic Black colorway handles across ~20 models; Update Log 2025.3.26
+  "OUMO-Classic Series" (collection oumo-classic-series-shaving-brush-handles);
+  "Classic Barber Handles" collection. "Classic Black" = black-resin colorway
+  (bulk created 2025-03-20 across models; earlier instances 2022–2023);
+  "Ivory White" = the white plain colorway.
+- SEPARATE: "Classic Honeycomb" IS a handle model (created 2026-02-04, two
+  colorways 'Weave Through' + '紫气东来', own collection, Update Log 2026.2.5
+  item 1). "Exceed-壹/贰/叁/肆/伍-Classic" = numbered Exceed versions in
+  Classic Black (壹 created 2022-04-18 — the earliest "Classic" title).
+- Poster strings: landreth01 'Oumo Classic New Gen Synthetic 24mm' ×139
+  (2020: 30, 2021: 100, 2022: 9) = plain-series handle + his "New Gen
+  Synthetic" knot descriptor (no maker "New Gen Synthetic" product —
+  author-scoped); ischiapp 'Oumo Classic White, Brown Tip Synth,
+  30x50x115mm, 83g' ×55 (2022: 11, 2023: 31, 2024: 13) = plain-series handle
+  in white ("Classic White" = his name for Ivory White) + brown-tip synthetic
+  knot descriptor (no maker product).
+- Fold rule: bare "Oumo Classic ..." = plain-series handle (model unspecified),
+  knot per the string; never a "Classic" handle-model entry. The 23:06
+  "Classic = a SERIES" line is REFINED (series = plain solid-color handles).
+- Residual lead (1233): landreth01's 2020 rows predate the 2022 "Classic"
+  titles — early plain-handle naming vs his shorthand; low value, CDX route.
+- Collection products.json endpoints return empty replies (curl 52) — the
+  collection contents were NOT read; the tag census + Update Log carry the
+  series pin.
+
+### Universe — cross-model resin COLORWAY
+- Maker-side: exactly one feed listing, 'Compass - Glaze - ‘Universe’ Hybrid
+  shaving brush handle' (created 2026-04-09).
+- Dataset: 53 Oumo rows / 2 authors, ALL 2026 — nofun ×43 'Oumo Warhammer
+  Universe ST-2' (Warhammer handle + Universe colorway + ST-2 knot) and
+  igord ×10 'Oumo Element, Universe' (Element handle + Universe colorway).
+  Same colorway name spans ≥3 handle models (Warhammer, Element, Compass-Glaze).
+- "Universe" = resin colorway (galaxy/starfield pour), never a model.
+  Declaration "Universe Superstructure" (3 rows) is a different maker — never fold.
+
+### (1228) Hybrid Fan — RESOLVED: maker-side knot shape
+- Sparrow S-1 body copy: "Sparrow S-1 Hybrid Fan Shaving Brush: Reinventing
+  the Classic". ST-1 body copy: "Custom hybrid FAN/Bulb shapes optimized for
+  tactile feedback". Hybrid Fan = Oumo's hybrid fan/bulb knot shape, used by
+  S-1 and ST-1.
+- Dataset: ZERO Oumo "Hybrid Fan" strings (all 39 brush rows are Rick Montalvo
+  Black Wolf 2020, one author, ohyeahyesmaam). Maker-side only; watch for
+  first dataset attestation.
+
+### Kirin refinement (from the 23:06 correction)
+- TWO knot products: 'Kirin' (created 2024-03-27) and 'Kirin-2' (created
+  2025-05-29), both natural super badger, $82.20. Body copy: "'Kilin' is an
+  ancient auspicious animal in China..." (maker typo 'Kilin' — quote as-is,
+  do not silently correct). Carry Says atom: "Kirin: untreated, same grade as
+  Emperor. Soft and smooth with subtle natural grit."
+- New lead (1235): dataset census Kirin vs Kirin-2 strings (do posters
+  distinguish the generations?).
+
+### Oumo feed churn — first observed delist (new lead 1234)
+- Feed 593 → 592 between Dec 28 21:10 and Dec 29 ~01:10 CST: ONE delist,
+  zero adds — 'Compass - Glaze - ‘Ocean’ Hybrid shaving brush handle'
+  (created 2026-04-09, was available). Sitemap still lists 593 URLs
+  (lastmod 2026-12-28T23:09:01-08:00) — sitemap lags the feed.
+- Watch whether Compass-Glaze 'Universe' and siblings follow, and whether
+  the count moves again. Also noted: Dec 22 creation wave (Ming-Dougong
+  series + Venus/Pandora/Destiny colorways) and Dec 24 OUMO Lab Cerberus
+  brushes (29 knot-option listings, incl. Kirin in the knot menu).
+
+### OUMO Chronicles — maker timeline page (new lead 1236)
+- oumoshavingbrush.com/pages/oumo-chronicles (search-result read only, not
+  yet read in full): founded late 2017 as a material specialist; badger
+  grading redefinition (Manchuria/ACE/Tyrant); 2022 Lotus series + Tyrant/
+  Emperor benchmarks; 2023 Origin Series (50/yr); 2024 Liuli Series; 2026
+  knots Epoch, Elixir, X-1, Zhuque + ST-3 chain-controlled.
+- Dataset census for the 2026 knots: Epoch 0 brush rows (3 all-field, other
+  contexts), Elixir 0 brush rows (721 all-field, other products), X-1 0 brush
+  rows (66 all-field), Zhuque 0 rows anywhere — maker-side only so far.
+  New lead (1231): watch for first dataset attestation of Epoch/Elixir/X-1/Zhuque.
+
+## Watches [catalog]
+- (478) B&M 98/55, ZERO flips vs c1225, shared updated_at
+  2026-12-29T02:08:30-05:00 (another bulk touch).
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all $70/2 oz; Confluence $75, La Petite Prairie $75.
+- WWBW 118/2 (Bronze Spring, Gokopelli). (756) Stirling 850, ZERO flips.
+- (1223) EdT repricing: ZERO store-wide price changes; Leviathan EdT holds
+  $59.99, other eight EdTs $49.99, all 18 splashes $24.99 — still a
+  single-product rise ~15h on.
+- (1220) B&M .js re-sweep 16 targets, 0 fails, none qty>0 — deltas vs 23:06
+  (~2h): Seville −61→−63 (−2), Cheshire −18→−19, Spice −22→−23,
+  Waves −13→−14, Bay Rum −16→−17, package-protection Tier 2 −1664→−1665;
+  all else SAME. Seville deceleration: −31/2h → −3 → −4 → −1 → −1 → −1 → −2.
+  Rush continues at a trickle.
+- (1224) orderable-zero-stock still 14; none flipped to deny; none qty>0.
+- (1215) no new Stirling sellout.
+- (1092) LG 2026 winner still unpinned (podcast still Episode 4, Oct 27, 2026).
+- (1230) CDX still down (Temporarily Offline, HTTP 503) — retired-listing
+  legs (Sparrow handle, "Passion" Warhammer, early "Classic") all still blocked.
+
+## Method notes
+- The watchdiff/.js scripts hardcode OLD to an older run's dir; this run
+  re-pointed OLD to c1225 (the previous run) before diffing — the 23:06
+  stale-baseline trap is now a standing check: always verify the OLD path
+  matches the immediately previous run.
+- The .js resweep script writes its output to the inherited filename
+  c1223_bm_js_resweep.json inside the current run dir — confusing but
+  harmless; the diff vs c1225 JSON is what matters.
+- Dataset census scripts must use thread_date, not date (rows have no 'date'
+  key); created_utc epoch seconds sliced as [:4] give nonsense years.
+- Oumo collection products.json endpoints return empty replies (curl 52);
+  collection contents are NOT fetchable that way — use the tag census in
+  products.json + the Update Log instead.
+
+## Files in this run's work dir
+knowledge/work/c1229_oumo_handles_2026-12-29/
+  c1229_oumo_handles_2026-12-29_evidence.txt (this file)
+  c1229_fetch.py/.txt, c1229_oumo_audit.py/.txt, c1229_dataset_census.py/.txt,
+  c1229_authors.txt, c1229_authors2.txt, c1229_feed_focus.txt,
+  c1229_feed_tags.txt, c1229_2026knots.txt
+  oumo_products_p1..p4.json, oumo_sitemap.xml, sitemap_products_1.xml,
+  sitemap_pages_1.xml, sitemap_collections_1.xml, sitemap_articles_1.xml,
+  carry_says_atom.xml, blogs_update-log-1.atom
+  (No coll_*.json files exist — the three collection products.json fetches
+  returned curl 52 empty replies and wrote nothing; the failure is recorded
+  in the fetch log above and in the Method notes.)
+  c1229_watchdiff.py/.txt, c1229_edt_splash_prices.py/.txt,
+  c1229_bm_js_resweep_curl.py/.txt, c1223_bm_js_resweep.json (new state)
+  watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json … st_p4.json

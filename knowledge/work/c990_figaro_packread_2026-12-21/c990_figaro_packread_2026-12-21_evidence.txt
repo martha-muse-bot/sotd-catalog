@@ -1,0 +1,112 @@
+Run 2026-12-21 ~10:06 EST — (988) Figaro pack-photo read; (989) SUPER NOVA resolved
+Thread: backlog (988) — CAOLA maker attribution for the Szuper Figaro blade via the
+downloaded pack photo; (989) — sibling "SUPER NOVA" blade in the same museum.
+Run dir: knowledge/work/c990_figaro_packread_2026-12-21/
+
+SOURCES
+1. Museum pack photos, Figaro object 3406275 (all three images read visually this run):
+   - Image 1 (quell 2799667, figaro-borotvapenge-...-842529.jpg, 6000x4000, already
+     saved 2026-12-21 08:06 as c988 figaro_blade_pack.jpg).
+   - Image 2 (quell 2799668, ...-037369-3.jpg, 800,565 bytes, HTTP 200) and image 3
+     (quell 2799669, ...-192755-4.jpg, 1,915,619 bytes, HTTP 200) — downloaded this
+     run from the museum-digital JSON API
+     (global.museum-digital.org/object/3406275?output=json, read live 2026-12-21
+     15:07 UTC). Full JSON saved as obj3406275.json.
+   - Visual read (image 3 is the sharpest): blue paper pack, "SZUPER" in gold
+     capitals across the top, "Figaro" in large cream serif letters, gold underline
+     rule. NO maker name, NO CAOLA imprint, NO other text on the visible face.
+     All three images show the SAME front face (two angles); the reverse and the
+     blade itself are NOT photographed.
+   - JSON record: inventory 2025.17.4.; object_relation_people EMPTY, object_events
+     EMPTY — the museum's own record carries NO maker and NO date field at all,
+     so the "museum maker field" route for (988) is exhausted too.
+2. SUPER NOVA object 2132774 — JSON API read live this run
+   (global.museum-digital.org/object/2132774?output=json, HTTP 200; saved as
+   obj2132774.json). Verbatim record:
+     Inventory: KHM_T_2018.2.65.
+     Description: "Téglalap alakú borotvapenge szürke kék papírcsomagolásba fekete
+       felirattal \"SUPER NOVA\"." (= Rectangular razor blade in grey-blue paper
+       packaging with black lettering "SUPER NOVA".)
+     Material: "Fém, papír / gyáripari" (= metal, paper / factory-made).
+     Dimensions: Sz: 2,5 cm H: 4,7 cm (identical to the Figaro pack).
+     Last update: 2026-03-14 08:42:18.
+     Event (type "Was used", certain): person Kiss Imre (borbély) (1919-2003) —
+       a barber; place Öcsöd (46.90 N, 20.39 E); time 1951-2000.
+     No maker named anywhere in the record.
+   - Both photos downloaded + read visually this run (supernova_borotvapenge-655028.jpg,
+     supernova_borotvapenge-655028-2.jpg; 6000x4000 each, HTTP 200):
+     Front: two-tone pack — cream upper band "SUPER", dark teal lower band "NOVA",
+     black serif capitals. Reverse (envelope-style wrapper): "DON'T WIPE THE BLADE!"
+     in black serif capitals (English-language care instruction on a Hungarian
+     blade pack), small "OFFSET" printer's mark, handwritten museum accession
+     "2018.2.65.T" in blue ink. NO maker name on either face.
+3. Dataset census (this run, sotd_2016–2026_full.json, 242,884 rows):
+   - blade-field "nova": 1 hit — MalthusTheShaver's JOKE string (WAA Peather Supra
+     "9 volt battery... Mach 3.2... YMMV, WAA disclaims any liability for death"),
+     NOT a SUPER NOVA blade. Zero genuine SUPER NOVA blade strings.
+   - notes-field "super nova"/"supernova": 9 hits — all "Champagne Supernova"
+     (Oasis song) references. Zero blade mentions.
+   - (Figaro blade census unchanged from the 08:06 run: zero blade-field hits.)
+4. museum-digital search API for "borotvapenge" — HTML only, no JSON output
+   (search_borotvapenge.json is the HTML search page; route not usable from text
+   fetch). No further museum cross-check done this run.
+
+FINDINGS (established unless noted)
+- (988) NARROWED, NOT resolved — the pack-photo route is exhausted NEGATIVE:
+  all three Figaro pack photos show only the front face ("SZUPER" / "Figaro" /
+  gold rule) with no maker imprint; the museum JSON record has no maker or date
+  field at all (people/events empty). The CAOLA attribution for the blade stays
+  LEAD-grade only. Remaining routes: a Hungarian trademark/register entry for
+  "Figaro" blades, or an unwrapped-blade etch photo (new lead 990). Do NOT cite
+  the pack photos as maker evidence — they are evidence of ABSENCE on this face
+  only; the unphotographed reverse could still carry an imprint.
+- (989) RESOLVED — SUPER NOVA is a REAL Hungarian vintage DE blade brand
+  [catalog]: museum artifact (same museum, object 2132774, inventory
+  KHM_T_2018.2.65) + provenance (barber Kiss Imre of Öcsöd, used 1951–2000) +
+  both pack faces photographed and read (front "SUPER NOVA" two-tone; reverse
+  "DON'T WIPE THE BLADE!" + OFFSET printer's mark). Format DE (2.5 x 4.7 cm =
+  paper-wrapped DE blade dimensions, identical to the Figaro pack). Maker
+  UNPINNED — no maker name on either pack face or in the record. Era: used
+  1951–2000 is the OWNER's lifetime window, not a production bracket — do not
+  cite it as the blade's production dates. Catalog: NO entry owed — zero genuine
+  dataset strings (blade-field 0/242,884; the one "nova" hit is a joke string).
+  Future "Super Nova" blade strings fold to a future blade/super-nova entry,
+  never into any Figaro entry and never into the Oasis-song notes. The English
+  "DON'T WIPE THE BLADE!" instruction is a pack fact, not a maker signal (do not
+  infer export/licensed production from it alone).
+- Method note: museum-digital's ?output=json endpoint returns the full record
+  INCLUDING image filenames and the (empty) maker/date/event fields — it is a
+  first-class route for museum objects, cheaper than page reads, and it exposes
+  which photos exist (the Figaro object has 3 images, all front-face; the
+  SUPER NOVA has 2, front + reverse). Always pull the JSON before assuming a
+  photo set is complete.
+
+WATCHES (all live fetches 2026-12-21 ~10:06 EST, HTTP 200; diff vs c988
+2026-12-21 08:06 feeds; script c990_watchdiff_2026-12-21.py + output .txt;
+raw feeds in watches/)
+- (478) B&M — TWO FLIPS, RESTOCK: Spice Aftershave Splash False -> True AND
+  Seville Aftershave Splash False -> True (both $24.99). 90 products,
+  any-avail 44->46, all-avail 42->44. Ubrique splash still AVAILABLE $24.99.
+  Storefront now 46/90 available (was 45 as of Dec 19: Spice sold out Dec 15,
+  Seville Dec 18 — both back ~Dec 21). This is a restock, not a sell-out.
+- (756) Stirling NO CHANGE: 850 products, any-avail 817->817, all-avail
+  803->803; zero flips. Goron Spice soap/splash/balm/EdT IN STOCK, bath sold
+  out; BF2026 baths 5 out / 4 in; discontinued-tag set stable at 8.
+- (e) CL NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash still
+  delisted (MISSING from feed).
+- (846) Scent Descriptions visible text byte-identical (45,281 chars).
+- (840) Northumbria/Lampasas still ABSENT.
+- (919) 5.11 soap OutOfStock / AS InStock; (925) 75th soap InStock / AS
+  OutOfStock — all unchanged (La Barberia canonical labarberiashop.com).
+- (961) gatsby.sg NO CHANGE: shaving page byte-identical to the Dec 20/08:06
+  capture (31,841 bytes; cmp identical); still prints gel 185g.
+- Dataset: no new pull (2026 file 18,884 rows, max 2026-12-17; total
+  242,884 rows).
+
+REPORTING: Routine learning — no report. The (988) narrowing is a negative
+pack-photo result (attribution stays lead-grade) and the (989) resolution
+settles a named backlog item with zero dataset strings and no entry owed;
+the B&M restock is a routine watch flip, recorded in the knowledge files.

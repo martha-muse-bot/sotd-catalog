@@ -1,0 +1,105 @@
+# (c4-narrow-409) Barbiere di Figaro current status — evidence note
+Run 2026-11-25 ~21:06 CST. Thread: BdF current status (barbieredifigaro.nl live/selling?).
+
+## Live site read 2026-11-25 (curl, HTTP 200 throughout)
+- barbieredifigaro.nl is LIVE and trading (OpenCart shop, Dutch). Sells other brands
+  (Clubman, Proraso, TFS, Figaro Monsieur Gold) — the RETAILER is alive.
+- House-line soap category "Scheerzeep BdF" (path=60_61): EMPTY — "Er zijn geen producten
+  in deze categorie." No BdF soap product remains listed.
+- House-line balm category "Aftershave balms BdF" (path=60_74): 4 products, all
+  "Op voorraad" (in stock), all €12,95 -> €9,71 (25% off):
+  - Distinto 100 ml (product_id=1377, model SCHASBBDFDIST100) — "heerlijk klassiek en fris"
+  - Esclusivo 100 ml (1374, SCHASBBDFESCL100) — "heerlijk exclusief en luxe... Nieuwe formule!"
+  - Mistero 100 ml (1375, SCHASBBDFMIST100) — "een zeer speciale, bijzondere geur"
+  - Raffinato 100 ml (1376, SCHASBBDFRAFF100) — "de zeer bijzondere amandelgeur... Nieuwe formule!"
+- Clearance bundle product_id=1784 "TFS en BdF Aftershave Balms": "Wij ruimen de
+  aftershavebalms van TFS en BdF op! Normale prijs € 11,95 of € 12,95 per stuk, nu, met
+  kwantumkorting slechts € 5,- per stuk! De resterende voorraad is beperkt"
+  ("We're clearing out the TFS and BdF aftershave balms... remaining stock is limited").
+  => The balm line is in CLEARANCE, not yet delisted. The soap line is GONE.
+
+## Wayback bracket for the soap line (CDX, 32 captures 2016-03-19 -> 2026-01-16)
+Category path=60_61 contents by capture (count line "Weergeven 1 t/m N van in totaal N"):
+- 2019-08-25: 8 products — Dieci; Classico II 150 ml; Distinto 150 ml; Esclusivo II 150 ml;
+  Mistero II 150 ml; Quattro II; Quintetto; Raffinato II 150 ml.
+- 2021-01-26: 12 products (count line; 14 BdF names appear on the page — two are
+  featured-module extras, so the exact 12 are unpinned). Names on the page: Dieci;
+  Scheerset BdF I/II (shaving sets); soap+balm combos for all five scents
+  (Esclusivo, Mistero, Raffinato, Classico, Distinto); the five II-generation soaps;
+  Quintetto. (Quattro II absent from this page's names — possibly a featured omission,
+  not a delist; do not cite.)
+- 2023-09-29: 3 products — Distinto soap, Esclusivo II, Mistero II (Classico II and
+  Raffinato II gone by Sep 2023; Distinto balm also present as featured).
+- 2024-05-18: 1 product — Distinto soap only ("De allernieuwste scheerzeep van Barbiere
+  di Figaro" = the very newest BdF soap).
+- 2025-01-25 / 2025-04-07 / 2025-08-15: EMPTY ("Er zijn geen producten in deze categorie").
+- 2025-11-07 / 2026-01-16: 1 product again — Distinto soap, in stock, €16,95 -> €12,71.
+- LIVE 2026-11-25: category empty; Distinto soap product_id=1262 returns HTTP 404
+  "Product(en) niet gevonden!".
+=> Soap delist brackets: Classico II / Raffinato II gone by 2023-09-29 (last seen 2021-01-26);
+   Esclusivo II / Mistero II gone by 2024-05-18; Distinto soap gone (2024-05-18, 2025-01-25],
+   re-listed (2025-08-15, 2025-11-07], finally delisted (2026-01-16, 2026-11-25].
+
+## Set products (Wayback product pages, 2019-08-25 capture)
+- Dieci (1378): "Alle 5 geweldige soorten scheerzeep in de nieuwe luxe pot en alle
+  aftershavebalms met de nieuwe formule!" — 5 soaps + 5 balms = 10-piece set.
+- Quattro II (1118): "Alle 4 geweldige soorten scheerzeep in de nieuwe luxe pot!" — 4-soap set.
+- Quintetto (1263): "Alle 5 geweldige soorten scheerzeep in de nieuwe luxe pot!" — 5-soap set.
+=> The five BdF soap scents are Classico, Distinto, Esclusivo, Mistero, Raffinato
+   (the "II" generation = new luxury jar + new formula). No sixth scent.
+
+## Distinto soap product page (Wayback 2026-01-16 capture, product_id=1262)
+- In stock, €16,95 -> €12,71. Description (maker-attested TFS production):
+  "De allernieuwste scheerzeep van Barbiere di Figaro, de Distinto! ... Natuurlijk
+  exclusief geproduceerd door Tcheon Fung Sing, gemaakt met de beste ingrediënten."
+  Label transcription: "BARBIERE DI FIGARO SAPONE CON OLIO DI NOCCIOLA FRAGR. DISTINTO
+  2016 PIRAMIDE OLFATTIVA TESTA SALVIA, RESINE CUORE PETIT GRAIN YLANG TABACCO WOOD
+  FONDO BETULLA MUSK FAMIGLIA OLFATTIVA: AROMATICA-LEGNOSA" — Distinto launched 2016;
+  notes: head sage + resins; heart petit grain, ylang, tobacco, wood; base birch, musk;
+  aromatic-woody family. Ingredients incl. sweet almond oil (PRUNUS AMYGDALUS DULCIS OIL).
+
+## CORRECTION: "Italian Fern" is NOT a BdF scent
+- The 17:06 run listed Italian Fern among the BdF scents (from B&B 346381's "the BdF
+  soaps are the same as the TFS soft soaps with different scents" — no scent list in
+  that quote). Evidence now:
+  (a) NO BdF listing ever carried Italian Fern — the 2016–2026 category captures show
+      only Classico/Distinto/Esclusivo/Mistero/Raffinato (+ sets); the live site's
+      searches for Classico / Italian Fern return no BdF product.
+  (b) The dataset's ONE "Italian Fern" row (2019-07-18) attributes it to TFS directly:
+      soap "Tcheon Fung Sing Italian fern" + aftershave "Tcheon Fung Sing Italian fern".
+  => Italian Fern = a TFS scent, never a BdF scent. The BdF scent list in lineages.md
+     (17:06 run), product_aliases.md, product_lines.md, glossary.md Figaro entry is
+     CORRECTED by this run's addenda: five scents, no Italian Fern.
+
+## Dataset census (full corpus, 242,124 rows, max thread_date 2026-11-24)
+- mistero 0, esclusivo 0, raffinato 0, distinto 0, "barbiere di figaro" 0.
+- "bdf" 43 rows — ALL false positives (URL fragments: imgur "wdBdFTD", "BDF6", "Vppbdf").
+- "classico" 169 rows — false positives (A&E Barbiere Classico, B&M Fougère Classique, etc.;
+  not BdF — no BdF Classico soap string identified).
+- "italian fern" 1 row — the TFS row above (2019-07-18).
+=> Zero genuine BdF house-line strings in the whole dataset. No BdF entries owed.
+   (Unchanged from the 17:06 run; the "bdf 8 rows" figure there was a field-scoped count,
+   the 43 here is whole-row — same conclusion.)
+
+## Verdict
+- (c4-narrow-409) RESOLVED [catalog]: retailer ALIVE; house SOAP line DEAD (last product
+  delisted (2026-01-16, 2026-11-25]; the five scents + sets mapped; TFS manufacture
+  maker-attested on the Distinto page); house BALM line in CLEARANCE (4 scents in stock
+  at 25% off + €5 bundle) — watch for delisting. Italian Fern corrected to TFS.
+- Catalog: no BdF entries owed (zero dataset strings); validators must NOT cite the
+  live shop for BdF soap evidence (gone) — use the Wayback captures listed above.
+- New narrow leads: (417) BdF balm delist watch (4 balms + bundle — completion = 404s);
+  (418) BdF "II" generation launch date (when did the luxury-jar/new-formula generation
+  replace the original? bracket via 2016–2019 captures); (419) BdF Quattro II contents
+  (which 4 of the 5 scents?); (420) Eric's surname / shop founding date (about page).
+
+## Files
+- Live reads: /tmp/bdf_home.html, /tmp/bdf_search_*.html, /tmp/bdf_cat_soap.html,
+  /tmp/bdf_cat_balm.html, /tmp/bdf_prod_13{74,75,76,77}.html, /tmp/bdf_prod_1784.html,
+  /tmp/bdf_prod_1262_live.html (404).
+- Wayback: knowledge/work/c409_cdx_soapcat.json (32 captures),
+  knowledge/work/c409_soapcat_20190825123911.html, ...20210126122641.html,
+  ...20230929041120.html, ...20240518010308.html, ...20250125000029.html,
+  ...20250407023517.html, ...20250815095331.html, ...20251107034452.html,
+  ...20260116160354.html; /tmp/bdf_prod_1262_wb.html, /tmp/bdf_prod_1378_2019.html,
+  /tmp/bdf_prod_1118_2019.html, /tmp/bdf_prod_1263_2019.html.

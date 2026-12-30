@@ -1,0 +1,113 @@
+# Evidence note — (790)/(783) RSC + BM3DC — expoqeteer's DIY brushes
+Run 2026-12-24 ~12:06 EST. Thread pulled: backlog (790) (expoqeteer's other
+posts/notes for an RSC gloss) + (783) (RSC identity). Census scripts/outputs in
+this directory: c1090_rsc_census.py/.txt, c1090_expoq.py/.txt,
+c1090_expoq2.py/.txt, c1090_expoq3.py/.txt, c1090_bm3dc.py/.txt,
+c1090_expoq4.py/.txt; watch diff c1090_watchdiff.py/.txt; raw feeds
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json.
+
+## Dataset (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20)
+
+- Corpus-wide "RSC" in ANY text field: exactly 3 rows.
+  - 2017-08-10 + 2017-08-15, Greyzer, notes field: "my RSC cream" /
+    "Finally the RSC-cream is finished" = Real Shaving Co. cream (the Dec 15
+    run's correction stands; NOT the brush maker).
+  - 2026-10-31, expoqeteer, brush field only: `RSC - "The Traveler" - 26 mm
+    AP Shave Co G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard
+    18 mm Timberwolf, ...` (P-25 pipe composite; the trailing prose is a
+    travel-brush discussion, not a third brush).
+- "BM3DC" corpus-wide: exactly 2 rows, both expoqeteer:
+  - 2026-07-18 + 2026-07-19: `BM3DC - The Traveler / 25 mm Mühle STF`
+    (notes are bare "Join us July" stubs — no gloss).
+- "The Traveler" in brush field: 9 rows — Elemonator23 2021 Omega Boar
+  Traveler (different product); igord 2026 ×5 "Trotter Traveler Nacre STF++"
+  (Paul Trotter's Traveler model — DIFFERENT product, see trap below);
+  expoqeteer 2026-07-18/19 (BM3DC) + 2026-10-31 (RSC).
+- "On the Road Again" in brush field: exactly 1 row (the 2026-10-31 composite).
+- expoqeteer: 451 rows, 2024-09-12 → 2026-10-31. Zero "RSC"/"BM3DC" in his
+  notes outside the brush field; zero "MakerWorld"/"Printables"; "Red's" ×2
+  (both about the LEGO minifig, not a brand); no Etsy/shop/sell gloss for
+  either label. Oct 2026 = 32 rows (Lather Games EoLG series); the RSC row is
+  the last of the month.
+
+## The gloss — full notes field, 2026-10-31 row (thread 1xk2iar, verbatim)
+
+- The post is co-signed "~ Red & Expoqeteer". "Red" is expoqeteer's LEGO
+  spaceman minifig narrator (Oct 25 note: 3.1 g, 4 cm tall, brother "Slim"
+  3.2 g; expoqeteer has been "into LEGO forever" and into 3D printing for
+  the last year on a Prusa Core One+; "designing shave gear for himself").
+- "On the Road Again": "inspired directly by Red... made up entirely of LEGO
+  pieces from my childhood... I ended up putting a bunch of LEGO wheels and
+  wheel parts on an axle... The 25 mm Mühle STF knot fit perfectly in the
+  wheel hub on the top." Imgur album: imgur.com/a/on-road-again-IN4GuaX
+  (text fetch blocked by policy this run; album read = live-browser route).
+- "The Traveler": "a brush that I've been working on for several months...
+  Thus was born a crazy idea (and one of the motivations for getting a 3D
+  printer) — I would design and print a brush in which the knot collapses
+  into its own handle like the Mühle, but also accepts full-size 26 or 28 mm
+  knots. After twenty-two iterations, The Traveler was created. Give the knot
+  a quarter turn and it comes out of the top of the handle. Remove the bottom
+  cap, align the knot with the slots in the bottom of the handle, and slide it
+  into the brush handle. Put the cap back on and you're ready to travel!"
+  Videos: i.imgur.com/jExMuGc.mp4 (iterations), i.imgur.com/kgt3iK3.mp4
+  (The Traveler). "Since it's a full-size 26 mm knot, it lathers perfectly."
+- P.S.: "if having two brushes DQs us for the special challenge, then please
+  just consider 'The Traveler' as our official 'Make a Brush' entry" —
+  Lather Games 2026 "Make a Brush" special-challenge entries.
+
+## Verdicts
+
+- (790) RESOLVED: expoqeteer's other posts were read — the Oct 31 note IS
+  the gloss. Both RSC brushes are expoqeteer's own DIY one-offs, not a
+  retail maker's products. Real Shaving Co. + Russell's Shave Club stay
+  RULED OUT for the brush usage (Dec 15 verdict confirmed firsthand).
+- (783) RESOLVED as DIY-label, expansion UNPINNED: RSC is expoqeteer's own
+  label for his DIY brushes (July label BM3DC → October label RSC; the
+  Traveler carried both). NEITHER expansion is attested anywhere:
+  no maker gloss, no web hit (2 search rounds: "BM3DC" hits are the
+  block-matching/3D-filtering denoising algorithm — a search-pollution trap;
+  "RSC" + Traveler = zero), no second author, no shop/listing. "RSC = Red's
+  Shaving Co." is a PLAUSIBLE GUESS ONLY (Red narrates the posts) — never
+  cite as established. "BM3DC" decode guesses (Brick/Minifig + 3D Creations)
+  are likewise guesses only.
+- Knot note: the Traveler changed knots between labels — 25 mm Mühle STF
+  (July, BM3DC) → 26 mm AP Shave Co G5C (October, RSC); the Oct note says
+  the design accepts 26 or 28 mm knots. Same design lineage, later
+  iteration; the knot is an attribute, never the identity.
+- Catalog: P-19 — no entry owed for either brush (single-owner DIY
+  one-offs; LEGO + 3D-printed, no retail channel). Zero catalog brush
+  entries mention traveler/BM3DC; no bare-RSC entry exists
+  (catalog_merged/brush.json, 8,756 entries, checked 2026-12-24).
+- TRAPS: bare "Traveler" is three-way ambiguous — Trotter Traveler (igord,
+  retail model) vs expoqeteer's The Traveler (DIY) vs Omega Boar Traveler
+  (2021, Elemonator23). "RSC" is three-way ambiguous corpus-wide — Real
+  Shaving Co. cream (Greyzer 2017) vs expoqeteer's DIY label (2026) vs
+  Russell's Shave Club (ruled out for brushes; never a brush reading).
+
+## Remaining routes (new leads)
+
+- (1090) RSC/BM3DC expansion — ask expoqeteer, or a future gloss in his
+  posts; the imgur "On the Road Again" album description read is a
+  live-browser route (imgur blocked for text fetch this run).
+- (1091) Lather Games 2026 "Make a Brush" challenge — did expoqeteer's
+  Traveler place/win, and did any other entrant's DIY brush get a label
+  worth recording? (LG results post route.)
+
+## Watches (all NO CHANGE vs 2026-12-24 ~10:06 snapshots)
+
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, zero flips
+  (Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum
+  still out $1.49). NOTE: first curl attempt this run hit a 403
+  "Verifying your connection..." challenge page on all four Shopify feeds;
+  retry with a Firefox UA returned HTTP 200 clean — transient challenge,
+  not a block. Do not cite a 403 as a delist.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true,
+  $70/2 oz.
+- WWBW: 118 products, 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1: 250 products, 240 any-avail, 239 all-avail, zero flips.
+
+## Dataset
+
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing
+per the Dec 22 keeper ruling (wait for tomorrow's keeper run).

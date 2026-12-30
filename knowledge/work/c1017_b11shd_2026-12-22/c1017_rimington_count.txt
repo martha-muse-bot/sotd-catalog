@@ -1,0 +1,34 @@
+Rimington-family brush rows: 25
+spellings: [('Summer Break Soaps Rimmington  Badger', 8), ('Summer Break Soaps &quot;Rimington&quot; 28mm / DG B11', 2), ('Summer Break Soaps Rimington / Declaration Grooming B11 28mm', 2), ('Summer Break Soaps - &quot;Rimington&quot; 28mm / Declaration Grooming B11', 1), ('Summer Break Soaps 28mm Rimington / Declaration Grooming B11', 1), ('Summer Break Soaps Rimington 28mm / DG B11', 1), ('Summer Break Soaps &quot;Rimington&quot; 28mm / Declaration Grooming B11', 1), ('Summer Break Soaps - Rimington / Declaration Grooming 28mm B11', 1), ('Summer Break Soaps &quot;Rimington&quot; 28mm  Declaration Grooming B11', 1), ('SBS Remington DG B11 28mm', 1), ('Summer Break Soaps Rimmington  / Declaration Grooming B11 28mm', 1), ('Summer Break Soaps Rimmington / Declaration Grooming 28mm B11', 1), ('SBS Rimington /DG B11 28mm', 1), ('Summer Break Soaps “Rimington” / Declaration Grooming B11 28mm', 1), ('SBS &quot;Rimmington&quot; 28mm B11', 1), ('Summer Break Soaps Rimmington B11 SHD  Badger', 1)]
+authors: [('Ramjet615', 25)]
+with B11 knot: 17 | without knot named: 8
+dates: 2021-02-20 -> 2025-11-05
+
+Ramjet615 SBS+B11 rows: 22
+  named Rimington-family: 17
+  handle-less (no Rimington token): 5
+    2021-10-31 | Summer Break Soaps 28mm / Declaration Grooming B11
+    2022-03-31 | Summer Break Soaps / Declaration Grooming B11
+    2022-09-20 | Summer Break Soaps / Declaration Grooming B11 28mm
+    2025-05-02 | Summer Break Soaps  DG B11 Badger
+    2025-06-06 | Summer Break Soaps B11 SHD  Badger
+
+Ramjet615 SBS rows with DG B13/B14 knots (named handles):
+   11  'Summer Break Soaps Declaration Grooming B13  Badger'
+    4  'Summer Break Soaps Boyd DG B13 DG B13 Badger'
+    2  'Summer Break Soaps Boyd / Declaration Grooming B13 28mm'
+    2  'Summer Break Soaps &quot;Boyd&quot; / Declaration Grooming B13 28mm'
+    1  'Summer Break Soaps / Declaration Grooming B13 28mm'
+    1  'Summer Break Soaps / Declaration Grooming B13'
+    1  'Summer Break Soaps “Boyd” / Declaration Grooming B13 28mm'
+    1  'Summer Break Soaps Boyd / Declaration Grooming B13'
+    1  'Summer Break Soaps Boyd 28mm / Declaration Grooming B14'
+    1  'Summer Break Soaps &quot;Boyd&quot; / Declaraion Grooming B13 28mm'
+    1  'Summer Break Soaps  DG B13 Badger'
+
+Ramjet615 Elkhorn rows: 29
+   17  'Summer Break Soaps Elk Horn 28mm Boar'
+    7  'Summer Break Soaps Elk horn'
+    3  'Summer Break Soaps  Elkhorn'
+    1  'Summer Break Soaps "Elkhorn" / 28mm Maggard Boar'
+    1  'Summer Break Soaps &quot;Elkhorn&quot; / 28mm Maggard Boar'

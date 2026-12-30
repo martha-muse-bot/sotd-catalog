@@ -1,0 +1,45 @@
+== (478) B&M ==
+B&M: old 90 new 90; any-avail 45->45; all-avail 43->43
+  added: []
+  removed: []
+  ubrique-aftershave-splash: avail=True price=['24.99']
+  barristers-reserve-spice-aftershave-splash: avail=False price=['24.99']
+== (e) CL ==
+CL: old 12 new 12; any-avail 12->12; all-avail 12->12
+  added: []
+  removed: []
+  TBD Admiral Eau de Toilette - To Be Discontinued: avail=True
+  TBD Can't Stand the Rain Eau de Toilette - To Be Discontinued: avail=True
+  TBD Envoi Eau de Toilette - To Be Discontinued: avail=True
+  TBD Sunrise on LaSalle Eau de Toilette - To Be Discontinued: avail=True
+== (756) Stirling ==
+Stirling: old 850 new 850; any-avail 822->822; all-avail 808->808
+  added: []
+  removed: []
+  goron-spice-aftershave-splash-2oz: avail=True
+  goron-spice-bath-soap: avail=False
+  goron-spice-eau-de-toilette-cologne: avail=True
+  goron-spice-post-shave-balm: avail=True
+  goron-spice-shave-soap-3oz: avail=True
+  liguria-aftershave-splash-2oz: avail=True
+  liguria-bath-soap: avail=False
+  liguria-eau-de-toilette-cologne: avail=True
+  liguria-post-shave-balm: avail=True
+  liguria-shave-soap-3oz: avail=True
+  peffercorn-aftershave-splash-2oz: avail=True
+  peffercorn-bath-soap: avail=True
+  peffercorn-eau-de-toilette-cologne: avail=True
+  peffercorn-post-shave-balm: avail=True
+  peffercorn-shave-soap-3oz: avail=True
+  rejuvenation-aftershave-splash-2oz: avail=True
+  rejuvenation-bath-soap: avail=False
+  rejuvenation-eau-de-toilette-cologne: avail=True
+  rejuvenation-post-shave-balm: avail=True
+  rejuvenation-shave-soap-3oz: avail=True
+  eggnog-aftershave-splash: avail=True
+  eggnog-shave-soap: avail=True
+  sb-129-eau-de-toilette: avail=True
+  sb-129-aftershave-splash-2oz: ABSENT
+  sb-129-shave-soap-3oz: ABSENT
+  2026 Discontinued Products tag count: 7
+  total products: 850

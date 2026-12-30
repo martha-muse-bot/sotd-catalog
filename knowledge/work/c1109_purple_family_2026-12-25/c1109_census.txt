@@ -1,0 +1,31 @@
+total rows: 242991
+--- geode: 0 hits, 0 authors
+--- realm: 0 hits, 0 authors
+--- amethyst_water: 36 hits, 1 authors
+    ? tim33z brush | Wild West Brushworks “Amethyst Water”
+    ? tim33z brush | Wild West Brushworks “Amethyst Water”
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ? tim33z brush | Wild West Brushworks Amethyst Water
+    ... and 24 more
+--- bare_amethyst: 364 hits, 24 authors
+    ? Aculanub brush | L&L Amethyst Blackhat Custom
+    ? Aculanub brush | Amethyst Black Hat B2
+    ? Aculanub brush | L&L Amethyst Black Hat Custom with a Declaration B2 Knot
+    ? Aculanub brush | L&L Amethyst Black Hat Custom w B2 knot.
+    ? Aculanub brush | Amethyst Blackhat Declaration Brushworks Custom B2
+    ? kctrem brush | Dark Amethyst B5 Theodore
+    ? Hyvasuomi79 brush | Declaration Dark Amethyst https://imgur.com/a/XZpbVpN
+    ? Hyvasuomi79 brush | Declaration Dark Amethyst
+    ? Hyvasuomi79 brush | Declaration Dark Amethyst
+    ? assistantpigkeeper brush | B5 amethyst Declaration Washington
+    ? Hyvasuomi79 brush | Declaration Dark Amethyst Washington
+    ? Hyvasuomi79 brush | Declaration Dark Amethyst Theodore
+    ... and 352 more

@@ -1,0 +1,189 @@
+rows 242784
+notes 337
+    ('2016-05-06', 'airbornesimian', '-\n-\n-\n-\nSoundtrack:*** Enemy of the Music Business *by Napalm Death.*\n&nbsp;\nThe subtitle above is just a Shakespeare riff; there was no razor burn to be had, j')
+    ('2016-05-09', 'zesty_calco', '[Randomized Shave](http://i.imgur.com/qhgcumu.jpg)\nRazor Gillette Super Speed\nSometimes I like to use a random number generator or coin toss to decide parts of ')
+    ('2016-05-26', 'zesty_calco', "Razor 40's Super Speed\nI usually try and post with a photo with my SOTD but time just didn't allow it this go around. Excellent performance, as always, from the")
+    ('2016-05-30', 'zesty_calco', "[κοῦρος](http://i.imgur.com/yRE75p2.jpg)\nSecond straight razor shave. I'm able to get a nice shave with my shavette but it's going to take some practice to get ")
+    ('2016-06-14', 'lilsanch', "Prep**: shower, Proraso Green Pre-shave\nBrush**: Semogue 620\nLather**: MLS Reunion\nRazor**: Rockwell\nBlade**: Gillette 7 o'clock Green\nPost**: Alum, MLS Reunion")
+    ('2016-06-23', 'fuckchalzone', '[2016 Lather Games Day 23](http://imgur.com/QwPW1HJ)**\n*Leathursday*\nA quote for today:\n"This is called Boots of Spanish Leather. All it is, is a kind of when-y')
+    ('2016-07-25', 'zesty_calco', "[Hotter'n Hell](http://i.imgur.com/dv9PImj.jpg)\nReceived a nice one inch cut from my Shumate today. Wasn't paying enough attention. I was done with the straight")
+    ('2016-09-01', 'tiglathpilesar', 'No more August Austerity (not that I even tried hard):\nShower\nGillette Old Type, thin cap Pocket Edition\nFeather (3)\nCF Sherlock\nCL Yuzu Rose and Patchouli\nThe ')
+    ('2016-10-24', 'jdubba', "Monday morning, back to work, seemed like a good day for some nice calming lavender to try and set a nice slow, but steady pace for the week.  I'm really liking")
+    ('2016-10-24', 'praise_the_fireborn', "Vetiver is always the answer to rain**\nhandle by /u/Drivenlegend\nWoke up to a steady downpour this morning. I couldn't resist going with this combo, it's made f")
+    ('2016-11-18', 'tiglathpilesar', 'Friday shave:\nShower\nWolfman\nSilver Blue (3)\nMdC Original\n26mm Badger\nCL La Foret de Liguest\nAll of my shaves this week have been prisitine. Steady hand, no sty')
+    ('2016-12-29', 'purplegiraffe_', "MLS Cape Verde\nGillette NEW LC\nGSB\nSemogue 620\nExtra lather and B&M Kyovu original\nThe fat handle I'm using with the NEW head has developed a beautiful patina, ")
+    ('2017-02-13', 'airbornesimian', "-\n-\n-\n-\n-\nSoundtrack:*** *Early morning silence.*\n&nbsp;\nIt's a cold, dreary Monday morning, and like some of you, I'm ready for winter to be over. As such, I p")
+    ('2017-02-18', 'duffmanasu', '[SOTN - 2/17/17](http://i.imgur.com/deSglUf.jpg) - First shave with a Weber\nPicked up this Polished Weber on craigslist this week for about a third what they se')
+    ('2017-03-17', 'airbornesimian', "-\n-\n-\n-\n-\nSoundtrack:*** *Early morning silence.*\n&nbsp;\nDivision championships! I think, for this round, I'm going to use the same brush all the way through, b")
+    ('2017-07-28', 'ItchyPooter', "___\nHeirloom remains my one and only Bufflehead. I keep meaning to get more, but I've been too slow on the trigger finger. And it's hard to be a normie casual a")
+    ('2017-09-14', 'TheRealSheikYerbouti', 'Unconditional Proraso SOTD\n-\n-\n-\n-\n-\nI was running very late today so no time for a shower or normal face prep. Proraso is so great when you need to whip up a q')
+    ('2017-09-19', 'TheRealSheikYerbouti', 'Mayflower Proraso SOTD\n-\n-\n-\n-\n-\nI was running very late today so no time for a shower or normal face prep. Proraso is so great when you need to whip up a quick')
+    ('2017-10-10', 'MrTooNiceGuy', 'No photo, but it’s still a shave worth talking about:\n-\n-\n-\n-\n-\n-\nHoly crap, this night shift stuff suuuuuuucks. I haven’t worked one in over six months, and I’')
+    ('2017-10-14', 'no_anesthesia_please', 'Shave of This Afternoon:  Crescent City Blues and BBQ Festival Prep**\n-\n-\nSeki Feather Stainless Steel AS-D2** - Locked and cocked with a fresh Feather New Hi-S')
+    ('2017-10-16', 'TheNarraturgist', "Couchcrashing edition!\n-\n-\n-\nWas at my bud's place this weekend, luckily I brought my dopp bag because I spend a lot of time not in my own house these days.\nSha")
+    ('2018-02-17', 'jdubba', '&nbsp;\nAhh, relaxing shave to kick off the rest of the weekend.  I got a decent amount of chores done before cleaning up this morning, so hopefully the rest of ')
+    ('2018-02-22', '97runner', 'Accessory: Classic Edge scuttle\n_____________________________________________\nNotes: I decided to use the Sedef this round. The last time I used it (which was t')
+    ('2018-02-26', 'rp_Neo2000', '*\n*\n*\n*\n*\n*\nSteady on the 2shaves/week. At this rate, I have enough soap to last me the rest of my shaving life.')
+    ('2018-03-16', 'whiskyey', 'March 16, 2018**\n-\n-\n-\n-\n-\nI rode that Fern Train for 9 shaves over a couple weeks, and left off with the train rolling right through the station too fast for m')
+other 1
+    ('2021-08-12', 'WiReY_GuY', '{"Mammoth Month": ["for u/mammothben (HoM isn\\u2019t doing business right now, but Ben is steady creeping in here\\u2026)."], "GEMsOfWisdom": ["for the very \\u20')
+fragrance 102
+    ('2025-07-23', 'wyze0ne', 'Summer Break Soaps *Steady* tester B')
+    ('2025-07-28', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-05', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-08', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-13', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-14', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-15', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-21', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-23', 'wyze0ne', 'Summer Break Soaps *Steady Tester - Option B* EdP')
+    ('2025-08-25', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-26', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-31', 'OnionMiasma', 'Summer Break Soaps - Steady - EdT')
+    ('2025-09-01', 'Priusaurus', 'Summer Break Soaps - Steady EdP')
+    ('2025-09-01', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-04', 'InfernalInternal', 'Summer Break Soaps - Steady - Eau de Parfum')
+    ('2025-09-06', 'OnionMiasma', 'Summer Break Soaps - Steady - EdT')
+    ('2025-09-09', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-11', 'jwoods23', 'Summer Break Soaps - Steady')
+    ('2025-09-12', '35048467', 'Summer Break Soaps – Steady - Eau de Parfum')
+    ('2025-09-12', 'hugbckt', 'Summer Break Soaps – Steady')
+    ('2025-09-12', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'wyze0ne', 'Summer Break Soaps *Steady* tester "A"')
+    ('2025-09-12', 'OnionMiasma', 'Summer Break Soaps - Steady - EdT')
+    ('2025-09-12', 'InfernalInternal', 'Summer Break Soaps - Steady - Eau de Parfum')
+    ('2025-09-12', 'josiguuh', 'Summer Break - Steady EDT')
+soap 252
+    ('2025-07-28', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-23', 'Gaidin23', 'Summer Break Soap - Steady')
+    ('2025-08-31', 'OnionMiasma', 'Summer Break Soaps - Steady')
+    ('2025-09-01', 'Priusaurus', 'Summer Break Soaps - Steady Soap')
+    ('2025-09-01', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-03', 'snoo-ting', 'Summer Break Soaps - Steady - Soap')
+    ('2025-09-04', 'InfernalInternal', 'Summer Break Soaps - Steady - Soap')
+    ('2025-09-05', 'BrianRampage', 'Summer Break Soaps "Steady"')
+    ('2025-09-06', 'OnionMiasma', 'Summer Break Soaps - Steady')
+    ('2025-09-09', 'Tetriside', 'Summer Break Soaps - Steady')
+    ('2025-09-11', 'jwoods23', 'Summer Break Soaps - Steady')
+    ('2025-09-11', 'Tetriside', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'AntiGUTLLeague', 'summer break soap - steady')
+    ('2025-09-12', 'Marquis90', 'Summer Break Soaps – Steady')
+    ('2025-09-12', '35048467', 'Summer Break Soaps – Steady - Soap')
+    ('2025-09-12', 'FireDragonMonkey', 'Summer Break Soaps - Steady - Soap sample')
+    ('2025-09-12', 'partyman97_3', 'Summer Break Soaps – Steady')
+    ('2025-09-12', 'glink48', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'loudmusicboy', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'hugbckt', 'Summer Break Soaps – Steady')
+    ('2025-09-12', 'coco_for_cocoapuffs', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'PhilosphicalZombie', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'Ramjet615', 'Summer Break Soaps  - Steady - Puck')
+    ('2025-09-12', 'B_S80', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'rocketk455', 'Summer Break Soaps - Steady')
+aftershave 166
+    ('2025-07-28', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-08-31', 'OnionMiasma', 'Summer Break Soaps - Steady - Splash')
+    ('2025-09-01', 'Priusaurus', 'Summer Break Soaps - Steady Splash | Zingari Man - Unscented Balm')
+    ('2025-09-01', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-03', 'snoo-ting', 'Summer Break Soaps - Steady - Aftershave | Stirling - Glacial Unscented - Balm')
+    ('2025-09-04', 'InfernalInternal', 'Summer Break Soaps - Steady - Aftershave')
+    ('2025-09-06', 'OnionMiasma', 'Summer Break Soaps - Steady - Splash')
+    ('2025-09-09', 'Tetriside', 'Summer Break Soaps - Steady | Declaration Grooming - Unscented - Liniment')
+    ('2025-09-11', 'Tetriside', 'Summer Break Soaps - Steady | Declaration Grooming - Unscented - Liniment')
+    ('2025-09-12', '35048467', 'Summer Break Soaps – Steady - Aftershave')
+    ('2025-09-12', 'partyman97_3', 'Summer Break Soaps – Steady')
+    ('2025-09-12', 'loudmusicboy', 'Summer Break Soaps - Steady splash | Crowne & Crane - Green Tea AS balm')
+    ('2025-09-12', 'hugbckt', 'Summer Break Soaps – Steady')
+    ('2025-09-12', 'rocketk455', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'wyze0ne', 'Osma alum, Thayers Rose Petal toner, Summer Break Soaps *Steady* aftershave + Zingari Man Rescue Potion, Zingari Man Unscented Aftershave Serum')
+    ('2025-09-12', 'OnionMiasma', 'Summer Break Soaps - Steady - Splash')
+    ('2025-09-12', 'InfernalInternal', 'Summer Break Soaps - Steady - Aftershave')
+    ('2025-09-12', 'josiguuh', 'Summer Break - Steady Aftershave')
+    ('2025-09-12', 'snoo-ting', 'Summer Break Soaps - Steady - Aftershave | Stirling - Glacial Unscented - Balm')
+    ('2025-09-12', 'oswald_heist', 'Summer Break - Steady')
+    ('2025-09-12', 'Tetriside', 'Summer Break Soaps - Steady | Declaration Grooming - Unscented - Liniment')
+    ('2025-09-12', 'Priusaurus', 'Summer Break Soaps - Steady Splash | Zingari Man - Unscented Balm')
+    ('2025-09-12', 'Environmental-Gap380', 'Summer Break Soaps - Steady')
+    ('2025-09-12', 'brokenjaw622', 'Summer Break Soaps - Steady - Aftershave')
+    ('2025-09-12', 'J33pGuy13', 'Summer Break Soaps - Steady - Splash | Zingari Man - Unscented (sego) - Balm')
+== distinct soap 51
+   109x 'Summer Break Soaps - Steady'
+   24x 'Summer Break Soaps - Steady - Soap'
+   15x 'Summer Break Soaps Co. - Steady - Puck'
+   13x 'Summer Break Soap Steady'
+   7x 'Summer Break Soaps - Steady Soap'
+   5x 'Summer Break - Steady'
+   5x 'Summer break soap Steady'
+   5x 'SBS Steady'
+   4x 'Summer Break Soaps – Steady'
+   4x 'Summer Break Soaps - Steady - Croap'
+   4x 'Summer Break Steady'
+   3x 'Summer Break Soaps – Steady - Soap'
+   3x 'Summer Break Soaps - Steady - Shaving Soap'
+   3x 'Summer Break Soaps - Steady (sample)'
+   3x 'Summer Break Soaps Steady'
+   3x 'Summer Break Soaps - Steady - Puck'
+   3x 'SBS - Steady'
+   2x 'Summer Break Soap - Steady'
+   2x 'Summer Break Soaps "Steady"'
+   2x 'Summer Break Soaps  - Steady  - Croap'
+   2x 'Summer Break Soaps  - Steady'
+   2x '[Summer Break Soaps - Steady](<https://wetshavingdatabase.com/software/summer-break-soaps-steady-soap/>)'
+   1x 'summer break soap - steady'
+   1x 'Summer Break Soaps - Steady - Soap sample'
+   1x 'Summer Break Soaps  - Steady - Puck'
+   1x 'Summer break soap Steady (sample)'
+   1x 'Summer Break Soaps *Steady'
+   1x 'Summer Break Soaps Steady (sample)'
+   1x 'Summer Break Soaps - Steady - sample'
+   1x 'Summer Break - Steady | WTG/ATG'
+== distinct aftershave 52
+   26x 'Summer Break Soaps - Steady'
+   13x 'Summer Break Soap Steady'
+   12x 'Summer Break Soaps - Steady - Aftershave'
+   12x 'Summer Break Soaps - Steady splash | Every Man Jack - Peppermint & Aloe AS balm'
+   12x 'Summer Break Soaps Co. - Steady - Aftershave'
+   9x 'Summer Break Soaps - Steady - Splash'
+   6x 'Summer Break Soaps - Steady | Declaration Grooming - Unscented - Liniment'
+   6x 'Summer Break Soaps - Steady - Aftershave | Oleo & Co. - Facial Toner - Toner'
+   5x 'Summer break soap Steady'
+   5x 'SBS Steady'
+   4x 'Summer Break Soaps – Steady - Aftershave'
+   3x 'Summer Break Soaps - Steady Splash | Zingari Man - Unscented Balm'
+   3x 'Summer Break Soaps Co. - Steady - Aftershave | Dollar Shave Club - Post Shave Cream - Balm'
+   3x 'Summer Break Steady Aftershave | Neutrogena Ultra Gentle Face Gel Hydrator Gel'
+   2x 'Summer Break Soaps - Steady - Aftershave | Stirling - Glacial Unscented - Balm'
+   2x 'Summer Break Soaps – Steady'
+   2x 'Summer Break Soaps - Steady splash | Crowne & Crane - Green Tea AS balm'
+   2x 'Summer Break - Steady'
+   2x "Summer Break Soaps - Steady A/S | Thayer's Concoction | N/A | Cerave Balm"
+   2x 'Summer Break Soaps - Steady Splash | Zingari Man - Unscented Sego Balm'
+   2x 'Summer Break Soaps - Steady | Every Man Jack - Peppermint & Aloe AS balm'
+   2x 'SBS - Steady Aftershave | House of Mammoth - Z Balm (Uncool)'
+   2x "Summer Break Soaps - Steady A/S | Thayer's Concoction | N/A | Cerave; Zingariman - Sego Unscented Balm"
+   1x 'Osma alum, Thayers Rose Petal toner, Summer Break Soaps *Steady* aftershave + Zingari Man Rescue Potion, Zingari Man Unscented Aftershave Serum'
+   1x 'Summer Break - Steady Aftershave'
+   1x 'Summer Break Soaps - Steady - Splash | Zingari Man - Unscented (sego) - Balm'
+   1x 'Summer Break Soaps - Steady | Zingari Man - Unscented Sego - Balm'
+   1x "Summer Break Soaps - Steady A/S | Thayer's Concoction | NA | Cerave Balm"
+   1x 'Summer Break Soaps - Steady - Toner'
+   1x 'Summer Break Soaps - Steady  - Aftershave'
+== distinct fragrance 19
+   51x 'Summer Break Soaps - Steady'
+   9x 'Summer Break Soaps - Steady - Eau de Parfum'
+   8x 'Summer Break Soaps - Steady EdP'
+   7x 'Summer Break Soaps Co. - Steady'
+   6x 'Summer Break Soaps - Steady - EdT'
+   4x 'Summer Break Soaps - Steady - EdP'
+   3x 'SBS Steady'
+   2x 'Summer Break Soaps – Steady - Eau de Parfum'
+   2x 'Summer Break Soap Steady'
+   1x 'Summer Break Soaps *Steady* tester B'
+   1x 'Summer Break Soaps *Steady Tester - Option B* EdP'
+   1x 'Summer Break Soaps – Steady'
+   1x 'Summer Break Soaps *Steady* tester "A"'
+   1x 'Summer Break - Steady EDT'
+   1x 'Summer Break Soaps- Steady'
+   1x 'Summer Break - Steady'
+   1x 'Summer Break - Steady | Light scent, similar to MWF, as in linen, soapy, soft type of scent.'
+   1x 'Summer Break Soaps Co. Steady Eau de Parfum'
+   1x 'Summer Break Soaps - Steady | Steady Soap and Steady Frag. Together we are better and together these scents have taken me through the day smelling great!'

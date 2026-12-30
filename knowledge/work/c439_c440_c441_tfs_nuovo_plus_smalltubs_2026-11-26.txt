@@ -1,0 +1,187 @@
+# Evidence note — run 2026-11-26 ~17:06 CST
+## (c4-narrow-439) / (440) / (441) — TFS Nuovo delist sequence, Intenso Plus, small-tub series, Forti Sensazioni, One Shot
+
+## (439) Nuovo soap launch/delist brackets — RESOLVED (premise corrected)
+Method: the Nuovo SUB-CATEGORY page (barbieredifigaro.nl/index.php?route=product/category&path=52_88)
+is authoritative — its count line ("Weergeven 1 t/m N van in totaal N") always equals the h4
+product-grid count, so presence/absence there is a real listing signal (unlike the main TFS
+category page, which shows only 30 of N per page). CDX for the sub-category: 24 captures,
+first 2019-08-25. Seven captures read in full (h4 grid extraction):
+- 2019-08-25: 16 products — 4 soaps (BN 1468, Mandarino 1467, Rabarbaro 1465, Tabacum 1466),
+  4 colognes, 4 aftershaves, 4 shave oils. NOTE: the BN soap is titled
+  "TFS Scheerzeep Linea Intenso Bergamotto Neroli 125 ml" — NO "Nuovo" in the title,
+  unlike the other three soaps.
+- 2021-01-26: 16, unchanged.
+- 2022-01-20: 13 — BN soap (1468) + BN aftershave (1476) + BN cologne (1472) GONE.
+  Mandarino soap (1467) PRESENT (the earlier link-regex extraction missed it — h4 grid is
+  authoritative; the link regex missed links whose href form differs).
+- 2022-07-04: 12 — Mandarino soap (1467) GONE.
+- 2023-03-29: 10 — Rabarbaro soap (1465) + BN shave oil (1480) GONE.
+- 2024-02-24: 9 — Tabacum cologne (1470) GONE.
+- 2024-05-18: 9, unchanged.
+CORRECTION to the fd run: the (439) premise ("launch (2019-08-25, 2023-01-27]"; "2021-01-26
+shows no Nuovo soaps") was a pagination artifact — the main-category page 1 shows only 30
+of 70/83 products. All four Nuovo soaps were present at the FIRST Nuovo-category capture.
+Launch bracket for all four Nuovo soaps = the line-split bracket (2018-04-28, 2019-08-25].
+Delist brackets (Nuovo sub-category, count-line + h4 grid):
+- BN soap / BN aftershave / BN cologne: (2021-01-26, 2022-01-20] — tightens the (438)
+  BN aftershave/cologne bracket (2021-01-26, 2023-01-27].
+- Mandarino soap: (2022-01-20, 2022-07-04].
+- Rabarbaro soap: (2023-01-27, 2023-03-29] — tightened by the main-category 2023-01-27
+  sighting (product 1465 on page 1 that day).
+- BN shave oil: (2022-07-04, 2023-03-29].
+- Tabacum cologne: (2023-03-29, 2024-02-24].
+- Tabacum soap: still listed 2024-05-18; product-page capture 2025-02-10 (Wayback,
+  c441_tabacum_20250210.html) shows it IN STOCK €14,95 -> €13,46. Live BdF TFS page
+  2026-11-26 (bdf_tfs_cat_2026-11-26.html, fc run) has NO Tabacum soap, NO Tabacum
+  aftershave, NO Tabacum cologne — delist bracket for the Tabacum soap:
+  (2025-02-10, 2026-11-26]. Tabacum aftershave: (2024-05-18, 2026-11-26].
+Live Nuovo survivors (2026-11-26): 6 products — Rabarbaro cologne 1469, Mandarino cologne
+1471, Rabarbaro aftershave 1473, Mandarino aftershave 1475, Rabarbaro oil 1477, Tabacum oil
+1478. No Tabacum, no BN left in the line.
+CORRECTION to the fd product_lines.md entry: "Nuovo soaps exist only for Rabarbaro +
+Tabacum" is WRONG — all four scents had 125 ml soaps at launch; BN + Mandarino soaps
+delisted 2021-2022. The fd "Nuovo BN aftershave/cologne delisted (2021-01-26, 2023-01-27]"
+bracket is superseded by (2021-01-26, 2022-01-20].
+Files: c439_cdx_tfs.json; c439_tfs_cat_20220120.html + c439_tfs_cat_20220704.html;
+c439_cdx_nuovo.json (24 captures); c439_nuovo_cat_20190825/20210126/20220120/20220704/
+20230329/20240224/20240518.html; c439_cdx_1465.json ([]) / c439_cdx_1466.json (1 capture
+2025-02-10) / c439_cdx_1353.json ([]); c441_tabacum_20250210.html.
+
+## (440) Linea Intenso Plus combo — RESOLVED (premise corrected twice)
+CORRECTION to the fd run: Plus was NOT "first seen 2017-02-12" — the 2017-02-12 capture
+contains only "mobile-plus" CSS hits; product 1353 is absent. Plus present 2017-07-26
+(price €162,95, -32% -> €110,00), 2018-02-23 (-10% -> €146,65), 2018-04-28 (-20% ->
+€130,36); absent 2019-08-25. Launch bracket (2017-02-12, 2017-07-26]; delist bracket
+(2018-04-28, 2019-08-25].
+Contents: listing description (identical on all three captures, truncated by the shop):
+"De gehele serie zepen en bijpassende aftershavebalms van Tcheon Fung Sing! Maar inclusief
+de Geweldi.." — the WHOLE series of soaps + matching aftershave balms, PLUS something
+beginning "Geweldi..." (almost certainly "Geweldige ..." — the noun is cut off). Versus
+Integrale: "Alle 5 zepen èn de 5 aftershave balms uit de Linea Intenso lijn" €134,50 ->
+€100,00. Plus at €162,95 is €28,45 dearer than Integrale — consistent with the full
+(then 7-scent) series rather than the fixed 5+5, but the exact count is UNPINNED.
+The fd lead's "Alle 6 preshaves" gloss came from Eric's B&B 410011 #12 ("pre e dopo Rz
+alle 6!" = the six pre-shave creams) — that is about the pre-shave line, NOT the Plus
+combo; do not cite it for Plus contents. The Plus product page has ZERO Wayback captures
+(CDX []), so the full description is unrecoverable from text-web routes; remaining route =
+live-browser read of the (delisted) product URL.
+Integrale (comparator): present since at least 2016-03-19 (€134,50, -10% -> €121,05);
+still €100,00 in 2017-07-26 and 2018-02-23/04-28. (440) does not ask for Integrale's
+launch; it is at least 2016-03-19.
+Files: c440_tfs_cat_20170726/20171026/20171028.html; c439_cdx_1353.json ([]).
+
+## (441) TFS current lines beyond BdF — RESOLVED
+(a) Mattino / Pomeriggio / Sera small-tub series:
+- Shared maker description (Pomeriggio product page, Wayback 2025-02-10,
+  c441_pomeriggio_20250210.html): "De nieuwe serie van TFS, kleine bakjes heerlijke zeep,
+  getiteld de Mattino, de Pomeriggio en de Sera. De geuren zijn speciaal! Een frisse
+  Mattino, een prikkelende pomeriggio en een typische barbierszeepgeur voor de sera.
+  In een pot met 75ml." — 75 ml tubs; Mattino = fresh, Pomeriggio = stimulating/prickling,
+  Sera = typical barber-soap scent. Model SCHZTFSBARBPOME; €11,75 -> €9,95; in stock Feb 2025.
+- "TFS Scheerzeep Barb'ose combi" (product 1658) bundled the three tubs: first seen on the
+  main TFS category page 2022-01-20 (€31,50 -> €28,95; Jul 2022 €20,48); its image file is
+  "pomeriggio PIRAMIDE OLFATTIVA". Absent from page 1 by 2023-01-27; product page has ZERO
+  Wayback captures — delist bracket unpinned beyond (2022-07-04, 2026-11-26] (not on the
+  live 2026-11-26 page).
+- Individual listings: "TFS Scheerzeep Pomeriggio" (1319) + "TFS Scheerzeep Sera" (1320)
+  are LIVE on the 2026-11-26 page (€11,75 -> €9,95). Pomeriggio product-page CDX: 2
+  captures (2025-02-10, 2025-09-18). Sera product-page CDX: file fetch failed in this run
+  (c441_cdx_1320.json missing — retry if needed). Mattino has NO individual listing on the
+  live page and NO product-page captures (CDX []); candidate product_id 1318 by ID adjacency
+  only — NOT established. The three names appear NOWHERE on the BdF site before the
+  2022-01-20 capture (zero hits on the 2019-08-25 / 2021-01-26 full-page text) — listing
+  bracket (2021-01-26, 2022-01-20].
+- Dataset: "TFS - Mattino" soap, 1 row, Leccinum-scabrum, 2021-07-23 — predates the BdF
+  listing; the series was in hands by Jul 2021. Pomeriggio: 0 rows. Sera: not censused
+  (common word). Barb'ose: 0 rows.
+(b) Forti Sensazioni 70 (sub-category path=52_81; CDX 32 captures, first 2016-03-19):
+- Launch bracket (2015-03-15, 2016-03-19] (absent from the 2015-03-15 main-category capture,
+  present 2016-03-19). Copy: "Van de nieuwe speciale gelimiteerde oplages van de Torino
+  Forti Sensazioni" — limited editions from Torino.
+- Contents by capture (h4 grid = count line, authoritative):
+  2016-03-19 (9): Corte Sabauda + Sotto la Mole aftershave balms, pre e dopo combos,
+  250 ml soaps, combis, + the "70 jaar, set 2 scheerzepen" (cross-listed).
+  2023-03-29 (8): Sotto la Mole balm + pre e dopo (+promo variants), Corte Sabauda soap
+  + Sotto la Mole soap 250 ml (+promo variants), 70-jaar set. Corte Sabauda balm gone.
+  2026-01-16 (2): ONLY "TFS pre e dopo Sotto la Mole" + "TFS Scheerzeep Sotto la Mole
+  250 ml". Line winding down: 9 -> 8 -> 2.
+- Dataset: "Tcheon Fung Sing - Torino Forti Sensazioni" soap, 1 row, _curunir, 2023-11-26
+  (line-level string, not a scent — the Forti soaps are the Corte Sabauda / Sotto la Mole
+  250 ml soaps). Corte Sabauda: 0 rows. Sotto la Mole: 1 notes-only row (ChrisVanMeer
+  2019-06-06, pre-shave; 0 field rows).
+(c) One Shot LE EdT (product 1361): absent 2016-03-19, present 2017-02-12 as "De nieuwste
+  geur van TFS, One Shot, beperkte oplage" — launch bracket (2016-03-19, 2017-02-12].
+  STILL LISTED on the live 2026-11-26 page (€12,95 -> €9,71) — "beperkte oplage" (limited
+  edition) in name/copy only; it has been continuously listed for 9+ years. Dataset:
+  ZERO field uses (16 whole-blob hits are all notes prose "one shot" as ordinary English).
+  No entry owed on dataset evidence; the product is real and listed.
+(d) TFS founding (context for the line): The English Shaving Company (retailer copy):
+  "Post-war Turin, 1945 - a small shaving company was started... named Tcheon Fung Sing
+  after its founder. Born in China, he emigrated to Italy in 1930... 1951 saw the first
+  major success... Gold Medal for shaving products at the inaugural Turin Fair... passed
+  to his daughter Gabriella Tcheon, and subsequently his granddaughter Paola Barile who
+  makes the soaps today." The same retailer's product pages say "post-war Turin, 1946" —
+  one-year discrepancy inside one source; 1946 is corroborated by BdF's "70 jaar" set in
+  2016 and the Credenal "76th Anniversary" soap (2022-76=1946). Record 1946 as
+  established-with-caveat (retailer secondary + two corroborating anchors).
+Files: c441_cdx_forti.json; c441_forti_cat_20160319/20230329/20260116.html;
+c441_cdx_1318.json ([]) / c441_cdx_1319.json (2 captures) / c441_cdx_1658.json ([]);
+c441_pomeriggio_20250210.html; c441_tabacum_20250210.html; bdf_tfs_cat_2026-11-26.html
+(fc run, live page).
+
+## Dataset census (full corpus, sotd_20*_full.json only, 241,760 rows, max 2026-11-25)
+- TFS Mandarino Tachibana soap: 3 field rows — sgrdddy 2020-05-09 + 2020-05-13
+  ("TFS Linea Intenso - Mandarino Tachibana"), ShaveDaStubble 2022-01-05 ("TFS Mandarino
+  Tachibana"). Posters name "Linea Intenso", never "Nuovo".
+- TFS Rabarbaro Italiano soap: 2 field rows, both RedMosquitoMM (2023-07-01, 2025-05-03)
+  — after the BdF delist; destash/other-retailer, single author.
+- TFS Tabacum: 1 whole-blob hit = Pantarei Tabacum (different maker) — ZERO TFS Tabacum
+  field strings.
+- "tfs plus" / "tfs integrale" / "tfs nuovo": 0 rows each — combos and line names never
+  appear in SOTD strings.
+- "one shot": 0 field rows (see above).
+- "mattino": 1 field row (Leccinum-scabrum 2021-07-23, see above).
+- "forti sensazioni": 1 field row (_curunir 2023-11-26, see above).
+
+## Watches (suffix fe) + rechecks
+- Diff fd->fe: ONE change — NA blue-eel-strop-black-leather False->True (restock; it had
+  flipped True->False in the fd run). Rest NO CHANGE: B&M 86/42; CL 12/12; BlackShip 74/66;
+  BattleBros 11/10, Non US $16.20, zero BattleSisters; HoM 70/66; TBS 218/164; NA
+  1,302/628; Maggard 3,132/2,477. All 27 fe files verified, all HTTP 200 (8 first-attempt
+  429s retried clean; fetch ~11.6 min).
+- (417) BdF balm line: still 4 balms €12,95 -> €9,71 + bundle 1784 live.
+- (389) STILL OPEN: controls pass (balm 14 latest 2025-06-20; oil 16 deduped latest
+  2025-07-26; control window 2025 returns 2 balm / 3 oil); window Jul 8 -> Nov 26, 2026
+  empty for both. Note: CDX flaked twice this run (urlkey form + two transient empty
+  replies); the full-URL form + retry recovered all six queries.
+- (374): field-scoped case-sensitive \bAH\b = 0; zero genuine AH uses stands.
+- (379) NOT YET DUE: TBS mystery gift still listed + avail (published 2026-11-24T13:48:52Z);
+  verdict due after Nov 28.
+- Rechecks: (235) Lavanille soap/splash/sample avail, EdT/balm/HB out; (239) FG splash avail,
+  FMM HB out; (259) Lavanille HB False; (303) HoM Sonder soap + EdP avail; (274) Merkur 46C
+  still absent (23 Merkur handles); (181) Seaforth zero; (152) deo/lip zero; (396) MR14 kit
+  listed + avail; (397) Scots Pine splash sold out, balm + sheep soap avail; (398)/(399) CF 0
+  / SR Scott Street [] — exit holds; (404) CF beard balm stick zero-use watch stands; (421)
+  FG + LGC HB still out, no restock yet; (260) TTS cert 000 + DNS sinkhole (198.18.230.92)
+  — uncheckable here; (229) Relic 000 + DNS sinkhole (198.18.230.93) — uncheckable, flapping.
+  NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+- B&M bulk updated_at 2026-11-26T18:07:30-05:00 — another Shopify bulk touch.
+- DATASET: 241,760 rows, max thread_date 2026-11-25 (unchanged). Notes-mining slice >= 2026-11-25:
+  44 rows, 0 pattern hits. Next slice >= 2026-11-25.
+
+## New narrow leads spun off
+- (c4-narrow-442) Mattino individual listing — was there ever a "TFS Scheerzeep Mattino"
+  product? Candidate product_id 1318 by ID adjacency only (1319 Pomeriggio / 1320 Sera),
+  NOT established. Routes: live-browser product-URL probe; BdF main-category page-2
+  captures 2023/2024 (page 1 is truncated at 30 of 37/41).
+- (c4-narrow-443) TFS "Linea Tradizionale" + "Linea Pelli Sensibili" + "Rasozero" —
+  unmapped TFS lines on BdF (Rasozero Agrumella/Barbacco/Spiffero aftershaves + soaps;
+  Tradizionale = Barba Rosse/Verde?). Launch dates + dataset strings?
+- (c4-narrow-444) TFS "Soap Opera" anniversary line (Credenal 76th anniversary, Calypso…)
+  — launch dates + dataset strings? (The English Shaving Company lists Soap Opera scents.)
+- (c4-narrow-445) Plus "Geweldi.." tail — full Plus description (product page zero Wayback
+  captures; live-site product URL may still serve it — live-browser route).
+- (c4-narrow-446) Sera product-page CDX file missing this run (c441_cdx_1320.json not
+  written — the 1320 curl in the batch failed silently); re-run the CDX for product 1320
+  to pin Sera's first capture.

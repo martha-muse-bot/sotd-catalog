@@ -1,0 +1,27 @@
+Watch diff — fo (2026-12-02 ~03:06) -> fp (2026-12-02 ~05:06)
+All stores fo -> fp (2026-12-01 -> 2026-12-02).
+
+== B&M (fo->fp) ==  old 1/1 avail  ->  new 1/1 avail
+  NO CHANGE
+
+== Chatillon Lux (fo->fp) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fo->fp) ==  old 78/70 avail  ->  new 78/70 avail
+  NO CHANGE
+
+== Battle Brothers (fo->fp) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fo->fp) ==  old 70/64 avail  ->  new 70/64 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fo->fp) ==  old 220/176 avail  ->  new 220/179 avail
+  AVAIL FLIPS: relax-chill-beard False->True; limited-edition-beard-oil-chill-yer-beans False->True; limited-edition-beard-oil-relax-the-cacks False->True
+
+== Naked Armor (fo->fp) ==  old 1302/572 avail  ->  new 1302/572 avail
+  NO CHANGE
+
+== Maggard (fo->fp) ==  old 3148/2421 avail  ->  new 3148/2421 avail
+  NO CHANGE
+

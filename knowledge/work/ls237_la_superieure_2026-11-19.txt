@@ -1,0 +1,177 @@
+# La Supérieure line — full list + Lavender soap exclusivity — evidence note, 2026-11-19
+
+Thread: backlog (c4-narrow-237). Run 2026-11-19 ~19:06 CST.
+
+## Maker-side line list (ESTABLISHED)
+
+Full maker catalog read live 2026-11-19 (whollykaw.com/products.json p1+p2,
+299 products; p1 saved 17:06 run as wk_products_2026-11-19.json,
+p2 saved this run as wk_products_2026-11-19_p2.json, 49 products).
+Exactly THREE products carry the La Supérieure name, all shaving creams,
+all created 2023-09-18 (store-migration date — see caveat below),
+all available, $21.99 / 150 g:
+- La Supérieure Dulci Tobacco Shaving Cream (handle dulci-tobacco-shave-cream)
+- La Supérieure Peach Karma Shaving Cream (handle la-superieure-peach-karma-shave-cream)
+- La Supérieure DFS 2021 Shaving Cream (handle la-superieure-dfs-2021-shave-cream)
+Zero "La Supérieure" mentions in any other product's title/body/vendor
+(accent-normalized search over all 299).
+
+Maker's own blog (primary): whollykaw.com/learn/best-shaving-cream
+(by Sri, June 3, 2026, updated Sep 21, 2026; read live this run):
+- "WhollyKaw makes five" creams: the three La Supérieure scents +
+  Sensitive Skin + Warrior Kingdom.
+- "One formula in three scents" — hybrid concentrated soap-surfactant
+  (potassium cocoate, sodium methyl 2-sulfolaurate, stearic acid...;
+  water twelfth), vegan, brush-written, almond-sized dose, 150 g $21.99.
+- Scent notes (maker): Dulci Tobacco = tonka bean, plum, sandalwood,
+  cashmeran; Peach Karma = peach; DFS 2021 = "aromatic, opening on a
+  bitter spicy note".
+- Sensitive Skin Shaving Cream = "the La Supérieure base with green tea
+  leaf extract added and the fragrance line removed"; fragrance-free,
+  $28.99 / 150 g; maker listing created 2025-03-08 (handle
+  sensitive-skin-shaving-cream-with-beta-carotene), available.
+  NOT titled "La Supérieure" — same base, separate product.
+- Warrior Kingdom Peppermint Eucalyptus = separate essential-oil soap
+  cream, $13.99 / 150 ml (handle warrior-kingdom-shaving-cream-
+  peppermint-eucalyptus, created 2025-03-16).
+- Corrections note (Sep 20, 2026): the three La Supérieure creams are
+  150 g; two product pages printed 100 g and one printed no weight
+  until corrected that day — weight errors on maker pages pre-Sep 2026.
+
+CREATED_AT CAVEAT: every maker listing in the Dulci/Peach/DFS families
+(soap, cream, toner, balm, splash) shares created 2023-09-18 — a store
+rebuild/migration date, NOT a launch date. Do not cite 2023-09-18 as a
+launch. Launch/first-attestation dates (dataset):
+- Dulci Tobacco cream: first use 2021-04-14 (luvmy07subie, "New Product
+  from Sri!!! ... GIVEN to me for being the #1 page contributor");
+  Sharpologist review 2021-04-16 ("available on their website").
+  Launch ~April 2021.
+- Peach Karma cream: first dataset use 2022-06-09 (gcgallant).
+- DFS 2021: first dataset use 2022-01-07 (kind_simian, soap string).
+  "DFS" = Damn Fine Shave (tub photo: "Wholly Kaw DFS DAMN FINE
+  SHAVE 2021", catalog entry soap/wholly-kaw-dfs-2021 evidence).
+
+## Soap AND cream parallels (ESTABLISHED — catalog's parallel entries are correct in principle)
+
+Maker site sells BOTH formats per scent (all live, all available):
+- Dulci Tobacco Shaving Soap $22.99/$29.99 (dulci-tobacco-shaving-soap)
+  AND La Supérieure Dulci Tobacco Shaving Cream $21.99
+- Peach Karma Shaving Soap $22.99/$29.99 AND La Supérieure Peach Karma
+  Shaving Cream $21.99
+- DFS 2021 / Tobaccowala Shaving Soap $26.99 (dfs-2021-shaving-soap)
+  AND La Supérieure DFS 2021 Shaving Cream $21.99
+Same scent + different format/base = different products (scent+base key).
+The catalog's parallel verified entries (soap/wholly-kaw-dulci-tobacco,
+soap/wholly-kaw-peach-karma, soap/wholly-kaw-dfs-2021-tobaccowala vs
+soap/wholly-kaw-la-sup-rieure-*) are therefore NOT duplicates by
+construction — but see the alias/dedup flags below.
+
+## Lavender soap — WCS-fronted, maker-absent (ESTABLISHED as WCS-fronted; exclusivity = catalog treatment)
+
+- B&B thread 635190, "Wholly Kaw La Superieur Lavender Shaving Soap",
+  published 2023-01-18, updated 2023-02-13 (read via search excerpts
+  verbatim this run): front label names ONLY "La Superieure Lavender"
+  + "West Coast Shaving"; "WK is only listed on the side panel, and is
+  the only manufacturer/address cited. Perhaps made for WCS by WK?"
+  Indicated vegan (excerpt cut). OP paid "just over ten dollars" on
+  sale; first tub lathered badly, Sri sent a replacement that "lathered
+  just fine". "I think their LS shaving creams are great" — poster
+  distinguishes the creams from this soap.
+- Maker catalog: ZERO Lavender soap of any kind (full 299-product
+  read, p1+p2). The only lavender WK shaving items on the maker site
+  are Lav Sublime balm/splash (lavender+lime) and a Prebiotic Soap -
+  Lavender Donkey Milk & Tallow (a body bar, $9.99).
+- WCS listing route DEAD: Wayback CDX for
+  westcoastshaving.com/*la-superieure* and /*superieure* = 0 captures
+  (ls237_wcs_cdx.json, ls237_wcs_cdx2.json — both empty arrays, HTTP
+  200); live web search finds no WCS product page (only the B&B
+  thread). WCS products.json is Cloudflare-blocked (403, per 17:06 run)
+  — blocked route, not a negative.
+- Dataset: exactly ONE Lavender soap row — Dry_Fly3965, 2023-07-27,
+  soap field "Wholly Kaw - La Superieur Lavender" (Lavendursday post).
+- VERDICT: the Lavender soap is a WCS-fronted product made by WK
+  (manufacturer attribute = Wholly Kaw; brand of record = La
+  Supérieure/WCS-fronted). Maker does not sell it; no other retailer
+  found anywhere — catalog treats it as a WCS exclusive. Re-open only
+  on a second retail channel or a maker listing.
+
+## Prototype pre-history (ESTABLISHED — dataset)
+
+- UbaldJr, 2019-11-23, soap field: 'Wholly Kaw Lavender Shaving Cream
+  prototype (aka "La Supérieure")' (thread e0ekc2; notes carry no
+  product detail). The Lavender scent is the ORIGINAL La Supérieure:
+  prototyped as a CREAM in Nov 2019, ~17 months before the Dulci
+  Tobacco cream launch (Apr 2021).
+- Whether the 2019 prototype cream and the 2023 WCS Lavender SOAP
+  share a formula is UNPINNED (different formats; no ingredient
+  evidence either way) — lead, do not assert.
+
+## Dataset census (full corpus, 241,459 rows, max thread_date 2026-11-18)
+
+- "superieur" (accent-normalized, all fields): 28 hits.
+  Soap-field La Supérieure strings: Dulci Tobacco ×~14 (2021–2023,
+  luvmy07subie/djundjila/scribe__/HitHardTactics/sahenders),
+  Peach Karma ×2 (2022-06-09 gcgallant; 2025-06-19 socialkittielynx),
+  Lavender ×1 (2023-07-27 Dry_Fly3965), bare "WK La Supérieure cream"
+  ×1 (2022-11-19 UbaldJr), prototype ×1 (2019-11-23 UbaldJr).
+  NO DFS 2021 cream strings (all "DFS 2021" strings are the soap).
+  Misspellings harvested: "Wholly Raw -La Supérieure Dulci Tobacco"
+  (intertextonics 2021-09-11); "Le Supérieure" (HitHardTactics notes
+  2023-01-09); "La Superieure" unaccented (HitHardTactics 2022-11-30,
+  Dry_Fly3965 2023-07-27).
+- "Wholly Kaw Sensitive Skin" shaving-cream strings: ZERO genuine
+  (62 broad hits are all Nivea Sensitive / "sensitive skin" prose).
+  The Sensitive Skin cream (maker listing created 2025-03-08) has no
+  SOTD presence yet.
+
+## Catalog gaps / flags for validators (from catalog_merged/soap.json read this run)
+
+- OWED: La Supérieure DFS 2021 Shaving Cream entry (maker cream
+  listing live; no catalog entry; no distinct dataset strings — poster
+  strings say "DFS 2021" for the soap; validators decide on maker
+  evidence alone).
+- OWED: La Supérieure Lavender shaving soap entry (WCS) — evidence:
+  B&B 635190 label read + 1 dataset row (Dry_Fly3965 2023-07-27).
+- OWED: Sensitive Skin Shaving Cream entry (maker listing + blog;
+  zero dataset strings — maker-evidence-only call).
+- FLAG (alias hygiene): verified soap/wholly-kaw-dulci-tobacco carries
+  alias 'Wholly Kaw La Superieure Dulci Tobacco' and its attestation
+  example IS the HitHardTactics 2022-11-30 cream string — the SOAP
+  entry is harvesting a CREAM string. The alias belongs on the cream
+  entry (soap/wholly-kaw-la-sup-rieure-dulci-tobacco-shave-cream-4oz).
+- FLAG (possible duplicate): verified soap/wholly-kaw-dfs-2021-
+  tobaccowala (evidence: maker "DFS 2021 / Tobaccowala Shaving Soap"
+  page) vs verified soap/wholly-kaw-dfs-2021 (evidence: tub photo
+  "DFS DAMN FINE SHAVE 2021", alias "(Siero Formula)"). Same Siero
+  soap under two entries? Check before either is used for matching.
+- NOTE: catalog ids use "la-sup-rieure" (accent stripped to hyphen).
+
+## Watches this run (suffix cc; cb -> cc diff pending fetch completion at note time)
+
+- (c4-narrow-229): Relic homepage visible text byte-identical to
+  relic238 (9,771 chars); sitemap byte-identical (41 URLs, zero
+  /apache*). Apache still waitlist-only ("Apache: in conversation
+  with the Mescalero — waitlist open"). Homepage still carries
+  "Norse Viking — Batch 003 landing mid summer" (summer passed).
+  Files: relic239_home_2026-11-19.html, relic239_sitemap_2026-11-19.xml.
+- (c4-narrow-228): dataset unchanged (241,459 rows, max 2026-11-18);
+  11:06 field census stands (norse viking 0, halliday 0, relic 1
+  false positive, apache 8 Personna blade).
+- Notes-mining slice >= 2026-11-18: 51 rows, 0 pattern hits.
+  Next slice >= 2026-11-18.
+
+## New narrow leads
+
+- (c4-narrow-240) Peach Karma cream launch pin (first attestation
+  2022-06-09 — was it a 2021 launch alongside Dulci Tobacco, or a
+  2022 addition? Maker blog/Sri post?).
+- (c4-narrow-241) DFS 2021 cream vs soap dataset disambiguation —
+  no poster strings name the cream; can the two be told apart in
+  the data at all (tub photos? "cream" word?)? Validators need a
+  rule before creating the cream entry.
+- (c4-narrow-242) La Supérieure Lavender prototype→soap formula
+  link (2019 cream prototype vs 2023 WCS soap) — ingredient evidence
+  or a Sri statement; do not assert meanwhile.
+- (c4-narrow-243) Dulci Tobacco soap-entry alias hygiene (flag above)
+  + DFS 2021 / Tobaccowala duplicate check (flag above) — validator
+  calls, learner-flagged.

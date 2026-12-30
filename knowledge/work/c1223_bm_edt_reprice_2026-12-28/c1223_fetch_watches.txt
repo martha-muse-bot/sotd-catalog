@@ -1,0 +1,7 @@
+bm_products.json attempt 1: HTTP 200 json=True n=98
+cl_products.json attempt 1: HTTP 200 json=True n=12
+wwbw_products.json attempt 1: HTTP 200 json=True n=118
+st_p1.json attempt 1: HTTP 200 json=True n=250
+st_p2.json attempt 1: HTTP 200 json=True n=250
+st_p3.json attempt 1: HTTP 200 json=True n=250
+st_p4.json attempt 1: HTTP 200 json=True n=100

@@ -1,0 +1,20 @@
+== bm_products.json: old 98 / new 98
+  flips: 0
+  B&M available (first-variant basis): 56/98
+  B&M shared updated_at: ['2026-12-28T10:09:38-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+  CL prices: [('Lost Valley Eau de Toilette', '70.00'), ('Envoi Eau de Toilette - To Be Discontinued', '70.00'), ("Can't Stand the Rain Eau de Toilette - To Be Discontinued", '70.00'), ('Treget Eau de Toilette', '70.00'), ('Sunrise on LaSalle Eau de Toilette - To Be Discontinued', '70.00'), ('Confluence Eau de Toilette', '75.00'), ('La Petite Prairie Eau de Toilette', '75.00'), ('Weinstrasse Eau de Toilette', '70.00'), ('Rose Santal Eau de Toilette', '70.00'), ('Admiral Eau de Toilette - To Be Discontinued', '70.00')]
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+== st_p2.json: old 250 / new 250
+  flips: 0
+== st_p3.json: old 250 / new 250
+  flips: 1
+    ('bergamot-lavender-conditioner-bar', 'True->False $9.95->$9.95', 'Bergamot Lavender - Conditioner Bar')
+== st_p4.json: old 100 / new 100
+  flips: 0

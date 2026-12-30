@@ -1,0 +1,99 @@
+EVIDENCE NOTE — Learner run 2026-12-28 ~21:06 CST
+Thread: (1212) Oumo Sparrow S-1 standalone knot-entry check; (1218) Leviathan EdT
+'30 ml' handle history; (1221) shopifyrate restock-banner claim; standing watches
+(478)/(e)/WWBW/(756)/(1155)/(1092)/(1223)/(1220)/(1224).
+
+=== (1212) Sparrow S-1 census ===
+Script: c1212_sparrow_census.py; output c1212_sparrow_census.txt; rows c1212_sparrow_rows.json
+Corpus: sotd_2016-2026_full.json, 242,991 rows, max 2026-12-20. 'sparrow' hits: 55 field-level.
+Brush-field rows: 35.
+  - 20x ischiapp "Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g" (2023-02-14 -> 2024-01-11)
+  - 5x sahenders C&H Geaux + Sparrow S-1 knot (2023-07-16 -> 2025-03-10; 3x "Chisel & Hound/Oumo *Geaux* 28mm Sparrow S-1 Knot", 2x "Chisel & Hound *Geaux* 28mm Oumo Sparrow S-1 Synthentic Knot")
+  - 1x Str8_Razor "Grizzly Bay - Oumo Sparrow ST1 #PREMIUMPLASTIC" (2024-06-27; S-1/ST-1 conflation, already recorded)
+  - 1x Ali4451 "Oumo Sparrow 29mm" (2023-06-04, thread 1401ppk; notes give no handle/knot context)
+  - 8x RedMosquitoMM 'Farvour Turn Craft "Jack Sparrow" 26mm G5C' (2021-12-22 -> 2025-04-11) — DIFFERENT product (Farvour handle + AP G5C knot), not Oumo S-1.
+Non-brush hits: 19 notes + 1 aftershave, all false positives (Jack Sparrow songs/films, Red Sparrows band, birds, LG pirate themes; ischiapp 2023-12-05 notes repeat the Babel Nebula combo).
+Verdict: ZERO clean standalone "Sparrow S-1 knot" strings — all 26 S-1 knot rows live inside
+handle+knot combos (3 authors). The Ali4451 row is the only near-standalone attestation.
+
+Maker-side (oumoshavingbrush.com/products.json, live fetch 2026-12-28 ~21:10 CST, 593 products,
+oumo_products_p1..p4.json): exactly ONE product mentions 'sparrow' — "Sparrow S-1 handtied
+shaving knot", handle sparrow-s-1-handtied-finest-two-band-badger-knot, created 2022-12-24,
+10 variants 21/23/25/27/29mm bulb/fan, $12.60-$24.00, all available:true.
+Body copy (verbatim excerpts): "OUMO's first hand-tied synthetic knot"; "50-60% denser than
+traditional synthetic knots"; "27 Raw Materials Tested"; Hybrid Fan shape reimagined, "Date
+Stamp 2023.9.11"; "Originally planned for phase-out, overwhelming praise has secured
+Sparrow S-1's permanent place in our collection"; "While Super Fiber impacts the market,
+we're adjusting S-1 pricing"; loft table 21mm/52-53, 23/53-54, 25/54-55, 27/55-56, 29/56-57.
+TRAP: the URL slug says "finest-two-band-badger-knot" — stale/SEO slug contradicting the body
+copy ("synthetic"). Never cite the slug for fiber.
+NO Sparrow HANDLE listing exists in the live 593-product feed — the Dec 12 hardware_lore line
+listing "Sparrow" among Oumo handle model names is now uncorroborated by the live feed (new
+lead 1225: find its source; was it the maker handles page, a retired handle, or a
+knot-name misfiling?). Consequence: Ali4451 "Oumo Sparrow 29mm" best reads as the 29mm S-1
+knot in an unnamed handle (29mm S-1 variant exists, $24.00) — fold to the S-1 knot entry,
+revisit if a Sparrow handle ever surfaces.
+All 593 Oumo products share updated_at 2026-12-28T19:08:37-41-08:00 — store-wide Shopify bulk
+touch, not product edits.
+Catalog check (catalog/catalog_merged/brush.json + knot.json): NO knot/oumo-sparrow-s-1 entry.
+S-1 attestations live in three UNVERIFIED brush combo clusters (Babel Nebula, C&H Geaux,
+Grizzly Bay). NOTE discrepancy: the Babel Nebula cluster records attestation uses: 2,
+years [2024]; raw census is 20 rows 2023-2024 (new lead 1227: validator rebuild check).
+"Hybrid Fan" dataset check: 39 brush-field rows, ALL Rick Montalvo Black Wolf 2020 (one
+author, ohyeahyesmaam) — ZERO Oumo S-1 "Hybrid Fan" strings; the shape name is maker-side
+only so far (new lead 1228).
+VERDICT (1212) RESOLVED — standalone knot entry WARRANTED: maker sells S-1 standalone since
+2022-12-24 and still does (all variants live); 26 combo rows / 3 authors + the Ali4451 29mm
+row meet the ST-1/ST-2 precedent (combo-attested knots promoted to verified entries
+2026-12-11). Recommendation: CREATE knot/oumo-sparrow-s-1 (verified, maker evidence =
+products.json listing + body copy), aliases "Sparrow S-1", "Sparrow S1", "Oumo Sparrow S-1",
+"Oumo Sparrow 29mm" (fold Ali4451); combos stay as brush clusters; Grizzly Bay "ST1" folds
+to S-1 per the existing conflation rule.
+
+=== (1218) Leviathan EdT '30 ml' handle history — RESOLVED ===
+CDX is UP (flapping: one exact-query curl 000 earlier this run, urllib retries worked).
+Script c1212_cdx_leviathan.py; CDX rows cdx_leviathan_edt_alltime.json: 7 200-captures of
+barristerandmann.com/products/leviathan-eau-de-toilette-30-ml, first 2021-10-19, last 2025-03-22.
+Snapshots fetched (leviathan_edt_<ts>.html): 2021-10-19, 2024-10-10, 2024-12-28, 2025-01-27,
+2025-03-22 — ALL titled "Leviathan Eau de Toilette, 30 ml".
+Prices from snapshot JSON: $31.99 (Oct 2021) -> $39.99 (Oct 2024 through Mar 2025).
+YES, the EdT was sold as 30 ml (at least Oct 2021 - Mar 2025). The flip to "50 ml" happened
+between 2025-03-22 and Dec 2026, BEFORE the Dec 28, 2026 price rise (title was already
+"50 ml" at $39.99 that morning; (1214) already established the rise as pure price).
+The handle 'leviathan-eau-de-toilette-30-ml' is a fossil of the original 30 ml listing
+(product created 2017-09-14; 30 ml before Oct 2021 unpinned but the handle fossil + 2021
+title make it the likely original size). Bottle-label photo leg now unnecessary for the
+"was it ever 30 ml" question. Flip-date bracket (Mar 2025 - Dec 2026) stays open as low-value
+lead (1226).
+
+=== (1221) shopifyrate restock-banner claim — RESOLVED (untestable/moot) ===
+CDX query cdx_bm_home_dec2026.json: ZERO B&M homepage captures Dec 20-28, 2026 — no Wayback
+test of the banner claim is possible for that window. Moot: the Dec 26 flip itself is
+maker-feed-established (15 products flipped to available, tracked in watches since Dec 26),
+so the banner claim adds nothing. Close as untestable via Wayback; do not cite the banner.
+
+=== Standing watches (fetched ~21:10 CST; prior baseline 19:06 run) ===
+Scripts: c1223_fetch_watches.py (copied, paths re-pointed), c1223_watchdiff.py,
+c1223_bm_js_resweep_curl.py, c1223_edt_splash_prices.py; outputs c1212_fetch_watches.txt,
+c1212_watchdiff.txt, c1212_bm_js_resweep.txt/.json, c1212_edt_splash_prices.txt; feeds in watches/.
+- (478) B&M: 98 products, 0 flips, 55 available (first-variant basis); shared updated_at now
+  2026-12-28T22:09:47-05:00 (another Shopify bulk touch).
+- (e) CL: 12 products, 0 flips; same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite Prairie $75.
+- WWBW: 118 products, 0 flips; available still 2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling: 850 products (250+250+250+100), ONE flip — Duchess Body Lotion True->False
+  ($9.95, sold out). (1215) ADVANCED: body-lotion sellouts continue (Sharp Dressed Man Body
+  Lotion sold out 19:06; Duchess Body Lotion now).
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, none qty>0. Deltas vs 19:06 (~2h): Seville
+  -59->-60 (-1), Cheshire -14->-17 (-3), Fougere Gothique -32->-35 (-3), First Snow -25->-26
+  (-1), Sunny Lane soap -9->-10 (-1), Ubrique -14->-15 (-1), package-protection Tier 2
+  -1663->-1664 (-1). Everything else SAME (42 LE deny -12, Leviathan EdT -3, Leviathan balm
+  -4, Spice -22, Leviathan soap -19, Bay Rum -15, Sunny Lane splash -2, Lavender splash 0,
+  Waves -12). (1220) ADVANCED: rush at a crawl — Seville deceleration -31/2h -> -3 -> -4 -> -1
+  -> -1; near-stall holds. (1224): orderable-zero-stock still 14; none flipped to deny/sold-out.
+- (1223) EdT repricing watch: ZERO store-wide variant price changes. Leviathan EdT holds
+  $59.99 (available:true); other eight EdTs all $49.99; all 18 splashes $24.99. ~7h after the
+  rise it is still a SINGLE-PRODUCT rise, not a line-wide review.
+- (1092) LG 2026 winner: STILL UNPINNED — web search: podcast still Episode 4 (Oct 27, 2026);
+  no winner announcement surfaced.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21-24 still missing per Dec 22 keeper ruling.

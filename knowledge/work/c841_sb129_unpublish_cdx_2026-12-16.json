@@ -1,0 +1,79 @@
+{
+ "old-handle/page/all-status": {
+  "rows": 1,
+  "all": [
+   [
+    "20230923183316",
+    "200"
+   ]
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-50ml-eau-de-toilette"
+  ]
+ },
+ "old-handle/page/prefix": {
+  "rows": 1,
+  "all": [
+   [
+    "20230923183316",
+    "200"
+   ]
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-50ml-eau-de-toilette"
+  ]
+ },
+ "new-handle/page/all-status": {
+  "rows": 0,
+  "all": [],
+  "sample_originals": []
+ },
+ "new-handle/page/prefix": {
+  "rows": 0,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb129-prefix/page/all-status": {
+  "rows": 7,
+  "all": [
+   [
+    "20230923183316",
+    "200"
+   ],
+   [
+    "20260313001237",
+    "200"
+   ],
+   [
+    "20260313003123",
+    "200"
+   ],
+   [
+    "20260313003835",
+    "200"
+   ],
+   [
+    "20260313003347",
+    "200"
+   ],
+   [
+    "20260313001750",
+    "200"
+   ],
+   [
+    "20221126123721",
+    "200"
+   ]
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-shampoo-bar",
+   "https://www.stirlingsoap.com/products/sb-129-shave-soap",
+   "https://www.stirlingsoap.com/products/sb-129-shave-soap-3oz"
+  ]
+ },
+ "old-handle/json/all-status": {
+  "rows": 0,
+  "all": [],
+  "sample_originals": []
+ }
+}

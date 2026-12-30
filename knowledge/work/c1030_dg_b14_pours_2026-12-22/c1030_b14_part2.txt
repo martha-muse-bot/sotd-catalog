@@ -1,0 +1,90 @@
+=== Dogwood-mentioning: 308 rows ===
+   129  ['Marquis90']  'Dogwood / DG B14 Mammoth yellow label release'
+    50  ['jeffm54321']  'Dogwood Handcrafts / Declaration B14'
+    34  ['InfernalInternal', 'LaTuskFamilia']  'Dogwood Handcrafts 28mm Declaration B14'
+    17  ['Semaj3000']  'Dogwood Handcraft Declaration Grooming B14'
+    17  ['brokenjaw622']  'Dogwood Handcrafts Ivory DG B14 28mm Badger'
+    16  ['Letitroll13']  '4Dogwood w/ DG B14 Hybrid  2 Band Badger'
+     7  ['jeffm54321']  'Dogwood Handcrafts / Declaration Grooming B14'
+     6  ['rocksalt131']  'Dogwood w/ DG B14 Hybrid  2 Band Badger'
+     3  ['dmbtech']  'Dogwood Handcrafts handle with 28mm Declaration Grooming B14 Knot'
+     3  ['Marquis90']  'Dogwood / DG B14'
+     3  ['brokenjaw622']  'Dogwood Handcrafts 28mm Declaration Grooming B14 Badger'
+     2  ['InfernalInternal']  'Dogwood Handcrafts 26mm Declaration B14'
+     1  ['Mentioned_Videos']  "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Prose Splash     ❧ General Notes / TL;DR  S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The Jefferson - Unicorn Bone (srs? uses) Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving 24mm Badger | Grizzly Bay Shire Revisited/Maggard 26mm SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger 28mm (3 uses) | Dogwood Handcrafts - Magic Silk B4 (5 uses) Post: Summer Break Soaps - Field Day | Declaration Grooming B5 Jefferson - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm      Gear Pic :: Video  ❧ General Notes / TL;DR  An old blade makes a return (fo... | Zenith B14 | Semogue 1305 (11 uses) Post: Lucky Tiger After Shave and Face Tonic (a sgrdddy classic) Fragran... | Declaration Grooming B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ 26mm Timberwolf | Omega 10049 Boar"
+     1  ['Ramjet615']  'Dogwood Handcrafts Nematta Declaration Grooming B14'
+     1  ['Ramjet615']  'Dogwood Handcrafts Fougere Nematta / Declaration Grooming B14'
+     1  ['Ramjet615']  'Dogwood Handcrafts Nemata /Declaration Grooming B14'
+     1  ['OneSheepDog']  'Dogwood Handcrafts, Declaration Grooming B14 #SHD #FAN'
+     1  ['OneSheepDog']  'Dogwood Handcrafts, Declaration Grooming B14 #SHD #FAN #TWOBAND'
+     1  ['Ramjet615']  'Dogwood Handcrafts / Declaration Grooming B14 28mm'
+     1  ['jeffm54321']  'Dogwood Handcrafts/Declaration Grooming B14'
+     1  ['rocksalt131']  'Dogwood hybrid with DG B14 28mm'
+     1  ['rocksalt131']  'Dogwood handle DG B14'
+     1  ['jeffm54321']  'Dogwood Handcrafts / Declaration Grooming B14 Badger'
+     1  ['jeffm54321']  'Dogwood Handcrafts / Declaration Grooming B14 30mm'
+     1  ['jeffm54321']  'Declaration Grooming B14 / Dogwood Handcrafts Resin Hybrid'
+     1  ['Marquis90']  'Dogwood Handcraft DG B14 HoM yellow label release'
+     1  ['Marquis90']  'Dogwood handcraft DG B14 HoM yellow label release prototype'
+     1  ['Marquis90']  'Dogwood handcraft HoM yellow label unreleased DG B14'
+     1  ['Marquis90']  'Dogwood Handcraft unreleased HoM yellow label DG B14'
+     1  ['InfernalInternal']  'Dogwood Handcrafts 28mm DG B14'
+     1  ['Marquis90']  'Dogwood Handcrafts DG B14 HoM yellow label prototype'
+     1  ['InfernalInternal']  'Dogwood 28mm Declaration B14'
+     1  ['Marquis90']  'Dogwood Handle with DG B14 Mammoth Yellow label Release'
+
+=== Artisan/Artist Choice incl AC: 8 rows ===
+     5  ['twagshot']  'Declaration B14 AC'
+     3  ['twagshot']  'Jeffo B14 AC'
+
+=== Know It All incl variants: 76 rows ===
+    24  ['EldrormR', 'xgoldenjackalx']  'Declaration Grooming B14 Know It All'
+    19  ['sahenders']  'Declaration Grooming *Know It All* 28mm B14 Badger Knot'
+    10  ['J33pGuy13']  '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+     7  ['ShavingInCT']  '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+     5  ['BourbonInExile']  'Declaration B14 Jeffington "Know It All"'
+     3  ['BourbonInExile']  'Declaration Jeffington B14 "Know It All"'
+     2  ['BourbonInExile']  'Declaration Grooming B14 Jeffington "Know It All"'
+     2  ['sahenders']  'Declaration Grooming *Know It All* 28mm B14'
+     1  ['J33pGuy13']  '[Declaration 28mm B11 Pearl of the Stars](https://imgur.com/XCMlnDL) | [Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+     1  ['BourbonInExile']  'Declaration Jefferson B14 "Know It All"'
+     1  ['bigwalleye']  'Declaration B14 Know it All'
+     1  ['EldrormR']  'DG B14 Knot It All'
+
+=== Mammoth Yellow Label: 136 rows ===
+   129  ['Marquis90']  'Dogwood / DG B14 Mammoth yellow label release'
+     1  ['Marquis90']  'Dogwood Handcraft DG B14 HoM yellow label release'
+     1  ['Marquis90']  'Dogwood handcraft DG B14 HoM yellow label release prototype'
+     1  ['Marquis90']  'Dogwood handcraft HoM yellow label unreleased DG B14'
+     1  ['Marquis90']  'Dogwood Handcraft unreleased HoM yellow label DG B14'
+     1  ['Marquis90']  'Dogwood Handcrafts DG B14 HoM yellow label prototype'
+     1  ['Marquis90']  'Dogwood Handle with DG B14 Mammoth Yellow label Release'
+     1  ['Marquis90']  'DG B14 Mammoth Yellow label Release'
+
+=== Nebula: 78 rows ===
+    73  ['GUTLMaster', 'merikus']  'Declaration Grooming B14 “Nebula”  Badger'
+     3  ['merikus']  'Declaration Grooming - B14 “Nebula” Badger'
+     2  ['merikus']  'Declaration Grooming B14 “Nebula” Badger'
+
+=== Washo / Randy Watson: 27 rows ===
+    14  ['twagshot']  'Declaration Washo B14 Randy Watson'
+     8  ['frankieIVfingers']  'Declaration Grooming - 28mm Washington - Randy Watson - B14'
+     4  ['Jgalaxy']  'Declaration Grooming Washington Randy Watson B14'
+     1  ['frankieIVfingers']  'Declaration Grooming - Randy Watson Washington - 28mm B14'
+
+=== Envy: 18 rows ===
+    14  ['Ramjet615']  'Declaration Grooming  B14 Washington “Envy” SHD Badger'
+     1  ['Ramjet615']  'Declaration Grooming Envy B14'
+     1  ['Ramjet615']  'Declaration Grooming Jeffington “Envy” B14'
+     1  ['Ramjet615']  'Declaration Grooming "Envy" B14'
+     1  ['Ramjet615']  'Declaration Grooming  Washington Envy B14 SHD Badger'
+
+=== Vast / Vastness / Illusive: 5 rows ===
+     3  ['K1986']  'Jefferson Vast(er) B14'
+     1  ['Ramjet615']  'Declaration Grooming  B14 Washington Vastness   Badger'
+     1  ['MrMoneyFitness']  'DG Illusive B14'
+
+=== bare-ish: no pour token: 6 rows ===
+     5  ['galannn']  'Declaration B14 Jefferson'
+     1  ['iamsms']  'Declaration Grooming B14 28mm'
+

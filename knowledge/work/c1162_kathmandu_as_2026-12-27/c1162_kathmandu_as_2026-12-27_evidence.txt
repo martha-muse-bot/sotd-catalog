@@ -1,0 +1,103 @@
+# Evidence note — (1162) TFS Kathmandu Aftershave Splash: create on retail evidence + 1 row
+Run 2026-12-27 ~13:06 CST. Thread: backlog (1162) — Kathmandu AS single-row entry call.
+
+## The question
+From the (480) BU-catalogue sweep (03:06 run): TFS Kathmandu AS is dataset-attested by
+exactly 1 row (Dry_Fly3965, 2023-07-01) and has NO catalog entry. Create an entry on
+retail evidence + 1 row, or wait for a second use?
+
+## The single row (verified in sotd_2023_full.json, thread 14nn9gv)
+- Author Dry_Fly3965, Lather Games Day 1, 2023-07-01.
+- soap: "Tcheon Fung Sing Kathmandu." / aftershave: "Tcheon Fung Sing Kathmandu
+  Aftershave Splash." — same-row soap+AS set pairing (P-16 set-cross-validation shape).
+- Notes verbatim: "I bought this stuff and finished the handle last month but I have been
+  waiting for today! ... The Tcheon Fung Sing is great, nice lather. This was my first
+  time using it." — firsthand purchase + first use, genuine, not a typo or a copy-paste.
+- matched_2023.json: soap matches tier-1 to verified soap/tcheon-fung-sing-kathmandu;
+  aftershave matches NULL — the string is currently uncredited.
+
+## Catalog check (catalog/catalog.db, live this run)
+- soap/tcheon-fung-sing-kathmandu = VERIFIED (retailer evidence: TESC Kathmandu soap page).
+- NO Kathmandu aftershave entry in ANY status (no aftershave/*kathmandu* id; no
+  unverified/corroborated cluster). The AS string has nowhere to go today.
+
+## Retail evidence (live, this run)
+1. La Barbería Shop — product page read live via browser.open, crawled 2026-12-27 19:08 UTC:
+   "Loción Aftershave TFS Kathmandu, 100 ml", €15.50, IN STOCK, ref TFS-KTHM-100.
+   URL slug carries EAN 8004214002647 (established 2026-12-02, two retailers; RG header
+   EAN/COD 02647; never cite RG's attribute-table 8004214001497).
+   Page copy: alcohol-based splash with menthol, 100 ml, Made in Italy; pyramid
+   bergamot/galbanum/cloves → orange blossom, hawthorn, heliotrope, cumin, pepper →
+   woods, amber, musk, cloves. NOTE: this retailer's prose is SEO-generated (prior
+   finding) — cite the listing (title/price/stock/SKU/EAN-in-slug), not the copy.
+   URL: https://www.labarberiashop.com/es/inicio/1502-locion-aftershave-tfs-kathmandu-100ml-8004214002647.html
+2. Barbieri Uniti TFS catalogue — read live 2026-12-27 09:07 UTC by the (480) run: lists
+   Kathmandu AS among the current range (40 products). Second retailer, same day.
+3. Rasoigoodfellas — header EAN/COD 02647 confirms the EAN (2026-12-02 finding; the RG
+   page itself was NOT re-surfaced by search this run — new lead 1175).
+
+## Rule + precedent
+- N-uses bar (catalog-rules.md): "no primary-evidence research for L1-connected families
+  under 5 uses unless a real hint exists (verified L1 target, set sibling, readable
+  photo)". Kathmandu AS has TWO hints: the verified soap sibling (verified L1 target)
+  AND the same-row soap+AS pairing (set sibling). Research is permitted; the bar does
+  not block entry creation here.
+- Precedent (1163), resolved 11:06 today: a ZERO-row verified entry is legitimate on a
+  live retailer listing (Marte soap). A 1-row entry with a live retail listing + a
+  verified soap sibling + a same-row set pairing is stronger than that precedent.
+- The (926) Kathmandu name-collision guard still binds: the shaving-line Kathmandu AS
+  (bergamot/galbanum/cloves pyramid) is a DIFFERENT scent from the Kathmandu EdP
+  (tobacco flower/carnation/frankincense/oud/coffee) — never fold EdP strings into the
+  AS entry or vice versa. The Dry_Fly3965 row pairs the AS with the shaving-line soap,
+  so it is the shaving line.
+
+## Verdict — (1162) RESOLVED: CREATE [catalog]
+Validators: create `aftershave/tcheon-fung-sing-kathmandu` (verified) on the La Barbería
+retailer listing (primary evidence) + the Dry_Fly3965 row (1 use, 1 author, set-paired
+with the verified soap). Suggested aliases: "Tcheon Fung Sing Kathmandu Aftershave
+Splash", "TFS Kathmandu After Shave", "TFS Kathmandu Aftershave Splash".
+Do NOT wait for a second use — the "wait" reading is retired for this pattern: a live
+retail listing + a genuine single row + a verified set sibling is sufficient.
+Entry facts for the validators: splash (alcohol + menthol, NOT a balm), 100 ml, SKU
+TFS-KTHM-100, EAN 8004214002647, €15.50 in stock at La Barbería 2026-12-27.
+
+## Watches (this run)
+- (478) B&M 98/58/56, ZERO flips vs 11:06 (Spice splash out $24.99; Seville splash out
+  $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10)
+  out $1.49; Lavanille sample in $3.99); shared updated_at 2026-12-27T14:08:39-05:00
+  (bulk touch continues).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (62,774 bytes) + curl 000, not a
+  delist; last-good feed c1137 (250/240/238). Note: c1163's st_p1.json is itself a
+  truncated Cloudflare challenge page (utf-8 decode fail at byte 8005) — never parse it.
+- (1155) B&M .js re-sweep, 16 targets, 0 fails, none qty>0; deepenings vs 11:06:
+  Seville −6 → −7, Bay Rum −6 → −7, First Snow −6 → −7, Fougère Gothique −5 → −6,
+  Spice −3 → −5, Leviathan balm −1 (first read this run); 42 LE −4, Waves −2,
+  Cheshire −2, Leviathan soap −4, Ubrique soap −5, Sunny Lane soap −3 unchanged;
+  package protection Tier 3 −1151 unchanged. Orders keep landing against zero stock —
+  live backorder flow. NOTE: the resweep script writes its JSON as
+  c1161_bm_js_resweep.json (stale filename, inherited); the .txt in this dir is
+  authoritative.
+- (1092) LG 2026 winner STILL UNPINNED — podcast still at Episode 4 (Oct 27, 2026);
+  no Episode 5/finale, no results thread (search this run).
+- (1165) La Barbería TFS stock watch: Kathmandu AS IN STOCK €15.50 this run (data point);
+  80th soap status not rechecked this run.
+- (1137) NOT rechecked this run (CDX was genuine [] at 07:06; no new signal expected).
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+  missing per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1175) Rasoigoodfellas Kathmandu AS page — re-verify live (search did not surface it
+  this run; RG attestation rests on the Dec-2 EAN-header read).
+- (1176) The other three single-row owed entries from (480) — Barbose Mattino soap
+  (1 row, Leccinum-scabrum 2021-07-23), Forti Sensazioni soap (1 row, _curunir
+  2023-11-26), 75th soap (2 rows, both Maffaxxx Oct 2021) — same create-on-retail+row
+  call; each needs its own live retail re-verification before the validators act.
+  (The Kathmandu verdict's logic extends to them; the evidence does not yet.)
+
+## Files in this dir
+c1162_kathmandu_as_2026-12-27_evidence.txt (this file), c1162_fetch_watches.py,
+c1162_watchdiff.py/.txt, c1162_bm_js_resweep_curl.py/.txt (+ c1161_bm_js_resweep.json,
+stale filename — see note above), watches/bm_products.json + cl_products.json +
+wwbw_products.json (st_p1.json absent — Cloudflare wall, NOT a feed).

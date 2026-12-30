@@ -1,0 +1,69 @@
+Christmas Eve: OIL 1 (A:1 B:0) / 1 authors span=('2023-01-19', '2023-01-19') | AMB 0 (A:0 B:0)
+British Leather: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Bonafide: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Carmichael: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Alighieri: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Oud Sigma: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 1 (A:1 B:0)
+Autumn Glory: OIL 1 (A:1 B:0) / 1 authors span=('2025-11-25', '2025-11-25') | AMB 0 (A:0 B:0)
+Sandalwood: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Stirling Black: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Oro Valley: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Deton-8: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Stirling Clubman: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 1 (A:1 B:0)
+Friends to the End: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+I, Rich Moose: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 14 (A:14 B:0)
+Duke: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Cool Blue: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Campania: OIL 1 (A:1 B:0) / 1 authors span=('2026-04-10', '2026-04-10') | AMB 0 (A:0 B:0)
+Margaritas in the Arctic: OIL 2 (A:2 B:0) / 2 authors span=('2021-04-18', '2021-06-11') | AMB 0 (A:0 B:0)
+Ramblin' Man: OIL 4 (A:4 B:0) / 1 authors span=('2019-08-02', '2019-12-31') | AMB 0 (A:0 B:0)
+Stirling Spice: OIL 16 (A:16 B:0) / 1 authors span=('2022-08-06', '2023-05-17') | AMB 2 (A:2 B:0)
+Deep Blue Sea: OIL 42 (A:42 B:0) / 2 authors span=('2019-06-14', '2020-11-30') | AMB 0 (A:0 B:0)
+Haverford: OIL 76 (A:76 B:0) / 4 authors span=('2021-06-07', '2025-11-20') | AMB 2 (A:2 B:0)
+Piacenza: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Arkadia: OIL 39 (A:38 B:1) / 1 authors span=('2018-08-04', '2019-08-24') | AMB 0 (A:0 B:0)
+Sandpiper: OIL 36 (A:36 B:0) / 5 authors span=('2020-03-26', '2022-12-23') | AMB 4 (A:4 B:0)
+Unscented: OIL 179 (A:173 B:6) / 14 authors span=('2017-02-11', '2023-04-13') | AMB 189 (A:126 B:63)
+Stirling Gentleman: OIL 38 (A:38 B:0) / 1 authors span=('2018-08-16', '2019-06-19') | AMB 0 (A:0 B:0)
+Sharp Dressed Man: OIL 106 (A:43 B:63) / 4 authors span=('2018-07-05', '2023-03-04') | AMB 1 (A:1 B:0)
+Ozark Mountain: OIL 43 (A:43 B:0) / 3 authors span=('2017-10-12', '2021-01-24') | AMB 0 (A:0 B:0)
+Mountain Man: OIL 51 (A:51 B:0) / 4 authors span=('2017-01-22', '2020-08-16') | AMB 0 (A:0 B:0)
+Executive Man: OIL 48 (A:46 B:3) / 6 authors span=('2017-02-05', '2021-11-02') | AMB 0 (A:0 B:0)
+Coniferous: OIL 0 (A:0 B:0) / 0 authors span=None | AMB 0 (A:0 B:0)
+Bergamot Lavender: OIL 48 (A:47 B:1) / 3 authors span=('2017-09-10', '2021-06-29') | AMB 0 (A:0 B:0)
+Bay Rum: OIL 32 (A:31 B:1) / 1 authors span=('2017-02-27', '2018-02-22') | AMB 0 (A:0 B:0)
+Barbershop: OIL 7 (A:6 B:1) / 4 authors span=('2018-05-07', '2026-04-30') | AMB 3 (A:2 B:1)
+Baker Street: OIL 69 (A:1 B:68) / 2 authors span=('2017-07-21', '2019-05-29') | AMB 0 (A:0 B:0)
+Island Man: OIL 7 (A:6 B:1) / 3 authors span=('2017-12-17', '2026-06-28') | AMB 0 (A:0 B:0)
+Ben Franklin: OIL 44 (A:43 B:1) / 2 authors span=('2017-02-15', '2018-09-27') | AMB 0 (A:0 B:0)
+Hipster: OIL 38 (A:38 B:0) / 2 authors span=('2019-06-20', '2021-03-04') | AMB 0 (A:0 B:0)
+Agar: OIL 34 (A:34 B:0) / 4 authors span=('2018-07-30', '2022-11-19') | AMB 0 (A:0 B:0)
+Dunshire: OIL 9 (A:9 B:0) / 1 authors span=('2018-07-08', '2018-07-26') | AMB 0 (A:0 B:0)
+Weekend in Malibu: OIL 28 (A:28 B:0) / 1 authors span=('2020-08-01', '2020-08-31') | AMB 0 (A:0 B:0)
+
+TOTAL oil rows: 999
+TOTAL amb rows: 217
+scents >=1 oil row: 26
+zero-oil scents: ['British Leather', 'Bonafide', 'Carmichael', 'Alighieri', 'Oud Sigma', 'Sandalwood', 'Stirling Black', 'Oro Valley', 'Deton-8', 'Stirling Clubman', 'Friends to the End', 'I, Rich Moose', 'Duke', 'Cool Blue', 'Piacenza', 'Coniferous']
+
+===== Barbershop rows (all) =====
+  wawmbocawmbo 2018-05-07 | notes: Preshave**: Shower, Stirling Barbershop preshave oil
+  EldrormR 2019-02-08 | preshave: shower and Stirling barbershop preshave oil ;; notes: Another great shave with Barrbarr. The Stirling barbershop preshave is a great compliment to the sweetness in the Barrba
+  CosmoBarber 2021-05-21 | preshave: Stirling Barbershop Preshave Oil
+  CosmoBarber 2022-02-07 | preshave: Stirling Pre-Shave Oil - Barbershop
+  CosmoBarber 2022-02-08 | preshave: Stirling Pre Shave Oil - Barbershop
+  CosmoBarber 2022-03-04 | preshave: Baxter of CA - Super Close Shave Formula &amp; Stirling Preshave Oil - Barbershop
+  jadedfaith7 2026-04-30 | preshave: Stirling Soap Company Barbershop Oil
+  jadedfaith7 2026-04-30 | preshave: Stirling Soap Company - Barbershop - Preshave
+  jadedfaith7 2026-04-30 | preshave: Stirling Soap Company - Barbershop - Preshave
+
+===== thin scents (<=3 oil rows) =====
+-- Christmas Eve (1 rows):
+  pencilneckco 2023-01-19 | preshave: Stirling - Christmas Eve - Pre-Shave Oil
+-- Autumn Glory (1 rows):
+  LarskiTheSage 2025-11-25 | preshave: Stirling Soap Co. - Autumn Glory Pre Shave/Beard Oil
+-- Campania (1 rows):
+  geneaut 2026-04-10 | preshave: \- Hot Shower - Stirling Campania Shave Oil
+-- Margaritas in the Arctic (2 rows):
+  WheezySoul 2021-04-18 | preshave: Stirling Margaritas in the Arctic pre shave oil
+  iceblock4ever 2021-06-11 | preshave: Stirling Soap Company - Margaritas in the Arctic - Preshave Oil

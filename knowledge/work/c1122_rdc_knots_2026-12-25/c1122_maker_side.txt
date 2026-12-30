@@ -1,0 +1,38 @@
+=== Etsy shop fetch (curl, browser UA) ===
+HTTP 403 bytes 776
+=== Wayback CDX: etsy.com/shop/RadDinosaurCreations ===
+HTTP 200 bytes 750
+[["urlkey","timestamp","original","mimetype","statuscode","digest","length"],
+["com,etsy)/shop/raddinosaurcreations","20250714202123","https://www.etsy.com/shop/RadDinosaurCreations","text/html","200","7LX3NLX7NMQQEWVH6PSNQXHUJBTMMS7P","77383"],
+["com,etsy)/shop/raddinosaurcreations","20250916043351","https://www.etsy.com/shop/RadDinosaurCreations","text/html","200","KMIWMCTCMJSWY6IVFSJEJTCTUM5CNQZK","80209"],
+["com,etsy)/shop/raddinosaurcreations","20250917102723","https://www.etsy.com/shop/RadDinosaurCreations","text/html","200","HVUY242PMZ3UOBCM67ACPG2K5HBVX63A","80644"],
+["com,etsy)/shop/raddinosaurcreations","20251211163531","https://www.etsy.com/shop/RadDinosaurCreations","text/html","200","OGZESEH42LA4OP7W6QZTMZIALL4CAFMI","83351"]]
+
+=== SBS products.json: RDC knot mentions ===
+HTTP 403 bytes 10511
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "/usr/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+                 ^^^^^^^^^
+  File "<frozen codecs>", line 322, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 10509-10510: unexpected end of data
+=== Wayback snapshot 2026-12-11 Etsy shop ===
+HTTP 000 bytes 0
+ls: cannot access 'wayback_etsy_20261211.html': No such file or directory
+grep: wayback_etsy_20261211.html: No such file or directory
+=== SBS products.json retry (curl --compressed, full headers) ===
+HTTP 200 bytes 23060
+SBS products: 66
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Connection
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Joy
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Compassion
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Patience
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Optimism
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Authenticity
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Serenity
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Gratitude
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Honesty
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Empathy
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Courage
+  high mountain rex -> Rad Dinosaur Creations x Summer Break Soaps - Resilience

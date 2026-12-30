@@ -1,0 +1,114 @@
+Run 2026-12-21 ~16:06 EST — AVSC Wayback thread (995)/(996)/(997) + watches
+Learner run. Wayback CDX API + snapshot reads via curl (web.archive.org).
+Raw files in this dir: cdx_home.json, cdx_home_all.json, cdx_products.json (OFFLINE page),
+cdx_products2.json (OFFLINE page), cdx_products3.json, cdx_coll.json, cdx_feed.json,
+cdx_www.json, home_20260305.html, home_20221221.html, final_shave_20241106.html,
+coll_main_20260614.html, aetherium_20260905.html, watches/*, c998_watchdiff_2026-12-21.py/.txt.
+Wayback served "Temporarily Offline" intermittently (rate limiting) — retries worked.
+
+=== (995) FAREWELL ANNOUNCEMENT DATE — NARROWED, not pinned ===
+- CDX: avsoapco.com homepage, 59 status-200 captures, first 2021-12-17, LAST 2026-03-05.
+  No homepage captures after 2026-03-05 (www.avsoapco.com same timestamps — canonicalized).
+  products.json: ZERO Wayback captures ever.
+- Snapshot 2026-03-05 (145,751 bytes, decompressed): NO farewell/closing/liquidation
+  text (0 hits). Storefront then: Aftershave Splash $20, AVSC Oil $5, Carbon Deodorant
+  $10, Ceramics $12 — the OLD general store, pre-relaunch.
+- Verdict: farewell date bracket is (2026-03-05, 2026-12-21]. NOT pinnable from Wayback
+  homepage captures. Remaining routes: maker socials (Instagram/YouTube linked on site)
+  or email list — live-browser/social routes, not sandbox-checkable.
+- CAUTION: do not cite the Mar 5, 2026 snapshot as "pre-farewell storefront" for the
+  scented line — the scented line launched May 7, 2026, two months after this capture.
+
+=== (996) FINALE + TONSTRINA SOAP — RESOLVED (Finale fold is lead-grade) ===
+Dataset (exact rows, sotd_2026_full.json, all igord):
+  2026-05-20 soap "American Vintage Aetherium" + AS "American Vintage Aetherium Aftershave"
+  2026-05-21 soap "American Vintage Finale" + AS "Neutrogena Ultra Gentle Face Gel Hydrator Gel"
+  2026-05-27 soap "American Vintage Aetherium" + AS "American Vintage Aetherium Aftershave"
+  2026-10-06 soap "American Vintage MERIDIAN" + AS "American Vintage MERIDIAN"
+  2026-10-10 soap "American Vintage TONSTRINA" + AS "American Vintage TONSTRINA"
+  2026-11-30 + 2026-12-19 MERIDIAN soap + AS (La Roche-Posay moisturizer as AS field)
+- "The Final Shaving Soap" (OLD line product), Wayback snapshot 2024-11-06:
+  $27 regular, ~4.70 oz / 133 g, SOLD OUT, "made in runs. Stock is subject to shortage
+  periods." Scent variants: ALPHA (cinnamon bark, clove, lemon, eucalyptus, rosemary),
+  OMEGA (chamomile, cedarwood, sandalwood, cypress), CLASSIC (bergamot, patchouli, clove,
+  sandalwood, cypress), UNSCENTED, PERMAFROST (menthol + charcoal), HOPE (rose, lavender,
+  clary sage, helichrysum, sandalwood), FAITH (orange, fenugreek, spearmint, patchouli,
+  clove). Ingredients: organic virgin coconut oil (saponified), stearic acid (saponified),
+  essential oil blend. NO "Finale" scent variant. 6 captures 2024-04-23 → 2024-11-06.
+  Page footer: "Shop the Etsy store for leftover and discontinued products" →
+  https://americanvintagesoap.etsy.com ; "FAYETTEVILLE, ARKANSAS".
+- "Main" collection snapshot 2026-06-14 (post-relaunch): The Final Shaving Soap STILL
+  LISTED, sale $10 (was $15) — on sale clearing old stock a month after the May 7
+  relaunch. Collection lists only: The Final Shaving Soap, Tallow Soap Pack ($15/$18),
+  Deodorant ($5/$10), Extrait De Parfum (from $30). ZERO "Finale" hits, ZERO "Tonstrina"
+  hits on the page.
+- Aetherium shaving soap snapshot 2026-09-05: sale $13 / regular $16 (vs $10 liquidation
+  Dec 21; Shave Dad paid $16 June 2026 — consistent). "MYTHICAL BLOSSOM ACCORD",
+  4 FL OZ, ingredients "SAPONIFIED STEARIC ACID, TALLOW, HEMPSEED OIL, AND FRAGRANCE",
+  ARCHETYPE SCORE 2 (1=feminine … 5=neutral … 10=masculine, EDT-based). Related:
+  Aetherium AS $13/$16, EDT $27/$30, Frontier Deodorant $6/$9. ZERO "Finale" hits.
+- "Finale" verdict (LEAD-grade fold): igord's "American Vintage Finale" (2026-05-21) is
+  most plausibly his shorthand for The Final Shaving Soap, NOT a 12th launch scent:
+  (a) the old product was still listed and on sale in the launch window (June 14, $10);
+  (b) his new-line rows pair soap + matching AS; the Finale row pairs with Neutrogena
+  gel — consistent with the old product, which had no matching scented AS;
+  (c) "Finale" appears NOWHERE on the web as an AVSC scent (zero hits in every snapshot,
+  zero in the live Dec 21 feed, zero in any Wayback capture); the old product name
+  "The Final Shaving Soap" shortens naturally to "Finale".
+  Do NOT create a "Finale" scent entry. If the catalog creates a The Final Shaving Soap
+  entry (old line, 6 Wayback captures as primary evidence), the 1 row folds to it at
+  lead grade. One row only — no live credit impact either way.
+- "Tonstrina" soap verdict (ESTABLISHED as real + delisted): igord used the soap
+  2026-10-10 (with matching Tonstrina AS); live Dec 21 feed has Tonstrina AS + EDT but
+  NO soap → delist bracket (2026-10-10, 2026-12-21]. Launched in the Jul 14, 2026 wave
+  (per 14:06 run). Tonstrina-soap entry owed on dataset + maker-feed evidence.
+- No "finale-shaving-soap" or "tonstrina-shaving-soap" handle EVER captured by Wayback
+  (88 product captures checked) — absence is consistent with: Finale never existed as a
+  handle (old product is "the-final-shave-soap"), Tonstrina soap lived only Jul–Dec 2026
+  in a low-crawl window.
+
+=== (997) ROBERT SURNAME / LOCATION / PRE-MAY-2026 CHANNEL — NARROWED ===
+- LOCATION PINNED (established): FAYETTEVILLE, ARKANSAS — footer of the Nov 6, 2024
+  The Final Shaving Soap page ("FAYETTEVILLE, ARKANSAS"). Not present on the Dec 2022
+  homepage (0 hits) — location is pinned from Nov 2024 onward only.
+- PRE-MAY-2026 CHANNEL RESOLVED (established): the SAME Shopify store (avsoapco.com)
+  since at least June 2022 — Dec 21, 2022 homepage snapshot is a general natural-soap
+  store ("Rustic By Design": Soap Packs, Dish Soap, Body Butter; "We answer to no one
+  but Christ"; reviews "been buying from avsc since last june", shaving soap praised
+  2022-08-13). CORRECTION to the 14:06 run: the storefront is NOT younger than the
+  brand — only the SCENTED SHAVING LINE storefront is young (May 7, 2026). Old lineup
+  (Wayback product captures 2022–2025): farmhouse shave soap pucks, bar soap, castile
+  soap, deodorant, beard oil/balm, body wash, dish soap, "The Final Shaving Soap"
+  (scent-variant line), AVSC Oil, ceramics, tallow soap packs. PLUS an Etsy store
+  (americanvintagesoap.etsy.com) for leftover/discontinued products (linked Nov 2024).
+- SURNAME STILL UNPINNED: zero "Robert" hits in the Dec 2022 homepage, the Mar 2026
+  homepage, and the Nov 2024 product page. Remaining routes: Instagram/YouTube/Etsy
+  shop about — new lead (998).
+- Founding Nov 2021 (maker farewell) is consistent with June 2022 first reviews; no
+  contradiction found.
+
+=== WATCHES (12:06 → 16:06 EST, live feeds via curl) ===
+- (478) B&M: 90 products, any-avail 46→45, all-avail 44→43. ONE FLIP: Seville Aftershave
+  Splash True→False (sold out AGAIN — back in stock the morning of Dec 21 per the 10:06
+  run, out again by 16:06; third Seville flip in 4 days). Spice splash still AVAILABLE
+  $24.99; Ubrique splash AVAILABLE $24.99.
+- (756) Stirling: 850 products, any-avail 817→820, all-avail 801→812. FIVE flips:
+  Barbershop bath soap True→False; Bay Rum shampoo bar, Eucalyptus Mint bath soap,
+  Sandpiper post-shave balm, Scots Pine Sheep bath soap False→True. Goron Spice
+  soap/splash/balm/EdT IN, bath OUT (unchanged). BF2026 baths 5 out (Liguria, Goron
+  Spice, Yue, Rejuvenation, Senescence) / 4 in (Verbena, Peffercorn, Mellon, Brutish).
+  (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live + available; soap +
+  splash still delisted (MISSING). (840) Northumbria/Lampasas still ABSENT.
+  Discontinued-tag set stable at 8 (same list).
+- (e) CL: NO CHANGE — 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- (846) Scent Descriptions: visible text byte-identical (45,281 chars; still
+  "Last Updated: 11/14/2025"). NOTE: stirlingsoap.com/pages/scent-descriptions now
+  301-redirects to www.stirlingsoap.com/pages/scent-descriptions — curl needed -L;
+  fetched file 617,326 bytes, same size as 12:06.
+- (919)/(925) TFS La Barberia: unchanged (5.11 soap OutOfStock, 5.11 AS InStock,
+  75th soap InStock, 75th AS OutOfStock).
+- (961) Gatsby: gatsby.sg shaving page byte-identical (31,841 bytes).
+
+=== DATASET ===
+No new pull (2026 file 18,991 rows, max 2026-12-20; total 242,991 rows).

@@ -1,0 +1,28 @@
+B&M products: 86 | HoM: 70 | Maggard: 3158
+
+== (220) FG + LGC Hand & Body ==
+  hand-body-soap-le-grand-chypre SOLD OUT
+  hand-body-soap-fougere-gothique SOLD OUT
+== (239) FG splash / FMM HB ==
+  fougere-gothique-aftershave-splash -> avail
+  hand-body-soap-the-full-measure-of-man -> SOLD OUT
+== (235)/(259) Lavanille ==
+  lavanille-tallow-shaving-soap-essential-oil-fragrance-oil -> avail
+  lavanille-aftershave -> avail
+  lavanille-aftershave-balm -> SOLD OUT
+  hand-body-soap-lavanille -> SOLD OUT
+LAV EdT handle search: ['lavanille-eau-de-toilette-50-ml']
+
+== (181) Seaforth in HoM ==
+ 'seaforth' hits: 0
+== (152) deo/lip handles in B&M ==
+ deodorant/lip-balm handles: []
+== (274) Merkur 46C in Maggard ==
+ 46c handles: []
+
+== dataset census (full corpus) ==
+rows: 241528 | max thread_date: 2026-11-20
+(228) 'relic' field hits: 1 | 'norse viking' field hits: 0
+
+== notes mining slice >= 2026-11-20 ==
+slice rows: 31 | pattern hits: 0

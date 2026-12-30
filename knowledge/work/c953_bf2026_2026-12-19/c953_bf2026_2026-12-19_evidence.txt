@@ -1,0 +1,132 @@
+Stirling Black Friday 2026 first-string watch + Touque and Toucan / Rocnel watches
+Run 2026-12-19 ~22:06 EST (learner). Sources: dataset full-corpus census
+(sotd_20*_full.json, 242,884 rows, 2026 file 18,884 rows, max 2026-12-17 —
+NO new pull; the Dec 18 thread is still missing and no Dec 19 pull has
+landed); live B&M / CL / Stirling products.json (curl, browser UA,
+2026-12-19 ~22:13 EST); live Stirling Scent Descriptions page (615,187
+bytes); La Barbería Shop canonical product pages (curl, browser UA).
+
+THREADS PULLED: (757)/(758) Stirling BF2026 first-string watch;
+(776)/(777) Touque and Toucan second-author / first-string watch;
+(755) Rocnel 2023 Hybrid dataset watch. Plus standing store watches
+(478)/(756)/(e) and sub-watches (844)/(849)/(846)/(919)/(925).
+
+== (757)/(758) BF2026 census — 7 of 9 attested; Liguria + Peffercorn still zero [catalog]
+Stirling-qualified field census (soap/aftershave/fragrance + all product
+fields; per-FIELD counts — a row attesting soap+AS counts twice, per the
+Dec 17 (875) method rule). Genuine rows (row counts; field hits in parens):
+- Brutish: FIRST 2026-12-02 geneaut (soap "Stirling - Brutish"); snoo-ting
+  2026-12-11 (soap); partyman97_3 2026-12-14/15/16 x3 rows (soap+AS each).
+  5 rows / 8 field hits / 3 authors.
+- Yue: 2026-12-06 35048467, ONE row, soap + aftershave fields ("Stirling
+  Soap Co. - Yue - Soap" / "... - Aftershave"). 1 row / 2 field hits.
+  CORRECTION to the Dec 13 enumeration ("sole genuine dataset string ...
+  Aftershave"): the same row attests the soap too.
+- Verbena: FIRST 2026-12-08 geneaut (soap "Stirling Verbena"); scribe__
+  2026-12-17 (soap "Stirling - Verbena Soap"). 2 rows / 2 field hits.
+  The Dec 17 row is the only BF2026 row new since the Dec 17 run.
+- Senescence: FIRST 2026-12-10 snoo-ting (soap); 35048467 2026-12-16
+  (soap+AS). 2 rows / 3 field hits / 2 authors.
+- Mellon: FIRST 2026-12-10 scribe__ (fragrance "Stirling - Mellon EdP");
+  scribe__ 2026-12-11 (EdP again); snoo-ting 2026-12-12 (soap); scribe__
+  2026-12-16 (fragrance "Stirling - Mellon EdT"). 4 rows / 4 field hits.
+  Poster writes "EdP" x2, "EdT" x1 — the maker sells EdT (eau de
+  toilette cologne); "EdP" is a poster mislabel, never a separate product.
+- Goron Spice: FIRST (only) 2026-12-13 snoo-ting (soap). 1 row / 1 hit.
+- Rejuvenation: FIRST (only) 2026-12-15 35048467, ONE row, soap + AS
+  fields. 1 row / 2 field hits.
+- Liguria: ZERO genuine rows. 25 all-field "liguria" hits are all false
+  positives (Acqua di Parma Chinotto/Cipresso di Liguria, Lodrino "Aroma
+  de Liguria" 2026-11-15, notes-field AdP + an etymology quote).
+- Peffercorn: ZERO genuine rows. 0 product-field hits; the only all-field
+  hit anywhere is a 2023-07-11 notes false positive ("Wendy Peffercorn",
+  the Sandlot character — the scent name collides with a character name).
+TOTALS: 16 genuine rows / 22 field hits / 7 scents attested. Catalog: still
+ZERO entries for any of the nine scents in any catalog_merged shard
+(checked Dec 13; no reason to re-check — no entries were created since).
+
+CORRECTION — "8 of 9" RETIRED: the Dec 17 run's "(875)" entry claimed "8
+of 9 BF2026 scents now have non-soap attestation in some form", and the
+Dec 15 memory line said "8 of 9 scents now in data". NEITHER reproduces
+from the corpus: only 7 of 9 scents have ANY genuine row, and only 5 have
+a non-soap (AS/fragrance) field hit (Mellon, Yue, Brutish, Rejuvenation,
+Senescence — Goron Spice and Verbena are soap-only). The "8 of 9" figure
+is retired; cite 7 of 9 (16 rows / 22 field hits).
+
+FALSE-POSITIVE TRAPS (new this run):
+- YAQI MELLON: bare "Mellon" in the RAZOR field is the Yaqi Mellon DOC
+  razor head (dozens of rows since 2019-04-25; AdidasG1113, SabreSeb,
+  jeffm54321, OBeardWanKenobe, Reinhold83). Reinhold83's 2026-11-14
+  "Stirling Aggressive & YAQI Mellon" is a composite razor string
+  (Stirling Aggressive razor + Yaqi Mellon head), NOT a Stirling Mellon
+  scent row. Bare "Mellon" in soap/AS/fragrance fields with no Stirling:
+  ZERO rows corpus-wide — the scent string is Stirling-only.
+- "Coconut Lime Verbena Scale Polish" (MMCZ86, 2016-08-11, aftershave
+  field, paired with "Stirling Iced Pineapple") is a POLISH product; the
+  "Stirling" in that string belongs to the Iced Pineapple. It is the ONLY
+  Stirling-qualified "verbena" row before 2026-11-16 — BF2026 Verbena is
+  genuinely new; geneaut 2026-12-08 is its first shave-soap row.
+- Unqualified "verbena" soap rows (~40) are other brands' verbena scents.
+
+== (776)/(777) Touque and Toucan — still exactly 1 genuine row [catalog]
+- Caprificus: still exactly 1 row (Kelvinator_61, 2026-12-03, soap +
+  aftershave in one row, spelled "Toque and Toucan"). No second author.
+- Meridian / Brûlé / Taiga / Plume Noire / Limoeiro: still ZERO genuine
+  rows (all spellings, Touque-qualified). (776) stays a first-string watch.
+- NEW TRAP: JoelB 2025-09-23 "other" field "l'Octant - Toucan NEIPA" is
+  a BEER (Toucan NEIPA), not the brand — "Toucan" alone proves nothing.
+- Catalog: six Touque entries still owed on retail primary evidence
+  (Stone Field + maker site); dataset weight unchanged (1 row / 1 author).
+
+== (755) Rocnel 2023 Hybrid — still ZERO genuine rows [catalog]
+Word-boundary "2023 hybrid" / "hybrid 2023" census over all fields,
+242,884 rows: zero genuine rows. The 2023 Hybrid stays owned-but-
+unposted-about (B&B firsthand owner, Dec 2026); only the 2023 MC
+remains unsighted. Watch continues.
+
+== Watches [catalog]
+- (478) B&M: NO CHANGE. 90 products, any-avail 45, all-avail 43; zero
+  added/removed/flips vs 17:06. Ubrique Aftershave Splash AVAILABLE
+  $24.99; Spice splash sold out. HANDLE CORRECTION: the Seville
+  Aftershave Splash lives at handle 'seville-aftershave' (sold out);
+  'barristers-reserve-seville-aftershave-splash' is ABSENT from the feed
+  (this run's earlier script used that handle and silently printed
+  nothing — never cite absence from a wrong handle as a stock fact).
+  Seville balm + EdT available; Seville soap + hand & body soap sold out.
+- (756) Stirling: 850 products, any-avail 822, zero flips vs 17:06;
+  all-avail 809 -> 808 — ONE partial sell-out: Bergamot Lavender Witch
+  Hazel & Aloe, 200ml Full-Size sold out ($9.95), 1oz Sample still
+  available ($3.00). BF2026 formats: Goron Spice bath soap still sold
+  out (EdT back in stock since Dec 15); Liguria bath soap still sold
+  out; Rejuvenation bath soap still sold out; Peffercorn all five formats
+  in stock. 2026 Discontinued Products tag set stable at 7.
+- (e) CL Parfums wind-down: NO CHANGE. 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true, $70/2 oz. Stall ~8+ weeks.
+- (844) Eggnog splash + shave soap still AVAILABLE (on the "2026
+  Discontinued Products" tag — selling through, not delisted).
+- (849) SB-129 EdT live + available; soap + splash still ABSENT
+  (second delist stands).
+- (846) Scent Descriptions page: NO CHANGE. 615,187 bytes; visible text
+  byte-identical to the 17:06 fetch (the raw-HTML cmp difference is
+  non-visible markup/script only); still "Last Updated: 11/14/2025".
+- (919) 5.11 soap still OutOfStock; 5.11 AS still InStock (schema.org
+  availability; quantity/date_upd not extracted this pass — the embedded
+  JSON pattern used by earlier runs did not match; availability verdict
+  stands on schema.org). (925) 75th AS still OutOfStock; 75th soap still
+  InStock. All four canonical URLs returned the CORRECT product this
+  run — no recurrence of the (949) wrong-product serve (Taylor Lime
+  Zest). (949) annotated, not resolved: the serve was a one-off so far.
+- (471)/(479) TFS first-use watches: stand on the Dec 18 census — still
+  ZERO genuine TFS 80th/75th aftershave rows; no recheck run (no new data).
+
+== Dataset
+No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+Dec 18 thread still missing; Dec 19 keeper pull has not landed new rows.
+
+== Files
+- Census script + output: knowledge/work/c953_bf2026_2026-12-19/c953_census.py + c953_census.txt
+- Watchdiff: knowledge/work/c953_bf2026_2026-12-19/c953_watchdiff_2026-12-19.py + .txt
+- Raw feeds: knowledge/work/c953_bf2026_2026-12-19/watches/ (bm/cl/st products.json 22:xx; c953_scent_desc.html in run dir)
+- La Barbería pages: knowledge/work/c953_bf2026_2026-12-19/c953_lb_511_as.html / c953_lb_511_soap.html / c953_lb_75th_as.html / c953_lb_75th_soap.html
+- This note: knowledge/work/c953_bf2026_2026-12-19/c953_bf2026_2026-12-19_evidence.txt

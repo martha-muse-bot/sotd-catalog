@@ -1,0 +1,107 @@
+Evidence note — Run 2026-12-13 ~09:06 CST (learner)
+Thread: (c4-narrow-486) TFS 80th aftershave review bodies at Rasoigoodfellas
+PLUS: standing watches (478) B&M, (756) Stirling Goron Spice, (389) Stirling Exec Man balm/oil CDX
+
+== (486) RESOLVED — both RG reviews read in full [catalog] ==
+- Page (live browser 2026-12-13 ~09:07-09:08 CST):
+  https://www.rasoigoodfellas.com/prodotto/tfs-dopobarba-80-anniversario-100ml/
+  (NOT the /en/... slug guessed in an earlier attempt — that 404s; the
+  Italian /prodotto/ slug is the live one. Cloudflare block on first
+  load, cleared by moving to a fresh browser environment.)
+  "TFS dopobarba 80 anniversario 100ml", brand T.F.S Torino, EAN
+  8004214002678, COD 02678, 100 ml, Made in Italy, EUR 19,95 IVA incl.,
+  Disponibile (in stock), 2 reviews, average 3.00/5 (5 stars 50%, 1 star 50%).
+- Review 1 — luigi_treccani (Proprietario verificato / verified owner),
+  11 Febbraio 2026, 5/5, 0 helpful / 0 not helpful votes:
+  "Profumazione fresca, pulita, elegante, a mio parere 'british'. Ha una
+  buna persistenza e non risulta invadente."
+  ("buna" spelled as shown on the page.)
+- Review 2 — geno888 (Proprietario verificato / verified owner),
+  9 Luglio 2025, 1/5, 13 helpful / 3 not helpful votes:
+  "Un altro esempio di piramide olfattiva ingannevole: il mio naso non ci
+  sente alcuna traccia di agrumi. Sarebbe davvero bello poter disporre di
+  campioncini a un prezzo ragionevole per evitare di comprare prodotti
+  alla cieca che poi si rivelano dele delusioni colossali"
+  ("dele" spelled as shown; ends with a frowning-face emoji.)
+- INCI: the page shows the AFTERSHAVE INCI (starts Alcohol Denat.) —
+  the July 2025 correction HOLDS. Full list after "Leggi di più":
+  Alcohol Denat. Aqua, Parfum (Fragrance), Polysorbate 20, Peg-40
+  Hydrogenated Castor Oil, Menthol, Dimethicone Copolyol, Tetrasodium
+  Edta, Alpha Isomethyl Ionone, Anethole, Benzyl Salicylate, Linalool,
+  Limonene, Tetramethyl Acetyloctahydronaphthalenes, Linalyl Acetate,
+  Hexyl Cinnamal, Geranyl Acetate, Citrus Aurantium Peel Oil.
+  Q&A re-verified on the page: Ferdinando Cozzolino 12 Luglio 2025 flagged
+  the soap INCI; store director Mattia Donghi replied 14 Luglio 2025 it
+  was corrected.
+- Reading [catalog]:
+  (a) First-use evidence: geno888's 2025-07-09 review means a verified
+  owner had the product by early July 2025 — consistent with the June
+  2025 launch pin; the owed aftershave entry now has a dated
+  first-owner sighting, not just a listing date.
+  (b) Pyramid dispute, ONE voice: geno888 says his nose detects NO
+  citrus at all and calls the pyramid misleading. The stated pyramid
+  (orange/bergamot top) still stands on four retail sources as COPY,
+  but juice-vs-copy is now an open question — second owner impression
+  wanted before treating the pyramid as scent-truth (761). Do NOT
+  downgrade the pyramid on one review; do NOT cite the review as
+  proof the pyramid is wrong either — it is one nose, lead-grade.
+  (c) The 5-star review (Feb 2026) is the counter-voice: fresh, clean,
+  elegant, "british", good persistence, not intrusive.
+- BONUS (760): kosmosman.gr carries the 80th AS lotion (EUR 19.90,
+  2 in stock) — a FIFTH retail source for availability/price — BUT its
+  "Ingredients" list is the SOAP's INCI verbatim (Stearic Acid, Cocos
+  Nucifera Oil, Castor Oil, KOH, mango/sheabutter/argan...). Same trap
+  as La Barberia, uncorrected there. Never cite kosmosman's INCI for
+  the aftershave; cite it only for price/availability. Its prose DOES
+  repeat the soap pyramid (orange/bergamot top; vanilla/iris/anise/
+  ylang-ylang/rose heart; oakmoss/cedarwood base) — fifth copy-family
+  voice for the pyramid, not independent corroboration.
+
+== (478) B&M watch — NO CHANGE ==
+- products.json live 2026-12-13 ~09:07 CST (curl, HTTP 200, 311,212 bytes):
+  90 products / 46 available (ALL-variants method — the established watch
+  count; any-variant count is 49, which explains no phantom change: the
+  05:06/07:06 runs' "46" is all-variants-available, verified on this
+  file: all-variants 46, any-variant 49, first-variant 46, 124 available
+  variants total). Bulk updated_at 2026-12-13T10:07:02-05:00 (hourly
+  Shopify bulk touch). Diff vs the 07:06 file: zero added/removed, zero
+  availability flips, zero price changes.
+- Ubrique Aftershave Splash still AVAILABLE $24.99. 28 shaving-soap
+  listings, all OUT except the Lavanille sample ($3.99, available).
+  Hand & Body: Lavanille/Spice/Waves/Lavender/Bay Rum/Seville available
+  ($9.99); FG/Muire Wood/LGC/Cheshire/FMM/Cologne Russe out. Newest
+  created_at still 2026-10-16. File: bm_products_2026-12-13_09.json.
+
+== (756) Stirling Goron Spice restock watch — NO CHANGE ==
+- stirlingsoap.com/products.json live 2026-12-13 ~09:07 CST (curl,
+  HTTP 200, 801,745 bytes): batch still 45 products created 2026-11-16;
+  Goron Spice bath soap + Goron Spice EdT STILL sold out; the other 43
+  batch products all available at unchanged prices (soap $10.15 / balm
+  $8.95 / bath $4.35 / splash $10.15 / EdT $25.15).
+  File: stirling_products_2026-12-13_09.json.
+
+== (389) Stirling Executive Man balm/oil CDX recheck — STILL OPEN ==
+- Replicated the fn recheck (script c389_recheck_2026-12-13.py, results
+  c389_recheck_2026-12-13.json): balm all-time 14 captures, latest
+  20250620131016; oil all-time 16 captures, latest 20250726182658;
+  Jul 8 -> Dec 13, 2026 window EMPTY for both (balm_window [], oil_window
+  []); 2025 control: balm 2 / oil 3 captures.
+- Method note: an earlier attempt this run queried
+  barristerandmann.com/products/*balm* and *oil* — WRONG SITE, returned
+  0 rows for both. (389) is a STIRLING thread (Executive Man balm/oil
+  product pages); the B&M-pattern query proves nothing. Do not repeat it.
+- Verdict unchanged: no new captures since Jul 2025; the Jul 8 -> Dec 13
+  window is genuinely empty.
+
+== Dataset ==
+- No new pull (242,662 rows, max 2026-12-11). (471) TFS 80th AS dataset
+  watch, (479) TFS 75th AS first-use watch, (758) Stirling remaining-four
+  first-string watch NOT rechecked — no new data; notes-mining slice
+  already covered by prior runs — no re-run.
+
+== New narrow leads ==
+- (760) kosmosman.gr TFS 80th AS page — soap-INCI trap, uncorrected
+  (see above); fifth retail source for price/availability only.
+- (761) 80th AS pyramid juice-vs-copy question — geno888 (RG, 2025-07-09)
+  reports no citrus; second owner impression wanted (forum first-use
+  notes) before treating the stated pyramid as scent-truth.

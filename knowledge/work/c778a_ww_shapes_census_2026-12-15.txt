@@ -1,0 +1,91 @@
+Evidence note — Wolf Whiskers 2016-gallery shape census (778a) + TSE check (778c)
+Run 2026-12-15 ~03:06 CST (learner run)
+
+CORPUS: sotd_2016–2026_full.json, 242,734 rows, max thread_date 2026-12-13
+(no new pull; Dec 14 pull due 2026-12-15 09:15 CST).
+SCRIPTS: knowledge/work/z_ww_shapes_census.py (raw all-field patterns) +
+z_ww_shapes_census2.py (WW-qualified brush-field: string must name Wolf
+Whiskers via wolf/ww token AND the shape token). OUTPUTS: z_ww_shapes_out.txt,
+z_ww_shapes_out2.txt. The WW-qualified brush-field table is the authoritative
+one; raw all-field counts are polluted for generic names (Bob = Bob Farvour /
+Bob Quinn; Tuxedo = AP Shave Co Tuxedo knots, 9,452 rows; Chubby = Simpson
+Chubby, 1,809 rows; Eagle = L&L "War Eagle" soap; Beehive = Rooney/Rudy Vey
+beehives). 'tse' counts in matched_*.json (86–485/yr) are substring noise
+("test" etc.), not TSE strings — ignore.
+
+WW-QUALIFIED BRUSH-FIELD TABLE (2016 gallery, 22 shapes):
+  Shape            rows  authors  years
+  Bob              149   2        2017, 2025–26  (2SaintsDude 148; OnaBlueCloud 1, 2017-06-08)
+  TSE                1   1        2019           (HammurabisTooth 2019-02-26 "WW TSE with 25mm Timberwolf")
+  DWW-3             19   5        2017, 2020, 2022, 2024
+  Julie              6   2        2019, 2025
+  Bishop            45  10        2017, 2019–21
+  Pi Day             8   1        2016           (lakluster only)
+  Raptor             8   1        2023           (tim33z only)
+  WWL7               0   0        —  (zero in ALL fields corpus-wide)
+  WW-PJ              0   0        —  (zero in ALL fields corpus-wide)
+  Odyssey           56   6        2017, 2019–21, 2024–26
+  WW-Eagle           0   0        —  (zero WW-qualified; "War Eagle" hits are L&L soap)
+  WW Roman Vase      0   0        —  (zero in ALL fields corpus-wide)
+  PJ2                0   0        —  (4 raw hits are all Simpson PJ2 Super, NoFrackingWay0720)
+  WW-Chubby          2   2        2016, 2025 — NO clean shape attestation (both read as knots:
+                                      llee89x "Chubby 2 w/ Ubersoft II"; Crossan1983 "Boti Chubby 2-Band Fan")
+  Tuxedo             5   3        2017–18, 2023 — NO clean shape attestation (all five are knots:
+                                      starlightjude x3 "24mm Tuxedo Knot"; Icoorsv "black tuxedo knot";
+                                      RedMosquitoMM "28mm Soft Tuxedo")
+  Illiad            83   5        2016–17, 2019–20, 2022
+  LJ / Little Jonny 55   2        2021–26  (InfernalInternal 54; ChangoBat 1)
+  DWW-NG             0   0        —  (zero in ALL fields corpus-wide)
+  WW Beehive        80   5        2018, 2022–26
+  WW Tyrion          8   1        2019           (reguyw_nothingtolose only; one-off #2019-2996)
+  WW 1301           61   2        2016, 2019–20, 2025 (wyze0ne 59; shawnengland 2)
+  Scorpion          21   2        2018, 2020     (NickelCity_716 19; chrismcshaves 2)
+
+(778a) VERDICT: the 01:06 run's premise was wrong for four of the six named
+shapes — 1301, Scorpion, Tyrion, Illiad DO have dataset strings. Truly zero
+corpus-wide: WWL7, DWW-NG (plus WW-PJ, WW-Eagle, WW Roman Vase, PJ2 from the
+full-gallery pass). Tuxedo/Chubby have no clean shape attestation (knot
+mentions only). Multi-author shapes (handle-entry candidates per the
+Dogwood/H1 multi-owner rule): DWW-3, Bishop, Odyssey, Illiad, LJ, Beehive,
+1301, Scorpion, Julie, Bob. Single-author: TSE, Pi Day, Raptor, Tyrion.
+Bob caveat: 148/149 rows are 2SaintsDude's 2025–26 daily brush (poster-
+frequency trap — same class as Dogwood Milkglass); only OnaBlueCloud 2017
+is the second author.
+
+(778c) VERDICT: TSE has exactly ONE genuine brush-field string
+(HammurabisTooth 2019-02-26). The two other all-field "TSE" hits are
+soap-field strings for a different TSE product ("TSE - Neg Champa"
+Aken42 2017-06-06; "TSE Sandalwood and Vanilla" luvmy07subie 2021-03-13)
+— not WW shape strings. The 01:06 "ZERO dataset strings" line is
+SUPERSEDED (was: zero; now: one row, one author, 2019). No entry
+warranted on one row; TSE stays a live maker shape with a single
+dataset attestation. The "ST = early TSE spelling" hypothesis stays
+unsupported (one TSE row vs 72 ST rows, different authors, no overlap).
+
+WATCHES (all live 2026-12-15 ~03:07 CST, curl, HTTP 200):
+- (478) B&M NO CHANGE: 90 products, any-avail 47, all-avail 44, zero flips
+  vs 01:06 by id-level diff; Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+  listings, only Lavanille sample available; newest created 2026-10-16;
+  bulk updated_at 2026-12-15T04:08:03-05:00 (recurring Shopify bulk touch).
+- (756) Stirling NO CHANGE: 250 products page-1, 223 any-avail, zero flips;
+  Goron Spice bath soap False $4.35, EdT (goron-spice-eau-de-toilette-cologne)
+  False $25.15, shave soap (goron-spice-shave-soap-3oz) True $10.15, splash
+  (goron-spice-aftershave-splash-2oz) True $10.15, balm True $8.95; batch
+  45/43 avail. Method note: the first diff script this run used wrong Goron
+  handles (goron-spice-shaving-soap etc.) and printed MISSING — the real
+  handles above match exactly between the 01:06 and 03:06 feeds.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; stall ~8 weeks.
+- (769) TTS STILL OPEN: trythatsoap.com resolves to 198.18.241.241 (sandbox
+  DNS sinkhole; IPs keep shifting); curl https 000. Still uncheckable — DNS
+  failure, not a negative. Live-browser route only.
+
+DATASET: no new pull (18,734 rows 2026, max 2026-12-13; Dec 14 pull due
+2026-12-15 09:15 CST). (471)/(479)/(754)/(755)/(757)/(758)/(389) not
+rechecked — no new data; notes-mining slice already covered by the
+2026-12-14 15:06 run — no re-run.
+
+RAW FEEDS: knowledge/work/barristerandmann_products_2026-12-15_03.json,
+stirlingsoap_products_2026-12-15_03.json, chatillonlux_products_2026-12-15_03.json;
+diff script knowledge/work/watch_diff_01_03.py.

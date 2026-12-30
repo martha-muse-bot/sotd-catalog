@@ -1,0 +1,12 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 642 -> 642
+Maggard: 3158 -> 3158 products, avail 2523 -> 2519
+   FLIP: ('chiseled-face-blackfern-artisan-eau-de-parfum-50ml', 'AVAIL True->False', False)
+   FLIP: ('chiseled-face-santa-paula-aftershave-splash-100ml', 'AVAIL True->False', False)
+   FLIP: ('lucky-tiger-head-to-tail-shampoo-and-body-wash-8oz', 'AVAIL True->False', False)
+   FLIP: ('parker-82r-chrome-heavy-weight-twist-to-open-de-safety-razor', 'AVAIL True->False', False)
+HoM seaforth hits: []

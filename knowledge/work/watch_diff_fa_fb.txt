@@ -1,0 +1,28 @@
+Watch diff — fa (2026-11-26 ~09:06) -> fb (2026-11-26 ~11:06)
+All stores fa -> fb (both full sets, 2026-11-26).
+
+== B&M (fa->fb) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (fa->fb) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fa->fb) ==  old 72/64 avail  ->  new 74/66 avail
+  NEW: classic-barbershop-shaving-bowl-with-silver-tone-rim-black-or-cream | Classic Barbershop Shaving Bowl with Silver-Tone Rim | Black or Cream | created 2026-11-20T22:26:12-05:00 | published 2026-11-26T11:47:01-05:00 | avail True | $25.00
+  NEW: black-ship-signature-handcrafted-ceramic-shaving-bowl-burgundy-or-white | Black Ship Signature Handcrafted Ceramic Shaving Bowl | Burgundy or White | created 2026-11-20T22:26:09-05:00 | published 2026-11-26T11:28:30-05:00 | avail True | $39.99
+
+== Battle Brothers (fa->fb) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fa->fb) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fa->fb) ==  old 218/164 avail  ->  new 218/164 avail
+  NO CHANGE
+
+== Naked Armor (fa->fb) ==  old 1302/629 avail  ->  new 1302/628 avail
+  AVAIL FLIPS: taconic-urban-woods-solid-cologne True->False
+
+== Maggard (fa->fb) ==  old 3132/2478 avail  ->  new 3132/2478 avail
+  NO CHANGE
+

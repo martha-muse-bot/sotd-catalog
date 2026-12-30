@@ -1,0 +1,27 @@
+Watch diff — ek (2026-11-25 ~01:06) -> el (2026-11-25 ~03:06)
+All stores ek -> el (both full sets).
+
+== B&M (ek->el) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ek->el) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ek->el) ==  old 63/54 avail  ->  new 63/54 avail
+  NO CHANGE
+
+== Battle Brothers (ek->el) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ek->el) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ek->el) ==  old 214/159 avail  ->  new 214/159 avail
+  NO CHANGE
+
+== Naked Armor (ek->el) ==  old 1302/632 avail  ->  new 1302/632 avail
+  NO CHANGE
+
+== Maggard (ek->el) ==  old 3151/2496 avail  ->  new 3151/2495 avail
+  AVAIL FLIPS: pre-de-provence-sandalwood-french-bar-soap-250g True->False
+

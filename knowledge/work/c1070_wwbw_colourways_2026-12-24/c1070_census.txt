@@ -1,0 +1,505 @@
+store products: 118
+distinct titles: 82
+  '16 bit': listings=1 avail=0 created=['2026-09-07']
+  '1776': listings=2 avail=0 created=['2026-10-02', '2026-10-14']
+  '8 bit': listings=2 avail=0 created=['2026-09-07', '2026-10-06']
+  'Amethyst': listings=1 avail=0 created=['2026-08-16']
+  'Amethyst Geode': listings=2 avail=0 created=['2026-10-21', '2026-10-30']
+  'Amethyst Realm': listings=1 avail=0 created=['2026-10-05']
+  'Aurora': listings=1 avail=0 created=['2026-08-15']
+  'Azure': listings=1 avail=0 created=['2026-10-21']
+  'Bahama Bay': listings=1 avail=0 created=['2026-08-26']
+  'Baxter': listings=1 avail=0 created=['2026-09-12']
+  'Belcourt': listings=1 avail=0 created=['2026-08-12']
+  'Bengal (Blemish)': listings=1 avail=0 created=['2026-09-06']
+  'Black Canyon': listings=2 avail=0 created=['2026-09-22', '2026-10-20']
+  'Blokopelli': listings=2 avail=0 created=['2026-08-23', '2026-09-19']
+  'Blue Crush': listings=1 avail=0 created=['2026-08-12']
+  'Blue Galaxy': listings=1 avail=0 created=['2026-08-12']
+  'Blue Lagoon': listings=1 avail=0 created=['2026-08-12']
+  'Brimstone': listings=1 avail=0 created=['2026-08-21']
+  'Bronze Age': listings=1 avail=0 created=['2026-08-12']
+  'Bronze Spring': listings=5 avail=1 created=['2026-08-19', '2026-08-29', '2026-10-08', '2026-10-11', '2026-11-25']
+  'Coal Mine Canary': listings=1 avail=0 created=['2026-10-30']
+  'Copper Duel': listings=1 avail=0 created=['2026-11-11']
+  'Copper King': listings=1 avail=0 created=['2026-09-14']
+  'Creamsicle': listings=1 avail=0 created=['2026-08-25']
+  'CuAu': listings=1 avail=0 created=['2026-09-30']
+  'Cupric Flow': listings=1 avail=0 created=['2026-10-27']
+  'Desert Blaze': listings=2 avail=0 created=['2026-08-12', '2026-09-23']
+  'Desert Bloom': listings=1 avail=0 created=['2026-09-09']
+  'Devils Lake': listings=1 avail=0 created=['2026-08-26']
+  'Dulce': listings=1 avail=0 created=['2026-10-14']
+  'Ecto': listings=1 avail=0 created=['2026-08-12']
+  'Enceladus': listings=2 avail=0 created=['2026-09-06', '2026-10-13']
+  'Fantasia': listings=1 avail=0 created=['2026-08-19']
+  'Ferrous Man': listings=1 avail=0 created=['2026-09-12']
+  'Gambler': listings=3 avail=0 created=['2026-10-10', '2026-10-13', '2026-11-03']
+  'Gokopelli': listings=2 avail=1 created=['2026-08-29', '2026-11-06']
+  'Gold Spring': listings=1 avail=0 created=['2026-11-07']
+  'Golden Hour': listings=1 avail=0 created=['2026-11-07']
+  'Gonzo': listings=1 avail=0 created=['2026-09-14']
+  'Green Pearl': listings=2 avail=0 created=['2026-08-12', '2026-11-24']
+  'Harvest': listings=1 avail=0 created=['2026-10-08']
+  'Hocus Pocus': listings=1 avail=0 created=['2026-10-31']
+  'Horseshoe Bend': listings=1 avail=0 created=['2026-11-06']
+  'Hubie (Blemish)': listings=1 avail=0 created=['2026-09-16']
+  'Invasion': listings=2 avail=0 created=['2026-09-22', '2026-09-27']
+  'Jack (BT)': listings=1 avail=0 created=['2026-09-18']
+  'Jack (OT)': listings=1 avail=0 created=['2026-09-18']
+  'Jadeite': listings=1 avail=0 created=['2026-09-19']
+  'Kokopelli': listings=2 avail=0 created=['2026-08-14', '2026-08-25']
+  'LVR': listings=1 avail=0 created=['2026-11-11']
+  'Mikita': listings=1 avail=0 created=['2026-09-01']
+  'Milky Way': listings=2 avail=0 created=['2026-08-18', '2026-09-16']
+  'Molten Penny': listings=1 avail=0 created=['2026-09-01']
+  'Monsoon': listings=1 avail=0 created=['2026-10-20']
+  'Monsoon Sky': listings=1 avail=0 created=['2026-08-12']
+  'Needle Drop': listings=1 avail=0 created=['2026-08-14']
+  'Northern Lights': listings=1 avail=0 created=['2026-08-21']
+  'Orange Damascus': listings=1 avail=0 created=['2026-10-31']
+  'PBJ': listings=4 avail=0 created=['2026-08-29', '2026-09-09', '2026-11-11', '2026-11-25']
+  'Pacific Marble': listings=1 avail=0 created=['2026-10-27']
+  'Phantom': listings=1 avail=0 created=['2026-09-03']
+  'Pink Marble': listings=2 avail=0 created=['2026-11-11', '2026-11-22']
+  'Plumage': listings=1 avail=0 created=['2026-10-17']
+  'Polyrhthm': listings=1 avail=0 created=['2026-09-23']
+  'Polyrhythm': listings=1 avail=0 created=['2026-08-29']
+  'REM Cycle': listings=7 avail=0 created=['2026-08-18', '2026-08-29', '2026-09-11', '2026-09-23', '2026-09-27', '2026-10-29', '2026-11-03']
+  'Red Crush': listings=1 avail=0 created=['2026-10-02']
+  'Rock Springs': listings=1 avail=0 created=['2026-09-06']
+  'Rojopelli': listings=2 avail=0 created=['2026-09-05', '2026-10-10']
+  'Royal Bronze': listings=2 avail=0 created=['2026-08-19', '2026-09-11']
+  'Sailfish': listings=1 avail=0 created=['2026-08-15']
+  'Sioux': listings=3 avail=0 created=['2026-09-09', '2026-09-15', '2026-10-11']
+  'Sluice': listings=2 avail=0 created=['2026-10-17', '2026-10-29']
+  'Spectral': listings=2 avail=0 created=['2026-10-07', '2026-10-07']
+  'Starky': listings=2 avail=0 created=['2026-09-02', '2026-10-10']
+  'Tiburon': listings=1 avail=0 created=['2026-08-15']
+  'Turtle Mountain (Blemish)': listings=1 avail=0 created=['2026-09-02']
+  'Tux': listings=1 avail=0 created=['2026-08-12']
+  'Tux Jack (BT)': listings=1 avail=0 created=['2026-09-19']
+  'Tux Jack (OT)': listings=1 avail=0 created=['2026-09-19']
+  'Violet Patina': listings=2 avail=0 created=['2026-08-16', '2026-09-14']
+  'Woodland': listings=1 avail=0 created=['2026-09-29']
+
+total rows: 242991
+WWBW brush-field rows: 3214
+
+== per-title census (WWBW-qualified brush rows) ==
+title                          raw  spec authors  first -> last
+Monsoon                        138   138       3  2019-05-17 -> 2022-06-10
+Milky Way                      128   128       3  2020-10-29 -> 2022-03-05
+Creamsicle                     104   104       6  2018-01-17 -> 2025-03-30
+Copper King                     57    57       2  2019-06-15 -> 2022-09-06
+PBJ                             39    39       1  2026-09-10 -> 2026-11-25
+Dulce                           37    37       3  2020-10-30 -> 2021-05-26
+Amethyst                        36    36       1  2019-08-09 -> 2023-06-03
+Sioux                           31    31       2  2019-11-08 -> 2026-07-12
+Invasion                        29    29       2  2019-06-07 -> 2024-11-04
+Enceladus                       20    20       1  2019-04-17 -> 2019-05-06
+Ecto                            11    11       1  2022-07-23 -> 2023-02-28
+Kokopelli                        9     9       2  2020-10-05 -> 2021-06-29
+Tux                              2     2       1  2019-05-05 -> 2019-05-06
+Bronze Spring                    0     0       0  -
+Green Pearl                      0     0       0  -
+Pink Marble                      0     0       0  -
+Copper Duel                      0     0       0  -
+LVR                              0     0       0  -
+Gold Spring                      0     0       0  -
+Golden Hour                      0     0       0  -
+Horseshoe Bend                   0     0       0  -
+Gokopelli                        0     0       0  -
+Gambler                          0     0       0  -
+REM Cycle                        0     0       0  -
+Hocus Pocus                      0     0       0  -
+Orange Damascus                  0     0       0  -
+Amethyst Geode                   0     0       0  -
+Coal Mine Canary                 0     0       0  -
+Sluice                           0     0       0  -
+Pacific Marble                   0     0       0  -
+Cupric Flow                      0     0       0  -
+Azure                            0     0       0  -
+Black Canyon                     0     0       0  -
+Plumage                          0     0       0  -
+1776                             0     0       0  -
+Starky                           0     0       0  -
+Rojopelli                        0     0       0  -
+Harvest                          0     0       0  -
+Spectral                         0     0       0  -
+8 bit                            0     0       0  -
+Amethyst Realm                   0     0       0  -
+Red Crush                        0     0       0  -
+CuAu                             0     0       0  -
+Woodland                         0     0       0  -
+Desert Blaze                     0     0       0  -
+Polyrhthm                        0     0       0  -
+Tux Jack (BT)                    0     0       0  -
+Tux Jack (OT)                    0     0       0  -
+Blokopelli                       0     0       0  -
+Jadeite                          0     0       0  -
+Jack (BT)                        0     0       0  -
+Jack (OT)                        0     0       0  -
+Hubie (Blemish)                  0     0       0  -
+Violet Patina                    0     0       0  -
+Gonzo                            0     0       0  -
+Ferrous Man                      0     0       0  -
+Baxter                           0     0       0  -
+Royal Bronze                     0     0       0  -
+Desert Bloom                     0     0       0  -
+Bengal (Blemish)                 0     0       0  -
+16 bit                           0     0       0  -
+Rock Springs                     0     0       0  -
+Phantom                          0     0       0  -
+Turtle Mountain (Blemish)        0     0       0  -
+Molten Penny                     0     0       0  -
+Mikita                           0     0       0  -
+Polyrhythm                       0     0       0  -
+Devils Lake                      0     0       0  -
+Bahama Bay                       0     0       0  -
+Brimstone                        0     0       0  -
+Northern Lights                  0     0       0  -
+Blue Lagoon                      0     0       0  -
+Fantasia                         0     0       0  -
+Aurora                           0     0       0  -
+Sailfish                         0     0       0  -
+Tiburon                          0     0       0  -
+Needle Drop                      0     0       0  -
+Monsoon Sky                      0     0       0  -
+Blue Crush                       0     0       0  -
+Blue Galaxy                      0     0       0  -
+Belcourt                         0     0       0  -
+Bronze Age                       0     0       0  -
+
+== ZERO WWBW-qualified rows: 69 titles ==
+  'Bronze Spring' listings=5 created=['2026-08-19', '2026-08-29', '2026-10-08', '2026-10-11', '2026-11-25']
+  'Green Pearl' listings=2 created=['2026-08-12', '2026-11-24']
+  'Pink Marble' listings=2 created=['2026-11-11', '2026-11-22']
+  'Copper Duel' listings=1 created=['2026-11-11']
+  'LVR' listings=1 created=['2026-11-11']
+  'Gold Spring' listings=1 created=['2026-11-07']
+  'Golden Hour' listings=1 created=['2026-11-07']
+  'Horseshoe Bend' listings=1 created=['2026-11-06']
+  'Gokopelli' listings=2 created=['2026-08-29', '2026-11-06']
+  'Gambler' listings=3 created=['2026-10-10', '2026-10-13', '2026-11-03']
+  'REM Cycle' listings=7 created=['2026-08-18', '2026-08-29', '2026-09-11', '2026-09-23', '2026-09-27', '2026-10-29', '2026-11-03']
+  'Hocus Pocus' listings=1 created=['2026-10-31']
+  'Orange Damascus' listings=1 created=['2026-10-31']
+  'Amethyst Geode' listings=2 created=['2026-10-21', '2026-10-30']
+  'Coal Mine Canary' listings=1 created=['2026-10-30']
+  'Sluice' listings=2 created=['2026-10-17', '2026-10-29']
+  'Pacific Marble' listings=1 created=['2026-10-27']
+  'Cupric Flow' listings=1 created=['2026-10-27']
+  'Azure' listings=1 created=['2026-10-21']
+  'Black Canyon' listings=2 created=['2026-09-22', '2026-10-20']
+  'Plumage' listings=1 created=['2026-10-17']
+  '1776' listings=2 created=['2026-10-02', '2026-10-14']
+  'Starky' listings=2 created=['2026-09-02', '2026-10-10']
+  'Rojopelli' listings=2 created=['2026-09-05', '2026-10-10']
+  'Harvest' listings=1 created=['2026-10-08']
+  'Spectral' listings=2 created=['2026-10-07', '2026-10-07']
+  '8 bit' listings=2 created=['2026-09-07', '2026-10-06']
+  'Amethyst Realm' listings=1 created=['2026-10-05']
+  'Red Crush' listings=1 created=['2026-10-02']
+  'CuAu' listings=1 created=['2026-09-30']
+  'Woodland' listings=1 created=['2026-09-29']
+  'Desert Blaze' listings=2 created=['2026-08-12', '2026-09-23']
+  'Polyrhthm' listings=1 created=['2026-09-23']
+  'Tux Jack (BT)' listings=1 created=['2026-09-19']
+  'Tux Jack (OT)' listings=1 created=['2026-09-19']
+  'Blokopelli' listings=2 created=['2026-08-23', '2026-09-19']
+  'Jadeite' listings=1 created=['2026-09-19']
+  'Jack (BT)' listings=1 created=['2026-09-18']
+  'Jack (OT)' listings=1 created=['2026-09-18']
+  'Hubie (Blemish)' listings=1 created=['2026-09-16']
+  'Violet Patina' listings=2 created=['2026-08-16', '2026-09-14']
+  'Gonzo' listings=1 created=['2026-09-14']
+  'Ferrous Man' listings=1 created=['2026-09-12']
+  'Baxter' listings=1 created=['2026-09-12']
+  'Royal Bronze' listings=2 created=['2026-08-19', '2026-09-11']
+  'Desert Bloom' listings=1 created=['2026-09-09']
+  'Bengal (Blemish)' listings=1 created=['2026-09-06']
+  '16 bit' listings=1 created=['2026-09-07']
+  'Rock Springs' listings=1 created=['2026-09-06']
+  'Phantom' listings=1 created=['2026-09-03']
+  'Turtle Mountain (Blemish)' listings=1 created=['2026-09-02']
+  'Molten Penny' listings=1 created=['2026-09-01']
+  'Mikita' listings=1 created=['2026-09-01']
+  'Polyrhythm' listings=1 created=['2026-08-29']
+  'Devils Lake' listings=1 created=['2026-08-26']
+  'Bahama Bay' listings=1 created=['2026-08-26']
+  'Brimstone' listings=1 created=['2026-08-21']
+  'Northern Lights' listings=1 created=['2026-08-21']
+  'Blue Lagoon' listings=1 created=['2026-08-12']
+  'Fantasia' listings=1 created=['2026-08-19']
+  'Aurora' listings=1 created=['2026-08-15']
+  'Sailfish' listings=1 created=['2026-08-15']
+  'Tiburon' listings=1 created=['2026-08-15']
+  'Needle Drop' listings=1 created=['2026-08-14']
+  'Monsoon Sky' listings=1 created=['2026-08-12']
+  'Blue Crush' listings=1 created=['2026-08-12']
+  'Blue Galaxy' listings=1 created=['2026-08-12']
+  'Belcourt' listings=1 created=['2026-08-12']
+  'Bronze Age' listings=1 created=['2026-08-12']
+
+== zero titles: corpus-wide presence (any field / brush field) ==
+  'Bronze Spring': any-field=0 brush-field=0
+  'Green Pearl': any-field=2 brush-field=2
+      2019-08-07 Aresmsu: brush='Elite Razor green pearl handle with 24mm Elite Razor High Mountain White fan knot' soap='Ariana Evans Asian Plum'
+      2025-01-24 solyomb: brush='The Varlet Gaslamp Emerald Green Pearl and Alpine White 27mm HD' soap='Zingari Man Il Signore - Perfect airy lemon mist, fir, musk, oakmoss blend. Borderline warm weather fougere imo. Note to self: get the matching splash asap.'
+  'Pink Marble': any-field=0 brush-field=0
+  'Copper Duel': any-field=0 brush-field=0
+  'LVR': any-field=0 brush-field=0
+  'Gold Spring': any-field=0 brush-field=0
+  'Golden Hour': any-field=2 brush-field=0
+      2021-10-23 Yellow_Blueberry: brush='Chisel and Hound 26mm Maggard Synthetic' soap='[Declaration Grooming - Cygnus X-1 - Soap](https://trythatsoap.com/collection/2376/?product_type=soap)'
+      2024-06-30 Environmental-Gap380: brush='Semogue 1800 - Portugal' soap='Whispers From The Woods - Pomelo - Australia'
+  'Horseshoe Bend': any-field=0 brush-field=0
+  'Gokopelli': any-field=0 brush-field=0
+  'Gambler': any-field=7 brush-field=0
+      2017-04-18 BingSoi: brush='Stirling synthetic 26x54mm' soap='L&L/CL Blackberry Blossom Bay'
+      2019-04-26 MalthusTheShaver: brush='Jefferson Declaration B1 27mm' soap='WK King of Bourbon double milk tallow | One of the finest WK scents in the brand\'s best base yet. There is some debate over how "bourbony" the scent is, but assuming the user likes vanilla, this is a marvelous iteration of that scent. The double milk base is impressive and represents an increase in the quality gap between the WK vegan and tallow formulas.'
+      2019-06-19 ItchyPooter: brush='Declaration Grooming - Unicorn Ivory Jefferson B5' soap='Valobra Patchouly | Valobra Patchouly'
+  'REM Cycle': any-field=3 brush-field=0
+      2017-07-20 DracoJon: brush='Turtleship shave "Machine" custom synthetic' soap='Soap Commander Refreshment'
+      2017-08-27 DracoJon: brush='Prototype Aurora Phandle' soap='CFG/Zoologist Panda'
+      2020-06-03 reddeckwinning: brush='AP Shave Co. 28mm SynBad White Marble Synthetic | AP Shave Co. out of Canada makes some fantastic synthetics.  One of the coolest looking in my Den (for a synthetic), reasonably priced, and a soft skin feel that produces hefty amounts of lather.  I think if I get another one from them I&#39;ll go Cashmere as I like even softer bristles if I can have it, but the SynBad is deece. | 3/29.' soap='[Oleo Soapworks - No. 11 - Soap](https://trythatsoap.com/collection/1247/?product_type=soap) | My first go with our sponsor Oleo.  For having such a crappy day and otherwise plowing my way along during my shave, this soap was pretty fantastic.  The lather got CRAZY creamy, and the quiet but seductive barbershop smell invaded my nostrils.  Protection left me feeling so totally unscathed after two passes, that I barely had to use any Thayer&#39;s and didn&#39;t have any nics to tidy up.  Second lathering had that hot slickness I come to expect from a proper soap too.  Combo that all with a &quot;you smell GOOD&quot; from the wife and now you&#39;ve got a fan for life. | 3/29.'
+  'Hocus Pocus': any-field=1 brush-field=0
+      2025-06-26 hugbckt: brush='Paragon Boar x Chisel & Hound Broom Handle' soap='Stirling Soap Co. – Pumpkin Spice'
+  'Orange Damascus': any-field=0 brush-field=0
+  'Amethyst Geode': any-field=0 brush-field=0
+  'Coal Mine Canary': any-field=0 brush-field=0
+  'Sluice': any-field=2 brush-field=0
+      2021-01-02 tim33z: brush='Yaqi Timberwolf synthetic' soap='Stuga Coconut & Lime'
+      2024-07-29 MalthusTheShaver: brush="Declaration Jefferson 27mm badger, B1 | # 6 of the Jefferson line, ordered on the first day these were sold. 8 years old, shed nary a hair in that time and still looks brand new. Well done, and a fine investment I suppose as the price has more than doubled since then. If the handle color was something more vibrant than the milky sperm shade the OG Declarations possessed, I'd be more psyched to use this excellent brush, but certainly in terms of function and durability, I have no complaint." soap='Barrister & Mann Cheshire in Omnibus base | One of the secrets of shaving soaps is that the simpler scents tend to work better. The complex 16 note designs that try to simulate high end perfume designs end up either not smelling right and / or muting more than half of the notes. Cheshire is a triumph of a high concept design that was both immensely clever and also has a pretty simple theory behind it: shave with soap that smells like mildly spicy tea. B&M features brilliant use of clary sage in this soap, along with the expected bergamot, and smaller amounts of patchouli and lavender to recreate a highly pleasant and accurate simulation of Earl Grey tea. A refreshing pleasure to use, and the Omnibus base is bulletproof as always.'
+  'Pacific Marble': any-field=0 brush-field=0
+  'Cupric Flow': any-field=0 brush-field=0
+  'Azure': any-field=476 brush-field=32
+      2016-12-18 ketchuegrast: brush='Carnavis & Richardson Envy White' soap='T+S and CL Y/R/P'
+      2019-02-11 MadDingersYo: brush='Yaqi - 26mm Synthetic ["Bluish Violet"](https://www.westcoastshaving.com/products/yaqi-azure-handle-synthetic-shaving-brushes) (lol)' soap='[Noble Otter - Barrbarr](https://trythatsoap.com/collection/850/?product_type=soap)'
+      2019-10-01 GingerBredBeard: brush='Stirling Finest 24mm' soap='[Stirling Soap Co. - Margaritas in the Arctic - Soap](https://trythatsoap.com/collection/108/?product_type=soap)'
+  'Black Canyon': any-field=0 brush-field=0
+  'Plumage': any-field=3 brush-field=0
+      2021-03-04 RedMosquitoMM: brush='Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger' soap='[Barrister and Mann - EIGENGRAU - Soap](https://trythatsoap.com/collection/2300/?product_type=soap)'
+      2021-06-23 purple_ombudsman: brush='AP Shave Co. 24mm Flattop/Faux Ivory' soap="My Valhalla Soaps - Odin's Prophecy - Soap"
+      2021-06-25 pppork: brush='Mozingo Sumohive 26mm w/Maggard SHD' soap='[Stirling Soap Co. - Christmas Eve - Soap](https://trythatsoap.com/collection/539/?product_type=soap)'
+  '1776': any-field=82 brush-field=1
+      2017-10-19 iamsms: brush='L&amp;L Grooming Starry Night 26mm (Pre-1776)' soap='Jabonman Dama De Noche'
+      2018-07-05 unic0rnPoo_istasty: brush='Doglaration B4 "Vols"' soap='Declaration Icarus Contemplation'
+      2018-10-13 CHICKENTlTS: brush='Vikings Blade "Best" Badger' soap='Longrifle Soap Co. 1776'
+  'Starky': any-field=0 brush-field=0
+  'Rojopelli': any-field=0 brush-field=0
+  'Harvest': any-field=155 brush-field=11
+      2016-09-12 chevro1et: brush='C&R 2XL Envy White' soap='MLS - *Bodhisattva'
+      2017-09-05 TheManWhoDoneIt: brush='Brush-Butt Semogue LE 90/100' soap="Mickey Lee Soap Works Lu'Au"
+      2017-10-15 Vrain_19: brush='Dogwood Starscape synthetic' soap='Soap Commander Fortitude sample'
+  'Spectral': any-field=4 brush-field=1
+      2022-06-01 djundjila: brush='Declaration Grooming - B3 Washington #FAN #SHD #SILVERTIP' soap='[Barrister and Mann - Rhapsody - Soap](https://trythatsoap.com/collection/26/?product_type=soap) | 1/30'
+      2023-07-11 squid_monk: brush='Phoenix Artisan Accouterments - Phantom Aerolite Spectral Synth Hybrid Brush' soap='Declaration Grooming - Shore shave soap'
+      2025-06-10 loudmusicboy: brush='Semogue 610 $SMOLL' soap='Barrister & Mann - Fougere Gothique'
+  '8 bit': any-field=4 brush-field=0
+      2017-06-01 ross314: brush=None soap=None
+      2019-06-13 RuggerRigger: brush='Dogwood Handcrafts resin w/ faux horse' soap='Chatillon Lux Champs de Lavande | [Chatillon Lux/Declaration Grooming - Champs de Lavande - Soap](https://trythatsoap.com/collection/511/?product_type=soap)'
+      2019-10-16 RuggerRigger: brush='Supply Silvertip Synth in faux horn handle' soap='[Chatillon Lux/Declaration Grooming - Champs de Lavande - Soap](https://trythatsoap.com/collection/511/?product_type=soap)'
+  'Amethyst Realm': any-field=0 brush-field=0
+  'Red Crush': any-field=0 brush-field=0
+  'CuAu': any-field=0 brush-field=0
+  'Woodland': any-field=22 brush-field=0
+      2016-06-12 chill31613: brush='Shave Revolution 24mm Manchurian in Evolution handle' soap="Shannon's Soap Woodland Frost"
+      2018-01-17 Mesingw: brush='Omega S10077' soap='Southern Witchcrafts Autumn Ash (sample)'
+      2018-01-23 Mosquito_Valentino: brush='Semogue 620' soap='Trigodon Woodland Umber'
+  'Desert Blaze': any-field=0 brush-field=0
+  'Polyrhthm': any-field=0 brush-field=0
+  'Tux Jack (BT)': any-field=0 brush-field=0
+  'Tux Jack (OT)': any-field=0 brush-field=0
+  'Blokopelli': any-field=0 brush-field=0
+  'Jadeite': any-field=7 brush-field=5
+      2023-04-13 RedMosquitoMM: brush='Grizzly Bay 26mm V17 Fanchurian' soap='Imaginary Authors / Noble Otter - The Soft Lawn - Shave Soap'
+      2023-07-24 RedMosquitoMM: brush='Muninn Woodworks 26mm Maggard Razors Premium Boar' soap='Red House Farm - Lumos - Shaving Soap'
+      2024-12-04 KerblimeySkal: brush='Oumo Glaze New Chubby "Jadeite" w/ Kirin bulb 25mm' soap='Noble Otter - 茉莉綠茶'
+  'Jack (BT)': any-field=0 brush-field=0
+  'Jack (OT)': any-field=0 brush-field=0
+  'Hubie (Blemish)': any-field=1 brush-field=0
+      2021-11-03 seanpjohns: brush='Yaqi 24mm Naples Tuxedo Knot' soap='Barrister and Mann - Leviathan - Soap (Omnibus base)'
+  'Violet Patina': any-field=0 brush-field=0
+  'Gonzo': any-field=85 brush-field=65
+      2016-05-10 sunderka1987: brush='Brad Sears Gonzo' soap='Tabac'
+      2016-05-12 sunderka1987: brush='Brad Sears Gonzo' soap='Saponificio Varesino Colonia'
+      2016-05-20 sunderka1987: brush='Brad Sears Gonzo' soap='Dr Jons Hydra'
+  'Ferrous Man': any-field=0 brush-field=0
+  'Baxter': any-field=237 brush-field=5
+      2016-05-07 marmite1234: brush='Whipped Dog 30mm' soap='Arlington'
+      2016-05-26 UbaldJr: brush='Baxter of California travel badger' soap='LASSCo Black Fern'
+      2016-06-06 hyperllama44: brush='Kent BK8' soap='Cryogen'
+  'Royal Bronze': any-field=0 brush-field=0
+  'Desert Bloom': any-field=0 brush-field=0
+  'Bengal (Blemish)': any-field=11 brush-field=0
+      2016-06-12 Captain_Who: brush='Muhle STF v2' soap='FCSSC Loretto Lime and Rosemary'
+      2018-05-21 jburdek: brush='Anodized Aluminum with 28mm HMW knot.' soap='[Tallow + Steel - Shag - Soap](https://trythatsoap.com/collection/706/?product_type=soap)'
+      2019-10-02 jburdek: brush='Dogwood 22mm TGN Finest' soap='[Barrister and Mann - Fougère Gothique - Soap](https://trythatsoap.com/collection/557/?product_type=soap)'
+  '16 bit': any-field=0 brush-field=0
+  'Rock Springs': any-field=0 brush-field=0
+  'Phantom': any-field=128 brush-field=47
+      2018-03-16 urfrendlipiro: brush='Custom L&amp;L Grooming handle w/ 28mm Declaration Knot' soap='[Declaration Grooming - DFS 2017 - Soap](https://trythatsoap.com/collection/737/?product_type=soap)'
+      2018-06-18 ItchyPooter: brush='Muhle Silvertip Fibre XL' soap='Barrister and Mann - Night Music'
+      2019-01-13 miRNA183: brush=None soap=None
+  'Turtle Mountain (Blemish)': any-field=0 brush-field=0
+  'Molten Penny': any-field=0 brush-field=0
+  'Mikita': any-field=0 brush-field=0
+  'Polyrhythm': any-field=0 brush-field=0
+  'Devils Lake': any-field=0 brush-field=0
+  'Bahama Bay': any-field=0 brush-field=0
+  'Brimstone': any-field=18 brush-field=0
+      2016-10-29 TheManWhoDoneIt: brush='Ever-Ready 200 w/22mm Tuxedo Knot' soap='Barrister & Mann-Hallows'
+      2017-10-25 TheManWhoDoneIt: brush='Semogue Brush Butt LE' soap='[Barrister and Mann - Reserve Spice - Soap](https://trythatsoap.com/collection/527/?product_type=soap)'
+      2017-11-07 Zosomeone: brush='Whipped Dog 24mm Silvertip badger' soap='[Barrister and Mann - Fougère Gothique - Soap](https://trythatsoap.com/collection/557/?product_type=soap)'
+  'Northern Lights': any-field=33 brush-field=0
+      2018-05-04 heybobitsme: brush='Omega 10098' soap='[LA Shaving Soap Co. - Santa Monica Bay Rum - Soap (Vegan)](https://trythatsoap.com/collection/79/?product_type=soap_vegan)'
+      2018-06-17 heybobitsme: brush='Dogwood Handcrafts Seascape | Declaration Grooming B3' soap='[Stirling Soap Co. - Executive Man - Soap](https://trythatsoap.com/collection/95/?product_type=soap)'
+      2020-06-02 k33lBo55a: brush='Barrister and Mann 22mm synthetic' soap='[Barrister and Mann - Reserve Cool - Soap](https://trythatsoap.com/collection/526/?product_type=soap)'
+  'Blue Lagoon': any-field=263 brush-field=259
+      2017-04-02 mpontiff: brush='APShaveCo 24mm tuxedo with Blue Lagoon handle' soap='Barrister & Mann Lavanille'
+      2017-04-02 JoelsWords: brush='Blue Lagoon Tuxedo' soap='Barrister and Mann Seville'
+      2017-04-04 mpontiff: brush='24mm Tuxedo with APShaveCo Blue Lagoon handle' soap='Tallow + Steel/Chatillon Lux Yuzu/Rose/Patchouli'
+  'Fantasia': any-field=11 brush-field=6
+      2019-06-14 USS-SpongeBob: brush='Spain: Vie Long 21mm Horse Hair (VL-14080)' soap='Italy: [Proraso White](https://trythatsoap.com/collection/186/?product_type=soap)'
+      2020-02-22 assistantpigkeeper: brush='Paladin Fantasia PK-47' soap='CL/Storybook La Foret de Liguest'
+      2020-03-06 assistantpigkeeper: brush='Paladin Fantasia PK47' soap='Barrister Reserve Spice'
+  'Aurora': any-field=1740 brush-field=1718
+      2017-07-25 DracoJon: brush='Dogwood Handcrafts Prototype Aurora Phandle' soap="u/rocketk455 's unscented and un-named prototype tallow-base"
+      2017-08-01 DracoJon: brush='Prototype Aurora Phandle' soap='Chiseled Face Groomatorium/Zoologist Panda'
+      2017-08-02 DracoJon: brush='Prototype Aurora Phandle' soap='CFG/Zoologist Panda'
+  'Sailfish': any-field=0 brush-field=0
+  'Tiburon': any-field=0 brush-field=0
+  'Needle Drop': any-field=2 brush-field=0
+      2024-06-13 MudAccording: brush='Alpha Brush & Shaving Co. - T-400 Blue Shaving Brush with 24mm Synthetic Knot #RESURRECTIONBRUSH' soap='Stirling - BASH - Maggard Meetup 2023 sample soap'
+      2024-06-15 MudAccording: brush='Simpsons - Chubby 2 - Synthetic 27mm' soap='Simpsons - Lime - Ultra Glide Shaving Cream'
+  'Monsoon Sky': any-field=0 brush-field=0
+  'Blue Crush': any-field=0 brush-field=0
+  'Blue Galaxy': any-field=6 brush-field=6
+      2020-06-13 chrismcshaves: brush='Je&Co Blue Galaxy 24mm Tuxedo' soap='Maggard Razors-Limes and Bergamot-Soap'
+      2024-06-26 tinyturtlefrog: brush='Goodfellas Smile Blue Galaxy – Synthetic' soap='Arko – Shave Stick'
+      2024-06-30 tinyturtlefrog: brush='Goodfellas Smile Blue Galaxy 26mm – Synthetic' soap='Arko – Shave Stick'
+  'Belcourt': any-field=0 brush-field=0
+  'Bronze Age': any-field=14 brush-field=2
+      2020-07-04 NickelCity_716: brush='Prometheus Handcrafts ***Bronze Age*** | Turn N Shave 26mm Tip Knot' soap='[Barrister and Mann - Petrichor - Soap](https://trythatsoap.com/collection/554/?product_type=soap)'
+      2020-07-06 NickelCity_716: brush='Prometheus Handcrafts ***Bronze Age*** | Turn N Shave 26mm Tip Knot' soap='[Storybook Soapworks - Hook - Soap](https://trythatsoap.com/collection/749/?product_type=soap)'
+      2021-11-25 Engineered_Shave: brush='Maggards Build-a-Brush 26mm Timberwolf Synthetic' soap='Leviathan – B+M'
+
+== 2026-created titles (earliest listing) ==
+  '16 bit': created ['2026-09-07'] listings=1 wwbw-rows=0
+  '1776': created ['2026-10-02', '2026-10-14'] listings=2 wwbw-rows=0
+  '8 bit': created ['2026-09-07', '2026-10-06'] listings=2 wwbw-rows=0
+  'Amethyst': created ['2026-08-16'] listings=1 wwbw-rows=36
+  'Amethyst Geode': created ['2026-10-21', '2026-10-30'] listings=2 wwbw-rows=0
+  'Amethyst Realm': created ['2026-10-05'] listings=1 wwbw-rows=0
+  'Aurora': created ['2026-08-15'] listings=1 wwbw-rows=0
+  'Azure': created ['2026-10-21'] listings=1 wwbw-rows=0
+  'Bahama Bay': created ['2026-08-26'] listings=1 wwbw-rows=0
+  'Baxter': created ['2026-09-12'] listings=1 wwbw-rows=0
+  'Belcourt': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Bengal (Blemish)': created ['2026-09-06'] listings=1 wwbw-rows=0
+  'Black Canyon': created ['2026-09-22', '2026-10-20'] listings=2 wwbw-rows=0
+  'Blokopelli': created ['2026-08-23', '2026-09-19'] listings=2 wwbw-rows=0
+  'Blue Crush': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Blue Galaxy': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Blue Lagoon': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Brimstone': created ['2026-08-21'] listings=1 wwbw-rows=0
+  'Bronze Age': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Bronze Spring': created ['2026-08-19', '2026-08-29', '2026-10-08', '2026-10-11', '2026-11-25'] listings=5 wwbw-rows=0
+  'Coal Mine Canary': created ['2026-10-30'] listings=1 wwbw-rows=0
+  'Copper Duel': created ['2026-11-11'] listings=1 wwbw-rows=0
+  'Copper King': created ['2026-09-14'] listings=1 wwbw-rows=57
+  'Creamsicle': created ['2026-08-25'] listings=1 wwbw-rows=104
+  'CuAu': created ['2026-09-30'] listings=1 wwbw-rows=0
+  'Cupric Flow': created ['2026-10-27'] listings=1 wwbw-rows=0
+  'Desert Blaze': created ['2026-08-12', '2026-09-23'] listings=2 wwbw-rows=0
+  'Desert Bloom': created ['2026-09-09'] listings=1 wwbw-rows=0
+  'Devils Lake': created ['2026-08-26'] listings=1 wwbw-rows=0
+  'Dulce': created ['2026-10-14'] listings=1 wwbw-rows=37
+  'Ecto': created ['2026-08-12'] listings=1 wwbw-rows=11
+  'Enceladus': created ['2026-09-06', '2026-10-13'] listings=2 wwbw-rows=20
+  'Fantasia': created ['2026-08-19'] listings=1 wwbw-rows=0
+  'Ferrous Man': created ['2026-09-12'] listings=1 wwbw-rows=0
+  'Gambler': created ['2026-10-10', '2026-10-13', '2026-11-03'] listings=3 wwbw-rows=0
+  'Gokopelli': created ['2026-08-29', '2026-11-06'] listings=2 wwbw-rows=0
+  'Gold Spring': created ['2026-11-07'] listings=1 wwbw-rows=0
+  'Golden Hour': created ['2026-11-07'] listings=1 wwbw-rows=0
+  'Gonzo': created ['2026-09-14'] listings=1 wwbw-rows=0
+  'Green Pearl': created ['2026-08-12', '2026-11-24'] listings=2 wwbw-rows=0
+  'Harvest': created ['2026-10-08'] listings=1 wwbw-rows=0
+  'Hocus Pocus': created ['2026-10-31'] listings=1 wwbw-rows=0
+  'Horseshoe Bend': created ['2026-11-06'] listings=1 wwbw-rows=0
+  'Hubie (Blemish)': created ['2026-09-16'] listings=1 wwbw-rows=0
+  'Invasion': created ['2026-09-22', '2026-09-27'] listings=2 wwbw-rows=29
+  'Jack (BT)': created ['2026-09-18'] listings=1 wwbw-rows=0
+  'Jack (OT)': created ['2026-09-18'] listings=1 wwbw-rows=0
+  'Jadeite': created ['2026-09-19'] listings=1 wwbw-rows=0
+  'Kokopelli': created ['2026-08-14', '2026-08-25'] listings=2 wwbw-rows=9
+  'LVR': created ['2026-11-11'] listings=1 wwbw-rows=0
+  'Mikita': created ['2026-09-01'] listings=1 wwbw-rows=0
+  'Milky Way': created ['2026-08-18', '2026-09-16'] listings=2 wwbw-rows=128
+  'Molten Penny': created ['2026-09-01'] listings=1 wwbw-rows=0
+  'Monsoon': created ['2026-10-20'] listings=1 wwbw-rows=138
+  'Monsoon Sky': created ['2026-08-12'] listings=1 wwbw-rows=0
+  'Needle Drop': created ['2026-08-14'] listings=1 wwbw-rows=0
+  'Northern Lights': created ['2026-08-21'] listings=1 wwbw-rows=0
+  'Orange Damascus': created ['2026-10-31'] listings=1 wwbw-rows=0
+  'PBJ': created ['2026-08-29', '2026-09-09', '2026-11-11', '2026-11-25'] listings=4 wwbw-rows=39
+  'Pacific Marble': created ['2026-10-27'] listings=1 wwbw-rows=0
+  'Phantom': created ['2026-09-03'] listings=1 wwbw-rows=0
+  'Pink Marble': created ['2026-11-11', '2026-11-22'] listings=2 wwbw-rows=0
+  'Plumage': created ['2026-10-17'] listings=1 wwbw-rows=0
+  'Polyrhthm': created ['2026-09-23'] listings=1 wwbw-rows=0
+  'Polyrhythm': created ['2026-08-29'] listings=1 wwbw-rows=0
+  'REM Cycle': created ['2026-08-18', '2026-08-29', '2026-09-11', '2026-09-23', '2026-09-27', '2026-10-29', '2026-11-03'] listings=7 wwbw-rows=0
+  'Red Crush': created ['2026-10-02'] listings=1 wwbw-rows=0
+  'Rock Springs': created ['2026-09-06'] listings=1 wwbw-rows=0
+  'Rojopelli': created ['2026-09-05', '2026-10-10'] listings=2 wwbw-rows=0
+  'Royal Bronze': created ['2026-08-19', '2026-09-11'] listings=2 wwbw-rows=0
+  'Sailfish': created ['2026-08-15'] listings=1 wwbw-rows=0
+  'Sioux': created ['2026-09-09', '2026-09-15', '2026-10-11'] listings=3 wwbw-rows=31
+  'Sluice': created ['2026-10-17', '2026-10-29'] listings=2 wwbw-rows=0
+  'Spectral': created ['2026-10-07', '2026-10-07'] listings=2 wwbw-rows=0
+  'Starky': created ['2026-09-02', '2026-10-10'] listings=2 wwbw-rows=0
+  'Tiburon': created ['2026-08-15'] listings=1 wwbw-rows=0
+  'Turtle Mountain (Blemish)': created ['2026-09-02'] listings=1 wwbw-rows=0
+  'Tux': created ['2026-08-12'] listings=1 wwbw-rows=2
+  'Tux Jack (BT)': created ['2026-09-19'] listings=1 wwbw-rows=0
+  'Tux Jack (OT)': created ['2026-09-19'] listings=1 wwbw-rows=0
+  'Violet Patina': created ['2026-08-16', '2026-09-14'] listings=2 wwbw-rows=0
+  'Woodland': created ['2026-09-29'] listings=1 wwbw-rows=0
+
+== WWBW rows matching NO store title ==
+  2575 rows
+  distinct strings (top 30):
+     145  'Wild West Brushworks - 26mm synthetic'
+     102  'Wild West Brushworks Stealth Blue with Fanchurian v8'
+      72  'Wild West Brushworks + Maggard 24mm SHD'
+      66  'Wild West Brushworks w/ 26mm Maggard SHD Badger'
+      59  'Wild West 24mm SHD'
+      57  'Wild West Brushworks - Shock - 26mm Timberwolf'
+      56  'Wild West Dreamsicle 24mm black mag'
+      55  'Wild West Brushworks Blue Space 26mm Cashmere'
+      47  'Custom Wildwest Brushworks “Blackbeard”'
+      46  'Wild West Brushworks &quot;Samurai&quot; 26mm Timberwolf'
+      45  'Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot'
+      43  'Wild West Brushworks Gila with 26mm Tuxedo knot'
+      42  'Wild West Brushworks/Declaration B3'
+      41  'Wild West 26mm SHD badger'
+      39  'Wild West Brushworks with Timberwolf knot'
+      35  'WildWest Brushworks'
+      34  'WildWestBrushworks - Brenly w/ APShaveCo SynBad'
+      33  'Wild West Brushworks'
+      33  'Wild West 24mm B5'
+      31  'Wild West Brushworks Copper Shadow with Timberwolf knot'
+      31  'Wild West Brushworks w/ Maggard SHD 24mm fan knot'
+      29  'Wild West Brushworks &quot;Starry Night&quot; Fanchurian V.3'
+      29  'Wild West Brushworks Samurai 26mm Timberwolf Knot'
+      28  '[Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot](https://img.etsystatic.com/il/d6bd67/1423905391/il_570xN.1423905391_asgr.jpg)'
+      27  'Wild West Brushworks 26 mm Boss'
+      26  'Wild West brushworks custom 24mm tuxedo | 1'
+      26  'WildWestBrushworks - Super Copper Patina w/ APShaveCo 2BED'
+      26  'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+      26  'Wildwest Blemish Dewey Silvertip Badger'
+      25  'Wild West Brushworks - 26mm SHD 2-Band Badger'

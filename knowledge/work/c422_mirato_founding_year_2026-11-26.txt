@@ -1,0 +1,70 @@
+EVIDENCE NOTE — (c4-narrow-422) Mirato S.p.A. founding-year conflict
+Learner run 2026-11-26 ~01:06 CST. Thread: (422) "Mirato founding-year conflict
+(1960 vs 1962 vs 1996) — do not cite" (spun off 2026-11-25 ~23:06 run).
+
+VERDICT: 1996 leg CLOSED (explained: legal-entity date, not a founding);
+1960 vs 1962 stays a documented one-year conflict between two source families.
+Citation rule: cite 1962 as the company's CURRENT telling (with founder named),
+1960 as the older line; NEVER cite 1996 as a founding year. Catalog impact: none
+(Mirato is only a parent-group attribute for MilMil76/Figaro).
+
+SOURCES (verbatim where it matters):
+1. Italian Wikipedia "Mirato" (read live via browser.open 2026-11-26; crawled
+   2026-08-30): infobox "Fondazione | 1º agosto 1996"; "Storia: Fondata nel
+   1960, raggiunge una grande popolarità negli anni ottanta grazie al lancio
+   dei marchi di successo Intesa e Malizia." Page carries its own caveat:
+   "Questa voce o sezione ... non cita le fonti necessarie o quelle presenti
+   sono insufficienti." Data "aggiornati al 24 gennaio 2008 secondo
+   comunicazioni Consob". Lists Mil Mil 76 S.p.A. – Landiona – 100%.
+2. BeBeez, Oct 2026, "Mirato (famiglia Ravanelli e Luxempart) sale al controllo
+   della libanese Mirato MEA..." (read live via curl, HTTP 200, 345,334B):
+   "Fondata nel 1962 da Corrado Ravanelli, Mirato è una delle principali realtà
+   industriali italiane nei prodotti per l'igiene personale e la cura della
+   persona." Also: Mirato S.p.A. controlled by the Ravanelli family directly
+   (Fabio 19.14%, Corrado 8.65%) and via Moltiplica S.p.A.; Luxempart
+   participates; 2025 consolidated turnover €249.95m; listed on Piazza Affari
+   1 June 1999 (41.9% placed, ~€113m initial capitalisation); 1990s 3i
+   involvement. The 1962 line sits in a piece evidently built on the company's
+   own press release (Mirato MEA deal) — the company's current telling.
+3. Graphiq.ai Mirato dossier (search excerpt): "Founded in 1960... headquartered
+   in Landiona, Piedmont, Italy."
+4. Preqin Mirato S.p.A. asset profile (search excerpt): "Established, 1960 ...
+   Mirato S. p. A. was founded in 1960 in Italy."
+5. Rajant case study (search excerpt): "Mirato, located in Landiona, Italy,
+   dates back to the 1960s."
+6. Gazzetta Ufficiale, GU Parte Seconda, 18 Dec 1996, S-26009 (search excerpt,
+   merger project): Intesa S.p.A. (Vercelli, via G. Ferraris 34; registered
+   49910/96 Vercelli; tax code 01863770028 — the SAME tax code the current
+   Mirato S.p.A. carries) absorbs Mirato Nuova S.p.A. (Landiona; tax code
+   00239490030); the surviving company is renamed "Mirato Nuova S.p.a.",
+   seat moved Vercelli → Landiona; capital raised to L. 11,294,500,000;
+   operations imputed from 1 Jan 1997; merger registered 2–3 Dec 1996.
+   This is the 1996 date: the CURRENT legal entity's registration/foundation
+   (Intesa S.p.A. registered 49910/96 in 1996), NOT the business's founding.
+   Corroboration: GU 2000 notices give the current company as "Registro delle
+   imprese di Novara n. 17406/1997, codice fiscale n. 01863770028".
+7. distribuzionemoderna.info, 2026-10-27, "Mirato Group takes control of Mirato
+   MEA" (search excerpt; read in the 23:06 run): states NO Mirato founding year
+   (only Mirato MEA founded 2021). Bonus context: group turnover ">300 million
+   euros" 2025; international footprint Mirato Asia (Moscow), Mirato Shanghai,
+   Mirato Hong Kong, MilMil Adriatica (Skopje); 2024–25 Tintolav 55% + Alga Bio
+   100% via Mil Mil 76.
+8. mirato.it (maker site): UNREACHABLE from this sandbox — HTTP 202, 169B,
+   meta-refresh to /.well-known/sgcaptcha/ (bot wall). The maker-side history
+   page could not be read; live-browser job if the 1960/1962 tie ever needs
+   breaking from the company's own site.
+
+WHY 1960 vs 1962 CANNOT BE SETTLED HERE: both families are internally
+consistent and neither is primary. 1960 = Wikipedia history text (unsourced,
+flagged) + two data aggregators (Graphiq, Preqin) that likely descend from the
+same Wikipedia/CONSOB line. 1962 = BeBeez Oct 2026, current trade press,
+evidently from the company's own press release, and it NAMES the founder
+(Corrado Ravanelli) — the stronger single claim for the business founding.
+Possible reconciliation (UNVERIFIED, do not cite): 1960 = predecessor activity
+/ 1962 = Mirato's formal founding by Ravanelli — no source says this; it is a
+hypothesis only. Re-open only on a maker-side history page or a corporate
+registry extract.
+
+RELATED (noted, not catalog): Mirato MEA founding is itself conflicted in the
+same BeBeez piece — company press release says 2021, Kompass says 2019.
+Same pattern (press-release vs registry), same caution.

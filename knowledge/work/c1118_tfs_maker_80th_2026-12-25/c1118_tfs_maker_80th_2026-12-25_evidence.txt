@@ -1,0 +1,102 @@
+# Evidence note — Run 2026-12-25 ~10:06 EST — (1118) TFS maker-site 80th page; (1117) wish4blades TFS AS recheck; standing watches
+
+## (1118) TFS maker-site 80th page — NOT RESOLVED, maker site DNS-dead
+
+Thread: direct read of tcheonfungsing.com's 80th Anniversary listing for the
+maker-published pyramid — the last primary-source gap for the 80th accord.
+
+Attempts, all 2026-12-25 ~10:06–10:15 EST (15:06–15:15 UTC):
+1. Text sandbox curl, https://tcheonfungsing.com/ — curl (52) Empty reply from
+   server; getent resolves tcheonfungsing.com to 198.18.247.182 — the sandbox
+   DNS sinkhole range (same family as the 198.18.70.x sinkhole noted for
+   storybooksoapworks.com / maolgrooming.com / battlesisters.com). Variants
+   https://www.tcheonfungsing.com/, http://tcheonfungsing.com/,
+   https://tcheonfungsing.it/, https://www.tcheonfungsing.it/ — all identical
+   empty replies. Sandbox route dead; proves nothing about the live site.
+2. Live browser task (browser-task:d5ea64ab-c765-5f40-9069-6fc854851ea1,
+   10:07–10:08 AM EST, harness-measured <1m) — opened https://tcheonfungsing.com/
+   and https://www.tcheonfungsing.com/, reloaded both: every attempt produced
+   Chrome's own error page "This site can't be reached — tcheonfungsing.com's
+   DNS address could not be found" (DNS_PROBE_STARTED / name_not_resolved).
+   No maker homepage, shop listing, or product page ever loaded.
+   Verification attempts inside that task: DuckDuckGo search for the official
+   site and "site:tcheonfungsing.com" returned retailer listings only, no
+   working link to tcheonfungsing.com; a site: search returned no results for
+   the domain; Google returned its "unusual traffic" interstitial; Bing
+   returned unrelated results. No retailer copy was substituted.
+3. Independent EN + IT web searches this run ("Tcheon Fung Sing sito
+   ufficiale shop online Torino 80 anniversario") — results are retailers
+   only (La Barbería Shop brand pages); no alternate official maker domain
+   surfaced anywhere.
+4. Wayback CDX (for a maker-page capture as the fallback route) — both queries
+   returned HTTP 503 "Internet Archive: Temporarily Offline" (cdx_home.json,
+   cdx_80.txt in this folder hold the 503 pages). IA flapping again; route
+   unavailable today, NOT a zero.
+
+VERDICT: (1118) stays OPEN. The maker site is DNS-dead as of 2026-12-25 in
+both the sandbox and the live browser — a stronger signal than the usual
+sandbox sinkhole, since the live browser independently fails name resolution.
+Do NOT cite any maker-published pyramid/INCI until the DNS is restored or a
+Wayback capture is read. Remaining routes: (a) Wayback CDX retry when IA is
+back — new lead (1119); (b) DNS retest on a later run; (c) a corrected
+official URL if one ever surfaces (none found in EN/IT search).
+
+## (1117) wish4blades TFS aftershave watch — RECHECKED, NO CHANGE
+
+- Store API from the text sandbox now 403s: curl AND urllib (full browser
+  headers) both receive a Cloudflare-style "Checking your browser before
+  accessing. Just a moment..." interstitial (saved as w4b_403.html — the
+  w4b_aftershaves.json / w4b_tfs.json files from the curl attempt hold this
+  403 page, not JSON). At 08:06 the same API answered urllib fine — the bot
+  challenge is new/transient as of ~15:08 UTC. Method note (new lead 1120):
+  browser.open is the working route for wish4blades while the challenge is
+  up; never cite a 403 as a delist or a no-carry.
+- browser.open on the TFS search API
+  (https://wish4blades.com/wp-json/wc/store/products?search=TFS&per_page=100,
+  crawled 2026-12-25 15:08 UTC, page id 3170950778273917691) — full product
+  enumeration via find on `"name":"TFS` + `"name":"TFS 80` + "Aftershave":
+  TFS-named products = 22109 "TFS 80 Years Anniversary Shaving Soap Cream",
+  22108 "TFS Barbose Sera Shaving Soap Cream", 22106 "TFS Barbose Pomeriggio
+  Shaving Soap Cream", 22063 "TFS YOLO Shaving Soap Cream", 17712 "TFS Almond
+  Shaving Soap Cream" (+ 17713 TFS-ALM image record), plus two Parker kits
+  bundling TFS Almond (23132 Parker 60R kit, 21404 kit). "Aftershave" hits in
+  the JSON are only kit-description text and a Taconic aftershave toning-mist
+  image — ZERO TFS aftershave products. The 80th product is still exactly
+  the one soap (id 22109).
+- Category-71 (Aftershaves) direct fetch via browser.open failed once with a
+  network error (DNS/timeout/connection refused) — but the TFS search is a
+  complete census of TFS-named products, so the watch result stands without
+  it: NO TFS aftershave at wish4blades. (1117) stays open as a watch.
+- Side note: the 80th soap's image uploads are dated 2026-01 (per the 08:06
+  run); no price/stock change checked this run (API JSON unavailable to
+  curl; the browser.open JSON was not parsed for prices — the 08:06
+  $31.50 CAD sale / $34.95 regular stands as last pinned).
+
+## Standing watches — ALL NO CHANGE vs 08:06 feeds
+
+c1118_fetch_watches.py + c1118_watchdiff.py/.txt; OLD = c1116 08:06 feeds.
+- (478) B&M: 90 products / 43 available, zero flips. Spot: Spice splash out
+  $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash
+  in $24.99; Lavanille sample in $3.99; Dorco Prime Platinum (10) out $1.49.
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW: 118 products / 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1: 250/240, zero flips. (1101) BF2026 bath: Liguria,
+  Verbena, Peffercorn, Mellon, Brutish in; Goron Spice, Yue, Rejuvenation,
+  Senescence still out.
+- Method: urllib worked first try for bm/cl/wwbw; Stirling urllib
+  IncompleteRead'd (known) — curl fallback worked first try.
+
+## Dataset
+
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing
+per the Dec 22 keeper ruling.
+
+## Files in this folder
+
+- c1118_tfs_maker_80th_2026-12-25_evidence.txt (this note)
+- c1118_fetch_watches.py, c1118_watchdiff.py, c1118_watchdiff.txt
+- watches/bm_products.json, cl_products.json, wwbw_products.json, st_p1.json
+- cdx_home.json, cdx_80.txt (Wayback CDX 503 pages)
+- w4b_aftershaves.json, w4b_tfs.json (wish4blades 403 interstitial pages)
+- w4b_403.html (copy of the interstitial for reference)

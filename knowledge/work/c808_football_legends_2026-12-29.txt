@@ -1,0 +1,28 @@
+corpus rows: 242991
+max thread_date: 2026-12-20
+
+=== DEVANEY: brush-field rows = 2 ===
+  2020-09-01 BVsaPike | brush='Summer Break Soaps Devaney 26mm SHD' | notes='[Sept. 2, 2020 - Clensing the Palate](https://i.imgur.com/AdRAhtv.jpeg)**\nTried to cleanse the palate today with my firs'
+  2024-06-03 BVsaPike | brush='Summer Break Soaps "Devaney" 26mm w/ Maggard SHD' | notes="[June 3rd 2024 - Where's the Beef?](https://i.imgur.com/cxXD7LX.jpeg)\n*\n*\n*\n*\n*\n*\n*\nBrew: Onyx Coffee Lab x Pull & Pour "
+  all-field hits: {'brush': 2}
+  brush authors: Counter({'BVsaPike': 2})
+
+=== RIMINGTON: brush-field rows = 12 ===
+  2021-02-20 Ramjet615 | brush='Summer Break Soaps - &quot;Rimington&quot; 28mm / Declaration Grooming B11' | notes='[Feb. 20, 2021 - SATURDAY BARR BARR SHOP SHAVE](https://imgur.com/DcDk00V)**\nThis brush was delivered early today, so I '
+  2021-02-24 Ramjet615 | brush='Summer Break Soaps 28mm Rimington / Declaration Grooming B11' | notes='[Feb. 24, 2021 - SCHOOL HOUSE BARBERSHOP - PICTURE DAY - SUMMER BREAK SOAPS](https://imgur.com/EAK4M5P)**\nPicture Day at'
+  2021-02-28 Ramjet615 | brush='Summer Break Soaps &quot;Rimington&quot; 28mm / DG B11' | notes='[Feb. 28, 2021 - Summer Break\nGlorious Sunday Morning Shave.  2 pass + cleanup.\nSo many layers of scents in this release'
+  2021-03-04 Ramjet615 | brush='Summer Break Soaps &quot;Rimington&quot; 28mm / DG B11' | notes='March 4, 2021 - THE FORMER INAUGURATION DAY!**\nUsing the Parker 71R today.  Of the two, I definitely prefer this one as '
+  2021-03-05 Ramjet615 | brush='Summer Break Soaps Rimington 28mm / DG B11' | notes='[March 5, 2021 - Puzzle Pairing Solved...](https://imgur.com/Ugckrlk)**\nI picked up this soap on the Bazaar last year, b'
+  2021-03-23 Ramjet615 | brush='Summer Break Soaps Rimington / Declaration Grooming B11 28mm' | notes='March 23, 2021 - La Petite Prairie Tuesday**\nEarly Spring on the Prairie.  I bought this set and wondered at first if I '
+  2021-04-07 Ramjet615 | brush='Summer Break Soaps &quot;Rimington&quot; 28mm / Declaration Grooming B11' | notes='[April 7, 2021 - Wednesday Hump Day YPR (Yeah, you know me....)](https://imgur.com/XkzJ7yE)**\nThis will be my Austere Au'
+  2021-04-17 Ramjet615 | brush='Summer Break Soaps Rimington / Declaration Grooming B11 28mm' | notes='[April 17, 2021 - PROM NIGHT DATE NIGHT SHAVE](https://imgur.com/S7gmbSC)**\nProm Season here in the South.  Wife and I a'
+  2021-06-21 Ramjet615 | brush='Summer Break Soaps - Rimington / Declaration Grooming 28mm B11' | notes='June 21, 2021 - Non-Spooky Summer Solstice (Summer Citrus Aquatic) Monday - Summer Break Soaps - Cannonball**\nHappy Summ'
+  2021-07-08 Ramjet615 | brush='Summer Break Soaps &quot;Rimington&quot; 28mm  Declaration Grooming B11' | notes='[July 8, 2021 - Classic Week](https://imgur.com/X98XuZi)**\nI skipped shaving yesterday, so today I had a nice 48+hour gr'
+  2022-01-10 Ramjet615 | brush='SBS Rimington /DG B11 28mm' | notes='Jan. 10, 2022 - Mammoth Monday Night Shave with Santa Noir**\nSwitching up to an evening shaves and shower.  We have two '
+  2022-02-14 Ramjet615 | brush='Summer Break Soaps “Rimington” / Declaration Grooming B11 28mm' | notes="[Feb. 14, 2022 - Cruise Day 3 - Valentine's Day  (Somewhere in the Carribean) -  Bangarang!](https://imgur.com/gOW27IH)*"
+  all-field hits: {'brush': 12}
+  brush authors: Counter({'Ramjet615': 12})
+
+=== SOLICH: brush-field rows = 0 ===
+  all-field hits: {}
+  brush authors: Counter()

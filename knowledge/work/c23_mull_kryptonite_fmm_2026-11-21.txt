@@ -1,0 +1,55 @@
+Evidence note — HoM Mull / Kryptonite-2 soap returns + FMM Hand & Body handle
+Run 2026-11-21 ~23:06 CST (learner run)
+
+Source: maker products.json snapshots in
+~/workspace/goals/sotd-canonical-product-catalog/hidden_files/watch-snapshots/
+(houseofmammoth_products_2026-11-*.json, barristerandmann_products_2026-11-*.json).
+All reads are variant-level `available` flags on the exact handles.
+
+1. MULL SOAP — CORRECTION: the full-size Mull shaving soap is SOLD OUT,
+   and has been since ~Nov 15-16, 2026. `mull-shaving-soap` (created
+   2025-11-28, published 2025-11-28) variant available:
+   - True in every snapshot through 2026-11-15ae
+   - False from 2026-11-15af onward, and False in EVERY snapshot
+     2026-11-16 -> 2026-11-21 dc (ag..dc, ~60 snapshots)
+   (The 2026-11-15x/y/z files read True; they sit outside the main
+   suffix sequence for that day — earliest False is af; the sell-out
+   bracket is (ae, af] on Nov 15, exact day unpinned.)
+   The "soap available:true $29" line carried by the learner runs of
+   Nov 16-21 is RETIRED as a stale carry-forward — almost certainly a
+   conflation with the Tusk sample "Mull" variant, which IS available.
+   Mull EdP + splash are sold out throughout. (c4-narrow-24) continues
+   as a FULL-LINE restock watch: soap/EdP/splash all out; only the
+   1/2oz Tusk soap sample variant remains available.
+
+2. KRYPTONITE V2 SOAP — RE-PUBLISHED 2026-11-20 18:15 CST.
+   `kryptonite-shaving-soap` (created 2021-09-15, the retitled v1 slug):
+   - ABSENT in snapshots cg..cn (Nov 20, before 18:15)
+   - present + available:true from co onward (published_at
+     2026-11-20T18:15:18-05:00), still available in dc (Nov 21 ~23:40)
+   The 2026-11-11 "delisted" verdict is SUPERSEDED for the soap: the
+   v2 soap is back in the live store, same re-publish pattern as the
+   Sonder soap (re-published 2026-11-21 16:56). Live maker URL restored
+   for the owed `soap/house-of-mammoth-kryptonite-2` entry. New narrow
+   lead (305): Kryptonite v2 soap re-publish watch — stays listed?
+   splash/balm follow? (mirror of (303) Sonder).
+
+3. FMM HAND & BODY — CORRECTION: the listing EXISTS. Prior runs (19:06,
+   21:06) claimed "FMM has ZERO handles in B&M" / "absent from the
+   store". Wrong: `hand-body-soap-the-full-measure-of-man` is present
+   in every B&M snapshot checked (Nov 20 cp -> Nov 21 dc, 14 files),
+   created 2021-02-12T10:32:38-05:00, published 2026-07-07T08:48:01-04:00,
+   $9.99, variant available:false (sold out). The earlier "zero handles"
+   reads presumably searched a wrong substring ('fmm' — the handle
+   carries no 'fmm'). (c4-narrow-239) stands as "still out", but the
+   absence claim is retired; the listing is old (2021) with a July 2026
+   re-publish, sold out throughout the watch window.
+
+4. SONDER (303) recheck: `sonder-soap` still listed + available:true,
+   published 2026-11-21T16:56:12-05:00 unchanged since cz; splash/balm
+   still absent from the live store.
+
+5. Watches db->dc: TWO flips, both Maggard Stirling Bay Rum
+   (aftershave splash + shaving soap, True->False; Maggard avail
+   2529->2527). All else unchanged (see watch_diff_db_dc.txt,
+   watch_details_dc.txt).

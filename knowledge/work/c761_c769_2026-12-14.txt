@@ -1,0 +1,73 @@
+Learner run 2026-12-14 ~19:06 CST — (761) TFS 80th AS pyramid third angle + RG review recheck; (769) TryThatSoap reachability recheck; standing watches (478)/(756)/(e)
+
+THREADS
+- (761) TFS 80th aftershave pyramid juice-vs-copy second owner voice.
+  Third search angle exercised this run (Italian):
+  "TFS 80 anniversario dopobarba recensione piramide olfattiva" — results
+  are retail copy only: kosmosman.gr (8th retail source, full pyramid
+  verbatim: orange/bergamot top; vanilla/iris/anise/ylang-ylang/rose
+  heart; oakmoss/cedarwood base — and the SOAP INCI on the AS page
+  again, confirming the (760) trap), mijnbaard.be, mabarbe.be,
+  my-beard.com, labarberiashop.com. The Saponificio Varesino 80th
+  reviews page surfaced again (different brand/pyramid — SV/TFS trap,
+  (762) resolved).
+  Fourth angle (Italian forum): "TFS 80" dopobarba forum ilrasoio OR
+  "80 anniversario" Tcheon Fung Sing opinioni — no ilrasoio thread, no
+  owner/forum voice. Results: artdubarbier.com (9th retail source, same
+  pyramid family, French), labarberiashop.com, my-beard.com,
+  mijnbaard.be; B&B threads are about TFS generally (Rasozero/TFS
+  quality thread 672958; TFS brand thread 410011) — no 80th AS pyramid
+  discussion.
+  Rasoigoodfellas review-count recheck (browser.open, live 2026-12-15
+  01:09 UTC): product page still "Valutato 3.00 su 5 su base di 2
+  recensioni" — the same two reviews (luigi_treccani 5/5, geno888 1/5)
+  read in full 2026-12-13. NO new review since Dec 13. Page copy now
+  carries the CORRECTED aftershave INCI (Alcohol Denat... Menthol...
+  Citrus Aurantium Peel Oil) + "La formula contiene mentolo" — the
+  (760) Q&A correction (Ferdinando Cozzolino 2025-07-12, store reply
+  Mattia Donghi 2025-07-14) has landed on the live page.
+  VERDICT: (761) still open, search angles EXHAUSTED (English, Italian,
+  forum, RG re-read). The pyramid stands on NINE retail sources, still
+  one copy family; the only owner voices remain luigi_treccani (5/5,
+  praising) and geno888 (1/5, calls the pyramid misleading, no citrus
+  detected). Re-open only on a NEW owner review or forum post naming
+  the aftershave's scent. Do NOT cite the pyramid as owner-confirmed.
+- (769) TryThatSoap Gatsby aftershave collection check.
+  Rechecked 2026-12-14 ~19:10 CST: trythatsoap.com and
+  www.trythatsoap.com resolve to 198.18.171.194 / 198.18.171.195 — the
+  sandbox DNS sinkhole range (same as battlesisters.com,
+  storybooksoapworks.com, maolgrooming.com). curl https/http/sitemap
+  all 000 (connection failure). STILL UNCHECKABLE from this sandbox —
+  DNS failure, not a negative. Live-browser route only. Stays open.
+
+WATCHES (live, 2026-12-14 ~19:10 CST; raw feeds in this directory)
+- (478) B&M — NO CHANGE: barristerandmann.com/products.json HTTP 200
+  (barristerandmann_products_2026-12-14_19.json): 90 products, 45
+  all-variants avail / 48 any-variant, ZERO flips vs 17:06 by id-level
+  diff; Ubrique Aftershave Splash AVAILABLE $24.99; 28 shaving-soap
+  listings, only shaving-soap-sample-lavanille available; newest
+  created 2026-10-16; bulk updated_at 2026-12-14T20:07:17-05:00
+  (recurring Shopify bulk touch).
+- (756) Goron Spice restock watch — NO CHANGE:
+  stirlingsoap.com/products.json HTTP 200
+  (stirlingsoap_products_2026-12-14_19.json): page-1 250-product fetch,
+  zero flips vs 17:06; batch 45/43 avail; Goron Spice bath soap + EdT
+  STILL sold out ($4.35 / $25.15).
+- (e) CL Parfums wind-down — NO CHANGE: chatillonlux.com/products.json
+  HTTP 200 (chatillonlux_products_2026-12-14_19.json): 12 products,
+  same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise
+  on LaSalle), all variants available:true, $70/2 oz; zero flips;
+  stall ~8 weeks.
+
+DATASET
+- No new pull (sotd_2026_full.json 18,734 rows, max thread_date
+  2026-12-13; Dec 14 pull due 2026-12-15 09:15 CST).
+- (471)/(479)/(754)/(755)/(757)/(758)/(389) not rechecked — no new
+  data; notes-mining slice already covered by the 15:06 run — no
+  re-run.
+
+BACKLOG HYGIENE
+- (762) was RESOLVED 2026-12-13 ~13:06 (all three SV 80th entries
+  verified) but the 2026-12-14 ~11:06 run line still said "(762) ...
+  remains open" — stale carryover, same class as the (486) hygiene
+  fix in the 09:06 run. (762) is NOT in the current open list.

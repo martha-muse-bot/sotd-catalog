@@ -1,0 +1,107 @@
+# Evidence note — Run 2026-12-28 ~09:06 CST
+## (1207) MrTangerinesky Rocnel Hybrid ownership check — RESOLVED (no)
+## (755) 2023 Hybrid dataset watch recheck; standing watches (478)/(e)/WWBW/(756)/(1155)/(1092)
+
+## Thread pulled
+Backlog (1207) — does MrTangerinesky own a 2023 Rocnel Hybrid? Check his other
+SOTD posts / BST. Secondary: (755) recheck; standing watches.
+
+## Sources used
+- Full-corpus census sotd_2016–2026_full.json (242,991 rows, max 2026-12-20) via
+  c1208_census.py/.txt (author census, all-field Rocnel/Hybrid/2023 sweeps,
+  corpus-wide Rocnel razor-field values) + c1208_mrt_20240309.txt (full row read).
+- Web search x3: "MrTangerinesky Rocnel Hybrid razor"; '"MrTangerinesky" Rocnel';
+  '"MrTangerinesky" badgerandblade'; exact-quote search for the B&B #620 line;
+  LG 2026 winner search (Spotify for Creators).
+- B&B Rocnel Sailor thread p.31 text fetch (2026-12-28 15:08 UTC) + single-post
+  fetch post-12373273 (#620) + browser.find "2023 hybrid".
+- Maker store feeds live curl 2026-12-28 ~15:15 UTC (barristerandmann.com,
+  chatillonlux.com, wildwestbrushworks.com products.json; stirlingsoap.com
+  products.json p1–p4) via c1208_fetch_watches.py; diff vs c1207 watches
+  (Dec 28 07:06 feeds) via c1208_watchdiff.py/.txt; B&M .js re-sweep
+  c1208_bm_js_resweep_curl.py/.txt/.json (16 targets, OLD = c1207).
+
+## Findings
+### (1207) RESOLVED — NO evidence MrTangerinesky owns a 2023 Rocnel Hybrid [catalog]
+- Author census: 256 MrTangerinesky rows, 2021-09-23 → 2025-09-12. ZERO Rocnel
+  razors in his razor field. His rotation: Filarmonica 14 straights (Sub Cero
+  32, Medallon Taurino 32, Double Temple 19, Sub Cero 14 13, Doble Temple 2),
+  Blackland Vector 20 + Vector SS 8, Yaqi Excalibur 12, Parker Variant 3 /
+  Injector 4+1, Merkur Progress 2, Rockwell 6C 4 / 6S 2, Gillette British
+  Rocket 3+2, OCMM 3, Henson AL13 2, plus single straights/vintage.
+- His ONLY "rocnel" mention corpus-wide: 2024-03-09 notes (thread 1babqxz,
+  March Madness; razor that day = Merkur Progress; soap Stirling Ozark
+  Mountain). Full notes text (see c1208_mrt_20240309.txt): "...even at 13,
+  this thing was solid, no movement of the top cap, or wiggle or anything,
+  like for example the Merkur Futur/MingShi2000 or even the Rocnel Hybrid."
+  Reading: he groups the Hybrid with the Futur/MingShi2000 as razors whose top
+  cap DOES wiggle at extreme gap — implies he has handled one (or repeats a
+  known trait), but it is a comparison mention, NOT an ownership claim and NOT
+  a 2023 claim. No "2023" attaches to the Hybrid anywhere in the row — the
+  only "2023" is the imgur-link date [09.03.2023].
+- Corpus-wide: "Rocnel Hybrid" = exactly 1 row (his, above); "2023 hybrid" =
+  0 rows; NO Rocnel Hybrid string in any razor field. Rocnel razor-field
+  census top values: Sailor 2022L 31, Sailor 2020 25, SE50 2022 24,
+  "Rocnel - Sailor 2020" 18, Elite 6, Master Collection 2026 6, Sailor 2022 5.
+- Web leg: NO B&B presence for MrTangerinesky found — searches return only
+  Reddit/Djudge hits; he is a Reddit/Discord poster (Bulgarian shaving club
+  per djundjila 2023-07-29 Lather Games post naming him among Ivo Borisov,
+  Tzvetan Vujarov, Vasil Katzarov, Ivo Atanasov, Dimitar Gerasimov). No BST
+  listing by him found. The "his other posts/BST" route is exhausted on
+  text-web routes.
+- B&B Sailor thread p.31 re-read: #620 quote re-verified verbatim ("Love my
+  rocnels. I have 2018, 2019, 2020, 2021, 2022, 202L and 2023 hybrid. Also
+  2019,2020 and 2023 elites." — post-12373273). Author NOT identifiable from
+  the text fetch (B&B text extraction strips author names; single-post fetch
+  returns the same page text). The #620 poster owns ~10 Rocnels incl. six
+  Sailors + three Elites — a multi-Rocnel collector whose den is incompatible
+  with MrTangerinesky's 256-post record (zero Rocnels). Inference (not proof):
+  different people. Author identification is a live-browser job — new narrow
+  lead (1208).
+- CORRECTION to the Dec 13 run's gloss [catalog]: the MrTangerinesky row is
+  NOT a pure false positive — it genuinely mentions the Rocnel Hybrid in the
+  notes. The "FALSE POSITIVE" label was correct ONLY for the "2023 hybrid"
+  string watch (the "2023" is the imgur date). The Dec 13 census's "rocnel +
+  hybrid 1 row" line should read: 1 genuine comparison mention, 0 ownership
+  rows, 0 "2023 hybrid" rows.
+- Catalog guidance: no "2023 hybrid" string exists to fold; a future one folds
+  to the Hybrid line, never to the 2023 MC entry (Dec 13 rule stands). Never
+  cite MrTangerinesky as a 2023 Hybrid owner; his Hybrid mention is a
+  handling/comparison data point only (lead-grade for "has handled a Hybrid").
+
+### (755) Rocnel 2023 Hybrid — STILL ZERO genuine rows [catalog]
+"2023 hybrid" / "hybrid 2023" / "rocnel hybrid" (razor-field) all zero
+corpus-wide (242,991 rows, max 2026-12-20). The 2023 Hybrid stays
+owned-but-unposted-about (B&B firsthand owner, #620); only the 2023 MC
+remains unsighted. Watch continues.
+
+### Watches — all no-change except one Stirling flip [catalog]
+- (478) B&M: 98 products, ZERO flips vs 07:06 feeds; 56 available
+  (first-variant basis); shared updated_at 2026-12-28T10:09:38-05:00
+  (platform bulk touch, not an edit).
+- (e) CL: 12 products, ZERO flips; same four TBD titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz;
+  Confluence $75/60 mL, La Petite Prairie $75.
+- WWBW: 118 products, ZERO flips; same 2 available (Bronze Spring $80,
+  Gokopelli $65).
+- (756) Stirling: 850 products (250+250+250+100), ONE flip — Bergamot
+  Lavender Conditioner Bar True→False ($9.95, sold out). A conditioner bar,
+  not a shaving line; no shaving-line flips.
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, ALL SAME vs 07:06, none
+  qty>0. Live backorder flow steady; no deepenings this interval (Cheshire
+  soap holds at −4).
+- (1092) LG 2026 winner STILL UNPINNED: Spotify for Creators LG podcast
+  still at Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.
+
+## Files in this directory
+- c1208_rocnel_hybrid_mrt_2026-12-28_evidence.txt (this file)
+- c1208_census.py / c1208_census.txt (author + corpus sweeps)
+- c1208_mrt_20240309.txt (full 2024-03-09 row)
+- c1208_fetch_watches.py, c1208_watchdiff.py / c1208_watchdiff.txt
+- c1208_bm_js_resweep_curl.py / c1208_bm_js_resweep.txt / c1208_bm_js_resweep.json
+- watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json + st_p2.json + st_p3.json + st_p4.json

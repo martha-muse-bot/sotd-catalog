@@ -1,0 +1,119 @@
+# (799) "GP" — second verification round + bare-GP ambiguity warning
+Learner run 2026-12-22 ~04:06 EST. Census script: inline python (full corpus
+sotd_2016–2026_full.json; 242,991 rows per latest count basis, max 2026-12-20).
+
+## What this run did (vs the 2026-12-18 c800 round)
+c800 had already narrowed (799): no Wayback product page, no maker gloss, GP =
+GrandPa circumstantial only, remaining routes = maker IG/drop post or asking
+Kyle (884). This run re-verified the census against the Dec 20 pull, read the
+first GP row's note verbatim, ran a second web-search round, re-read the maker
+site, and — the new contribution — mapped the bare-"GP" namespace across the
+whole corpus so the glossary can carry an ambiguity warning even while the
+handle expansion stays open.
+
+## Census (full corpus, field-scoped)
+- "GP" anywhere: 193 rows.
+- Brush field "Summer Break GP B11": 181 rows, ALL maker accounts
+  (rocketk455 180, rocketk456 1); variants "Summer Break GP B11" 139 /
+  "...B11." 34 / "Summer Break - GP B11" 7 / "Summer Break GP B11.    1" 1.
+  By year: 2021:34, 2022:40, 2023:32, 2024:30, 2025:25, 2026:20.
+  First row 2021-03-12 (thread m3c5xx, Friday SOTD Thread - Mar 12, 2021).
+- Notes field "GP": 12 rows, ALL other meanings (see glossary entry).
+- SBS brush rows total: 3,587.
+
+## First GP row, note verbatim (read this run, confirms c800's quote)
+Author rocketk455, 2021-03-12, razor Ever Ready 1912, blade GEM PTFE (6),
+brush "Summer Break GP B11", soap/aftershave London Razors/SBS Mountain Laurel:
+"March 12, 2021**\nFantastic shave today to celebrate the release date of
+Mountain Laurel. London Razors restored and replated this 1912, which belonged
+to my grandpa. This was my first go around by brand new b11 as well."
+- The "grandpa" mention is in the RAZOR sentence (London Razors restored his
+  grandpa's 1912); "brand new b11" = the B11 knot is new on this first use.
+  The note names nothing about the handle. GP = GrandPa stays circumstantial.
+- Neighboring rocketk455 rows (2021-02-26 → 2021-03-26): GP appears 2021-03-12,
+  -13, -14, -20, -24 interleaved with Confidence B9a / Kearney B10 / Dogwood
+  'Kyle' / Leonidam B8 / DG Jefferson — i.e. GP entered his rotation as one
+  brush among many, with no naming note on any adjacent day either.
+
+## Initials-pattern finding (NEW this run)
+Among all 3,587 SBS brush rows, GP is the ONLY initials-style HANDLE token:
+- ALL-CAPS token immediately after "Summer Break": GP 181, DG 30
+  (DG = Declaration Grooming knot prefix, not a handle name).
+- All 2-letter caps tokens anywhere in SBS brush strings: GP 181, AP 116,
+  DG 111, HD 38, XD 5, NC 3, TL 2, DR 2 — every one except GP is a KNOT code
+  (AP Shave Co, DG, Maggard SHD, etc.).
+- Every other SBS handle name is a full word (town, virtue, person, or word
+  like Maize/Loper/Confidence/DeMaranville).
+Structural reading: GP behaves like initials of a person — the same class as
+DeMaranville (teacher's surname, maker's own words) and 'Kyle' (Dogwood handle
+named for the maker). Still UNESTABLISHED: no source expands the letters, and
+the grandpa whose razor shares the debut post is a private person — do NOT
+hunt his name/initials. The initials reading is pattern evidence only.
+
+## Web-search round 2 (negative, both queries)
+- "\"GP B11\" brush": only shaving hit = djudge.me LG2024 thread, Kyle's own
+  2024-06-25 post ("Brush: Summer Break GP B11") — no expansion anywhere.
+- "Summer Break Soaps brush \"GP\" handle rocketk455": no expansion; shop
+  profile (aifindme) confirms 66 products, no brush listing surfaced.
+- djudge LG2024 also yields the B11 corroboration: meat head's post in the
+  same thread reads "Brush: Summer Break Soaps DG B11 Declaration Grooming
+  B11 Badger" — second source that B11 = DG B11 badger knot (c796 had the
+  parse; this is the cited second attestation).
+- djudge LG2025 (Ramjet615, 2025-06-06): "Brush: Summer Break Soaps B11 SHD
+  Badger" — a B11 string with NO handle name. "SHD" as a B11 gloss is
+  single-poster; new lead (1016).
+
+## Maker site re-read (live 2026-12-22 ~04:06 EST, curl browser UA)
+- summerbreaksoaps.com/products.json?limit=250: 66 products; brush collection
+  = exactly the 12 RDC collab handles (created 2025-09-06); no GP, no other
+  own-brand handle listed. Confirms GP still unlisted; the 12-collab-only
+  brush collection matches the Dec 15 finding.
+- Raw feed saved: work/c1016_gp_2026-12-22/watches/sbs_products_2026-12-22.json
+  (note: this file was written to /tmp first as sbs_products_2026-12-22.json
+  and the brushes collection as sbs_brushes_2026-12-22.json; copies live in
+  the watches dir).
+
+## Bare-"GP" namespace (notes-field census, 12 rows — glossary material)
+- Gillette Platinum blade (7 rows): jgraybill 2019-07-05 ("brand new GP
+  blade"); Teufelskraft 2021-03-28 ("the GP brought several bloody weepers",
+  blade field = Gillette Platinum — verified this run); farmallnoobies
+  2022-04-22 ("First time with a GP", blade field = Gillette Platinum —
+  verified this run); Glass_Procedure7497 2024-05-26 ("second Gillette
+  Platinum (GP) in my sample pack" — poster-spelled expansion); wyze0ne
+  2025-05-01 ("smooth shave with the GP blade").
+- Grand Prix (4 rows): reddeckwinning 2020-06-25 (Magic Grand Prix);
+  Marquis90 2022-03-31 (Moto GP); gcgallant 2023-04-02 (Australia GP);
+  FredBikes9876 2024-08-25 (Dutch GP) + 2025-06-29 (Austria GP).
+- Georgetown Pottery scuttle (1 row): Hugh_Mungus_Chungus 2020-02-04
+  ("my custom GP scuttle").
+- GP = general practitioner (1 row): AdWorried2804 2023-11-15 ("GP doc").
+- Bare "GP" is therefore FOUR-way ambiguous in notes + the SBS handle in
+  brush field. Never auto-apply any single expansion; field + author decide.
+
+## Watches (live products.json, curl browser UA, 2026-12-22 ~04:06 EST)
+Diffed against the 02:06 run feeds (c1012 watches dir) — ALL NO CHANGE:
+- (478) B&M: 90 products / 45 any-avail, zero flips. Spice splash AVAILABLE
+  $24.99; Seville splash sold out; Ubrique splash AVAILABLE $24.99.
+- (756) Stirling: 850 products / 818 any-avail, zero flips. Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out; SB-129 EdT live;
+  Eggnog shave soap available; Northumbria/Lampasas still absent
+  (not re-enumerated this run — total/flip check only).
+- (e) CL Parfums wind-down: 12 products, same four TBD titles, all
+  available:true; stall continues.
+- Raw feeds: work/c1016_gp_2026-12-22/watches/bm|cl|st_p1-4_products_2026-12-22_04.json.
+- Method note: the first diff attempt this run was INVALID — old-feed path
+  used ../ instead of ../../ from the watches dir, so old loaded 0 products
+  and everything read as NEW; re-ran with the correct path. Always
+  sanity-check old counts > 0 before reading a diff (same class of error as
+  the Dec 21 watchdiff sed mistake).
+
+## Dataset
+No new pull (max 2026-12-20; Dec 21 pull due 09:15 CST).
+
+## New narrow lead
+- (1016) "B11 SHD" — DG B11 knot's SHD gloss rests on ONE poster string
+  (Ramjet615, djudge LG2025 2025-06-06, "Summer Break Soaps B11 SHD
+  Badger"); second attestation wanted before recording B11 as an SHD knot
+  in the DG knots lore. Also open: whether Ramjet615's handle-less B11
+  string is his Rimington/Elkhorn brush written short, or a third SBS B11
+  brush — his other 2025 strings may disambiguate.

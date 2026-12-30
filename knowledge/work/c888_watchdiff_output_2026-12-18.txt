@@ -1,0 +1,6 @@
+B&M: old=90 new=90 any-avail old=46 new=46 flips=[] added=[] gone=[]
+CL: old=12 new=12 any-avail old=12 new=12 flips=[] added=[] gone=[]
+Stirling: old=850 new=850 any-avail old=821 new=821 flips=[] added=[] gone=[]
+Scent Descriptions: old=45213 chars new=45213 chars identical=True
+CL products: [('admiral-eau-de-toilette', 'Admiral Eau de Toilette - To Be Discontinued'), ('cant-stand-the-rain-eau-de-toilette', "Can't Stand the Rain Eau de Toilette - To Be Discontinued"), ('confluence-eau-de-toilette', 'Confluence Eau de Toilette'), ('envoi-eau-de-toilette', 'Envoi Eau de Toilette - To Be Discontinued'), ('fragrance-sampler-kit-eau-de-toilette-and-parfum-extrait', 'Fragrance Sampler Set'), ('gift-card', 'Gift Card'), ('la-petite-prairie-eau-de-toilette', 'La Petite Prairie Eau de Toilette'), ('lost-valley-eau-de-toilette', 'Lost Valley Eau de Toilette'), ('rose-santal-eau-de-toilette', 'Rose Santal Eau de Toilette'), ('sunrise-on-lasalle-eau-de-toilette', 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued'), ('treget-eau-de-toilette', 'Treget Eau de Toilette'), ('weinstrasse-eau-de-toilette-preview-sample', 'Weinstrasse Eau de Toilette')]
+CL TBD-titled: ['envoi-eau-de-toilette', 'cant-stand-the-rain-eau-de-toilette', 'sunrise-on-lasalle-eau-de-toilette', 'admiral-eau-de-toilette']

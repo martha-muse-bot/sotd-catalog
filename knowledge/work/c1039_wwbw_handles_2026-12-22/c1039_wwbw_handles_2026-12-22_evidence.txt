@@ -1,0 +1,145 @@
+# Evidence note — Run 2026-12-22 ~22:06 EST — (1039) WWBW Nebula/Creamsicle/Monsoon: colourway, not shape; (1041) three-word variant census
+
+Thread pulled: backlog (1039) — Nebula/Creamsicle/Monsoon handle-entry candidates
+(shape vs colourway?) + (1041) "Wild West Brush Works" three-word variant census.
+Both spun off the 20:06 run, which resolved WWBW = Wild West Brushworks.
+
+## Sources used
+- Full-corpus census, sotd_2016–2026_full.json (242,991 rows, max 2026-12-20):
+  - c1039_wwbw_handles.py/.txt — (1041) any-field three-word variant (56 rows);
+    WWBW-qualified brush rows per name with per-author distinct strings;
+    unqualified collision counts; notes-field language.
+  - c1039_variant_counts.txt — deduped-corpus recounts (all spellings);
+    'Wildwest' one-word variant; Nebula/Creamsicle/Monsoon all-spelling totals.
+  - c1039_collision_recount.txt — non-WWBW collision counts on the DEDUPED corpus.
+  - Inline re-runs: "Anniversary Special Creamsicle" rows (3, Mar–Sep 2021);
+    Orion rows (15, all assistantpigkeeper, all DG B6).
+- Web search ×2: "Wild West Brushworks" Nebula; "Wild West Brushworks"
+  Creamsicle OR Monsoon resin (B&B SOTD threads, Daily Lather, SOTD Monthly
+  Magazine Feb 2020 p.17 via flipbuilder).
+- Live feeds via curl (watchdiff): B&M / CL / SBS / Stirling p.1–4 /
+  gatsby.sg / Scent Descriptions / Stone Field p.1–2 / Touque WC REST /
+  AVSC / La Barbería TFS 5.11 + 75th (2026-12-22 ~22:06 EST).
+  Watchdiff script c1039_watchdiff.py/.txt + tail c1039_watchtail.py/.txt
+  (OLD = c1031 20:06 feeds; note the c1031 watchdiff's TFS/gatsby sections
+  were path-broken, so the tail script carries those comparisons).
+
+## (1039) RESOLVED — Nebula / Creamsicle / Monsoon are RESIN COLOURWAY (pour-drop) names, NOT handle shapes [catalog]
+Established by three independent lines, all firsthand:
+1. SAME NAME, DIFFERENT KNOTS (and sizes) across owners — a shape would be
+   one geometry; these names ride whatever knot the owner set:
+   - Nebula 74 rows / 3 authors: Madflava81 ×58 Maggard SHD 24mm (fan);
+     OnionMiasma ×10 2-band badger 26mm; Marquis90 ×6 badger 26mm (three-word
+     spelling, Nov 2024).
+   - Creamsicle 104 rows / 6 authors: Oumo 28mm Chubby Manchuria (Aresmsu);
+     2BED 26mm (Impressive_Donut114); Sweet Spot 26mm (RedMosquitoMM,
+     wallygator88); Shoat boar 26mm (intertextonics); Tuxedo 24mm / Black Mag
+     26mm (EavestheGiant, 2018, "Wildwest" spelling).
+   - Monsoon 138 rows / 3 authors: Timberwolf 24mm (EldrormR ×124,
+     nonsenseofsight ×11); TNS BOSS 26mm (Aresmsu ×3).
+2. FIRSTHAND COLOUR LANGUAGE in the notes:
+   - nonsenseofsight 2021-02-24 (Monsoon): "Picked up my first fancy handle
+     on the bazaar... this is a beautiful handle. It scratches my preferred
+     color itches — stormy greys and m..." (truncated at 300 chars in census).
+   - partyman97_3 2024-03-19 (Nebula, pass-around from OnionMiasma): "It has
+     a purple handle and is called Nebul..." (truncated).
+   - RedMosquitoMM 2021-12-07: "I have two Wild West Brushworks Sweet Spot
+     knotted brushes on hand and this silver one feels much scrubbier than
+     its Creamsicle counterpart" — Creamsicle vs "Ag" (silver) distinguished
+     by COLOUR with the SAME knot type.
+3. MAKER-SIDE + COMMUNITY FRAMING: Derek Wheeler's own Feb 2020 letter
+   (SOTD Monthly Magazine p.17): "I stopped working only in vendor sourced
+   material and moved to pouring my own resin blanks." B&B usage calls the
+   names "Handle" ("Wild West Brushworks Invasion Handle", "Venom Handle",
+   "Volcanic Ash Handle") — the name attaches to a resin handle, not a
+   shape; Daily Lather (2018) describes WWBW brushes as "ribbony resin"
+   pieces with named colourways (Solar Flare: "black and silver with a
+   yellow accent").
+"Anniversary Special Creamsicle" = a dated special drop of the same
+colourway: 3 rows, Mar–Sep 2021, two authors, two knots (Shoat boar vs Oumo
+Manchuria). WWBW first attested Jun 2017, so 2021 ≈ 4th anniversary (lead
+1042 to pin which anniversary + whether other Anniversary Special drops exist).
+Creamsicle FIRST USE is 2018-01-17 (EavestheGiant "Wildwest Creamsicle"),
+not 2021 — the 2021 Anniversary Special is a re-pour, not the launch (lead
+1045: same pour or re-pour?).
+
+HANDLE-ENTRY CANDIDACY (catalog guidance): all three STAY multi-author
+handle-entry candidates under the P-26/H1 multi-owner rule (same rule as the
+Dogwood multi-owner drops) — but as COLOURWAY DROPS, not shapes. Two cautions:
+- COLLISIONS: "Nebula" is ALSO a DG B14 pour (78 rows / 2 authors, merikus
+  77) and an L&L-era brush name (2016); "Creamsicle" is ALSO a Sawdust
+  Creations handle (10 rows) and DG Orange Creamsicle pours. Bare "Nebula" /
+  "Creamsicle" brush strings are ambiguous across makers — the WWBW qualifier
+  is required. Monsoon is WWBW-UNIQUE corpus-wide (0 non-WWBW rows) — the
+  cleanest of the three candidates.
+- "Orion" CORRECTION: the 18:06 run called Orion "a WWBW handle shape" —
+  UNPROVEN. Orion = 15 rows, ALL assistantpigkeeper, ALL with the DG B6 knot,
+  Dec 2018–Jul 2020. Single author + single knot = no shape evidence; it fits
+  the colourway pattern. Never cite Orion as a shape (lead 1043: does Derek
+  sell ANY named shapes, or only pours? — Etsy listing titles would tell,
+  live-browser job).
+
+## (1041) RESOLVED — "Wild West Brush Works" three-word variant [catalog]
+52 genuine brush rows / 11 authors, 2018-07-08 → 2025-09-14. Notable rows:
+Marquis90's 6 Nebula rows (Nov 2024 — the third Nebula author); Tetriside's
+"Purple Swirl 28mm Oumo SHD Manchuria" (~30 rows, 2022–2025); DoctorRotor
+2021-06-14: "I picked up a Wild West Brush Works handle, when he made a come
+back" (post-fire return attestation). The spelling also appears in B&B
+605874's maker list ("Wild West Brush Works" among Etsy makers). FOLD: the
+three-word spelling ≡ Wild West Brushworks (same as the 20:06 fold rule).
+One-word "Wildwest": 194 brush rows / 14 authors, 2017–2025 (141 genuine
+after the len<300/'Post:' filter) — incl. the earliest Creamsicle rows.
+CORRECTED FOOTPRINT: **2,734 genuine brush rows / 98 authors** (was 2,541/90)
+— the two-spelling census missed the three-word (+52) and one-word (+141
+genuine) variants.
+
+## CORRECTIONS to the 20:06 run [catalog]
+- Handle-name counts were QUOTED-ONLY and badly undercounted (quoted names
+  are the minority form): Nebula 60/2 → 74/3; Creamsicle 16/2 → 104/6;
+  Monsoon 13/2 → 138/3. METHOD NOTE: a quoted-name census undercounts
+  unquoted names ~6–10× — always census the bare name too.
+- Footprint 2,541/90 → 2,734/98 (variant spellings, above).
+- "Orion is a WWBW handle shape" (18:06) — RETIRED as unproven (above).
+- METHOD NOTE (this run's own error, caught before recording): my first
+  census script double-loaded sotd_2016_full.json (glob overlap:
+  'sotd_2016_full.json' + 'sotd_20*_full.json' both match 2016) — corpus
+  showed 252,535, true 242,991. The c1031 scripts share the pattern but
+  their WWBW counts are 2017+ so unaffected; the first-run non-WWBW Nebula
+  count (524) was inflated by doubled 2016 L&L rows — corrected 478/45
+  authors. ALWAYS glob sotd_20*_full.json alone (it covers 2016–2026).
+
+## Watches [catalog] — OLD = c1031 20:06 feeds
+- (478) B&M: NO CHANGE (90/43, zero flips; Spice splash still out $24.99,
+  Seville out, Ubrique avail $24.99, Lavanille sample avail $3.99, Dorco
+  Prime Platinum (10) $1.49 still out).
+- (756) Stirling: ONE FLIP — 'The Fresher - Solid Cologne Tin' any-avail
+  True→False (sold out); total 850, any-avail 820→819. All other watch items
+  unchanged (Goron Spice bath out, rest in; Liguria bath in; Peffercorn all
+  in; Rejuvenation bath out; SB-129 EdT live; Eggnog splash sample in /
+  full-size out, soap jar in).
+- (e) CL: NO CHANGE (12 products, same four TBD titles, all available:true;
+  Confluence $75/60 mL, La Petite Prairie $75).
+- SBS: NO CHANGE (66/46). (961) gatsby.sg byte-identical (31,841 bytes, sha
+  f4a7e7b5ec70); gel still prints 185g.
+- (846) Scent Descriptions: visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS: NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+- (1006) Stone Field: NO EXPANSION (376, 6 Touque SKUs). Touque maker site:
+  NO CHANGE (12 products). (905) AVSC: NO CHANGE (39 products, 34 any-avail).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 still missing per the
+Dec 22 keeper ruling (wait for tomorrow's keeper run).
+
+## New narrow leads
+- (1042) "Anniversary Special Creamsicle" — which anniversary (2021 ≈ 4th?);
+  any other WWBW "Anniversary Special" drops?
+- (1043) Does Derek sell ANY named shapes, or only resin pours? (Etsy
+  listing titles — live-browser job; also resolves the Orion question.)
+- (1044) Nebula/Creamsicle matcher disambiguation — DG B14 Nebula pour vs
+  WWBW Nebula handle vs L&L Nebula; Sawdust/DG Creamsicle vs WWBW
+  Creamsicle. Catalog-side note; validators decide the fold rules.
+- (1045) Creamsicle 2018 pour vs 2021 Anniversary Special re-pour — same
+  pour or re-pour? (EavestheGiant's 2018 brush vs the 2021 drop.)
+- (1046) Did Derek himself ever use the three-word "Wild West Brush Works"
+  spelling (Etsy shop name is one word "WildWestBrushworks"; B&B 605874
+  list uses three words) — poster-only variant or maker-used?

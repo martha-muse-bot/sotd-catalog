@@ -1,0 +1,89 @@
+OPTIONS: [
+ {
+  "name": "Knots",
+  "position": 1,
+  "values": [
+   "Manchuria",
+   "Tyrant",
+   "Origin",
+   "Zhuque",
+   "Kirin",
+   "Emperor",
+   "Silk"
+  ]
+ },
+ {
+  "name": "Shape",
+  "position": 2,
+  "values": [
+   "Bulb",
+   "Fan"
+  ]
+ },
+ {
+  "name": "Coin Number",
+  "position": 3,
+  "values": [
+   "2",
+   "4",
+   "5"
+  ]
+ }
+]
+
+PRICE BY KNOT (Bulb/2):
+  Manchuria  $250.76 avail=True
+  Tyrant     $358.78 avail=True
+  Origin     $859.04 avail=True
+  Zhuque     $768.37 avail=True
+  Kirin      $304.76 avail=True
+  Emperor    $310.76 avail=True
+  Silk       $264.67 avail=True
+
+PRICE BY OPTION3 (Manchuria Bulb):
+  opt3=2 $250.76 avail=True
+  opt3=4 $250.76 avail=True
+  opt3=5 $250.76 avail=True
+
+SOLD-OUT VARIANTS across all 29:
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-14 :: Manchuria / Fan / 2 $250.76
+
+IMAGE COUNTS per listing (Beacon #1 vs others):
+  oumo-lab-cerberus 4
+  oumo-lab-cerberus-beacon-tower-2 4
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-2 4
+
+Body identical across all 29?
+  oumo-lab-cerberus same-body
+  oumo-lab-cerberus-beacon-tower-10 same-body
+  oumo-lab-cerberus-beacon-tower-12 same-body
+  oumo-lab-cerberus-beacon-tower-13 same-body
+  oumo-lab-cerberus-beacon-tower-14 same-body
+  oumo-lab-cerberus-beacon-tower-15 same-body
+  oumo-lab-cerberus-beacon-tower-16 same-body
+  oumo-lab-cerberus-beacon-tower-17 same-body
+  oumo-lab-cerberus-beacon-tower-18 same-body
+  oumo-lab-cerberus-beacon-tower-19 same-body
+  oumo-lab-cerberus-beacon-tower-2 same-body
+  oumo-lab-cerberus-beacon-tower-20 same-body
+  oumo-lab-cerberus-beacon-tower-4 same-body
+  oumo-lab-cerberus-beacon-tower-5 same-body
+  oumo-lab-cerberus-beacon-tower-6 same-body
+  oumo-lab-cerberus-beacon-tower-7 same-body
+  oumo-lab-cerberus-beacon-tower-8 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-12 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-13 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-14 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-15 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-17 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-18 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-2 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-5 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-6 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-7 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-8 same-body
+  oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-9 same-body
+
+--- 'Sharp:' occurrences in knot-listing bodies ---
+  elixir-finest-two-band-shaving-brush-knot: 'ommended Loft Sizes Type Size Loft Size Sharp: EVO Bulb 23mm 53mm Sharp: EVO Bulb 25mm 54mm Sharp: EVO Bulb 27mm 55mm Sharp: EVO Bulb 29mm 56mm'
+  epoch-2-two-band-badger-handtied-knot: 'ommended Loft Sizes Type Size Loft Size Sharp: Bulb 24mm 48mm Sharp: Bulb 26mm 50mm Sharp: Bulb 28mm 52mm'

@@ -1,0 +1,145 @@
+# (784) Stirling alphanumeric scent codes — D-503 / SB-129 / D-505
+## Run 2026-12-16 ~11:06 CST
+
+## Sources
+- Live feeds (curl, browser UA, all HTTP 200, 2026-12-16 ~11:08 CST):
+  stirlingsoap.com/products.json p1–p4 (851 products) — saved
+  knowledge/work/st1-4_products_2026-12-16_11.json; barristerandmann.com/products.json
+  (90) bm_products_2026-12-16_11.json; chatillonlux.com/products.json (12)
+  cl_products_2026-12-16_11.json. Diffed vs the 2026-12-16 09:06 feeds.
+- Full-corpus code census: sotd_2016–2026_full.json, 242,824 rows, max 2026-12-15
+  (2026 file 18,824 rows; Dec 14 = 47 rows, Dec 15 = 40 rows).
+  Script knowledge/work/c784_code_census.py, output c784_code_census.json.
+- thirstybadger.ca/shaving-fragrance-homage/ (browser.open 2026-12-16): exactly two
+  Stirling code rows — D-503 (Mont Blanc Legend) and SB-129 (Azzaro Chrome).
+- Web searches 2026-12-16: "Stirling D-503" (Lazada MY copy, New England Shaving
+  D-503 soap+splash live, This DiSH ad copy, Parfumo Stirling list), "SB-129"
+  (Wikipedia SB-129, SpongePedia, Wikiquote transcript, TV Guide ranking),
+  "Stirling D-505" (zero product hits), B&B "D-503" (usage only, no origin).
+- Wayback CDX (flapping this run — [] then working minutes later; a [] proves
+  nothing): D-503 EdT 50ml 5 captures 2019-12-11 → 2024-10-14; D-503 shave soap
+  7 captures 2021-09-21 → 2024-10-14; D-503 splash 2 captures 2023-12-09 →
+  2024-10-15; all status 200. Full wildcard query returned [] twice (IA offline
+  page once) — the per-URL queries above are the citable ones.
+  Saved (empty, flapping artifact): knowledge/work/c784_d503_cdx.json.
+- Live-browser read of the 2019 D-503 EdT snapshot FAILED (browser-task
+  3198125b, 2026-12-16 11:13–11:15 CST): web.archive.org timed out twice
+  (ERR_TIMED_OUT, no bot check, no redirect); browser.open 403'd on the same
+  URL. Route untested, NOT negative.
+
+## Findings (established unless noted)
+
+### SB-129 — "SB" = SpongeBob, ESTABLISHED (maker copy)
+- Maker's own live EdT page (handle sb-129-eau-de-toilette, created 2022-11-22,
+  published 2026-02-20, updated 2026-12-16T11:08:02-06:00; tags include
+  'azzaro chrome' and 'SB-129'): "In the future, everything is Chrome...
+  Azzaro Chrome. Notes of lemon, rosemary, bergamot, neroli, pineapple,
+  jasmine, oakmoss, cyclamen, coriander, musk, cedar, sandalwood, cardamom,
+  tonka bean, and rosewood. Only inspired by, not affiliated with Azzaro
+  Chrome." Full-Size 50ml $27.95 / Sample 5ml $5.20, both available:true.
+- The quote is the episode's gag: SpongeBob SquarePants S1E14a "SB-129"
+  (aired Dec 31, 1999; production code 2515-129; the title IS the production
+  code, kept as the title per SpongePedia/Wikipedia) — Squidward thaws 2,000
+  years in the future, where SpongeTron says "Everything is chrome in the
+  future!" (Wikiquote transcript). So SB = SpongeBob, 129 = the episode's
+  production code, and the Chrome homage is the naming bridge.
+- SUPERSEDES the 2026-12-15 hardware_lore.md line ("SpongeBob-name hypothesis
+  — suggestive, NOT established").
+- Dataset: 36 rows / 6 authors (USS-SpongeBob 14, seanpjohns 10, pi-rho 8,
+  HitHardTactics 2, HuginMuninGlaux 1, hugbckt 1), 2023-01-05 → 2026-11-05;
+  soap 26 / aftershave 9 / fragrance 1; 11 distinct strings. First row
+  USS-SpongeBob 2023-01-05 links a YouTube video; one row links azzaro.com
+  Chrome with the gloss "(inspired by Azzaro *Chrome*)" — posters knew the
+  homage from the start. Count correction: the Dec 15 run said 29 rows; this
+  run's per-year-file census gives 36 — use 36.
+- Store status: EdT ONLY in the live store. Soap + splash NOT listed.
+  Catalog has verified entries in all three formats — corroborated; the EdT
+  entry has live maker evidence.
+
+### D-503 — Montblanc Legend homage; "D" UNPINNED
+- Homage established (thirstybadger table; This DiSH ad copy: "an intensely
+  masculine scent inspired by Legend by Mont Blanc"; retailer copy, New
+  England Shaving + Lazada MY: citrus/lavender top; geranium, rose, dried
+  fruit, oakmoss heart; sandalwood, evernyl, tonka base). Posters routinely
+  gloss "(Mont Blanc Legend dupe)".
+- Dataset: 294 rows / 33 authors, 2019-01-02 → 2026-10-25; soap 186 /
+  aftershave 95 / fragrance 13; 61 distinct strings; bare "D503" (no hyphen)
+  common. Top authors: Crisp_Mango 42, J33pGuy13 39, ChrisDaBombz 34.
+- History: Black Friday-era seasonal candidate — DickNoseBooger notes
+  2019-03-21 ("hoping it makes it in their full time lineup") and 2019-05-12
+  ("if it doesn't do well during this year's Black Friday release, it might
+  not ever find its way in their regular rotation"). It did become permanent.
+- Store status: ABSENT from the maker live store (851 products, zero D-503
+  titles/handles, 2026-12-16) — maker-delisted. Last Wayback 200-captures
+  Oct 2024 (see Sources). Delist bracket (2024-10-14, 2026-12-16], with the
+  sparse-crawl caveat (no 2025 captures exist, which is absence of crawling,
+  not proof of absence). RETAILER-ALIVE: New England Shaving lists D-503
+  shave soap + aftershave splash live Dec 2026; Maggard link in dataset
+  strings. Catalog has verified entries (soap 5.8oz, splash 100ml, balm 4oz,
+  fragrance) — identity corroborated; maker-evidence route is now
+  Wayback ≤2024-10-14 + retailers.
+- "D" meaning: STILL UNPINNED after two web-search rounds, notes mining
+  (52 D-503 notes hits, zero name explanations), and the blocked Wayback
+  snapshot read. Do NOT guess — "Designer", "Dupe", supplier-SKU readings
+  are all unattested. Remaining routes: retry the 2019 snapshot when IA is
+  stable; B&B Stirling Syndicate deep read; maker ask as last resort.
+
+### D-505 — singleton, probable typo, NEVER an entry
+- Exactly 1 corpus row: Zosomeone, 2019-05-27, soap field, "Stirling D-505".
+  Same author has 4 D-503 rows. Zero web attestation (search clean; no
+  retailer listing; not in the thirstybadger table; not in the live store).
+- Verdict: probable D-503 typo; author-scoped fold suggestion for validators,
+  never a product entry. Re-open only on a second author or a product page.
+
+### Full list (the (784) ask)
+- The complete Stirling alphanumeric-code set in the dataset is D-503,
+  D-505 (singleton), SB-129. The live store adds nothing beyond SB-129.
+  The thirstybadger table adds nothing beyond D-503 + SB-129.
+- Lookalikes that are NOT Stirling codes: D-2 (3 rows, Gillette Flare Tip /
+  Tech date codes, razor field), D-4 (1 row, Gillette Fatboy date code),
+  SB-20 (1 row, rDuck85 2022-07-22, blade field "Feather SB-20").
+
+## Watches this run
+- (478) B&M NO CHANGE (90 products, 47 any-avail, zero flips vs 09:06 feed;
+  Ubrique splash AVAILABLE $24.99; Spice splash sold out, handle
+  barristers-reserve-spice-aftershave-splash).
+- (756) Stirling NO CHANGE (851 products, zero flips; Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out).
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four "To Be
+  Discontinued" titles — Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle — all available:true, $70/2 oz; stall ~8 weeks).
+- (758) NARROWED — first genuine rows landed for two of the four remaining
+  BF2026 scents: Goron Spice (snoo-ting, 2026-12-13, "Stirling - Goron Spice
+  - Soap") and Rejuvenation (35048467, 2026-12-15, soap + aftershave, same
+  post). Remaining zero-genuine: Liguria (25 hits, all Acqua di Parma
+  Chinotto di Liguria false positives, last 2026-11-15) and Peffercorn (0).
+  8 of 9 batch scents now attested.
+- (785) EZ1 still single-author — Kelvinator_61, now 22 rows (was 21),
+  2026-10-23 → 2026-12-15, all razor field.
+- (755) 2023 Hybrid still zero genuine rows.
+- (754) TroyCraft no new rows (known 2: Madflava81 2022, silverlifter
+  2026-12-11). Method note: the code-census script excluded the brush field
+  and missed TroyCraft until a raw grep caught it (2022 file 2 lines,
+  2026 file 1 line) — field censuses must include brush for brush watches.
+- (776)/(777) Touque no new rows in the Dec 14–15 pull; still exactly 1
+  genuine row corpus-wide (Kelvinator_61, 2026-12-03, Caprificus).
+- Notes-mining slice >=2026-12-14: 87 rows, 1 pattern hit = false positive
+  (Kelvinator_61 "what I've previously used" — ordinary "previously", not
+  history narration).
+
+## Method notes
+- curl + browser UA fetched all six store feeds clean (HTTP 200) after urllib
+  403'd in an earlier run — transport failure, not a bot wall.
+- Wayback CDX flapped hard this run (empty [] then working minutes later; one
+  outright "Temporarily Offline" page) — a [] from CDX proves nothing; retry
+  before citing absence.
+- The SB-129 maker copy is the decisive source class for code names: read the
+  live product page's body_html/tags before theorizing from the dataset.
+
+## New leads
+- (832) D-503 "D" meaning — retry the 2019 Wayback EdT snapshot when IA is
+  stable; B&B Stirling Syndicate deep read; maker ask as last resort.
+- (833) D-503 maker-delist exact date — CDX recheck for 2025 captures when IA
+  stable + retailer delist watch (when does New England Shaving drop it?).
+- (834) SB-129 soap/splash delist bracket — EdT re-published 2026-02-20; when
+  did the soap/splash leave the maker store (CDX sb-129 soap/splash)?

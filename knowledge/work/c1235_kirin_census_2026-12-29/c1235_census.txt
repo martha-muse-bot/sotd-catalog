@@ -1,0 +1,177 @@
+corpus rows: 242991
+date range: 2016-05-01 -> 2026-12-20
+
+=== Kirin (all, excl. kirinite): brush-field 26 rows / 8 authors; all-field 26 ===
+  authors: {'wallygator88': 5, 'KerblimeySkal': 5, 'partyman97_3': 4, 'souleater7173': 3, 'psychonaut7343': 3, 'hugbckt': 3, 'cowzilla3': 2, 'Violanza': 1}
+  date range: 2024-06-21 -> 2026-10-04
+  x9 'Oumo Kirin'
+  x5 'Ouomo Kirin 25mm'
+  x5 'Oumo Glaze New Chubby "Jadeite" w/ Kirin bulb 25mm'
+  x3 'Oumo Glaze w/ Oumo Kirin'
+  x1 'Oumo Kirin Badger Knot w/ “Glaze” Handle'
+  x1 'Oumo - Kirin Badger w/ “Glaze” Handle'
+  x1 'Oumo Kirin Badger w/ “Glaze” Handle'
+  x1 'Uomo Kirin 29mm Untreated Badger'
+
+=== Kirin-2 / Kirin 2: brush-field 0 rows / 0 authors; all-field 0 ===
+  authors: {}
+
+=== Kirin bare (no -2): brush-field 26 rows / 8 authors; all-field 26 ===
+  authors: {'wallygator88': 5, 'KerblimeySkal': 5, 'partyman97_3': 4, 'souleater7173': 3, 'psychonaut7343': 3, 'hugbckt': 3, 'cowzilla3': 2, 'Violanza': 1}
+  date range: 2024-06-21 -> 2026-10-04
+  x9 'Oumo Kirin'
+  x5 'Ouomo Kirin 25mm'
+  x5 'Oumo Glaze New Chubby "Jadeite" w/ Kirin bulb 25mm'
+  x3 'Oumo Glaze w/ Oumo Kirin'
+  x1 'Oumo Kirin Badger Knot w/ “Glaze” Handle'
+  x1 'Oumo - Kirin Badger w/ “Glaze” Handle'
+  x1 'Oumo Kirin Badger w/ “Glaze” Handle'
+  x1 'Uomo Kirin 29mm Untreated Badger'
+
+=== Kilin (maker typo): brush-field 1 rows / 1 authors; all-field 2 ===
+  authors: {'EldrormR': 1}
+  date range: 2025-06-07 -> 2025-06-07
+  x1 'Oumo Glaze w/ Kilin knot'
+  non-brush field combos: {('notes',): 1}
+
+=== 2026 knot: Epoch: brush-field 0 rows / 0 authors; all-field 3 ===
+  authors: {}
+  non-brush field combos: {('soap',): 3}
+
+=== 2026 knot: Elixir: brush-field 0 rows / 0 authors; all-field 916 ===
+  authors: {}
+  non-brush field combos: {('soap',): 208, ('soap', 'aftershave'): 171, ('notes',): 135, ('aftershave',): 130, ('soap', 'notes'): 92, ('fragrance',): 65}
+
+=== 2026 knot: X-1: brush-field 0 rows / 0 authors; all-field 60 ===
+  authors: {}
+  non-brush field combos: {('soap', 'aftershave'): 28, ('soap',): 12, ('soap', 'aftershave', 'notes'): 10, ('soap', 'notes'): 3, ('notes',): 3, ('aftershave',): 2}
+
+=== 2026 knot: Zhuque: brush-field 0 rows / 0 authors; all-field 0 ===
+  authors: {}
+
+=== X-1 bare (all fields): brush-field 0 rows / 0 authors; all-field 60 ===
+  authors: {}
+  non-brush field combos: {('soap', 'aftershave'): 28, ('soap',): 12, ('soap', 'aftershave', 'notes'): 10, ('soap', 'notes'): 3, ('notes',): 3, ('aftershave',): 2}
+
+=== (1233) landreth01 'classic' brush rows ===
+landreth01 classic brush rows: 139
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'
+  None | 'Oumo Classic New Gen Synthetic 24mm'

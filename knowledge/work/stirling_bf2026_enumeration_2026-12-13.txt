@@ -1,0 +1,73 @@
+Stirling Black Friday 2026 batch — full 9-scent x 5-form enumeration
+Run 2026-12-13 ~05:06 CST (learner). Sources: stirlingsoap.com/products.json?limit=250
+(curl, live 2026-12-13 ~05:07 CST, HTTP 200, 801,745 bytes; saved as
+knowledge/work/stirling_products_2026-12-13.json); B&M products.json same run
+(saved as knowledge/work/bm_products_2026-12-13.json); dataset census
+sotd_20*_full.json (242,662 rows, max 2026-12-11); catalog_merged shards
+(soap/aftershave/fragrance/skincare etc., checked 2026-12-13).
+
+ENUMERATION (all created 2026-11-16, prices uniform per form):
+scent         soap 3oz  balm   bath   splash 2oz  EdT 50ml   | created window
+Liguria       $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:39, splash 14:31, bath 15:38, balm 15:58, soap 16:03
+Goron Spice   $10.15   $8.95  $4.35* $10.15     $25.15*  | EdT 13:50, splash 14:43, bath 15:53, balm 16:00, soap 16:08
+Verbena       $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:42, splash 14:41, bath 15:50, balm 15:59, soap 16:06
+Peffercorn    $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:41, splash 14:41, bath 15:40, balm 15:58, soap 16:06
+Mellon        $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:48, splash 14:43, bath 15:52, balm 16:00, soap 16:08
+Yue           $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:43, splash 14:42, bath 15:51, balm 15:59, soap 16:07
+Brutish       $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:51, splash 14:44, bath 15:54, balm 16:01, soap 16:09
+Rejuvenation  $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:54, splash 14:45, bath 15:55, balm 16:02, soap 16:10
+Senescence    $10.15   $8.95  $4.35  $10.15     $25.15   | EdT 13:52, splash 14:45, bath 15:54, balm 16:01, soap 16:09
+* = sold out (available:false) as of 2026-12-13 ~05:07 CST; all other 43 available:true.
+All 45 products share one updated_at: 2026-12-13T05:07:27-06:00 (Shopify bulk touch).
+Products created 2026-11-16 total = 45, exactly the batch — no other Nov-16 products.
+
+Handles: <scent>-shave-soap-3oz | -post-shave-balm | -bath-soap |
+  -aftershave-splash-2oz | -eau-de-toilette-cologne
+(scent slugs: liguria, goron-spice, verbena, peffercorn, mellon, yue,
+ brutish, rejuvenation, senescence)
+
+CORRECTION to Dec-8 run: companions did NOT list after the soaps — all 45
+created Nov 16, 13:39-16:10 CST in form order (EdT -> splash -> bath ->
+balm -> soap). The Nov-29 mirror newest-12 (9 soaps + 3 balms) was a slice
+artifact. The Dec-2 "balms for Rejuvenation/Senescence/Brutish only" reading
+is likewise corrected. ShaveSplash 2026-11-27 full-lineup claim now FULLY
+corroborated.
+
+YUE (635): both aftershave forms live (splash 2oz + balm, both InStock).
+Sole genuine dataset string: 35048467, 2026-12-06, "Stirling Soap Co. -
+Yue - Aftershave", note date-only — unassignable between splash/balm.
+All-years Yue field census: 6 rows total; other five are false positives
+(CaYuen brush, Haverford "dupe" notes, Cypress splash, rhfb4yue imgur URL).
+
+CATALOG: zero entries for any of the nine scents in any catalog_merged shard
+(checked 2026-12-13). 36 shaving entries owed (9 soap + 9 splash + 9 balm +
+9 EdT). 9 bath soaps out of scope.
+
+SCENT NOTES (maker copy, shared verbatim across all five forms per scent):
+- Liguria: bright citrus, Italian Riviera; Neroli, Bergamot, Lemon, Blood
+  Orange, Jasmine Sambac, Pitosporum, Clary Sage, Sylkolide, Musk, Amber.
+  "Based on but not affiliated with Neroli Portofino by Tom Ford."
+- Goron Spice: 2026 Maggard Razors meetup sample-set scent; Le Labo Santal 33
+  based; Sandalwood, Leather, Papyrus, Virginia Cedar, Cardamom, Violet,
+  Iris, Amber.
+- Verbena: lemon verbena; Lemon, Orange, Lemon Verbena, Petitgrain,
+  Geranium, Rose. ("requests for years")
+- Peffercorn: based on "Vacation" by Vacation; no note list in maker copy.
+- Mellon: NOT melon (two L's); based on L'Immensite by Louis Vuitton;
+  Grapefruit, Bergamot, Ginger, Water Notes, Geranium, Rosemary, Sage,
+  Ambroxan, Amber, Labdanum.
+- Yue: pronounced "yoo-eh"; Angels' Share by Kilian based; Cognac,
+  Cinnamon, Tonka Bean, Oak, Hedione, Vanilla, Praline, Sandalwood,
+  Candied Almond.
+- Brutish: "not Brut by Faberge, but close enough"; no note list.
+- Rejuvenation: partner scent to Senescence; "made with zero synthetics";
+  same base as Senescence (tonka bean resin, vanilla extract, lavender/
+  cedarwood/bergamot EOs) + geranium and ylang ylang EOs. Copy identical
+  across soap/splash/balm/EdT.
+- Senescence: partner scent to Rejuvenation; "made with zero synthetics";
+  tonka bean resin, vanilla extract, lavender/cedarwood/bergamot EOs.
+  Copy identical across all forms.
+
+B&M (478): NO CHANGE. 90 products / 46 available; bulk updated_at
+2026-12-13T06:07:29-05:00; Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+listings, only Lavanille sample available; newest created 2026-10-16.

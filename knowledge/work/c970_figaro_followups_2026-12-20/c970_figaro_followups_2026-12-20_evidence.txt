@@ -1,0 +1,140 @@
+Evidence note — (966)/(967)/(968)/(969) Figaro Monsieur follow-ups
+Run 2026-12-20 ~18:06 EST (learner run)
+
+THREAD: backlog (966)-(969), spun off the 16:06 run's (939) Figaro Monsieur
+resolution. Dataset: NO new pull (2026 file 18,884 rows, max 2026-12-17;
+total 242,884 rows) — census below reuses c966 except the new
+Noir/Silver/Nero/Black grep (this run).
+
+(966) Figaro Monsieur "Fruits" — NEGATIVE CHECK, STAYS OPEN
+- Full row (sotd_2020_full.json, thread j1uek1, 2020-09-29, Teufelskraft):
+  soap = 'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)'; notes are a
+  long cold-water head-shave narrative with NO scent description; no other
+  Figaro/Fruits mention anywhere in the row.
+- Web search EN ("Figaro Monsieur" Fruits shaving soap) + IT ("Figaro
+  Monsieur" frutti / "Figaro" "Fruits" dopobarba): zero hits naming a Fruits
+  Figaro product. Retailer brand pages checked (hairmaker.gr Figaro list,
+  itabweb, Caddy's "FIGARO CIOTOLA BARBA 150") list only the red tub / Gold.
+- Verdict: still exactly ONE attestation (Teufelskraft 2020-09-29). No Fruits
+  entry. Hypothesis (NOT a finding): the B&B "Figaro Noir" (bergamot +
+  tangerine, 2016) is a citrus-fruit soap — Teufelskraft's quoted "Fruits"
+  could be a paraphrase of a fruity scent, but he wrote "Figaro Monsieur"
+  and the Noir poster did not; do NOT fold on this. Re-open only on a second
+  Fruits string or a retail listing.
+
+(967) Figaro black-tub variant — NARROWED, STAYS OPEN
+- GeekHub TFS Blue Jar group review, verbatim (re-verified this run):
+  "the well-known and liked Figaro soap, distributed on the market in three
+  versions (red, black and gold packaging) by the company MilMil76."
+  (geekhub.pl/en/tcheon-fung-sing-ciotola-blu-blue-jar-group-blind-review/)
+  Red = basic Figaro Crema da Barba (almond, red tub, GeekHub firsthand);
+  Gold = Figaro Monsieur Gold (oud, gold tub). Black = unpinned.
+- Candidate 1 — "Figaro Noir": B&B "The Intercontinental All Italian
+  Shave-Off" p.58, post #1,146, 2016-08-24, single author (thread poster
+  "Rudy"): "Figaro Noir, a great bergamot and tangerine soap" + soap field
+  "Figaro Noir LE". Read in full via browser.open this run (page crawled
+  2026-12-20 12:13 UTC). No photo in fetched text; "LE" = limited edition
+  (presumed, poster's own tag). No second source anywhere (EN+IT search).
+- Candidate 2 — "Figaro Silver": DamnFineShave "Post your Den!" (2e20),
+  end-2018 list (#97) AND end-2019 list (#117), same author, same slot
+  between "Figaro Gold" (#95/#115) and "Figaro Rossa" (#96/#116) — i.e. his
+  three-Figaro set is Gold/Rossa/Silver. No retail listing for a silver
+  Figaro anywhere (EN+IT search).
+- Dataset grep (full corpus, soap/aftershave/fragrance/other fields):
+  ZERO genuine "Figaro Noir" / "Figaro Silver" / "Figaro Nero" /
+  "Figaro Black" strings. Sole hit was a false positive (Scorpio93x
+  2021-06-15 Bluice row, no Noir/Silver token in the matched fields).
+- Verdict: whether Noir = Silver = the black tub, or two different
+  products, is UNPINNED. Both are single-author names with no retail
+  trace. Do NOT create a black-tub entry on either. Re-open only on a tub
+  photo or a retailer listing naming the black version.
+
+(968) ischiapp MilMil76 Figaro AS-gel scent — RESOLVED (photo read)
+- Blog post fetched via browser.open (ischiapp.blogspot.com/2023/12/
+  sotd-20231202.html, crawled 2026-12-20 23:09 UTC): text lists
+  "After: MilMil76 Figaro AS Gel EDT Lotion" but names no scent; the
+  scent is on the bottle in the post's photos.
+- Photos downloaded at full size (1200x900) and read:
+  ischiapp_20231202_grande2.jpg + ischiapp_20231202_grande1.jpg (this dir).
+  Bottle (blue, red cap), label reads verbatim:
+    "FIGARO"
+    "AFTER SHAVE / EAU DE TOILETTE"
+    "DOPO BARBA / GEL LOTION"
+    "UOMO / PER CREARTI UNO STILE"
+    red band: "INTENSO PROFUMO / WARM FEELING"
+  (Photographer credit on image: "© Pierpaolo Cantone".)
+- CORRECTION to the 16:06 run (product_aliases.md line 5174): the gel is
+  NOT a Figaro Monsieur scent. It is the plain Figaro UOMO after-shave gel
+  lotion — the house Figaro scent ("Intenso Profumo"), same family as the
+  red-tub almond soap. ischiapp's "EDT" = "Eau de Toilette" transcribed
+  from the label. The 16:06 fold rule ("fold to the Figaro Monsieur AS
+  entries") is RETIRED — fold ischiapp's 5 rows (2023-12-02 "AS Gel EDT
+  Lotion" ×1; 2024-01-16/17/18/19 "AS Gel EDT" ×4) to a Figaro Uomo AS-gel
+  entry, never to a Monsieur scent entry.
+- Retail corroboration: makeupstore.com lists "Mil Mil Figaro After Shave
+  Gel Lotion" ($22.85, out of stock) — the product exists as a MilMil76
+  listing. Maker: the Volza export record already in product_aliases.md
+  ("FIGARO AFTER SHAVE GEL LOTION — Manufacturer MilMil 76 spa", Oct 2023,
+  single source) is now consistent with the bottle read; gel manufacture =
+  MilMil76 (lead-grade, trade-data only), NOT TFS — the TFS commission
+  covers the Monsieur soaps only. Foams are MilMil76-direct per GeekHub.
+- ischiapp identity note: his blog is "IschiaPP Shave", posts signed
+  "Grande by IschiaPP @ Forio", photos © Pierpaolo Cantone — first name
+  Pierpaolo (surname Cantone per the photo credit) is now on record;
+  Forio = Forio d'Ischia, Italy.
+
+(969) P.160 Tipo Duro — RESOLVED, entry owed
+- Tipo Duro is a REAL second P.160 variant (hard version), ESTABLISHED:
+  (1) Sharpologist "Unobtainium in Wet Shaving": "There were two types
+  made: Tipo Morbido (soft version) or the Tipo Duro (hard version)."
+  + production company shut down Fall 2009/2010, never reopened.
+  (2) Classic Shaving blog 2011-01-18 (Mike Sandoval): "The P.160 brand
+  produced two different versions of soft shaving soap, the Tipo Morbido
+  and Tipo Duro. Unfortunately both soaps have been discontinued."
+  (3) B&B review "P.160 Duro (the hard version)" (2009-01-17), full INCI
+  with tallow; "one of the softest hard soaps (it feels like playdo)".
+  (4) B&B 392937 firsthand owners: "My Tipo Duro kilo is a Figaro!";
+  "I'm happy with my kilo of Tipo Duro and over 600g of Tipo Morbido."
+  Both almond-scented; both sold as 1 kg professional bricks; performance
+  near-identical per owners ("truly equal in terms of shaving").
+- Catalog check this run (catalog.db + catalog_merged/soap.json): NO Tipo
+  Duro entry anywhere. Only verified `soap/p-160-tipo-morbido` (brand
+  "P.160", product "Tipo Morbido") + unverified Razorock P.160 clusters
+  (`razorock-pro-2014-p-160`, `rr-p160`). Entry owed: `soap/p-160-tipo-duro`
+  (brand P.160, product Tipo Duro), discontinued ~2009/2010.
+- Dataset: hawns 2017-03-03 "Figaro P160 Tipo Duro" ×1 (folds to the new
+  entry). Bare "Figaro P160" (Hyvasuomi79 2018-05-12) and "Figaro P.160"
+  ×2 (Hyvasuomi79 + NoLogonServAvailable, both 2018-06-28) are ambiguous
+  between the two variants — do NOT assign to either on the string alone.
+  Note the hawns string brands it "Figaro" while the verified entry brands
+  it "P.160" — consistent: P.160 is the Figaro professional line; brand of
+  record stays P.160 per the verified entry.
+
+WATCHES (vs 16:06 feeds, c966):
+- (478) B&M ONE FLIP — Derby Professional Barber Blades, 100 ct:
+  True -> False (single variant, $6.49 unchanged); 90 products, any-avail
+  45->44; no adds/removes. Ubrique splash AVAILABLE $24.99; Spice +
+  Seville splashes still sold out.
+- (756) Stirling NO CHANGE (850/818, zero flips; Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath sold out; BF2026 baths 5 out / 4 in).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true).
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted. (840) Northumbria/Lampasas
+  still ABSENT. (846) Scent Descriptions visible text byte-identical
+  (45,281 chars; still "Last Updated: 11/14/2025").
+- Dataset: no new pull (max 2026-12-17).
+
+SCRIPTS/OUTPUTS in this dir:
+- c970_watchdiff_2026-12-20.py + c970_watchdiff_2026-12-20.txt
+- watches/ (bm/cl/stirling products.json feeds + scent_desc.html)
+- ischiapp_20231202_grande1.jpg / grande2.jpg (blog photos, full size)
+
+NEW NARROW LEADS:
+- (970) Figaro black tub — tub photo or retailer listing naming the black
+  version (resolves Noir-vs-Silver, (967)).
+- (971) Teufelskraft "Fruits" = Figaro Noir? — needs a second Fruits
+  string naming a scent, or a Noir tub photo showing a "Fruits" label
+  (hypothesis only; do not fold).
+- (972) ischiapp = Pierpaolo Cantone? — photo credit "© Pierpaolo
+  Cantone" on his SOTD photos vs handle IschiaPP; confirm via his blog
+  about page before recording in people.md (low priority).

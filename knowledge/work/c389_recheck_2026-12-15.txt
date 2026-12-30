@@ -1,0 +1,74 @@
+Evidence note — (c4-narrow-389) Stirling balm/oil price-change timing, CDX recheck
+Run 2026-12-15 ~05:06 CST (learner run)
+
+QUESTION: pin the Stirling balm/oil price-change timing with a Wayback
+snapshot between Jul 8 and Dec 2026 (bracket 2025-06-20 -> 2026-12-15;
+Jul 8, 2026 bulk re-publish is the working attribution). Last rechecked
+2026-12-14 ~07:06 (window Jul 8 -> Dec 14 empty for all four handles).
+Captures can land late, so re-check.
+
+METHOD: Wayback CDX exact-handle queries, window 2026-07-08 -> 2026-12-15:
+- stirlingsoap.com/products/executive-man-beard-pre-shave-oil -> []
+- stirlingsoap.com/products/executive-man-post-shave-balm -> []
+- stirlingsoap.com/products/sandalwood-beard-pre-shave-oil -> []
+- stirlingsoap.com/products/sandalwood-post-shave-balm -> []
+All-time controls (Executive Man pair): oil 16 captures, latest
+2025-07-26; balm 14 captures, latest 2025-06-20 — unchanged since the
+2026-12-13 recheck.
+
+RELIABILITY NOTES:
+- The first CDX attempt for both Executive Man window queries returned
+  empty stdout (parse failure) — IA flapping, same pattern as the
+  2026-11-25 run. Retry (one attempt each) returned clean empty JSON
+  arrays, so the empty windows are real, not query artifacts.
+- COUNT CORRECTION: the 2026-12-14 evidence note says "oil 17 captures"
+  — that counted the CDX header row (the first JSON row is the URL
+  header, not a capture). True all-time count is 16, matching the
+  2026-12-13 recheck. Do not cite 17 anywhere; the count is unchanged
+  since Dec 13.
+
+VERDICT (389): STILL OPEN, no new evidence — no intermediate snapshot
+exists for any of the four handles checked in the Jul 8 -> Dec 15, 2026
+window. Bracket stands (2025-06-20 -> 2026-12-15); Jul 8 remains the
+working attribution for the balm relabel/price rise ($9.45 -> $9.95)
+and the oil reformulation/resize/price rise.
+
+WATCHES (live products.json fetches, 2026-12-15 ~05:07 CST, all HTTP 200):
+- (478) B&M — NO CHANGE: 90 products / 44 all-variants avail / 47
+  any-variant; zero flips vs the 03:06 feed by id-level diff; Ubrique
+  Aftershave Splash AVAILABLE $24.99; 28 shaving-soap listings, only
+  shaving-soap-sample-lavanille available; newest created 2026-10-16.
+  Bulk updated_at 2026-12-15T06:11:38-05:00 — the recurring Shopify
+  bulk touch, not a store event.
+- (756) Stirling Goron Spice restock — NO CHANGE: 250 products
+  (page-1 fetch), 223 any-avail, zero flips vs 03:06; Goron Spice bath
+  soap False $4.35, EdT False $25.15, shave soap True $10.15, splash
+  True $10.15, balm True $8.95; batch 45/43 avail. Method note: the
+  first diff script this run used the wrong Goron handles
+  (goron-spice-shaving-soap etc.) and printed MISSING — the real
+  handles are goron-spice-shave-soap-3oz,
+  goron-spice-aftershave-splash-2oz, goron-spice-eau-de-toilette-cologne
+  (pinned 2026-12-15 03:06); substring re-check confirms all five
+  Goron products unchanged.
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz; zero
+  flips vs 03:06; stall ~8 weeks.
+- (769) TryThatSoap — STILL OPEN: trythatsoap.com resolves to
+  198.18.5.211 (sandbox DNS sinkhole; IP shifted again from
+  198.18.241.241); curl https/http both 000. Still uncheckable from
+  this sandbox — DNS failure, not a negative. Live-browser route only.
+
+DATASET: no new pull — sotd_2026_full.json still 18,734 rows, max
+2026-12-13; Dec 14 pull due 2026-12-15 09:15 CST. (471)/(479)/(754)/
+(755)/(757)/(758)/(761)/(468)/(778b) not rechecked — no new data;
+notes-mining slice already covered by prior runs — no re-run.
+
+FILES:
+- knowledge/work/c389_recheck_2026-12-15/c389_*_window.json (4 files)
+- knowledge/work/c389_recheck_2026-12-15/c389_*_all.json (2 files)
+- knowledge/work/c389_recheck_2026-12-15.py
+- knowledge/work/barristerandmann_products_2026-12-15_05.json
+- knowledge/work/stirlingsoap_products_2026-12-15_05.json
+- knowledge/work/chatillonlux_products_2026-12-15_05.json
+- knowledge/work/watch_diff_03_05.py + watch_diff_03_05.txt

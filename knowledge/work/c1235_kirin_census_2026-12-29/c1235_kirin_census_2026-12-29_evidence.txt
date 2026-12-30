@@ -1,0 +1,184 @@
+EVIDENCE NOTE — Run 2026-12-29 ~03:06 CST
+Thread: (1235) Kirin vs Kirin-2 dataset census; (1233) "Oumo Classic" 2020-era naming;
+(1231) Oumo 2026 knots first-attestation watch; (1236) OUMO Chronicles full read;
+standing watches (478)/(e)/WWBW/(756)/(1155)/(1092)/(1223)/(1220)/(1224)/(1215)/(1234);
+CDX probe (1230)/(1232).
+Dataset: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20 (no new pull; Dec 21–24
+still missing per the Dec 22 keeper ruling).
+
+## (1235) Kirin census — script c1235_census.py / output c1235_census.txt
+- 'kirin' (excl. 'kirinite') brush-field: 26 rows / 8 authors, 2024-06-21 -> 2026-10-04.
+  Authors: wallygator88 5, KerblimeySkal 5, partyman97_3 4, souleater7173 3,
+  psychonaut7343 3, hugbckt 3, cowzilla3 2, Violanza 1. All-field = 26 (brush only).
+  Distinct strings: 'Oumo Kirin' x9; 'Ouomo Kirin 25mm' x5 (wallygator88, "Ouomo"
+  misspelling); 'Oumo Glaze New Chubby "Jadeite" w/ Kirin bulb 25mm' x5;
+  'Oumo Glaze w/ Oumo Kirin' x3; 'Oumo Kirin Badger Knot w/ "Glaze" Handle' x1;
+  'Oumo - Kirin Badger w/ "Glaze" Handle' x1; 'Oumo Kirin Badger w/ "Glaze" Handle' x1;
+  'Uomo Kirin 29mm Untreated Badger' x1 (Violanza 2026-10-04, "Uomo" misspelling).
+  First row: wallygator88 2024-06-21 'Ouomo Kirin 25mm'. Last row: Violanza
+  2026-10-04 'Uomo Kirin 29mm Untreated Badger'. By year: 2024: 6, 2025: 14, 2026: 6.
+- 'Kirin-2' / 'Kirin 2': ZERO rows corpus-wide (brush and all-field).
+- 'Kilin' (maker typo): 1 genuine brush row — EldrormR 2025-06-07
+  'Oumo Glaze w/ Kilin knot'. The other all-field hit is scribe__ 2022-09-15
+  "Kiling Duc de Santal Day 3" (verb 'kiling', false positive).
+- Maker feed (live fetch this run, 591 products): 'Kirin' listing created
+  2024-03-27, 'Kirin-2' created 2025-05-29; both natural super badger; 4 price
+  points $82.20/$92.60/$104.80/$122.50 (size variants); Kirin variants avail
+  [F,F,F,T,T,T,F,T], Kirin-2 all 8 available; both updated 2026-12-29T01:11-08:00
+  (bulk touch). Saved c1229 feed agrees on created dates.
+- Catalog check: knot.json shard has only 7 verified knot entries; NO Kirin knot
+  entry exists (ST-1/ST-2 verified only). brush.json has brush/oumo-kirin ATTESTED
+  + corroborated Kirin combo clusters (oumo-glaze-new-chubby-jadeite-w-kirin-bulb-25mm,
+  oumo-glaze-w-oumo-kirin, oumo-kirin-badger-knot-w-glaze-handle, uomo-kirin-29mm-untreated-badger).
+  VERDICT: Kirin standalone knot entry warranted (CREATE knot/oumo-kirin, verified —
+  same bar as Sparrow S-1: maker standalone sale since 2024-03-27 + 26 rows / 8 authors).
+  Kirin-2 entry NOT warranted (zero strings; maker-side only). Bare "Kirin" folds to
+  the Kirin-1 entry; never assign a bare string to Kirin-2 (6 of the 26 rows are 2026,
+  after Kirin-2's launch, but no poster ever writes "Kirin-2").
+
+## (1233) "Oumo Classic" 2020-era naming — RESOLVED
+Per-string eras (script c1235_census.py + follow-up, c1235_classic_eras.txt):
+- 'Oumo Classic New Gen Synthetic 24mm': 139 rows, ALL landreth01, 2020-09-16 ->
+  2022-02-12 (2020: 30, 2021: 100, 2022: 9). Single-author, single-string daily brush.
+- 'Oumo Classic White, Brown Tip Synth, 30x50x115mm, 83g': 38 rows, ischiapp,
+  2023-04-26 -> 2024-12-01; + 'Oumo Classic White Brown Tip Synth 30x50mm' x11
+  (2022-11-01 -> 2022-12-27); + 'Oumo Classic White, Brown Tip Synth, 30x50mm' x5
+  (2023-01-24 -> 2023-02-08); + 'Oumo Classic White' x1 (2023-01-01). ischiapp
+  total 55 rows across 4 string variants.
+- 'Oumo - Exceed 壹 Classic w/ PIGSY-2 29mm Boar': 51 rows, ALL pi-rho,
+  2026-10-31 -> 2026-12-20 (dataset max) — still running, single author.
+- All oumo+classic brush rows: 245 / 3 authors (landreth01 139, ischiapp 55, pi-rho 51).
+  By year: 2020: 30, 2021: 100, 2022: 20, 2023: 31, 2024: 13, 2026: 51.
+- VERDICT: landreth01's 2020–2022 string predates the 2022 "Classic" series titles
+  and names a KNOT ("New Gen Synthetic" 24mm) on a plain-series handle — it is the
+  early "Classic" synthetic brush, NOT the 2022 series naming. It is a distinct
+  cluster from ischiapp's "Classic White" (Ivory White handle + brown-tip synthetic,
+  2022–2024). Catalog already has brush/oumo-classic-new-gen-synthetic-24mm
+  (corroborated) and brush/oumo-classic-white-brown-tip-synth-30x50x115mm-83g
+  (unverified). pi-rho's Exceed-壹-Classic = Classic Black colorway of Exceed-壹
+  (consistent with the 01:06 "Exceed-壹–伍-Classic" pin). Fold rules in
+  product_aliases.md. The 01:06 "author-scoped, no maker product" reading for
+  landreth01's string is REFINED: the string is author-scoped (single author) but
+  the "Classic" half is the plain-series handle, the "New Gen Synthetic" half his
+  knot descriptor — same structure as ischiapp's.
+
+## (1231) Oumo 2026 knots — first-attestation watch, ADVANCED
+- Epoch / Elixir / X-1 / Zhuque: ZERO brush-field rows (unchanged).
+  Epoch: 3 all-field rows, all soap-field (a soap scent, not the knot).
+  Elixir: 916 all-field rows, all soap/aftershave/fragrance/notes (a scent name).
+  X-1: 60 all-field rows, all soap/aftershave/notes (a scent name).
+  Zhuque: 0 rows anywhere.
+- X-1 FATE PINNED (maker-side): the Dec 24, 2026 listing 'Golden Tip (X-2)
+  Shaving brush knot' (created 2026-12-24T00:32:34-08:00) carries body copy:
+  "Since its release in OUMO Lab, X-1 has earned widespread praise... As the
+  very first experimental product from OUMO Lab, it has now graduated from the
+  experimental stage and joined the permanent product line — formally named
+  'Golden Tip.'" So X-1 → Golden Tip (permanent line). Dataset: 'golden tip'
+  1 all-field row = false positive (Low_Key1782 2025-06-15, notes text, Semogue
+  brush); 'x-2' 9 rows = false positives (notes text); 'oumo lab' 0 rows.
+  NARROW LEAD (1237): the listing title says "(X-2)" — is the Dec 24 "Golden
+  Tip (X-2)" the X-1 graduation listing itself, or a distinct X-2 iteration?
+  Body copy describes X-1's graduation; the (X-2) suffix is unexplained.
+- Feed state (live fetch this run): 'Elixir-1 Finest Two-band shaving brush
+  knot' created 2025-11-27, 1 of 4 variants available, $112.32–174.56;
+  'Epoch-2 two band badger handtied knot' created 2026-04-14, ALL 3 variants
+  unavailable (sold out), $157.50–207.90; 'ZhuQue(Pre-Order)' created
+  2026-02-05, all 20 variants available, $267.60–492.40 (premium pricing).
+  NOTE: Chronicles says the 2026 knots "made their debut" in 2026, but Elixir-1's
+  listing was created 2025-11-27 — debut = public launch year, listing predates.
+- OUMO LAB program (maker blog, Carry, "OUMO LAB X-1 – Black Badger Shaving
+  Brush Knot", published 2026-04-13, read live this run via browser.open):
+  X-1 = BLACK badger knot (the "overlooked material"); research began ~3 years
+  ago (~2023), finest batches set aside earlier; black badger "matches two-band
+  in quality, and even exceeds it in average hair diameter and tip length";
+  multi-stage bleaching/dyeing, cuticle intact, sponge-like softness distinct
+  from Lotus "soft tofu"; tested 3+ months; small batch in the new OUMO SHAVING
+  BRUSH LAB section; "Until officially launched, all experimental products will
+  carry the 'X' prefix." Meri/Lotus = experimental creations; Epoch/Elixir =
+  "iterations within a traditional framework". Lotus process RETIRED (softness
+  cost longevity). Epoch's dark band "far exceeds that of traditional two-band".
+
+## (1236) OUMO Chronicles — full read, RESOLVED
+URL https://oumoshavingbrush.com/pages/oumo-chronicles, read live 2026-12-29
+09:14 UTC (79 lines). Maker timeline, signed "Carry, OUMO Founder":
+- Carry, 39, former client director at a 4A advertising agency (brand strategy
+  + UI design); decade with premium brands.
+- 2017 | Establishment & Industry Reformation: born late 2017 as a shaving brush
+  material specialist; redefined century-old badger grading (later Manchuria /
+  ACE / Tyrant series).
+- 2018 | Density Revolution: Super High Density (SHD) badger knots; EX/HD
+  classifications followed.
+- 2019 | Retail Exploration: direct consumer engagement via AliExpress.
+- 2020 | Material Renaissance: handles from noble metals, rare woods, Chinese
+  lacquer artistry.
+- 2022 | Dual Evolution: independent website launch; Lotus series (controversial);
+  Meri (initially misunderstood as boar hair); Tyrant + Emperor series benchmarks.
+- 2023 | Collector's Odyssey: Origin Series, 50 units/year globally.
+- 2024 | Dual-Track Innovation: Liuli Series (light-transmission resin);
+  micron-level CNC engraving (Ming Dynasty Tiangong Kaiwu tribute).
+- 2025 | Manufacturing Breakthrough: high-precision engraving + CNC handles.
+- 2026 | Knot Evolution & Full-Chain Control: Epoch, Elixir, X-1, Zhuque knots
+  debut; ST-3 fully chain-controlled.
+- NOTE: the timeline SKIPS 2021 (2020 -> 2022) — new narrow lead (1239).
+  Team Introduction page (read 2026-12-12, see people.md): Carry "is the founder
+  of two other companies" — names unpinned, new narrow lead (1240, people.md).
+- Cross-checks: 2022 website launch consistent with dataset (first "Classic"
+  titles 2022; ST-1 Sep 2023; ST-3 2026). 2017 founding consistent with the
+  01:06 read. No conflicts with the catalog's Oumo entries.
+
+## (1234) Oumo feed churn watch — ADVANCED
+- Feed 592 -> 591 between Dec 29 ~01:10 and ~03:10 CST. ONE delist, zero adds:
+  'Ding - "Rainbow Sea" shaving brush handle' (created 2026-12-22T04:14:12-08:00,
+  was already unavailable at the 01:06 baseline). A handle created Dec 22,
+  delisted within a week, never available. New narrow lead (1238): what was the
+  "Ding" handle — limited drop that sold out instantly, or a listing error?
+  Zero dataset rows expected (created Dec 22, after dataset max Dec 20) — check
+  on the next pull.
+- Sitemap fetches in this run's script used the wrong URLs (plain
+  sitemap_products.xml etc. 404; correct names are sitemap_products_1.xml with
+  from/to params — see 01:06 method notes). Sitemap check skipped this run;
+  feed is authoritative.
+- Oumo atom feeds: Carry Says atom fetched OK (155,945 bytes); Update Log atom
+  URL /blogs/update-log.atom 404s (correct: /blogs/update-log-1.atom).
+
+## (1230)/(1232) CDX — STILL BLOCKED
+- curl: web.archive.org HTTP 000 (empty reply, exit 52) for both CDX and root.
+- urllib retry: RemoteDisconnected ("Remote end closed connection without
+  response") for the Stirling Seine Reserve balm CDX query and the Oumo Passion
+  Warhammer CDX query. IA is unreachable from this sandbox right now (worse than
+  the Dec 28–29 HTTP 503 "Temporarily Offline" — the connection now closes
+  without responding). (1230) and (1232) stay blocked; re-probe next run.
+
+## Standing watches — all rechecked vs c1229 (2026-12-29 ~01:10 CST)
+- (478) B&M: 98 products, ZERO flips, available 55/98 (first-variant basis);
+  shared updated_at 2026-12-29T04:11:12-05:00 (another Shopify bulk touch).
+- (e) CL: 12 products, zero flips; same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW: 118 products, zero flips; available 2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling: 850 products (250+250+250+100), ZERO flips across all 4 pages.
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, none qty>0. Deltas vs 01:06
+  (~2h): Seville -63 -> -64 (-1); Cheshire -18 -> -20 (-2); Spice -23 -> -24
+  (-1); Waves -13 -> -15 (-2); First Snow -21 -> -27 (-6, largest mover this
+  interval); package-protection tiers deepened (Tier 1/2/3/4/5 all -1 to -2);
+  all else SAME (Sunny Lane, Ubrique, Lavender splash, 42 LE deny -12,
+  Leviathan EdT -3, Leviathan balm -4, Fougère Gothique -36, Leviathan soap
+  -19, Bay Rum -17).
+- (1223) EdT repricing: ZERO store-wide price changes (any variant). Leviathan
+  EdT holds $59.99; other eight EdTs $49.99; all 18 splashes $24.99. Still a
+  single-product rise ~19h on. No wave.
+- (1220) B&M rush: at a trickle — Seville deceleration now -31/2h -> -3 -> -4
+  -> -1 -> -1 -> -1 -> -2 -> -1; First Snow -6 is the only notable move.
+  (1224) orderable-zero-stock still 14; none flipped to deny; none qty>0.
+- (1215) Stirling seasonal: zero flips — no new sellout.
+- (1092) LG 2026 winner: STILL UNPINNED. Web search this run: podcast still at
+  Episode 4 (Oct 27, 2026); no new episode, no winner announcement found.
+
+## Files in this run's work dir
+knowledge/work/c1235_kirin_census_2026-12-29/c1235_census.py + .txt,
+c1235_classic_eras.txt, c1235_fetch.py + .txt, c1235_watchdiff.py + .txt,
+c1235_bm_js_resweep_curl.py + .txt + c1235_bm_js_resweep.json,
+c1235_edt_splash_prices.py + .txt, c1235_x1_feed.txt,
+oumo_products_p1..p4.json, oumo_sitemap.xml, sitemap_products/pages/collections/
+articles.xml (404, 0 bytes — wrong URLs, see above), carry_says_atom.xml,
+update_log_atom.xml (404), watches/bm_products.json + cl_products.json +
+wwbw_products.json + st_p1.json … st_p4.json, this evidence note.

@@ -1,0 +1,30 @@
+Evidence note — Run 2026-12-02 ~23:06 CST (learner)
+Thread: (c4-narrow-503) Barbafit TFS range sweep for EANs; ties (489)/(492)/(500); plus (478), notes-mining.
+- Barbafit TFS pages read live 2026-12-02 (browser.open, crawled 2026-12-03 05:06-05:07 UTC):
+  * http://barbafit.com/products/tcheon-fung-sing-shaving-soap-bitter-almond-125-ml-422-oz
+    EUR7.76 instock, red crucible copy. NO EAN/barcode/SKU in text crawl.
+  * http://barbafit.com/products/tfs-almond-shaving-soap-bar-1kg
+    EUR13.77 instock, BU-identical 1kg copy ("Since 1945...Turin"). NO EAN/barcode/SKU.
+- Searches 2026-12-02: site:barbafit.it / site:barbafit.com TFS (no results — search-index
+  gap, not proof); "barbafit TFS witch hazel" / aftershave Torino (no Barbafit TFS AS pages
+  surfaced). Prior Barbafit witch hazel sighting (EUR7.18, crawled 2026-11-29, c493 note)
+  not re-found in search this run — delist vs index gap unpinned (lead 507).
+- (503) RESOLVED as negative: Barbafit product text pages do not expose EANs; not an EAN
+  route for TFS. (489) witch hazel EAN still open.
+- Kathmandu AS EAN RESOLVED (492)/(500): La Barberia Shop (ES) product URL
+  https://www.labarberiashop.com/es/inicio/1502-locion-aftershave-tfs-kathmandu-100ml-8004214002647.html
+  (live read 2026-12-02, EUR15.50 in stock, ref TFS-KTHM-100) carries EAN 8004214002647 in
+  slug — matches RG header EAN/COD 02647, refutes RG attribute-table 8004214001497.
+  Pattern check: same retailer's Calypso AS slug carries 8004214002708 = RG Calypso EAN.
+  Retailer copy is SEO-generated (caution) but slug EAN is structured; two retailers agree.
+- La Barberia TFS brand filter: 31 items (search excerpt 2026-12-02); refs seen include
+  01916 (75th soap), 01879 (Barbose Pomeriggio AS AND Yolo AS — duplicate ref, retailer
+  data-quality caution), TFS-02654/02661 (Stupefacente soap/AS). Slug-EAN harvest owed (506).
+- (478) B&M NOT returned: products.json live 2026-12-02, gift card only,
+  updated_at 2026-12-03T00:07:36-05:00.
+- Dataset census 2026-12-02: 242,242 rows (sotd_*_full.json sum), max thread_date
+  2026-12-01; notes slice >=2026-12-01: 43 rows, 0 pattern hits. (Total differs from
+  21:06 run's 242,017; sotd_2026_full.json mtime Dec 3 04:34 UTC — cause not pinned here.)
+- Catalog shards: TFS verified = 6 soaps (Crema Purissima, Yolo, Kathmandu, Rasozero
+  Pelli Delicate, Farinik, Tabacco Verde) + Witch Hazel AS. No Kathmandu AS entry.
+New leads: (506) La Barberia TFS slug-EAN sweep; (507) Barbafit witch hazel page re-find/delist.

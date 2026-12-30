@@ -1,0 +1,215 @@
+# (779) ALL-CAPS census re-run + new-model identifications — evidence note
+Run 2026-12-15 ~07:06 CST. Thread: glossary-mining rotation — periodic re-run of the
+2026-10-30 ALL-CAPS token census (backlog glossary-mining item), plus standing watches
+(478)/(756)/(e)/(769).
+
+## Sources
+- Dataset census sotd_2016–2026 (242,734 rows, max 2026-12-13 — no new pull; Dec 14 pull
+  due 2026-12-15 09:15 CST): script knowledge/work/z_caps_census_2026-12-15.py, output
+  knowledge/work/z_caps_census_2026-12-15.txt + JSON, follow-up
+  knowledge/work/z_caps_followup_2026-12-15.py.
+- Web searches 2026-12-15: RazoRock GOAT; RazoRock EZ1; Trowell T8; Wild West PBJ;
+  RSC travel brushes; Stirling SB-129; Muninn BFM; SHD2 knot; CHH Tobacco; Rad Dinosaur FYP;
+  Paragon BLS3.
+- Catalog shard check catalog/catalog_merged/*.json (razor/blade/soap/aftershave/fragrance).
+- Live feeds (curl, 2026-12-15 ~07:07 CST, all HTTP 200): barristerandmann.com/products.json,
+  stirlingsoap.com/products.json (pages 1–4, 851 products total),
+  chatillonlux.com/products.json. Raw:
+  knowledge/work/{barristerandmann,stirlingsoap,chatillonlux}_products_2026-12-15_07*.json
+  + diff script knowledge/work/watch_diff_05_07.py.
+
+## Census method
+ALL-CAPS tokens ([A-Z][A-Z0-9]{1,} with optional -suffix) in the 2,005 rows with
+thread_date >= 2026-10-30 (new since the 2026-10-30 census), compared against glossary.md
+tokens. 240 tokens not in glossary.md — the great majority are model codes already covered
+by hardware_lore.md (Oumo ST/Pigsy, C&H Fanchurian v-series through v32, DG B# knots,
+Schick injector types, Gillette date codes, Mühle R41/R94/R95, Simpson T2/T3/C3/C5/C7).
+The genuinely new/expansion-worthy tokens are the ones worked below. Method caution
+carried forward: raw all-field token counts are polluted (e.g. "GOAT" = 751 all-field hits,
+mostly MLS Drunken Goat soap; only the razor-field RazoRock-qualified count, 232, is citable).
+
+## Findings (established unless noted)
+
+### RazoRock GOAT — ESTABLISHED, catalog gap [catalog]
+- 316L stainless DE, Merkur 34 homage (maker/retailer copy: "pays homage to the iconic
+  German 34 razor, whose patent expired in the mid-1970s"; B&B firsthand: "RazoRock's
+  homage to the Merkur 34 HD but in 316 SS and CNC machined"). Two heads: standard GOAT
+  (MEDIUM, 17–19 on the RazoRock aggression scale, slightly positive exposure) and GOAT+
+  (MEDIUM-AGGRESSIVE, 26–28, positive exposure). Handles: Hollow HD 82mm (~56g), Hollow HD
+  Long 100mm (~76g), Bulldog 90mm (~79g). 3D-milled head, covered blade tabs, no manual
+  alignment; 3-stage 24-hour vibratory finish, not mirror-polished. Made in Canada.
+  Sources: Italian Barber buying guide (italianbarberss.com/blog/razorock-goat-double-edge-safety-razor-buying-guide, 2026-12-03); YourShaving listing ($158.07);
+  Barbieri Uniti listing (€130, OutOfStock); B&B thread 667085 ("RazoRock Merkur 34c HD
+  clone in 316L has arrived", last edited Apr 13, 2025).
+- Dataset: 232 genuine razor rows / 15 authors, first 2025-03-29 (SamIAmShepard) →
+  2026-12-12; top authors BossHoggins10 64, LarskiTheSage 58, wallygator88 37.
+  GOAT+ rows: 3, all Waste-Rate6656, first 2026-01-30.
+- Catalog: NO RazoRock GOAT razor entry (shard grep: only goat-milk aftershave
+  false positives). Entry owed on maker evidence + 232 rows. GOAT+ is a head variant
+  (attribute per P-17), never a separate entry.
+- NARROW LEAD (786): the maker product page linked from a Jun 2025 dataset row
+  (italianbarber.com/products/razorock-goat-double-edge-safety-razor) 404s on text fetch
+  2026-12-15 — delisted at Italian Barber or slug change? YourShaving + Barbieri Uniti
+  still list it; the Italian Barber buying guide is live (Dec 3, 2026). Live-browser
+  check needed; do NOT cite delisting on the 404 alone.
+
+### RazoRock EZ1 — ESTABLISHED, catalog gap [catalog]
+- Founder's Series (maker's experimental line) aluminum DE, mild, ~40g, 90mm Bulldog
+  handle black Cerakote; reduced blade exposure, wide rounded safety bar, "find the angle
+  intuitively". EZ1 PLUS+ variant: slightly increased gap, same character. Sources:
+  YourShaving new-products + best-sellers listings (retailer copy, both live Dec 2026);
+  Sharpologist Smile review notes "similarities between the Smile razor and the RazoRock
+  EZ1 or the Cyber razor are striking".
+- Dataset: 21 rows / 1 author (Kelvinator_61), first 2026-10-23 → 2026-12-12. His
+  strings: "Razorock EZ1 Standard - Foundation series" (maker term is Founder's Series —
+  "Foundation" is the poster's rendering, never cite it as the series name), "Razorock
+  EZ1 standard - aluminum".
+- Catalog: NO EZ1 razor entry (shard grep: one false positive). Entry owed on maker/
+  retailer evidence; single-author attestation tier.
+
+### Trowell T8 — ESTABLISHED, catalog corroborated entry exists [catalog]
+- TROWELL (Trowell HK; Kickstarter page by "TROWELL", YouTube via Backing-Tech LLC):
+  adjustable titanium DE, 8 settings (dial at handle base; blade gap + angle together),
+  CNC aerospace-grade titanium, bead-blasted gray or mirror-polished silver, <100g,
+  Kickstarter $150 (42% off $259 MSRP), standard DE blades. KS updates through
+  Nov 30, 2026 (shipping underway; "ST1 Titanium Razor Is Now Live!" for backers).
+  Sources: Kickstarter project page (trowellhk/t8-the-adjustable-titanium-safety-razor-for-every-face);
+  GearOrbit review (~Feb 2025, 308 days ago); ShaveChat Dec 2026 firsthand
+  ("adjustable razor with 2 sides. One OC and the other one CC. On setting 3 it was a
+  wonderful shave... 10 out of 10").
+- Dataset: 11 rows / 2 authors (rocketk455 ×10, Current_Leader_4502 ×1), first
+  2026-08-11 → 2026-11-20. Strings "Trowell - T8" / "Trowell T8".
+- Catalog: `unverified/razor/trowell-t8` EXISTS at corroborated — this run's evidence
+  (KS + two firsthand voices) is the promotion route.
+- NEW LEADS: (779) Trowell ST1 follow-up razor (KS update Nov 30, 2026 — what is it?
+  second model); (780) T8 dual-sided OC/SB production detail — the ShaveChat voice is
+  the ONLY source for one side OC / other side CC; the KS page describes settings 1–8
+  only. Second owner voice or maker spec needed before recording the dual-side design.
+
+### Stirling SB-129 — identity corroborated; store status corrected [catalog]
+- SB-129 = Stirling's Azzaro Chrome homage scent (thirstybadger.ca fragrance-homage
+  table: "Azzaro Chrome | Stirling Soap Co | SB-129"). Dataset: 29 rows / 6 authors
+  (seanpjohns 10, USS-SpongeBob 8, pi-rho 8), 2023-01-05 → 2026-11-05, soap +
+  aftershave fields.
+- Store status: full live-catalog sweep (stirlingsoap.com/products.json pages 1–4,
+  851 products, 2026-12-15): SB-129 appears ONLY as the EdT (sb-129-eau-de-toilette,
+  available:true, $27.95 / $5.20 sample). The soap and splash are NOT in the live store.
+  CORRECTION to the first-pass read: SB-129 is not delisted outright — the EdT lives.
+  The soap/splash absence is a delist-or-paginate question now closed (all 851 checked).
+- Catalog: verified entries exist in all three formats (aftershave/stirling-soap-co-sb-129,
+  fragrance/stirling-soap-co-sb-129, soap/stirling-soap-co-sb-129) — this run corroborates
+  the identity; the EdT entry has live maker evidence, soap/splash rest on dataset
+  attestation.
+- LEAD (784): the SpongeBob-name hypothesis — "SB-129" is the production code of a
+  SpongeBob SquarePants episode (season 1, Squidward time-travel), and USS-SpongeBob's
+  2023-01-05 rows link the episode on YouTube. Suggestive, NOT established: no maker
+  statement ties the name to the episode. Also open: what "SB" (and sibling code "D-503",
+  seen in retailer listings, zero live-store hits) denotes in Stirling's naming — full
+  alphanumeric-code list wanted.
+
+### CHH Tobacco — ESTABLISHED, catalog promotion evidence [catalog]
+- CHH = CHH Cosmetics, Germany. "CHH Tobacco" is a cheap classic German drugstore
+  aftershave (Müller ~€1.50; "over 40 year old by now"; "smells like i imagine every
+  real man smelled like in the 50s and 60s"), also sold as a pre-shave (electric-razor
+  use); Fragrantica: "made by CHH Cosmetics from Germany and brand is CHH Tobacco, they
+  only have pre-shave and aftershave". Vintage shaving cream existed ("CHH Tobacco
+  Vintage Shaving Cream", B&B 2011/2012 SOTD lists). Sources: B&B 603086, B&B 568467
+  p.18, Fragrantica board (mueller.de product link), Parfumo review, Basenotes.
+- Dataset: 9 rows / 2 authors (Gerry7070 ×6, rodjak ×3), first 2026-09-07 → 2026-12-03.
+  Gerry7070's "CHH - Tobacco ASL" = After Shave Lotion.
+- Catalog: `unverified/aftershave/chh-tobacco` EXISTS at unverified — this run's
+  evidence is the promotion route. NOT Chisel & Hound (the tempting expansion is wrong).
+
+### BFM — ESTABLISHED expansion [catalog]
+- BFM = "Big Fucking Motherlode" — the 50mm Mother Lode knot. Owner's own gloss
+  (hugbckt, djudge Lather Games 2025, 2025-06-14/25): ">![REDACTED]!< aka BFM (Big
+  Fucking Motherlode) aka 50mm Mother Lode x Muninn Woodworks Handle". Corroborated by
+  brokenjaw622 (Lather Games 2025): "Munnin Woodworks Big F*cking Motherlode 50mm".
+- Dataset: 40 rows / 10 authors, 2025-03-19 → 2026-11-09 (EldrormR 12, hugbckt 7,
+  InfernalInternal 5). The knot is the Mother Lode synthetic (hardware_lore.md: sold by
+  Oumo among others, NOT an Oumo invention); BFM is the posters' joke initialism for
+  the 50mm size, never a product name. Recorded in glossary.md.
+
+### GPDG — count update [catalog]
+- "Personna GPDG" = GEM Platinum Diamond Glide initialism. Already recorded in
+  product_aliases.md (line 1512) at 7 uses / 1 author; now 16 rows / 1 author
+  (Reinhold83), first 2026-09-23 → 2026-11-26. Catalog: verified
+  `DE/personna-gem-platinum-diamond-glide` exists. "Personna PDG" (12u/2a) is the
+  two-author form. GPDG stays author-scoped (single author), never auto-apply.
+
+### BLS3 — ESTABLISHED as Paragon black synthetic knot [catalog]
+- BLS3 = Paragon Shaving's black synthetic knot: vacaloca 2016-05-05 "BLS3 - Black
+  Synthetic 25mm on Rav Handle (Mahogany)"; Kelvinator_61 2026-11-20 "Paragon Shaving
+  BLS3 Rav 25mm Black Synthetic knot". "Rav" = the Rav handle (mahogany). Paragon
+  Shaving = BC maker (mahogany/cedar handles; Black Fiber synthetic line per LeafScore).
+  Dataset: 8 rows / 2 authors, 2016-05-05 → 2026-12-06. The "3" in BLS3 is unpinned
+  (generation? size code?) — do not expand the letters beyond "Black Synthetic" (the
+  expansion rests on the two spelled-out strings, not a maker decode).
+
+### SHD2 — parsing note [catalog]
+- brokenjaw622 ×19 (2026-11-02 → 2026-12-12): "Dogwood Handcrafts Green White Swirl
+  26mm SHD2 Band Bulb Badger" parses as **SHD 2-band bulb** (Maggard SHD 2-band bulb
+  knot is a real product line; Maggard's own pages sell SHD 2-band fan/bulb knots).
+  "SHD2" is a space-dropped compression, not a distinct knot model. Lead-grade
+  (single author, forced parse). Contrast Madflava81's "SHD24mm" (2020) = SHD 24mm,
+  a different compression — never conflate the two.
+
+### Brand abbreviations — established, glossary entries [catalog]
+- **YAQI** = Yaqi (Chinese maker; dataset "YAQI cobbed black matte/blue", Reinhold83,
+  38 rows / 4 authors in the new slice). Caps form of the known brand.
+- **BIC** = BIC (blade brand; "BIC - Chrome Platinum", 19 rows / 5 authors; "BIC Metal"
+  disposable razor, FireDragonMonkey). Known brand, caps form.
+- **MDC** = Martin de Candre ("MDC - Vetyver", "MDC - Magellan", "MDC- Fougère",
+  Gerry7070 ×9 in the new slice). Known brand, caps form.
+- **JPG** = Jean Paul Gaultier ("JPG - Le Male", tsrblke + rocketk455, 4 rows / 2 authors).
+  Fragrance-house initialism.
+
+### Unexpanded — leads, never auto-apply
+- **PBJ** (781): "Wild West Brushworks PBJ SHD Badger", FredBikes9876 ×39 rows,
+  2026-09-10 → 2026-11-25, single author, zero web trace, zero notes gloss. Most likely
+  a handle colorway/name; "peanut butter & jelly" colors is a GUESS, never cite.
+  Wild West Brushworks = Derek Wheeler, Arizona (gwsmallwood: Big Shave Southwest).
+- **FYP** (782): Rad Dinosaur Creations "Ribbed FYP" (High Mountain Rex Silvertip 26mm),
+  snoo-ting ×23 rows, 2026-02-28 → 2026-12-10, single author, zero web trace. Most
+  likely a handle model name ("Ribbed" = the design). Rad Dinosaur Creations = Nate,
+  Etsy RadDinosaurCreations (podcast: "Nate from Rad Dinosaur Creations").
+- **RSC** (783): expoqeteer single row 2026-10-31: 'RSC - "The Traveler" - 26mm AP Shave
+  Co G5C | RSC - "On the Road Again" - 25mm Mühle STF' — two travel-themed brushes
+  from a maker abbreviated RSC, or expoqeteer's own shorthand. Zero web trace; the
+  notes-field "RSC" hits are unrelated (Greyzer 2017 "RSC-cream", a German drugstore
+  cream; Long Rifle "LRSCo"). Single row — do not create anything; re-open only on a
+  second author or a maker page.
+
+## Standing watches (live products.json reads 2026-12-15 ~07:07 CST)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail / 47 all-avail, zero flips vs 05:06
+  by id-level diff; Ubrique splash AVAILABLE $24.99; 28 soap-ish listings, 1 avail
+  (Lavanille sample); bulk updated_at 2026-12-15T07:08:57-06:00 pattern continues
+  (note: this run's feed file is barristerandmann_products_2026-12-15_07.json; the CL
+  feed's updated_at set is a single value 2026-12-15T07:08:57-06:00 — Shopify bulk touch).
+- (756) Stirling: ONE flip — "Yue - Bath Soap" True → False (BF2026 scent bath soap
+  sell-out; page-1 250-product fetch, 223 → 222 any-avail). Goron Spice bath soap +
+  EdT STILL sold out ($4.35 / $25.15); shave soap/splash/balm available at unchanged
+  prices. Full catalog 851 products (pages 1–4: 250+250+250+101); SB-129 EdT live p2.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants available:true,
+  $70/2 oz; zero flips; stall ~8 weeks.
+- (769) STILL OPEN — trythatsoap.com resolves to 198.18.16.183 (sandbox DNS sinkhole;
+  IP shifted again from 198.18.5.211); curl https/http both 000. Still uncheckable —
+  DNS failure, not a negative. Live-browser route only.
+
+## Dataset
+- No new pull (sotd_2026_full.json still 18,734 rows, max 2026-12-13; Dec 14 pull due
+  2026-12-15 09:15 CST). Dataset-dependent watches (471)/(479)/(754)/(755)/(757)/(758)/
+  (776)/(777)/(761)/(389) NOT rechecked — no new data. Notes-mining slice already
+  covered by the 2026-12-14 15:06 run — no re-run.
+- Italian Barber GOAT maker page (italianbarber.com/products/razorock-goat-double-edge-safety-razor,
+  linked from a Jun 2025 dataset row) 404s on text fetch 2026-12-15; live-browser
+  verification NOT attempted this run (charter: log the lead, move on) — see (786).
+
+## Backlog changes
+- New leads: (779) Trowell ST1 follow-up; (780) T8 OC/SB dual-side; (781) PBJ expansion;
+  (782) FYP expansion; (783) RSC identity; (784) Stirling alphanumeric scent codes
+  (SB/D series); (785) catalog gaps — RazoRock GOAT + EZ1 entries owed; (786) Italian
+  Barber GOAT page 404 (delist or slug change?).
+- (478)/(479)/(484)/(471)/(389) still open; (766), (769), (754), (755), (757), (758),
+  (776), (777) still open; (761) parked; (778b) still open.

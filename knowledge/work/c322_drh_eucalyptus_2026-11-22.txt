@@ -1,0 +1,103 @@
+(c4-narrow-322) — DRH Eucalyptus: hard soap, or cream-only like Rose?
+Run 2026-11-22 ~21:06 CST. Dataset base: sotd_*_full.json, 241,569 rows,
+max thread_date 2026-11-21 (unchanged all day).
+
+QUESTION: (256) established DRH creams in all 9 scents and soaps in 6
+(Almond, Arlington, Lavender, Marlborough, Sandalwood, Windsor + sticks),
+with Eucalyptus and Rose cream-only — but that rested on the Naked Armor
+trial-pack copy (9 creams) + a soap list assembled from scattered retailer
+pages. (322) asks for the direct check: is there a hard Eucalyptus soap?
+
+DATASET CENSUS (reproduced exactly, this run):
+- 14 DRH Eucalyptus soap-field rows, 2016-06-06 .. 2025-06-21, 8 authors:
+  cream-worded 13 (youarebreakingthings 4, Hiway2theDangerZone 3,
+  Hyvasuomi79 2, beslayed 1, Misplaced_Texan 1, jeffm54321 1,
+  solongamerica 1), bare 1 (Aken42 2017-06-17 "DR Harris Eucalyptus"),
+  soap-worded 0.
+- Full row list:
+  2016-06-06 beslayed "DR Harris Eucalyptus cream"
+  2017-04-13 Hiway2theDangerZone "DR Harris Eucalyptus Shaving Cream"
+  2017-05-01 Hiway2theDangerZone "DR Harris Eucalyptus Shaving Cream"
+  2017-05-10 Hiway2theDangerZone "DR Harris Eucalyptus Shaving Cream"
+  2017-06-17 Aken42 "DR Harris Eucalyptus"
+  2017-09-06 Hyvasuomi79 "DR Harris eucalyptus cream"
+  2017-11-17 Hyvasuomi79 "DR Harris eucalyptus cream"
+  2018-06-23 youarebreakingthings "D.R. Harris Eucalyptus Shaving Cream | 24"
+  2020-04-01 youarebreakingthings "[D.R. Harris - Eucalyptus - Cream](https://trythatsoap.com/collection/761/?product_type=cream)"
+  2020-04-29 youarebreakingthings "[Noble Otter - Orbit - Soap](...)+DR Harris Eucalyptus cream"
+  2020-06-04 Misplaced_Texan "Dr. Harris - Eucalyptus Shaving Cream | 4/29."
+  2020-06-04 jeffm54321 "[D.R. Harris - Eucalyptus - Cream](https://trythatsoap.com/collection/761/?product_type=cream)"
+  2021-06-14 youarebreakingthings "[D.R. Harris - Eucalyptus - Cream](https://trythatsoap.com/collection/761/?product_type=cream)"
+  2025-06-21 solongamerica "D.R. Harris - Eucalyptus Cream"
+- TTS collection 761 is the cream collection (product_type=cream) — three
+  rows cite it directly.
+
+RETAILER FULL-RANGE MATRICES (both from the 2026-11-22 "dm" watch
+snapshots, i.e. live reads the same day):
+- Maggard (3,158 products): DRH shaving-soap formats — refills 100g:
+  Arlington, Lavender, Almond, Marlborough, Windsor, Sandalwood (6);
+  mahogany bowls 100g: Windsor, Marlborough, Arlington, Almond, Lavender
+  (5; Sandalwood bowl listed, sold out); sticks 40g: Windsor, Lavender,
+  Almond, Marlborough, Arlington, Sandalwood (6). Eucalyptus appears
+  ONLY as "D.R. Harris Eucalyptus Shaving Cream in Bowl, 150g"
+  (avail True). NO Eucalyptus refill, bowl, or stick anywhere in
+  Maggard's full catalog. Rose likewise cream-bowl-only.
+- Naked Armor (1,302 products): DRH soap refills: Marlborough, Lavender,
+  Arlington, Almond, Windsor, Sandalwood (same 6); mahogany soap bowls:
+  Almond, Arlington, Lavender, Marlborough, Windsor, Sandalwood (same 6).
+  Eucalyptus appears ONLY as "Eucalyptus Shaving Cream Bowl 150g" +
+  "Eucalyptus Shaving Cream Tube 2.65 Oz" (both sold out). NO Eucalyptus
+  soap format. Rose: no NA soap format either (cream bowl only, via
+  Maggard; NA carries no Rose soap).
+- The two matrices agree exactly on the 6 soap scents.
+
+MAKER-SITE CHECK:
+- site:drharris.co.uk search for Eucalyptus shaving soap (refill/puck/
+  bowl): ZERO results. drharrisemi.com blog 2026-10-30 ("How to Use
+  Eucalyptus Shaving Cream") treats Eucalyptus as a tube cream and
+  contrasts it explicitly with hard soaps ("Unlike hard soaps, you can
+  control the exact amount without needing a bowl").
+- TESC shaving-soap page (24 products, live read 2026-11-22): DRH soaps
+  = Marlborough, Lavender, Sandalwood refills only — consistent, but a
+  PARTIAL range (no Arlington/Windsor refills listed though they exist),
+  so TESC absence alone is not decisive; it corroborates only.
+
+CATALOG CHECK (live catalog.db, this run):
+- NO verified Eucalyptus entry. BUT an unverified cluster EXISTS:
+  `unverified/soap/dr-harris-eucalyptus-cream` — aliases: 'DR Harris
+  eucalyptus cream', 'DR Harris Eucalyptus cream', 'D.R. Harris -
+  Eucalyptus Cream'; attestation uses 4, distinct authors 2, years
+  [2016, 2017, 2025]; evidence [].
+- CORRECTION to (256): "NO Eucalyptus entry exists at all" is wrong in
+  the strict sense — the unverified cluster exists. Its attestation
+  UNDERCOUNTS: the true corpus count is 14 rows / 8 authors / years
+  2016, 2017, 2018, 2020, 2021, 2025 (the cluster's 3 aliases miss the
+  "Shaving Cream" wordings and the TTS-linked strings).
+- Routing (matched_*.json, this run): 13 of the 14 rows route to the
+  unverified cluster (method unverified). The 14th — 2020-04-29
+  youarebreakingthings, the composite "Noble Otter Orbit + DR Harris
+  Eucalyptus cream" string — routes to `soap/noble-otter-orbit` by
+  subset; the Eucalyptus half is uncredited (P-25 composite artifact,
+  pre-existing; not a (322) action item).
+- ROSE PRECEDENT: `soap/d-r-harris-rose-shaving-cream` is VERIFIED as
+  its own cream entry (evidence: retailer cream-category listing +
+  Classic Shaving 2011 review; attestation 7 uses / 3 authors). Rose
+  and Eucalyptus are the twin cream-only DRH scents; Eucalyptus (14
+  rows / 8 authors) is the STRONGER case.
+
+VERDICT — (c4-narrow-322) RESOLVED [catalog]: DRH Eucalyptus is
+CREAM-ONLY. No hard soap exists: two independent full-range retailer
+matrices (Maggard, Naked Armor) list exactly the same 6 DRH soap
+scents with Eucalyptus absent from every soap format; the maker site
+has no Eucalyptus soap page; the dataset has 0 soap-worded rows in 14.
+Validator action: PROMOTE `unverified/soap/dr-harris-eucalyptus-cream`
+to verified (do NOT create a new entry — the cluster already exists);
+evidence for promotion: Maggard "Eucalyptus Shaving Cream in Bowl,
+150g" (avail True, live 2026-11-22) + NA cream bowl/tube listings +
+TTS collection 761 (cream). Name the promoted entry after the Rose
+pattern ("Eucalyptus Shaving Cream"). Note the cluster attestation
+needs a recount (4 uses recorded vs 14 true rows).
+
+RESIDUAL: the 2020-04-29 composite row (Orbit + Eucalyptus cream) is a
+P-25 split case — the Eucalyptus half is lost to the subset match today;
+no action until/unless the composite handling changes.

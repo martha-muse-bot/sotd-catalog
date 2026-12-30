@@ -1,0 +1,90 @@
+# (c4-narrow-246) reverse-direction census + (247) TOBS + (248) TFS YOLO
+Run 2026-11-20 ~01:06 CST. Scripts: c246_audit.py; output c246_out.txt; census c246_census.json.
+Dataset: sotd_2016-2026_full.json, 241,459 rows, max thread_date 2026-11-18 (unchanged).
+
+## 246 — cream entries carrying soap aliases (mirror of 244 census v2)
+Method: exact normalized match of poster soap-field strings against the
+entry's literal-'soap' aliases only (same discipline as 244 census v2).
+8 entries checked (7 named in 244 + Nuavia Nera, found to carry the same
+alias pattern). ALL 8 have literal-'soap' poster strings. Total 104 rows.
+
+| entry | n | verdict |
+|---|---|---|
+| soap/moon-soaps-amaretto-speciale-shaving-cream-6oz (verified) | 46 | CREAM is the product (maker: extra-soft, butter consistency; "Moon Soaps identifies Amaretto Speciale as a shaving cream" — The Razor Company product page). The 46 "Soap" strings are TTS-label + community loose usage; NO soap-format sibling exists and none is owed. Soap aliases stay as routing aliases. |
+| soap/moon-soaps-tobacco-flower-shaving-cream-6oz (verified) | 4 | Same: maker calls it "a thick, soft cream formula similar to Moon Soaps Amaretto Speciale" (Razor Company). No soap sibling owed. |
+| soap/nuavia-pannacrema-verde (verified) | 16 | Pannacrema is a soft SOAP in a 200ml tub (vshod: "PANNACREMA NUAVIA SHAVING SOAP - Verde - 200ml"). The 244 "cream-form" flag was name-based ("crema" in Pannacrema), not evidence-based. Soap aliases CORRECT; no action. |
+| soap/nuavia-pannacrema-rossa (verified) | 2 | Same as Verde. |
+| soap/nuavia-pannacrema-nera (verified) | 4 | Same as Verde; NOT named in the 244 note but carries the identical alias ("PannaCrema - Nuavia Nera - Soap"). |
+| soap/catie-s-bubbles-revolution-luxury-cream (verified) | 14 | Catie's is soap-only (244 Class C). The "Luxury Cream" is the maker's soap name ("Luxury Cream Soap"); the 14 soap strings route correctly. No action. |
+| soap/london-oatcake-almond-cream (verified) | 14 | Product IS a shaving soap named "Almond Cream" (Slickboys: "OATCAKE ALMOND CREAM SHAVING SOAP (100G); tin label readable"). The 244 "cream-form" flag was name-based. Soap aliases CORRECT; no action. |
+| unverified/soap/speick-men (corroborated, "Shave Cream") | 4 | The 4 strings are TTS "[Speick - Men - Soap]" (collection 2284) — TTS-label artifact. NO plain-"Speick Men" shaving soap exists: Violey's Speick Men list has Shaving Cream, Shaving Foam, Shaving Stick, but no jar soap; the jar soap in the line is "Men Active" (separate verified entry soap/speick-men-active). VALIDATOR CALL: merge unverified/soap/speick-men into verified soap/speick-men-shaving-cream (maker evidence, speickshop.de leaflet); the TTS soap alias is a label artifact. NOTE: TTS collection 2284 is shared — the Men Active entry carries the same collection's soap alias, correctly. |
+
+Moon Soaps line structure (catalog already correct): Amaretto Speciale +
+Tobacco Flower are the line's two CREAMS; Old School / Astoria / Bixby /
+Koa Mahina / Santa Cruz / Union / Warmest Regards / Trade Winds are
+"Shaving Soap 6oz" entries. No per-scent soap+cream parallel exists for
+Moon Soaps — the 50 "soap" strings are loose usage, not a second product.
+B&B 2019 Amaretto review calls it a "soap" throughout while conceding
+"this particular product is a cream" — the community's loose "soap" is
+documented there. Razor Company review: "The soap (or in the case of
+Amaretto Speciale, the cream)".
+
+OVERALL 246 VERDICT: the reverse direction is SMALLER and mostly benign —
+104 literal-'soap' strings vs 244's ~549 mis-attributed cream strings, and
+only ONE validator call (Speick Men merge). The 244 note's "cream-form"
+classification was name-based for Nuavia/Oatcake; corrected here on
+evidence. No cream entry needs a soap sibling created.
+
+## 247 — TOBS soap (refill puck) strings routing to cream entries
+Census: soap-field strings containing 'taylor'/'tobs' + 'soap'/'puck'/
+'refill' — 35 distinct strings, 67 rows. Genuine TOBS-soap strings
+(soap word attaches to TOBS, not a composite partner): ~48 rows.
+- Sandalwood dominates (~31 rows: 'tobs sandalwood soap' 8, 'taylor of old
+  bond street sandalwood soap' 7, 'taylors of old bond street sandalwood
+  soap' 6, + stick/hard-soap variants). BUT the verified entry
+  soap/taylor-of-old-bond-street-sandalwood is FORMAT-MIXED: its evidence
+  is a Naked Armor page for the wooden-bowl SHAVING SOAP, while its
+  aliases include both 'TOBS Sandalwood Cream' and 'TOBS Sandalwood soap'
+  + 'shave soap stick'. (244's "TOBS entries are the creams" gloss is
+  WRONG for Sandalwood — its evidence is soap.) VALIDATOR CALL: split
+  Sandalwood into soap (bowl/refill puck/stick) vs cream (tub) entries.
+- Avocado 3 rows ('TOBS - Avocado - Soap'): route by subset to the verified
+  cream entry (photo evidence: tub lid 'AVOCADO SHAVING CREAM'). Soap
+  (refill puck) entry owed, or alias move — validator call.
+- Grapefruit 3 rows: same, cream entry (evidence: SOTD posts showing
+  'TOBS Grapefruit shaving cream'). Puck entry owed.
+- Peppermint 2 rows: the verified cream entry literally carries the alias
+  'TOBS - Peppermint - Soap' — direct mis-harvest, same pattern as 244.
+  Puck entry owed.
+- Almond 1 ('TOBS - Almond Shaving Cream - Soap' — ambiguous string),
+  Lavender 1, St James 2, Mr Taylor's 1: singletons; same puck-owed pattern
+  at low priority.
+- Composites (10 rows, all gotham77 Aug–Oct 2021): 'TOBS <scent> Shaving
+  Cream w/Williams Mug Shaving Soap' — P-25 composite strings; the soap
+  word belongs to Williams, not TOBS. Do NOT count toward the TOBS-soap
+  total. 2 note-dump false positives excluded (long strings).
+- unverified/soap/taylor-of-old-bond-street-eton-puck already exists
+  (1 alias: 'Taylor Of Old Bond Street - Eton - Puck') — the puck cluster
+  exists for Eton; Sandalwood/Avocado/Grapefruit/Peppermint have none.
+TOBS sells the hard soap as a refill puck + wooden bowl + stick (maker /
+retailer standard range); the cream is the 150g tub. The mirror image is
+REAL but smaller than feared: ~48 genuine rows, concentrated in Sandalwood.
+
+## 248 — TFS YOLO cream existence — RESOLVED
+Tondere's 5 strings are all 'Tcheon Fung Sing - YOLO - Cream' (2022-10-31
+x2, 2022-12-13 x2, 2023-01-10 x1; aftershaves Fitocose Azulene/Sweetshrub/
+Calicanto). SECOND SOURCE FOUND: HairMaker.gr lists "Shaving Cream Yolo
+Tcheon Fung Sing 150ml" (shaving-creams category page). The English
+Shaving Company lists the SAME 150ml tub as "Tcheon Fung Sing YOLO
+Shaving Soap 150ml" ($20.62, InStock). VERDICT: the YOLO cream EXISTS as
+a retail label, but it is the SAME 150ml soft-soap tub the English Shaving
+Company calls a soap — one product, two retailer labels (the Italian
+soft-soap naming split, cf. Cella/Proraso). NO separate cream entry owed.
+The verified entry soap/tcheon-fung-sing-yolo (evidence: English Shaving
+Company soap listing) ALREADY carries 'Tcheon Fung Sing - YOLO - Cream'
+as an alias — Tondere's strings already route there. The 244 "TFS YOLO
+stays lead-grade" is now CLOSED. Note the pattern repeats across TFS:
+unverified/soap/tcheon-fung-sing-classic-almond-cream and the
+'TFS Traditional Almond - Shaving Cream (in bowl)' cluster are the same
+soap/cream label split on other scents — do not create cream entries on
+label wording alone.

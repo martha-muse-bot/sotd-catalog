@@ -1,0 +1,329 @@
+== TBS store: 206 products ==
+product_type counts: {'(none)': 42, 'Soap': 35, 'Shaving': 39, 'Beard': 21, 'EDP': 16, 'Deodorant': 28, 'Diffuser': 6, 'accessory': 6, 'Gift Cards': 3, 'Hat': 6, 'Bundle': 4}
+
+== FrankenSoap: 10 (avail 8) ==
+  Frankensoap EDP Bundle                                                 frankensoap-edps                              avail=True created=2026-10-21 $['35.00']
+  Frankensoap Edition - Atlantic Stout                                   atlantic-stout-frankensoap-edition            avail=True created=2022-10-18 $['9.00']
+  Frankensoap Edition - Irish Scrub                                      irish-scrub-frankensoap-edition               avail=True created=2023-09-28 $['9.00']
+  Frankensoap Edition - Mountain Tea                                     mountain-tea-frankensoap-edition              avail=True created=2022-10-18 $['9.00']
+  Frankensoap Edition - Pine Tar on Ice                                  pine-tar-on-ice-frankensoap-edition           avail=True created=2022-10-18 $['9.00']
+  Frankensoap Edition - The Good Bay Rum                                 the-good-bay-rum-frankensoap-edition          avail=True created=2022-10-18 $['9.00']
+  Frankensoap Edition Deodorant - Atlantic Pine on Ice                   frankensoap-edition-deodorant-atlantic-pine-o avail=True created=2024-10-07 $['14.00']
+  Frankensoap Edition Deodorant - Irish Blast                            frankensoap-edition-deodorant-irish-blast     avail=True created=2023-09-28 $['14.00']
+  Frankensoap Soaps                                                      frankensoap-soaps                             avail=False created=2026-10-21 $['48.00']
+  Frankensoaps Soaps & Deodorants                                        frankensoaps-soaps-deodorants                 avail=False created=2026-10-21 $['63.00']
+
+== aftershave splash: 18 (avail 12) ==
+  Aftershave Recovery Splash - Arthur's Bane                             aftershave-recovery-splash-arthurs-bane       avail=False created=2026-07-29 $['23.00']
+  Aftershave Recovery Splash - Arthur's Choice                           aftershave-recovery-splash-arthurs-choice     avail=False created=2026-07-28 $['23.00']
+  Aftershave Recovery Splash - Atlantic Pine On Ice                      aftershave-recovery-splash-pine-tar-on-ice    avail=True created=2026-09-10 $['23.00']
+  Aftershave Recovery Splash - Black Stout                               aftershave-splash-black-stout                 avail=True created=2025-06-25 $['23.00']
+  Aftershave Recovery Splash - Citrus Cedarwood Blast                    aftershave-splash-citrus-cedarwood-blast      avail=True created=2025-06-25 $['23.00']
+  Aftershave Recovery Splash - Dog's Bay Beach                           aftershave-recovery-splash-irish-mountain-rai avail=True created=2025-11-17 $['23.00']
+  Aftershave Recovery Splash - Fresh Lime                                aftershave-splash-fresh-lime                  avail=True created=2025-06-25 $['23.00']
+  Aftershave Recovery Splash - Galway Bay Rum                            aftershave-recovery-splash-galway-bay-rum     avail=True created=2025-11-17 $['23.00']
+  Aftershave Recovery Splash - Irish Blast                               aftershave-recovery-splash-irish-scrub        avail=True created=2026-09-10 $['23.00']
+  Aftershave Recovery Splash - Irish Mountain Rain                       aftershave-recovery-splash-irish-mountain-rai avail=True created=2025-11-17 $['23.00']
+  Aftershave Recovery Splash - Sligo Surfin                              aftershave-recovery-splash-sligo-surfin       avail=False created=2026-05-21 $['23.00']
+  Limited Edition Aftershave Recovery Splash - Chill Yer Beans           limited-edition-aftershave-recovery-splash-ch avail=True created=2026-01-19 $['23.00']
+  Limited Edition Aftershave Recovery Splash - Deck The Balls            aftershave-recovery-splash-deck-the-balls     avail=True created=2025-11-17 $['23.00']
+  Limited Edition Aftershave Recovery Splash - Dublin Rose               aftershave-splash-dublin-rose                 avail=False created=2025-06-25 $['23.00']
+  Limited Edition Aftershave Recovery Splash - Relax The Cacks           limited-edition-aftershave-recovery-splash-re avail=True created=2026-01-19 $['23.00']
+  Limited Edition Aftershave Recovery Splash - TBS Cure                  aftershave-recovery-splash-cure               avail=True created=2025-11-17 $['23.00']
+  Limited Edition Aftershave Recovery Splash - The Shamrock Saint        limited-edition-aftershave-recovery-splash-th avail=False created=2026-02-19 $['23.00']
+  Limited Edition Aftershave Recovery Splash - What's Yer Poison         limited-edition-aftershave-recovery-splash-wh avail=False created=2026-02-19 $['23.00']
+
+== bar soap / body: 8 (avail 6) ==
+  Bar Soap - House Choice                                                bar-soap-on-the-house                         avail=True created=2026-10-02 $['9.00']
+  Best Seller Soap Bundle                                                best-seller-soap-bundle                       avail=True created=2024-03-11 $['25.00']
+  Diagonal Teak Soap Dish                                                soap-saver-vertical-soap-dish                 avail=True created=2024-02-15 $['16.00']
+  Dublin Rose - Limited edition                                          dublin-rose-soap-limited-edition              avail=False created=2025-06-23 $['9.00']
+  Soap Saver Soap Dish                                                   soap-saver-soap-dish                          avail=True created=2021-06-23 $['15.00']
+  The Black Pack -Bring Your Soap To The Gym                             the-blackpack                                 avail=False created=2023-10-26 $['16.00']
+  The Soap Locker - Travel Box                                           travel-soap-box                               avail=True created=2025-08-29 $['17.00']
+  The Soap Locker - Travel Box Blue                                      the-soap-locker-travel-box-blue               avail=True created=2026-07-28 $['17.00']
+
+== beard care: 14 (avail 6) ==
+  Beard Oil - Sligo Surfin                                               limited-edition-beard-oil-sligo-surfin        avail=False created=2026-05-21 $['17.00']
+  Beard oil - Dog's Bay Beach                                            beard-oil-dogs-bay-beach                      avail=True created=2025-11-17 $['17.00']
+  Beard oil - Fresh Lime                                                 beard-oil-the-cure-copy                       avail=True created=2025-11-17 $['17.00']
+  Beard oil - The Good Room                                              beard-oil-dogs-bay-beach-copy                 avail=True created=2025-11-17 $['17.00']
+  Limited Edition Beard Oil - Arthur's Bane                              limited-edition-beard-oil-arthurs-bane        avail=False created=2026-07-29 $['17.00']
+  Limited Edition Beard Oil - Arthur's Choice                            limited-edition-beard-oil-arthurs-choice      avail=False created=2026-07-29 $['17.00']
+  Limited Edition Beard Oil - Atlantic Pine On Ice                       limited-edition-beard-oil-pine-tar-on-ice     avail=True created=2026-09-10 $['17.00']
+  Limited Edition Beard Oil - Dublin Rose                                limited-edition-beard-butter-dublin-rose-1    avail=False created=2026-06-05 $['17.00']
+  Limited Edition Beard Oil - Irish Blast                                limited-edition-beard-oil-irish-scrub         avail=True created=2026-09-10 $['17.00']
+  Limited Edition Beard oil - Chill Yer Beans                            limited-edition-beard-oil-chill-yer-beans     avail=False created=2026-01-19 $['17.00']
+  Limited Edition Beard oil - Relax The Cacks                            limited-edition-beard-oil-relax-the-cacks     avail=False created=2026-01-19 $['17.00']
+  Limited Edition Beard oil - TBS Cure                                   beard-oil-the-cure                            avail=True created=2025-11-17 $['17.00']
+  Limited Edition Beard oil - The Shamrock Saint                         limited-edition-beard-oil-the-shamrock-saint  avail=False created=2026-02-19 $['17.00']
+  Limited Edition Beard oil - What's Yer Poison                          limited-edition-beard-oil-whats-yer-poison    avail=False created=2026-02-19 $['17.00']
+
+== cologne/EdP: 18 (avail 15) ==
+  3 Most Popular EDPs                                                    3-most-popular-edps                           avail=True created=2026-05-06 $['35.00']
+  Arthur's EDP Bundle                                                    arthurs-edp                                   avail=False created=2026-08-28 $['35.00']
+  EDP Arthur's Bane - Limited Edition                                    edp-arthurs-bane                              avail=False created=2026-07-28 $['13.00']
+  EDP Arthur's Choice - Limited Edition                                  edp-arthurs-choice                            avail=False created=2026-07-28 $['13.00']
+  EDP Atlantic Pine                                                      cologne-atlantic-pine                         avail=True created=2024-10-14 $['13.00']
+  EDP Atlantic Pine On Ice - Limited Edition                             edp-atlantic-pine-on-ice-limited-edition      avail=True created=2026-10-16 $['13.00']
+  EDP Black Stout                                                        cologne-black-stout                           avail=True created=2024-10-14 $['13.00']
+  EDP Citrus Cedarwood Blast                                             cologne-citrus-cedarwood-blast                avail=True created=2024-10-14 $['13.00']
+  EDP Dog's Bay Beach                                                    cologne-dogs-bay-beach                        avail=True created=2024-10-14 $['13.00']
+  EDP Eucalyptus On Ice                                                  cologne-eucalyptus-on-ice                     avail=True created=2024-10-14 $['13.00']
+  EDP Fresh Lime                                                         cologne-fresh-aloe-and-lime                   avail=True created=2024-10-14 $['13.00']
+  EDP Galway Bay Rum                                                     cologne-galway-bay-rum                        avail=True created=2024-10-14 $['13.00']
+  EDP Ginger Honey Tea                                                   cologne-ginger-honey-tea                      avail=True created=2024-10-14 $['13.00']
+  EDP Irish Blast - Limited Edition                                      edp-irish-blast-limited-edition               avail=True created=2026-10-16 $['13.00']
+  EDP Irish Mountain Rain                                                cologne-irish-mountain-rain                   avail=True created=2024-10-14 $['13.00']
+  EDP The Good Room                                                      cologne-the-good-room                         avail=True created=2024-10-14 $['13.00']
+  EDP Wicklow Waterfalls                                                 cologne-wicklow-waterfalls                    avail=True created=2024-10-14 $['13.00']
+  Johns Favourite 5 EDPs                                                 johns-favourite-5-edps                        avail=True created=2026-01-14 $['55.00']
+
+== deodorant: 28 (avail 26) ==
+  Best Seller Deodorant Bundle                                           best-seller-deodorant-bundle                  avail=True created=2024-03-11 $['40.00']
+  Limited Edition Natural Deodorant - Arthur's Bane                      limited-edition-natural-deodorant-arthurs-ban avail=True created=2025-08-21 $['14.00']
+  Limited Edition Natural Deodorant - Arthurs Choice                     limited-edition-natural-deodorant-arthurs-cho avail=True created=2022-09-29 $['14.00']
+  Limited Edition Natural Deodorant - Chill Yer Beans                    limited-edition-natural-deodorant-chill-yer-b avail=True created=2025-01-16 $['14.00']
+  Limited Edition Natural Deodorant - Relax The Cacks                    natural-deodorant-le-relax-the-cacks          avail=True created=2022-06-08 $['14.00']
+  Limited Edition Natural Deodorant - Sligo Surfin'                      limited-edition-natural-deodorant-sligo-surfi avail=True created=2023-06-21 $['14.00']
+  Limited Edition Natural Deodorant - TBS Cure                           limited-edition-natural-deodorant-the-cure    avail=True created=2025-11-17 $['14.00']
+  Limited Edition Natural Deodorant - The Shamrock Saint                 copy-of-limited-edition-natural-deodorant-the avail=False created=2023-02-22 $['14.00']
+  Limited Edition Natural Deodorant - What's Yer Poison                  limited-edition-natural-deodorant-whats-yer-p avail=False created=2023-02-22 $['14.00']
+  Limited Edition Natural deodorant - Dublin Rose                        limited-edition-natural-deodorant-dublin-rose avail=True created=2025-06-23 $['14.00']
+  Limited Edition Natural deodorant - Twilight Rose                      limited-edition-natural-deodorant-dublin-rose avail=True created=2026-06-03 $['14.00']
+  Natural Deodorant - Aimees Lovely Lavender                             natural-deodorant-aimees-lovely-lavender      avail=True created=2024-01-08 $['14.00']
+  Natural Deodorant - Atlantic Pine                                      natural-deodorant-atlantic-pine               avail=True created=2021-10-14 $['14.00']
+  Natural Deodorant - Black Stout                                        natural-deodorant-black-stout                 avail=True created=2021-12-29 $['14.00']
+  Natural Deodorant - Citrus Cedarwood Blast                             natural-deodorant-citrus-cedarwood-blast      avail=True created=2022-08-05 $['14.00']
+  Natural Deodorant - Dog's Bay Beach                                    natural-deodorant-dogs-bay-beach              avail=True created=2024-07-23 $['14.00']
+  Natural Deodorant - Eucalyptus on Ice                                  natural-deodorant-eucalyptus-on-ice           avail=True created=2023-12-04 $['14.00']
+  Natural Deodorant - Fresh Lime                                         natural-deodorant-fresh-lime                  avail=True created=2024-10-30 $['14.00']
+  Natural Deodorant - Galway Bay Rum                                     natural-deodorant-galway-bay-rum              avail=True created=2022-05-05 $['14.00']
+  Natural Deodorant - Ginger Honey Tea                                   natural-deodorant-ginger-honey-tea            avail=True created=2024-07-23 $['14.00']
+  Natural Deodorant - House Choice                                       natural-deodorant-on-the-house                avail=True created=2026-10-02 $['14.00']
+  Natural Deodorant - Irish Mountain Rain                                natural-deodorant-irish-mountain-rain         avail=True created=2022-05-05 $['14.00']
+  Natural Deodorant - The Good Room                                      natural-deodorant-the-good-room               avail=True created=2023-12-04 $['14.00']
+  Natural Deodorant - Wicklow Waterfalls                                 natural-deodorant-wicklow-waterfalls          avail=True created=2023-03-13 $['14.00']
+  Natural Deodorant Bundle                                               natural-deodorant-bundle-1                    avail=True created=2023-08-02 $['120.00']
+  Sensitive Deodorant in Cardboard - Atlantic Pine                       sensitive-deodorant-in-cardboard-atlantic-pin avail=True created=2025-08-29 $['15.00']
+  Sensitive Deodorant in Cardboard - Citrus Cedarwood Blast              sensitive-deodorant-in-cardboard-citrus-cedar avail=True created=2025-08-29 $['15.00']
+  Sensitive Deodorant in Cardboard - Irish Mountain Rain                 sensitive-deodorant-in-cardboard-irish-mounta avail=True created=2025-08-29 $['15.00']
+
+== hardware: 6 (avail 6) ==
+  10 Razor Blades - Muhle                                                blades-muhle                                  avail=True created=2025-06-25 $['4.00']
+  Merkur 34C Razor                                                       razor-merkur                                  avail=True created=2025-06-25 $['45.00']
+  TBS Shaving Bowl & Brush Set                                           tbs-shaving-bowl-brush-set                    avail=True created=2025-07-05 $['55.00']
+  The Black Stuff Shaving Brush                                          shaving-brush                                 avail=True created=2025-06-25 $['45.00']
+  The Lather Blaster Shaving Bowl                                        ceramic-bowl                                  avail=True created=2025-06-25 $['16.00']
+  The Muhle Jet Black Razor                                              razor-muhle                                   avail=True created=2025-06-25 $['120.00']
+
+== home fragrance: 6 (avail 3) ==
+  Arthur's Bane - Reed Diffuser                                          arthurs-bane-reed-diffuser                    avail=False created=2026-07-28 $['45.00']
+  Chill Yer Beans - Reed Diffuser                                        relax-the-cacks-reed-diffuser-copy            avail=True created=2026-01-22 $['45.00']
+  Dublin Rose - Reed Diffuser                                            dublin-rose-reed-diffuser                     avail=False created=2026-06-25 $['45.00']
+  Relax The Cacks - Reed Diffuser                                        relax-the-cacks-reed-diffuser                 avail=True created=2023-12-19 $['45.00']
+  Sligo Surfin - Reed Diffuser                                           sligo-surfin-reed-diffuser                    avail=False created=2024-05-21 $['45.00']
+  The Shamrock Saint - Reed Diffuser                                     the-shamrock-saint-reed-diffuser              avail=True created=2024-02-26 $['45.00']
+
+== other: 80 (avail 60) ==
+  Arthur's Bane - Limited Edition                                        arthurs-bane-limited-edition                  avail=True created=2025-08-21 $['9.00']
+  Arthur's Cacks - Limited Edition                                       arthurs-craic-limited-edition                 avail=True created=2026-08-14 $['9.00']
+  Arthur's Lot                                                           arthurs-lot                                   avail=False created=2026-08-28 $['135.00']
+  Arthurs Choice - Limited Edition                                       arthurs-choice-limited-edition                avail=True created=2022-09-29 $['9.00']
+  Atlantic Pine Tar                                                      atlantic-pine-tar                             avail=True created=2021-05-24 $['9.00']
+  Beard Butter - Sligo Surfin                                            beard-butter-sligo-surfin                     avail=False created=2026-05-21 $['20.00']
+  Beard butter - Dog's Bay Beach                                         beard-butter-dogs-bay-beach                   avail=True created=2025-11-17 $['20.00']
+  Beard butter - Fresh Lime                                              beard-butter-fresh-lime                       avail=True created=2025-11-17 $['20.00']
+  Beard butter - The Good Room                                           beard-butter-dogs-bay-beach-copy              avail=True created=2025-11-17 $['20.00']
+  Black Stout                                                            black-stout                                   avail=True created=2021-05-06 $['9.00']
+  Black Stout Shave Set                                                  black-stout-shave-set                         avail=True created=2025-07-05 $['45.00']
+  Chill Yer Beans - Limited edition                                      chill-yer-beans-limited-edition               avail=True created=2025-01-16 $['9.00']
+  Citrus Cedarwood Blast Shave Set                                       citrus-cedarwood-blast-shaving-set            avail=True created=2025-07-05 $['45.00']
+  Citrus Cedarwood Scrub                                                 citrus-cedarwood-blast                        avail=True created=2021-05-24 $['9.00']
+  Deck The Balls - Limited Edition                                       deck-the-balls-limited-edition                avail=True created=2023-12-04 $['9.00']
+  Dogs Bay Beach                                                         dogs-bay-beach                                avail=True created=2021-10-14 $['9.00']
+  Dublin Rose Bundle                                                     dublin-rose-bundle-1                          avail=False created=2025-07-03 $['32.00']
+  Eucalyptus on Ice                                                      eucalyptus-on-ice                             avail=True created=2021-10-14 $['9.00']
+  Founders Favourite Five                                                5-founders-favourites                         avail=True created=2024-11-26 $['140.00']
+  Founders Favourite Three                                               3-founders-favourites                         avail=True created=2024-11-26 $['90.00']
+  Fresh Irish Coast Bundle                                               fresh-coast-bundle                            avail=True created=2025-08-30 $['75.00']
+  Fresh Lime Shave Set                                                   dublin-rose-shave-set                         avail=True created=2025-07-05 $['45.00']
+  Fresh Lime and Aloe                                                    fresh-lime-and-aloe                           avail=True created=2024-10-30 $['9.00']
+  Galway Bay Rum                                                         galway-bay-rum                                avail=True created=2021-05-24 $['9.00']
+  Gift Card (EURO)                                                       the-black-stuff-gift-card                     avail=True created=2021-11-19 $['10.00', '100.00', '15.00', '20.00', '200.00', '25.00', '30.00', '35.00', '40.00', '50.00']
+  Gift Card (UK)                                                         gift-card-uk                                  avail=True created=2026-05-28 $['0.00']
+  Gift Card (USA)                                                        gift-card-usa                                 avail=True created=2026-05-28 $['0.00']
+  Ginger Honey Tea                                                       ginger-honey-tea                              avail=True created=2021-10-14 $['9.00']
+  Give It A Lash - Triple Crown                                          give-it-a-lash-triple-crown-edition           avail=True created=2023-08-02 $['50.00']
+  Give it a Lash - Championship Edition                                  give-it-a-lash-championship-edition-1         avail=True created=2023-08-01 $['70.00']
+  Irish Mountain Rain                                                    irish-mountain-rain                           avail=True created=2021-05-24 $['9.00']
+  Limited Edition Beard butter - Arthur's Bane                           limited-edition-beard-butter-arthurs-bane     avail=False created=2026-07-28 $['20.00']
+  Limited Edition Beard butter - Arthur's Choice                         limited-edition-beard-butter-arthurs-choice   avail=False created=2026-07-28 $['20.00']
+  Limited Edition Beard butter - Atlantic Pine On Ice                    limited-edition-beard-butter-pine-tar-on-ice  avail=False created=2026-09-10 $['20.00']
+  Limited Edition Beard butter - Chill Yer Beans                         limited-edition-beard-butter-chill-yer-beans  avail=True created=2026-01-19 $['20.00']
+  Limited Edition Beard butter - Irish Blast                             limited-edition-beard-butter-irish-scrub      avail=False created=2026-09-10 $['20.00']
+  Limited Edition Beard butter - Relax The Cacks                         beard-butter-relax-the-cacks                  avail=True created=2026-01-19 $['20.00']
+  Limited Edition Beard butter - TBS Cure                                beard-butter-cure                             avail=False created=2025-11-17 $['20.00']
+  Limited Edition Beard butter - The Shamrock Saint                      limited-edition-beard-butter-the-shamrock-sai avail=False created=2026-02-19 $['20.00']
+  Limited Edition Beard butter - What's Yer Poison                       limited-edition-beard-butter-the-shamrock-sai avail=False created=2026-02-19 $['20.00']
+  Merkur Super Platinum Blades (10)                                      blades-merkur                                 avail=False created=2025-06-25 $['6.00']
+  Patchouli Hooley - Limited Edition                                     patchouli-hooley-limited-edition              avail=False created=2026-04-22 $['9.00']
+  Relax & Chill                                                          relax-chill                                   avail=True created=2026-01-31 $['55.00']
+  Relax & Chill - Beard                                                  relax-chill-beard                             avail=False created=2026-01-31 $['65.00']
+  Relax & Chill Shave Bundle                                             relax-chill-shave-bundle                      avail=True created=2026-01-31 $['85.00']
+  Relax The Cacks - Limited Edition                                      relax-the-cacks-limited-edition               avail=True created=2022-01-27 $['9.00']
+  Rough & Ready Bundle                                                   rough-ready-bundle-1                          avail=True created=2024-05-14 $['65.00']
+  Sligo Summer Bundle                                                    sligo-summer-bundle                           avail=False created=2024-05-27 $['90.00']
+  Sligo Surfin' - Sea Limited Edition                                    sligo-surfin-sea-limited-edition              avail=True created=2023-06-21 $['9.00']
+  Sligo Surfin' - Shore Limited Edition                                  sligo-surfin-sand-edition-limited-edition     avail=False created=2023-06-21 $['9.00']
+  Smaller Craic Gift                                                     smaller-craic-gift                            avail=True created=2026-10-07 $['35.00']
+  Smooth Like Silk Bundle                                                smooth-like-silk-bundle-1                     avail=True created=2024-05-14 $['65.00']
+  Surfin Saint - Limited Edition                                         surfin-saint                                  avail=False created=2026-08-14 $['9.00']
+  TBS Cure - Limited Edition                                             d-cure-limited-edition                        avail=True created=2024-11-20 $['9.00']
+  TBS Hats - Black Mesh Trucker Cap                                      tbs-hats-green-mesh-copy                      avail=True created=2026-01-12 $['25.00']
+  TBS Hats - Green Mesh Trucker Cap                                      tbs-hat-green-mesh                            avail=True created=2026-01-12 $['25.00']
+  TBS Hats - Maroon Mesh Trucker Cap                                     tbs-hats-black-mesh-copy                      avail=True created=2026-01-12 $['25.00']
+  TBS Hats - Red                                                         the-black-stuff-red-hat                       avail=True created=2025-07-29 $['25.00']
+  TBS Hats - Red and Black                                               the-black-stuff-red-and-black                 avail=True created=2025-07-29 $['25.00']
+  TBS Hats - White                                                       the-black-stuff-white-hat                     avail=True created=2025-07-29 $['25.00']
+  TBS Icon Magnet                                                        magnetic-pins                                 avail=True created=2025-07-29 $['5.00']
+  The Celtic Tiger                                                       the-celtic-tiger                              avail=True created=2023-10-26 $['9.00']
+  The Craic Premade                                                      clean-craic                                   avail=True created=2024-09-16 $['60.00']
+  The Fragrance Gift Set                                                 the-fragrance-gift-set                        avail=True created=2025-08-30 $['80.00']
+  The Good Room                                                          the-good-room                                 avail=True created=2021-10-14 $['9.00']
+  The Grand Slam                                                         the-grand-slam                                avail=True created=2024-02-20 $['85.00']
+  The Lot                                                                the-lot                                       avail=True created=2024-11-25 $['200.00']
+  The Merkur Hardware Bundle                                             the-merkus-hardware-bundle                    avail=False created=2025-07-05 $['105.00']
+  The Muhle Hardware Bundle                                              the-muhle-hardware-bundle                     avail=True created=2025-07-05 $['170.00']
+  The Old Bog Road - Limited Edition                                     the-old-bog-road-limited-edition              avail=False created=2026-07-29 $['9.00']
+  The Paddy's Day Bundle - Shamrock Saint Diffuser                       the-paddys-day-bundle-1                       avail=False created=2024-03-01 $['130.00']
+  The Shamrock Saint - Limited Edition                                   the-shamrock-saint-limited-edition            avail=True created=2022-02-16 $['9.00']
+  The Silverback & Craic Bundle                                          the-silverback-craic-bundle                   avail=True created=2025-09-11 $['54.00']
+  The Silverback Antibacterial Washcloth                                 exfoliating-washcloth                         avail=True created=2025-08-19 $['15.00']
+  The Unisex Bundle                                                      unisex-bundle                                 avail=True created=2025-08-30 $['76.00']
+  The Whole Shebang                                                      the-whole-shebang-1                           avail=True created=2023-08-02 $['85.00']
+  Triple Whammy Bundle                                                   triple-whammy-bundle                          avail=True created=2025-08-30 $['70.00']
+  Twilight Rose - Limited edition                                        twilight-rose-limited-edition                 avail=False created=2026-06-03 $['9.00']
+  Whats Yer Poison - Limited Edition                                     whats-yer-poison-limited-edition              avail=True created=2022-02-16 $['9.00']
+  Wicklow Waterfalls                                                     wicklow-falls                                 avail=True created=2021-05-24 $['9.00']
+
+== shaving soap: 18 (avail 13) ==
+  Limited Edition Shaving Soap - Chill Yer Beans                         limited-edition-shaving-soap-chill-yer-beans  avail=True created=2026-01-19 $['24.00']
+  Limited Edition Shaving Soap - Deck The Balls                          shaving-soap-deck-the-balls                   avail=True created=2025-11-17 $['24.00']
+  Limited Edition Shaving Soap - Dublin Rose                             shaving-soap-dublin-rose                      avail=False created=2025-06-25 $['24.00']
+  Limited Edition Shaving Soap - Relax The Cacks                         limited-edition-shaving-soap-relax-the-cacks  avail=True created=2026-01-19 $['24.00']
+  Limited Edition Shaving Soap - TBS Cure                                shaving-soap-the-cure                         avail=True created=2025-11-17 $['24.00']
+  Limited Edition Shaving Soap - The Shamrock Saint                      limited-edition-shaving-soap-the-shamrock-sai avail=False created=2026-02-19 $['24.00']
+  Limited Edition Shaving Soap - What's Yer Poison                       limited-edition-shaving-soap-the-shamrock-sai avail=True created=2026-02-19 $['24.00']
+  Shaving Soap - Arthur's Bane                                           shaving-soap-arthurs-bane                     avail=False created=2026-07-28 $['24.00']
+  Shaving Soap - Arthur's Choice                                         shaving-soap-arthurs-choice                   avail=False created=2026-07-28 $['24.00']
+  Shaving Soap - Atlantic Pine On Ice                                    shaving-soap-pine-tar-on-ice                  avail=True created=2026-09-10 $['24.00']
+  Shaving Soap - Black Stout                                             shaving-soap-black-stout                      avail=True created=2025-06-25 $['24.00']
+  Shaving Soap - Citrus Cedarwood Blast                                  shaving-soap-citrus-cedarwood-blast           avail=True created=2025-06-25 $['24.00']
+  Shaving Soap - Dog's Bay Beach                                         shaving-soap-dogs-bay-beach                   avail=True created=2025-10-21 $['24.00']
+  Shaving Soap - Fresh Lime                                              shaving-soap-fresh-lime                       avail=True created=2025-06-25 $['24.00']
+  Shaving Soap - Galway Bay Rum                                          shaving-soap-galway-bay-rum                   avail=True created=2025-10-21 $['24.00']
+  Shaving Soap - Irish Blast                                             shaving-soap-irish-scrub                      avail=True created=2026-09-10 $['24.00']
+  Shaving Soap - Irish Mountain Rain                                     shaving-soap-irish-mountain-rain              avail=True created=2025-10-21 $['24.00']
+  Shaving Soap - Sligo Surfin                                            shaving-soap-sligo-surfin                     avail=False created=2026-05-21 $['24.00']
+
+== shaving-format scent set ==
+  3 Most Popular EDPs (x1)
+  Aftershave Recovery Splash - Arthur's Bane (x1)
+  Aftershave Recovery Splash - Arthur's Choice (x1)
+  Aftershave Recovery Splash - Atlantic Pine On Ice (x1)
+  Aftershave Recovery Splash - Black Stout (x1)
+  Aftershave Recovery Splash - Citrus Cedarwood Blast (x1)
+  Aftershave Recovery Splash - Dog's Bay Beach (x1)
+  Aftershave Recovery Splash - Fresh Lime (x1)
+  Aftershave Recovery Splash - Galway Bay Rum (x1)
+  Aftershave Recovery Splash - Irish Blast (x1)
+  Aftershave Recovery Splash - Irish Mountain Rain (x1)
+  Aftershave Recovery Splash - Sligo Surfin (x1)
+  Arthur's EDP Bundle (x1)
+  EDP Arthur's Bane - Limited Edition (x1)
+  EDP Arthur's Choice - Limited Edition (x1)
+  EDP Atlantic Pine (x1)
+  EDP Atlantic Pine On Ice - Limited Edition (x1)
+  EDP Black Stout (x1)
+  EDP Citrus Cedarwood Blast (x1)
+  EDP Dog's Bay Beach (x1)
+  EDP Eucalyptus On Ice (x1)
+  EDP Fresh Lime (x1)
+  EDP Galway Bay Rum (x1)
+  EDP Ginger Honey Tea (x1)
+  EDP Irish Blast - Limited Edition (x1)
+  EDP Irish Mountain Rain (x1)
+  EDP The Good Room (x1)
+  EDP Wicklow Waterfalls (x1)
+  Johns Favourite 5 EDPs (x1)
+  Limited Edition Aftershave Recovery Splash - Chill Yer Beans (x1)
+  Limited Edition Aftershave Recovery Splash - Deck The Balls (x1)
+  Limited Edition Aftershave Recovery Splash - Dublin Rose (x1)
+  Limited Edition Aftershave Recovery Splash - Relax The Cacks (x1)
+  Limited Edition Aftershave Recovery Splash - TBS Cure (x1)
+  Limited Edition Aftershave Recovery Splash - The Shamrock Saint (x1)
+  Limited Edition Aftershave Recovery Splash - What's Yer Poison (x1)
+  Limited Edition Shaving Soap - Chill Yer Beans (x1)
+  Limited Edition Shaving Soap - Deck The Balls (x1)
+  Limited Edition Shaving Soap - Dublin Rose (x1)
+  Limited Edition Shaving Soap - Relax The Cacks (x1)
+  Limited Edition Shaving Soap - TBS Cure (x1)
+  Limited Edition Shaving Soap - The Shamrock Saint (x1)
+  Limited Edition Shaving Soap - What's Yer Poison (x1)
+  Shaving Soap - Arthur's Bane (x1)
+  Shaving Soap - Arthur's Choice (x1)
+  Shaving Soap - Atlantic Pine On Ice (x1)
+  Shaving Soap - Black Stout (x1)
+  Shaving Soap - Citrus Cedarwood Blast (x1)
+  Shaving Soap - Dog's Bay Beach (x1)
+  Shaving Soap - Fresh Lime (x1)
+  Shaving Soap - Galway Bay Rum (x1)
+  Shaving Soap - Irish Blast (x1)
+  Shaving Soap - Irish Mountain Rain (x1)
+  Shaving Soap - Sligo Surfin (x1)
+
+== dataset census: 'black stuff' field strings ==
+total field hits: 24 | by year: {'2025': 11, '2026': 13}
+  [soap] 'The Black Stuff - Dublin Rose .' x7 authors=1
+  [soap] 'The Black Stuff - Dublin Rose.' x5 authors=1
+  [soap] 'The Black Stuff - Black Stout' x3 authors=2
+  [soap] 'The Black Stuff - Dublin Rose' x2 authors=2
+  [soap] 'The Black Stuff, Dublin Rose .' x2 authors=1
+  [aftershave] 'The Black Stuff - Dublin Rose' x1 authors=2
+  [soap] 'The Black Stuff, Dublin Rose.' x1 authors=1
+  [soap] 'The Black Stuff Dublin Rose.' x1 authors=1
+  [soap] 'The Black Stuff Dublin Rose' x1 authors=1
+  [soap] 'The Black Stuff - Dublin Rose & Speick shave stick.' x1 authors=1
+
+examples:
+  ('2025-07-31', 'ashbeowulf_returns', 'soap', 'The Black Stuff - Dublin Rose')
+  ('2025-07-31', 'ashbeowulf_returns', 'aftershave', 'The Black Stuff - Dublin Rose')
+  ('2025-10-03', 'Gerry7070', 'soap', 'The Black Stuff, Dublin Rose.')
+  ('2025-10-18', 'Gerry7070', 'soap', 'The Black Stuff, Dublin Rose .')
+  ('2025-10-27', 'Gerry7070', 'soap', 'The Black Stuff Dublin Rose.')
+  ('2025-11-12', 'Gerry7070', 'soap', 'The Black Stuff Dublin Rose')
+  ('2025-11-13', 'expoqeteer', 'soap', 'The Black Stuff - Black Stout')
+  ('2025-11-20', 'Gerry7070', 'soap', 'The Black Stuff, Dublin Rose .')
+  ('2025-12-01', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2025-12-15', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2025-12-23', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2026-01-27', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose.')
+  ('2026-02-15', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose.')
+  ('2026-02-28', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose.')
+  ('2026-02-28', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose.')
+  ('2026-04-11', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose.')
+  ('2026-04-13', 'expoqeteer', 'soap', 'The Black Stuff - Black Stout')
+  ('2026-04-23', 'expoqeteer', 'soap', 'The Black Stuff - Dublin Rose')
+  ('2026-04-26', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2026-05-28', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2026-06-07', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose & Speick shave stick.')
+  ('2026-07-01', 'pi-rho', 'soap', 'The Black Stuff - Black Stout')
+  ('2026-09-05', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+  ('2026-09-22', 'Gerry7070', 'soap', 'The Black Stuff - Dublin Rose .')
+
+== catalog shards: TBS entries ==
+  aftershave/the-black-stuff-dublin-rose | verified | The Black Stuff
+  unverified/soap/the-black-stuff-black-stout | corroborated | The Black Stuff
+  unverified/soap/the-black-stuff-dublin-rose-speick-shave-stick | unverified | None
+  soap/the-black-stuff-dublin-rose | verified | The Black Stuff

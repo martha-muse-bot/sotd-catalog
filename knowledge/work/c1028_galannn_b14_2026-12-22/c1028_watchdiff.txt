@@ -1,0 +1,39 @@
+== B&M: old 90 products / 43 avail; new 90 / 43 avail; 0 changes
+== CL: old 12 products / 12 avail; new 12 / 12 avail; 0 changes
+== SBS: old 66 products / 46 avail; new 66 / 46 avail; 0 changes
+== Stirling: old 850 products / 820 avail; new 850 / 820 avail; 0 changes
+== B&M standing lines (16:06 feed)
+   barristers-reserve-spice-aftershave-splash -> ('Spice Aftershave Splash', False, '24.99')
+   seville-aftershave -> ('Seville Aftershave Splash', False, '24.99')
+   ubrique-aftershave-splash -> ('Ubrique Aftershave Splash', True, '24.99')
+   shaving-soap-sample-lavanille -> ('Shaving Soap Sample: Lavanille', True, '3.99')
+== Stirling Goron Spice / BF2026 batch (16:06 feed)
+   goron-spice-shave-soap-3oz -> ('Goron Spice - Shave Soap (3oz)', True, '10.15')
+   goron-spice-aftershave-splash-2oz -> ('Goron Spice - Aftershave Splash (2oz)', True, '10.15')
+   goron-spice-eau-de-toilette-cologne -> ('Goron Spice - Eau de Toilette (Cologne)', True, '25.15')
+   goron-spice-bath-soap -> ('Goron Spice - Bath Soap', False, '4.35')
+   goron-spice-post-shave-balm -> ('Goron Spice - Post-Shave Balm', True, '8.95')
+   liguria-shave-soap-3oz -> ('Liguria - Shave Soap (3oz)', True, '10.15')
+   liguria-aftershave-splash-2oz -> ('Liguria - Aftershave Splash (2oz)', True, '10.15')
+   liguria-eau-de-toilette-cologne -> ('Liguria - Eau de Toilette (Cologne)', True, '25.15')
+   liguria-bath-soap -> ('Liguria - Bath Soap', True, '4.35')
+   liguria-post-shave-balm -> ('Liguria - Post-Shave Balm', True, '8.95')
+   peffercorn-shave-soap-3oz -> ('Peffercorn - Shave Soap (3oz)', True, '10.15')
+   peffercorn-aftershave-splash-2oz -> ('Peffercorn - Aftershave Splash (2oz)', True, '10.15')
+   peffercorn-eau-de-toilette-cologne -> ('Peffercorn - Eau de Toilette (Cologne)', True, '25.15')
+   peffercorn-bath-soap -> ('Peffercorn - Bath Soap', True, '4.35')
+   peffercorn-post-shave-balm -> ('Peffercorn - Post-Shave Balm', True, '8.95')
+   rejuvenation-shave-soap-3oz -> ('Rejuvenation - Shave Soap (3oz)', True, '10.15')
+   rejuvenation-bath-soap -> ('Rejuvenation - Bath Soap', False, '4.35')
+   sb-129-eau-de-toilette -> ('SB-129 - Eau de Toilette (Cologne)', True, '27.95')
+== CL TBD titles (16:06 feed)
+   admiral-eau-de-toilette -> ('Admiral Eau de Toilette - To Be Discontinued', True, '70.00')
+   envoi-eau-de-toilette -> ('Envoi Eau de Toilette - To Be Discontinued', True, '70.00')
+   cant-stand-the-rain-eau-de-toilette -> ("Can't Stand the Rain Eau de Toilette - To Be Discontinued", True, '70.00')
+   sunrise-on-lasalle-eau-de-toilette -> ('Sunrise on LaSalle Eau de Toilette - To Be Discontinued', True, '70.00')
+== SBS (16:06 feed)
+   total products: 66 avail: 46
+== Gatsby (16:06 feed)
+   bytes: 31841 sha: f4a7e7b5ec70
+   gel weight string found: 185g
+   vs 14:06 bytes: 31841 identical: True

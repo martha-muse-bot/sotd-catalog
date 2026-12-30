@@ -1,0 +1,40 @@
+# Evidence note — Rocnel Wayback May–Jun 2026 captures (run 2026-12-12 ~19:06 CST)
+
+## CDX query
+`https://web.archive.org/cdx/search/cdx?url=rocnel.com*&output=json&from=20260501&to=20260701&limit=200&filter=statuscode:200`
+- First attempt (30s timeout) failed: curl exit 28. Second attempt (110s) succeeded: 37 rows.
+- A later full-2026 CDX query returned "Internet Archive: Temporarily Offline" — CDX flaky this run.
+
+## Captures in window (non-asset URLs)
+- 2026-05-12 23:59 account/voucher; 2026-05-13 00:26 journal3/blog
+- 2026-05-13 00:53:16 product 456 (Aluminum Series)
+- 2026-05-13 01:04:28 homepage; 01:06:48 forgotten; 01:14:33 login; 01:21:42 register
+- 2026-05-13 01:29:40 product/catalog
+- 2026-05-13 01:33:11 product 454 (2026 MC Series 316L)
+- 2026-05-15 06:57:58 product review 438
+- 2026-06-15 05:18:46 homepage; 05:34:18 checkout/cart; 05:43:38 common/home
+- 2026-06-25 18:07:20 common/home
+
+## Product 456 — ROCNEL ALUMINUM SERIES (snapshot 20260513005316, raw id_ form)
+- H1: "ROCNEL ALUMINUM SERIES- PRE ORDER- DELIVERY JULY 31"
+- Price: 350.00€; Stock: In Stock; Model: 50
+- Copy: marine-grade aluminum; locking mechanism + internal springs steel; adjustment ring polished brass; ~78 g; "significantly lighter than its stainless steel counterparts"
+- Specs: Overall 95 mm; head 42x26x10 mm; handle 80 mm x 14.5 mm; Total Weight 78 g
+- Related product on page: product 457 (2026 MC Series Type 2, €1,150)
+- Live Dec 2026 (read 2026-12-12): "ROCNEL ALUMINUM SERIES- IN STOCK", Price 485.00 EUR, Availability InStock (JSON-LD). Same 78 g specs.
+
+## Product 454 — 2026 MC SERIES (316 L STEEL) (snapshot 20260513013311, raw id_ form)
+- H1: "2026 MC SERIES (316 L STEEL) OUT OF STOCK"
+- Price: 1,150.00€; Stock: Out Of Stock; Model: 23
+- Specs (snapshot): Overall 95 mm; head 42x26x10; handle 80x14.5; Total Weight 190 g
+- Copy: "The adjustment ring of the product may optionally incorporate highly polished brass"; "The stainless steel adjustment ring can be produced in either polished or matte finish depending on customer preference"
+- Live Dec 2026 (read 2026-12-12): still "2026 MC SERIES (316 L STEEL) OUT OF STOCK", €1,150.00, OutOfStock; spec-table Total Weight row BLANK in live crawl (190 g figure is snapshot-only)
+- Heritage copy (live page): MC limited to 100 units/year worldwide, serial-numbered; adjustable design began 2014, production 2015; first introduced via Barbaros x Rocnel (B&R) collaboration; Rocnel-only from 2016; 2021 Sailor/MC segmentation; dual springs 830 g thrust each; continuous 360-degree adjustment; dot = blade-thickness calibration mark.
+
+## Homepage snapshot 20260615051846
+- Aluminum Series listed at 350.00€ (pre-order, delivery July 31) — same price as May 13.
+- MC Type 2 listed at 1,150.00€.
+- Sailor Series 2024 solid brass OUT OF STOCK; Sailor Series 2025 solid brass PRE ORDER.
+
+## Dataset census (this run)
+- Corpus 242,662 rows, max 2026-12-11. se50: 25 hits, all Jgalaxy "Rocnel SE50 2022" (24 razor rows 2021-12-08→2022-04-04 + 1 author-field hit). "10th anniversary": 39 hits, all other products (Omega B&B Boar etc.). "master collection": 8 hits (7 rocketk455 razor rows + 1 notes hit). "aluminium/aluminum rocnel": 0. "type 1": 22 / "type 2": 106 (unrelated products; zero Rocnel).

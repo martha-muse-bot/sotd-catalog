@@ -1,0 +1,114 @@
+# (791) Rad Dinosaur colorway-name census — 2026-12-15 ~13:06 CST
+
+## Census
+- Corpus: sotd_2016–2026_full.json, 242,784 rows, max thread_date 2026-12-14.
+- Brush-field rows mentioning "Rad Dino*" (any spelling): **2,297 rows / 50 authors**, first 2024-11-01.
+- Method: quoted-name extraction (straight + curly quotes), dash-separated
+  name tokens, bare-space tokens, plus a knot-token census; every name
+  verified against its actual strings (Atlas/Atlas II trap caught this way).
+- Scripts/outputs: work/z_rdc_census_2026-12-15.py,
+  work/c791_rdc_colorway_census_2026-12-15.{json,txt},
+  work/c791_rdc_colorway_census_supplement_2026-12-15.txt.
+
+## Headline [catalog]
+- **ZERO multi-author handle colorways.** 113 distinct handle names
+  extracted; every one is single-author EXCEPT three tokens that are
+  KNOTS, not handles (High Mountain Rex 2 authors, G5C, Raptor).
+  **No RDC handle entry is owed under the Dogwood/H1 multi-owner rule.**
+  The 11:06 run's premise (multi-author names as handle-entry
+  candidates) does not survive the census — RDC colorways are
+  single-owner daily brushes, the poster-frequency trap at full scale.
+- **Atlas vs Atlas II are DIFFERENT handles (substring trap):** hugbckt
+  "Atlas" 32 rows (AP G5C knot) vs sahenders "Atlas II" 10 rows (Raptor
+  knot). A naive substring census reports Atlas as 2-author (42 rows);
+  the strings prove two distinct models. Never fold Atlas II into Atlas.
+- **djudge-19 cross-check:** 17 of the 19 Lather Games 2025 names appear
+  in the dataset; **Blue Skys = 0 rows** (commissioned handle, asked for
+  by brokenjaw622, never posted) and **Enigma = 0 rows** (Etsy review
+  mention only). Both stay watch-only: first string = the trigger.
+- **New names beyond the djudge 19:** Phteven's Wood (RedMosquitoMM, 14),
+  Bleu Egg (souleater7173, 13), Indian Rosewood (SamIAmShepard, 11),
+  Honesty (brokenjaw622, 9), LaFerrari (Just_Bit2698, 6), Mackie
+  (Impressive_Donut114, 21), Dazzle (souleater7173, 3), Ester
+  (SamIAmShepard, 3), Buzzcocks (TheStallionPartThree, 2), Praise Be
+  (socialkittielynx, 2), Cavern Dream (BossHoggins10, 1 — in a 4-brush
+  composite row), Kintsugi (Specialist-Quiet-833, 1), Captain America
+  (Lathered_Yeti, 1), Grant (jwoods23, 1).
+- **Top single-author colorways (rows/author):** Nebulagance 98 snoo-ting;
+  Aftermath 110 tsrblke; Reznor 74 loudmusicboy; Stardust 70 snoo-ting;
+  Elsa 68 oswald_heist; Borealis 60 partyman97_3; Go Birds 54
+  oswald_heist; Pastime 71 tsrblke; Tattoo 48 Priusaurus (the maker
+  himself); Glacial Grove 39 rocketk455; Gold Mine 39 jwoods23; Stars 39
+  BossHoggins10; Emerald Peak 44 BossHoggins10; Copper Inferno 27
+  BossHoggins10; Bad Dino 31 putneycj3; Bogues 27 putneycj3.
+- **FYP (782) context:** Ribbed FYP 23 rows, still single-author
+  (snoo-ting) — consistent with every other RDC colorway; the
+  single-author pattern is the norm for this maker, not evidence
+  against FYP being a real colorway. (782) stays open on the name
+  expansion only.
+- **Catalog state:** 160 RDC brush entries (mostly unverified/corroborated
+  whole-brush composites), ZERO handle entries, ZERO RDC knot entries.
+  One verified RDC brush entry exists and it is a false positive
+  (brush/chisel-hound-5664rc-tropical-hive2 — a Chisel & Hound entry
+  whose alias list mentions an RDC Gold Mine string).
+
+## House knots — THREE ENTRIES OWED [catalog]
+RDC's own knot lines are heavily multi-author, unlike its handles:
+- **High Mountain Rex** (three-band silvertip): **270 rows / 16 authors**
+  (tsrblke 71, AdWorried2804 35, souleater7173 24, putneycj3 23,
+  Priusaurus 23). AdWorried2804's 35 rows are the RDC x Summer Break
+  Soaps "Courage" collab handle — the knot is named in full in every
+  row. No knot entry exists.
+- **Raptor** (synthetic): **362 rows / 14 authors** (tsrblke 110,
+  oswald_heist 54, bmac92 53, Priusaurus 47, anchovie7468 39). No knot
+  entry exists.
+- **DinoBoar** (boar): **135 rows / 7 authors** (oswald_heist 31,
+  putneycj3 31, tsrblke 23, coco_for_cocoapuffs 21, Just_Bit2698 19).
+  No knot entry exists.
+- Bare "Rex Silvertip" 117 rows / 8 authors is the High Mountain Rex
+  shorthand inside RDC strings (catalog already has corroborated
+  cluster unverified/brush/rad-dino-with-rex-silvertip) — fold guidance
+  for validators: bare "Rex" in an RDC brush string = High Mountain Rex,
+  never Rex Supply Co.
+- Third-party knots in RDC handles (for split-credit context):
+  AP G5C 214/8, Pure Bliss 128/6, Manchuridon/Manchurion 110/9
+  (spelling variants of one Manchurian type), TnS Quartermoon 104/3,
+  Semogue Mistura 99/3, Fanchurian v19/v25 118/5, TnS v9 Tip 43/2,
+  TnS Shoat 67/2, Oumo ST 15/5, Rorschach 83/5.
+
+## New leads
+- (793) RDC house-knot entries owed: High Mountain Rex / Raptor /
+  DinoBoar (knot category) — validators create on this census.
+- (794) RDC x Summer Break Soaps "Courage" collab handle (AdWorried2804,
+  35 rows, 2026-01-06 → 2026-11-06) — is Summer Break Soaps a catalog
+  brand? Check maker/brand presence; the handle name "Courage" is
+  single-author so no handle entry, but the collab itself wants a
+  lineages note.
+- (795) Blue Skys + Enigma first-string watch (both zero rows as of
+  2026-12-14).
+
+## Watches rechecked this run (products.json, live 2026-12-15 ~13:10 CST)
+- (478) B&M NO CHANGE (90 products, 47 any-avail / 44 all-avail, zero
+  flips vs 11:06; Ubrique splash AVAILABLE $24.99; Reserve Spice splash
+  still sold out; 28 soap listings, only Lavanille sample available;
+  bulk updated_at 2026-12-15T14:11:04-05:00).
+- (756) Stirling RESTOCK WAVE — 17 flips, ALL False→True (Christmas Eve /
+  Frankincense & Myrrh / Gatlinburg / Vanilla Sandalwood / Oatmeal Shea /
+  Naked & Smooth / Mountain Man / Barbershop bath soaps; Candy Cane body
+  lotion; Glacial Unscented balm; Stirling Spice + Friends to the End +
+  Ramblin' Man bath soaps; Barbershop splash + shave soap + bath soap
+  variant restocks). Any-avail 787→801, all-avail 768→783; 851 products.
+  Goron Spice bath soap + EdT STILL sold out ($4.35 / $25.15); shave
+  soap/splash/balm available at unchanged prices.
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles,
+  all variants available:true, $70/2 oz; Confluence $75, La Petite
+  Prairie $75).
+- (769) TTS STILL OPEN — trythatsoap.com resolves to 198.18.138.250
+  (sandbox DNS sinkhole; IP shifted again from 198.18.83.39); curl
+  https 000. Still uncheckable — DNS failure, not a negative.
+  Live-browser route only.
+- (776)/(777) Touque watches NOT rechecked — no new pull (max still
+  2026-12-14); (754)/(755)/(757)/(758)/(471)/(479)/(389) not rechecked
+  — no new data for them.
+- Raw feeds: work/*_products_2026-12-15_13*.json (B&M, CL, Stirling p1–p4);
+  diff script work/watch_diff_11_13.py.

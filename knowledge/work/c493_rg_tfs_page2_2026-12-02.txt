@@ -1,0 +1,18 @@
+Evidence note — Run 2026-12-02 ~19:06 CST (learner)
+Thread: (c4-narrow-493) RG TFS page 2 confirm inferred 8 + witch hazel EAN; plus (478), notes-mining.
+- RG brand page https://www.rasoigoodfellas.com/categoria/marchi/t-f-s-torino/ live 2026-12-02:
+  "Visualizzazione di 1-32 di 40 risultati", same 32 as 11:06 run (485) enumeration.
+  Text crawl exposes NO pagination link/outlink; page 2 not directly read.
+  Inferred 8 remain inference: Forti Sensazioni soap, Annuendo, 75th AS, Saturno AS,
+  Vecchia cologne, witch hazel astringent, Vecchia hand soap, Vecchia beard shampoo.
+- Web searches 2026-12-02 (IT): site:rasoigoodfellas TFS witch hazel / Annuendo / Saturno /
+  Vecchia colonia — no RG product pages for the 8 surfaced; absence != proof.
+- Barbafit TFS Witch Hazel Astringent 250ml (crawled 2026-11-29) €7.18 instock, same
+  pure-Hamamelis copy, NO EAN in crawl — (489) stays open.
+- Coltelleria Biolcati Torino Forti Sensazioni soap 150ml €16 InStock (crawled 2026-11-29).
+- Catalog.db TFS: 7 verified (Crema Purissima, Farinik, Kathmandu, Rasozero Pelli Delicate,
+  Tabacco Verde, Yolo soaps + Witch Hazel AS); 80th corroborated; Granducato corroborated.
+- (478) B&M legacy product URL live 2026-12-02 -> homepage, Lockhart banner, placeholder
+  Featured Collections, no listing. products.json NOT re-read this run.
+- Dataset unchanged 242,017 rows max 2026-12-01; notes slice >=2026-12-01: 43 rows, 0 hits.
+New leads: (502) RG page 2 live-browser read; (503) Barbafit TFS EAN sweep.

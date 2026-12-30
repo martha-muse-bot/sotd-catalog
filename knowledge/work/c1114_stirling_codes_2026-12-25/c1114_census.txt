@@ -1,0 +1,10 @@
+Stirling-field codes: {'D-503': 285, 'D503': 9, 'D-505': 1, 'SB-129': 36, 'S-3': 1}
+D-503 285 ('19_f', 'sgrdddy', 'Stirling - D-503')
+D-505 1 ('19_f', 'Zosomeone', 'Stirling D-505')
+D503 9 ('19_f', 'CosmoBarber', 'Stirling D503')
+S-3 1 ('23_f', 'bloodcrab', "Stirling Soaps Scarn AS | Dickinson's Toner | Lubriderm Men's 3-in-1 Lotion")
+SB-129 36 ('23_f', 'USS-SpongeBob', 'Stirling Soap Co. - [SB-129](https://www.youtube.com/watch?v=5Pk51EkYHbE) - Soap')
+D-?503 {'19_f': 22, '20_f': 52, '21_f': 38, '22_f': 15, '23_f': 62, '24_f': 13, '25_f': 11, '26_f': 6} authors: 33
+SB-?129 {'23_f': 8, '24_f': 2, '26_f': 19} authors: 6
+D-?505 {'19_f': 1} authors: 1
+SB68 total in Stirling rows: 0

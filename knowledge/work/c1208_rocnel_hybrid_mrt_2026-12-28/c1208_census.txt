@@ -1,0 +1,149 @@
+corpus rows: 242991  max date: 2026-12-20
+
+=== MrTangerinesky rows: 256  range 2021-09-23 -> 2025-09-12 ===
+distinct razors: [('Filarmonica 14 Sub Cero 8/8', 32), ('Filarmonica 14 Medallon Taurino 7/8', 32), ('Blackland Vector', 20), ('Filarmonica Double temple 14', 19), ('Filarmonica Sub Cero 14', 13), ('Yaqi Excalibur', 12), ('Blackland Vector SS', 8), (None, 6), ('Parker Adjustable Injector', 4), ('Rockwell 6C', 4), ('Gillette British Rocket', 3), ('OCMM', 3), ('Parker Variant', 3), ('Frederick Reynolds 7/8 wedge', 2), ('Gillete British Rocket', 2), ('Henson AL13', 2), ('Filarmonica 14 Doble Temple 7/8', 2), ('Merkur Progress', 2), ('Rockwell 6S', 2), ('Chinese no name razor', 2), ('Peaso Solingen 7/8', 1), ('Roby Ro Delorme Paris', 1), ('Razorock Gamechanger 0.84', 1), ("GEM razor(if anyone can say anything more about it, I'd be grateful)", 1), ('DorKo half-slant razor', 1), ('Frederick Reynolds 7/8 full wedge', 1), ('Frederick Reynolds', 1), ('Gillette Super Blue(some AliExpress for 2 bucks)', 1), ('Muhle R41 #COMB', 1), ('Ever-Ready 1924 #GEM #MACHINEAGE', 1), ('Gilette British Rocket #ATOMICAGE #NICKEL #TWIST', 1), ('Wilkinson Classic Plastic Razor #PLASTIC', 1), ('Two forks and a blade between them #FORKETTE', 1), ('Parker Adjustible Injector #INJECTOR', 1), ('Dovo Inox 3/8 #PENCILTHIN', 1), ('Frederick Reynolds 7/8 wedge #OLDTIMER', 1), ('Parker Injector Adjustable', 1), ('Proraso Shavette #CUTTHROAT', 1), ('Some Soviet Contraption', 1), ('Merkur 37G #SLANT #GOLD', 1)]
+
+=== MrTangerinesky rows mentioning 'rocnel' anywhere ===
+  2024-03-09 id=None thread=1babqxz: notes=[09.03.2023 Maaaan now that's a blowout](https://imgur.com/a/6dnEir1)
+First off I want to say "sorry", for not posting in the last SOTD(DG vs ZM), but after working a veeeeereeery long shift(concert+practice sessions), I just didn't have the energy, plus I saw that DG kind of steamrolled ZM(I used Fake Yellow light by DG).
+Now onto today's blowout, I chose Stirling, cause, well cause I don't have a Talent Soap Factory soap, but that will change cause I am waiting on one to arrive. I really do hope that this competition will bring light to them, cause they have some very interesting scent
+  total: 1
+
+=== MrTangerinesky rows mentioning 'hybrid' anywhere ===
+  2024-03-09: notes=[09.03.2023 Maaaan now that's a blowout](https://imgur.com/a/6dnEir1)
+First off I want to say "sorry", for not posting in the last SOTD(DG vs ZM), but after working a veeeeereeery long shift(concert+practice sessions), I just didn't have the energy, plus I saw that DG kind of steamrolled ZM(I used Fake Yellow light by DG).
+Now onto today's blowout, I chose Stirling, cause, well cause I don't have a Talent Soap Factory soap, but that will change cause I am waiting on one to arrive. I really do hope that this competition will bring light to them, cause they have some very interesting scent
+  total: 1
+
+=== MrTangerinesky rows mentioning '2023' anywhere ===
+  2023-01-05: notes=05.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-06: notes=06.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+&#x200B;
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-12: notes=12.01.2023**
+&#x200B;
+[Pic or it didn't happen](https://i.imgur.com/RRwkf36.jpg)
+Right, right!!! So, first time using a Vector!! I actually received it a week ago, but only shaved today and I'll explain why. Let me just start with, OH MY GOOD, HOW DAMN GOOD IT IS!!! I got really close to my Ultra BBS with only 2xATG, just a bit more touch ups and it would have been perfect, but I made a video, so I didn't want to make it longer than it actually is. But oh boy, how good is it... Not even cl
+  2023-01-13: notes=13.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+&#x200B;
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-14: notes=14.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-17: notes=17.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+&#x200B;
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-18: notes=18.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+&#x200B;
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-20: notes=20.01.2023
+*
+*
+*
+*
+*
+*
+*
+*
+worbx said backposting is ok, so I'm gonna fill my missing dates for the log!
+  2023-01-22: notes=22.01.2023**
+[Pic or it didn't happen](https://i.imgur.com/pvgZ8rL.jpg)
+&#x200B;
+Was in a rush today, cut myself badly on the chin, but alum fixed it, hopefully there won't be a scar! Put in a new blade, seems these chinesium blades can't handle more than 5 shaves, cause last shave with the 5th shave on the blade was kind of uncomfortable.
+  2023-02-18: notes=18.02.2023**
+&#x200B;
+[Pic or it didn't happen](https://i.imgur.com/G8jZEQ4.jpg)
+So great shave today, but I give most of the credit for it to the Vector! First time trying Mallard base, and I'm curios why it was so tough to make lather, in the end I made some, but wasn't enough and was not up to my usual standards. Wondering if the duck fat is the reason, if it's a type of fat that dissolves really slowly into lather and require A LOT of work.
+Something else I noticed was(since this was m
+  2023-07-17: notes=DAY 17 LATHER GAMES! HAPPY TOGETHER WITH MY OSMA**
+&#x200B;
+[PIC OR IT DIDN'T HAPPEN](https://i.imgur.com/RX0hzMB.jpg)
+&#x200B;
+Right time to get back to normal Lather Games for a bit!
+&#x200B;
+INTRO**
+Collaboration day! I think that one of the most amazing things in our hobby is how tight the community is, even vendor wise and how people just want more and more collabs!!! Some of the best things produced are the love child of two awesome artisans, OR 3! Three artisans working on one produ
+  2023-09-05: notes=[05.09.2023 WOOOHOOO NEW BRUSH](https://imgur.com/a/pPO88UF)
+&#x200B;
+Duuuuude, now the brush is beautiful, that's a gimme with C&H, but the thing is that it works even for face lathering. I mean I had my doubts cause when I first put the knot in, it was suuuuuper deep, so I had to put two 26mm coins which raised it by a couple of mm. Still when I pressed it against my face or hand it didn't feel like it would have been good for face lathering, but I tried today and it was wonderful. Maybe
+  2023-09-12: notes=[12.09.2023 Shave Against Suicide](https://i.imgur.com/zx5Pall.jpg)
+&#x200B;
+This was a special shave for me. Starting from the sample I got with such a nice and sweet card from Onion and his wife!! And in general the atmosphere for me was different having in mind the topic.
+It's the first time where I felt everything so quiet, I made me appreciate the scent so much, my mind was wandering around the topic of the day and I experienced a lot of different emotions while I was pondering on the
+  2023-10-31: notes=[31.10.2023](https://i.imgur.com/AGpahcC.jpg)
+&#x200B;
+Right, like a ghost passing through or a fart leaving your pants never to be remembered I come to the sub to leave a post and who knows when I'll be back. Why now? Cause I feel kind of guilty, thanks to u/Marquis90 I saw at the beginning of October(by luck) that I was tagged by him in his Geartober quest for October, and I felt so shitty that I got that soap back and I was neither part of the second year of "Geartober" nor did I reply.
+  2024-01-30: notes=[30.01.2023 International Shave(I can never do good photos during the night/evening)](https://i.imgur.com/qUed8Qv.jpg)
+Right so I haven't been here in a while, sorry for which, I do try and keep tabs at least on the Discord.
+Some 1-2 months ago u/EldrormR helped me with some GEM blades(among other stuff) and sent me a package. He was so kind that he included a tub of Henri et Victoria Duc de Santal soap with it. Before that I had sent him a Bulgarian cream, and when the time came to try it
+  2024-03-01: notes=[01.03.2023 Let the brawl begin!!!](https://imgur.com/a/eWCH3mK)
+Time for the championship for favourite r/Wetshaving soap person/artisan/maker to begin!
+It seems that there just needs to be an event for me to be here, and now there is one and here I am!(I know many people will not be happy about this u/OnionMiasma).
+So today's choice was a bit one sided for me. Yes, Darkwing is a killer base and the most economical base I've ever used(that shit lasts forever), and to be fair I think I pre
+  2024-03-09: notes=[09.03.2023 Maaaan now that's a blowout](https://imgur.com/a/6dnEir1)
+First off I want to say "sorry", for not posting in the last SOTD(DG vs ZM), but after working a veeeeereeery long shift(concert+practice sessions), I just didn't have the energy, plus I saw that DG kind of steamrolled ZM(I used Fake Yellow light by DG).
+Now onto today's blowout, I chose Stirling, cause, well cause I don't have a Talent Soap Factory soap, but that will change cause I am waiting on one to arrive. I really
+  2025-09-12: notes=[September 12 2025](https://imgur.com/a/4nGgkI5)
+So last year I fucked things up cause I was in a different country during this day and totally fucked things up. This year I didn't even know that there was a form to fill out for sending samples. But nonetheless since the middle of August I was awaiting for the 12th of September to post my shave against suicide shave.
+Today, remembering what day it is and realising the fact I do not have the needed soap I went into my shave archive and open
+  total: 18
+
+=== Corpus-wide 'Rocnel Hybrid' mentions ===
+  2024-03-09 MrTangerinesky: notes=[09.03.2023 Maaaan now that's a blowout](https://imgur.com/a/6dnEir1)
+First off I want to say "sorry", for not posting in the last SOTD(DG vs ZM), but after working a veeeeereeery long shift(concert+practice sessions), I just didn't have the energy, plus I saw that DG kind of steamrolled ZM(I used Fake Yellow light by DG).
+Now onto today's blowout, I chose Stirling, cause, well cause I don't have a Talent Soap Factory soap, but that will change cause I am waiting on one to arrive. I really
+  total: 1
+
+=== Corpus-wide '2023 hybrid' mentions ===
+  total: 0
+
+=== Corpus-wide 'rocnel' razor-field values (all) ===
+[('Rocnel Sailor 2022L', 31), ('Rocnel Sailor 2020', 25), ('Rocnel SE50 2022', 24), ('Rocnel - Sailor 2020', 18), ('Rocnel Elite', 6), ('Rocnel - Master Collection 2026', 6), ('Rocnel - Sailor 2022', 5), ('Rocnel Elite Aggressive 2019 Edition', 4), ('Rocnel Elite 2019 Aggressive', 4), ('Barbaros and Rocnel Adjustable', 4), ('Rocnel - Elite M', 4), ('Rocnel 2020 Sailor', 4), ('Rocnel Elite w/ Timeless 100mm Barberpole Handle', 3), ('Rocnel Elite DE', 3), ('Tradere OC V1 on Rocnel Elite handle', 2), ('Rocnel Elite 2019 A', 2), ('2019 Rocnel Elite A', 2), ('Rocnel Elite Series 2019 Aggressive', 2), ('Rocnel - Sailor 2021', 2), ('Rocnel SE', 2), ('@barbarosrazors & @rocnel B&R Adjustable w/ #polsilver Super Iridium blade (2)', 1), ('Barbaros Razors & Rocnel Adjustable w/ Feather Hi-Stainless blade (1)', 1), ('Barbaros razors & Rocnel Adjustable w/ Polsilver Stainless blade (1)', 1), ('Barbaros razors & Rocnel Adjustable w/ Personna Lab Blue (1)', 1), ('Rocnel SE-G (GEM)', 1), ('Rocnel SE-G (Feather FHS)', 1), ('Rocnel Elite 2.0mm gap', 1), ('2019 Rocnel 2.1 Aggressive', 1), ('Barbaros & Rocnel -** **B&R Adjustable** **2016 / Feather Blade', 1), ('Barbaros & Rocnel Adjustable', 1), ('Rocnel 2019 Aggressive | 17/30)', 1), ('Rocnel 2020 Sailor (on loan from a friend)', 1), ('Weber DLC on a Rocnel handle', 1), ('Rocnel - Sailor 2021 (Not in the picture)', 1), ('Rocnel Elite 2022', 1), ('ROCNEL - MASTER COLLECTION 2026', 1)]

@@ -1,0 +1,42 @@
+Evidence note — (c4-narrow-357) 'Stirling - Olympus' cluster, learner run 2026-11-23 ~17:06 CST
+================================================================================
+
+QUESTION: 'Stirling - Olympus' cluster (glink48 x2, Apr 2025) — Stirling scent or misattribution?
+
+DATASET ROWS (sotd_2025_full.json, exact strings):
+  2025-04-01 glink48 thread 1jooo62: soap 'Wet Shaving Products - Olympus', aftershave 'Stirling - Olympus', notes 'Have a great day folks!'
+  2025-04-24 glink48 thread 1k6l2k3: soap 'Wet Shaping Products - Olympus' (maker typo), aftershave 'Stirling - Olympus', notes 'Accidentally on theme.'
+  Corpus-wide field search for stirling+olympus in one product field: exactly these 2 rows.
+  Matched routing (matched_2025.json): both -> unverified/aftershave/stirling-olympus (method unverified).
+
+CATALOG (catalog.db, read 2026-11-23):
+  unverified/aftershave/stirling-olympus: 2 uses, 1 author (glink48), years [2025], evidence [], aliases ['Stirling - Olympus'].
+  aftershave/wet-shaving-products-olympus: VERIFIED, evidence store-product-page https://wetshavingproducts.com/products/olympus-aftershave-splash, aliases ['Wet Shaving Products - Olympus Aftershave', 'WSP Olympus Balm', 'WSP Cooling Olympus Balm'], attestation 1 use / 1 author (sandmanct1 2025-06-09).
+  aftershave/wet-shaving-products-olympus-cooling: VERIFIED, evidence https://wetshavingproducts.com/products/olympus-aftershave-balm.
+  Other Olympus aftershave strings corpus-wide: Elysian Olympus (gcgallant 6+2+1, Lathered_Yeti 1, SuperLuck5116 1), WSP Olympus Balm/tonic (redwingzfandave 4+1+1, chillaxdude7 1, CalcAndCoffee 1, sandmanct1 1), Hearth & Altar High Olympus Fougere (pi-rho 2, Confident_Media_4304 1).
+
+MAKER CHECK — Stirling (stirlingsoap.com/products.json, live 2026-11-23):
+  p1-p4 fetched (250+250+250+73), p5/p6 empty (15B) => 823 products total.
+  'olympus' in title/handle/tags/body: ZERO hits.
+  Controls: 'executive-man' handles = 12; hipster/executive man/scarn/west indies lime/barbershop/sharp dressed man/baker street all FOUND; tangerine ABSENT (only a tag on 'Citron - Heel & Palm Balm').
+  Snapshots: /tmp/stirling_p1.json .. stirling_p6.json (kept in /tmp, not in knowledge/work).
+
+WAYBACK CDX (2026-11-23, HTTP 200 both):
+  url=stirlingsoap.com/products/*olympus*&output=json&collapse=urlkey -> []
+  url=stirlingsoap.com/*olympus*&output=json&collapse=urlkey -> []
+
+WEB SEARCH (2026-11-23):
+  'Stirling Soap Co Olympus aftershave scent' -> only WSP Olympus pages + B&B threads; B&B 'Stirling Island Man vs Coconut Lime': 'add a little Executive Man, Olympus, or EMP (Stirling Pineapple)' (Olympus = WSP scent used as a layer, not a Stirling product).
+  '"Stirling" soap "Olympus" scent aftershave balm' -> Aventus-dupe lists name 'Stirling Executive Man' and 'Wet Shaving Products Olympus' as distinct products (B&B Grooming Dept club; 'Aventus scented aftershaves?'; Sharpologist Executive Man review: 'three that have been recently reviewed ... Ariana & Evans Spartacus, Captain's Choice Venture, and WSP's Olympus').
+  'maggard razors Stirling Olympus aftershave' -> WSP Olympus Cooling Splash only; no Stirling Olympus listing.
+  'Stirling Soap discontinued retired scents list Olympus' -> no Olympus; Ben Franklin discontinuation noted (different scent).
+
+AUTHOR PATTERN (glink48, Mar 15-May 15 2025, 42 rows):
+  Same-scent soap+AS pairing nearly daily. 'Stirling - Executive Man' used 2025-03-23 + 2025-05-09 (when he means EM he writes EM). 'Stirling - Tangerine' 11x in 2024-2026 slice; full-corpus 'Stirling - Tangerine' aftershave = 43 rows / 7 authors, 2021-01-23..2025-06-20.
+  2021-10-10 glink48 note: 'Olympus and executive man are one of a couple of setups i have that dupe the same fragrance.'
+
+VERDICT: misattribution. 'Stirling - Olympus' = WSP Olympus aftershave (format unpinned), maker token wrong. No Stirling Olympus product ever existed (current catalog + Wayback + search all negative). Catalog action: alias onto verified aftershave/wet-shaving-products-olympus; merge away the unverified cluster.
+
+SPIN-OFF LEAD (c4-narrow-358): Stirling Tangerine — verified entries exist (soap/stirling-soap-co-tangerine, aftershave/stirling-soap-co-tangerine) but scent absent from current 823-product maker catalog; 43 rows / 7 authors, latest 2025-06-20. Pin retirement/seasonal-hold + delist bracket. FLAG: duplicate-looking verified entries aftershave/stirling-soap-co-tangerine vs aftershave/stirling-soap-co-stirling-tangerine (same on soap side).
+
+DATASET COUNT FLAG: sotd_*_full.json recount = 241,610 rows (per-file: 2016:9544, 2017:17488, 2018:15441, 2019:22045, 2020:29267, 2021:31542, 2022:28304, 2023:25028, 2024:23206, 2025:22135, 2026:17610), max thread_date 2026-11-22. The 15:06 run's 242,020 does not reproduce; sotd_2026_full.json mtime 2026-11-23 15:14 UTC predates that run. No new rows since the 11:06 slice; notes-mining slice >= 2026-11-22 nothing new this run.

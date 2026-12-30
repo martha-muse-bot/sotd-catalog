@@ -1,0 +1,93 @@
+# Evidence note — (1049) "Blemish Dewey" — learner run 2026-12-23 ~04:06 EST
+
+## Thread
+Backlog (1049): Letitroll13's 'Wildwest Blemish Dewey Silvertip Badger' 20x —
+is Dewey a WWBW handle name/colourway? What does "Blemish" mean?
+
+## Census (full corpus, sotd_20*_full.json, 242,991 rows, max 2026-12-20)
+Script: c1049_blemish_dewey_census.py; output: c1049_blemish_dewey_census.txt.
+- 'blemish' any-field: 86 rows. Brush-field strings: 26x 'Wildwest Blemish
+  Dewey Silvertip Badger' + 1x AdWorried2804 2024-06-03 Slimer-handle
+  markdown link (Wayback Etsy "Slimer Blemish" listing). All other 59 rows
+  are skin-blemish notes, not products.
+- 'dewey' any-field: 43 rows. Brush-field strings: 26x 'Wildwest Blemish
+  Dewey Silvertip Badger' + 5x mpark6288 'Dewey, Shavem, and Howe Chief
+  Justice' (joke brush, see below) + 1x rocksalt131 'Wild West Dewey 26mm
+  Silvertip' (2022-08-21). Rest: lowercase adjective (dewy skin/moss),
+  Dewey Decimal label, author 'blue_dewey', Admiral Dewey commemorative
+  straight razor (CpnStumpy 2023-09-08).
+- 'Wildwest Blemish Dewey Silvertip Badger' breakdown: Letitroll13 20x
+  (2025-02-17 → 2026-11-12), rocksalt131 6x (2021-05-02 → 2024-10-28).
+  rocksalt131's 2022-08-21 'Wild West Dewey 26mm Silvertip' row (thread
+  wtr2p4, notes about his ATT razor only, no brush comment) is the sole
+  size attestation (26mm) and the sole non-"Blemish" form from either
+  author. Letitroll13's Wild-West footprint = exactly these 20 rows.
+- Ownership sequence suggestive of a handoff (rocksalt131 last Blemish row
+  2024-10-28; Letitroll13 first 2025-02-17) — unproven, lead (1052).
+
+## "Blemish" — maker-attested (ESTABLISHED)
+Live-browser read (browser task, 2026-12-23 ~04:08 EST) of the Wayback
+capture 2024-06-03 of Etsy listing 1520518590:
+  "Slimer - BLEMISH - Shaving brush handle with choice of knot, or 26mm
+  handle only shaving handle (28mm socket)"
+Seller WildWestBrushworks, owner Derek Wheeler; listed 2023-07-31; sold
+out; SGD 76.79+. Seller's own explanation (paraphrased; quote kept short):
+the handle "contains a micro bubble that can be seen up close in the 4th
+picture... not in any way detrimental to the function or visual beauty of
+the handle, but I am somewhat of a perfectionist and it would bother me if
+I was not aware of this on a brush I ordered, so I mark it down. I
+estimate that it is the size of a pinhead."
+=> "Blemish" = maker-designated cosmetic-second grade (pinhead micro-bubble),
+sold at a markdown, flaw disclosed in the listing. It is a condition/grade
+descriptor in the listing title, never a model name. The dataset's Slimer
+row (AdWorried2804, 2024-06-03) links this exact listing.
+
+## "Dewey" — handle name (LEAD-GRADE)
+27 brush rows / 2 authors, all silvertip badger, 2021-05-02 → 2026-11-12.
+No maker listing found: browser.search x3 ("Wild West Brushworks Dewey"
+handle; B&B "Wild West" "Dewey" brush; WWBW blemish handle Etsy) — zero
+Dewey-handle hits. Wayback CDX listing-slug queries INCONCLUSIVE this run
+(IA 503 "Temporarily Offline" then 504 on retry; the first empty response
+was during the same outage — do not cite as a zero). Fits the established
+WWBW colourway pattern (Nebula/Creamsicle/Monsoon = pour-drop colourways,
+22:06 run) but colourway-vs-shape UNPINNED, and what "Dewey" names
+(person/place/thing) UNPINNED.
+
+## Catalog state (catalog/catalog_merged/brush.json, 8,768 entries)
+- unverified/brush/wildwest-blemish-dewey-silvertip-badger — corroborated,
+  brand Wild West Brushworks, product Badger, alias exactly the 26x string.
+- unverified/brush/wild-west-dewey-26mm-silvertip — unverified, no brand,
+  alias the 1x string.
+Two clusters, one brush: merge, stripping "Blemish" as a condition
+descriptor, 26mm carried as lead-grade size. Never a separate "Blemish
+Dewey" entry; never fold into the Sweet Spot knot entry (no Dewey string
+says Sweet Spot — generic silvertip).
+
+## Traps
+- mpark6288's "Dewey, Shavem, and Howe Chief Justice" (5 brush rows, Lather
+  Games 2026) is his own handmade one-off joke brush (GVL-01, 26mm
+  synthetic Maggard knot, fictional law firm) — never fold into WWBW Dewey.
+- Lowercase "dewey" = adjective; "blue_dewey" = author handle; Admiral
+  Dewey straight = unrelated commemorative.
+
+## Watches (watchdiff c1049_watchdiff.py/.txt; OLD = c1032 02:06 feeds)
+ALL NO CHANGE. B&M 90/43 zero flips (Spice splash out $24.99, Seville
+splash out, Ubrique in $24.99, Lavanille sample in $3.99, Dorco Prime
+Platinum out $1.49). Stirling 850/819 zero flips (Goron Spice bath out,
+Liguria bath in, Peffercorn all 5 in, Rejuvenation bath out, SB-129 EdT
+live; Eggnog splash sample in / full-size out, soap jar in). CL 12, same
+four TBD titles all available:true (Confluence $75, La Petite Prairie $75).
+SBS 66/46. gatsby.sg byte-identical (31,841 bytes, sha f4a7e7b5ec70). Scent
+Descriptions visible text identical (45,281 chars). TFS: 5.11 soap out /
+AS in; 75th soap in / AS out. Stone Field 376, 6 Touque SKUs. Touque maker
+site 12 products, all in. AVSC 39/34.
+(1027) B17 Magic Hour still 1 row; (1019) B19 still zero — no new dataset
+pull (242,991 rows, max 2026-12-20; Dec 21 still missing per Dec 22 keeper
+ruling).
+
+## New narrow leads
+(1051) Dewey colourway-vs-shape + what "Dewey" names — maker listing/photo
+route (live-browser Etsy shop check, folds into 1038). (1052) rocksalt131 →
+Letitroll13 handoff? — BST/notes route, low priority. (1053) WWBW
+"Blemish" listings census — how many "- BLEMISH -" listings did Derek run
+(Slimer confirmed 2023-07-31; CDX retry when IA is back).

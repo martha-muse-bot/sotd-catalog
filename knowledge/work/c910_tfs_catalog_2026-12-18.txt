@@ -1,0 +1,133 @@
+== soap: 9560 entries, 37 TFS-brand/id matches
+   unverified/soap/abbate-y-la-mantia-crumiro-soap-abbate-y-la-mantia-s-original-tfs-formula-isn-t | unverified | None | None
+   unverified/soap/tcheon-fung-sing-barber-soap | unverified | Tcheon Fung Sing | None
+   unverified/soap/tcheon-fung-sing-classic-almond-cream | unverified | None | None
+   unverified/soap/tcheon-fung-sing-granducato-toscano | corroborated | Tcheon Fung Sing | Granducato Toscano
+   unverified/soap/tcheon-fung-sing-rabarbaro-italiano-shaving-soap | unverified | Tcheon Fung Sing | None
+   unverified/soap/tcheon-fung-sing-tfs-rasozero-barbacco-shaving-cream-in-bowl | unverified | None | None
+   unverified/soap/tcheon-fung-sing-tfs-traditional-almond-shaving-cream-in-bowl | unverified | None | None
+   unverified/soap/tcheon-fung-sing-torino-red-puck | unverified | None | None
+   unverified/soap/tfs-80-years-anniversary | corroborated | Tcheon Fung Sing | 80 Years Anniversary
+   unverified/soap/tfs-almond | unverified | None | None
+   unverified/soap/tfs-ciotola-rossa | unverified | None | None
+   unverified/soap/tfs-dracaris | unverified | None | None
+   unverified/soap/tfs-mandarino-tachibana | unverified | None | None
+   unverified/soap/mondial-tfs-crema-bergamotto-neroli | unverified | None | None
+   unverified/soap/tcheon-fung-sing-mastro-miche-15-30 | unverified | None | None
+   unverified/soap/tfs-arancio-amaro-or-bitter-orange-per-google-translate | unverified | None | None
+   unverified/soap/tfs-figaro | unverified | None | None
+   unverified/soap/tcheon-fung-sing-ginestra-di-taormina | unverified | None | None
+   unverified/soap/tcheon-fung-sing-ginestra-do-taormina-forte | unverified | None | None
+   unverified/soap/tcheon-fung-sing-lagara-gelsomino | unverified | None | None
+   unverified/soap/tcheon-fung-sing-italian-fern | unverified | None | None
+   unverified/soap/tfs-mastro-miche | unverified | None | None
+   unverified/soap/tfs-rasozero-spiffero | unverified | None | None
+   unverified/soap/tcheon-fung-sing-linea-intenso-zagara-gelsomino-forte-sample-repack | unverified | None | None
+   unverified/soap/tcheon-fung-sing-sweet-orange | unverified | None | None
+   unverified/soap/tcheon-fung-sing-sweet-orange-yellow-tub | unverified | None | None
+   unverified/soap/tfs-aroma-intenso-arancio-amaro | unverified | None | None
+   unverified/soap/tfs-linea-intenso-bergamotto-neroli-added-more-water-after-the-first-pass-and-it | unverified | None | None
+   unverified/soap/tfs-linea-intenso-bergamotto-neroli-luxurious-feel-medium-cushion-light-but-nice | unverified | None | None
+   unverified/soap/vecchia-torino-by-tcheon-fung-sing | unverified | None | None
+   soap/tcheon-fung-sing-crema-purissima-per-barba | verified | Tcheon Fung Sing | Crema Purissima per Barba
+   soap/tcheon-fung-sing-yolo | verified | Tcheon Fung Sing | Yolo
+   soap/tcheon-fung-sing-kathmandu | verified | Tcheon Fung Sing | Kathmandu
+   soap/tcheon-fung-sing-rasozero-pelli-delicate | verified | Tcheon Fung Sing | Rasozero Pelli Delicate
+   soap/tcheon-fung-sing-farinik | verified | Tcheon Fung Sing | Farinik
+   soap/tcheon-fung-sing-tabacco-verde | verified | Tcheon Fung Sing | Tabacco Verde
+   soap/tcheon-fung-sing-nasa-marte | verified | Tcheon Fung Sing | Nasa Marte
+-- soap name hits (any brand):
+   soap/saponificio-varesino-80th-anniversary | verified | Saponificio Varesino | 80th Anniversary
+   unverified/soap/a-vintage-unopened-yardley-s-shaving-soap-from-the-1980s-which-i-recently-found | unverified | None | None
+   unverified/soap/brokenjaw622worldrallyxenvironmental-gap380bosshoggins10coco-for-cocoapuffsengin | unverified | None | None
+   unverified/soap/eg380-tea-time | unverified | None | None
+   unverified/soap/gillette-skin-crema-ultra-sensitive-175ml | unverified | Gillette | None
+   unverified/soap/grooming-cult-barbossa | unverified | None | None
+   unverified/soap/soap-commander-fortitude-soap-vegan | unverified | Soap Commander | None
+   unverified/soap/strike-gold-murray-hill-1775-pasteur-exclusive-puck | unverified | None | None
+   unverified/soap/strike-gold-shave-murray-hill-1775-pasteur-s-exclusive | unverified | None | None
+   unverified/soap/strike-gold-shave-murray-hill-1775-shaving-pasteur-s-exclusive-strike-gold-shave | unverified | None | None
+   unverified/soap/tcheon-fung-sing-torino-red-puck | unverified | None | None
+   unverified/soap/tfs-80-years-anniversary | corroborated | Tcheon Fung Sing | 80 Years Anniversary
+   unverified/soap/westman-shaving-nirvana-product-link-175 | unverified | None | None
+   soap/soap-commander-fortitude | verified | Soap Commander | Fortitude
+   soap/grooming-dept-fortis-formula-boomer | verified | Grooming Dept | Fortis Formula Boomer
+   soap/grooming-dept-fortis-formula-incense-oud | verified | Grooming Dept | Fortis Formula Incense & Oud
+   soap/grooming-dept-fortis-formula-spa | verified | Grooming Dept | Fortis Formula Spa
+   soap/abbate-y-la-mantia-kok-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Koké Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-magnifico-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Magnifico Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-matteo-9-11-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Matteo 9-11 Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-fufluns-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Fufluns Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-buttero-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Buttero Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-don-jose-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Don Jose Hard Shaving Soap, 80g
+   soap/abbate-y-la-mantia-garibaldi-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Garibaldi Hard Shaving Soap, 80g
+   soap/black-ship-grooming-calypso-s-curse | verified | Black Ship Grooming | Calypso's Curse
+   unverified/soap/1980s-english-leather | unverified | None | None
+   unverified/soap/dr-jon-s-1805 | unverified | Dr. Jon's | None
+   unverified/soap/bam-saguesera-soap-in-excelsior | unverified | Barrister and Mann | None
+   unverified/soap/bsg-calypso-s-curse | unverified | None | None
+   unverified/soap/80-acre-farm-barbershop | unverified | None | None
+   unverified/soap/80-acre-farm-test-batch | unverified | None | None
+   unverified/soap/barrister-mann-sag-esera | unverified | Barrister and Mann | None
+   unverified/soap/blackship-calypso-s-curse | unverified | None | None
+   unverified/soap/gd-fortis-sample | unverified | Grooming Dept | None
+   unverified/soap/grooming-dept-rainforest-in-fortis-base | unverified | Grooming Dept | None
+   unverified/soap/vecchia-torino-by-tcheon-fung-sing | unverified | None | None
+   soap/abbate-y-la-mantia-blue-tobacco-hard-shaving-soap-80g | verified | Abbate Y La Mantia | Blue Tobacco Hard Shaving Soap, 80g
+   soap/barrister-and-mann-saguesera | verified | Barrister and Mann | Saguesera
+   soap/truefitt-hill-1805-shaving-cream | verified | Truefitt & Hill | 1805 Shaving Cream
+   soap/tcheon-fung-sing-yolo | verified | Tcheon Fung Sing | Yolo
+   soap/strike-gold-shave-murray-hill-1775 | verified | Strike Gold Shave | Murray Hill 1775
+   soap/tcheon-fung-sing-kathmandu | verified | Tcheon Fung Sing | Kathmandu
+   soap/dr-jon-s-1803 | verified | Dr. Jon's | 1803
+   soap/truefitt-hill-1805-luxury-shaving-soap | verified | Truefitt & Hill | 1805 Luxury Shaving Soap
+== aftershave: 8632 entries, 5 TFS-brand/id matches
+   unverified/aftershave/speick-men-aftershave-tfs-witch-hazel | unverified | None | None
+   unverified/aftershave/tcheon-fung-sing-italian-fern | unverified | None | None
+   unverified/aftershave/tfs-mastro-miche | unverified | None | None
+   aftershave/tcheon-fung-sing-witch-hazel | verified | Tcheon Fung Sing | Witch Hazel
+   aftershave/tcheon-fung-sing-nasa-marte | verified | Tcheon Fung Sing | Nasa Marte
+-- aftershave name hits (any brand):
+   unverified/aftershave/domino | unverified | None | None
+   unverified/aftershave/eg380-cl-t-aftershave | unverified | None | None
+   unverified/aftershave/eg380-tea-time | unverified | None | None
+   unverified/aftershave/sv-80th | unverified | None | None
+   unverified/aftershave/truefitt-hill-1805-sample | unverified | None | None
+   aftershave/saponificio-varesino-80th-anniversary | verified | Saponificio Varesino | 80th Anniversary
+   aftershave/barrister-and-mann-fougere-gothique-aftershave-balm-3-75oz | verified | Barrister and Mann | Fougere Gothique Aftershave Balm, 3.75oz
+   aftershave/soap-commander-fortitude | verified | Soap Commander | Fortitude
+   unverified/aftershave/alum-block-then-dr-jon-s-1803-splash | unverified | None | None
+   unverified/aftershave/lucky-tiger-then-dr-jon-s-1803 | unverified | Lucky Tiger | None
+   unverified/aftershave/lucky-tiger-then-dr-jon-s-1803-u-mrtooniceguy-booster | unverified | Lucky Tiger | None
+   unverified/aftershave/barrister-and-mann-sasg-esera | unverified | Barrister and Mann | None
+   unverified/aftershave/barrister-mann-sag-esera | unverified | Barrister and Mann | None
+   unverified/aftershave/black-ship-grooming-calypso-39-s-curse-aftershave | unverified | None | None
+   unverified/aftershave/blackship-calypso-s-curse | unverified | None | None
+   unverified/aftershave/krampert-s-finest-80-below | unverified | Krampert's Finest | None
+   aftershave/barrister-and-mann-saguesera | verified | Barrister and Mann | Saguesera
+   aftershave/truefitt-hill-1805-shaving-cream | verified | Truefitt & Hill | 1805 Shaving Cream
+   aftershave/strike-gold-shave-murray-hill-1775 | verified | Strike Gold Shave | Murray Hill 1775
+   aftershave/dr-jon-s-1803 | verified | Dr. Jon's | 1803
+   aftershave/barrister-and-mann-saguesera-balm | verified | Barrister and Mann | Saguesera
+== fragrance: 5686 entries, 1 TFS-brand/id matches
+   unverified/fragrance/tcheon-fung-sing-vecchia-torino-edp-sample | unverified | None | None
+-- fragrance name hits (any brand):
+   unverified/fragrance/beaufort-1805-tonnerre | unverified | None | None
+   unverified/fragrance/bon-parfumeur-803-sea-spray-ginger-and-patchouli | unverified | None | None
+   unverified/fragrance/clean-masculine-and-comforting-without-being-dated-bright-citrus-opens-the-scent | unverified | None | None
+   unverified/fragrance/crucellas-and-co-agua-de-kolonia-1800-legitima-kolonia | unverified | None | None
+   unverified/fragrance/crusellas-1800-eau-d-orange | unverified | None | None
+   unverified/fragrance/decided-that-caswell-massey-number-six-is-complementary-of-the-1805 | unverified | None | None
+   unverified/fragrance/dsh-upcycl-solar-rays-no-801-vdp | unverified | None | None
+   unverified/fragrance/eau-d-orange-1800 | unverified | None | None
+   unverified/fragrance/eg380-cl-t-edc-fof | unverified | None | None
+   unverified/fragrance/eg380-tea-time-eau-de-th | unverified | None | None
+   unverified/fragrance/tcheon-fung-sing-vecchia-torino-edp-sample | unverified | None | None
+   unverified/fragrance/truefitt-hill-1805-cologne-sample | unverified | None | None
+   unverified/fragrance/victorinox-swiss-army-125-years-your-companion-for-life-edt | unverified | None | None
+   unverified/fragrance/xerjoff-torino21 | unverified | None | None
+   fragrance/saponificio-varesino-80th-anniversary | verified | Saponificio Varesino | | 80th Anniversary
+   unverified/fragrance/victorinox-swiss-army-forest-16-30 | unverified | None | None
+   unverified/fragrance/moonalisa-mother-s-milk-comforting-blend-of-farm-fresh-almond-milk-and-a-touch-o | unverified | None | None
+   unverified/fragrance/truefitt-and-hill-1805 | unverified | None | None
+   fragrance/bon-parfumeur-801-sea-spray-cedar-and-grapefruit | verified | Bon Parfumeur | 801 Sea Spray Cedar and Grapefruit

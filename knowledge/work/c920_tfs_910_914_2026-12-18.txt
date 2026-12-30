@@ -1,0 +1,159 @@
+Evidence note — (910)/(911)/(912)/(913)/(914) TFS loose ends
+Run 2026-12-18 ~19:06 CST (learner run)
+
+THREAD: the five TFS leads spun off the 15:06 run — (910) Calypso launch date,
+(911) Vecchia Torino EdT retail check, (912) Paola Barile granddaughter vs
+niece, (913) TFS 5.11 fragrance, (914) Torino Forti Sensazioni pair — plus
+standing store watches (478)/(756)/(e).
+
+METHOD NOTE (new, reusable): La Barbería product pages embed the full
+PrestaShop product JSON in a `data-product` attribute (HTML-escaped). It
+carries `date_add` (listing creation), `date_upd`, `reference`, `quantity`,
+`availability_message`, and the cover `id_image`. `date_add` is a RETAILER
+listing date, not the maker's launch date — but for pairs created minutes
+apart it pins the listing session, and across products the image-id order
+tracks `date_add` exactly (see table below), so the sequence is a reliable
+relative chronology. Raw pages saved to knowledge/work/c920_lb_*_2026-12-18.html.
+
+RETAILER DATE_ADD / IMAGE-ID TABLE (all La Barbería, live 2026-12-18 ~19:06 CST):
+- Barbose Sera cream (1460): date_add 2023-11-08 09:34:10, image 4000, ref 00674, qty 1, In Stock
+- Torino Forti Sensazioni AS (1600): date_add 2025-06-24 08:34:29, image 4198, ref TFS-FSZ, qty 1, In Stock, EAN 8004214002487
+- Torino Forti Sensazioni soap (1602): date_add 2025-06-24 08:53:42, image 4200, ref TFS-FSZ-SP, qty 1, IN STOCK, EAN 8004214002470
+- Calypso soap (1741): date_add 2026-06-27 13:40:37, image 4454, ref (blank), qty 2, In Stock, EAN 8004214002692
+- Calypso AS (1743): date_add 2026-06-27 14:00:43, images 4455/4456, ref (blank), qty 1, In Stock, EAN 8004214002708
+- 5.11 soap (1785): date_add 2026-11-20 13:04:14, image 4572, ref J-TFS-5.11, qty 0, Out-of-Stock, EAN 8004214002715
+- 5.11 AS (1786): date_add 2026-11-20 13:25:34, images 4573/4574, ref L-TFS-5.11, qty 1, In Stock, EAN 8004214002722
+
+(910) RESOLVED — Calypso first listed 2026-06-27 [catalog]: soap + AS created
+20 minutes apart (13:40 / 14:00), one listing session; image ids 4454–4456 sit
+between the Torino pair (4198/4200, Jun 2025) and the 5.11 pair (4572–4574,
+Nov 2026), confirming the (910) lead's image-id reasoning. Wayback route
+EXHAUSTED: CDX for both Calypso product URLs returns validated-empty `[]`
+(HTTP 200, uncollapsed for the soap; B&M-homepage control in the same batch
+returned real captures) — zero Wayback captures exist; the launch date cannot
+be narrowed from the archive. Second retailer: NONE — TESC's TFS soap list
+(Annuendo, Ciotola Rossa, Domino P-671, Kathmandu, Mattino, Pomeriggio, Sera,
+Credenal, Stupefacente, YOLO) carries no Calypso; web search finds only La
+Barbería. Dataset: still ZERO genuine TFS Calypso rows (full-corpus 'calypso'
+census this run: 1,502 posts / 90 authors, ALL false positives — ATT Calypso
+razors, Black Ship Calypso's Curse, B&M Calypsos, song lyrics). Scent copy:
+fresh citrus/tropical, "Mediterranean-inspired", soft soap / hard cream;
+"Collection: Calypso". Cite as "first listed 2026-06-27 (La Barbería)" with
+the retailer-date caveat — a TFS launch earlier elsewhere is not excluded,
+but no other retailer or dataset use exists.
+
+(911) RESOLVED — Vecchia Torino is TWO products, neither an EdP/EdT [catalog]:
+Parfumo (both pages source-backed & verified, submitted by WiB):
+- Vecchia Torino (Dopobarba) — released 2018, discontinued. Notes:
+  citrus/galbanum/spices top; red blossoms/violet/white blossoms heart;
+  amber/woody base.
+- Vecchia Torino (Acqua di Colonia) — LIMITED EDITION, released 2018,
+  discontinued. Same note pyramid; floral-sweet, projection above average.
+CENSUS CORRECTION to the 15:06 run: the footprint is FIVE posts / 3 authors,
+not one row — the 15:06 census counted only the "EdT" fragrance string:
+  2018-09-30 ChrisVanMeer (notes: soap + AS "Tcheon Fung Sing - Vecchia Torino")
+  2020-06-01 OllieCMK (soap "Vecchia Torino by Tcheon Fung Sing")
+  2020-06-19 ChrisVanMeer (notes: AS)
+  2021-12-07 Teufelskraft (soap sample + fragrance "TFS - Vecchia Torino EdT (sample)")
+  2022-06-16 Teufelskraft (fragrance "Tcheon Fung Sing - *Vecchia Torino* - EdP sample")
+Fold rules: poster's "EdT"/"EdP" labels = the Acqua di Colonia (the only
+wearable format; no EdP/EdT ever existed) — route both fragrance rows to an
+Acqua di Colonia fragrance entry, never an EdP/EdT entry. Soap + AS entries
+owed (soap 3 posts/3 authors, AS 2 posts/1 author — ChrisVanMeer twice, both
+in notes fields). The unverified fragrance cluster "Vecchia Torino EdP sample"
+should be re-pointed, not promoted as EdP. Related census: Corte Sabauda /
+Sotto la Mole = exactly ONE dataset post (ChrisVanMeer 2019-06-06 notes:
+pre-shave + soap "Sotto La Mole"); ZERO "Corte Sabauda" rows — the 70th
+anniversary scents are barely in the data (the B&B Sep 2021 "Torino Forti
+Sensazioni Corte Saubada 70th Anniversary after shave" string is a forum
+post, not a dataset row).
+
+(912) RESOLVED (duplicate of resolved c4-narrow-465) — GRANDDAUGHTER [catalog]:
+The 15:06 run re-opened this from the stale Nov 22 lineages.md line ("niece
+Paola Barile"); the Nov 27 run (c4-narrow-465) had already resolved it. This
+run re-verified with a FOURTH source: The Razor Company TFS brand page
+(therazorcompany.com/collections/tcheon-fung-sing, live): "passed the reins
+to his daughter Gabriella Tcheon, and subsequently his granddaughter Paola
+Barile who makes the soaps today." The same maker-supplied "About TFS" text
+appears verbatim at TESC (multiple crawls), B&B Divino thread 561844
+("now his grand-daughter, Paola Barile runs the operation"), and Nordic
+Shaving (per the Nov 27 run). The ONLY "niece" source remains Sharpologist's
+Classic Almond review (reviewer paraphrase). Verdict stands: GRANDDAUGHTER,
+maker-copy reading, established-with-caveat. The Nov 22 lineages.md line is
+annotated this run so it is not re-opened a third time.
+
+(913) RESOLVED (negative) — NO standalone 5.11 EdP/EdC exists [catalog]:
+No 5.11 fragrance anywhere: no Parfumo entry (search returns nothing), no
+Fragrantica entry, no retailer listing beyond La Barbería's soap + AS lotion.
+ScentVerdict's brand-page prose ("the layered fruit and spice of 5/11") is
+its aftershave-splash entry counted among the 14 "perfumes" — ScentVerdict
+states its fragrance selection "includes alcohol aftershave splashes, Eau de
+Parfum and Cologne", so 5/11's presence in the 14 is the AS lotion, not a
+wearable EdP/EdC. (The ScentVerdict 14-perfume list page itself is
+JS-rendered; curl hit Cloudflare and the text fetch lists no names — the
+list was not enumerable this run.) Catalog: NO 5.11 fragrance entry owed.
+BONUS (harvest queue): 5.11 pair listed Nov 20, 2026 (soap 13:04, AS 13:25,
+one session); soap EAN 8004214002715, AS EAN 8004214002722; soap sold out
+within ~3 weeks (qty 0, date_upd 2026-12-11; the 15:06 run watched the flip
+happen live Dec 18), AS still in stock (qty 1).
+
+(914) REFINED — Torino Forti Sensazioni pair: scent predates the listing [catalog]:
+La Barbería pair listed 2025-06-24 (AS 08:34, soap 08:53, one morning
+session); soap bergamot/orchid/woods €15.90, AS fresh floral & woody €15.50;
+EANs soap 8004214002470, AS 8004214002487. But the scent is OLDER than the
+listing: Thirsty Badger's Shaving Fragrance Homages page lists "Torino Forti
+Sensazioni 2021" as the TFS homage to Calvin Klein CK One, and B&B Sep 2021
+GRUME has "Tcheon Fung Sing Torino Forti Sensazioni Corte Saubada 70th
+Anniversary after shave" — so "Torino Forti Sensazioni" was the TFS line
+prefix on the 70th-anniversary sets (geekhub: TFS "expanded the company
+name's abbreviation (TFS) as 'Torino Forti Sensazioni,' that is, 'Turin,
+Strong Sensations'") AND a standalone scent dated 2021. The 2025 pair's
+pyramid (bergamot/orchid/woods) differs from Corte Sabauda's (mint/citrus;
+lily of the valley/patchouli/vetiver; sandalwood), so the pair is the 2021
+scent in current retail, not the anniversary scent re-listed. _curunir's
+2023-11-26 dataset row (soap field, bare "Tcheon Fung Sing - Torino Forti
+Sensazioni", note praising the fragrance) = the same 2021 scent, pre-dating
+the La Barbería listing by ~19 months. Second retailer: NONE (TESC's TFS
+list has no Torino Forti Sensazioni). Harvest verdict stands: soap + AS
+entries owed for the (484) decision, dated "scent attested 2021; La Barbería
+listing 2025-06-24 (not a launch)". AS copy adds a third "since 1945" voice
+("Made in Turin by Tcheon Fung Sing (since 1945)") — the 1946
+established-with-caveat stands; retailer copy splits 1945/1946.
+
+WATCHES (live products.json, 2026-12-18 ~19:06 CST, all HTTP 200; raw feeds
+knowledge/work/c920_watches/; diff script c920_watchdiff_2026-12-18.py):
+- (478) B&M — ONE FLIP: Seville Aftershave Splash True -> False (sold out),
+  $24.99; 90 products, any-avail 46 -> 45. Spice splash still sold out;
+  Ubrique splash AVAILABLE $24.99; Lavanille sample (shaving-soap-sample-
+  lavanille) available:true.
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four "To Be
+  Discontinued" titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle — handles *-eau-de-toilette), all variants available:true, $70/2 oz.
+  Stall ~8+ weeks. (Method note: the bare handles "admiral"/"envoi" etc.
+  return ABSENT from the avail() map — the real handles carry the
+  -eau-de-toilette suffix; the diff's "0 changes" is the authoritative
+  no-change signal, verified by direct title read this run.)
+- (756) Stirling — NO CHANGE: 850 products, any-avail 823, zero flips.
+  Goron Spice unchanged (soap/splash/balm/EdT in stock; bath soap sold out);
+  Liguria bath still sold out; Peffercorn all 5 formats in stock;
+  Rejuvenation bath still sold out.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17).
+
+NEW LEADS: (917) Vecchia Torino soap + AS + Acqua di Colonia entries owed
+for the (484) harvest decision (soap 3 posts/3 authors, AS 2 posts/1 author,
+Colonia 2 fragrance rows/1 author, all Teufelskraft samples); (918) TFS 5.11
+pair EANs/dates for the harvest queue (soap ...2715 sold out, AS ...2722 in
+stock; listed Nov 20, 2026); (919) 5.11 soap sell-through — sold out within
+~3 weeks of listing (watch the AS for the same); (920) PrestaShop date_add
+as a launch proxy — validate against a known launch (75th pair date_add vs
+its 2021 launch; does La Barbería's date_add track first listing or a
+re-listing?); (921) TFS "since 1945" third voice (La Barbería AS copy) vs
+the 1946 established-with-caveat — retailer copy split, no action unless a
+maker source surfaces; (922) ScentVerdict 14-perfume TFS list enumeration
+(JS-rendered; live-browser route) — which 14 titles, and is Vecchia Torino
+Colonia among them?
+
+METHOD NOTE: an unquoted "B&M" argument in a shell diff call backgrounds the
+command at the "&" — quote it or use "BM" as the label. (Bit the 15:06 run;
+this run's diff script avoided it.)

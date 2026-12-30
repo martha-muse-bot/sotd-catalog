@@ -1,0 +1,535 @@
+corpus rows: 242991
+max thread_date: 2026-12-20
+
+== brush-field B12: 228 rows, 24 authors
+  first: 2019-05-28  last: 2026-12-14
+  years: [('2019', 4), ('2021', 146), ('2022', 32), ('2023', 23), ('2024', 9), ('2025', 5), ('2026', 9)]
+  authors: [('Ramjet615', 40), ('el_charminman', 36), ('EH52', 35), ('BourbonInExile', 13), ('Letitroll13', 13), ('rocksalt131', 12), ('Mr_OneMoreTime', 10), ('Zimora', 10)]
+  top strings:
+      36  '[Declaration Jefferson Nebula B12 28mm](https://i.imgur.com/tLGrJY8.mp4)'
+      33  'Prometheus Handcrafts x Declaration Grooming B12 26mm'
+      13  '3Dogwood w/ DG B12 Butterscotch  2 Band Badger'
+      11  'Dogwood w/ DG B12 Butterscotch  2 Band Badger'
+       9  'Declaration Jefferson B12 &quot;Illusive&quot;'
+       8  'Dogwood Declaration  3D Printed B12 Silver tip Badger'
+       7  'DG Illusive B12'
+       6  'Bristle Brushwerks B12 Hucklaration'
+       5  'Declaration Grooming B12 &quot;Vast(er)&quot; 28mm'
+       5  '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)'
+       5  'Declaration Grooming B12 28mm'
+       4  'Kent B12 Silvertip'
+       3  'Declaration Grooming 28mm B12'
+       3  'Declaration Grooming B12 28mm courtesy r/thebruhestmoments'
+       3  'Declaration Grooming &quot;Magic Hour&quot; Jefferson B12'
+  descriptors: [('28mm', 73), ('26mm', 37), ('2 band', 24), ('silvertip', 4), ('gel', 1), ('scritch', 1)]
+
+== brush-field B13: 1328 rows, 54 authors
+  first: 2021-07-09  last: 2026-12-05
+  years: [('2021', 362), ('2022', 406), ('2023', 289), ('2024', 170), ('2025', 65), ('2026', 36)]
+  authors: [('truebill47', 257), ('WheezySoul', 127), ('WudULikADrinkPackage', 96), ('35048467', 85), ('sgrdddy', 70), ('nonsenseofsight', 66), ('Ramjet615', 58), ('InfernalInternal', 55)]
+  top strings:
+     257  'Dogwood hybrid / Declaration B13 28mm'
+      85  'Dogwood Handcrafts - Good Gully - B13'
+      72  'DG B13'
+      64  'Dogwood 28mm B13 Aurora'
+      64  'Declaration Grooming Fae B13 Washington'
+      44  'Prometheus Handcrafts handle with 26mm Declaration Grooming B13 Knot'
+      31  'Dogwood Declaration Grooming B13 26mm'
+      31  'Declaration 28mm B13 Jefferson ‘Maul’'
+      28  '[Dogwood Handcrafts 28mm Declaration Grooming B13](https://i.imgur.com/cewplmg.jpeg)'
+      25  'Declaration 28mm B13 Jefferson Blood Cabbage'
+      23  'Wolf Whiskers Custom LJ 28mm Declaration B13'
+      22  'Declaration Grooming B13'
+      17  'Wolf Whiskers LJ w/ 28mm DG B13'
+      15  'Declaration Grooming B13 Butterscotch Jefferson'
+      15  'Declaration Grooming   Butterscotch B13 Badger'
+  descriptors: [('28mm', 642), ('hybrid', 321), ('26mm', 119), ('24mm', 3), ('fan', 2)]
+
+== brush-field B14: 1132 rows, 61 authors
+  first: 2017-01-19  last: 2026-12-16
+  years: [('2017', 3), ('2020', 4), ('2021', 47), ('2022', 471), ('2023', 180), ('2024', 207), ('2025', 134), ('2026', 86)]
+  authors: [('Marquis90', 190), ('wallygator88', 86), ('merikus', 80), ('EldrormR', 64), ('jeffm54321', 62), ('nickasimpson', 50), ('35048467', 50), ('Ramjet615', 49)]
+  top strings:
+     129  'Dogwood / DG B14 Mammoth yellow label release'
+      73  'Declaration Grooming B14 “Nebula”  Badger'
+      50  'Dogwood Handcrafts / Declaration B14'
+      45  "Dogwood Handcrafts 'Nemeta Gully' 28mm B14"
+      44  'Declaration 28mm B14 Jefferson Artisan’s Choice'
+      44  'Dogwood B14 Mammoth Yellow Label Release'
+      43  'Zenith B14 Boar 28mm'
+      41  'Dogwood Cadinsor Dune B14 24mm'
+      34  "Declaration Grooming - Artisan's Choice - B14"
+      34  'Dogwood Handcrafts 28mm Declaration B14'
+      24  'Declaration Grooming B14 Know It All'
+      23  'Declaration Grooming B14'
+      23  'Muninn Woodworks Amboyna Burl B14'
+      19  'Declaration Grooming *Know It All* 28mm B14 Badger Knot'
+      18  'Dogwood Tooth Fairy 26mm B14'
+  descriptors: [('28mm', 290), ('24mm', 45), ('26mm', 27), ('hybrid', 27), ('2 band', 22), ('fan', 3), ('30mm', 2)]
+
+== brush-field B15: 868 rows, 45 authors
+  first: 2022-03-20  last: 2026-12-18
+  years: [('2022', 277), ('2023', 247), ('2024', 158), ('2025', 118), ('2026', 68)]
+  authors: [('rocketk455', 150), ('gcgallant', 78), ('chronnoisseur42O', 75), ('truck_nuts', 68), ('InfernalInternal', 65), ('EldrormR', 64), ('Ramjet615', 62), ('Tetriside', 55)]
+  top strings:
+     101  'Summer Break DeMaranville B15'
+      78  'Zenith B15 (506 U/L) 27.5mm Boar'
+      76  'Declaration Grooming B15'
+      55  'Farvour Turncraft B15'
+      51  'Dogwood Handcrafts Coprolite B15'
+      50  'Zenith B15'
+      42  'Summer Break DeMaranville B15.'
+      32  'Zenith Olive Wood / B15 Boar'
+      27  'Billy Goat Brushworks 26mm Declaration B15'
+      17  'Billy Goat Brushworks 26mm DG B15'
+      17  '5DG B15 All Might True Form Washington  Badger'
+      16  'DG B15'
+      16  'Billy Goat Brushworks Amazon w/ 26mm DG B15'
+      15  'Dogwood Handcrafts/Briar Brushworks Hybrid  Declaration Grooming B15 Badger'
+      11  'Dogwood Coprolite B15'
+  descriptors: [('26mm', 85), ('28mm', 37), ('hybrid', 22), ('fan', 1), ('30mm', 1)]
+
+== brush-field B16: 756 rows, 31 authors
+  first: 2019-03-14  last: 2026-10-27
+  years: [('2019', 1), ('2022', 64), ('2023', 264), ('2024', 241), ('2025', 126), ('2026', 60)]
+  authors: [('frankieIVfingers', 129), ('putneycj', 73), ('Priusaurus', 72), ('OnionMiasma', 68), ('djundjila', 65), ('putneycj3', 56), ('jwoods23', 51), ('Crossan1983', 48)]
+  top strings:
+      74  'Dogwood Declaration B16 26mm'
+      64  'Dogclaration LG 2022 Mystery Brush (B16)'
+      38  'Zenith B16'
+      36  'Muninn Woodworks Weru Burl w/ 24mm B16 Badger'
+      34  'Dogwood Handcraft - Declaration Grooming B16'
+      32  'Zenith - B16 24mm Boar'
+      32  'Dogwood Handcrafts - Bone - 28mm B16'
+      30  'Declaration Grooming - Thaw Jeffington - 28mm B16'
+      29  "Summer Break Soaps 'Geneva' 28mm B16"
+      27  'Dogwood Declaration B16 28mm'
+      25  'Zenith B16 24mm'
+      25  'Dogwood Handcrafts - Sparkly Blue Translucent Reject - 28mm B16'
+      24  "Summer Break Soaps 'Geneva' B16  28mm"
+      23  'Zenith B16 24mm Boar'
+      23  'Declaration Grooming - Cream Jefferson - 28mm B16'
+  descriptors: [('28mm', 233), ('24mm', 143), ('26mm', 81), ('30mm', 21), ('fan', 2)]
+
+== brush-field B17: 42 rows, 14 authors
+  first: 2019-03-04  last: 2025-04-09
+  years: [('2019', 5), ('2020', 2), ('2022', 1), ('2024', 33), ('2025', 1)]
+  authors: [('oswald_heist', 8), ('benjammin_t_g', 5), ('souleater7173', 4), ('frankieIVfingers', 4), ('wolfpackncsu1', 4), ('InfernalInternal', 3), ('mpontiff', 2), ('EldrormR', 2)]
+  top strings:
+       7  'Declaration Grooming B17'
+       7  'Declaration Grooming Vaster w/ B17'
+       4  'Zenith B17 short scrubby boar'
+       4  'DG B17'
+       4  'Dogwood Handcrafts - E(Ph)er Ready 200T - 28mm B17'
+       3  'Zenith B17'
+       3  'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT'
+       2  'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT 26mm'
+       2  'Declaration Grooming *"Vast(er)"* Jefferson / B17'
+       1  'Zenith B17 #STUBBY'
+       1  'Declaration B17'
+       1  'Declaration Grooming B17 Jeffo "Scrooge"'
+       1  'U/shavinginCT B17 Pass Around'
+       1  'u/shavinginCT B17 Pass Around'
+       1  'Declaration B17 Jeffo "Magic Hour"'
+  descriptors: [('28mm', 4), ('26mm', 2)]
+
+== brush-field B18: 255 rows, 6 authors
+  first: 2024-11-01  last: 2026-12-17
+  years: [('2024', 19), ('2025', 188), ('2026', 48)]
+  authors: [('truebill47', 89), ('tsrblke', 71), ('brokenjaw622', 53), ('frankieIVfingers', 22), ('Gaidin23', 19), ('gilf187', 1)]
+  top strings:
+      89  'Dogwood hybrid / Declaration B18 28mm'
+      71  'Declaration Grooming LG 2024 Prize B18'
+      32  'Zenith 26mm B18 Boar'
+      22  'Declaration Grooming - Cold 2.0 Jeffington - 28mm B18'
+      21  'Declaration Grooming Blood Of Kings 28mm B18'
+      12  'Dogwood Handcrafts  Declaration B18 Badger'
+       5  'Dogwood Handcrafts Declaration B18 Badger'
+       1  'Declaration Grooming B18 DG Handle Two Band Badger'
+       1  'Dogwood Handcrafts Declaration B18 Badger $RESIN $TWOBAND'
+       1  'Dogwood Handcrafts - Declaration B18 Badger'
+  descriptors: [('28mm', 132), ('hybrid', 89), ('26mm', 32), ('two band', 1)]
+
+== brush-field B19: 0 rows, 0 authors
+
+== brush-field B20: 0 rows, 0 authors
+
+== (1017) "Summer Break Soaps SHD Badger" exact brush rows:
+  Mentioned_Videos 2020-06-01 | "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Prose Splash     ❧ General Notes / TL;DR  S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The Jefferson - Unicorn Bone (srs? uses) Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving 24mm Badger | Grizzly Bay Shire Revisited/Maggard 26mm SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger 28mm (3 uses) | Dogwood Handcrafts - Magic Silk B4 (5 uses) Post: Summer Break Soaps - Field Day | Declaration Grooming B5 Jefferson - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm      Gear Pic :: Video  ❧ General Notes / TL;DR  An old blade makes a return (fo... | Zenith B14 | Semogue 1305 (11 uses) Post: Lucky Tiger After Shave and Face Tonic (a sgrdddy classic) Fragran... | Declaration Grooming B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ 26mm Timberwolf | Omega 10049 Boar" | notes: Videos in this thread: [Watch Playlist &#9654;](http://subtletv.com/_rguitz5?feature=playlist) VIDEO|COMMENT -|- [http://www.youtube.com/watch?v=PNRtg0SwhME](http://www.youtube.com/watch?v=PNRtg0SwhME
+  chrismcshaves 2020-08-11 | 'Summer Break Soaps- Hastings w/ Maggard Razors 24mm SHD 2 band Badger' | notes: [SOTD 8-11-20](https://www.instagram.com/p/CDv70SIn3eV/?igshid=1g86gzg1t0at9) Got my Maggard 24mm SHD 2 band knot yesterday after USPS had it for ten days and squashed the box-that’s the way things ar
+  chrismcshaves 2020-08-15 | 'Summer Break- Hastings w/Maggard SHD 24mm' | notes: [SOTD 5-18-20](https://www.instagram.com/p/CD6uZx-HFr-/?igshid=18ez07q696p9w) Lather and Post: Summer Break- Cannonball! I’m getting the hang of this Badger. First positive experience that I can remem
+  BVsaPike 2020-09-01 | 'Summer Break Soaps Devaney 26mm SHD' | notes: [Sept. 2, 2020 - Clensing the Palate](https://i.imgur.com/AdRAhtv.jpeg)** Tried to cleanse the palate today with my first SOTD post Stagathon where the only thing I won was the reassurance that if thi
+  chrismcshaves 2020-09-02 | 'Summer Break Soaps Hastings w/Maggard 24mm SHD knot' | notes: [Tropical SOTD](https://www.instagram.com/p/CEphigqnPb-/?igshid=13dkw2igc9gdt) Lather/Post: Stirling Soap Co- Coconut Lime Soap and Splash A lot of inconsistent, up and down weather along with a trade
+  chrismcshaves 2020-10-05 | 'Summer Break- Hastings w/24mm Maggard SHD' | notes: SOTD Lather/Post: Declaration Grooming- Cuir Et Epices Demolished the kitchen yesterday. This shave was my reward and it was awesome with near BBS results. This tub is nearly done and I only have one 
+  chrismcshaves 2020-11-09 | 'Summer Break “Hastings” w/24mm Maggard SHD' | notes: [SOTD-9/9/20](https://www.instagram.com/p/CHYWmzwn5HS/?igshid=1x8ayv45msfxb) Getting bored with SOTD photos lately, so I tried something different that I’ve only used maybe twice before. Idk if I like
+  jeffm54321 2020-12-31 | 'Summer Break Soaps / Maggard SHD' | notes: Dec. 31, 2020**
+  jeffm54321 2021-01-01 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 1, 2021**
+  jeffm54321 2021-01-03 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 3, 2021** Yeah, I trickholed.
+  jeffm54321 2021-01-05 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 5, 2021**
+  jeffm54321 2021-01-10 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 10, 2021**
+  jeffm54321 2021-01-14 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 14, 2021**
+  jeffm54321 2021-01-17 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 17, 2021** I&#39;m a long time alum user. Not every day, but when I think of it, probably a few days a week. /u/iceblock4ever has been hyping up Osma versus &#39;generic&#39; alum for a minute, s
+  jeffm54321 2021-01-24 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 24, 2021**
+  jeffm54321 2021-03-05 | 'Summer Break Soaps / Maggard SHD' | notes: March 5, 2021**
+  jeffm54321 2021-03-09 | 'Summer Break Soaps / Maggard SHD' | notes: March 9, 2021**
+  jeffm54321 2021-03-13 | 'Summer Break Soaps / Maggard SHD' | notes: March 13, 2021**
+  jeffm54321 2021-03-16 | 'Summer Break Soaps / Maggard SHD' | notes: [March 16, 2021 - e m p t y](https://imgur.com/a/ST4Tf26)** If you&#39;ve never used the new Siliski soap base, it&#39;s one to check out. Load it heavy and get it sloppy wet and it&#39;s amazing.
+  jeffm54321 2021-03-19 | 'Summer Break Soaps / Maggard SHD' | notes: March 19, 2021**
+  jeffm54321 2021-03-22 | 'Summer Break Soaps / Maggard SHD' | notes: March 22, 2021**
+  jeffm54321 2021-05-02 | 'Summer Break Soaps / Maggard SHD' | notes: [May 2, 2021 - #makesotdphotosrealagain #stopglamorizingshaving](https://imgur.com/a/InHEyRe)
+  jeffm54321 2021-05-29 | 'Summer Break Soaps / Maggard SHD' | notes: May 29, 2021**
+  n1cho7as 2021-06-02 | 'Summer Break 26m SHD' | notes: June 2, 2021 - SOTN Boat Drinks!** Boat Drinks finally arrived yesterday! Great scent! Ive been anticipating this for about a year and I REALLY enjoy it. I love fruity scents and this one is a well ba
+  jeffm54321 2021-06-06 | 'Summer Break Soaps / Maggard SHD' | notes: June 6, 2021** Prom King is a dupe of Le Male. Translated to english that's The Male. /u/giganticsteps is a male, but not the male.
+  jeffm54321 2021-06-10 | 'Summer Break Soaps / Maggard SHD' | notes: June 10, 2021** Got Blugere in a week or two ago and was plotting where to use it....This&#39;ll do. Good stuff, i&#39;m about 2 years late to the party. I was curious about it when it came out, but w
+  nickasimpson 2021-06-18 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jun 18, 2021](https://i.imgur.com/32voa9f.jpg) Haven't shaved in almost 48 hours so needed to and figured I'd try my new brush. Love it! Frag will be used in the morning after my wife leaves for the 
+  nickasimpson 2021-06-20 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jun 20, 2021](https://i.imgur.com/kDCogXT.jpg) This scent reminded me exactly of an Orange Creamsickle
+  nickasimpson 2021-06-22 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jun 22, 2021** Trying something different and will continue to do it for the next week or so. Did ATG first then XTG. Seems to have worked out well.
+  DoctorRotor 2021-06-23 | 'Summer Break Soaps - Purple Gold - SHD - 28mm' | notes: [**June 23, 2021 - Wildcard Wednesday**](https://imgur.com/a/qrjALsH) ROTY** I have heard a lot about the legends of Wildcard Wednesday and while I did wonder whether I should go for something non-con
+  nickasimpson 2021-06-29 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jun 29, 2021](https://i.imgur.com/SDoten4.jpg) This SS Lupo 0.95 is a Karve killer for me
+  nickasimpson 2021-06-30 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jun 30, 2021**
+  n1cho7as 2021-06-30 | 'Summer Break 26m SHD' | notes: June 30, 2021 - SOTN Palmolive**
+  nickasimpson 2021-07-06 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 06, 2021**
+  nickasimpson 2021-07-07 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 07, 2021**
+  nickasimpson 2021-07-08 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 08, 2021**
+  n1cho7as 2021-07-08 | 'Summer Break 26m SHD' | notes: July 8, 2021 - SOTN BLVCK** Had around 5 days growth since my last shave. Probably couldve pulled out my rarely used OC E plate but I guess that can wait until the next long break between shaves. Firs
+  nickasimpson 2021-07-12 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jul 12, 2021](https://i.imgur.com/1WMNOtH.jpg)
+  jeffm54321 2021-07-12 | 'Summer Break Soaps / Maggard SHD' | notes: July 12, 2021**
+  nickasimpson 2021-07-17 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jul 17, 2021](https://i.imgur.com/m94pf42.jpg) Well I am not sure why I sat so long without buying this scent. Scent is great and wife approved. The razor works just as well as I remember. More to co
+  nickasimpson 2021-07-23 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 23, 2021** Cooler evenings and mornings lately so decided to use my favourite scent in the den
+  nickasimpson 2021-07-26 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 26, 2021**
+  nickasimpson 2021-07-27 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 27, 2021** I'm still absolutely enjoying this scent and very happy to have the trifecta. Still no wife complaints so calling it a win
+  nickasimpson 2021-07-27 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 27, 2021** I'm still absolutely enjoying this scent and very happy to have the trifecta. Still no wife complaints so calling it a win
+  nickasimpson 2021-07-27 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 27, 2021** I'm still absolutely enjoying this scent and very happy to have the trifecta. Still no wife complaints so calling it a win
+  nickasimpson 2021-07-28 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 28, 2021** Late Shave today due to a busy day. Around 40+ hours growth. For me, this razor is liking Nacet the best and then GSB and Permasharp. Will continue trying different ones to see how
+  nickasimpson 2021-07-30 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 30, 2021**
+  nickasimpson 2021-07-31 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 31, 2021** Love this scent. Also figured it was time for the Wolfman to come out. Still the too Razor in my den.
+  jeffm54321 2021-08-01 | 'Summer Break Soaps / Maggard SHD' | notes: Aug. 1, 2021** I mean it's day 1 so yes I've used the same thing every day this month.
+  nickasimpson 2021-08-25 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Aug 25, 2021**
+  nickasimpson 2021-08-28 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Aug 28, 2021**
+  nickasimpson 2021-09-02 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 02, 2021**
+  nickasimpson 2021-09-07 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 07, 2021**
+  nickasimpson 2021-09-12 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 12, 2021** I don't need more Balm so I'm going 🤞that there will be a splash release in the future.
+  jeffm54321 2021-09-12 | 'Summer Break Soaps / Maggard SHD' | notes: Sept. 12, 2021** wonderful products
+  nickasimpson 2021-09-18 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 18, 2021**
+  nickasimpson 2021-09-25 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 25, 2021** Late Shave today
+  nickasimpson 2021-09-27 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Sep 27, 2021**
+  nickasimpson 2021-10-04 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Oct 04, 2021**
+  nickasimpson 2021-10-05 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Oct 05, 2021](https://i.imgur.com/Q4CEgdn.jpg) Ever reuse a soap and think "fuck why didn't I kill this tub? It's amazing"? As soon as I started to apply Lather to my face, I had this thought.
+  jeffm54321 2021-10-11 | 'Summer Break Soaps / Maggard SHD' | notes: Oct. 11, 2021**
+  nickasimpson 2021-10-19 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Oct 19, 2021**
+  nickasimpson 2021-10-20 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Oct 20, 2021](https://i.imgur.com/Yy6rBxA.jpg) First use of this soap. Bought it scooped once. Off the tub and initial Lather I get bergamot very similar to Southern Witchcrafts Alchemist with a subt
+  jeffm54321 2021-11-28 | 'Summer Break Soaps / Maggard SHD' | notes: Nov. 28, 2021**
+  jeffm54321 2021-11-30 | 'Summer Break Soaps / Maggard SHD' | notes: Nov. 30, 2021** Cut myself shaving today. Razor flew out of my hand, hit the wall, bounced and hit the top of my hand and cut it, then bounced into the sink. smh
+  nickasimpson 2022-01-05 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jan 05, 2022](https://i.imgur.com/gXBdY0k.jpg) I get Cognac & Cuban Cigars scent from this as well as some root beer before lathering. Much better base than H&V imo
+  nickasimpson 2022-01-06 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jan 06, 2022**
+  n1cho7as 2022-01-20 | 'Summer Break 26m SHD' | notes: Jan. 20, 2022 - SOTN Shark Bite**
+  jeffm54321 2022-01-22 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 22, 2022**
+  jeffm54321 2022-01-25 | 'Summer Break Soaps / Maggard SHD' | notes: Jan. 25, 2022**
+  nickasimpson 2022-05-05 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 05, 2022**
+  nickasimpson 2022-05-09 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 09, 2022**
+  nickasimpson 2022-05-11 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 11, 2022**
+  nickasimpson 2022-05-13 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 13, 2022**
+  nickasimpson 2022-05-14 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 14, 2022**
+  nickasimpson 2022-05-17 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD May 17, 2022**
+  OBeardWanKenobe 2022-06-07 | 'Summer Break Soaps Alive handle with SHD 26mm knot.' | notes: [Day 7, r/Wetshaving Exclusive Day](https://imgur.com/a/mek5JxB) "Really, Stag again?" You may ask, followed by "that doesn't even have the exclusive tag". Well let's be honest, very few (if anybody) 
+  rocketk455 2022-06-12 | 'Summer Break Confidence B9a  #SHD #TWOBAND' | notes: June 12, 2022** I had slept on Two Kings until I picked up this sample for today. What an awesome scent. It also made me realize how lacking my den is in the rose department. I had nothing to pare wit
+  OBeardWanKenobe 2022-06-18 | 'Summer Break Soaps Alive with Maggards 28mm SHD knot' | notes: [Day 18, Small Business Day](https://imgur.com/a/bq5sLUZ) Frankly I'm shocked that you didn't list this one as Maggard Exclusive. Well, you can only possess so much knowledge about anything right? Wel
+  nickasimpson 2022-07-02 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: [Jul 02, 2022](https://i.imgur.com/X0b8253.jpg) i see /u/rocketk455 posting about Cannonball restock and with how dark and cool it is here today, I decided to use my Recess set that I won in a pif fro
+  nickasimpson 2022-07-04 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 04, 2022**
+  n1cho7as 2022-07-27 | 'Summer Break 26m SHD' | notes: July 27, 2022 - SOTN Peaches and Cognac**
+  nickasimpson 2022-07-30 | "Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb" | notes: SOTD Jul 30, 2022**
+  n1cho7as 2022-08-03 | 'Summer Break 26m SHD' | notes: Aug. 3, 2022 - SOTD AA Sonder 3** I am really glad I went with sonder for this august. Its a great summer scent Have a great day and shaves all #MammothMafia
+  n1cho7as 2022-08-04 | 'Summer Break 26m SHD' | notes: Aug. 4, 2022 - SOTN AA Sonder 4** The progress was a bit rough the first few days but the last two have been much better. Hopefully I will be very comfortable with it by the end of the week. Have a gr
+  n1cho7as 2022-08-06 | 'Summer Break 26m SHD' | notes: Aug. 6, 2022 - SOTN AA Sonder 6** Ended up cutting my top lip...ironically not because I was actually shaving but because I accidentally grazed my lip with the blade. Was in a bit of a rush and it was
+  n1cho7as 2022-08-07 | 'Summer Break 26m SHD' | notes: Aug. 7, 2022 - SOTD AA Sonder 7** Easy sunday shave... have a great day and shaves all #MammothMafia
+  jeffm54321 2022-08-08 | 'Summer Break Soaps / Maggard SHD' | notes: Aug. 8, 2022**
+  jeffm54321 2022-08-11 | 'Summer Break Soaps / Maggard SHD' | notes: Aug. 11, 2022**
+  n1cho7as 2022-08-12 | 'Summer Break 26m SHD' | notes: Aug. 12, 2022 - SOTD AA Sonder 12** Taking this show on the road...will be in southern california on a family trip this coming week. Will have to bring my set up with me but wont have stuff like my fa
+  n1cho7as 2022-08-23 | 'Summer Break 26m SHD' | notes: Aug. 23, 2022 - SOTD AA Sonder 23** Late post but a much smoother shave then yesterday&#39;s. Also had to be careful around a few pimples. Its been awhile on the terrible diet because of vacation. Hav
+  n1cho7as 2022-08-24 | 'Summer Break 26m SHD' | notes: Aug. 24, 2022 - SOTN AA Sonder 24** Quick and easy late night shave so I can sleep in a bit more. Have a great day and shaves all. Coming up on the final week #MammothMafia
+  n1cho7as 2022-08-25 | 'Summer Break 26m SHD' | notes: Aug. 25, 2022 - SOTD AA Sonder 25** The next few days should hopefully cooldown a bit. Have a great day and shaves all #MammothMafia
+  OBeardWanKenobe 2022-09-12 | 'Summer Break Soaps x House of Mammoth Alive with 28mm SHD' | notes: Sept 12, 2022 Hadn't post since AA was over. But this is a special event, as we remember u/OnionMiasma's sister. Thankfully, I haven't lost anybody close to this terrible situation, and I can't begin 
+  sahenders 2022-12-25 | 'Summer Break Soaps *Hopper* 28mm Boti SMF SHD Knot' | notes: [Dec 25, 2022 - Bad Santa and His Scoundrel Reindeer](https://i.imgur.com/ISKruOW.jpeg)** After a long night of gift giving even Santa has to kick back and have some fun. Even his reindeer are up to n
+  sahenders 2022-12-26 | 'Summer Break Soaps *Hopper* 28mm Boti SMF SHD Knot' | notes: [Dec 26, 2022 - Santa Noir](https://i.imgur.com/KXLSJ2x.jpeg)** A Santa Noir trifecta kind of morning... \#mammothmonday
+  sahenders 2022-12-27 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Dec 27, 2022 - Tea Tuesday: TNeV](https://i.imgur.com/H3sYMiz.jpeg)** Thé Noir et Vanilla and Black Watch was a nice pairing. \#teatuesday
+  sahenders 2023-01-02 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Jan 2, 2023 - New Year, Fú Dào ](https://i.imgur.com/a4fHA1c.jpeg)** First shave of the new year, and Fú Dào is such a wonderful scent to start it off. It took a couple uses to really appreciate, and
+  sahenders 2023-01-23 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Jan 23, 2023 - Happy Lunar New Year](https://i.imgur.com/mr5mVjS.jpeg)** To celebrate the Lunar New Year, Fú Dào is a beautiful, unique scent that elevated my Monday morning. \#mammothmonday
+  sahenders 2023-02-16 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Feb 16, 2023 - Archaeology Day](https://i.imgur.com/bpgL1S8.jpeg)** I dug this set out from the bottom of my den, and I'm not even sure why it had been relegated there. I really like the way the scen
+  sahenders 2023-02-23 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Feb 23, 2023 - Mardi Gras | Ash Wednesday](https://i.imgur.com/0ew8YfP.jpeg)** Funny Valentine, with it's name harkening back to that famous jazz standard and the almost gourmand strawberry and cogna
+  sahenders 2023-04-26 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Apr 26, 2023 - Here Be Dragons](https://i.imgur.com/WO72nPt.jpeg)** The Drakkant+ (or 'Dragon Edge') is a great shaver, but the the Gillette Platinum blade that had been doing so well, just fell off 
+  chronnoisseur42O 2023-07-04 | 'Summer Break Soaps DG B9A #SHD' | notes: \[July 4, 2023 – LG 4: April Showers Bring May Flowers\](https://imgur.com/mmntxTS.jpg)** Lovely spring bouquet and scents today starting with the lovely APR lavioletta. A very floral, lavender and vi
+  chronnoisseur42O 2023-07-04 | 'Summer Break Soaps DG B9A #SHD' | notes: [July 4, 2023 – LG 4: April Showers Bring May Flowers](https://i.imgur.com/mmntxTS.jpg)** Lovely spring bouquet and scents today starting with the lovely APR lavioletta. A very floral, lavender and vi
+  sahenders 2023-07-14 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [**Jul 14, 2023 - Frigid Friday**](https://i.imgur.com/qhVvgdw.jpeg) Here at Luther Corp. we pride ourselves in developing novel methods of neutralizing new and increasingly more powerful threats to h
+  Ramjet615 2023-07-22 | 'Summer Break Soaps  SHD  Badger' | notes: [Jul. 22, 2023](https://i.imgur.com/fW10l3Z.png)** Leg Day used to mean something completely different….. Researching “berries” leads me to discover a LOT of possibilities…. But, KISS principles alway
+  Ramjet615 2023-08-25 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Aug. 25, 2023](https://i.imgur.com/puCULIQ.jpg)** Really nice “mix and match” shave this morning. I’m looking forward to seeing the grandkids this weekend. We are in the middle of a flurry of birthda
+  Ramjet615 2023-09-05 | 'Summer Break Soaps Naper SHD  Badger' | notes: Sep. 5, 2023** Great shave after the long weekend. Enjoy the short week ahead Shared from [My Shave Den for iOS](https://apps.apple.com/app/1581646387)
+  Ramjet615 2023-09-19 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Sep. 19, 2023](https://i.imgur.com/EA9otic.png)** Torchwood Tuesday…. :-) This was the first APR scent I fell in love with. It’s dry, woody and amazing. The “closest” thing to this in my den is Catti
+  sahenders 2023-09-19 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Sep 19, 2023 - Sample September: Entropy Man](https://i.imgur.com/PFriRph.jpeg)** A tobacco-scented line up today made for a pleasant shave.
+  Ramjet615 2023-09-27 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Sep. 27, 2023](https://i.imgur.com/eXJXolD.png)** Homecoming season is usually the month of October…. What do you remember most about your “Homecoming” events in school? 3 passes. Over shaved a bit o
+  sahenders 2023-10-02 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: Oct 2, 2023 - Milksteak Monday: Delta-V** Delta-V is a fresh, unobtrusive scent perfect for mornings when you just want something light. My wife also complimented it this morning.
+  sahenders 2023-10-19 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: [Oct 19, 2023 - Dramatic Point-of-Views Framed from Behind](https://i.imgur.com/BDFeaCU.jpeg)** The scents today have both gin and juniper, so they are slightly on theme.
+  sahenders 2023-10-25 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot' | notes: Oct 25, 2023 - Autumn Cabin** First use of Autumn Cabin was excellent. My daughter said it best this morning, "I don't know what that scent is, but it smells *good*!"
+  Ramjet615 2023-11-20 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Nov. 20, 2023](https://i.imgur.com/T0XWKBR.png)** I should be using this in a cruise this week…. But, life happens, and thank goodness for trip insurance. Today marks the Anniversary of the release o
+  Ramjet615 2024-03-01 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Mar. 1, 2024](https://i.imgur.com/mUUDnK6.png)** I initially thought I would choose a winner based upon how many soaps I own from that artisan, or how much I enjoyed the scent. Then someone pointed o
+  sahenders 2024-03-19 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Badger Knot' | notes: [Mar 19, 2024 - MM24 10th Match-Up: NO vs. DG](https://i.imgur.com/VGKSkNi.jpeg)** This match up could go either way. For #teatuesday I had both TNeV and Chaotic Neutral lined up for today, and ultima
+  chronnoisseur42O 2024-06-01 | 'Summer Break Soaps B9A #SHD' | notes: \[June 1, 2024 – LG 1: Bonjour, Lather Games\](https://imgur.com/jcYSapy)** WSDB had a hiccup, so write up take two, FFS. Let’s just say I probably could have gotten a better shave today using a chees
+  raymoonie 2024-06-02 | 'Summer Break Soaps handle with DG B11 Knot #FRANKENBRUSH #SHD' | notes: \[June 2, 2024 – Lather Games – deux\](https://i.imgur.com/FczDYtY.jpg)** A lovely shave and a lovely cut on the neck. To be fair I was rushing. My nautical theme is \[Trade Winds\]([https://en.wikipe
+  BVsaPike 2024-06-03 | 'Summer Break Soaps "Devaney" 26mm w/ Maggard SHD' | notes: [June 3rd 2024 - Where's the Beef?](https://i.imgur.com/cxXD7LX.jpeg) * * * * * * * Brew: Onyx Coffee Lab x Pull & Pour - Anhydrobiosis 9% Ethiopia Halo G1 Washed Not too much to say about today's sha
+  sahenders 2024-06-07 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Badger Knot' | notes: [LG24-07: Vetiver You Want](https://i.imgur.com/GaTb3Eb.jpeg)** Oh, Vetiver! How do I love thee. Let me count the ways. Dirtyver, Hallows, and Encre Noire are a vetiver power trio. For today's challen
+  PhilosphicalZombie 2024-06-11 | "Summer Break Soaps - Blue Swirled Without Name, 26mm Maggard Maggard's Razors SHD Badger Knot #FRANKENBRUSH" | notes: [**2024-06-11 April Showers Bring May Flowers**](https://imgur.com/PdiQy8a) Color Coordinated Scheme:** Going for the "non-monchromatic" color matching scheme...judges do the judging thing and let me 
+  Crossan1983 2024-06-14 | 'Summer Break Soaps - Boti NC #FRANKENBRUSH #SHD' | notes: [LGSOTD 14-Jun-24](https://imgur.com/a/ZgjWEBq) [Frigid Friday](https://imgur.com/a/CIqhyJJ) God damn, what in the hell was that! I've struggled with what I considered to be an extreme cold before (B&
+  PhilosphicalZombie 2024-07-04 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2024-07-04** Angora soaps was an artisan that retired around late 2021 or early 2022. I always loved their "mascot" or emblem. It was a white cat with [Heterochromia](https://www.mountsinai.org/health
+  PhilosphicalZombie 2024-07-20 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2024-07-20 Take care and have a good one.
+  StopTheHumans 2024-08-02 | 'Wild West Brushworks w/ Maggard SHD 24mm fan know | Summer Break Steinauer 26mm Zenith Boar' | notes: SOTD 08.02.24 Be well!
+  PhilosphicalZombie 2024-09-08 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2024-09-08 This was Dr. Jon's first and only attempt at a "blue" scent. This was a short run aimed at getting feed back on it. It leans a little heavy on mint for a blue in my opnion but still is a gr
+  PhilosphicalZombie 2024-09-14 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2024-09-14** History 101 is still one of my favorite leathery scents: smoke, leather, spice, tobacco, earth, gunpowder, and sawdust. Take care and have a good one.
+  PhilosphicalZombie 2024-09-18 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2023-09-18** Nothing like the smell of corn chips and dew in the morning! Take care and have a good one.
+  PhilosphicalZombie 2024-10-20 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2024-10-20** Take care and have a good one.
+  PhilosphicalZombie 2024-11-18 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2024-11-18** Take care and have a good one.
+  2SaintsDude 2024-11-26 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: Nov 26, 2024** Ya’ll have a good day. $Discord
+  sahenders 2024-12-09 | 'Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Badger Knot' | notes: Dec 9, 2024 - Mammoth Monday: Serious Santa** These scents are a vibe. Such a great shave!
+  Ramjet615 2025-02-04 | 'Summer Break Soaps Naper SHD  Badger' | notes: Feb. 4, 2025** Great Tuesday Shave. Be kind to each other. Shared from [My Shave Den for iOS](https://apps.apple.com/app/1581646387)
+  PhilosphicalZombie 2025-02-05 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2023-02-05
+  PhilosphicalZombie 2025-03-01 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2025-03-01** Keep forgetting to get a picture of the brush! The Snap! 2.0 is a bit wicked I always pair it with a slightly less sharp blade. Also, happy anniversary to Summer Break Soaps and u/rocketk
+  Ramjet615 2025-04-04 | 'Summer Break Soaps Naper SHD  Badger' | notes: [Apr. 4, 2025](https://i.imgur.com/Jj6dJSW.jpeg)** Fougere Friday…. It’s been raining pretty hard and pretty steady for the past two days. Between the storms and the over active Nashville Emergency Wa
+  Ramjet615 2025-04-15 | 'Summer Break Soaps Naper SHD  Badger' | notes: Apr. 15, 2025** Tax Day = Vide Poche. Empty pockets…. Great floral scent. Base is thirsty and lathers with some difficulty. 2 passes. Easy peasy. Be kind to each other. Shared from [My Shave Den for i
+  PhilosphicalZombie 2025-05-25 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot' | notes: 2025-05-25** Take care and have a good one.
+  Ramjet615 2025-06-06 | 'Summer Break Soaps B11 SHD  Badger' | notes: Jun. 6, 2025** I don’t have a lot of Petrichor scents in my den. 3-4 sets, tops. One from Catie’s Bubbles, one from Declaration Grooming, and this one. But this one is incredibly special. It’s one of 
+  PhilosphicalZombie 2025-06-30 | 'Summer Break Soaps - Memphis, with 26mm Maggard Maggard Razors SHD Badger Knot  $FRANKENBRUSH' | notes: [**SOTD 2025-06-29** - Checkered Flag](https://imgur.com/a/sotd-2025-06-30-1nPqbF4) Today's Theme: Victory Lap** *Celebrate completing the Lather Games by shaving with all your favorite stuff. Take a 
+  Ramjet615 2025-07-04 | 'Summer Break Soaps Blue 26mm SHD Badger' | notes: Jul. 4, 2025** Grass cut. Ribs brined. Cherry Wood Chips soaked. Quick shave and shower before firing up the smoker. One of my many favorites from SBS. 2 passes, and I feel refreshed and ready to go. 
+  Ramjet615 2025-07-07 | 'Summer Break Soaps Blue 26mm SHD Badger' | notes: Jul. 7, 2025** Menthol Monday I have been cycling through my mentholated soaps since the Calendar turned to July. It has been hotter than Satan’s armpit all this month, and with all the rain we had in
+  Ramjet615 2025-07-28 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: Jul. 28, 2025** Menthol Monday Satan’s Taint Season is finally expected to end ON FRIDAY. That’s 31 days in a row with high temperatures above 90 degrees. This is the price we pay for only 4-6 weeks o
+  Ramjet615 2025-07-30 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: Jul. 30, 2025** Today marks the 80th anniversary of the sinking of the USS Indianapolis. If you’ve ever watched Jaws, Captain Quint was a survivor of the sinking and spoke about his experience. The sh
+  2SaintsDude 2025-09-12 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: SEPTEMBER 12, 2025** Shave Against Suicide - Big shout out to u/onionmiasma for letting me participate again this year. Ya’ll have a good one.
+  Ramjet615 2025-09-16 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: Sep. 16, 2025** Shaving with my most aggressive razor is sometimes “hit of miss”. Either I get a great BBS shave or I end up bloody and questioning my life choices. Today’s shave was a bit of both. I 
+  PhilosphicalZombie 2025-09-26 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2025-09-26** * * * * * * Take care and have a good one.
+  PhilosphicalZombie 2025-10-27 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2025-10-27 In Search of Week: Monsters - The Mummy, Mummies, and Cannibalistic Medicine.** In Search of:** Was an American syndicated televisions series which ran from 1977 - 1982 hosted by Leonard Ni
+  PhilosphicalZombie 2025-11-02 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2025-11-02 Late Post, Early Shave** Hope everyone had a good day.
+  Ramjet615 2025-11-05 | 'Summer Break Soaps Rimmington B11 SHD  Badger' | notes: [Nov. 5, 2025](https://i.imgur.com/Us9V5OW.png)** Happy Wednesday everyone. Today’s shave is from an Artisan that I have neglected lately. This was the first NO set, along with Plunder, that I picked 
+  Ramjet615 2025-11-07 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: [Nov. 7, 2025](https://i.imgur.com/UC9BV3h.png)** Happy Friday! Fougere Friday with Lavioletta. This is a light fougere and very approachable. Mrs. Ramjet615 even said that I smelled good this morning
+  PhilosphicalZombie 2025-12-20 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2025-12-20** Take care and have a good one.
+  Ramjet615 2026-01-05 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: Jan. 5, 2026** 1st Monday of 2026…. Great vegan base. Great barbershop scent. 2 passes. No negative alum feedback. Buckle up, buttercup… Shared from [My Shave Den for iOS](https://apps.apple.com/app/1
+  PhilosphicalZombie 2026-01-08 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2026-01-08** Take care and have a good one.
+  Ramjet615 2026-02-10 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: Feb. 10, 2026** Tobacconist Tuesday’s…. I keep forgetting to use Mammoth on Mondays…. 2 passes. Last shave for this blade. Shared from [My Shave Den for iOS](https://apps.apple.com/app/1581646387)
+  Ramjet615 2026-03-01 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: Mar. 1, 2026** I just realized that I will be “missing” the 7th/9th/11th/13th/15th shaves for this event. We will be on some Southern Caribbean Island, Tortola, Barbados, St. Lucia, Nevis…. I haven’t 
+  AdWorried2804 2026-03-04 | 'Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot $RESIN $SILVERTIP $SHD' | notes: March 04, 2026 – Trying to Kill a Tub Wednesday** I thought there were 2 shaves left in this tub of Almond Leather. I was wrong. There's still 2 shaves left and maybe more. Looks like it'll be this we
+  2SaintsDude 2026-03-04 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 4, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-05 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 5, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-06 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 6, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-07 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 7, 2026** - Ya’ll have a good one
+  AdWorried2804 2026-03-11 | 'Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot $RESIN $SILVERTIP $SHD' | notes: March 11, 2026 – March Madness Knockout 6 - The Sweet 16** We lost Southern Witchcrafts in Knockout 5. Five down and ten to go for B2B Bubbles. Who's Next! Happy shaving and have a wonderful day.
+  2SaintsDude 2026-03-11 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 11, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-12 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 12, 2026** - Ya’ll have a good night
+  2SaintsDude 2026-03-13 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 13, 2026** - Ya’ll have a Good Friday the 13th 💀
+  2SaintsDude 2026-03-17 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 17, 2026** - Ya’ll have a good St. Patty’s Day.
+  2SaintsDude 2026-03-18 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 18, 2026** - Ya’ll have a good one
+  Ramjet615 2026-03-19 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: Mar. 19, 2026** “Throwback Thursday”. Loved the Latha Line from B&M. This one is more for the recent series of cooler weather we have had lately. 2 passes. No negative feedback from the alum. No old g
+  2SaintsDude 2026-03-19 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 19, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-20 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 20, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-21 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 22, 2026** The Madness Continues… - Ya’ll have a good Saturday…back to the baseball fields all day
+  Ramjet615 2026-03-21 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: Mar. 21, 2026** Two passes before bedtime. I broke down and got a set of Steady. I enjoyed the sample I used in October and it was either that or Troublemaker. Be kind to each other. Shared from [My S
+  2SaintsDude 2026-03-23 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 23, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-24 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 24, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-25 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 25, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-26 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 26, 2026** - Ya’ll have a good one
+  Ramjet615 2026-03-27 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: Mar. 27, 2026** Rope Swing Friday! My set of Steady arrives this weekend. Then I remembered that I have samples of the SBS that I don’t have full tubs of. 2 easy passes and I am ready for the weekend.
+  2SaintsDude 2026-03-27 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 27, 2026** - Ya’ll have a good night
+  2SaintsDude 2026-03-29 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 29, 2026** - Summer Break not only made this custom soap for u/Priusaurus and that was cool then he offered it to the rest of us!! Which was even cooler! Gotta admit that was cool as hell. Ya’ll
+  2SaintsDude 2026-03-30 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 30, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-03-31 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: March 31, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-04-01 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: April 1, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-04-02 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: April 2, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-04-04 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: April 4, 2026** - Ya’ll have a good Saturday.
+  Ramjet615 2026-04-06 | 'Summer Break Soaps  Naper Maggard Badger SHD Badger' | notes: [Apr. 6, 2026](https://i.imgur.com/f4hRvlN.png)** Monday! Hope the Easter Bunny was good to you all. We are celebrating next weekend instead with an Easter egg hunt and a 40th birthday party for our y
+  2SaintsDude 2026-04-06 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: April 6, 2026** - Ya’ll have a good one
+  2SaintsDude 2026-04-08 | 'Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)' | notes: April 8, 2026** - Ya’ll have a good one
+  PhilosphicalZombie 2026-06-04 | 'Summer Break Soaps - Memphis, with 26mm Maggard Razors SHD Badger Knot' | notes: 2026-06-04** Oddly this soap is not a dupe of Sauvage or I hope not because it misses it's mark. Scent is kinda meh, however is completely inoffensive and a bit earthy. Perfectly good performer but no
+  Ramjet615 2026-06-08 | 'Summer Break Soaps Otoe 26mm SHD Badger' | notes: \[Jun. 8, 2026\](https://i.imgur.com/zusT4Ot.png)** This morning’s shave is very special to me. Today is Mrs. Ramjet615’s birthday. And I am lucky enough to have a set named for her from Italy. Tomorr
+
+== B19/B20/B21 brush rows (any):
+  EldrormR 2021-04-17 | 'Zenith B21 Big Scrubby Chromed (on loan from u/wallygator88)'
+  EldrormR 2021-04-18 | 'Zenith B21 Big Scrubby Chromed (on loan from u/wallygator88)'
+  djundjila 2021-09-05 | 'Zenith B21'
+  djundjila 2021-09-06 | 'Zenith B21'
+  djundjila 2021-09-07 | 'Zenith B21'
+  djundjila 2021-09-12 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-13 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-17 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-20 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-21 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-23 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-09-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-11 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-13 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-18 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-19 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-21 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-23 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-25 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-26 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-26 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-27 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-29 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-10-30 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-06 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-08 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-09 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-11 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knt with 50 mm loft)'
+  djundjila 2021-11-12 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-13 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-18 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-20 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-23 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-27 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-11-30 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-06 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-19 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2021-12-21 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-01-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-01-10 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-01-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-01-25 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-02-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-02-12 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-02-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-02-25 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-03-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-03-08 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-03-12 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-03-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-03-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  EldrormR 2022-04-19 | 'Zenith B21'
+  EldrormR 2022-04-20 | 'Zenith B21 and Zenith B36'
+  EldrormR 2022-04-23 | 'Zenith B21'
+  EldrormR 2022-04-25 | 'Zenith B21'
+  djundjila 2022-05-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-05-31 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-06-23 | 'Zenith - B21 - XL chrome-plated copper handle, 28 mm knot with 50 mm loft #DOORKNOB #WHOLEHOG'
+  jrhunter25 2022-09-11 | 'Zenith B22 Boar Brush'
+  djundjila 2022-09-19 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-09-23 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-09-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-03 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-03 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-04 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-04 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-06 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-11-10 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-03 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-12 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-19 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-21 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-26 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2022-12-31 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-01-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-01-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-01-19 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-06 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-20 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-04-27 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-10 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-20 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-22 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-24 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-25 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-27 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-05-29 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-03 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-04 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-09 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-26 | 'Zenith B21 #OLDWORLD'
+  djundjila 2023-06-28 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-06-30 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-09-01 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm boar with 50 mm loft)'
+  djundjila 2023-09-02 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm boar with 50 mm loft)'
+  djundjila 2023-09-04 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm boar with 50 mm loft)'
+  djundjila 2023-09-05 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm boar with 50 mm loft)'
+  djundjila 2023-09-21 | 'Zenith B21'
+  djundjila 2023-11-14 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-15 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-16 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-17 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2023-11-17 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2024-01-13 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2024-01-14 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2024-04-25 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm boar with 50 mm loft)'
+  EldrormR 2024-05-07 | 'Zenith B21 28mm x 50mm'
+  djundjila 2024-05-07 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2024-05-08 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  djundjila 2024-05-10 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  EldrormR 2024-05-16 | 'Zenith B21'
+  EldrormR 2024-05-25 | 'Zenith B21'
+  EldrormR 2024-05-29 | 'Zenith B21'
+  djundjila 2024-10-17 | 'Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)'
+  wtharris89 2024-10-21 | 'Zenith - B21 boar'
+  wtharris89 2024-10-22 | 'Zenith - B21 boar'
+  snoo-ting 2024-10-25 | 'Zenith - B21 boar'
+  snoo-ting 2024-10-27 | 'Zenith - B21 boar'
+  snoo-ting 2024-10-29 | 'Zenith - B21 boar'
+  snoo-ting 2024-11-01 | 'Zenith - B21 boar'
+  snoo-ting 2024-11-01 | 'Zenith - B21 boar'
+  snoo-ting 2024-11-04 | 'Zenith - B21 boar'
+  snoo-ting 2024-11-05 | 'Zenith - B21 boar'
+  snoo-ting 2024-11-08 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA) | lovely. Oro Valley: lovely. Friday: extra lovely.'
+  snoo-ting 2024-11-09 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-11 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-13 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-16 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-17 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-21 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-24 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-28 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-11-29 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-12-01 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-12-09 | '[Zenith - B21 boar](https://imgur.com/a/zenith-b21-boar-oP0sLsA)'
+  snoo-ting 2024-12-13 | 'Zenith - B21 boar'
+  snoo-ting 2024-12-25 | 'Zenith - B21 boar'
+  snoo-ting 2025-01-13 | 'Zenith - B21 boar'
+  snoo-ting 2025-01-22 | 'Zenith - B21 boar'
+  snoo-ting 2025-02-02 | 'Zenith - B21 boar'
+  hugbckt 2025-05-16 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-05-28 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)  \t$DOORKNOB'
+  hugbckt 2025-06-23 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar) $DOORKNOB'
+  hugbckt 2025-08-01 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-03 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-06 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-08 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-09 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-11 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-21 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-23 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-25 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-28 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-08-30 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-10-20 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'
+  hugbckt 2025-11-24 | 'Zenith Big Scrubby Chrome (B21 28x50mm Boar)'

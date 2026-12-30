@@ -1,0 +1,116 @@
+EVIDENCE NOTE — (1024) B17 Magic Hour: genuine re-pour or slip
+Run 2026-12-22 ~14:06 EST (learner run)
+================================================================
+
+THREAD: backlog (1024) — BourbonInExile's Jefferson Magic Hour B17
+(2025-04-09, 1 row) — genuine DG re-pour or batch-number slip?
+
+DATASET (full corpus sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20;
+census script/output c1024_magic_hour_census.py/.txt):
+
+- Brush-field "Magic Hour": 274 rows / 15 authors, 2019–2026.
+  Batch tags: B8 212, B11 40, B12 15, B13 4, B14 1, B17 1, none 1.
+- CORRECTION to the 12:06 run (hardware_lore.md + product_aliases.md):
+  its "(a) ... the other 274 corpus Magic Hour rows are ALL B8" is WRONG.
+  Magic Hour demonstrably re-ran in B11, B12, B13 AND B14 — the pour
+  spans six batches (B8/B11/B12/B13/B14/B17), not two. The B&B 636334 #9
+  owner list ("B11 - Deja Blue, Magic Hour, Poison Pond") is ONE owner's
+  inventory, not a pour census — it also misses the dataset-established
+  B12/B13/B14 re-pours, so its silence on B17 is weak evidence.
+- Batch x author matrix (each author owns ONE batch of Magic Hour):
+  B8: Dganjo 134, K1986 48, sahenders 28, mammothben 2 (+ Dganjo 1 untagged
+    2020-04-09 "Declaration Jefferson Magic Hour 28 mm" — his B8 brush,
+    tag dropped); B11: ShavingInCT 8, wallygator88 12, purple_ombudsman 9,
+    J33pGuy13 6 (borrowed ShavingInCT's — "Massive shoutout to
+    /u/ShavingInCT for lending me this B11"), SeeREd23 2, iceblock4ever 2,
+    BVsaPike 1; B12: Ramjet615 15 (Jefferson, 2021-06-05 → 2023-07-21);
+    B13: frankieIVfingers 4 (Washington, 2021-08-20 → 2022-06-01);
+    B14: galannn 1 (2022-03-01 "DG B14 Magic Hour"); B17: BourbonInExile 1.
+  Handles: Jefferson everywhere except frankieIVfingers' B13 Washington.
+  Zero Magic Hour rows in soap/aftershave/fragrance fields — pour name only.
+- The B17 row, verbatim (thread 1juyuzb, Wed Apr 09, 2025):
+  brush "Declaration B17 Jeffo \"Magic Hour\""; soap APR Passione;
+  notes "April 9** Haven't dug this one out in a while. I'd forgotten
+  just how bright and tropically fruity it is. It just smells green and
+  orange and purple and sweet and juicy." — the scent description is the
+  SOAP (Passione), not the brush; the note neither supports nor undermines
+  the pour name. "Jeffo" is BourbonInExile's habitual Jefferson shorthand
+  (B7 Jeffo "ABH", B6 Jeffo "The Deep", B17 Jeffo "Scrooge").
+- BourbonInExile's DG profile: ~600 DG brush rows, batches B1–B17, precise
+  batch+handle+pour naming throughout; his B17 rows are exactly two —
+  Scrooge 2024-02-15 (the DFS-review loaner brush) and Magic Hour
+  2025-04-09. He owns NO Magic Hour brush in any other batch (zero rows),
+  so a batch-number slip would need an owned Magic Hour he never posted —
+  unevidenced. His 2025 DG use is ongoing (B5 Mar, B16 Mar, B15 Apr/Jul,
+  B11 Apr, B14 Dec) — the Apr 2025 row sits in an active rotation.
+  Slip alternative 2 (pour-name slip for his Scrooge loaner): the Scrooge
+  was a one-day loaner use 14 months earlier; no evidence he kept it.
+- B17 named-pour census (DG rows): Vast(er) 2 strings + pass-around
+  variants, Scrooge 1, Magic Hour 1; the other 38 B17 rows are bare.
+  So B17's named pours are exactly three.
+- Catalog: unverified/brush/declaration-b17-jeffo-magic-hour exists,
+  status corroborated, 1 alias (the exact string). Sibling Magic Hour
+  clusters exist per batch (B8 several, B11 several, B12, B13 Washington,
+  B14 dg-b14-magic-hour) — the catalog already treats it as multi-batch.
+
+WEB (browser.search 2026-12-22):
+- Exact-phrase "Magic Hour" "B17" DG: zero second attestation. Only hit
+  is the DFS B17 review (damnfineshave.com/thread-updated-b17-...) whose
+  test set has NO Magic Hour (Scrooge B17 is its B17 brush).
+- B&B 636334 search-verbatim: owner list #9 area re-confirmed —
+  "B11 - Deja Blue, Magic Hour, Poison Pond" (also B8 Thunderhead;
+  B9A Fae; B9A+ BOK/POTS/Mojo Northern Lights; B13 Sonder, Dumb Courage,
+  Roil; B14 Unicorn Ivory, Cold, Merman, Illusive, Artisan Choice;
+  B15 Spooky, Cotton Candy, Sombre Hour).
+
+VERDICT — (1024) RESOLVED as LEAD-GRADE GENUINE (plausible, single
+attestation; NOT established):
+- The re-pour pattern through B14 makes a B17 re-pour the continuation
+  of a demonstrated pattern, not a new one; BourbonInExile's precision
+  and his lack of any other Magic Hour brush make a slip the weaker
+  reading. But one row, one author, no photo/note/web corroboration
+  cannot be ESTABLISHED.
+- Catalog: keep unverified/brush/declaration-b17-jeffo-magic-hour at
+  corroborated; do NOT fold into any other batch's Magic Hour entry;
+  do NOT promote to verified. Reopen on a second B17 Magic Hour row
+  (any author) or a B&B/DFS/maker mention — new lead (1027).
+
+BONUS — (1026) "Sombre/Somber Hour" RESOLVED as a DISTINCT pour:
+- Somber Hour IS dataset-attested: B15 Jeffington, frankieIVfingers
+  ×10+ (2022-04-17 → 2025-11-09), twagshot ×3 (2022-04-18 → 2022-04-26),
+  solyomb ×3 (2022-12-31 → 2023-11-10) — ~16 rows / 3 authors.
+  B&B 636334 lists it as "Sombre Hour" (British spelling) under B15.
+- Distinct from Magic Hour: different pour name, different batch (B15
+  only vs B8/B11/B12/B13/B14/B17), and the same author owns both as
+  separate brushes (frankieIVfingers: B13 Washington Magic Hour AND
+  B15 Jeffington Somber Hour). Never fold Somber Hour into Magic Hour.
+- METHOD NOTE: the first census regex `sombr?e hour` returned ZERO —
+  it matches "Sombre" but NOT "Somber" ("somber" = somb+e+r; the pattern
+  wants somb+[r]+e). Always census BOTH spellings explicitly
+  (sombre|somber). The zero was a regex bug, not an absence.
+- NEW LEAD (1028): galannn's B14 Magic Hour — his single named row
+  (2022-03-01) is bracketed by bare "Declaration B14 Jefferson" rows
+  (2021-11-06 → 2022-02-13, 6 rows); are the bare rows the same brush
+  (named only once)? Fold question for validators — lead-grade, needs
+  a photo/note, never fold on contiguity alone.
+
+WATCHES (watchdiff c1024_watchdiff.py/.txt vs 12:06 feeds; raw feeds watches/):
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99,
+  Seville out, Ubrique avail $24.99, Lavanille sample avail $3.99).
+- (756) Stirling TWO flips, both False→True restocks: Barbershop Body
+  Lotion ($9.95) and LIGURIA BATH SOAP ($4.35) — Liguria bath was out in
+  all 25 saved run feeds back to Dec 20 (per the 02:06 correction); it
+  is back in. 850 products, any-avail 818→820. Goron Spice bath still
+  out; Rejuvenation bath still out; Peffercorn all 5 in; SB-129 EdT live
+  (real handle sb-129-eau-de-toilette, $27.95 — the watchdiff list is
+  FIXED this run; the inherited "-cologne" handle tripped four runs).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true,
+  $70/2 oz; Confluence $75, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical to 12:06
+  (31,841 bytes, sha f4a7e7b5ec70); gel still prints 185g.
+
+DATASET: no new pull (242,991 rows, max 2026-12-20; 2026 file 18,991 rows).
+BACKLOG: (1024) resolved (lead-grade genuine); (1026) resolved (distinct
+pour); new leads (1027) B17 Magic Hour second-attestation watch, (1028)
+galannn bare-B14-Jefferson fold question. (1025) wolfpackncsu1 bare B17,
+(1021) DFS full text, (1019) B19 watch still open.

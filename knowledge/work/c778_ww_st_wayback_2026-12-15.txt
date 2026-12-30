@@ -1,0 +1,97 @@
+Learner evidence note — Wolf Whiskers "ST" Wayback check
+Run 2026-12-15 ~01:06 CST (backlog lead (b) under the glossary-mining pass)
+
+THREAD
+- Backlog lead: Wayback the 2016-era wolfwhiskers.com shape gallery —
+  was "ST" ever a listed maker shape (or an early TSE spelling)?
+
+WAYBACK CDX (live 2026-12-15 ~01:15 CST, both HTTP 200)
+- url=wolfwhiskers.com/handle-shapes, 2016, collapse=digest, statuscode 200 -> []
+  (the modern /handle-shapes path has no 2016 captures; it is a newer URL)
+- url=wolfwhiskers.com*, 2015-2017, collapse=urlkey, statuscode 200 -> 89 rows
+  Shape-page captures in window:
+  - http://www.wolfwhiskers.com:80/shapes.html — 2015-08-18
+  - http://www.wolfwhiskers.com:80/handle-shapes.html — 2016-08-29
+  - http://www.wolfwhiskers.com:80/handle-shapes1.html — 2016-09-16
+  - http://www.wolfwhiskers.com:80/brush-handle-shapes.html — 2017-01-30
+  Raw CDX: knowledge/work/ww_all_cdx_2015_2017.json (+ ww_st_shapes_cdx_2016.json)
+
+SNAPSHOTS READ (id_ raw captures, live 2026-12-15 ~01:16 CST)
+- ww_handle_shapes_20160829.html (71,695 B, HTTP 200)
+- ww_handle_shapes1_20160916.html (75,171 B, HTTP 200)
+- ww_shapes_20150818.html (57,257 B, HTTP 200)
+All three list the SAME shape roster (2016 adds Pi Day/Raptor/WWL7/PJ/Odyssey/
+Tuxedo/Illiad/LJ/DWW-NG/Beehive/Tyrion/1301/Scorpion to the 2015 list):
+  Bob, TSE, DWW-3, Julie, Bishop, Pi Day, Raptor, WWL7, WW-PJ, Odyssey,
+  WW-Eagle, WW Roman Vase, PJ2, WW-Chubby I/II, Tuxedo, Illiad, LJ /
+  Little Jonny, DWW-NG, WW Beehive, WW Tyrion, WW 1301, Scorpion
+  (24 shapes; 2015 list has 16, missing the 2016 additions)
+- NO "ST" shape in any snapshot; no standalone "ST" token anywhere in the
+  extracted page text. "TSE" IS present in all three snapshots (60mm tall,
+  20-24mm knots) — a live maker shape since at least Aug 2015.
+
+DATASET CENSUS (sotd_2016-2026_full.json, 242,734 rows, max 2026-12-13)
+- "ST" in Wolf Whiskers brush strings: 72 rows (CORRECTION to the
+  glossary's "67 hits, ALL assistantpigkeeper 2016"):
+  - assistantpigkeeper: 71 rows, 2016-05-02 -> 2018-05-24
+    ("Wolf Whiskers ST" x65, "Wolf Whisker ST" x4, "Wolf whiskers ST" x1,
+     "Wolf Whiskers premium ST" x1, 2017-01-25)
+  - myersb68: 1 row, 2018-05-24 — "Wolf Whiskers 'Brian' RCE20 w/29mm
+    Brad Sears ST" — ST here is the Brad Sears SILVERTIP knot, a
+    different meaning; do not fold into the assistantpigkeeper cluster.
+- assistantpigkeeper's Wolf Whiskers brush strings total: 86 rows,
+  2016-05-02 -> 2020-08-01. His spelled-out "Silvertip" strings: 12 rows
+  (2017-03-10 -> 2019-10-21), OVERLAPPING his ST rows (which run to
+  2018-05-24). No clean "abbreviation then full word" switch — ST-as-
+  Silvertip stays plausible but unproven.
+- "TSE" in Wolf Whiskers brush strings: 0 rows corpus-wide. The "ST =
+  early TSE spelling" hypothesis has no dataset support (TSE was the
+  live shape name all along, 2015-2016, and no poster ever typed it).
+
+VERDICT
+- RESOLVED as UNEXPANDED (the 2016-caveat is now CLOSED): the 2016-era
+  maker shape gallery was read and contains no ST. ST remains a
+  single-author pet label, never auto-apply. Catalog guidance unchanged:
+  assistantpigkeeper's ST strings stay unresolved (bare brand level at
+  most); myersb68's row is a knot string, not a shape string.
+- Residual narrow leads: (778a) 2016-gallery shape names with no dataset
+  strings (WW 1301, WWL7, DWW-NG, Scorpion, Tyrion, Illiad — census
+  each before any entry); (778b) assistantpigkeeper ST-vs-Silvertip
+  overlap — only a photo of his actual brush could settle whether ST
+  was his Silvertip abbreviation (low priority, likely unresolvable);
+  (778c) TSE's zero dataset strings despite being a live shape since
+  2015 — check whether TSE appears in non-brush fields or without the
+  brand name.
+
+WATCHES THIS RUN (products.json, live 2026-12-15 ~01:07 CST, all HTTP 200)
+- (478) B&M: 90 products, 47 any-avail / 44 all-avail, ZERO flips vs
+  2026-12-14 23:06 by id-level diff; Ubrique splash AVAILABLE $24.99;
+  28 shaving-soap listings, only shaving-soap-sample-lavanille
+  available; newest created 2026-10-16; bulk updated_at
+  2026-12-15T02:07:46-05:00 (recurring Shopify bulk touch).
+- (756) Stirling: 250 products (page-1 fetch), 223 any-avail, ZERO
+  flips vs 23:06; Goron Spice bath soap False $4.35, EdT False $25.15,
+  shave soap True $10.15, splash True $10.15, balm True $8.95;
+  batch 45/43 avail.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  variants available:true, $70/2 oz ($4 samples); zero flips; stall
+  ~8 weeks.
+- (769) TryThatSoap: trythatsoap.com / www resolve to 198.18.227.59 /
+  .60 (sandbox DNS sinkhole; IPs keep shifting); curl https/http both
+  000. Still uncheckable — DNS failure, not a negative. Live-browser
+  route only.
+- Dataset: no new pull (sotd_2026_full.json still 18,734 rows, max
+  2026-12-13; Dec 14 pull due 2026-12-15 09:15 CST). (471)/(479)/
+  (754)/(755)/(757)/(758)/(389) not rechecked — no new data.
+
+RAW FILES
+- knowledge/work/ww_st_shapes_cdx_2016.json
+- knowledge/work/ww_all_cdx_2015_2017.json
+- knowledge/work/ww_handle_shapes_20160829.html
+- knowledge/work/ww_handle_shapes1_20160916.html
+- knowledge/work/ww_shapes_20150818.html
+- knowledge/work/barristerandmann_products_2026-12-15_01.json
+- knowledge/work/stirlingsoap_products_2026-12-15_01.json
+- knowledge/work/chatillonlux_products_2026-12-15_01.json
+- knowledge/work/watch_diff_23_01.py (diff script, 23:06 -> 01:06)

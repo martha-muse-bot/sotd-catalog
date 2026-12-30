@@ -1,0 +1,116 @@
+Evidence note — (924) TFS N.A.S.A. Marte wearable fragrance
+Run 2026-12-18 ~23:06 CST (learner run)
+
+THREAD: backlog (924) — ScentVerdict lists N.A.S.A. Saturno among its 14
+TFS "perfumes" but not Marte; jadof lists a 2019 "New Age Shaving Action -
+Marte" fragrance entry. Is there a wearable TFS Marte fragrance (EdT/EdP)
+distinct from the Marte aftershave?
+
+SOURCES:
+- jadof.com brand page (text fetch, 2026-12-19 05:07 UTC):
+  https://jadof.com/en/brand/tcheon-fung-sing — lists "New Age Shaving
+  Action - Saturno" 2019 and "New Age Shaving Action - Marte" 2019.
+- jadof Marte entry: https://jadof.com/en/perfume/new-age-shaving-action-marte
+  — 2019, Men; pyramid: Citrus notes, Grapefruit, Pineapple, Ozonic notes,
+  Peach, Green notes / Violet, Jasmine, Rose, Gardenia, Orchid, Hawthorn /
+  Woody notes, Caramel, Amber, Tonka bean, Vanilla, Patchouli, Musk.
+  Image: ourfragrances.com 129795 (Oct 2021 upload).
+- jadof Saturno entry: https://jadof.com/en/perfume/new-age-shaving-action-saturno
+  — 2019, Men; pyramid: Herbaceous notes, Ozonic notes, Aniseed / Rose,
+  Jasmine, Thyme / Musk, Tonka bean. Image: ourfragrances.com 129796.
+- Bottle photos read (both 240x240 JPEGs, saved tfs_nasa_marte_bottle.jpg /
+  tfs_nasa_saturno_bottle.jpg):
+  - Marte: label reads "New Age Shaving Action" (arc over a Mars image) /
+    "TFS AFTERSHAVE MARTE 100 ML".
+  - Saturno: label reads "New Age Shaving Action" (arc over Saturn) /
+    "TFS AFTERSHAVE SATURNO 100 ML".
+- ScentVerdict Saturno page: https://scentverdict.com/perfume/tcheon-fung-sing-nasa-saturno
+  — pyramid matches jadof's Saturno (Anise, Herbal, Ozonic / Jasmine, Rose,
+  Thyme / Musk); ScentVerdict brand page says its selection "includes alcohol
+  aftershave splashes, Eau de Parfum and Cologne".
+- Parfumo: no TFS N.A.S.A. entries at all (brand page carries Bobstone,
+  Vecchia Torino Dopobarba, etc.). No Fragrantica TFS N.A.S.A. entry found.
+- Retail: no live retailer listing for a Marte aftershave found (La Barbería
+  TFS AS list 13-17 items has no Marte; BU 40-product catalogue has no Marte;
+  RG page-1 32 has no Marte). No Saturno soap found anywhere (all "Saturno"
+  soap hits are RazoRock Saturnia, a different brand).
+- Dataset census, full corpus sotd_2016-2026 (242,884 rows, max 2026-12-17):
+  "marte" — genuine TFS rows: aftershave 7, ALL Environmental-Gap380,
+  2023-07-30 -> 2024-10-02 ("TFS - NASA Marte", "the splash Marte" in the
+  2024-10-02 note); soap 0 genuine (the 1 soap hit is SW "Tres Martes",
+  a Tres Matres typo already handled); brush 124 = Nom Marten false
+  positives; "saturno" — ZERO rows corpus-wide; "nasa" — the same 7
+  aftershave rows.
+- Catalog: verified aftershave/tcheon-fung-sing-nasa-marte (promoted from
+  unverified Q010798+Q022619, same author) + verified soap sibling
+  soap/tcheon-fung-sing-nasa-marte (dambiro.de "Nasa Rasierseife Marte
+  125 ml"). BU sweep note (c480): "N.A.S.A Saturno (out)" — Saturno AS is
+  in BU's 40 but out of stock.
+
+(924) RESOLVED — NO wearable Marte fragrance exists on the evidence [catalog]:
+- jadof's "New Age Shaving Action - Marte" (2019) IS the aftershave splash:
+  the entry's own bottle photo reads "TFS AFTERSHAVE MARTE 100 ML".
+  jadof files aftershaves as "perfumes" (it does the same for Vecchia Torino
+  DOPOBARBA, 2018) — a jadof "fragrance" entry is NOT format evidence.
+- The same holds for Saturno: jadof's entry and ScentVerdict's page both
+  describe the AFTERSHAVE (bottle: "TFS AFTERSHAVE SATURNO 100 ML"), and
+  the two pyramids agree. ScentVerdict's "14 perfumes" therefore mixes
+  aftershave splashes with true EdP/EdC — the 21:06 run's
+  "wearable-fragrance selection" framing is CORRECTED: it is a mixed-format
+  selection, and Marte's absence from it is a selection gap, not a product
+  gap. Do NOT cite ScentVerdict's 14 as 14 wearable fragrances.
+- N.A.S.A. = "New Age Shaving Action" — expansion ESTABLISHED from the
+  bottle label itself (arc text) + jadof; both scents launched 2019 (jadof).
+- Line scope: Marte = soap (125 ml, dambiro) + aftershave splash (100 ml);
+  Saturno = aftershave splash (100 ml) only — no Saturno soap attested
+  anywhere. Marte AS appears delisted at retail now (absent from BU 40, RG,
+  La Barbería); Saturno AS is in BU's 40 but out of stock. Dataset: Marte AS
+  7 rows / 1 author (2023-2024); Saturno 0 rows.
+- Catalog guidance: NO Marte fragrance entry is owed — the verified
+  aftershave entry stands, and the bottle photo is now DIRECT product
+  evidence for it (stronger than the sibling-soap evidence it was promoted
+  on; validators may cite the photo). Saturno AS entry remains owed in the
+  (484) harvest on retail evidence (BU + bottle photo), zero dataset rows,
+  low priority under the N-uses bar. Never fold a future bare "Marte"
+  fragrance-field string into the aftershave without a format signal; the
+  only attested Marte formats are soap + aftershave splash.
+- Method note: for fragrance-database entries, READ THE BOTTLE PHOTO before
+  treating the entry as a wearable — jadof/ScentVerdict both file aftershave
+  splashes as perfumes. This same method applies to open lead (923)
+  (Vecchia Torino EDP row): its image would show whether it is the Colonia
+  bottle; ScentVerdict is live-browser-only, so (923) stays open.
+
+WATCHES (live, 2026-12-18 ~23:06 CST; diff script c924_watchdiff_2026-12-18.py):
+- (478) B&M NO CHANGE: (90, 45) -> (90, 45), zero flips. Ubrique splash
+  AVAILABLE; Spice + Seville splashes sold out; Lavanille sample available.
+- (756) Stirling NO CHANGE: (850, 823) -> (850, 823), zero flips. Goron
+  Spice bath + Rejuvenation bath still sold out; Liguria bath still out;
+  Peffercorn all in stock.
+- (e) CL Parfums wind-down NO CHANGE: (12, 12) -> (12, 12); same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true. Stall ~8+ weeks.
+- (846) Scent Descriptions page NO CHANGE: visible text byte-identical to
+  the 07:06 fetch (hash 150b29b61155d0cb); raw-HTML hash differs only on
+  volatile Shopify reqid/u tokens.
+- (919) 5.11 soap watch RECHECKED — still Out of Stock (qty 0, date_upd
+  2026-12-11 unchanged); AS still In Stock at qty 1 (date_upd 2026-12-17
+  unchanged). Watch continues.
+- (925) 75th AS watch RECHECKED — still Out of Stock (qty 0, date_upd
+  2026-08-13 unchanged); soap holds qty 3, In Stock (date_upd 2026-10-01
+  unchanged). Sold-out vs delisted still unpinned; watch continues.
+- Dataset: no new pull (max 2026-12-17).
+
+NEW LEADS spun off (curiosity-compounds):
+- (926) ScentVerdict 14 format audit — which of the 14 are aftershave
+  splashes vs true EdP/EdC? (Saturno is proven a splash; 5/11, Calypso,
+  Kathmandu, Domino P-671, Torino Forti Sensazioni, Stupefacente, Yolo,
+  Barbose Mattino/Sera are all known AS products too — the "wearable"
+  count may be far below 14.) Bottle-photo method; ScentVerdict pages are
+  live-browser-only for the list, but individual perfume pages text-fetch.
+- (927) Marte AS retail afterlife — absent from BU 40 / RG / La Barbería:
+  discontinued, or stocked by a retailer not yet checked? Check dambiro
+  (which lists the Marte soap) for the AS, and Wayback for the last retail
+  listing date.
+- (928) N.A.S.A. line scope — are Marte + Saturno the only two N.A.S.A.
+  scents, or were more planets planned/released? jadof lists exactly two;
+  TFS's 2019 launch context unpinned (announcement? distributor catalogue?).

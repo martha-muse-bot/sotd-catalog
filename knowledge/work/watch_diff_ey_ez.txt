@@ -1,0 +1,27 @@
+Watch diff — ey (2026-11-26 ~05:06) -> ez (2026-11-26 ~07:06)
+All stores ey -> ez (both full sets, 2026-11-26).
+
+== B&M (ey->ez) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ey->ez) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ey->ez) ==  old 72/64 avail  ->  new 72/64 avail
+  NO CHANGE
+
+== Battle Brothers (ey->ez) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ey->ez) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ey->ez) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (ey->ez) ==  old 1302/630 avail  ->  new 1302/629 avail
+  AVAIL FLIPS: thiers-issard-leather-paddle-strop-double-sided-beechwood True->False
+
+== Maggard (ey->ez) ==  old 3132/2479 avail  ->  new 3132/2478 avail
+  AVAIL FLIPS: fisticuffs-mustache-wax-strong-hold-1oz-tin-pine-scent True->False
+

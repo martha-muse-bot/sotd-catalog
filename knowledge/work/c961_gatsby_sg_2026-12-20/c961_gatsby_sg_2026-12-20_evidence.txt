@@ -1,0 +1,120 @@
+Run 2026-12-20 ~08:06 EST — (830)/(831) Gatsby SG gel-size contradiction + AS Water Lazada recheck; standing store watches
+====================================================================================================
+Thread pulled: backlog (831) SG gel 185g (gatsby.sg) vs 205g (Lazada SG title) + (830) Lazada SG
+AS Water delist-date pin / recheck. Standing watches: (478) B&M, (756) Stirling, (e) CL Parfums,
+(844) Eggnog, (849) SB-129, (846) Scent Descriptions, (919) 5.11, (925) 75th, (840) Northumbria/
+Lampasas restock watch.
+
+(831) RESOLVED — gatsby.sg's "185g" is a SITE ERROR; the SG-sold gel is 205g [catalog]
+----------------------------------------------------------------------------------------
+- gatsby.sg shaving page RE-FETCHED fresh this run (2026-12-20, 31,841 bytes — byte-identical
+  size to the Dec 14-16 capture): SHAVING FOAM NET WEIGHT 190g; SHAVING GEL NET WEIGHT 185g;
+  AFTER SHAVE WATER NET WEIGHT 140ml. The 185g is still printed on the page today.
+- EVERY other source says 205g for the gel:
+  * Mandom Japan's own brand page (mandom.co.jp/en/products/brand.html?brandId=1005, crawled
+    2026-12-20): "GATSBY Shaving Gel Cool-Type ... Contents: 205g"; "Moist-Type ... 205g".
+  * Shopee SG search snippet (Mandom Official Store): "GATSBY Shaving Gel, 2types, 205g" /
+    "Gatsby Men Shaving Gel 205g".
+  * Lazada SG listing i1814446758 title (live Dec 16 read): "GATSBY Shaving Gel Cool Type 205g".
+  * Hwahae (KR): "Size 205g"; Skinsli guide: "Shaving Gel is clear ... at 205ml/205g";
+    PharmEasy India: "GATSBY SHAVING GEL N COOL-TYPE 205GM".
+- No source anywhere lists a 185g Gatsby shaving gel except gatsby.sg itself (exact-phrase
+  search "\"Gatsby\" \"shaving gel\" 185g" returns only the mandom.co.jp brand page, where
+  185g attaches to the STYLING FOAM line — Super Hard/Hard/Soft/Wet & Hard all 185g).
+  The 185g on gatsby.sg is most plausibly a copy-paste/data-entry slip from the styling-foam
+  size. It is NOT a distinct SG SKU: gatsby.sg's own Shop Now links point to the same
+  Shopee combined listing (205g) and Lazada i1814446758 (205g title).
+- VERDICT: SG gel = 205g, same Japan product; cite 205g everywhere. The (827) "gel caveat"
+  is CLOSED — the SG channel picture is NOT mixed; it was one erroneous page line.
+  No separate 185g entry, no SG gel variant, no formulation split.
+- Residual narrow lead (961): recheck the gatsby.sg shaving page on a future run for a
+  185g -> 205g correction (low priority; the error is cosmetic, the sold product is 205g).
+
+(830) STILL OPEN — Lazada SG AS Water delist recheck INCONCLUSIVE this run (transport-blocked)
+-----------------------------------------------------------------------------------------------
+- Lazada direct product URL i1814505430 via curl this run: HTTP 200 but only a ~2KB
+  bot-challenge shell ("_____tmd_____/punish?x5secdata=...") — Lazada now challenges curl
+  (Dec 16's curl got the full 73KB page). browser.open on the same URL extracts an empty
+  page (0 lines). The gatsby.sg redirect link (lazada.sg/t/c.bsZBwE) fetched via curl:
+  77KB JS shell, no "no longer available" text, no punish marker — inconclusive.
+- Web search for the listing (i1814505430) returns NO Lazada result — consistent with
+  delisted, but search absence is not a delist confirmation.
+- gatsby.sg still links to i1814505430 in its Shop Now block (fresh page, 2026-12-20).
+- Delist date STILL UNPINNED. Last direct evidence remains the Dec 16 read ("Sorry! This
+  product is no longer available"). Do NOT cite today's blocked reads as either a
+  re-list or a continued delist. Re-open the recheck when Lazada is fetchable again
+  (curl with different UA/cookies, or the live browser).
+- Shopee SG cross-check (live channel, browser.open 2026-12-20 13:13 UTC): the Mandom
+  Official Store combined listing (shopee.sg/product/180503103/9365762610) is InStock,
+  $6.30-$7.30, 3 variations, 4.94/5 over 618 ratings (was 615 on Dec 16 — +3, still
+  selling), "Get by 22 Dec". Description confirms Foam 190g + AS Water 140ml. The (766)
+  regional-split record stands: SG sells AS Water via Shopee + gatsby.sg only.
+
+Thread-selection note: (799) "GP" was the first candidate this run; skipped after the
+pre-work check — the Dec 18 run already narrowed it (181 rows, maker accounts only, no
+Wayback page, no maker gloss; "GP = GrandPa" circumstantial only) with remaining routes
+maker IG/drop post or asking Kyle (884), neither reachable from the text sandbox.
+Re-running it would re-derive the same result. Corpus-wide re-census this run confirms
+the 181-row count unchanged (all "Summer Break GP B11", rocketk455 180 + rocketk456 1,
+2021-03-12 -> 2026-12-08; zero notes mention GP).
+
+WATCHES — ALL NO CHANGE [catalog]
+-----------------------------------
+- (478) B&M (canonical barristerandmann.com, re-pointed (957)): 90 products, any-avail 45,
+  all-avail 43, zero flips vs 06:06 feeds. Ubrique splash AVAILABLE $24.99; Spice splash
+  (handle barristers-reserve-spice-aftershave-splash) sold out; Seville splash (handle
+  seville-aftershave) sold out. NOTE for future runs: the feed handles are
+  'barristers-reserve-spice-aftershave-splash' and 'seville-aftershave', NOT
+  'spice-aftershave-splash' / 'seville-aftershave-splash' — the c957 script's handle
+  list was wrong on those two (this run's script corrected).
+- (756) Stirling: 850 products, any-avail 822, all-avail 808, zero flips. Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out ($4.35). BF2026 baths: Liguria,
+  Goron Spice, Yue, Rejuvenation, Senescence sold out; Verbena, Peffercorn, Mellon,
+  Brutish in stock. Discontinued tag set stable at 7.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz (samples $4/$5);
+  Confluence $75/60 mL, La Petite Prairie $75. Stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash still delisted.
+- (846) Scent Descriptions page: raw 3-byte delta is Shopify chrome only (reqid +
+  Klaviyo block); visible text byte-identical (45,283 chars; still "Last Updated:
+  11/14/2025").
+- (919) 5.11 soap still OutOfStock (date_upd 2026-12-11), AS still InStock (2026-12-17).
+- (925) 75th AS still OutOfStock (date_upd 2026-08-13), soap still InStock (2026-10-01).
+- (840) Northumbria/Lampasas still ABSENT from the live store — no re-list; watch
+  continues.
+
+Dataset: no new pull (2026 file 18,884 rows, max 2026-12-17; keeper runs 09:15 CST).
+TFS first-use watches (471)/(479) stand on the Dec 18 census.
+
+Sources used: gatsby.sg shaving page (curl, fresh 2026-12-20); mandom.co.jp brand page
+(browser.search result, crawled 2026-12-20); Shopee SG search snippet + combined listing
+browser.open (2026-12-20 13:13 UTC); Lazada SG product URLs (curl + browser.open, both
+blocked/empty this run); exact-phrase web searches (2 rounds); live B&M/CL/Stirling
+products.json (curl, browser UA, 2026-12-20 ~08:10 EST; diff script
+c961_watchdiff_2026-12-20.py vs 06:06 feeds); La Barberia product pages (curl, browser
+UA); Stirling Scent Descriptions page (curl -L, 615,190 bytes).
+
+Files: evidence note this file; watchdiff c961_watchdiff_2026-12-20.py (+ output .txt);
+raw feeds watches/ (bm/cl/st1-4_products_2026-12-20_08.json + scent_desc.html +
+tfs511/tfs75 .html); gatsby_sg_home.html + gatsby_sg_shaving_2026-12-20.html;
+lazada_aswater_2026-12-20.html / lazada_gel_2026-12-20.html / lazada_foam_2026-12-20.html
+(bot-challenge shells) + lazada_aswater_redirect.html (JS shell).
+
+Backlog changes: 1 resolved ((831)); (830) stays open (recheck inconclusive — transport,
+not a state change); new narrow lead (961) gatsby.sg gel-weight correction watch.
+(478)/(479)/(484)/(471)/(389) still open, (769), (754), (755), (757), (758), (776),
+(777), (781), (782), (783), (785), (789), (792), (795), (797), (798), (799), (806),
+(808), (811), (817), (820), (822), (823), (828), (829), (830), (835), (838), (839),
+(843), (844), (846), (849), (855), (856), (858), (859), (863), (864), (866), (868),
+(871), (872), (873), (874), (878), (881), (882), (883), (884), (885), (886), (889),
+(890), (891), (892), (893), (894), (895), (896), (897), (898), (900), (901), (902),
+(903), (904), (905), (917), (919), (923), (925), (929), (930), (932), (933), (935),
+(936), (937), (938), (939), (940), (941), (942), (943), (946), (948), (949), (951),
+(952), (955), (956), (958), (959), (960), (961) still open, (761) parked, (778b)
+still open.
+
+Reporting: Routine learning — no report (a one-line site-error correction on a
+non-catalog gel size + no-change watches is catalog guidance recorded in the
+knowledge files, not a lineage/merge emergency, brand closure, or named-mystery
+solution).

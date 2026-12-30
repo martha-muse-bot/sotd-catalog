@@ -1,0 +1,99 @@
+corpus rows: 242991
+post-2026-07-08 rows with a Stirling+oil FIELD string: 91
+2026-07-13 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-14 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-15 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-16 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-17 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-18 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-19 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-20 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-21 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-22 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-07-25 mpark6288 | {'fragrance': 'Stirling Soap Co.  I, Rich Moose Eau de Toilette'}
+2026-08-01 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-01 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-02 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule pushed with graphite- Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel - Toner'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-02 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-03 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-03 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-04 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-04 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-05 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-05 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-06 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-06 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-07 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-07 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-08 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-08 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-09 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-09 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-10 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-10 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-11 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-11 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-12 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-12 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-13 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-13 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-14 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-14 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-15 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-15 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-16 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-16 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-17 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-17 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-18 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-18 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-19 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-19 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-20 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-20 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-21 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-21 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-22 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-22 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-23 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-23 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-24 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-24 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-25 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-25 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-26 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-26 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-27 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-27 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-28 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-28 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-29 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-29 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-30 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-30 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-08-31 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-08-31 Tefrem34 | {'other': {'Edge': ['La Dressante au Blue coticule - Edge'], 'Toner': ['Natures Oil Witch Hazel - Witch Hazel'], 'Tags': ['$headless $ShepherdsofStirling u/whosgotthepudding']}}
+2026-09-01 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-09-02 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-09-03 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-09-04 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-09-04 mpark6288 | {'fragrance': 'Stirling Soap Co.  I, Rich Moose Eau de Toilette'}
+2026-09-09 35048467 | {'fragrance': 'Stirling Soap Co. - Lightish Red - Eau de Toilette'}
+2026-09-09 Confident_Media_4304 | {'fragrance': 'Stirling Clubman Eau de Toilette'}
+2026-09-21 35048467 | {'fragrance': 'Stirling Soap Co. - Lightish Red - Eau de Toilette'}
+2026-09-28 mpark6288 | {'fragrance': 'Stirling Soap Co.  I, Rich Moose Eau de Toilette'}
+2026-10-09 mpark6288 | {'fragrance': 'Stirling Soap Co.  I, Rich Moose Eau de Toilette'}
+2026-10-14 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-10-15 35048467 | {'fragrance': 'Stirling Soap Co. - Piacenza - Eau de Toilette'}
+2026-10-19 JoelB | {'aftershave': 'Moon Soaps - Santa Cruz Aftershave Splash | Stirling - Island Man Beard Oil'}
+2026-11-11 35048467 | {'fragrance': 'Stirling Soap Co. - Falskally - Eau de Toilette'}
+2026-11-13 35048467 | {'fragrance': 'Stirling Soap Co. - Lightish Red - Eau de Toilette'}
+2026-12-10 mpark6288 | {'fragrance': 'Stirling Soap Co.  Haverford Eau de Toilette'}
+2026-12-11 mpark6288 | {'fragrance': 'Stirling Soap Co.  Haverford Eau de Toilette'}
+2026-12-13 mpark6288 | {'fragrance': 'Stirling Soap Co.  Haverford Eau de Toilette'}
+post-Jul-2026 notes narrating Stirling oil change: 2
+--- 2026-07-17 sgrdddy
+ and then I was able to get that smokey hit. I couldn't remember that note mentioned, so it was a total surprise!  This changed it from good to great.  Love it. Scent Strength: 6/10, nicely present during shaving. Lather... Perfection. Stirling takes good water and this was sweet: the slickness was tops and the texture was li
+--- 2026-10-16 LarskiTheSage
+tirling puts on every product, is a medallion called the Auryn](https://www.stirlingsoap.com/products/falkor-shave-soap-3oz?srsltid=AU7gw4UnWxQpoOiKuDO_r1rK1uixAX6i7DSsP-8WPzG1330uvv-5Y-1T), which is from the story (in the movie plot; on the physical book Bastion has), and the story (presumably also written in the irl boo
+Stirling-oil field rows by year: {'2016': 2, '2017': 253, '2018': 339, '2019': 244, '2020': 577, '2021': 589, '2022': 312, '2023': 36, '2024': 13, '2025': 100, '2026': 101}

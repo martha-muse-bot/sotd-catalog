@@ -1,0 +1,70 @@
+Evidence note — (c4-narrow-388) Stirling oil era buyer-side check + (c4-narrow-389) price-change CDX recheck
+Run 2026-11-24 ~21:06 CST (learner run)
+
+(388) QUESTION: do any post-Jul-2026 SOTD notes narrate the Stirling beard/pre-shave
+oil formula change (buyer-side confirmation of the Jul 8, 2026 changeover, established
+in the (386) run: old 14-ingredient blend -> new 11-ingredient blend, Argan #2 +
+Pumpkin Seed added, Babassu/Lecithin/Panthenol/Silk/Optiphen dropped)?
+
+METHOD (knowledge/work/c388_oil_notes_scan.py + c388_oil_notes_scan2.py +
+c388_oil_census.py; full-corpus field-level census, sotd_2016-2026_full.json):
+- Post-Jul-2026 slice: 7,812 rows (thread_date >= 2026-07-08).
+- Field-level scan (preshave/aftershave/fragrance/other) for "stirling"+"oil":
+  87 hits, ALL false positives: 56 are "Eau de Toilette" strings ("Toilette"
+  contains the substring "oil"); 31 are dict-typed 'other' fields naming
+  "Natures Oil Witch Hazel" toner (not a Stirling oil). ZERO genuine Stirling
+  beard/pre-shave oil product strings post-Jul-2026.
+- Notes scan (stirling + oil in the same note): 24 hits, all false positives
+  (Toilette in duplicated post text, "pine oil", "essential oils", honing oil,
+  "oil" in other-product contexts). ZERO narrate a formula change.
+- Notes scan (stirling + reformulat/new formula/argan/pumpkin/old-vs-new
+  language): 7 hits, all unrelated (pumpkin SCENT notes for Stirling Pumpkin
+  Spice soap, Ingram's reformulation, etc.).
+- All-years census of genuine Stirling beard/pre-shave oil product strings
+  ("beard oil"|"pre-shave oil"|"preshave oil"|"shave oil" + "stirling"):
+  526 total. By year: 2016: 1, 2017: 27, 2018: 168, 2019: 23, 2020: 88,
+  2021: 60, 2022: 50, 2023: 13, 2024: 3, 2025: 90, 2026: 3.
+- The 3 2026 uses are ALL pre-changeover: 2026-04-10 geneaut "Stirling
+  Campania Shave Oil" (preshave); 2026-05-17 JoelB "Stirling - Island Man"
+  (other/Beard Oil, x2 rows, same post duplicated).
+- Preshave-field population control: 2025 rows with preshave = 5,255 (295 with
+  "oil"); 2026 rows with preshave = 6,357 (517 with "oil") — parsing is NOT the
+  cause; oil use in general is up in 2026 while Stirling oil use collapsed.
+
+VERDICT (388): NEGATIVE — no buyer-side narration of the oil formula change
+exists in the dataset through 2026-11-23, because there is nothing to narrate
+from: ZERO Stirling beard/pre-shave oil uses post-Jul-2026. The Jul 8, 2026
+oil reformulation rests on the maker-side Wayback pair alone (established,
+(386) run); the dataset cannot corroborate it. Item CLOSED as a negative
+check (not "still open" — the route is exhausted for the current dataset;
+re-open only if a post-Jul-2026 Stirling oil use ever appears).
+NEW NARROW LEAD spun off (c4-narrow-390): Stirling oil use collapsed 90 (2025)
+-> 3 (2026, all pre-July) while preshave-oil use overall ROSE — is this a real
+demand collapse, a 2026 SOTD poster-composition shift, or Stirling oil buyers
+simply not posting preshave? Check 2026 Stirling soap/splash use for the same
+collapse (if soap is steady, it is oil-specific), and watch for any 2027 oil
+use. Low priority.
+
+(389) QUESTION: pin the Stirling balm/oil price-change timing with a Wayback
+snapshot between Jul 8 and Nov 2026 (bracket 2025-06-20 -> 2026-11-24; Jul 8
+bulk re-publish is the working attribution).
+
+METHOD: Wayback CDX exact-handle queries, 2026-07-08 -> 2026-11-24:
+- stirlingsoap.com/products/executive-man-beard-pre-shave-oil -> []
+- stirlingsoap.com/products/executive-man-post-shave-balm -> []
+A first wrong-handle attempt (executive-man-beard-oil* / executive-man-
+aftershave-balm*) also returned [] — handles corrected from the live ec
+catalog (executive-man-beard-pre-shave-oil, published 2026-07-08T15:40:28-05:00;
+executive-man-post-shave-balm, published 2026-07-08T15:49:19-05:00) and
+re-queried; still empty. CDX itself works for these handles (the (386) run
+found 14 balm / 17 oil captures pre-July), so the empty window is real, not
+a query artifact.
+
+VERDICT (389): STILL OPEN, no new evidence — no intermediate snapshot exists
+for either handle in the Jul 8 -> Nov 24 window. Bracket stands
+(2025-06-20 -> 2026-11-24); Jul 8 remains the working attribution. Re-check
+CDX later (captures can land late).
+
+DATASET: 241,663 rows, max thread_date 2026-11-23 (unchanged from the 19:06
+run; the resync's +3 already landed). Notes-mining slice >= 2026-11-23: 50
+rows, 0 pattern hits. Next slice >= 2026-11-23.

@@ -1,0 +1,28 @@
+Watch diff — ep (2026-11-25 ~11:06) -> eq (2026-11-25 ~13:06)
+All stores ep -> eq (both full sets).
+
+== B&M (ep->eq) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ep->eq) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ep->eq) ==  old 63/54 avail  ->  new 63/54 avail
+  NO CHANGE
+
+== Battle Brothers (ep->eq) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ep->eq) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ep->eq) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (ep->eq) ==  old 1302/632 avail  ->  new 1302/632 avail
+  NO CHANGE
+
+== Maggard (ep->eq) ==  old 3150/2494 avail  ->  new 3132/2482 avail
+  GONE: shear-revival-bay-and-lime-scott-street-shave-soap-4oz-1; chiseled-face-woody-lavender-aftershave-splash-100ml; chiseled-face-vert-noir-aftershave-splash-100ml; chiseled-face-vanilla-eucalyptus-and-mint-aftershave-splash-100ml; chiseled-face-santa-monica-bay-rum-aftershave-splash-100ml; chiseled-face-trade-winds-artisan-eau-de-parfum-50ml; chiseled-face-loyal-artisan-eau-de-parfum-50ml; chiseled-face-guy-noir-artisan-eau-de-parfum-50ml; chiseled-face-bay-rum-artisan-eau-de-parfum-50ml; shear-revival-orange-and-oakmoss-scott-street-shave-soap-4oz; shear-revival-orange-and-oakmoss-scott-street-aftershave-tonic-3-4oz; shear-revival-bay-and-lime-scott-street-aftershave-tonic-3-4oz; chiseled-face-gemutlichkeit-artisan-aftershave-splash-100ml; chiseled-face-trade-winds-artisan-aftershave-balm-4oz; chiseled-face-bay-rum-artisan-aftershave-balm-4oz; chiseled-face-sherlock-artisan-eau-de-parfum-50ml; chiseled-face-pine-tar-artisan-bar-soap-4oz; chiseled-face-artisan-shaving-soap-and-aftershave-samples
+  AVAIL FLIPS: pre-de-provence-golden-pear-french-bar-soap-250g True->False; saponificio-varesino-80th-anniversary-special-edition-shaving-soap-150g-beta-4-3 False->True; floid-the-genuine-citrus-spectre-deodorant-2-5oz False->True; martin-de-candre-fougere-artisan-shaving-soap-200g False->True; 4711-original-scent-cream-bath-and-shower-soap-100g-bar False->True; 4711-original-scent-shower-gel-200ml False->True; tabac-original-shaving-soap-in-ceramic-bowl-4-4oz False->True
+

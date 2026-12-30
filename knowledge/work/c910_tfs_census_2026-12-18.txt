@@ -1,0 +1,70 @@
+=== DOMINO soap/aftershave-field rows ===
+sotd_2022_full.json | duki92 | 2022-06-03 | aftershave | 'Domino'
+sotd_2023_full.json | datomas | 2023-02-26 | soap | 'Domino - Shaving cream'
+sotd_2023_full.json | datomas | 2023-02-26 | aftershave | 'Domino - After shave'
+sotd_2023_full.json | datomas | 2023-03-21 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-03-21 | aftershave | 'Domino - After shave'
+sotd_2023_full.json | datomas | 2023-04-13 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-04-13 | aftershave | 'Domino AS'
+sotd_2023_full.json | datomas | 2023-05-24 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-05-24 | aftershave | 'Domino AS'
+sotd_2023_full.json | datomas | 2023-06-16 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-06-16 | aftershave | 'Domino AS'
+sotd_2023_full.json | datomas | 2023-07-10 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-07-10 | aftershave | 'Domino AS'
+sotd_2023_full.json | datomas | 2023-07-28 | soap | 'Domino - Shaving Cream'
+sotd_2023_full.json | datomas | 2023-07-28 | aftershave | 'Domino AS'
+sotd_2023_full.json | privremen | 2023-08-29 | soap | 'Domino Shaving Cream'
+sotd_2023_full.json | privremen | 2023-09-17 | soap | 'Domino Shaving Cream'
+sotd_2023_full.json | privremen | 2023-09-17 | aftershave | 'Domino After Shave Lotion'
+sotd_2023_full.json | privremen | 2023-10-11 | soap | 'Domino Shaving Cream'
+sotd_2023_full.json | privremen | 2023-10-11 | aftershave | 'Domino After Shave Lotion'
+sotd_2023_full.json | privremen | 2023-11-13 | aftershave | 'Domino After Shave Lotion'
+sotd_2023_full.json | privremen | 2023-12-14 | aftershave | 'Domino After Shave Lotion'
+=== DOMINO notes-field rows with TFS context (cream/shaving) ===
+sotd_2019_full.json | ItchyPooter | None | '-\n[June 10, 2019 - New to You](https://www.youtube.com/watch?v=OWw5i3x4Xlo)\n*\n*\n*\n*\n*\nLook, team. I&#39;ve used some shit soaps in my shave life. I did a whole month of them last [Lather Games](https:'
+sotd_2019_full.json | Made-upDreams | None | 'Gem MIcromatic Clog Pruf\nGem stainless PTFE blade\nMaseto 24mm finest\nDomino cream(from Macedonia)\nNivea 2 Phase aftershave'
+sotd_2020_full.json | Spankmeister88 | None | 'Lather Games Day 16: [Sub Exclusive Day!](https://media.giphy.com/media/9JACSrgJyMyVb4B03Q/giphy.gif)\nObligatory SOTD [Pic](https://imgur.com/R5UCS5h)\nSub exclusive Day!  We have had some fantastic su'
+sotd_2021_full.json | guy___________ | None | '14th of December\n*\n*\n*\n*\n*\nI skipped my shave this morning because I wanted to wait for my package from Anticatura. It was worth it! The soap is super creamy and I even overloaded my brush a bit. The '
+=== 5.11 / stupefacente / p-671 in soap/aftershave/fragrance fields ===
+=== TFS rows mentioning 'calypso' or 'forti sensazioni' or 'torino' ===
+sotd_2019_full.json | Doromath | soap | 'BSG Calypso’s Curse'
+sotd_2019_full.json | MadDingersYo | soap | "Black Ship Grooming - Calypso's Curse"
+sotd_2020_full.json | MountainForest | soap | "Blackship Calypso's Curse"
+sotd_2020_full.json | MountainForest | aftershave | "Blackship Calypso's Curse"
+sotd_2020_full.json | sgrdddy | soap | "Black Ship Grooming** - **Calypso's Curse | Ran it a little drier than usual and got a great shave.  Still slick though.  Creamy feel and nice slick layer.  Loaded a lot, just for grins, and of course ended up with twice as much lather as I needed."
+sotd_2020_full.json | MountainForest | soap | 'Black Ship Grooming - Calypso&#39;s Curse - Soap'
+sotd_2020_full.json | MountainForest | aftershave | 'Black Ship Grooming - Calypso&#39;s Curse - Aftershave'
+sotd_2020_full.json | thebruhestmoments | soap | 'Black Ship Ship Grooming Calypso’s Curse | Black Ship Ship Grooming Calypso’s Curse'
+sotd_2020_full.json | Doromath | soap | 'Black Ship Grooming Calypso’s Curse'
+sotd_2020_full.json | PennyStonks | soap | 'Black Ship Grooming - Calypso’s Curse - Soap'
+sotd_2020_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | B_S80 | soap | 'Black Ship Grooming - Calypso’s Curse'
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2021_full.json | gosutoneko | soap | "Black Ship Grooming - Calypso's Curse - soap"
+sotd_2021_full.json | thebruhestmoments | soap | 'Black Ship Grooming - Calypso’s curse'
+sotd_2021_full.json | B_S80 | soap | 'Black Ship Grooming - Calypsos Curse'
+sotd_2021_full.json | FlanFan76 | soap | "Black Ship Grooming Co. Calypso's Curse sample"
+sotd_2021_full.json | dpunkadellic | soap | 'Black Ship Grooming - Calypso&#39;s Curse - Soap'
+sotd_2021_full.json | Yellow_Blueberry | soap | 'Black Ship Grooming - Calypso'
+sotd_2021_full.json | B_S80 | soap | 'Blackship Grooming - Calypsos Curse'
+sotd_2021_full.json | Teufelskraft | fragrance | 'TFS - Vecchia Torino EdT (sample)'
+sotd_2022_full.json | Zimora | soap | 'Black Ship Grooming Calypso’s Curse'
+sotd_2022_full.json | Zimora | soap | 'Black Ship Grooming Calypso’s Curse'
+sotd_2022_full.json | drbear92 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2022_full.json | FlanFan76 | soap | "Black Ship Grooming Calypso's Curse"
+sotd_2023_full.json | dpunkadellic | soap | 'Black Ship Grooming - Calypso’s Curse - Soap'
+sotd_2023_full.json | partyman97_3 | soap | 'Black Ship Grooming – Calypso’s Curse'
+sotd_2023_full.json | _curunir | soap | 'Tcheon Fung Sing - Torino Forti Sensazioni'
+sotd_2025_full.json | partyman97_3 | soap | 'Black Ship Grooming – Calypso’s Curse'
+sotd_2025_full.json | sandstorm99 | soap | 'Barrister and Mann Calypsos'
+sotd_2025_full.json | sandstorm99 | soap | 'Barrister and Mann Calypsos'
+sotd_2026_full.json | partyman97_3 | soap | "[Black Ship Grooming - Calypso's Curse](<https://wetshavingdatabase.com/software/black-ship-grooming-calypsos-curse-soap/>)"
+sotd_2026_full.json | sgrdddy | soap | "Black Ship Grooming - Calypso's Curse"
+=== corpus row count ===
+242884

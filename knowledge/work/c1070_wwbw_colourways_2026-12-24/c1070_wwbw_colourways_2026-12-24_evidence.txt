@@ -1,0 +1,156 @@
+EVIDENCE NOTE — (1070) WWBW store colourway census
+Run: 2026-12-24 ~20:06 EST (learner run)
+Thread: backlog (1070) — the 118 store titles vs the dataset (which store
+colourways have zero dataset rows; new 2026 drops 1776, 8 bit, 16 bit,
+Gokopelli/Kokopelli/Rojopelli/Blokopelli, Monsoon Sky vs Monsoon).
+
+SOURCES
+- Maker store feed: wildwestbrushworks.com/products.json, live re-fetch
+  2026-12-24 ~20:06 EST (urllib + Firefox UA, first try) — 118 products,
+  82 distinct titles. Saved: watches/wwbw_products.json (this dir).
+- Corpus: sotd_2016–2026_full.json, 242,991 rows, max thread_date
+  2026-12-20 (no new pull; Dec 21/22 still missing per the Dec 22 keeper
+  ruling). WWBW-qualified brush-field rows = brush contains
+  wild[ -]?west|wwbw: 3,214 rows (matches c1069).
+- Scripts: c1070_census.py/.txt (per-title raw + longest-first specific
+  counts, zero-title corpus-wide presence, 2026-created titles, no-title
+  rows), c1070_followup.py/.txt (author/string detail for the 13 attested
+  titles, BT/OT + Polyrhthm bodies, Monsoon Sky corpus-wide check).
+- Standing watches: c1070_fetch_watches.py + c1070_watchdiff.py/.txt
+  (OLD = c1101 18:06 feeds).
+
+HEADLINE (established)
+- 82 distinct store titles; 13 attested in WWBW-qualified dataset rows,
+  69 with ZERO rows (after the Tux correction below — the census table's
+  raw "Tux 2" is not a colourway attestation).
+- EVERY store title was created in 2026 (earliest listing 2026-08-12,
+  the store-opening day; latest 2026-11-25). The store lists only the
+  Aug–Nov 2026 new-store pours; the Etsy-era colourway universe is far
+  larger — 2,575 of 3,214 WWBW rows (80%) name NO store title.
+- Attested titles (specific counts, WWBW-qualified brush rows):
+  Monsoon 138 (3 authors, 2019-05-17→2022-06-10; EldrormR 124 — poster-
+    frequency trap), Milky Way 128 (3 authors, 2020–2022; Terciel1976 122),
+  Creamsicle 104 (6 authors, 2018-01-17→2025-03-30 — strongest multi-author
+    Etsy-era colourway; "Orange Creamsicle" fuller form ×8), Copper King 57
+    (2 authors, 2019–2022; CosmoBarber 56), PBJ 39 (FredBikes9876 only,
+    2026-09-10→2026-11-25 — see (1071)), Dulce 37 (3 authors, 2020–2021),
+  Amethyst 36 — SEE CAVEAT (tim33z only, 2019–2023; every row reads
+    "Amethyst Water"), Sioux 31 (2 authors, 2019–2026; Ramjet615 29, incl.
+    a 2026-07-12 row — pre-store-opening, Etsy-era), Invasion 29 (2 authors,
+    2019–2024; Eructate 28), Enceladus 20 (relided only, 2019-04-17→
+    2019-05-06 burst), Ecto 11 (A1_Shaves only, 2022–2023), Kokopelli 9
+    (2 authors, 2020–2021; PigeonMuffin 8 with Etsy shop link).
+- CORRECTION to the census table: "Tux" raw 2 is NOT a colourway
+  attestation — both rows are relided's "Wild West Brushworks 'Enceladus'
+  26mm Tux", i.e. "Tux" = Tuxedo-knot abbreviation on the Enceladus
+  handle. Store "Tux" colourway = ZERO genuine rows. A "Tux"-colourway
+  handle set with a Tuxedo knot would be indistinguishable in strings —
+  catalog trap.
+- "Amethyst" CAVEAT (lead-grade fold): dataset attests ONLY "Amethyst
+  Water" (36 rows, tim33z); zero bare-"Amethyst" rows. Store title is
+  bare "Amethyst" (created 2026-08-16, $85). Store product bodies are
+  boilerplate (height/socket only) — no "Water" mention, no colour
+  description. Fold "Amethyst Water" strings to the store Amethyst entry
+  as LEAD-GRADE only; firm on a photo comparison (new lead 1104).
+- Monsoon vs Monsoon Sky — DISTINCT (established): dataset "Monsoon"
+  138 rows (2019–2022, Etsy-era pour; store re-listed it 2026-10-20,
+  $75); "Monsoon Sky" ZERO rows corpus-wide (any field) — a new-store-era
+  pour (created 2026-08-12, $80), never fold into Monsoon.
+- The -opelli family: Kokopelli is the ONLY Etsy-era -opelli (9 rows,
+  2020–2021). Gokopelli (created 2026-08-29 + 2026-11-06; one listing
+  currently available $65 — one of only 2 available products),
+  Rojopelli (2026-09-05, 2026-10-10), Blokopelli (2026-08-23, 2026-09-19)
+  are all new-store-era riffs with ZERO rows. Never fold a bare
+  "-opelli" string; the four names are distinct pours.
+- New 2026 drops, all ZERO rows: 1776 (2 listings, Oct 2026; 82
+  any-field hits are false positives — Longrifle soap "1776" + L&L
+  "Pre-1776"), 8 bit (2 listings, Sep–Oct 2026), 16 bit (1 listing,
+  Sep 2026). No entries owed on store listings alone; watch for first
+  SOTD rows.
+- Polyrhthm vs Polyrhythm — TWO store listings, one letter apart
+  (established): "Polyrhythm" (correct spelling) created 2026-08-29,
+  68mm; "Polyrhthm" (missing 'y') created 2026-09-23, 67mm. Both zero
+  rows. Same colourway listed twice (one a maker typo) or two pours —
+  UNPINNED. Never treat as two colourways without photo evidence; never
+  "correct" the spelling in a fold rule (new lead 1103).
+- Jack (BT) / Jack (OT) / Tux Jack (BT) / Tux Jack (OT) — four listings,
+  Sep 18–19, 2026, all zero rows. Bodies give heights only: Jack BT 75mm
+  vs OT 74mm; Tux Jack BT 73mm vs OT 70mm; socket 28mm throughout; Jack
+  $75, Tux Jack $60. BT/OT UNEXPANDED (the knot guide is knot-only; no
+  expansion found there). "Tux Jack" is presumably the Jack shape in a
+  tuxedo-pattern colourway (lead-grade reading, not established).
+  New lead (1102).
+- Blemish titles on the store: Hubie (Blemish), Bengal (Blemish),
+  Turtle Mountain (Blemish) — all zero rows; consistent with the
+  (1053) Blemish-grade finding (3 live listings; grade, not colourway).
+- Zero-row titles with HEAVY corpus-wide collisions (never fold bare
+  strings): Aurora 1,740 any-field rows (all Dogwood Aurora — the WWBW
+  Aurora is a same-name different pour), Blue Lagoon 263 (AP Shave Co
+  Blue Lagoon handles), Baxter 237 (Baxter of California), Phantom 128
+  (PAA Phantom etc.), Gonzo 85 (Brad Sears Gonzo), 1776 82 (see above),
+  Azure 476 (Yaqi Azure handles etc.), Harvest 155 / Woodland 22 /
+  Brimstone 18 / Northern Lights 33 (soap names), Bronze Age 14
+  (Prometheus Handcrafts "Bronze Age"), Blue Galaxy 6 (Je&Co /
+  Goodfellas Smile), Jadeite 7 (Oumo "Jadeite"), Fantasia 11 (Paladin
+  Fantasia), Spectral 4 (PAA "Spectral" synth), Golden Hour 2 (notes
+  false positives), Gambler 7 (notes false positives), Sluice 2,
+  Plumage 3, Hubie 1, Bengal 11 — all notes/other-field false positives
+  or other makers' products.
+- Zero-row titles with ZERO corpus-wide presence at all (clean new
+  pours, no collision risk yet): Bronze Spring, Pink Marble, Copper
+  Duel, LVR, Gold Spring, Horseshoe Bend, Gokopelli, Orange Damascus,
+  Amethyst Geode, Coal Mine Canary, Pacific Marble, Cupric Flow,
+  Black Canyon, 1776 (genuine sense), Starky, Rojopelli, Amethyst
+  Realm, Red Crush, CuAu, Desert Blaze, Polyrhthm, Tux Jack (BT/OT),
+  Blokopelli, Jack (BT/OT), Violet Patina, Ferrous Man, Royal Bronze,
+  Desert Bloom, 16 bit, Rock Springs, Turtle Mountain (Blemish),
+  Molten Penny, Mikita, Polyrhythm, Devils Lake, Bahama Bay, Sailfish,
+  Tiburon, Monsoon Sky, Blue Crush, Belcourt, Green Pearl (2 rows are
+  Elite Razor / Varlet handles — not WWBW).
+- Etsy-era colourways with NO store listing (dataset-only; the 2,575
+  no-title rows, top strings): Stealth Blue 102, Shock 57, Dreamsicle 56
+  (DISTINCT from Creamsicle — do not fold), Blue Space 55, Blackbeard 47,
+  Samurai 46+29, "Blue and Purple" 45+28, Gila 43, Brenly 34, Starry Night
+  29, Copper Shadow 31, Deep Pearl 26, Super Copper Patina 26, Dewey
+  (Blemish) 26, "26mm synthetic" generic 145. New lead (1105): census the
+  top Etsy-only colourways for handle-entry candidacy (multi-author rule).
+- Store availability (watch leg): 118 products, 2 available — Bronze
+  Spring $80, Gokopelli $65. (Orange Damascus sold out in the 00:06 run;
+  still out.)
+
+WATCHES (all NO CHANGE vs c1101 18:06 feeds)
+- (478) B&M: 90 products / 43 any-avail / 41 all-avail, zero flips.
+  Spice splash still out $24.99; Seville splash out $24.99 / balm in
+  $21.99; Ubrique splash in $24.99; Lavanille sample in $3.99; Dorco
+  Prime Platinum still out $1.49. NOTE: the watchdiff script's B&M
+  handle list is stale for three items — correct handles are
+  barristers-reserve-spice-aftershave-splash, seville-aftershave,
+  shaving-soap-sample-lavanille. Zero-flip diff proves no state change;
+  fix the handle list next run.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4). Watch continues.
+- WWBW: 118/2, zero flips.
+- (756) Stirling p1: 250/240/239, zero flips. BF2026 bath: Liguria IN
+  (restock holds — see (1101)), Verbena/Peffercorn/Mellon/Brutish in;
+  Goron Spice/Yue/Rejuvenation/Senescence still out.
+- (1101) BF2026 bath restock watch: no further movement this run.
+
+DATASET: no new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22
+still missing per the Dec 22 keeper ruling.
+
+NEW NARROW LEADS
+- (1102) WWBW "Jack (BT)"/"Jack (OT)" — expand BT/OT (maker handle-shape
+  page, Etsy listing text, or a Derek post). Heights differ 1–3mm; socket
+  identical 28mm.
+- (1103) Polyrhthm vs Polyrhythm — same pour listed twice (typo) or two
+  pours? Photo comparison of the two listings.
+- (1104) Amethyst vs "Amethyst Water" — photo comparison: is the store
+  Amethyst the same pour as tim33z's Etsy-era Amethyst Water? Fold stays
+  lead-grade until then.
+- (1105) Etsy-only colourway census — top no-title colourways (Stealth
+  Blue, Shock, Dreamsicle, Blue Space, Blackbeard, Samurai, Gila, Brenly,
+  Starry Night, Copper Shadow, Deep Pearl, Super Copper Patina, Dewey)
+  for handle-entry candidacy under the multi-author rule.
+
+BACKLOG CHANGES: 1 resolved (1070); 4 new narrow leads (1102)–(1105).

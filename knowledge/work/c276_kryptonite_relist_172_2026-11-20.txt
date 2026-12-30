@@ -1,0 +1,118 @@
+# Evidence note — Run 2026-11-20 ~19:06 CST
+## (c4-narrow-172) HoM Indigo discontinuation announcement — RESOLVED as NO-ANNOUNCEMENT
+## (c4-narrow-38) Kryptonite 2 splash retail listing — RESOLVED (listed 2026-11-20)
+## HoM Kryptonite v1 soap republished same evening
+
+### (172) search angles (this run)
+1. "House of Mammoth Indigo discontinued announcement" — noise only
+   (Pelican Indigo colorway bulletin, Indigo Wireless, Indigo device
+   announcement, M&S Indigo clothing brand, Indigo Burger). Zero HoM hits.
+2. "\"Mood Indigo\" \"House of Mammoth\" discontinued soap splash balm" —
+   top hit is the live maker descriptions page itself (Indigo headed
+   "(discontinued)"); rest = B&B FSOT listings, Djudge SOTD threads.
+   No announcement, no newsletter, no forum thread.
+3. Prior run (13:06, (c4-narrow-267)) five angles incl. the combined
+   "House of Mammoth Damocles Indigo Almond Leather discontinued" —
+   noise only (see work/c271_hom_disc_2026-11-20.txt, search lines 65-66).
+Verdict: NO announcement exists. The discontinuation signal is the single
+descriptions-page edit (bracket 2024-09-12 → 2025-01-21, established
+(c4-narrow-266)) — Indigo tagged in the same edit as Damocles + Almond
+Leather. Per-format brackets stand: splash/balm delist (2025-11-05,
+2026-11-07]; EdP page removed (2026-11-08, 2026-11-09]; soap sold out
+since Feb 2025. Do NOT cite an announcement or an exact date.
+Live descriptions page re-read this run (crawled 2026-11-21 01:17 UTC):
+Indigo STILL headed "(discontinued)"; the seven-tag set is unchanged
+(Almond Leather, Damocles, Dammusi, Indigo, Jitterbug, Smash, Uitwaaien).
+
+### Kryptonite republication (watch diff cn -> co, 2026-11-20)
+HoM store: 67 -> 69 products, avail 64 -> 66. Two NEW handles, both
+published 2026-11-20 ~18:15 CST (between the 17:06 cn fetch and the
+19:06 co fetch), both available:true:
+- kryptonite-shaving-soap | created 2021-09-15T00:07:36-04:00 |
+  published 2026-11-20T18:15:18-05:00 | $28.00 | tags: final,
+  Kryptonite, shaving soap — the ORIGINAL (v1) soap, record from 2021.
+- kryptonite-2-aftershave-splash | created 2025-05-11T11:06:56-04:00 |
+  published 2026-11-20T18:15:02-05:00 | $25.00 | tags: final,
+  Kryptonite, splash — the KRYPTONITE 2 splash.
+Also: kryptonite-eau-de-toilette 2ml sample variant False->True
+(restock; full-size $125 avail, sample $6 now avail). Balm
+(kryptonite-aftershave-balm-with-pump-copy, $25, avail) unchanged.
+All HoM products share bulk updated_at 2026-11-20T20:09:44-05:00
+(Shopify bulk touch, not edits — same recurring pattern).
+Tusk sample menu: still 19 variants; 'Kryptonite v2' variant avail True.
+Descriptions page (live, crawled 2026-11-21 01:17 UTC): "Kryptonite
+(original soap and aftershave only)" — notes lime, litsea cubeba,
+balsam fir, cedar, cypress leaf, howood; "Kryptonite 2" — notes lime,
+lemongrass, lime blossom, cypress, fir, cedar, oakmoss, clean notes;
+"never been available as a perfume until now (May 2025)".
+No kryptonite-2 soap handle exists (v2 soap listing still unpinned —
+(c4-narrow-39) stays open). The v1 soap was absent from every watch
+snapshot Nov 12 -> cn (67 products throughout); delist bracket for its
+earlier removal is unpinned — new lead (276).
+
+### Dataset census — Kryptonite (full corpus, 241,497 rows)
+Field hits: soap 727, aftershave 565, fragrance 136, notes 240,
+brush 53 (kryptonite-tip brushes) — 972 distinct rows / 137 authors /
+2017-2026. By year (field hits): 2017: 1, 2018: 1, 2019: 14, 2020: 104,
+2021: 107, 2022: 251, 2023: 73, 2024: 452, 2025: 510, 2026: 208.
+
+### Catalog (live catalog_merged shards)
+Verified entries exist: soap/house-of-mammoth-kryptonite,
+aftershave/house-of-mammoth-kryptonite,
+aftershave/house-of-mammoth-kryptonite-aftershave,
+fragrance/house-of-mammoth-kryptonite (the fragrance entry is the v2
+EdP mislabeled per the 2026-11-11 resolution; owed
+fragrance/house-of-mammoth-kryptonite-2 stands).
+Validator calls from this run: (a) owed aftershave/house-of-mammoth-
+kryptonite-2 can now be created on maker evidence (splash listing live,
+published 2026-11-20); (b) verified soap/house-of-mammoth-kryptonite
+is live again — mark the republication, do not treat the v1 soap as
+delisted; (c) strip v2 aliases from v1 entries per the 2026-11-11
+resolution (still owed).
+
+### Rechecks (co snapshots, 2026-11-20 ~19:06)
+- (220) FG + LGC Hand & Body: hand-body-soap-fougere-gothique SOLD OUT,
+  hand-body-soap-le-grand-chypre SOLD OUT. Last True = Nov 18 br
+  snapshot (~23:10 CST anchor) — sold-out spell ~46 h; one-week test
+  not met. NOTE: earlier handle guesses (fougere-gothique-hand-and-body-
+  soap etc.) return ABSENT — the real handles are hand-body-soap-<scent>.
+- (235) LAV: balm SOLD OUT, EdT SOLD OUT, hand-body-soap-lavanille
+  SOLD OUT; lavanille tallow shaving soap avail. No change.
+- (239) FG splash avail; hand-body-soap-the-full-measure-of-man SOLD OUT.
+  No change.
+- (259) LAV HB True in 0 of 86 B&M snapshots (correct handle
+  hand-body-soap-lavanille) — still the only one meeting the one-week test.
+- (229) Relic Apache STILL waitlist-only: relic250 visible text
+  (script/style-stripped) byte-identical to relic249 (9,771 chars);
+  sitemap byte-identical (41 URLs, zero /apache*). Caution: a crude
+  strip (no script/style removal) inflates the count to 31,527 chars —
+  use the stripped comparison. The word "Apache" on the page is the
+  long-standing banner/FAQ/footer copy, not a launch.
+- (228) Dataset unchanged — still zero genuine Norse Viking / Relic
+  SOTD strings.
+- (274) Merkur 46C STILL absent from Maggard co (3,158 products, zero
+  46c handles).
+- (260) TTS cert STILL BROKEN: titantshaving.com https + http both
+  HTTP 000 (curl).
+- (203) champion video-only, no route attempted.
+- (181) Seaforth zero hits in HoM co (diff: "HoM seaforth hits: []").
+- (152) zero deodorant/lip-balm handles in B&M co — still unlaunched.
+
+### Watches (cn -> co programmatic diff)
+- B&M 86 -> 86, avail 45 -> 45. CL 12 -> 12, TBD 4 $70. Black Ship
+  66/55, latest created 2026-06-14. Battle Brothers 11 products,
+  Non US $16.20 listed, zero BattleSisters. HoM 67 -> 69, avail
+  64 -> 66 (the two Kryptonite republications above). NA 1,302/648.
+  Maggard 3,158/2,532. All 26 co files HTTP 200 + valid JSON,
+  validate EXIT 0. ZERO first-attempt 429s this run (first clean run
+  in the series — previous runs had six first-attempt 429s each).
+- Notes-mining slice >= 2026-11-19: dataset unchanged (241,497 rows,
+  max 2026-11-19); 38 rows, 0 pattern hits. Next slice >= 2026-11-19.
+
+### New narrow leads
+- (c4-narrow-276) Kryptonite v1 soap delist bracket — when did
+  kryptonite-shaving-soap leave the HoM store before Nov 12, 2026?
+  Wayback CDX on the soap page (prefix form).
+- (c4-narrow-277) HoM "final" tag meaning — Kryptonite soap/splash/
+  balm all carry tag "final". Check which other HoM products carry it
+  and whether it marks a final batch, final sale, or something else.

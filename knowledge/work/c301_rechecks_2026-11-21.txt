@@ -1,0 +1,21 @@
+rows: 241528 max thread_date: 2026-11-20
+--- 'irish blast': 0 field hits
+--- 'atlantic pine': 0 field hits
+--- 'irish scrub': 0 field hits
+--- 'pine tar on ice': 0 field hits
+--- 'frankensoap': 24 field hits
+  2017-11-23 Vrain_19 {'soap': 'Frankensoap'}
+  2018-01-27 StevensonThePotato {'soap': 'Frankensoap of Holy Black and latha'}
+  2018-02-21 ldiotechnical {'soap': 'Frankensoap'}
+  2018-03-25 mjanth {'soap': 'Frankensoap'}
+  2018-04-03 mjanth {'soap': 'Frankensoap'}
+--- 'atlantic stout': 0 field hits
+--- 'good bay rum': 0 field hits
+--- 'mountain tea': 0 field hits
+--- 'surfin saint': 0 field hits
+--- 'arthur's cacks': 0 field hits
+--- 'relic': 1 field hits
+  2020-06-02 chrismcshaves {'brush': 'Vanderhagen Pure Badger aka My First | This crappy Vanderhagen brush is one of only two items that I still own of my very first Wetshaving set up...it is awful and scratchy. I don’t know how I used this thing for so long before upgrading. It’s sole personal purpose is a sentimental relic. My lather was serviceable but I could not get the luxurious Marshmallow goo that I’ve been achieving of late with most of my soaps. This was the worst last I’d the whole shave, but, you know, nostalgia and origin stories...'}
+--- 'norse viking': 0 field hits
+--- notes-mining slice >=2026-11-20: 31 rows
+pattern hits: 0

@@ -1,0 +1,88 @@
+Evidence note — (c4-narrow-400) Chiseled Face Gemütlichkeit maker-side presence
+Run 2026-11-25 ~15:06 CST (learner run)
+
+QUESTION (from the 13:06 run): Maggard delisted all 14 Chiseled Face listings in
+the 11:06→13:06 window; the run recorded "maker equivalents of every dropped
+product except Gemütlichkeit — zero hits" and asked whether Gemütlichkeit was
+renamed or delisted maker-side.
+
+ANSWER: NEITHER. Gemütlichkeit is listed maker-side, three products, all
+available — the 13:06 "zero hits" was a false negative (most likely a
+title-exact check: Maggard's title is "Chiseled Face Gemütlichkeit Artisan
+Aftershave Splash, 100ml"; the maker title is "Gemütlichkeit - Aftershave
+Splash" — no "Artisan" — so a verbatim-title grep misses; scent-level the
+product is plainly there). CORRECTION recorded in product_lines.md.
+
+MAKER EVIDENCE (live re-fetch 2026-11-25 ~15:06, saved
+knowledge/work/c400_cf_products_2026-11-25.json; identical to the 13:06 run's
+own saved file c257_cf_products_2026-11-25.json — the three listings were in
+that file all along):
+- Gemütlichkeit - Shaving Soap, handle tallow-shave-soap-gemutlichkeit,
+  created 2021-11-19T00:19:08-05:00, published 2021-11-18T14:20:02-05:00,
+  4oz tallow, $16.50, available:true, SKU SS-CFG-GEMUT.
+- Gemütlichkeit - Aftershave Splash, handle aftershave-splash-gemutlichkeit,
+  created 2021-11-19T00:17:17-05:00, published 2021-11-18T19:18:40-05:00,
+  100ml, $16.50, available:true, SKU AS-CFG-GEMUT.
+- Gemütlichkeit - Beard Balm Stick, handle gemutlichkeit-beard-balm-stick,
+  created 2022-11-19T01:10:38-05:00, published 2022-11-19T01:12:16-05:00,
+  twist-up tube, $14.99, available:true, SKU BB-CFG-GEMUT.
+- Store total 151 products (same as 13:06 run).
+- Scent (maker copy, all three pages): "Gemütlichkeit - the German word for
+  comfort and relaxation is the name of our newest original scent - and a far
+  departure from most of our offerings. Oatmeal chocolate chip cookies and
+  sugar roasted chestnuts served with a cup of steaming coffee. A warm, super
+  gourmand scent perfect for cold winter evenings by the fire." Soap body adds
+  "Will be available this weekend in soap and splash" (launch weekend Nov
+  19–21, 2021). Splash INCI includes Menthol.
+
+DATASET CENSUS (full corpus, sotd_*_full.json only, 241,714 rows, max
+thread_date 2026-11-24; pattern gem[uü]t in soap/aftershave/fragrance/notes):
+- 87 rows total. By year: 2021: 8, 2022: 19, 2023: 15, 2024: 14, 2025: 14,
+  2026: 17. Use runs continuously Nov 2021 → Nov 2026 (last use 2026-11-20,
+  Raz0r- "CF Gemütlichkeit").
+- First use 2021-11-27 (jeffm54321, soap), 8 days after launch.
+- Soap-field rows dominate (~60); aftershave-field ~20; ~7 notes-only
+  mentions (false-positive-adjacent: notes narrating the scent, e.g.
+  Impressive_Donut114 Jan 2025 rows).
+- Spelling variants observed: "Gemütlichkeit" (umlaut), "Gemutlichkeit"
+  (ASCII), "GEMÜTLICHKEIT" (caps), "CF Gemütlichkeit", "Chiseled Face
+  Groomatorium - Gemütlichkeit" (pi-rho, Oct 2026 — "Groomatorium" is CF's
+  full trading name), "Chiesled Face" typo (AndImLars ×3, 2023).
+- Beard balm stick: ZERO dataset rows (gemut + beard in any field = 0).
+  The stick is a beard product with no SOTD presence in five years — watch
+  only, no entry question arises from the dataset (beard balm is not a
+  catalog category in any case; no beard-category shard exists).
+
+CATALOG STATE (catalog_merged shards, read this run) [catalog]:
+- soap/chiseled-face-gemutlichkeit VERIFIED (9 uses / 6 authors, 2022/2024/
+  2026; maker evidence; set_key chiseled-face/gemutlichkeit, sibling the
+  aftershave entry) AND soap/chiseled-face-gem-tlichkeit VERIFIED (6 uses /
+  3 authors, 2022 only; store-product-page evidence) — DUPLICATE verified
+  soap entries for one product (the "-t-lichkeit" id is a bulk-harvest slug
+  artifact). Same duplication in aftershave: aftershave/chiseled-face-
+  gemutlichkeit VERIFIED (8 uses / 3 authors) AND aftershave/chiseled-face-
+  gem-tlichkeit VERIFIED (6 uses / 2 authors, 2025/2026). MERGE OWED for
+  both pairs (validator job; combined attestation soap 15 uses, aftershave
+  14 uses). The "-t-lichkeit" soap entry already carries the "Chiseled Face
+  Groomatorium - Gemütlichkeit" and "CF Gemütlichkeit" aliases.
+- aftershave/chiseled-face-artisan-shaving-soap-and-aftershave-samples
+  (VERIFIED) carries the alias "Chiseled Face Gemutlichkeit Artisan
+  Aftershave Splash" (1 use, AndImLars 2022-12-24) — MIS-ROUTED: that
+  string is a Gemütlichkeit splash string, not a samples string; the alias
+  belongs on the Gemütlichkeit aftershave entry. Validator job.
+- Maggard side: the ep snapshot (pre-exit) shows exactly ONE Gemütlichkeit
+  listing at Maggard — "Chiseled Face Gemütlichkeit Artisan Aftershave
+  Splash, 100ml", available:true — delisted in the CF exit. No Gemütlichkeit
+  soap or beard balm stick was ever at Maggard in the watch window. Maggard
+  is no longer a retailer-evidence route for any CF product (see (257) run).
+
+NEW NARROW LEADS:
+- (c4-narrow-402) Duplicate verified Gemütlichkeit entries (soap + aftershave
+  pairs) — merge; which id survives (the "-t-lichkeit" slug ids vs the clean
+  ones) and alias consolidation.
+- (c4-narrow-403) Mis-routed "Chiseled Face Gemutlichkeit Artisan Aftershave
+  Splash" alias on the CF samples aftershave entry — move to the
+  Gemütlichkeit aftershave entry.
+- (c4-narrow-404) CF beard balm stick — zero SOTD rows in 5 years; is the
+  stick a standing line or a one-off? (Maker lists it available since Nov
+  2022; no dataset signal either way. Low priority.)

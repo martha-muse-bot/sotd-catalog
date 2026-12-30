@@ -1,0 +1,110 @@
+Evidence note — Run 2026-12-02 ~07:06 CST (learner, suffix fq)
+Thread: (c4-narrow-483) TFS Almond/Red vs classic almond formats
+PLUS: standing watch cycle fp -> fq; rechecks (478)/(471)/(374); notes-mining
+
+== (483) RESOLVED — one product, two sizes [catalog] ==
+Question from (480): dataset "TFS Red / TFS Almond / TFS original" family vs
+BU classic almond 125ml cream + 1kg bar — which format(s) do strings mean,
+and is the 1kg a different product?
+
+Answer (established): ONE product — Crema Purissima per Barba / Ciotola
+Rossa / Classic Almond — in two sizes. Size is an attribute, never a
+separate entry. Dataset strings almost never name size, so they fold to the
+verified entry regardless of which size the poster owned.
+
+Sources (live 2026-12-02 unless noted):
+- BU 125ml: https://www.barbieriuniti.com/products/tfs-shaving-cream-classic-almond-scent-125ml/
+  "TFS shaving cream classic almond scent 125ml", EUR2.50 ex-VAT, in stock,
+  EAN 8004214000018, SKU 00018, jar, 125ml.
+- BU 1kg: https://www.barbieriuniti.com/products/tfs-almond-shaving-soap-1kg-bar/
+  Title says "1kg bar" but heading/description say "Shaving Cream
+  Professional Size 1Kg classic almond" — EUR10.50 ex-VAT, in stock,
+  EAN 8004214000735, SKU 00735 (from 125ml page related rail).
+- BU copy is VERBATIM IDENTICAL on both pages ("An extremely fine shaving
+  cream for brushes, exclusively vegetable based, with notes of Almond and
+  fruity nuances. Since 1945, Tcheon Fung Sing has been producing...").
+  Same distributor copy family, so identity rests also on:
+- HairMaker.gr Mandorla 125gr (EAN 8004214000018 = BU 125ml EAN):
+  bitter almond = "Ciotola Rossa" (Red Jar); "The 1000 ml shaving soap has
+  a bitter almond stronger cream and it's barber's favourite" — the 1kg is
+  the barber/professional size of the same red-bowl almond.
+  https://hairmaker.gr/en/artisan-shaving-soap/1647-tcheon-fung-sing-mandorla-shaving-soap-125gr-8004214000018.html
+- Barbafit 1kg page repeats BU heading/copy ("Shaving Cream Professional
+  Size 1Kg classic almond"), EUR13.77, in stock — "Bar" in its title is
+  the brick/panetto form, description says cream. Retailer label split
+  again (cf. (253)), not a hard bar soap.
+- B&B 662048 p.2 (Marco, Italian-soap authority): "Yes, TFS in the red
+  bowl and kilo brick are the same soap." B&B 568241 p.4246 (Marco):
+  proper name Crema Purissima Per Barba, Ciotola Rossa = container name,
+  "also available as a 1 Kg brick".
+- Sharpologist Classic Almond review: Classic Almond = Ciotola Rossa =
+  (inaccurately) Torino, 125ml red tub, croap. Already known (253).
+
+CORRECTION to (480): product_lines Run 2026-12-02 ~03:06 said Crema
+Purissima is "absent from BU's current 40". Superseded — BU catalogues it
+under the title "classic almond scent 125ml" (+ 1kg professional size);
+the Purissima name simply does not appear in BU titles. Of the six
+verified TFS soaps, Kathmandu + Yolo + Crema Purissima (as classic almond)
+are in BU 40; Farinik / Rasozero Pelli Delicate / Tabacco Verde are not.
+
+Catalog state (catalog.db, 2026-12-02): verified
+soap/tcheon-fung-sing-crema-purissima-per-barba already aliases Red /
+Original / Classic Almond (sgrdddy form) / Ciotola Rossa / Torino forms;
+evidence = safetyrazors.com.au Ciotola Rossa 125ml (lid embossed CREMA
+PURISSIMA PER BARBA) + shavingtime.co.uk Classic Almond 125ml.
+BU pages above are distributor-level evidence validators may add.
+
+Dataset census (241,760 rows, max 2026-11-25): genuine family (soap field,
+TFS/Tcheon + red|almond|original|classic|purissima|ciotola rossa, excl.
+Figaro/Shibusa/Abbate prose) = 104 rows / 14 authors, 2021-07-01 to
+2026-10-20. The (480) "41 rows/11 authors" was the narrower Red/Almond/
+original subset. NO string names a size (no 125ml/1kg/kilo/brick forms) —
+size attribution per-row is impossible and unnecessary.
+
+Alias gaps still open (validator hygiene, all fold to verified Purissima):
+- 'TFS Almond' x4, 'TFS - Almond' x1 (cluster unverified/soap/tfs-almond),
+  'Tcheon Fung Sing Almond' x1, 'TFS Almond | )' x1,
+  'TFS crema purissima per barba - Almond' x1 — bare Almond forms.
+  Author continuity: VenkHeerman 'TFS Almond' (Apr-May 2023) then
+  'TFS Red (Almond)' (Jan 2024) — same poster, same product reading.
+- 'Tcheon Fung Sing - TFS Red' x3 (n1cho7as 2021).
+- 'Tcheon Fung Sing TORINO Red Puck' x1 (cluster
+  unverified/soap/tcheon-fung-sing-torino-red-puck; "Puck" = poster word
+  for the tub/brick, not a hard-puck product).
+- 'TFS Ciotola Rossa' x1.
+- Clusters from (253) still unverified: classic-almond-cream (1 use),
+  traditional-almond-in-bowl (1 use) — fold calls already recorded
+  2026-11-22, not yet applied.
+- HC&C double-space variant x2 vs single-space alias — normalization only.
+
+Barber Soap (lead 315, strengthened, still lead): unverified cluster
+tcheon-fung-sing-barber-soap, 3 uses. BU catalogue has exactly ONE 1kg /
+professional-size TFS product (classic almond) and HairMaker calls the
+1000ml "barber's favourite" — "Barber Soap" most plausibly = that size,
+hence Purissima. Strings name no scent, so fold stays lead-grade until a
+photo/author confirmation.
+
+== Rechecks / notes-mining ==
+(471) zero TFS 80th aftershave rows; soap 1 (geneaut 2026-08-07).
+(374) field-scoped \bAH\b = 0 all six fields.
+Dataset unchanged 241,760, max 2026-11-25; notes slice >=2026-11-25:
+44 rows, 0 pattern hits. Next slice >=2026-11-25.
+(389)/(468) not rechecked (no new route).
+
+== Watches fp -> fq ==
+27 fq files, all HTTP 200 first attempt, counts identical fp->fq
+(B&M 1, CL 12, BlackShip 78, BattleBros 11, HoM 70, TBS 220, NA 1302,
+Maggard 3148). Two flips, both TBS restocks False->True:
+christmas-limited-edition-bundle, limited-edition-natural-deodorant-
+deck-the-balls (TBS 220/179->181). Rest NO CHANGE.
+(478) B&M NOT returned: gift card only, updated_at
+2026-12-02T08:07:29-05:00. Escalate ~Dec 15 if no return.
+Rechecks: (303) Sonder soap+EdP avail; (274) 46C absent (23 Merkur);
+(181) Seaforth 0; (152) deo/lip absent; (397) Scots Pine splash+sheep
+soap sold out, balm avail; (398) CF 1; (399) Scott Street 4;
+(404) CF beard balm stick absent; (396) MR14 kit avail;
+NA Figarose splash+soap and Samhain splash sold out.
+New leads: (487) Purissima alias-gap fold batch (bare Almond forms,
+TFS Red prefixed form, Torino Red Puck, TFS Ciotola Rossa, plus the
+(253) classic/traditional clusters still unverified);
+(488) 1kg vs 125ml INCI/scent-strength comparison.

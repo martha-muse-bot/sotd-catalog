@@ -1,0 +1,9 @@
+B&M: 86 -> 86 products, avail 44 -> 43
+   FLIP: ('cheshire-shaving-soap', 'AVAIL True->False', False)
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 69 -> 69 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 648 -> 648
+Maggard: 3158 -> 3158 products, avail 2531 -> 2531
+HoM seaforth hits: []

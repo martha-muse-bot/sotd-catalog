@@ -1,0 +1,122 @@
+expoqeteer rows: 451
+=== FULL 2026-10-31 ROW ===
+[author] expoqeteer
+[comment_id] None
+[created_utc] 1793490731
+[thread_id] 1xk2iar
+[thread_title] Saturday Lather Games SOTD Thread - Oct 31, 2026
+[thread_date] 2026-10-31
+[razor] GEM - Micromatic Open Comb
+[blade] Accutec Pro GEM
+[blade_uses] 15
+[brush] RSC - "The Traveler" - 26 mm AP Shave Co G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, a 21 mm Simpson Sovereign, and most recently a Mühle Aluminum Travel brush with a 21 mm STF knot.  I've also traveled with a full-size 26 mm boar brush.  The full-size boar was nice to shave with but too big for travel.  The Mühle travel brush was a nice size for traveling but just too small to get a nice shave with.
+[soap] Barrister and Mann - Season of the Witch
+[preshave] Maggard - Pre-Shave Oil
+[aftershave] Barrister and Mann - Season of the Witch aftershave splash | Thayers - Unscented Facial Toner | Zingari Man - Unscented aftershave balm
+[fragrance] None
+[bowl] None
+[rating] None
+[notes] Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg)
+*Season of the Witch from Barrister and Mann was not only marked specifically for Halloween, with a cauldron and a witch's broom brush, but it also has spooky labeling and artwork.  Theme achieved.*
+*He's given up on trying to pair a fragrance with Season of the Witch.  Nothing he's tried has really worked out for him.  So he's not even making an attempt at FoF today (so sad).*
+*The brushes are the star of this SOTD, though.  I was inspirational for the creation of one brush, but I'll let him tell the story of the brushes and how they came to be.*
+Thanks, Red.
+The first brush is "[On the Road Again](https://imgur.com/a/on-road-again-IN4GuaX)" and was inspired directly by Red.  It's made up entirely of LEGO pieces from my childhood that my parents saved and that spent many years in their attic followed by a number of years in my attic.  I recently brought it down to see what I've got and maybe remake some of Red's old LEGO space sets (I went nuts over the space sets when I was a kid and I thought it might make him happy to be home again).  I ended up putting a bunch of LEGO wheels and wheel parts on an axle, and this is what I ended up with.  The 25 mm Mühle STF knot fit perfectly in the wheel hub on the top.  The whole assembly is a little flexible and a bit wobbly, but it lathered quite well as long as I held the brush mostly by the top-most gold-colored wheel rim.  The STF knot is a bit floppy when not constrained by a ferrule, but it was *very* soft.
+The second brush is a brush that I've been working on for several months.  I've tried traveling with several different
+Thus was born a crazy idea (and one of the motivations for getting a 3D printer) — I would design and print a brush in which the knot collapses into its own handle like the Mühle, but also accepts full-size 26 or 28 mm knots.  After [twenty-two iterations](https://i.imgur.com/jExMuGc.mp4), [The Traveler](https://i.imgur.com/kgt3iK3.mp4) was created.  Give the knot a quarter turn and it comes out of the top of the handle.  Remove the bottom cap, align the knot with the slots in the bottom of the handle, and slide it into the brush handle.  Put the cap back on and you're ready to travel!
+Since it's a full-size 26 mm knot, it lathers perfectly.  I can't wait to take it on my next trip.  The only oddity is the hollow handle is unusually lightweight.  It takes a bit of getting used to after shaving with heavier solid resin brushes for so long.
+This is our first Later Games and it's been a blast.  We've enjoyed hearing about all the craziness and we hope that some of you have enjoyed reading our posts as much as we've enjoyed writing them.
+*Catch you on the flipside*
+🪒 Happy *Cosmic* Shaves! 🚀
+\~ Red & Expoqeteer
+P.S. Note to the djudges: if having two brushes DQs us for the special challenge, then please just consider "The Traveler" as our official "Make a Brush" entry and forget you ever read about the other one.  🙂
+ETA: Almost forgot - they wanted me to show you [their Halloween costumes](https://i.imgur.com/eN8gP3S.jpeg)
+[other] {'Tags': ['$ROTY $discord']}
+
+=== distinct brush strings (top 40) ===
+57 | Aurora Grooming W\_E sub handle w/G5B knot
+38 | Aurora Grooming - W_E Nebula / 28 mm G5B
+31 | Zenith - B25 Olive Wood Long Handle / 27 mm Boar
+28 | Rad Dinosaur Creations - Interplanetary / 26 mm Pure Bliss
+26 | Chisel and Hound - Dog's Breakfast / 26 mm white boar
+24 | Chisel and Hound Dog's Breakfast / 26 mm White Boar
+22 | Chisel and Hound - Dog's Breakfast / 26 mm White Boar
+13 | Rad Dinosaur Creations - Intergalactic / 26 mm Pure Bliss
+10 | Chisel and Hound - DinoS'Mores handle w/v27 Fanchurian knot
+10 | Mühle - Travel brush / 21 mm STF
+9 | Simpson Classic 1 Sovereign Fibre 21 mm
+8 | Aurora Grooming - W_E sub Nebula / 28 mm G5B
+7 | Aurora Grooming - W_E Nebula / 26 mm G5B
+7 | Chisel and Hound - DinoS'mores / 26 mm v27 Fanchurian
+7 | Timeless Adjustable / 26 mm G5C
+6 | ~~Chisel and Hound Dog's Breakfast~~  26 mm White Boar
+6 | Summer Break Soaps - unknown handle / 28 mm TurnNShave Tip Fan v9
+5 | Aurora Grooming W_E sub handle w/G5B knot
+5 | Chisel and Hound DinoS'mores handle w/v27 Fanchurian
+5 | Aurora Grooming W_E sub Nebula / G5B knot
+4 | Mühle Aluminum Travel Brush with STF Knot
+4 | Aurora Grooming - W_E Aurora / 28 mm G5B
+4 | Timeless Adjustable / 26 mm Pure Bliss
+4 | Chisel and Hound x Mammoth - DinoS'mores / 26 mm v27 Fanchurian
+4 | Rad Dinosaur Creations - "Interplanetary" / 26 mm AP Shave Co Pure Bliss
+4 | Rad Dinosaur Creations - "Interplanetary" - 26 mm AP Shaveco Pure Bliss
+4 | Aurora Grooming - W\_E sub Nebula / 28 mm AP Shave Co G5B
+4 | Chisel & Hound x Mammoth - DinoS'Mores - 26 mm v27 Fanchurian
+3 | Aurora Grooming - W_E sub handle w/G5B knot
+3 | Chisel and Hound - DinoS'mores / v27 Fanchurian
+3 | Aurora Grooming W_E Nebula / 26 mm G5B
+3 | Aurora Grooming W_E Nebula / 28 mm G5B
+3 | Chisel and Hound - DinoS'Mores / 26 mm v27 Fanchurian
+3 | Rad Dinosaur Creations - "Interplanetary" / 26 mm Pure Bliss
+2 | Chisel and Hound DinoS'mores / v27 Fanchurian
+2 | Chisel and Hound - "Dog's Breakfast" / 24 mm White Boar
+2 | Aurora Grooming - W\_E Nebula / 26 mm G5B
+2 | Chisel and Hound - "Dog's Breakfast" / 26 mm White Boar
+2 | Aurora Grooming W_E sub Nebula / 28 mm G5B
+2 | Chisel and Hound x Mammoth - DinoS'mores - 26 mm v27 Fanchurian
+
+=== 'travel' in notes/brush: 30 rows ===
+2025-05-12 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Mon 12 May 2025** - Shave and a Haircut Getting my hair cut today before my trip to Portugal and Spain next week (will hopefully have the time to post some travel shave pics).  Sha
+2025-05-14 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Wed 14 May 2025** - Back to a routine GEM shave. Smooth, efficient, and a little boring (in a good way). I smooshed a sample of Cool onto my almost full jar of Oceana last week, so
+2025-05-19 | brush: Simpson Classic 1 Sovereign Fibre 21 mm | notes-snip: Mon 19 May 2025**  - first travel shave Posted on Tuesday morning because I was too exhausted to post last night after the shave. I've been tweaking my travel setup for a while, an
+2025-05-25 | brush: Simpson Classic 1 Sovereign Fibre 21 mm | notes-snip: Sat 25 May 2025**  - [Day #6 - Caldas De Reis to Padrón](https://imgur.com/a/sIZnFuV) So much going on today. First **Happy Towel Day**. I can't say that I'm a [hoopy frood] (https
+2025-06-30 | brush: Chisel and Hound DinoS'mores handle w/v27 Fanchurian | notes-snip: Mon 30 Jun 2025** - [Tiny Travel Tech](https://imgur.com/a/PWzrgX4) First shave with my new (to me) 1967 Gillette Travel Tech, another birth-quarter razor. Compared to the Fat Hand
+2025-07-01 | brush: Chisel and Hound DinoS'mores handle w/v27 Fanchurian | notes-snip: Tue 1 July 2025** - [What rhymes with orange](https://imgur.com/a/eMjX938) Passiflora doesn't rhyme with Orange, but it does complement it quite nicely in my opinion. Second shave 
+2025-07-08 | brush: Aurora Grooming Nebula W_E sub handle with a G5B knot | notes-snip: Tue 8 July 2025** - [Just Right for a Fat Boy Roaming the Shire on a Tuesday](https://imgur.com/a/sFdvAcY) This was a combination of scents that I didn't plan ahead of time, and wa
+2025-07-20 | brush: Mühle Aluminum Travel Brush with STF Knot | notes-snip: Sun 20 July 2025** \- I was wrong about Cheshire An unusual Sunday shave for me in many ways.  I usually don't shave on Sundays, but since I skipped Saturday, I didn't want to stay
+2025-07-22 | brush: Mühle Aluminum Travel Brush with STF Knot | notes-snip: Tue 22 July 2025** \- [Working Remotely](https://imgur.com/a/8Uq4hjT) Wife had a business trip to Portland, so I decided to tag along for a change of scenery (but sssh, don't tell 
+2025-07-23 | brush: Mühle Aluminum Travel Brush with STF Knot | notes-snip: Wed 23 July 2025** \- [Work-cation](https://imgur.com/a/TXoukal) Still taking a work-cation in Portland, OR (which means I'm just sitting in a hotel room working instead of sitting
+2025-07-24 | brush: Mühle Aluminum Travel Brush with STF Knot | notes-snip: Thu 24 July 2025** \- [Still Working Remotely](https://imgur.com/a/8Uq4hjT) Same shave as Tuesday. Same great results. Still working remotely in Portland, OR. Not much else to add,
+2025-07-25 | brush: Mühle Aluminum Travel Brush / 21 mm STF Knot | notes-snip: Fri 25 July 2025** \- Sleeping in Seattle Drove from Portland OR to Seattle WA to see my son, who's working leading camping trips for middle schoolers in the Olympia national fores
+
+=== 'custom' in notes/brush: 1 rows ===
+2026-10-28 | brush: Chisel and Hound - "Interplanetary" - 26 mm Pure Bliss | notes-snip: Wednesday 28 October 2026 - EoLG-5: [Brrrr](https://i.imgur.com/CH7ibVv.jpeg) One thing I can say about Expo, he's a cool cat. A cool cucumber. A cool customer. A cool character. Y
+
+=== 'RSC' in notes/brush: 1 rows ===
+2026-10-31 | brush: RSC - "The Traveler" - 26 mm AP Shave Co G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard 18 mm T | notes-snip: Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg) *Season of the Witch from Barrister and Mann was not only marked specifically for Halloween, 
+
+=== 'maker' in notes/brush: 3 rows ===
+2026-10-13 | brush: Rad Dinosaur Creations - "Interplanetary" / 26 mm AP Shaveco Pure Bliss | notes-snip: Tuesday 13 October 2026 - LG Day 13: [Blind Date's Early Christmas Present](https://i.imgur.com/FXYO8IX.jpeg) Our blind date today was u/bmac92.  I think he picked this soap specif
+2026-10-14 | brush:  | notes-snip: Wednesday 14 October 2026 - LG Day 14: [My Accountabilibuddy](https://i.imgur.com/NQrzrJJ.jpeg) Today he chose to shave with Steady, as many people did.  Steady was the Summer Brea
+2026-10-28 | brush: Chisel and Hound - "Interplanetary" - 26 mm Pure Bliss | notes-snip: Wednesday 28 October 2026 - EoLG-5: [Brrrr](https://i.imgur.com/CH7ibVv.jpeg) One thing I can say about Expo, he's a cool cat. A cool cucumber. A cool customer. A cool character. Y
+
+=== 'commission' in notes/brush: 0 rows ===
+
+=== 'turned' in notes/brush: 3 rows ===
+2025-06-16 | brush: Aurora Grooming - W_E sub handle w/G5B knot | notes-snip: Fri 13 Jun 2025** - [Back to the Schick](https://imgur.com/a/cO1BkX3) Returned to my Schick Injector after [several](https://www.reddit.com/r/wicked_edge/comments/1kgenzj/sotd_toda
+2025-08-30 | brush: ~~Chisel and Hound Dog's Breakfast~~  26 mm White Boar | notes-snip: Sat 30 August 2025** \- [Today I Learned...](https://imgur.com/a/SfWaXqZ) ...what happens to shave soap if it sits in the sun all day long (although technically I learned it yester
+2026-10-03 | brush: Rad Dinosaur Creations - "Interplanetary" - 26 mm AP Shaveco Pure Bliss | notes-snip: Saturday 3 October 2026 - Lather Games Day 3: [Cool Blue Seaweed](https://i.imgur.com/g1EUQgr.jpeg) Today's soap came in a [Mystery Box PIF](https://www.reddit.com/r/Wetshaving/com
+
+=== 'lathe' in notes/brush: 86 rows ===
+2024-09-12 | brush: Aurora Grooming Nebula Wicked Edge exclusive w/G5B knot | notes-snip: [Shave Against Suicide SOTD](https://imgur.com/a/sotd-shave-against-suicide-9-12-2024-D7lIpwT) A wonderfully smooth, irritation-free shave.  In the Tatra, I may have found my blade
+2025-03-24 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Monday 24 March 2025** 🎶🎵Just another menthol Monday🎵🎶 Looking through the drawer, noticing my three very lonely tubs of Proraso that hadn't been used in seemingly forever, I decid
+2025-04-11 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Fri 11 Apr 2025** - 🎶Lots of lather, lots of soap...🎶 ^(🎶 Please hold still, don't be a dope... 🎶) Almost didn't post my SOTD because it was so unremarkable. ^(🎶Yell and scream and
+2025-04-17 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Thu 17 Apr 2025** - [it's evil](https://youtu.be/QKGbguoildA) Fougére Gothique is the most problematic scent I own (even more than Roam 2). It's evil. Off the puck, it smells like 
+2025-04-23 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Wed 23 Apr 2025** - Just me and my Shumate Weirdly, I **needed** to use the straight razor today. Like I was actually missing not using it for the last couple days. I'm not sure wh
+2025-05-02 | brush: Aurora Grooming W\_E sub handle w/G5B knot | notes-snip: Fri 2 May 2025** - Barbershop Journey Begins First shave with one of my [recent acquisitions](https://www.reddit.com/r/wicked_edge/comments/1kbwd3d/barbershop_quartet_well_almost/)
+2025-05-27 | brush: Simpson Classic 1 Sovereign Fibre 21 mm | notes-snip: Tue 27 May 2025** - [La Toja and LEA](https://imgur.com/a/qdZYEgW) While walking back to the hotel this afternoon, I saw a little shop with a sign that I think said it was a perfum
+2025-06-02 | brush: Chisel and Hound - DinoS'Mores handle w/v27 Fanchurian knot | notes-snip: Mon 2 June 2025** - [A Monday of Firsts](https://imgur.com/a/anETB5S) A day of firsts!** TL:DR: First time using this soap, this brush, and this razor. It was glorious! First time 
+2025-06-06 | brush: Chisel and Hound - DinoS'Mores handle w/v27 Fanchurian knot | notes-snip: Fri 6 June 2025** \- Cue the sound of crickets A nice relazing quiet sha... Hey!  Keep it down [over there](https://www.reddit.com/r/Wetshaving/comments/1l4l699/friday_lather_games
+2025-06-24 | brush: Aurora Grooming - W\_E sub handle w/G5B knot | notes-snip: Tue 24 Jun 2025 - [One Spice, Two Spice, Old Spice, New Spice](https://imgur.com/a/FT3Ho5m) So many kinds of Spice, but first the details: I saw Arfitact Soapworks pop up as a sugg
+2025-07-10 | brush: Aurora Grooming Nebula W\_E Handle / 26 mm G5B Knot | notes-snip: Thu 10 July 2025** \- First use of Coast Fragrance soap I bougt a couple of shave soap pucks from [Coast Fragrance](https://coastfragrance.com/) about a month ago, after reading a 
+2025-07-12 | brush: Aurora Grooming Nebula W_E brush / G5B knot | notes-snip: Sat 12 July 2025** \- Coast Jakarta Another fine shave with a Coast Fragrance soap. Today it was Jakarta, which is described as "amber sandalwood musk similar to santal33." I've ne

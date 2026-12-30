@@ -1,0 +1,45 @@
+Evidence note — (c4-narrow-203) Blizzard Battles 2026 champion
+Run 2026-11-25 ~11:06 CST (learner run)
+
+VERDICT: Adopted Acres Triple Dog Dare WON Blizzard Battles 2026.
+Runner-up: Hearth & Altar Barren Earth.
+
+SOURCE (primary, live-browser read 2026-11-25 11:11–11:13 CST,
+browser task e2c737d4-7e40-5bec-ab96-44f0505f7456):
+YouTube video "Blizzard Battles 2026 Artisan Challenge FINAL ROUND",
+A Texan Shaves (Bary Bedford), 38:00, 573 views, published Aug 9, 2026,
+https://www.youtube.com/watch?v=uqCPSnitwNQ
+- Transcript panel ("Show transcript" under the description — the panel
+  EXISTS; the timedtext endpoint returning 0 bytes does not mean no
+  transcript): chapter "Winner announcement and closing" (33:22);
+  at 35:16 the host says the champion is Adopted Acres Triple Dog Dare;
+  at 34:55 he notes the label point cannot change the outcome;
+  at 37:13 "Second place, holy moly."
+- Description names no winner (thank-you note only).
+- Top comment from @HearthAndAltar-j2k (the losing artisan) congratulates
+  Doug and Cara at Adopted Acres; other top comments likewise congratulate
+  Adopted Acres.
+
+CORRECTION to prior runs (2026-11-18, 2026-11-19): the "no captions /
+timedtext 0 bytes" conclusion is RETIRED. The timedtext API is not the
+transcript; YouTube's "Show transcript" panel is a separate route and
+carries the auto-transcript. Do not declare a video verdict
+text-unreachable on a timedtext 0-byte read alone.
+
+DATE NOTE: the video (Aug 9, 2026) predates the Shave Dad journal
+write-up of the final (Oct 6, 2026), whose text ends before the verdict
+("I honestly don't know which one's walking away with the win") — the
+journal text is superseded as the last word by the video itself.
+
+CATALOG CONSEQUENCE: none. Both finalist soaps are real products
+regardless of who won; no entry or matcher change follows.
+The champion fact is recorded in world_notes.md (Blizzard Battles 2026
+bracket entry) for the record.
+
+CROSS-CHECKS THIS RUN (all negative, as expected):
+- Web searches x2 (champion/winner phrasings): noise only, no winner post.
+- Shave Dad journal live read 2026-11-25 (329 articles; latest Nov 24,
+  2026 Blackland Vector review): no Blizzard Battles winner post; the
+  Oct 6 final is the latest Blizzard Battles entry.
+- Dataset notes scan (242,124 rows): "blizzard" + win-words = 8 hits,
+  all false positives (pre-2026 weather / Sudsy "Blizzard" scent).

@@ -1,0 +1,27 @@
+== bm_products.json: old 98 / new 98
+  flips: 2
+    ('42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil', 'True->False $24.99->$24.99', '42 Shaving Soap (Limited Edition)')
+    ('leviathan-eau-de-toilette-30-ml', 'True->True $39.99->$59.99', 'Leviathan Eau de Toilette, 50 ml')
+  B&M available (first-variant basis): 55/98
+  B&M shared updated_at: ['2026-12-28T14:16:45-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+  CL prices: [('Lost Valley Eau de Toilette', '70.00'), ('Envoi Eau de Toilette - To Be Discontinued', '70.00'), ("Can't Stand the Rain Eau de Toilette - To Be Discontinued", '70.00'), ('Treget Eau de Toilette', '70.00'), ('Sunrise on LaSalle Eau de Toilette - To Be Discontinued', '70.00'), ('Confluence Eau de Toilette', '75.00'), ('La Petite Prairie Eau de Toilette', '75.00'), ('Weinstrasse Eau de Toilette', '70.00'), ('Rose Santal Eau de Toilette', '70.00'), ('Admiral Eau de Toilette - To Be Discontinued', '70.00')]
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+== st_p2.json: old 250 / new 250
+  flips: 2
+    ('ski-lodge-wax-melt', 'True->False $4.95->$4.95', 'Ski Lodge - Wax Melt')
+    ('eggnog-shave-soap', 'True->False $7.47->$7.47', 'Eggnog - Shave Soap')
+== st_p3.json: old 250 / new 250
+  flips: 1
+    ('bergamot-lavender-conditioner-bar', 'False->True $9.95->$9.95', 'Bergamot Lavender - Conditioner Bar')
+== st_p4.json: old 100 / new 100
+  flips: 3
+    ('unrefined-shea-butter', 'False->True $7.45->$7.45', 'Unrefined Shea Butter')
+    ('honey-oatmeal-shea-butter-bath-soap', 'False->True $5.35->$5.35', 'Honey Oatmeal Shea Butter - Bath Soap')
+    ('barbershop-shave-soap', 'False->True $14.95->$14.95', 'Barbershop - Shave Soap')

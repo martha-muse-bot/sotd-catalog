@@ -1,0 +1,165 @@
+Run 2026-12-21 ~22:06 EST — (993) Figaró non-foaming scent description hunt; (1004) Stone Field Touque stock recheck
+========================================================================
+
+THREAD: backlog (993) firsthand scent description naming the NON-FOAMING
+CAOLA Figaró cream + (1004) Stone Field Touque stock recheck (Dec 14
+baseline: Caprificus + Meridian soaps avail, Brûlé soap out; Meridian +
+Brûlé splashes avail, Caprificus splash out), plus the standing watches
+(478) B&M, (756) Stirling, (e) CL and sub-watches (844)/(849)/(846)/
+(840)/(919)/(925)/(961).
+
+SOURCES USED
+- Web search, 6 rounds (EN + HU): "Figaro non-foaming shaving cream"
+  scent/review; "Figaró nem habzó borotvakrém" illat/vélemény; exact-phrase
+  "Figaró" "nem habzó" borotvakrém; Figaro borotvakrém nem habzó szag/illat;
+  "FIGARÓ BOROTVAKRÉM" "NEM HABZÓ" vélemény/ár; "Figaro non-foaming"
+  eBay ingredients; exact-quote "tried the hungarian Figaro non-foaming
+  shaving cream".
+- browser.open (verbatim reads): B&B 267343 p.2 (brushless creams, #34);
+  B&B 568241 p.1439 (#28,763); HEPA Balkan CAOLA deck PDF
+  (hepabalkan.com/wp-content/uploads/2021/08/Caola.pdf, 1,208 lines).
+- Live feeds (curl 2026-12-21 ~22:06 EST): touqueandtoucan.com WP REST
+  products; stonefieldshave.com/products.json p.1 + p.2;
+  barristerandmann.com, chatillonlux.com, stirlingsoap.com (p.1–4)
+  products.json; Stirling Scent Descriptions page; La Barbería
+  canonical TFS pages (5.11 soap/AS, 75th soap/AS); gatsby.sg
+  (old /shaving/ + new /product/facecare/shaving/).
+- Dataset: NO new pull (sotd_2026_full.json still 18,991 rows, max
+  thread_date 2026-12-20, mtime Dec 21 15:30 UTC) — first-string watches
+  not re-censused, no new data.
+
+FINDINGS
+
+(993) NARROWED, not resolved — no firsthand USER scent description of the
+non-foaming cream exists in the searchable web; the closest scent
+characterization is MAKER-side deck copy [catalog]
+- The only two firsthand user descriptions naming the non-foaming cream
+  specifically both give NO scent words:
+  (a) B&B 267343 #34 (thread published 2011-12-29, updated 2012-01-02;
+  poster name dropped by text fetch, post-3717302; the post links out to
+  eBay): "On this weekend I tried the hungarian Figaro non-foaming
+  shaving cream. It was a little difficult to use. Stuck to my skin,
+  and it was very difficult to straight razor cleaned. But after the
+  shaving, I feel, that my skin was very smooth." — FIRSTHAND
+  PERFORMANCE PROFILE, new this run: sticky, hard to clean off a
+  straight razor, very smooth post-shave skin. No scent words at all.
+  (b) B&B 568241 #28,763 (Dec 22, 2021; re-read verbatim this run):
+  "(This cream reminds me of an old creme I used to use when I started
+  shaving, that was called 'Figaro non-foaming shaving creme' which
+  was, unlike the palmolive one, a terrible product of a command
+  economy.)" — the "unlike the palmolive one" contrasts the PRODUCT
+  (terrible), not the scent; the Palmolive cream in the same post is
+  "not too strong, somewhat neutral smell". No scent words for Figaró.
+- MAKER-SIDE scent characterization found (HEPA Balkan CAOLA deck,
+  uploaded 2021-08; CAOLA's own copy, read verbatim via browser.open):
+  "Figaro non foaming shave cream 85 ml — Figaro non foaming shave
+  cream with its skin friendly PH values is specially formulated to
+  soothe and restore sensitive skin with a refreshing scent. Can be
+  used as a face cream as well." The deck's foaming-cream copy, for
+  contrast: "Figaro foamy shave cream 85 ml — With Its rich foam it is
+  specially formulated to classic shaving lovers. It helps the razor
+  glide over the skin, delivering a close and comfortable shave even
+  with the toughest beard and leaving the skin feeling fresh and
+  hydrated." And the AS: "Figaro after shave 100 ml — Figaro after
+  shave helps soothe, cool and tone the irritated skin. It keeps you
+  fragrant all day long."
+  => The non-foaming cream's ONLY scent characterization anywhere is
+  the maker's "a refreshing scent" — a positioning phrase, not a scent
+  identity. Do NOT record "refreshing" as the Figaró scent; do record
+  the product distinction the deck establishes: the non-foaming cream
+  is the SENSITIVE-SKIN variant (skin-friendly pH, face-cream use),
+  vs the foaming cream for "classic shaving lovers".
+- The (978) scent-split hypothesis (foaming vs non-foaming creams
+  differ in scent) remains UNTESTED: still zero descriptions naming
+  the non-foaming variant's scent. The 1-vs-1-vs-1 tally stands
+  (herbaceous/Musgo-Real-like, foaming, ~2013; "clean, generic soapy",
+  ~2018; almond "a bit artificial", 2022) — now PLUS the maker's
+  "refreshing scent" for the non-foaming cream, which is a fourth
+  characterization from a different source class (maker copy, not a
+  nose). Do not merge it into the tally.
+- Hungarian searches: no Hungarian-language firsthand scent
+  description of the non-foaming cream anywhere (4 HU rounds). The
+  WorkRigPro "almond oil" page is still AI slop (invented variants) —
+  never cite; gut-rasiert.de's amaretto note is the ITALIAN Figaro.
+- SIDE FIND — the habzó/nem habzó pair is standard CAOLA-era practice
+  by 1985: Hungaricana, Tolna Megyei Népújság 1986-02-24, reports an
+  Oct 7, 1985 price change — "Derby nem habzó borotvakrém" 11→12 Ft,
+  "habzó" 13→15 Ft — and notes the two variants' outer packaging was
+  confusingly similar ("A két fajta áru külső csomagolása a
+  megtévesztésig hasonlít egymásra"). Derby-specific, not Figaro
+  evidence; supports the pair as a long-standing CAOLA pattern, and
+  explains why posters confuse the variants. Recorded as context only.
+- NEW NARROW LEAD (1005): the non-foaming tube's own INCI/label read
+  (owner photo, eBay listing photo, or live-browser retailer read) is
+  the last scent route — its fragrance-allergen list would at least
+  show whether its Parfum differs from the foaming cream's. No SDS
+  exists for the cream (non-hazardous), and no retailer INCI surfaced
+  in 6 search rounds.
+
+(1004) RESOLVED — Stone Field Touque stock: NO DRIFT vs Dec 14 [catalog]
+- Live stonefieldshave.com/products.json (p.1 + p.2, 376 products total),
+  2026-12-21 ~22:06 EST — all six Touque SKUs exactly as Dec 14:
+  Caprificus soap Available $30.00 CAD; Meridian soap Available $30.00;
+  Brûlé soap OUT $30.00; Meridian splash Available $26.00; Brûlé splash
+  Available $26.00; Caprificus splash OUT $26.00.
+- Stone Field carries ONLY these 6 Touque SKUs (3 soaps + 3 splashes:
+  Caprificus / Meridian / Brûlé) — Taiga, Plume Noire, Limoeiro have NO
+  Stone Field listing (p.1 + p.2 searched). Retailer price = maker
+  price ($30 soap / $26 splash). NOTE: the search index's cached
+  "$22.00" Caprificus-soap price is STALE — live products.json says
+  $30.00; cite the feed, not the snippet.
+- Maker site re-read same run (touqueandtoucan.com WP REST): 12
+  products, ALL in stock + purchasable, prices unchanged ($30 CAD soap
+  / $26 CAD splash). No new scent, no delist.
+- NEW NARROW LEAD (1006): Stone Field range-expansion watch — if/when
+  Taiga / Plume Noire / Limoeiro listings appear at Stone Field, that
+  is the retailer's range-expansion signal (maker site already lists
+  all six).
+
+WATCHES [catalog]
+- (478) B&M NO CHANGE (90 products, any-avail 45, all-avail 43, zero
+  flips vs 20:06; Spice splash AVAILABLE $24.99, Seville sold out,
+  Ubrique AVAILABLE $24.99).
+- (756) Stirling NO CHANGE (850 products, any-avail 819, all-avail
+  810, zero flips vs 20:06). Goron Spice soap/splash/balm/EdT in, bath
+  out. Eggnog splash + soap available (any-avail; full-size variants
+  out, samples in). SB-129 EdT live + available; soap + splash still
+  delisted (zero handles). Northumbria/Lampasas still ABSENT (0
+  matches). BF2026 bath soaps (tagged "All Black Friday Cyber Monday
+  Products"): 9 scents, 5 out / 4 in — Rejuvenation OUT, Senescence
+  OUT, Brutish IN, Goron Spice OUT, Mellon IN, Yue OUT, Verbena IN,
+  Peffercorn IN, Liguria OUT. Discontinued-tag set stable at 2 tags.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all
+  available:true).
+- (846) Scent Descriptions visible text byte-identical (45,281 chars,
+  same-method strip+collapse hash 150b29b61155 both runs; still "Last
+  Updated: 11/14/2025"). NOTE: the raw HTML files differ in bytes
+  (dynamic tokens) — cite the visible-text hash, not the file hash.
+- (919)/(925) TFS NO CHANGE (La Barbería schema.org availability):
+  5.11 soap OutOfStock, 5.11 AS InStock, 75th soap InStock, 75th AS
+  OutOfStock — same as Dec 18. Quantity/date_upd fields are not
+  exposed in the fetched page variant; availability enum is the
+  citable signal.
+- (961) Gatsby NO CONTENT CHANGE, URL MOVED [catalog]: the old
+  gatsby.sg/shaving/ now 404s; the page lives at
+  gatsby.sg/product/facecare/shaving/ and its content is BYTE-IDENTICAL
+  to the 12:06 file (sha256 f4a7e7b5ec70...). The "185" copy error
+  persists (1 occurrence in visible text). FUTURE WATCHES MUST FETCH
+  THE NEW URL. New lead (1007): the old URL's 404 — a site restructure
+  or a removed redirect; re-check whether /shaving/ returns or stays
+  404 on the next watch.
+
+DATASET: no new pull (2026 file 18,991 rows, max 2026-12-20).
+
+METHOD NOTES
+- A maker's distributor-deck copy is a legitimate scent
+  characterization source, but it is a POSITIONING phrase ("refreshing
+  scent"), not a nose description — keep source classes separate in
+  the tally (firsthand nose vs maker copy).
+- B&B text fetch drops poster usernames — cite post numbers + dates,
+  never guess an author from a quote.
+- Stone Field's domain is stonefieldshave.com, NOT
+  stonefieldshaving.com (the latter returns an empty reply) — the
+  wrong-domain curl 52 is a domain error, not a site outage.
+- Stirling "BF2026 bath soaps" are found by the "All Black Friday
+  Cyber Monday Products" TAG, not by title — title patterns return 0.

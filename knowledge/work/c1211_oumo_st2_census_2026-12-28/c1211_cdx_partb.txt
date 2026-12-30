@@ -1,0 +1,38 @@
+cdx_seine-reserve-post-shave-balm_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_seine-reserve-post-shave-balm_alltime.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_seine-reserve-post-shave-balm_alltime.json: OK 0 rows
+cdx_seine-reserve-shave-soap_alltime.json: OK 0 rows
+cdx_seine-reserve-aftershave-splash_alltime.json: OK 0 rows
+cdx_praia-post-shave-balm_alltime.json: OK 1 rows
+  praia-post-shave-balm: 1 captures; first200=20250813201918 last200=20250813201918; 404s=0 first404=None
+cdx_praia-shave-soap_alltime.json: OK 3 rows
+  praia-shave-soap: 3 captures; first200=20250813191350 last200=20260625150140; 404s=0 first404=None
+cdx_praia-aftershave-splash_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_praia-aftershave-splash_alltime.json: OK 1 rows
+  praia-aftershave-splash: 1 captures; first200=20250813200904 last200=20250813200904; 404s=0 first404=None
+cdx_cypress-post-shave-balm_alltime.json: OK 2 rows
+  cypress-post-shave-balm: 2 captures; first200=20241203055712 last200=20251001034019; 404s=0 first404=None
+cdx_cypress-shave-soap_alltime.json: OK 0 rows
+cdx_cypress-aftershave-splash_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_cypress-aftershave-splash_alltime.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_cypress-aftershave-splash_alltime.json: OK 0 rows
+cdx_outdoor-man-post-shave-balm_alltime.json: OK 2 rows
+  outdoor-man-post-shave-balm: 2 captures; first200=20240721102208 last200=20250905190611; 404s=0 first404=None
+cdx_outdoor-man-shave-soap_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_outdoor-man-shave-soap_alltime.json: OK 2 rows
+  outdoor-man-shave-soap: 2 captures; first200=20250905184619 last200=20260625152328; 404s=0 first404=None
+cdx_outdoor-man-aftershave-splash_alltime.json: OK 1 rows
+  outdoor-man-aftershave-splash: 1 captures; first200=20250905193355 last200=20250905193355; 404s=0 first404=None
+cdx_scarn-post-shave-balm_alltime.json: OK 9 rows
+  scarn-post-shave-balm: 9 captures; first200=20220521211238 last200=20260624202834; 404s=0 first404=None
+cdx_scarn-shave-soap_alltime.json: OK 5 rows
+  scarn-shave-soap: 5 captures; first200=20220521214935 last200=20240520214156; 404s=0 first404=None
+cdx_scarn-aftershave-splash_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_scarn-aftershave-splash_alltime.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_scarn-aftershave-splash_alltime.json: OK 4 rows
+  scarn-aftershave-splash: 4 captures; first200=20240417195713 last200=20250813202116; 404s=0 first404=None
+cdx_cypress_prefix.json: OK 4 rows
+   20241203045202 https://www.stirlingsoap.com/products/cypress-aftershave-splash-2oz
+   20210805120547 https://www.stirlingsoap.com/products/cypress-bath-soap
+   20241203055712 https://www.stirlingsoap.com/products/cypress-post-shave-balm
+   20241203062744 https://www.stirlingsoap.com/products/cypress-shave-soap-3oz

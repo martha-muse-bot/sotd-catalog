@@ -1,0 +1,28 @@
+B&M total: 86 avail: 42
+B&M hand-body-soap-fougere-gothique -> Hand & Body Soap: Fougère Gothique [('Default Title', False)]
+B&M hand-body-soap-lavanille -> Hand & Body Soap: Lavanille [('Default Title', False)]
+B&M hand-body-soap-le-grand-chypre -> Hand & Body Soap: Le Grand Chypre [('Default Title', False)]
+B&M lavanille-tallow-shaving-soap-essential-oil-fragrance-oil -> Lavanille Shaving Soap [('Default Title', True)]
+B&M lavanille-aftershave -> Lavanille Aftershave Splash [('Default Title', True)]
+B&M shaving-soap-sample-lavanille -> Shaving Soap Sample: Lavanille [('Default Title', True)]
+B&M hand-body-soap-the-full-measure-of-man -> Hand & Body Soap: The Full Measure of Man [('Default Title', False)]
+B&M fougere-gothique-aftershave-splash -> Fougère Gothique Aftershave Splash [('Default Title', True)]
+B&M deodorant/lip-balm handles: []
+HoM total: 70 avail: 67
+HoM sonder-soap -> Sonder shaving soap (2025) [('Default Title', True)]
+HoM sonder-aftershave-splash -> None ABSENT
+HoM sonder-aftershave-balm-with-pump -> None ABSENT
+HoM kryptonite-shaving-soap -> Kryptonite v2 shaving soap [('Default Title', True)]
+HoM kryptonite-2-aftershave-splash -> Kryptonite v2 aftershave splash [('Default Title', True)]
+HoM kryptonite-aftershave-balm -> None ABSENT
+HoM kryptonite-2-aftershave-balm -> None ABSENT
+HoM mull-shaving-soap -> Mull shaving soap [('Default Title', False)]
+HoM mull-aftershave-splash -> Mull aftershave splash [('Default Title', False)]
+HoM seaforth: []
+HoM kryptonite handles: ['kryptonite-shaving-soap', 'kryptonite-2-aftershave-splash', 'kryptonite-eau-de-toilette', 'kryptonite-aftershave-balm-with-pump-copy']
+Maggard total: 3158 avail: 2526
+Maggard 46c handles: []
+Maggard merkur 46: []
+BattleBros Non US: ('Double Edge Razor Blades - Non US', [('Default Title', True)])
+BattleBros sisters: []
+BattleBros total: 11

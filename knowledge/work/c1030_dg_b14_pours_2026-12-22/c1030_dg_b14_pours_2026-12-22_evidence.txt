@@ -1,0 +1,176 @@
+# Evidence note — Run 2026-12-22 ~18:06 EST (c1030)
+Thread: (1030) full DG B14 pour census by author + (1027)/(1019) rechecks + standing watches.
+
+## (1030) DG B14 pour census — RESOLVED
+Full-corpus census over sotd_2016–2026_full.json (242,991 rows, max 2026-12-20).
+Brush-field rows matching /\bB14\b/ + a DG token (declaration|DG|jefferson|
+jeffington|jeffo|washington|chat). Scripts: c1030_b14_pours.py (raw),
+c1030_b14_part2.py (distinct raw strings per cluster), c1030_b14_part3.py
+(cleaned), c1030_crossbatch.py (Envy/Merman/WWBW/Nematta/Ivory/BoK2.0/4Dogwood
+across all DG batches). Outputs: c1030_b14_pours.txt, c1030_b14_part2.txt,
+c1030_b14_part3.txt, c1030_crossbatch.txt.
+
+### Totals — CORRECTION to the 16:06 run
+- Raw match: 798 rows / 50 authors (as the 16:06 run reported).
+- GENUINE total: **797 rows / 49 authors** — one row excluded as a false
+  positive: Mentioned_Videos 2020-06-01, a multi-brush "shave den inventory"
+  dump whose brush field contains "Zenith B14" (the B14 there is Zenith's,
+  not DG's) alongside "Declaration Grooming B5 Jefferson - Unicorn Ivory".
+  The 16:06 "798 / 50" is superseded; the excluded row's author had no other
+  DG B14 row, hence 49 authors.
+- Named-pour rows: 569 (71%). Handle-only rows (no pour named): 228 (29%).
+
+### Cleaned pour table (rows / authors)
+- Mammoth Yellow Label 136 / 1 (Marquis90 — all rows; includes his
+  "prototype"/"unreleased" spellings of the same brush; Dogwood handle)
+- Artisan's Choice 123 / 5 (35048467 50, WheezySoul 46, twagshot 11,
+  Ramjet615 8, domjcroce 8; merges "Artisan&#39;s Choice", "Artisan's
+  Choice 2 band", "Artist's Choice" (typo, 3 rows), twagshot's "AC" ×8)
+- Know It All 81 / 8 (EldrormR 24, sahenders 21, BourbonInExile 13,
+  J33pGuy13 11, ShavingInCT 7, xgoldenjackalx 1, bigwalleye 1,
+  InfernalInternal 3 "Know-it-all B14 Jeffro (loaner)"; merges
+  "*Know It All*", imgur-link rows, "Knot It All" typo)
+- Nebula 78 / 2 (merikus 77, GUTLMaster 1)
+- Troll Toll 28 / 3 (Banedon38 15, Ramjet615 11, A1_Shaves 2)
+- Randy Watson 27 / 3 (twagshot 14, frankieIVfingers 9, Jgalaxy 4;
+  Washington handle)
+- Unicorn Ivory 26 / 4 (namziah 9, solyomb 7, frankieIVfingers 5, BEARDoc669 5)
+- Blood of Kings 19 / 4 (snoo-ting 7, MikeFightsBears 4, VisceralWatch 4,
+  JoboozeRum 4)
+- Envy 18 / 1 (Ramjet615 only; 2022-03-07 → 2023-10-06; Washington +
+  Jeffington handles; "SHD" descriptor on most) — cross-batch check: Envy
+  appears in NO other batch corpus-wide. B14-only pour, single author.
+- Battery 7 / 2 (frankieIVfingers 6, Isthisnamegood67 1; Jeffington)
+- Ambition 7 / 3 (ShavingInCT 4, nick7790 2, Zimora 1)
+- Arctic Sun 5 / 1 (Jgalaxy; Jefferson)
+- Vast(er) 4 / 2 (K1986 ×3 Jefferson "Vast(er)"; Ramjet615 ×1 Washington
+  "Vastness" — folded as his Vast(er) rendering)
+- BoK2.0 4 / 1 (JoboozeRum, 2023-08-07→16, four consecutive days) —
+  LEAD-GRADE: his second Blood of Kings B14 brush, not a distinct pour
+  (he also has 4 plain BoK rows); reopen on a second author or a note/photo.
+- Cold 2 / 1 (SaintBandicoot, "DG Cold B14" / "DG “Cold” B14") —
+  corroborates the DFS B17-review test set ("Cold B14").
+- Roil 1 / frankieIVfingers ("28mm Jefferson - Roil - B14") — re-pour lead
+  (Roil was a B13 first pour per the 08:06 run).
+- Merman 1 / BVsaPike (2021-11-22, Washington, quoted) — LEAD-GRADE
+  genuine; single row, no second attestation anywhere (cross-batch: the
+  only Merman row corpus-wide). Note the 12:06 B&B #9 list already named
+  Merman as a B14 pour — that is the same single data point's echo, not a
+  second source.
+- Magic Hour 1 / galannn (2022-03-01) — already recorded (1024)/(1028).
+- Illusive 1 / MrMoneyFitness ("DG Illusive B14") — re-pour lead
+  (Illusive was a B12 first pour per the 08:06 run).
+
+### Handle-only rows (228, no pour named)
+- Dogwood handle: 172 rows / 11 authors (jeffm54321 61, InfernalInternal 37,
+  brokenjaw622 20, Semaj3000 17, Letitroll13 16, rocksalt131 8, Ramjet615 4,
+  dmbtech 3, Marquis90 3, OneSheepDog 2, LaTuskFamilia 1). Sub-notes:
+  - brokenjaw622's "Dogwood Handcrafts Ivory DG B14 28mm Badger" ×17:
+    "Ivory" = his ivory-coloured Dogwood handle (colourway), NOT a pour.
+    Cross-batch: the only other "Ivory + Dogwood" rows are the
+    Mentioned_Videos inventory dumps and a B6 "Unicorn Ivory | Dogwood
+    synth" string (different thing). Lead-grade.
+  - Ramjet615's "Dogwood Handcrafts Nematta" ×2 / "Fougere Nematta" ×1 /
+    "Nemata" ×1: "Nematta" = a Dogwood handle colourway/drop name, spelled
+    two ways by one author; "Fougere" is the scent family tag. NOT a pour.
+    Cross-batch: exactly these 3 rows corpus-wide. Lead-grade.
+  - Letitroll13's "4Dogwood w/ DG B14 Hybrid 2 Band Badger" ×16
+    (2025-04-23 → 2025-12-04, identical string): the "4" prefix is
+    unexplained (his pet label? typo that stuck?). Handle-only; new lead
+    (1032).
+  - "Hybrid 2 Band" = knot type, never a pour.
+- Other handle-only: 51 rows / 11 authors (JoboozeRum 16, iamsms 13,
+  galannn 6, merikus 3, hugbckt 3, jwoods23 3, Ramjet615 2, bmac92 2,
+  J33pGuy13 1, ChrisDaBombz 1, jesseix 1) — mostly bare "Declaration B14
+  Jefferson" / "DG B14 28mm" strings.
+- WWBW handle: 2 rows (InfernalInternal, 2023-11-21/22, "WWBW 28mm DG B14")
+  — see WWBW resolution below. Elite Razor beehive handle: 2 rows
+  (jesseix). SBS Boyd handle: 1 row (Ramjet615).
+
+### Corrections to earlier runs
+- The 16:06 product_aliases.md B14 pour table (Artisan's Choice 44+,
+  Know It All 11+, Unicorn Ivory 19, Battery 7, Blood of Kings 7,
+  Arctic Sun 5, Troll Toll 6, Ambition 4, Vast 3, Roil 1, Envy 1,
+  Magic Hour 1) was JEFFERSON-SCOPED partial counts — superseded by the
+  full table above (Artisan's Choice 123, Know It All 81, Unicorn Ivory 26,
+  Blood of Kings 19, Troll Toll 28, Ambition 7, Vast(er) 4, Envy 18).
+- The 12:06 hardware_lore.md B14 line ("Unicorn Ivory, Cold, Merman,
+  Illusive, Artisan Choice" per B&B #9) is INCOMPLETE — the #9 owner list
+  names only the pours that owner had; the dataset table above is the
+  citable pour census.
+- Method note: the first stripper (c1030_b14_pours.py) mis-split imgur
+  markdown links (`[text](url)` → the bracket text was stripped, leaving
+  the URL, which then stripped to empty) — 18 Know It All rows landed in
+  "(bare)". Part 3 fixes this by extracting bracket text first. Always
+  handle markdown links before stripping brackets/parens. Also: part 2's
+  "Artisan Choice" section returned only 8 rows because its regex lacked
+  re.I ("Artisan" vs "artisan") — the part-1 count (87) was right.
+
+## WWBW — RESOLVED as a handle maker, NOT a pour [catalog]
+Cross-batch census (c1030_crossbatch.py): "WWBW" = 6 rows / 3 authors:
+- mpontiff 2017-10-24 "24mm Declaration in WWBW Copper and Cream swirl";
+  2017-10-30 "24mm Declaration B2 in WWBW copper and cream swirl"
+- assistantpigkeeper 2020-03-10 "WWBW Orion w/DG B6 knot"; 2020-04-17
+  "WWBW w/DG B6" (Orion = a WWBW handle shape)
+- InfernalInternal 2023-11-21/22 "WWBW 28mm DG B14" ×2
+Corroboration: B&B "The state of the industry in 2020" (thread 580993,
+p.2) lists WWBW among artisan brush makers — "Wolf Whiskers, TDR, TNS,
+Rudy Vey, Craving Shaving, WWBW (hopefully recovers soon), Grizzly Bay..."
+— so WWBW was an artisan brush-handle maker, active by Oct 2017, with a
+health wobble by ~2020 ("hopefully recovers soon" — lead-grade health
+note, single community source). Expansion of the initials is UNPINNED
+(web search "WWBW shaving brush handle" returns only the B&B list hit;
+no maker site, no about page surfaced). Do NOT guess the expansion.
+Catalog: InfernalInternal's 2 rows are handle-only (WWBW handle + DG B14
+knot), never a pour; no WWBW pour entry; never fold a bare "WWBW" string
+into a DG pour. New leads: (1031) WWBW maker identity/expansion + current
+status (maker site? still active after 2023?).
+
+## (1027) B17 Magic Hour — STILL 1 ROW, watch stays open
+Re-census this run: exactly 1 row (BourbonInExile, 2025-04-09,
+"Declaration B17 Jeffo \"Magic Hour\""). No second attestation; no new
+data since 14:06 (dataset max still 2026-12-20). Watch stays open.
+
+## (1019) B19 — STILL ZERO, watch stays open
+Zero "B19" brush-field rows corpus-wide. DG closed 2026-01-31; B18
+likely final. Watch stays open.
+
+## Watches (diff vs 16:06 feeds; script c1030_watchdiff.py)
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99,
+  Seville out, Ubrique avail $24.99, Lavanille sample avail $3.99,
+  Dorco Prime Platinum DE Blades (10) $1.49 still out).
+- (756) Stirling ONE PARTIAL FLIP — Sharp Dressed Man Aftershave Splash
+  all-avail False→True (a variant restocked; any-avail unchanged).
+  850 products, any-avail 820. Goron Spice bath still out, rest in;
+  Liguria bath in; Peffercorn all 5 in; Rejuvenation bath out;
+  SB-129 EdT live (sb-129-eau-de-toilette, $27.95/$5.20); Eggnog splash
+  sample in / full-size out, soap jar in.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true;
+  Confluence $75, La Petite Prairie $75).
+- SBS NO CHANGE (66/46).
+- (961) gatsby.sg byte-identical to 16:06 (31,841 bytes, sha f4a7e7b5ec70);
+  gel still prints 185g.
+- (846) Scent Descriptions visible text byte-identical to 00:06
+  (45,281 chars, same sha 150b29b61155d0cb); still "Last Updated: 11/14/2025".
+- (919)/(925) TFS NO CHANGE (5.11 soap OutOfStock / AS InStock; 75th soap
+  InStock / AS OutOfStock; prices unextracted — same-state comparison only).
+- (1006) Stone Field NO EXPANSION (376 products, still exactly 6 Touque SKUs).
+- Touque maker site NO CHANGE (12 products, all in stock + purchasable).
+- (905) AVSC NO CHANGE (39 products, 34 any-avail — same as Dec 21:
+  3 Frontier Deodorants out [Catalyst, Meridian, Citadel] + 2 XL bars out
+  [Heirloom, Aetherium]; Finale XL bar still absent from the feed entirely).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20; 2026 file 18,991 rows).
+
+## New narrow leads
+- (1031) WWBW maker identity/expansion + current status.
+- (1032) Letitroll13's "4Dogwood" — what is the "4"?
+- (1033) Envy B14 pour — second-author watch (single-author pour, Ramjet615).
+- (1034) Merman B14 pour — second-attestation watch (single row, BVsaPike).
+- (1035) BoK2.0 — JoboozeRum's second Blood of Kings B14 brush vs distinct
+  pour (photo/note route).
+- (1036) "Nematta"/"Nemata" Dogwood colourway — second author or Dogwood
+  drop-list attestation.
+- (1037) "Ivory" Dogwood colourway — second author or Dogwood drop-list
+  attestation.

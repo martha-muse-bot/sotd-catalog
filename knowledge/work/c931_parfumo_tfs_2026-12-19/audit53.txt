@@ -1,0 +1,212 @@
+### Alluro_2
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/b0/b0826b-alluro-2-tcheon-fung-sing_1200.jpg
+### Anniversary_Italian_Fern__Felce_Italica
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/12/12feec-anniversary-italian-fern-felce-italica-tcheon-fung-sing_1200.jpg
+### Assoluto_72_Primavere_Dopobarba
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: ['Dopobarba', 'Eau de Parfum']
+  IMG: https://media.parfumo.com/perfumes/70/70fad1-assoluto-72-primavere-dopobarba-tcheon-fung-sing_1200.jpg
+### Assoluto_72_Primavere_Eau_de_Parfum
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: ['Eau de Parfum']
+  IMG: https://media.parfumo.com/perfumes/53/532096-assoluto-72-primavere-eau-de-parfum-tcheon-fung-sing_1200.jpg
+### Assoluto_72_Primavere_Eau_de_Toilette
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: ['Eau de Parfum', 'Eau de Toilette']
+  IMG: https://media.parfumo.com/perfumes/d5/d5bb65-assoluto-72-primavere-eau-de-toilette-tcheon-fung-sing_1200.jpg
+### B_F_F_Fenomeno
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/1a/1a4834-kathmandu-eau-de-parfume-tcheon-fung-sing_1200.jpg
+### Bobstone
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/4a/4a0f3c-bobstone-tcheon-fung-sing_1200.jpg
+### DaniDevil_Revolution
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/69/6989a4-danidevil-revolution-tcheon-fung-sing_1200.jpg
+### Dani_Devil
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/eb/eb21a4-dani-devil-tcheon-fung-sing_1200.jpg
+### Farinik
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/89/89bafe-farinik-tcheon-fung-sing_1200.jpg
+### Figaro_Monsieur
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/d1/d14570-figaro-monsieur-tcheon-fung-sing_1200.jpg
+### Figaro_Monsieur__Ambra
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/f5/f5dee5-figaro-monsieur-ambra-tcheon-fung-sing_1200.jpg
+### Figaro_Monsieur__Bluice
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/44/445794-figaro-monsieur-bluice-tcheon-fung-sing_1200.jpg
+### Granducato_Toscano
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/1f/1f27bf-granducato-toscano-tcheon-fung-sing_1200.jpg
+### Hercules
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/c2/c260ab-hercules-tcheon-fung-sing_1200.jpg
+### Il_Capitano
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/06/066488-il-capitano-tcheon-fung-sing_1200.jpg
+### Il_Solito_Ignoto
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/66/66d29c-il-solito-ignoto-tcheon-fung-sing_1200.jpg
+### Kathmandu_Dopobarba
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: ['Dopobarba', 'Eau de Parfum', 'aftershave']
+  IMG: https://media.parfumo.com/perfumes/8a/8ae910-kathmandu-dopobarba-tcheon-fung-sing_1200.jpg
+### Kathmandu_Eau_de_Parfume
+  SENT: A perfume by Tcheon Fung Sing for women and men.
+  CONC-WORDS: ['Eau de Parfum', 'aftershave']
+  IMG: https://media.parfumo.com/perfumes/1a/1a4834-kathmandu-eau-de-parfume-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Bergamotto_Neroli
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: ['aftershave']
+  IMG: https://media.parfumo.com/perfumes/6e/6e7fb2-linea-intenso-bergamotto-neroli-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Bergamotto_Neroli_Forte
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/f6/f669ed-linea-intenso-bergamotto-neroli-forte-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Crazy_Sandalwood_Forte
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/13/139ce5-linea-intenso-crazy-sandalwood-forte-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Mandarino_Tachibana
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/c4/c41e8c-linea-intenso-mandarino-tachibana-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Rabarbaro_Italiano
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/c7/c7dbe9-linea-intenso-rabarbaro-italiano-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Tabacco_Verde_Forte
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/bd/bdc142-linea-intenso-tabacco-verde-forte-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Tabacum_Crepito
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/11/11c314-linea-intenso-tabacum-crepito-tcheon-fung-sing_1200.jpg
+### Linea_Intenso__Zagara_Gelsomino_Forte
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/15/15a310-linea-intenso-zagara-gelsomino-forte-tcheon-fung-sing_1200.jpg
+### Mandorlo_di_Sicilia
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/32/3297ac-mandorlo-di-sicilia-tcheon-fung-sing_1200.jpg
+### Mastro_Miche
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/24/2470a3-mastro-miche-tcheon-fung-sing_1200.jpg
+### Mastro_Miche_Annuendo
+  SENT: NO-SENTENCE
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/48/4859c6-mastro-miche-annuendo-tcheon-fung-sing_1200.jpg
+### New_Age_Shaving_Action__Marte
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/56/561cdd-new-age-shaving-action-marte-tcheon-fung-sing_1200.jpg
+### New_Age_Shaving_Action__Saturno
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/fa/fa3ade-new-age-shaving-action-saturno-tcheon-fung-sing_1200.jpg
+### One_Shot_012017
+  SENT: A limited-edition perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/c8/c88c58-one-shot-01-2017-tcheon-fung-sing_1200.jpg
+### PantaRei
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/61/61acf6-pantarei-tcheon-fung-sing_1200.jpg
+### PerBacchus
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/64/646909-perbacchus-tcheon-fung-sing_1200.jpg
+### Rasage_Traditionnel
+  SENT: A limited-edition perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/80/80cef8-rasage-traditionnel-tcheon-fung-sing_1200.jpg
+### Rasozero__Agrumella
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/e7/e7fcfe-rasozero-agrumella-tcheon-fung-sing_1200.jpg
+### Rasozero__Barbacco
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/82/82592a-rasozero-barbacco-tcheon-fung-sing_1200.jpg
+### Rasozero__Spiffero
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/82/82528b-rasozero-spiffero-tcheon-fung-sing_1200.jpg
+### Shave__Roses__Dracaris
+  SENT: A perfume by Tcheon Fung Sing for women and men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/45/45042d-shave-roses-dracaris-tcheon-fung-sing_1200.jpg
+### Shave__Roses__Rosehip
+  SENT: A perfume by Tcheon Fung Sing for women and men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/ce/ce565a-shave-roses-rosehip-tcheon-fung-sing_1200.jpg
+### Stupefacente
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/1a/1a14cf-stupefacente-tcheon-fung-sing_1200.jpg
+### Torino_Forti_Sensazioni__Corte_Sabauda
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/c8/c88c14-torino-forti-sensazioni-corte-sabauda-tcheon-fung-sing_1200.jpg
+### Torino_Forti_Sensazioni__Sotto_la_Mole
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/e3/e35c72-torino-forti-sensazioni-sotto-la-mole-tcheon-fung-sing_1200.jpg
+### Uncle_Walter
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/0a/0ab2b1-uncle-walter-tcheon-fung-sing_1200.jpg
+### Vecchia_Torino_Acqua_di_Colonia
+  SENT: A limited-edition perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: ['Acqua di Colonia']
+  IMG: https://media.parfumo.com/perfumes/e8/e823f1-vecchia-torino-acqua-di-colonia-tcheon-fung-sing_1200.jpg
+### Vecchia_Torino_Dopobarba
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2018 .
+  CONC-WORDS: ['Acqua di Colonia', 'Dopobarba']
+  IMG: https://media.parfumo.com/perfumes/0b/0b27b3-vecchia-torino-dopobarba-tcheon-fung-sing_1200.jpg
+### diVino
+  SENT: A perfume by Tcheon Fung Sing for men.
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/4f/4f4b66-divino-tcheon-fung-sing_1200.jpg
+### mattino
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/fd/fdecd5-mattino-tcheon-fung-sing_1200.jpg
+### paolo-barrasso-blu
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/16/16be3c-paolo-barrasso-blu-tcheon-fung-sing_1200.jpg
+### paolo-barrasso-rosso
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/37/376ad1-paolo-barrasso-rosso-tcheon-fung-sing_1200.jpg
+### pomeriggio
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/a0/a0ada1-pomeriggio-tcheon-fung-sing_1200.jpg
+### sera
+  SENT: A perfume by Tcheon Fung Sing for men, released in 2019 .
+  CONC-WORDS: []
+  IMG: https://media.parfumo.com/perfumes/05/05a575-sera-tcheon-fung-sing_1200.jpg

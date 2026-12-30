@@ -1,0 +1,514 @@
+{
+ "d-503/d-503-shave-soap/page": {
+  "rows": 7,
+  "first": "20210921020008",
+  "last": "20241014234749",
+  "all": [
+   "20210921020008",
+   "20220126105138",
+   "20220929171313",
+   "20230201053704",
+   "20230927080544",
+   "20231125153936",
+   "20241014234749"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-shave-soap",
+   "https://www.stirlingsoap.com/products/d-503-shave-soap",
+   "https://www.stirlingsoap.com/products/d-503-shave-soap"
+  ]
+ },
+ "d-503/d-503-shave-soap/json": {
+  "rows": 2,
+  "first": "20231125153938",
+  "last": "20250106122421",
+  "all": [
+   "20231125153938",
+   "20250106122421"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-shave-soap.json?_=1700926778703",
+   "https://www.stirlingsoap.com/products/d-503-shave-soap.json?_=1700926798351"
+  ]
+ },
+ "d-503/d-503-aftershave-splash/page": {
+  "rows": 2,
+  "first": "20231209190804",
+  "last": "20241015010554",
+  "all": [
+   "20231209190804",
+   "20241015010554"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-aftershave-splash",
+   "https://www.stirlingsoap.com/products/d-503-aftershave-splash"
+  ]
+ },
+ "d-503/d-503-aftershave-splash/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-aftershave-splash-100ml/page": {
+  "rows": 3,
+  "first": "20211128212032",
+  "last": "20230201195628",
+  "all": [
+   "20211128212032",
+   "20220518071552",
+   "20230201195628"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-aftershave-splash-100ml",
+   "https://www.stirlingsoap.com/products/d-503-aftershave-splash-100ml",
+   "https://www.stirlingsoap.com/products/d-503-aftershave-splash-100ml"
+  ]
+ },
+ "d-503/d-503-aftershave-splash-100ml/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-50ml-eau-de-toilette/page": {
+  "rows": 5,
+  "first": "20191211104638",
+  "last": "20241014231950",
+  "all": [
+   "20191211104638",
+   "20210921012340",
+   "20220929164726",
+   "20230923164646",
+   "20241014231950"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-50ml-eau-de-toilette",
+   "https://www.stirlingsoap.com/products/d-503-50ml-eau-de-toilette",
+   "https://www.stirlingsoap.com/products/d-503-50ml-eau-de-toilette"
+  ]
+ },
+ "d-503/d-503-50ml-eau-de-toilette/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-5ml-eau-de-toilette/page": {
+  "rows": 2,
+  "first": "20210921031921",
+  "last": "20241015005816",
+  "all": [
+   "20210921031921",
+   "20241015005816"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-5ml-eau-de-toilette",
+   "https://www.stirlingsoap.com/products/d-503-5ml-eau-de-toilette"
+  ]
+ },
+ "d-503/d-503-5ml-eau-de-toilette/json": {
+  "ERR": "HTTP Error 504: Gateway Time-out"
+ },
+ "d-503/d-503-post-shave-balm/page": {
+  "rows": 6,
+  "first": "20210921011856",
+  "last": "20241014230740",
+  "all": [
+   "20210921011856",
+   "20221126113225",
+   "20230324181109",
+   "20231122152903",
+   "20231206001225",
+   "20241014230740"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-post-shave-balm",
+   "https://www.stirlingsoap.com/products/d-503-post-shave-balm",
+   "https://www.stirlingsoap.com/products/d-503-post-shave-balm"
+  ]
+ },
+ "d-503/d-503-post-shave-balm/json": {
+  "rows": 2,
+  "first": "20231122152905",
+  "last": "20250106123118",
+  "all": [
+   "20231122152905",
+   "20250106123118"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-post-shave-balm.json?_=1700666945555",
+   "https://www.stirlingsoap.com/products/d-503-post-shave-balm.json?_=1701821564717"
+  ]
+ },
+ "d-503/d-503-bath-soap/page": {
+  "rows": 4,
+  "first": "20211128214257",
+  "last": "20241015011224",
+  "all": [
+   "20211128214257",
+   "20230201201831",
+   "20231004011403",
+   "20241015011224"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-bath-soap",
+   "https://www.stirlingsoap.com/products/d-503-bath-soap",
+   "https://www.stirlingsoap.com/products/d-503-bath-soap"
+  ]
+ },
+ "d-503/d-503-bath-soap/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-shampoo-bar/page": {
+  "rows": 3,
+  "first": "20210921033713",
+  "last": "20241015011551",
+  "all": [
+   "20210921033713",
+   "20231209190238",
+   "20241015011551"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-shampoo-bar",
+   "https://www.stirlingsoap.com/products/d-503-shampoo-bar",
+   "https://www.stirlingsoap.com/products/d-503-shampoo-bar"
+  ]
+ },
+ "d-503/d-503-shampoo-bar/json": {
+  "rows": 2,
+  "first": "20260125024242",
+  "last": "20260125024324",
+  "all": [
+   "20260125024242",
+   "20260125024324"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-shampoo-bar.json?_=1769308961569",
+   "https://www.stirlingsoap.com/products/d-503-shampoo-bar.json?_=1769309003797"
+  ]
+ },
+ "d-503/d-503-beard-balm/page": {
+  "rows": 2,
+  "first": "20251015055908",
+  "last": "20260429234304",
+  "all": [
+   "20251015055908",
+   "20260429234304"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-beard-balm",
+   "https://www.stirlingsoap.com/products/d-503-beard-balm"
+  ]
+ },
+ "d-503/d-503-beard-balm/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-beard-balm-2oz/page": {
+  "rows": 1,
+  "first": "20231130012859",
+  "last": "20231130012859",
+  "all": [
+   "20231130012859"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-beard-balm-2oz"
+  ]
+ },
+ "d-503/d-503-beard-balm-2oz/json": {
+  "ERR": "HTTP Error 503: Service Unavailable"
+ },
+ "d-503/d-503-beard-balm-1-2oz/page": {
+  "rows": 1,
+  "first": "20231209172417",
+  "last": "20231209172417",
+  "all": [
+   "20231209172417"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-beard-balm-1-2oz"
+  ]
+ },
+ "d-503/d-503-beard-balm-1-2oz/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-beard-pre-shave-oil/page": {
+  "rows": 1,
+  "first": "20231130014040",
+  "last": "20231130014040",
+  "all": [
+   "20231130014040"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-beard-pre-shave-oil"
+  ]
+ },
+ "d-503/d-503-beard-pre-shave-oil/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-solid-cologne/page": {
+  "rows": 3,
+  "first": "20221126134508",
+  "last": "20241015003400",
+  "all": [
+   "20221126134508",
+   "20231004002016",
+   "20241015003400"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-solid-cologne",
+   "https://www.stirlingsoap.com/products/d-503-solid-cologne",
+   "https://www.stirlingsoap.com/products/d-503-solid-cologne"
+  ]
+ },
+ "d-503/d-503-solid-cologne/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-candle/page": {
+  "rows": 1,
+  "first": "20241014234459",
+  "last": "20241014234459",
+  "all": [
+   "20241014234459"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-candle"
+  ]
+ },
+ "d-503/d-503-candle/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-wax-melt/page": {
+  "rows": 2,
+  "first": "20241014232351",
+  "last": "20251015043845",
+  "all": [
+   "20241014232351",
+   "20251015043845"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-wax-melt",
+   "https://www.stirlingsoap.com/products/d-503-wax-melt"
+  ]
+ },
+ "d-503/d-503-wax-melt/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-conditioner-bar/page": {
+  "rows": 1,
+  "first": "20241015005344",
+  "last": "20241015005344",
+  "all": [
+   "20241015005344"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-conditioner-bar"
+  ]
+ },
+ "d-503/d-503-conditioner-bar/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "d-503/d-503-shave-soap-aftershave-splash/page": {
+  "rows": 1,
+  "first": "20191209122619",
+  "last": "20191209122619",
+  "all": [
+   "20191209122619"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/d-503-shave-soap-aftershave-splash"
+  ]
+ },
+ "d-503/d-503-shave-soap-aftershave-splash/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-50ml-eau-de-toilette/page": {
+  "rows": 1,
+  "first": "20230923183316",
+  "last": "20230923183316",
+  "all": [
+   "20230923183316"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-50ml-eau-de-toilette"
+  ]
+ },
+ "sb-129/sb-129-50ml-eau-de-toilette/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-eau-de-toilette/page": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-eau-de-toilette/json": {
+  "ERR": "Remote end closed connection without response"
+ },
+ "sb-129/sb-129-shave-soap/page": {
+  "rows": 1,
+  "first": "20260313001750",
+  "last": "20260313001750",
+  "all": [
+   "20260313001750"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-shave-soap"
+  ]
+ },
+ "sb-129/sb-129-shave-soap/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-shave-soap-3oz/page": {
+  "rows": 1,
+  "first": "20221126123721",
+  "last": "20221126123721",
+  "all": [
+   "20221126123721"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-shave-soap-3oz"
+  ]
+ },
+ "sb-129/sb-129-shave-soap-3oz/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-aftershave-splash/page": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-aftershave-splash/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-body-butter/page": {
+  "rows": 1,
+  "first": "20260313001237",
+  "last": "20260313001237",
+  "all": [
+   "20260313001237"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-body-butter"
+  ]
+ },
+ "sb-129/sb-129-body-butter/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-body-lotion/page": {
+  "rows": 1,
+  "first": "20260313003123",
+  "last": "20260313003123",
+  "all": [
+   "20260313003123"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-body-lotion"
+  ]
+ },
+ "sb-129/sb-129-body-lotion/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-conditioner-bar/page": {
+  "rows": 1,
+  "first": "20260313003835",
+  "last": "20260313003835",
+  "all": [
+   "20260313003835"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-conditioner-bar"
+  ]
+ },
+ "sb-129/sb-129-conditioner-bar/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ },
+ "sb-129/sb-129-shampoo-bar/page": {
+  "rows": 1,
+  "first": "20260313003347",
+  "last": "20260313003347",
+  "all": [
+   "20260313003347"
+  ],
+  "sample_originals": [
+   "https://www.stirlingsoap.com/products/sb-129-shampoo-bar"
+  ]
+ },
+ "sb-129/sb-129-shampoo-bar/json": {
+  "rows": 0,
+  "first": null,
+  "last": null,
+  "all": [],
+  "sample_originals": []
+ }
+}

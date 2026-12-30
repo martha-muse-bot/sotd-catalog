@@ -1,0 +1,10 @@
+total rows: 242884
+field hits (word-boundary nasa): 7
+('2023', '2023-07-30', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte | Italy')
+('2024', '2024-04-08', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte Aftershave')
+('2024', '2024-06-30', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte - Italy')
+('2024', '2024-07-03', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte')
+('2024', '2024-07-05', 'Environmental-Gap380', 'aftershave', 'TFS -NASA Marte')
+('2024', '2024-09-20', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte')
+('2024', '2024-10-02', 'Environmental-Gap380', 'aftershave', 'TFS - NASA Marte')
+notes-field hits (word-boundary nasa): 33

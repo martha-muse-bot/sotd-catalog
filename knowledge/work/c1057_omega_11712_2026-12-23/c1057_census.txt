@@ -1,0 +1,50 @@
+corpus rows: 242991
+
+11712 any-field: 1 rows
+  by author: {'FF0225': 1}
+  by field: {'brush': 1}
+   1x 'omega 11712 Boar'
+
+11137 any-field: 535 rows
+  by author: {'silentisdeath': 16, 'RuggerRigger': 21, 'FZ1Munky': 58, 'Pcoutu32': 10, 'RottenBioHazard': 4, 'GoodOutcome': 1, 'tiny_nova': 5, 'greatblackowl': 1, 'Larrypawolski': 1, 'MadDingersYo': 1, 'Teufelskraft': 7, 'greggothehobbydude': 83, 'oswald_heist': 124, 'dmbtech': 4, 'Marquis90': 2, '[deleted]': 4, 'peroleu': 108, 'HuginMuninGlaux': 20, 'geneaut': 3, 'wyze0ne': 22, 'tinyturtlefrog': 31, 'Spare_Cup_8722': 1, 'nofun': 3, 'Lob-Star': 5}
+  by field: {'brush': 504, 'notes': 28, 'soap': 3}
+   224x 'Omega 11137'
+   84x 'Omega 11137 24mm Boar'
+   46x 'Omega 11137 24mm'
+   36x 'Omega 11137 boar'
+   26x ''
+   18x 'Omega 11137 24mm boar'
+   12x 'Omega 11137 Boar'
+   6x 'Omega 11137 Boar Hair Brush'
+   6x 'Omega 11137 Boar 24mm'
+   5x 'Omega 11137 25 mm boar brush'
+   5x 'Omega 11137 / 24mm boar'
+   4x 'Omega Model 11137 Ash Wood Handle Boar Bristle Shaving Brush'
+   3x 'Omega 11137 - 25mm Boar'
+   2x 'Omega 11137 boar hair brush'
+   2x 'Semogue 830'
+
+brush-field '11712': 1 rows / 1 authors; years {'': 1}
+   1x 'omega 11712 Boar'
+
+brush-field '11137': 504 rows / 21 authors; years {'': 504}
+   224x 'Omega 11137'
+   84x 'Omega 11137 24mm Boar'
+   46x 'Omega 11137 24mm'
+   36x 'Omega 11137 boar'
+   18x 'Omega 11137 24mm boar'
+   12x 'Omega 11137 Boar'
+   6x 'Omega 11137 Boar Hair Brush'
+   6x 'Omega 11137 Boar 24mm'
+   5x 'Omega 11137 25 mm boar brush'
+   5x 'Omega 11137 / 24mm boar'
+   4x 'Omega Model 11137 Ash Wood Handle Boar Bristle Shaving Brush'
+   3x 'Omega 11137 - 25mm Boar'
+   2x 'Omega 11137 boar hair brush'
+   1x 'Omega Boar 11137'
+   1x 'omega 11137'
+   1x 'Omega 11137 boar/Omega Hi-Brush'
+   1x 'Omega 11137 boar / G_Huck White Knight'
+   1x 'Omega 11137 (still my fave and most used)'
+   1x 'Omega 11137 (should really try a badger soon)'
+   1x 'Omega 11137 Pure Bristle Brush (Beautiful Brush)'

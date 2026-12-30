@@ -1,0 +1,116 @@
+Run 2026-12-20 ~12:06 EST — (955) Maggard BF2026 pickup watch RESOLVED (not stocked); (961) gatsby.sg recheck; standing store watches
+====================================================================================================
+Thread pulled: backlog (955) Maggard pickup watch for the Stirling Black Friday 2026 scents
+(spun off by the 2026-12-20 ~00:06 run) + (961) gatsby.sg gel-weight correction watch
++ standing watches (478)/(756)/(e)/(844)/(849)/(846)/(919)/(925)/(840).
+
+(955) RESOLVED — Maggard stocks NONE of the nine BF2026 scents [catalog]
+----------------------------------------------------------------------------------------
+- Method: maggardrazors.com/search?q=<scent> for all nine scents (live fetch 2026-12-20
+  ~12:06 EST, all HTTP 200), result handles extracted from the search-results grid
+  (_pos=N&_ss=r links) + a "stirling+<scent>" cross-check per scent.
+- Bare-scent title counts + what the results actually are:
+  * liguria — 1 result: ariana-and-evans-limoncello-shaving-cream-6oz (NOT Stirling,
+    NOT Liguria-scented; fuzzy match). Zero Stirling Liguria.
+  * peffercorn — 76 results (fuzzy: pepper/corn — Ogallala Bay Rum Limes and
+    Peppercorns soap/stick among them); ZERO Stirling handles in the results.
+  * goron-spice — 11 results: Stirling Spice + Pumpkin Spice only. Zero Goron Spice.
+  * yue — 611 results (fuzzy); zero Stirling handles.
+  * rejuvenation — 156 results; zero Stirling handles.
+  * senescence — 20 results (all razors, fuzzy); zero Stirling handles.
+  * verbena — 137 results: Stirling hits are Glacial Frozen Tuxedo, Duchess, SB-129,
+    Glacial Lemon Chill (fuzzy "verbena" in descriptions); the verbena-in-handle hits
+    are Pré de Provence Verbena bar soap + Abbate Y La Mantia Verbena Toscana.
+    Zero Stirling Verbena.
+  * mellon — 8 results: Stirling Blu soap/balm/splash only (fuzzy "melon" in Blu's
+    description). Zero Stirling Mellon.
+  * brutish — 2 results: two Maggard Razors wood-finish synthetic beard brushes.
+    Zero Stirling Brutish.
+- "stirling+<scent>" cross-checks: ~391–451 results each — Maggard's search is
+  OR/fuzzy, so these return the generic Stirling catalog page 1 (Baker Street,
+  Barbershop, Bergamot Lavender, etc.); ZERO BF2026 handles on any page 1.
+  The cross-check alone proves nothing (a BF2026 product could hide on page 2+),
+  but the bare-scent queries are decisive: a listed "Stirling Liguria" product
+  would rank first for q=liguria, which returns exactly one non-Stirling result.
+- VERDICT: maker-direct only stands for all nine BF2026 scents as of 2026-12-20.
+  The (954) "maker-direct only, no second channel" explanation for slow SOTD
+  adoption is confirmed, not just plausible.
+- CORRECTION to the (954) run line: the 00:06 claim that Maggard search returns
+  "No products found" for liguria/peffercorn is WRONG as a characterization —
+  the pages DO return results (title counts 1 and 76); the "No products found"
+  string appears somewhere in the page chrome, not as the search outcome.
+  The CONCLUSION (Maggard stocks neither) stands; the evidence wording is
+  superseded. Do not cite "No products found" for Maggard searches.
+- BONUS (from the "stirling+<scent>" page-1 catalogs): Maggard's Stirling range
+  includes the "Friends to the End" special edition, Deton-8, Oro Valley and
+  Frankincense & Myrrh — broader than the maker site's discontinued set; no
+  catalog action, just range color.
+- New narrow lead (963): Maggard BF2026 pickup recheck on a MONTHLY cadence
+  (next ~mid-January 2027), not per-run — Maggard's Stirling catalog turns over
+  slowly and the per-run check is spent. Use bare-scent queries + handle scan;
+  the "stirling+X" combined query is useless (OR-search returns the generic
+  catalog).
+
+(961) RECHECKED — NO CHANGE, still open [catalog]
+----------------------------------------------------------------------------------------
+- gatsby.sg shaving page (https://gatsby.sg/product/facecare/shaving/) re-fetched
+  2026-12-20 ~12:06 EST: 31,841 bytes, BYTE-IDENTICAL to the 08:06 capture.
+  Still prints SHAVING GEL NET WEIGHT 185g (foam 190g, AS water 140ml).
+  The 185g error is uncorrected; the sold product remains 205g per (831).
+  Lead stays open (cosmetic, low priority).
+
+Watches — ALL NO CHANGE [catalog]
+----------------------------------------------------------------------------------------
+- (478) B&M (canonical barristerandmann.com): 90 products, any-avail 45, all-avail
+  43; ZERO added/removed/flips vs 10:06. Ubrique splash AVAILABLE $24.99; Spice +
+  Seville splashes sold out. barristermann.com NOT rechecked (still clientHold per
+  the 10:06 RDAP read; (958)/(959) not rechecked — no new data).
+- (756) Stirling: 850 products, any-avail 819, all-avail 805; ZERO flips vs 10:06
+  (the 10:06 three sell-outs — Arkadia solid cologne, Sandpiper balm, Scots Pine
+  Sheep bath soap — already reflected). Goron Spice: soap/splash/EdT/balm in stock
+  ($10.15/$10.15/$25.15/$8.95), bath soap sold out ($4.35). BF2026 baths 5 out /
+  4 in (out: Liguria, Goron Spice, Yue, Rejuvenation, Senescence; in: Verbena,
+  Peffercorn, Mellon, Brutish). Discontinued tag set stable at 8 incl. agar
+  (arkadia/campania solid colognes, dunshire EdT, eggnog splash + soap,
+  ozark-mountain/the-fresher solid colognes).
+- (e) CL Parfums: 12 products (10 EdTs + Gift Card + Fragrance Sampler Set $25),
+  same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true, $70/2 oz (samples $4/$5); Confluence $75/60 mL,
+  La Petite Prairie $75. Stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live + available
+  ($27.95/$5.20); soap + splash still delisted (handles absent from feed).
+- (846) Scent Descriptions page: visible text byte-identical to 10:06 (45,281
+  chars; still "Last Updated: 11/14/2025").
+- (919) 5.11 soap OutOfStock, AS InStock. (925) 75th soap InStock, AS OutOfStock.
+  (840) Northumbria/Lampasas still ABSENT from the live store — no re-list.
+
+Method notes
+----------------------------------------------------------------------------------------
+- Watchdiff script c963_watchdiff_2026-12-20.py was adapted from c962 by sed and
+  initially DOUBLE-substituted the old filenames (old refs became _12 instead of
+  _10), producing a bogus "old 0" diff; fixed (lines 43/45/47) and re-run — the
+  corrected output is c963_watchdiff_2026-12-20.txt (zero FLIP lines). The
+  intermediate bogus output is NOT preserved; only the corrected run counts.
+- Maggard search pages: the "No products found" string is page chrome, not the
+  search outcome — always read the <title> result count + the _pos result links.
+- The sandbox sinkhole note stands: domains resolve to adjacent 198.18.x.x
+  addresses here, yet B&M/CL/Stirling/Maggard/gatsby.sg all fetched fine.
+
+Dataset
+----------------------------------------------------------------------------------------
+- No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+  TFS first-use watches (471)/(479) stand on the Dec 18 census; (754)/(755)/
+  (757)/(758)/(776)/(777) not rechecked — no new data; notes-mining slice
+  already covered — no re-run.
+
+Sources used
+----------------------------------------------------------------------------------------
+- Live fetches (curl, 2026-12-20 ~12:06 EST): barristerandmann.com/products.json,
+  chatillonlux.com/products.json, stirlingsoap.com/products.json p1–p4,
+  stirlingsoap.com Scent Descriptions page, La Barbería canonical 5.11/75th
+  pages (4), maggardrazors.com/search?q=<scent> ×9 + ?q=stirling+<scent> ×9,
+  gatsby.sg/product/facecare/shaving/.
+- Scripts: fetch.sh, c963_watchdiff_2026-12-20.py (+ output .txt).
+- Raw files: watches/ (bm/cl/st p1–p4 JSON + scent_desc.html + tfs511/tfs75
+  .html), maggard_<scent>.html ×9, maggard_stirling_<scent>.html ×9,
+  gatsby_sg_shaving_2026-12-20.html.

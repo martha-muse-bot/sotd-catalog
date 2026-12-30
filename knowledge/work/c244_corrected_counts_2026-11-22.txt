@@ -1,0 +1,75 @@
+# (c4-narrow-251) spin-off — the 244 census v2 headline numbers are inflated
+# by the same duplicate-key double-count
+Run 2026-11-22 ~09:06 CST (bonus finding while resolving (251)). Dataset:
+sotd_2016–2026_full.json, 241,569 rows, max thread_date 2026-11-21.
+Method: exact reproduction of c244_census2.py (same norm/is_cream_alias/
+alias_to_entry construction as c246_audit.py), then a corrected recount
+counting each matching row once per entry. Outputs: c244_corrected_counts.txt
+(Class B table), this note. The 244 census v2 file c244_census2.json is NOT
+edited — corrections are recorded here and in the knowledge files.
+
+## The bug (same as 246)
+c244_census2.py builds alias_to_entry with
+`alias_to_entry.setdefault(norm(a), []).append(h["id"])` and counts
+`for eid in alias_to_entry[s]: counts[eid] += 1`. When two or more raw aliases
+of ONE entry normalize to the same key (TTS link + plain form; double-space
+vs single-space spellings; "Cream" vs "Shaving Cream" variants), the entry
+id appears in the list 2–5 times and every matching row is counted that many
+times. 38 of the 219 literal-'cream' keys map to a repeated entry id (all
+same-entry repeats — NO key maps to two different entries, so counting each
+row once per entry is the correct fix, no ambiguity is lost).
+
+## Corrected headline numbers [catalog]
+- Total literal-'cream' poster strings routing to the 140 entries:
+  reported 3,223 -> CORRECTED 1,828 (buggy repro on the current dataset:
+  3,224 — the +1 is a dataset-growth row on Catie's Cape Cod Cranberry,
+  9 -> 10; the correction itself is -1,395 rows).
+- Genuine mis-attribution (Class B): reported ~549 -> CORRECTED ~286.
+  Per-entry Class B corrections: Palmolive Classic stick 245 -> 105;
+  D.R. Harris Arlington 57 -> 19, Windsor 39 -> 15 (Sandalwood 5, Almond 3,
+  Marlborough 3 unchanged; DRH total 107 -> 45); Tabac Original 39 -> 32;
+  Sir Irisch Moos 32 -> 16; Nivea Sensitive balm 59 -> 32; Barbasol 1919
+  balm 9 -> 6; AoS Lavender balm 12 -> 6; WSP Olympus 27 (unchanged);
+  Proraso Sensitive bowl 3 (unchanged); Musgo Real 5 -> 3; Crabtree West
+  Indian Lime 3 (unchanged); Lider Classic 8 (unchanged).
+- Entries with literal-'cream' matches: 140 — UNCHANGED (every inflated
+  entry still has >=1 true row). The "ZERO has a cream-form sibling" finding
+  is structural and unaffected. Class A + Class C remainder: 2,674 -> 1,542.
+- The 246 reverse-direction total is likewise corrected: 104 -> 77
+  (Amaretto 46 -> 23, Catie's Revolution 14 -> 10; see c251 note).
+
+## Worst per-entry inflations (all 30 inflated entries)
+Proraso Sandalwood Red 718 -> 257 (2.8x); Proraso Green 375 -> 163 (2.3x);
+Palmolive Classic stick 245 -> 105 (2.3x); WCS Grapefroot 192 -> 96 (2x);
+TOBS Royal Forest 131 -> 88; Gillette Pure 112 -> 28 (4x — the worst
+multiplier; 4 raw aliases collapse to 'gillette pure cream'); TOBS
+Grapefruit 80 -> 16 (5x — the worst count ratio; 5 aliases collapse to
+'tobs grapefruit shaving cream'); D.R. Harris Arlington 57 -> 19 (3x);
+Catie's Blugere 63 -> 21 (3x); Catie's 322 66 -> 33 (2x); Nivea balm 59 -> 32;
+Ach. Brito Lavanda 46 -> 16; D.R. Harris Windsor 39 -> 15; Tabac 39 -> 32;
+Holy Black Gunpowder Spice 36 -> 18; Sir Irisch Moos 32 -> 16; Trumper
+Limes 25 -> 18; Catie's Dusk 24 -> 16; TOBS Cedarwood 23 -> 19; AoS
+Sandalwood 17 -> 12; Palmolive Classic 16 -> 14; Catie's Literal Lilac
+12 -> 4 (3x); AoS Lavender balm 12 -> 6; Fitjar Havn 11 -> 6; Barbasol
+Soothing Aloe 11 -> 9; Catie's Eau de Thé 10 -> 5; Barbasol 1919 balm 9 -> 6;
+Cella Aloe Vera 7 -> 5; Musgo Real 5 -> 3; Cremo Refreshing Mint 4 -> 2.
+
+## What this does NOT change
+- The 244 VERDICT stands: the WK pattern generalizes only for makers with
+  genuine parallel soap+cream formats; all Class B validator calls stand
+  (same entries, same actions — only the row counts shrink). No entry
+  drops to zero; no Class B call is withdrawn.
+- The 246 verdict stands (no soap sibling owed for Moon Soaps; Speick Men
+  merge call stands — Speick's 4 reproduces exactly).
+- Census v1 (c244_census.py) uses the same construction and its numbers are
+  equally suspect, but v1's headline is not cited in the 244 resolution
+  (v2 superseded it) — no correction owed there unless a validator cites it.
+
+## Method note (standing)
+Dedupe alias_to_entry values (set, not list) before counting, in every
+census script that builds a normalized-alias -> entry map. Two raw aliases
+normalizing to one key is COMMON (TTS link + plain form is the usual pair;
+double-space spellings and "Cream"/"Shaving Cream" variants add more).
+Also: &#39; in an alias normalizes to "39" under this norm() (digits are
+kept), so entity-encoded aliases never merge with their plain equivalents —
+check for that split key when a count looks low, not just when it looks high.

@@ -1,0 +1,232 @@
+# (c4-narrow-250) Speick family audit — evidence note, 2026-11-20 ~07:06–08:00 CST
+
+## Thread
+(c4-narrow-250): Speick family audit — 7+ unverified Speick clusters vs verified
+Men Shaving Cream / Men Active / stick entries; fold check. Plus standing watches
+(suffix ci), (220)/(235)/(239)/(259) rechecks, (229)/(228) Relic rechecks,
+(181)/(152), notes-mining.
+
+## Sources
+- Live catalog.db (25 Speick entries, full data-JSON dump): knowledge/work/c250_speick_entries.txt
+- Dataset full-corpus census (241,459 rows, max thread_date 2026-11-18 — unchanged):
+  knowledge/work/c250_speick_census.py/.json/.txt — 898 Speick field rows, 299 distinct
+  (field,string) groups.
+- Notes reads for every ambiguous string: knowledge/work/c250_speick_rows.txt
+- Author-pin profiles (17 authors): knowledge/work/c250_author_pins.txt
+- Matched-file routing (deduped, llm pilot files excluded):
+  knowledge/work/c250_speick_routing.txt
+- Maker site speick.de, live reads 2026-11-20 (all HTTP 200):
+  men-shaving-soap (50g puck), men-shaving-cream (75g, Art. 170),
+  men-active-shaving-cream (75ml, Art. 390), men-active-shaving-soap (150g jar),
+  men-after-shave-lotion (100ml classic), men-active-after-shave-lotion (100ml),
+  men-shaving-foam (200ml), men-after-shave-balsam-sensitive (100ml),
+  men-eau-de-toilette (50ml). 404s: men-eau-de-cologne, men-active-eau-de-toilette,
+  men-after-shave-balm, men-shaving-stick (+ shaving-stick, men-shave-stick).
+  Raw pages in /tmp/speick_*.html (ephemeral; key facts transcribed below).
+- Retailer: Violey Speick Men list (ps_1324, live 2026-11-20, 11 products) +
+  Violey shaving category (Active shaving = ASL + cream + soap only);
+  Violey "Speick Natural Aktiv" list (ps_1325, 4 products, no shaving line).
+- Web: B&B 328492 (Men Active PIF, Jan 20, 2013) + B&B 327626 (Active cream
+  review, Jan 14, 2013); B&B 635224 (Speick Scents — EdC vs EdT distinct);
+  B&B 394111 (Speick EDT thread, 2014 — "new Speick Men EDT", "Speick Natural
+  EDC" as the older cologne); Parfumo Speick Men EdT (2012).
+- Live-browser TTS 2284 read FAILED 2026-11-20 07:18–07:19 CST
+  (browser-task:97d70e45-c11f-5e68-a902-04c298df086c): Chrome privacy error,
+  cert-broken — third confirmation of the standing TTS cert issue.
+
+## Maker lineup — ESTABLISHED (speick.de live 2026-11-20)
+Classic Men series: Shaving Cream 75g Al tube (Art. 170, beeswax + lavender);
+Shaving Soap 50g puck (foil-wrapped, folding box + PP base); Shaving Foam 200ml
+Al tin; Shaving Stick 50g (retailer-verified: Violey, vshod, Amazon; maker slug
+unpinned); After Shave Lotion 100ml (witch hazel + lavender + menthol);
+After Shave Balsam Sensitive 100ml PE tube (aloe/bisabolol/marigold, NO lavender);
+Eau de Toilette 50ml (launched 2012 per Parfumo; B&B 2014 "new Speick Men EDT").
+Men Active series (launched JAN 2013 — B&B PIF Jan 20, 2013; review Jan 14,
+2013): Shaving Cream 75ml PE tube (Art. 390, reed extract, vegan); Shaving Soap
+150g JAR ("In a jar for particularly comfortable use, even when travelling");
+After Shave Lotion 100ml. NO Active balm, NO Active EdT, NO Active stick,
+NO Active foam (Violey shaving category lists exactly 3 Active shaving products).
+Both lines span the entire dataset (2016+) — NO era-based disambiguation exists
+for bare strings.
+
+## CORRECTION to the 01:06 run's 246 call [catalog]
+The "no plain-Men jar soap exists" premise is WRONG. The maker site lists
+"Speick Men Shaving Soap" LIVE (50g puck, speick.de/en/products/productdetails/
+men-shaving-soap.html, read 2026-11-20). Violey doesn't stock the puck — a
+retailer gap, not a product gap; the 246 inference from Violey's list is retired.
+Consequences:
+- The 246 merge of `unverified/soap/speick-men` into the classic CREAM is only
+  half right. The cluster's "Speick – Men" alias (9 rows) IS cream-tube usage
+  per notes (partyman97_3 x8: "Speick in a tube", "Speick in a blue tube!",
+  "Used the Speick in the tube. Makes for an easy out of town shave";
+  djundjila x1 generic) — that alias moves to the classic cream entry.
+  But the cluster's TTS "[Speick - Men - Soap]" alias (4 rows: MorrRedd 2021,
+  VisceralWatch 2021, TheFlow78 x2 2022) is NOT a cream claim — MorrRedd calls
+  it "the Speick soap", VisceralWatch used the STICK that day, TheFlow78 silent.
+  Those 4 rows are ambiguous between the classic puck and the Active jar; TTS
+  2284's title stays unpinned (cert-broken in text fetch, curl, AND live
+  browser). The cluster should be SPLIT, not merged whole.
+- Entry OWED: classic `soap/speick-men-shaving-soap` (maker page live; dataset:
+  "[Speick - Shaving Soap](speick.de...)" Dganjo 2020, "Speick Shaving Soap"
+  miRNA183 2020, "Speick Shaving Soap (the third \"toy\"...)" 2016,
+  "Speick - Original - Soap" igord x2 2024, "Speick - Classic Soap Germany"
+  partyman97_3 x2 2023).
+
+## Aftershave mirror of the cream split [catalog] — the big finding
+Verified `aftershave/speick-men-active-aftershave` (2026-10-21 form-variant
+collapse of 5 clusters) currently receives ~161 rows via exact/normalized/subset
+tier-1 on bare aliases, of which only 14 are Active-discriminated
+('Speick Active' 9 + 'Speick - Active' 5). The rest: 'Speick' 44,
+'Speick splash' 50, 'Speick AS' 15, 'Speick AS lotion' 22,
+'Speick - Aftershave' 2, 'Speick Balm' 11, 'Speick Balsam Sensitiv' 3 — plus
+~30 'Speick Men ASL' strings (Teufelskraft-dominated) via subset. Both lines
+have had an ASL since Jan 2013, so bare ASL strings are P-11 ambiguous
+(classic vs Active), exactly as the user ruled for creams 2026-11-09.
+Calls:
+- MERGE the duplicate: `aftershave/speick-men-active-aftershave` INTO
+  photo-verified `aftershave/speick-men-active` (same product: Men Active After
+  Shave Lotion 100ml; the -aftershave entry's set-cross-validation evidence
+  duplicates the photo entry).
+- PULL bare aliases out of the merged entry into a P-11 aftershave bucket:
+  "Speick", "Speick - Aftershave", "Speick Splash.", "Speick splash",
+  "Speick AS", "Speick AS lotion", "Speick Men ASL" (+ composites' Speick
+  halves). Keep only Active-discriminated aliases ("Speick Active",
+  "Speick - Active", "Speick Active ASL", "Speick – Men Active",
+  "Speick Men Active After Shave Lotion", etc.).
+- MOVE "Speick Balm" (11 rows: Vegasman20002 9, phillylaw 2) + "Speick Balsam
+  Sensitiv" (3 rows, phillylaw) OFF the Active ASL entry TO a new Balm
+  Sensitive entry — the balm is a DIFFERENT product (classic Men After Shave
+  Balsam Sensitive, 100ml; NO Active balm exists). Entry OWED:
+  `aftershave/speick-men-after-shave-balsam-sensitive` (maker page live:
+  speick.de/en/products/productdetails/men-after-shave-balsam-sensitive.html).
+- Author pins (validator decisions, author scope): kaesees's 46 'Speick splash'
+  rows -> classic ASL (he uses splash+balm as a pair for years — "same notes
+  but the prominence isn't the same"; EdT-vs-splash comparison; never an
+  Active string); phillylaw's 5 'Speick Splash' -> classic-leaning (paired with
+  his explicit "Balsam Sensitiv"); kverho (22 'Speick AS lotion'), ItchyPooter
+  (18 bare 'Speick'), reguyw_nothingtolose (13 'Speick AS'), benjammin_t_g,
+  Lob-Star, Teufelskraft's ~30 'Speick Men ASL' -> stay P-11 (no discriminating
+  signal; Teufelskraft uses BOTH lines — his 2021-04-13 post pairs Active soap
+  with "Speick Men ASL", and his P-21 pin covers cream only).
+
+## Soap-side matcher finding [catalog]
+'Speick cream' 51 + 'Speick Cream' 32 + 'Speick - cream' 20 + 'Speick Shaving
+Cream' 8 = 111 rows route to verified classic `soap/speick-men-shaving-cream`
+via subset-rev tier-1 — BYPASSING the P-11 bucket's exact aliases
+(`unverified/soap/speick-shave-cream` carries "Speick cream", "Speick Cream",
+"Speick - cream" verbatim). The 2026-11-09 ruling's P-11 intent is not what
+the matcher does for 2-token strings: verified tier-1 outranks unverified
+exact. 1-token 'Speick' (30 rows) DOES reach the P-11 bucket (method
+'unverified') — consistent with a >=2-token subset floor. The P-11 bucket's
+attestation (228 uses) is a recount, not the routing reality.
+Author pins: Old_Hiker's 56 bare-cream rows (2017–2023; classic-only profile:
+stick x9, zero Active strings) -> classic via §B4 residue (posters who mean
+Active write "Active" — every Active user in this dataset does); FZ1Munky
+15 rows same call. _neutrino_'s 2 bare-cream rows stay P-11 (he uses both lines).
+'Speick - Shave Cream' (2 rows: ChunkyOwl, rodjak) routes to
+`unverified/soap/speick-men` tier-2 — orphan routing; folds with that cluster's
+split. 'Speick - Men - Rasiercreme (German)' (spazztik88, 2022) -> P-11 bucket
+(bare Rasiercreme; currently subset-rev to classic).
+
+## Fold calls (soap) [catalog]
+- FOLD "Speick Men Active shaving soap" (Teufelskraft x4, 2021 — NOT in the
+  Active soap entry's alias list) INTO verified `soap/speick-men-active`.
+- FOLD "Speick - Rasierseife - Stick - Soap" (guy___________ x3, 2023; note:
+  "I used the Speick stick for the first time") INTO verified
+  `soap/speick-shaving-stick`.
+- FOLD "Speick  - Classic - Soap" (Retrotime1987 x2, 2023; note: "trying the
+  Speick shave stick") INTO verified `soap/speick-shaving-stick`
+  (author-scoped).
+- FOLD "Speick - Soothing Lavender" (worbx 2023; note: lathering shaving cream,
+  "five times what I should be using") INTO classic cream as a descriptor alias
+  (author-scoped, 1 row).
+- FOLD "Speick - Shave Cream - Soap" (intertextonics 2024; note: "take it easy
+  with a shave cream") -> P-11 bucket alias (bare cream).
+- "Speick -  - Soap" (blipsnchitz7 x2; 2024 note: "Regarding the Speick stick...
+  the stick is the way to go") — author-scoped STICK reading; string already on
+  the P-11 bucket; do NOT move the alias (stays ambiguous for other authors).
+- "Speick - Classic Soap Germany" (partyman97_3 x2, 2023) -> new classic Men
+  Shaving Soap entry (descriptor alias).
+- "Speick - Original - Soap" (igord x2, 2024) -> new classic Men Shaving Soap
+  entry. Distinct from the ruling's "Speick Rasiercreme Original"
+  (anchovie7468, 2025), which STAYS P-11 per the user ruling (cream, pin
+  unpinned) — do not override.
+- `unverified/soap/speick-foam` (redwingzfandave 2024; note: "picked up some
+  Speick foam" at The Razor Company) — REAL product: Men Shaving Foam 200ml
+  (maker page live). Entry OWED: `soap/speick-men-shaving-foam`; promote the
+  cluster with maker evidence.
+
+## Fragrance [catalog]
+- "Speick EdT" (kaesees x2, 2020; notes say "Speick Men EdT") -> entry OWED:
+  `fragrance/speick-men-eau-de-toilette` (maker page live, 50ml, launched
+  2012). Currently routes to `unverified/fragrance/edt` (wrong — generic EdT
+  bucket).
+- "Speick - eau de Cologne" (Tonality 2020) STAYS on
+  `unverified/fragrance/speick-eau-de-cologne` — the EdC ("Speick Natural EDC",
+  B&B 2014: "way different from the cologne" vs the EdT) is a DIFFERENT,
+  likely discontinued product (no maker page — men-eau-de-cologne 404; Violey
+  lists EdT only). Do NOT fold EdC into EdT. Discontinuation date unpinned —
+  narrow lead (261).
+
+## Out of scope for this audit (noted, no action)
+- `unverified/fragrance/spearhead-...-speick-has-a-similar-folklore...` — a
+  Seaforth note mentioning Speick; not a Speick product (djundjila 2025, 1 row).
+- `unverified/soap/speickaso-green-speick` (kitaecw 2025) — "Speickaso" is a
+  different brand name, not Speick; 1 row — narrow lead (263).
+- `unverified/soap/the-black-stuff-dublin-rose-speick-shave-stick` (Gerry7070
+  2026) — a The Black Stuff product (Dublin Rose & Speick shave stick); Speick
+  is a scent note/collab element — narrow lead (264), belongs to a The Black
+  Stuff audit, not Speick.
+- `unverified/aftershave/speick-men-aftershave-tfs-witch-hazel` (Teufelskraft
+  2022) — P-25 composite (Speick Men Aftershave + TFS Witch Hazel); the Speick
+  half is bare (P-11); split, don't fold whole.
+
+## (c4-narrow-252) RESOLVED — Relic launch-signal note [catalog]
+Banner vs card: Norse Viking Batch 003 IS buyable (card Nº 02, $18/4 OZ,
+ADD TO CART, live-browser read 2026-11-20 01:12 CST) while the homepage banner
+still says "landing mid summer" — stale copy, not a launch signal. For future
+watches: the product CARD is the launch signal; the banner is not. Apache
+still waitlist-only (relic245 check this run: visible text byte-identical to
+relic244, 9,646 chars; sitemap byte-identical, 41 URLs, zero /apache*).
+
+## Watches (suffix ci, ch -> ci diff)
+ZERO flips. All counts unchanged: B&M 86/45; CL 12 (4 TBD $70, samples $4/$5);
+Black Ship 66/55; BattleBros 11/10, Non US $16.20, zero BattleSisters;
+HoM 67/64, Tusk 19, Mull sold out, Sonder/K2 absent, Snippid 0;
+NA 1,302/651; Maggard 3,165, avail 2,535. All 26 ci files verified, all
+HTTP 200, no 429s.
+- (220) FG + LGC Hand & Body STILL out in ci (~32 h from the Nov 18 ~23:10 CST
+  sell-out anchor; restock argues against discontinuation).
+- (235) LAV balm/EdT/HB out; soap/splash/sample avail — no change. LAV balm/EdT
+  out ~20 h (since Nov 19 ~11:07 CST). LAV HB True in 0 of 80 snapshots now
+  (continuously out since >=Nov 12).
+- (239) FMM HB STILL out (~14 h since Nov 19 ~17:09 CST); FG splash avail.
+- (259) LAV HB still out — no change; still the only one meeting the
+  one-week test.
+- (229) Apache still waitlist-only (see above). (228) Still zero Norse Viking /
+  Relic SOTD strings (dataset unchanged). (230) still open, no new route
+  attempted (DFI Turnstile-blocked). (203) still open, champion video-only.
+- (181) Seaforth zero hits in HoM ci. (152) Zero deodorant/lip-balm handles
+  in B&M ci (86 products).
+
+## Notes-mining slice >= 2026-11-18
+Dataset unchanged (241,459 rows, max 2026-11-18); 2026-11-18 slice already
+mined, 0 pattern hits. Next slice >= 2026-11-18.
+
+## Method notes
+(1) A retailer's list is not the maker catalog: Violey doesn't stock the Men
+Shaving Soap puck, but the maker sells it — the 246 "no jar soap" inference
+from Violey alone was wrong. Maker pages decide product existence; retailer
+lists decide distribution only. (2) When a verified entry's aliases include
+bare strings, the matcher credits ALL of them there — check routing, not just
+the entry's attestation (the Active ASL entry's attestation says 10 uses; it
+receives ~161 rows). (3) Exclude the LLM pilot files (matched_2022_llm*.json)
+from routing counts — they duplicate 2022 rows and inflate every 2022-heavy
+string (e.g. 'Speick cream' 81 vs true 51). (4) TTS cert is broken in three
+independent routes now (text fetch, curl, live browser) — treat any TTS
+collection-title question as unresolvable until the cert is fixed; decide from
+notes + maker evidence instead. (5) A "blue tube" note is a line discriminator
+for Speick (classic tube red/blue per B&B firsthand; Active line is grey) —
+read color words in notes, they can pin a line. (6) The same author using two
+Speick products side by side ("splash & balm", "same notes") is a pairing pin
+for the classic line — the Active line has no balm to pair with.

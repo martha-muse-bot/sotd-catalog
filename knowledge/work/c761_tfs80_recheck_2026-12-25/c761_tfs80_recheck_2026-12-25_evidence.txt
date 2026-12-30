@@ -1,0 +1,87 @@
+# (761) TFS 80th aftershave pyramid — re-open-trigger recheck, 2026-12-25 ~06:06 EST
+# Thread pulled: backlog (761), parked 2026-12-14 ~19:06 ("re-open only on a NEW
+# owner review or forum post naming the aftershave's scent").
+# Last check before this run: 2026-12-14 ~19:06 (RG page: 2 reviews, 3.00/5).
+
+## Dataset recheck (this run)
+- Corpus: 242,991 rows, max 2026-12-20 (sotd_2026_full.json 18,991 rows).
+- TFS+80 aftershave-field rows in the 2026 file: 0. (471) watch still zero —
+  consistent with the 2026-12-24 ~22:06 run; no new data since.
+- TFS 80th soap row still exactly 1: geneaut 2026-08-07 "TFS - 80 Years Anniversary".
+  His notes (not previously recorded in the knowledge files): "That was my first
+  use of the TFS 80, and the scent really opened up on lathering. I think I am
+  going to enjoy this one quite a bit. Getting a strong vibe of the Cella Red
+  aftershave/cologne ( not the same scent as Cella soap )." No citrus named;
+  comparison is to Cella Red AS/cologne. Aftershave field that shave: TOBS
+  Sandalwood | Thayers Milky Toner | Stirling Frost Drops.
+
+## Rasoigoodfellas aftershave page (browser.open text fetch, 2026-12-25 11:10 UTC)
+- URL: https://www.rasoigoodfellas.com/prodotto/tfs-dopobarba-80-anniversario-100ml/
+- STILL exactly 2 reviews, 3.00/5 (luigi_treccani 5/5 + geno888 1/5) — NO new
+  review in 11 days. The (761) re-open trigger has NOT fired; (761) stays PARKED.
+- Price 19.95 EUR, Disponibile, EAN 8004214002678, COD 02678 — unchanged.
+- The page now carries the CORRECTED aftershave INCI (Alcohol Denat. first,
+  Menthol, Citrus Aurantium Peel Oil) — the (760) Q&A correction (Cozzolino
+  12 Lug 2025 / Donghi 14 Lug 2025) has landed on the live page. Confirms the
+  Dec 14 note.
+- Pyramid on the page = the soap pyramid (orange/bergamot; vanilla/iris/anise/
+  ylang-ylang/rose; oakmoss/cedarwood). "La formula contiene mentolo."
+
+## Rasoigoodfellas soap page (browser.open text fetch, same time)
+- URL: https://www.rasoigoodfellas.com/prodotto/tfs-sapone-da-barba-80-anniversario-150ml/
+- Rating: 4.00/5 (4 reviews) — soap-page review count NOT previously recorded
+  in the knowledge files. Review BODIES not in the text fetch; live-browser
+  read dispatched (browser-task:c521d81e-100c-58c5-ae06-bd8c0007990) — PENDING
+  at note time; fold in on handoff.
+- Price 15.95 EUR, in stock. Pyramid = soap pyramid. INCI = soap INCI.
+
+## Web searches (this run)
+- IT "TFS 80 anniversario dopobarba recensione opinione": retail copy only
+  (kosmosman AS + soap; La Barberia category; mijnbaard.be AS page). No owner
+  voice, no forum thread.
+- EN "TFS 80 aftershave review dopobarba 80 anniversario badger blade forum":
+  retail copy only + SV 80th reviews page (different brand — trap) + B&B
+  "What did you use today" hit that is SV 80th, not TFS. No TFS 80th AS
+  owner voice anywhere.
+- NEW RETAIL SOURCE (soap): wish4blades.com (Montreal, Canada) carries the
+  TFS 80 Years Anniversary Shaving Soap Cream 150 ml, $31.50 CAD, full pyramid
+  copy. First North American retail source for the 80th soap in the record
+  (prior sources all European). No reviews visible ("Only logged in customers
+  who have purchased this product may leave a review").
+- kosmosman.gr STILL lists the SOAP INCI verbatim on the AS page (the (760)
+  trap persists there — Dec 25 search result confirms, unchanged).
+
+## Verdict (pending browser handoff for the soap review bodies)
+- (761) STAYS PARKED: no new AS owner review, no new forum post, dataset
+  still zero AS rows. Do NOT cite the pyramid as owner-confirmed.
+- Soap reviews (4) are adjacent evidence on the SHARED accord's juice only;
+  they do not re-open (761) — park condition is AS-specific.
+
+## Browser handoff — 2026-12-25 06:12 EST (live read, 11:10–11:12 UTC)
+
+The browser read both Rasoigoodfellas pages (soap page initially Cloudflare-blocked; cleared by moving to a fresh browser). No purchase, login, or review.
+
+### Soap page — 4 reviews, 4.00/5 (3×5★, 1×1★), all "Proprietario verificato"
+Price 15,95€, in stock. Review bodies summarized (not reproduced verbatim — see browser report for full Italian texts):
+
+1. **Lello — 25 Jun 2026 — 1/5.** Key scent review. Bought it after liking TFS Calypso, curious about the notes — says he smells ONLY cyclamen ("sa solo di ciclamino"), explicitly contrasting that with the advertised citrus, vanilla and woody base ("altro che agrumi, vaniglia e fondi legnosi"). Asks whether iris might smell like cyclamen — "then it only smells of iris!" — and says the scent made him nauseous and he threw the soap away. Praises the TFS tubs (direct scooping, creamy consistency) but says the communication/production error zeroes the product for him. "A chi piace il ciclamino, questo è il suo sapone!"
+2. **Antonio — 25 Sep 2025 — 5/5.** "Eccellente sapone ad un prezzo ragionevole. Elegante la profumazione." No citrus mention.
+3. **antonio8115 — 23 Jul 2025 — 5/5.** Quality soap, does its job; only fault is the scent is light ("profumazione leggera"). No citrus mention.
+4. **noelpavaci — 20 Jun 2025 — 5/5.** "Metto 5 stelle! Il sapone e il dopobarba e molto buono rapporto qualità prezzo!" — owns BOTH soap and aftershave. Scent pleasant but he expected more for the 80th anniversary; finds nothing special about it, unfavourably vs his other TFS sets (Vecchia Torino, Torino Forti Sensazioni, Soap Opera, Domino, Yolo) whose particular, sought-after scents he loves. Will keep using it. No citrus named either way.
+
+### Scent census across the 4 soap reviews
+- ZERO reviewers name orange or bergamot as something they actually smelled.
+- ONE (Lello) explicitly denies the advertised citrus/vanilla/woody base and names a note NOT in the pyramid (cyclamen).
+- TWO call the scent light/pleasant-but-unremarkable (antonio8115, noelpavaci); one calls it elegant (Antonio).
+
+### Aftershave page — CONFIRMED UNCHANGED
+Still 2 reviews, 3.00/5 (1×5★ luigi_treccani 11 Feb 2026; 1×1★ geno888 9 Jul 2025). No new review. **(761) re-open trigger has NOT fired — (761) stays PARKED.**
+
+### What Lello changes (accord-level, not AS-specific)
+- The pyramid dispute is now TWO owner voices across BOTH formats of the shared accord: geno888 (AS, Jul 2025, no citrus detected) + Lello (soap, Jun 2026, only cyclamen, explicitly denies citrus/vanilla/woody). Catalog guidance upgrades from "one voice disputes" to "two voices across both formats dispute the citrus top; do not cite the pyramid as owner-confirmed; the citrus top is now actively doubted, not merely unconfirmed."
+- **(761) still stays parked as written** — its trigger is AS-specific (new AS review / forum post naming the AS scent) — but the park note must now carry the Lello cross-format corroboration, so a future AS voice lands on a two-voice dispute, not a one-voice one.
+- **New earliest AS ownership sighting:** noelpavaci owned the AS by 20 Jun 2025 (his soap-page review says "Il sapone e il dopobarba"), predating geno888's 9 Jul 2025 AS review and the La Barbería listing date_add (24 Jun 2025). In-hands bracket tightens to ≤20 Jun 2025; the June 2025 launch pin stands (listing date_add was intake, not launch).
+
+### New narrow leads
+- (1115) Lello's cyclamen claim: is cyclamen actually in the 80th accord (undeclared floral), or does iris/orris read as cyclamen to some noses? Perfumery-source check; low priority; no catalog action unless corroborated.
+- (1116) wish4blades (Montreal) carries the 80th SOAP ($31.50 CAD) — check whether it carries the 80th AFTERSHAVE too; first North American retailer in the record for either 80th format.

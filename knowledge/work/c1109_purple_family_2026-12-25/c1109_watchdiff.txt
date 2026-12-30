@@ -1,0 +1,25 @@
+bm_products.json OLD (90, 43) NEW (90, 43)
+  flips: none
+cl_products.json OLD (12, 12) NEW (12, 12)
+  flips: none
+wwbw_products.json OLD (118, 2) NEW (118, 2)
+  flips: none
+st_p1.json OLD (250, 240) NEW (250, 240)
+  flips: none
+BM barristers-reserve-spice-aftershave-splash -> avail False $24.99
+BM seville-aftershave -> avail False $24.99
+BM shaving-soap-sample-lavanille -> avail True $3.99
+BM seville-aftershave-balm -> avail True $21.99
+BM ubrique-aftershave-splash -> avail True $24.99
+BM dorco-prime-platinum-de-blades-10 -> avail False $1.49
+CL TBD: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued'] all avail: True
+WWBW avail: [('Bronze Spring', '80.00'), ('Gokopelli', '65.00')]
+ST bath: Rejuvenation - Bath Soap False 4.35
+ST bath: Senescence - Bath Soap False 4.35
+ST bath: Brutish - Bath Soap True 4.35
+ST bath: Goron Spice - Bath Soap False 4.35
+ST bath: Mellon - Bath Soap True 4.35
+ST bath: Yue - Bath Soap False 4.35
+ST bath: Verbena - Bath Soap True 4.35
+ST bath: Peffercorn - Bath Soap True 4.35
+ST bath: Liguria - Bath Soap True 4.35

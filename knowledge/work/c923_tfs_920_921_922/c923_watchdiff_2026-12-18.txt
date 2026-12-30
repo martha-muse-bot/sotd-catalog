@@ -1,0 +1,40 @@
+--- B&M: (90, 45) -> (90, 45)
+--- CL: (12, 12) -> (12, 12)
+--- Stirling: (850, 823) -> (850, 823)
+  SPOT: Rejuvenation - Shave Soap (3oz) | avail True
+  SPOT: Goron Spice - Shave Soap (3oz) | avail True
+  SPOT: Peffercorn - Shave Soap (3oz) | avail True
+  SPOT: Liguria - Shave Soap (3oz) | avail True
+  SPOT: Rejuvenation - Post-Shave Balm | avail True
+  SPOT: Goron Spice - Post-Shave Balm | avail True
+  SPOT: Peffercorn - Post-Shave Balm | avail True
+  SPOT: Liguria - Post-Shave Balm | avail True
+  SPOT: Rejuvenation - Bath Soap | avail False
+  SPOT: Goron Spice - Bath Soap | avail False
+  SPOT: Peffercorn - Bath Soap | avail True
+  SPOT: Liguria - Bath Soap | avail False
+  SPOT: Rejuvenation - Aftershave Splash (2oz) | avail True
+  SPOT: Goron Spice - Aftershave Splash (2oz) | avail True
+  SPOT: Peffercorn - Aftershave Splash (2oz) | avail True
+  SPOT: Liguria - Aftershave Splash (2oz) | avail True
+  SPOT: Rejuvenation - Eau de Toilette (Cologne) | avail True
+  SPOT: Goron Spice - Eau de Toilette (Cologne) | avail True
+  SPOT: Peffercorn - Eau de Toilette (Cologne) | avail True
+  SPOT: Liguria - Eau de Toilette (Cologne) | avail True
+  BM SPOT: Shaving Soap Sample: Spice | avail False
+  BM SPOT: Shaving Soap Sample: Seville | avail False
+  BM SPOT: Spice Aftershave Balm | avail True
+  BM SPOT: Seville Aftershave Balm | avail True
+  BM SPOT: Hand & Body Soap: Spice | avail True
+  BM SPOT: Hand & Body Soap: Seville | avail False
+  BM SPOT: Spice Eau de Toilette, 50 ml | avail True
+  BM SPOT: Seville Eau de Toilette, 50 ml | avail True
+  BM SPOT: Ubrique Aftershave Splash | avail True
+  BM SPOT: Seville Aftershave Splash | avail False
+  BM SPOT: Spice Aftershave Splash | avail False
+  BM SPOT: Spice Shaving Soap | avail False
+  BM SPOT: Seville Shaving Soap | avail False
+  CL TBD: Envoi Eau de Toilette - To Be Discontinued | avail True
+  CL TBD: Can't Stand the Rain Eau de Toilette - To Be Discontinued | avail True
+  CL TBD: Sunrise on LaSalle Eau de Toilette - To Be Discontinued | avail True
+  CL TBD: Admiral Eau de Toilette - To Be Discontinued | avail True

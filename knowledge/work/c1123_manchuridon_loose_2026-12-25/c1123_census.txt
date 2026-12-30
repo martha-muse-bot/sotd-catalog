@@ -1,0 +1,63 @@
+total Manchuridon-family rows (all files): 124
+distinct author/brush combos: 30
+25 ('InfernalInternal', 'Rad Dinosaur Creations custom 26mm Manchuridon')
+23 ('coco_for_cocoapuffs', 'Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon')
+15 ('snoo-ting', 'Rad Dinosaur Creations "Trench Line" - Manchuridon Two Band ')
+10 ('brokenjaw622', 'Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badge')
+9 ('Priusaurus', 'Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon')
+6 ('Just_Bit2698', 'Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger')
+5 ('jbird996', 'Chisel & Hound Islander')
+4 ('hugbckt', 'Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer ')
+2 ('frankieIVfingers', 'Rad Dinosaur Creations - Spalted Bruise - 26mm Manchuridon T')
+2 ('Priusaurus', 'Chisel & Hound - Tropical Hive2 5664RC  - 26mm Rad Dino Manc')
+2 ('Confident_Media_4304', 'Rad Dinosaur Creations - Chathogany - Manchuridon Badger')
+2 ('Confident_Media_4304', 'Rad Dinosaur Creations - Chathogany Manchuridon Badger')
+2 ('Confident_Media_4304', 'Rad Dinosaur Creations - Canyon - Manchuridon')
+1 ('brokenjaw622', 'Rad Dinosaur Creations  ~ISS Special~26mm Manchuridon Badger')
+1 ('hugbckt', 'Rad Dinosaur Creations - 26mm Manchuridon "Cupcake, Destroye')
+1 ('JoboozeRum', 'Rad Dino - Royal Glacier w/ 26mm Manchurion')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations - Chathogany/Manchuridon')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations  Chathogany Manchuridon Badger')
+1 ('hugbckt', 'Rad Dinosaur Creations - "Cupcake, Destroyer of Worlds" 26mm')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations Canyon /  Manchuridon Badger')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations - Canyon Manchuridon Badger')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations  - Chathogany Manchuridon Badger')
+1 ('Just_Bit2698', 'Rad Dinosaur Creations - Nebuloyalty Munchuridon')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations - Chathogany - Manchuridon')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations - Canyon, Manchuridon')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations - Canyon - Manchuridon Badger')
+1 ('Confident_Media_4304', 'RDC/Chisel & Hound - Dino & Hound / Manchuridon Badger')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations / Chisel & Hound  Dino & Hound Manchu')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations Chathogany Manchuridon Badger')
+1 ('Confident_Media_4304', 'Rad Dinosaur Creations / Chisel & Hound Dino & Hound Manchur')
+CROSS-MAKER rows (brush string names no RDC/Rad Dino):
+  ('sotd_2026_full.json', '2026-10-16', 'jbird996', 'Chisel & Hound Islander')
+  ('sotd_2026_full.json', '2026-10-19', 'jbird996', 'Chisel & Hound Islander')
+  ('sotd_2026_full.json', '2026-10-24', 'jbird996', 'Chisel & Hound Islander')
+  ('sotd_2026_full.json', '2026-10-26', 'jbird996', 'Chisel & Hound Islander')
+  ('sotd_2026_full.json', '2026-10-28', 'jbird996', 'Chisel & Hound Islander')
+
+Raptor in non-RDC handles:
+  sotd_2017_full.json 2017-09-14 whiskyey | 24mm Raptor Wolflaration
+  sotd_2023_full.json 2023-01-05 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-01-07 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-01-09 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-04-19 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-04-20 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-05-10 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-06-08 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2023_full.json 2023-06-09 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+  sotd_2025_full.json 2025-06-09 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2025_full.json 2025-11-17 anchovie7468 | RAD Dinosaur Creations Raptor Synthetic
+  sotd_2026_full.json 2026-02-03 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2026_full.json 2026-03-15 johnnyxcupcake | RadDino - Quench with Raptor Knot
+  sotd_2026_full.json 2026-03-17 johnnyxcupcake | RadDino - Quench w/ Raptor
+  sotd_2026_full.json 2026-03-19 johnnyxcupcake | RadDino’s Quench w/ Raptor
+  sotd_2026_full.json 2026-05-06 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2026_full.json 2026-06-02 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2026_full.json 2026-07-06 anchovie7468 | RAD Dinosaur Creations “Raptor” - Massachusetts
+  sotd_2026_full.json 2026-07-17 anchovie7468 | RAD Dinosaur Creations Raptor - Michigan
+  sotd_2026_full.json 2026-07-23 anchovie7468 | RAD Dinosaur Creations Raptor - Michigan
+  sotd_2026_full.json 2026-09-30 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2026_full.json 2026-10-14 anchovie7468 | RAD Dinosaur Creations Raptor
+  sotd_2026_full.json 2026-11-09 anchovie7468 | RAD Dinosaur Creations – Raptor

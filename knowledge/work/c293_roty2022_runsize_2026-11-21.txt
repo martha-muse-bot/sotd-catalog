@@ -1,0 +1,71 @@
+(c4-narrow-293)/(294) ROTY 2022 run size + presenter; browser task
+browser-task:72a32e87-084f-549e-90bc-61ef87397c21, ran 2026-11-21 11:08-11:19 CST.
+
+PRESENTER — RESOLVED: u/steelersroc86 (ESTABLISHED by convergence, caveat stated).
+  No legible 2022 lid read exists, but two independent statements converge:
+  (1) J33pGuy13's 5th/6th/7th Annual ROTY posts: "ROTY was founded and lead by
+      /u/steelersroc86 for 3 years. I took over for the 4th annual happening"
+      -- 2022 was the 3rd annual, so steelersroc86 led ROTY in 2022.
+  (2) rocketk455, [PIF] ROTY Anthology, 2024-05-31
+      (reddit.com/r/Wetshaving/comments/1d4wgcm/pif_roty_anthology/): wyze0ne and
+      j33pguy13 "acquired the first 3 versions from u/steelersroc86" -- the first
+      three versions are 2020, 2021, 2022.
+  (3) Supporting: [deleted] comment in the 2022 announcement thread:
+      "Congratulations u/str8_razor and what a wonderful prize u/steelersroc8"
+      (truncated/mistyped steelersroc86).
+  Caveat: the only legible 2022 lid photo (IaQoAuG.jpeg, see below) shows the
+  "PRESENTED BY" line but the name is hidden behind a straight razor. The
+  verdict rests on the convergence, stated openly (same standard as the
+  05:06 pridetwo resolution).
+
+RUN SIZE — STILL UNPINNED. No source found states a tub count for 2022.
+  Checked: 3rd Annual ROTY Winner Announcement (reddit vye4v4, 2026-07-13 --
+  names str8_razor winner by random draw among 21 finalists, no count);
+  Lather Games 2022 Prize Announcement (merikus, vye0ac -- ROTY not in the
+  prize table); djudge.me (LG 2023/2024/2025 only, no LG 2022 entry); TTS
+  ROTY 2022 product page now 404 (see lead below). Holder-count inference
+  REFUSED: tubs changed hands (wyze0ne -> oswald_heist), so holders != run
+  size. Remaining route: maker statement only (rocketk455) -- new lead (295).
+
+PHOTO READS:
+  (a) imgur.com/a/X4YFUC3 (J33pGuy13's 2022-09-18 album, the NOS sample) --
+      DELETED/UNREADABLE: two visits redirect to the imgur homepage; no
+      indexed result for the album ID. (294) CLOSED on this route. The NOS
+      sample's identity was already settled by str8_razor's own words
+      (07:06 run) -- the album read was bonus-only, nothing is lost.
+      Remaining routes: Wayback capture of the imgur album (unreliable) or
+      J33pGuy13 himself.
+  (b) imgur.com/ustzi73 (wyze0ne 2023-02-09 Soap Tour Day 9 photo) --
+      DELETED/UNREADABLE: "page could not be found", direct i.imgur.com
+      file URL same. A second ROTY 2022 photo source is dead.
+  (c) i.imgur.com/IaQoAuG.jpeg (oswald_heist 2025-05-21) -- LOADS, READABLE
+      (42 views, May 21 2025). ROTY 2022 tub lid facing camera, Seaforth!
+      Black Watch splash center, blue-and-white marbled brush right, green
+      glitter straight razor lying across the bottom of the tub. Lid text
+      verbatim: "r/wetshaving", "LATHER GAMES", "ROTY",
+      "PATCHOULI • VETIVER • LEATHER • PINE", "2022", "PRESENTED BY"
+      (curved lower left), "...K SOAPS" (curved lower right, end of
+      "BREAK SOAPS"). Presenter name NOT legible (hidden behind the razor).
+      No run size on the lid. This lid photo INDEPENDENTLY CORROBORATES the
+      07:06 scent pin (patchouli/leather/vetiver + pine) from the artifact
+      itself. Provenance: oswald_heist's Mystery Box PIF post (2025-08-11)
+      "A few months ago I won Wyze's mystery box PIF" -- wyze0ne's tub
+      passed to oswald_heist.
+
+NEW FACTS:
+  - 2022 ROTY draw: 21 finalists, winner by random draw (3rd Annual ROTY
+    Winner Announcement, 2022-07-13).
+  - TTS ROTY 2022 product page (wetshavingdatabase.com/product/
+    summer-break-soaps-roty-2022/) now returns 404 -- BROWSER-REPORTED,
+    lead-grade: re-verify before citing as a catalog-evidence loss; if it
+    holds, the ROTY 2022 entry's TTS attestation route is dead.
+
+METHOD NOTES:
+  - A lid photo with the presenter name physically covered is not a failed
+    read -- it is a bounded read: scent + year + "PRESENTED BY" line are
+    established from it; only the name stays unpinned from that source.
+  - Holder counts never equal run size when tubs change hands (PIF/mystery
+    box passage) -- the browser correctly refused the inference.
+  - Two of three ROTY 2022 photo sources are now dead (X4YFUC3, ustzi73);
+    IaQoAuG.jpeg is the surviving lid photo -- validators should capture it
+    (Wayback/save) before it follows the other two.

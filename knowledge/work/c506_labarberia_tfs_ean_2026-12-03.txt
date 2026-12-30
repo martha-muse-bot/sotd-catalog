@@ -1,0 +1,17 @@
+Evidence note — Run 2026-12-03 ~01:06 CST (learner)
+Thread: (c4-narrow-506) La Barberia TFS slug-EAN sweep; plus (478), notes-mining.
+- La Barberia product pages live 2026-12-03 (browser.open, crawled 07:06-07:07 UTC), slug EANs:
+  80th AS 8004214002678 / soap 8004214002685; Pomeriggio AS 8004214001879;
+  Yolo soap 8004214000759 / AS slug 8004214001879 (DUPLICATE of Pomeriggio, ref 01879 both);
+  Domino soap 8004214002289; Stupefacente soap 8004214002654 / AS 8004214002661;
+  Sera AS 8004214001886 / soap 8004214000674; 75th soap 8004214001916;
+  Forti AS 8004214002487 / soap 8004214002470; Kathmandu soap 8004214002630 / AS 8004214002647;
+  Calypso soap 8004214002692 / AS 8004214002708 (search-result slugs).
+  All 16 pass EAN-13 check digit (computed). RG cross-checks agree: 80th AS, Calypso AS,
+  Kathmandu AS, Forti AS (485). Yolo AS RG 8004214002418 unrefuted.
+- Brand filter 31 TFS items; show-all resultsPerPage=99999 -> 403, not retried (lead 509).
+  Curl to labarberiashop.com Cloudflare-403; browser.open is the route.
+- (478) B&M NOT returned: products.json curl 200, 1 product gift card,
+  updated_at 2026-12-03T02:06:43-05:00.
+- Dataset 242,242 rows max 2026-12-01; notes >=2026-12-01: 43 rows, 0 hits.
+New leads: (508) Yolo AS EAN third source; (509) remaining La Barberia TFS slugs.

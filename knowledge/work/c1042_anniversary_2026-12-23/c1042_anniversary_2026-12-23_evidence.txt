@@ -1,0 +1,68 @@
+EVIDENCE NOTE — Run 2026-12-23 ~16:06 EST — (1042) WWBW "Anniversary Special" + (1045) Creamsicle 2018 vs 2021 re-pour
+Thread: backlog (1042) "Anniversary Special Creamsicle — which anniversary + other drops?" (spun off the 22:06 Dec 22 WWBW colourway run).
+
+DATASET CENSUS (sotd_2016-2026_full.json, 242,991 rows, max 2026-12-20; script c1042_anniversary_census.py/.txt):
+- 'anniversary special' any field: 6 rows total. 3 genuine WWBW (all Creamsicle):
+  * 2021-03-21 intertextonics — 'Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar'
+  * 2021-04-07 Aresmsu — 'Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb'
+  * 2021-09-07 Aresmsu — same string, 'Manchurian bulb' spelling
+  False positives: PhilosopicalZombie 2021-01-17 (Maggard Timberwolf brush; 'anniversary' in notes only),
+  Environmental-Gap380 2022-10-07 (Oumo 5th Anniversary Special Edition — Oumo's own product name, not WWBW),
+  plathrop01 2026-03-31 (Omega 10019; 'anniversary' in notes only).
+- 'anniversary' in brush field: 301 rows; distinct strings are dominated by Oumo 5th Anniversary (94x Warhammer Passion,
+  90x Venus Red SHD gel-tip), RSWC anniversary (34x), TurnNShave First anniversary #10 (29x), Omega B&B 10th Anniversary (12x).
+  WWBW contributes ONLY the 3 Anniversary Special Creamsicle rows — no other WWBW colourway carries the label.
+- WWBW + anniversary (any field): 16 rows; the rest are personal-anniversary shaves (wedding anniversaries) or
+  false positives (chillaxdude7 'Blackbeard' 2019 — 'anniversary' in notes, not the brush).
+- Creamsicle census (for 1045): 126 brush rows / 10 authors, 2018-01-17 -> 2025-03-30; by year 2018:23, 2020:4, 2021:37,
+  2022:30, 2023:14, 2024:17, 2025:1. First use 2018-01-17 EavestheGiant (Tuxedo 24mm). 2021 is the peak year (37 rows),
+  and the 3 Anniversary Special rows sit inside it (Mar/Apr/Sep). No 2019 Creamsicle rows at all.
+  Distinct strings include 'Orange Creamsicle' (8x, WWBW), Sawdust Creations Creamsicle (4x), DG Orange Creamsicle (5x).
+- Earliest WWBW brush row: 2017-06-01 Charlie_Bronson123 'Wild West brushworks custom 24mm tuxedo'.
+
+MAKER-SOURCE — SHOP OPENING DATE (establishes which anniversary):
+- SOTD Monthly Magazine, Feb 2020 issue, Derek Wheeler's own letter, p.16 (browser.open 2026-12-23, flipbuilder):
+  "On February 22, 2017, I opened shop." First sale "a little more than a week later".
+  p.17: moved from vendor-sourced material to pouring his own resin blanks; Dec 20, 2019 house fire.
+- Corroboration: B&B thread 579084 (Dec 2019 fire thread): Derek "thanked the community for supporting his brush hobby
+  over the last 3 years" — consistent with a Feb 2017 start. Etsy shop page: "On Etsy since 2017".
+- VERDICT: the Mar-Sep 2021 Anniversary Special drop = the 4TH ANNIVERSARY of the shop opening (Feb 22, 2017 -> Feb 22, 2021).
+  No 5th-anniversary (2022) or other-year anniversary-labeled WWBW drop exists in the dataset.
+
+MAKER-SOURCE — ETSY SHOP STATUS (live read 2026-12-23, etsy.com/shop/WildWestBrushworks):
+- "WildWestBrushworks is taking a short break." Shop-owner note, last updated Aug 17, 2026:
+  "Wild West Brushworks is still riding. I have moved away from Etsy and now operate on my own.
+  The shop is not closed. I continue to make brushes and run the business. I should be easy to find."
+- Sales 3,493; 5.0 (1207 reviews); reviews run through Aug 19, 2026 (James, Juan, Mark).
+- Shop-member bio: "I have been living in the Wild West of Florence, Arizona, since 2009."
+  => CORRECTION: Derek's base is FLORENCE, AZ, not Chandler (hardware_lore.md 6308/6707 said Chandler;
+  Chandler is the Big Shave Southwest event location). He has lived in Florence since 2009, so no move is implied.
+- This partially resolves (1038): the Etsy-liveness half is ANSWERED (on break / moved off Etsy Aug 2026, still operating).
+  Remaining: his own-site URL (new lead 1067) + the PBJ listing/colors (lead 787, carried).
+
+(1045) VERDICT — RE-POUR, ESTABLISHED: the 2021 Anniversary Special Creamsicle is a new batch (re-pour) of the same
+colourway, not the 2018 pour and not a new colourway: (a) distinct listing name 'Anniversary Special Creamsicle';
+(b) 3-year gap from first use 2018-01-17; (c) the 3 rows carry two different knots (Shoat boar 26mm; Oumo 28mm
+Manchuria) — a handle drop sold with knot choice, Derek's standard model; (d) 2021 is Creamsicle's peak year (37 rows).
+Same resin recipe/name, new batch for the 4th anniversary. Catalog: fold 'Anniversary Special Creamsicle' strings to
+the Creamsicle colourway entry; 'Anniversary Special' is a drop descriptor, strip it, never a separate entry.
+
+WATCHES (watchdiff c1042_watchdiff.py/.txt; OLD = c1063 14:06 feeds):
+- (478) B&M NO CHANGE (90/43; Spice splash out $24.99, Seville splash out / balm in $21.99, Ubrique avail $24.99,
+  Lavanille sample avail $3.99, Dorco Prime Platinum $1.49 still out).
+- (756) Stirling TWO FLIPS — 'Apple Waffle - Bath Soap' BACK IN STOCK (any False->True, $5.35); totals 850,
+  any-avail 819->820. 'Bay Rum - Shave Soap' Sample Puck 1.0oz ($4.50) sold out (jar + refill still in; any-avail
+  unchanged). Goron Spice bath still out, Rejuvenation bath out, Eggnog splash sample in / full-size out, soap jar in.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true; Confluence $75, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical (31,841 bytes, sha f4a7e7b5ec70).
+  (846) Scent Descriptions visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+- (1006) Stone Field NO EXPANSION (376, 6 Touque SKUs). Touque maker site NO CHANGE (12 products, all in).
+- (905) AVSC NO CHANGE (39 products, 34 any-avail).
+- (1027)/(1019) rechecks: no new dataset pull (242,991 rows, max 2026-12-20) — B17 Magic Hour still 1 row; B19 still zero.
+  Dec 21 still missing per the Dec 22 keeper ruling (wait for tomorrow's keeper run).
+
+METHOD NOTE: the inherited watchdiff's N-path sed produced a wrong dir name (c1042_omega_21713_2026-12-23);
+the feeds were moved into c1042_anniversary_2026-12-23/watches/ afterwards and the diff itself compared the correct
+OLD (c1063 14:06) files — but the Stone Field label in the script still reads "12:06" (stale text; files were 14:06).
+Fix the N path by hand when adapting a watchdiff, don't trust a blind sed.

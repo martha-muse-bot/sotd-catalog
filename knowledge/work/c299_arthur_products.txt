@@ -1,0 +1,108 @@
+TITLE: Arthur's Cacks - Limited Edition
+HANDLE: arthurs-craic-limited-edition | TYPE: Soap | TAGS: ['frankensoaps', 'Limited Edition']
+CREATED: 2026-08-14T14:45:36+01:00 | PUBLISHED: 2026-10-22T10:31:10+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('9.00', True, 'TBS-ACA-FE')]
+BODY: A unique blend of Arthurs Bane and Relax The Cacks.
+====================================================================================================
+TITLE: EDP Arthur's Bane - Limited Edition
+HANDLE: edp-arthurs-bane | TYPE: EDP | TAGS: ['arthur', 'hf_hide', 'sold_out']
+CREATED: 2026-07-28T14:26:08+01:00 | PUBLISHED: 2026-10-08T22:36:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('13.00', False, 'EDP-10-AB-LIM')]
+BODY: A portable EDP vial featuring our Arthurs Bane essential oils.
+====================================================================================================
+TITLE: EDP Arthur's Choice - Limited Edition
+HANDLE: edp-arthurs-choice | TYPE: EDP | TAGS: ['arthur', 'hf_hide', 'sold_out']
+CREATED: 2026-07-28T14:21:07+01:00 | PUBLISHED: 2026-10-08T22:36:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('13.00', False, 'EDP-10-AC-LIM')]
+BODY: A portable EDP vial featuring our Arthurs Choice essential oils.
+====================================================================================================
+TITLE: Arthur's Lot
+HANDLE: arthurs-lot | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-08-28T10:45:24+01:00 | PUBLISHED: 2026-08-28T10:46:00+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('135.00', False, '57214929797446')]
+BODY: 
+====================================================================================================
+TITLE: Arthur's EDP Bundle
+HANDLE: arthurs-edp | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-08-28T10:04:55+01:00 | PUBLISHED: 2026-08-28T10:12:16+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('35.00', False, '57214784995654')]
+BODY: 
+====================================================================================================
+TITLE: Arthur's Bane - Reed Diffuser
+HANDLE: arthurs-bane-reed-diffuser | TYPE: Diffuser | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:28:30+01:00 | PUBLISHED: 2026-08-28T09:59:21+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('45.00', False, 'TBS-LE-AB-DIFF')]
+BODY: Introducing a modern reed diffuser in our classic Arthur's Bane scent, made from our unique blend of essential oils. Includes a stylish TBS branded scent container, made from black frosted glass, with a bamboo lid. Also includes two different-sized bundles of reeds - the thinner reeds will release a more subtle scent, and the thicker reeds a stronger scent. We recommend flipping the reeds about 1 hour after first setting up, and then as often as required. Flipping the reeds makes the scent throw stronger. I just flip about once every 3-4 weeks and have been enjoying the product for months. How to use: Unscrew the wooden lid - carefully remove the plastic cork. Keep this somewhere safe in case you want to close the product. Choose which reeds you would like to use: Thicker reeds: Stronger scent Thinner reeds: More subtle scent The more reeds, the stronger the scent Replace wooden lid. Insert reed bundle As needed flip reeds to refresh scent. Always wash your hands immediately after handling the product and the reeds.
+====================================================================================================
+TITLE: Limited Edition Beard butter - Arthur's Bane
+HANDLE: limited-edition-beard-butter-arthurs-bane | TYPE: Beard | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:49:54+01:00 | PUBLISHED: 2026-08-28T09:59:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('20.00', False, 'TBS-BEARD-BUTTER-AB')]
+BODY: A deeper conditioning product than the beard oil, more focused on conditioning your beard. Will still help hydrate and sooth your skin. 60ml
+====================================================================================================
+TITLE: Limited Edition Beard butter - Arthur's Choice
+HANDLE: limited-edition-beard-butter-arthurs-choice | TYPE: Beard | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:45:59+01:00 | PUBLISHED: 2026-08-28T09:59:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('20.00', False, 'TBS-BEARD-BUTTER-AC')]
+BODY: A deeper conditioning product than the beard oil, more focused on conditioning your beard. Will still help hydrate and sooth your skin. 60ml
+====================================================================================================
+TITLE: Shaving Soap - Arthur's Bane
+HANDLE: shaving-soap-arthurs-bane | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:42:16+01:00 | PUBLISHED: 2026-08-28T09:59:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('24.00', False, 'TBS-SHAVINGSOAP-AB')]
+BODY: A fantastic quality shaving soap, in a sturdy glass container. Each one will last for 6+ months of daily use. Min Net weight 155g 5.5oz
+====================================================================================================
+TITLE: Shaving Soap - Arthur's Choice
+HANDLE: shaving-soap-arthurs-choice | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:37:51+01:00 | PUBLISHED: 2026-08-28T09:59:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('24.00', False, 'TBS-SHAVINGSOAP-AC')]
+BODY: A fantastic quality shaving soap, in a sturdy glass container. Each one will last for 6+ months of daily use. Min Net weight 155g 5.5oz
+====================================================================================================
+TITLE: Aftershave Recovery Splash - Arthur's Bane
+HANDLE: aftershave-recovery-splash-arthurs-bane | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-29T06:51:30+01:00 | PUBLISHED: 2026-08-28T09:59:19+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('23.00', False, 'TBS-AFTERSHAVE-AB')]
+BODY: A wonderfully soothing aftershave recovery splash, featuring witch hazel, aloe vera juice, chamomile hydrosol, green coffee oil and meadowfoam oil ,and of course our signature essential oils. 100ml. Please Shake well before using as oils and water can separate.
+====================================================================================================
+TITLE: Aftershave Recovery Splash - Arthur's Choice
+HANDLE: aftershave-recovery-splash-arthurs-choice | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-28T14:54:04+01:00 | PUBLISHED: 2026-08-28T09:59:19+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('23.00', False, 'TBS-AFTERSHAVE-AC')]
+BODY: A wonderfully soothing aftershave recovery splash, featuring witch hazel, aloe vera juice, chamomile hydrosol, green coffee oil and meadowfoam oil ,and of course our signature essential oils. 100ml. Please Shake well before using as oils and water can separate.
+====================================================================================================
+TITLE: Limited Edition Beard Oil - Arthur's Bane
+HANDLE: limited-edition-beard-oil-arthurs-bane | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-29T06:57:52+01:00 | PUBLISHED: 2026-08-28T09:59:18+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('17.00', False, 'TBS-BEARD-OIL-AB')]
+BODY: A deeper conditioning product than the beard oil, more focused on conditioning your beard. Will still help hydrate and sooth your skin. 60ml
+====================================================================================================
+TITLE: Limited Edition Beard Oil - Arthur's Choice
+HANDLE: limited-edition-beard-oil-arthurs-choice | TYPE:  | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2026-07-29T06:55:35+01:00 | PUBLISHED: 2026-08-28T09:59:18+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('17.00', False, 'TBS-BEARD-OIL-AC')]
+BODY: A deeper conditioning product than the beard oil, more focused on conditioning your beard. Will still help hydrate and sooth your skin. 60ml
+====================================================================================================
+TITLE: Arthur's Bane - Limited Edition
+HANDLE: arthurs-bane-limited-edition | TYPE: Soap | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2025-08-21T06:40:28+01:00 | PUBLISHED: 2026-01-02T17:40:29+00:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('9.00', True, 'TBS-AB-LIM')]
+BODY: Welcome to the ELEVENTH limited edition from The Black Stuff. This is supposed to be the direct opposite of Arthurs Choice. A calming and soothing chamomile and lavender scent, with a touch of star anise which adds some sophistication to the top note.
+====================================================================================================
+TITLE: Limited Edition Natural Deodorant - Arthurs Choice
+HANDLE: limited-edition-natural-deodorant-arthurs-choice | TYPE: Deodorant | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2022-09-29T14:15:14+01:00 | PUBLISHED: 2025-09-05T11:53:22+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('14.00', True, 'TBS-D-AC')]
+BODY: SMELLS LIKE Woody and Smokey A 100% Natural Deodorant. No aluminum, no baking soda. This will not leave white stains on your armpits or stain your clothes if applied correctly. While protection time will vary depending on activity levels, most people will get at least 12 hours of protection from one application. Get the matching soap here USAGE SMELL CONSISTENCY INGREDIENTS Usage: Hold to the palm of your hand for a few seconds as necessary to soften the top of the deodorant. Swipe a couple of times in the pits in one direction. Don't over-apply! This is not an antiperspirant, if you have never used natural deodorant there is a break-in period for your body to adapt. Odor protection will vary depending on activity, we recommend reapplying if necessary. I also recommend keeping the clear plastic cap to keep your deo in perfect condition for longer. Smells Like: The matching deodorant to our limited edition #4 "Arthur's Choice". We smoked the essential oils prior to creating this product to create a really interesting blend. It features essential oils of Cedarwood, Cade, Nutmeg, Cypress and Spearmint. They are beautifully blended to create a fresh, woody and slightly smokey scent reminiscent of an expensive cocktail. Solid: This deodorant does not contain any artificial stabilizers, I use a natural wax to make it solid. That means the consistency of the deo will vary depending on the ambient temperature at which it is stored. If it doesn't have a smooth glide, I recommend holdi
+====================================================================================================
+TITLE: Limited Edition Natural Deodorant - Arthur's Bane
+HANDLE: limited-edition-natural-deodorant-arthurs-bane | TYPE: Deodorant | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2025-08-21T06:42:25+01:00 | PUBLISHED: 2025-09-05T11:53:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('14.00', True, 'TBS-D-AB')]
+BODY: Welcome to the ELEVENTH limited edition from The Black Stuff. This is supposed to be the direct opposite of Arthurs Choice. A calming and soothing chamomile and lavender scent, with a touch of star anise which adds some sophistication to the top note.
+====================================================================================================
+TITLE: Arthurs Choice - Limited Edition
+HANDLE: arthurs-choice-limited-edition | TYPE: Soap | TAGS: ['arthur', 'hf_hide', 'Limited Edition', 'sold_out']
+CREATED: 2022-09-29T14:22:22+01:00 | PUBLISHED: 2025-09-05T11:53:20+01:00 | UPDATED: 2026-11-21T21:07:47+00:00
+VARIANTS: [('9.00', True, 'TBS-AC-LIM')]
+BODY: SMELLS LIKE Woody, Smokey & Boozy FEELS LIKE Smooth Feel with a spicy lather Welcome to the FOURTH limited edition bar from The Black Stuff. Here in Ireland, Arthur's Day was a day in September ‘ where we all went out and made merry. Unfortunately, we went overboard (obvs!) and it got canceled so I've decided to bring it back in the form of this soap! It's my second soap where the entire liquid content is big G (that famous black Irish stout), the first being "Black Stout". Much like a fancy cocktail, we smoked the essential oils to try and infuse the scent with an extra layer of complexity. Get the matching deodorant here INFO SMELL GRIT INGREDIENTS About: This bar is made in our larger molds and weighs about 5.5oz (150g). It also features brown sugar and honey to create a wonderfully luxurious lather. The essential oils were smoked to try and add an extra layer of complexity to the scent. Smells Like: This unique essential oil blend has bottom notes of Cedarwood and Juniper Tar (Cade), with an interesting mix of Cypress and Nutmeg in the middle, and a delicate, subtle top note of Spearmint which rounds out the scent beautifully. Grit: This is a smooth soap. The added brown sugar and honey will also contribute to a great lather. Ingredients: Please note the ingredients on the box are incorrect. The actual ingredients are: Sodium Olivate (Olive oil), Sodium Cocoate (RSPO Certified Palm oil), Sodium Palmate (Certified Palm oil), Sodium Shea Butterate (Shea butter), Aqua (water
+====================================================================================================

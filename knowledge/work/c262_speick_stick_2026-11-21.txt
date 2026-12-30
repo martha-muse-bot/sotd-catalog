@@ -1,0 +1,121 @@
+# Evidence note — (c4-narrow-262) Speick Men Shaving Stick maker-page slug + (c4-narrow-264) The Black Stuff "Dublin Rose & Speick shave stick"
+Learner run 2026-11-21 ~13:06–14:00 CST. Rotation: brand history.
+
+## (262) Speick Men Shaving Stick — maker-page slug: THERE IS NONE (resolved, negative)
+
+### What was tried (all 2026-11-21, live)
+- speick.de productdetails slugs, all HTTP 404 (471 B error page): men-shaving-stick,
+  shaving-stick, men-shaving-stick-50g, shaving-stick-50g, rasierstift,
+  speick-men-shaving-stick. Controls 200: men-shaving-soap (67,594 B),
+  men-shaving-cream, men-active-shaving-soap.
+- speick.de EN shaving-care category page (200, 75,441 B):
+  11 productdetails links, NO stick. The page's 4 "stick" hits are JS
+  ("stickyheader") false positives.
+- speick.de EN Men series page (200, 76,158 B): 12 products, NO stick
+  (men-deo-stick is the deodorant, a different product).
+- speick.de DE rasurpflege category page (200, 76,721 B): same 11 products,
+  NO stick. German site agrees with English.
+- speickshop.de 2026 order form (Stand: 17.11.2026, 238,875 B, read live):
+  full Men line (170 cream, 172 intensive cream, 176 foam, 178 soap puck,
+  185 ASL, 188 EdT, 195 pre-shave, deo spray/stick, shower gel, 1182 balm)
+  and NO Art. 179 / NO shaving stick. 2025 and 2023 order forms likewise
+  have no 179/stick (2024 filename differs, 404 — not pursued).
+- Wayback CDX (2026-11-21): NO produktdetails stick URL ever captured
+  (men-rasierseife*.html under produktdetails = []; *stick* query flaky,
+  "Temporarily Offline" on retry). Old scheme: the stick lived at
+  /de/produkte/men/produkt/rasierseife-in-der-huelse.html ("shaving soap
+  in the sleeve") — 28 captures, last 200 on 2018-05-28, 301s after
+  (site redesign; CDX redirect field null, target unrecorded). English
+  "shaving-stick-in-a-box.html" existed 2016-09-05 (200, /en/products/men/)
+  and 2018-02-03 (200, /en/products/men-active/); German equivalent 404
+  by 2018-02-02. The old /de/produkte/men/produkt/ prefix holds 13 URLs,
+  none of them a stick page under any other slug.
+
+### The product is NOT discontinued — it was reformulated, then dropped from the maker's own channels
+- Tallow -> vegan reformulation announced ~Sept 2021: B&B thread
+  "Et tu Speick Stick?" (published 2021-09-25, posts edited Sep 24, 2021):
+  "Tallow Tabac and tallow Speick had the same formula, made by the same
+  company, which is now closed"; "All of the marketing language on their
+  site has been filled with references to veganism... The tallow shaving
+  stick seemed like the odd man out."
+- Vegan stick in CURRENT retail: Violey "Speick Men Shaving Stick" live
+  listing (page crawled 2026-11-21 19:16 UTC); Amazon UK 2-pack
+  ASIN B0FNRQFSDB, £9.45, INCI tallow-free (Potassium Stearate, Sodium
+  Stearate, Potassium Laurate, Sodium Laurate, Glycerin, Aqua, Parfum,
+  Valeriana Celtica Extract, Lavandula Angustifolia Herb Oil, Lauric Acid,
+  ...); hautschutzengel.de stick page updated 2026-07-17, same vegan INCI.
+  vshod.com.au still shows the TALLOW INCI (old stock or stale copy).
+- Archival maker evidence for the tallow era: speickshop.de product-info
+  PDF "No. 178 / 179" (07/15): "Speick Men Shaving Stick – The Original
+  + in a box", tallow INCI (Potassium Tallowate / Sodium Tallowate).
+- Dataset census (full corpus, 241,528 rows, max 2026-11-20): 105
+  speick+stick field rows, 2016–2026 (11/8/7/5/8/11/3/16/4/16/16 by year);
+  top authors redwingzfandave 10, Old_Hiker 9, Gerry7070 8. One 2026 note
+  names the vegan formula explicitly: arcaderehab 2026-05-28, "Very
+  impressed with the Speick Shaving Stick (Vegan)". (The one 2021
+  "vegan" note hit is a false positive — a story, not the stick.)
+
+### Catalog guidance [catalog]
+- Verified entry soap/speick-shaving-stick (15 aliases; evidence = SOTD
+  posts + imgur box photo "Speick Men — Shaving Stick") stands; NO maker
+  URL exists to cite — validators use retailer listings (Violey, Amazon
+  UK) + the photo as the evidence route. STOP hunting for the slug.
+- Tallow (pre-~Sept 2021) vs vegan (post-~Sept 2021) is an ERA attribute
+  on the one entry (P-22 logic: base/formula is an attribute, not a split)
+  — same as the Tabac tallow->vegan story. Do NOT create a second stick
+  entry on the formula.
+- Census-vs-attestation note: the entry's attestation says 30 uses / 5
+  authors / years 2022, 2024–2026, but the full-corpus census is 105
+  rows / 2016–2026 — the gap is matcher routing (unverified siblings in
+  set_siblings + P-11 bucket), not a dataset error; no action owed.
+
+## (264) The Black Stuff "Dublin Rose & Speick shave stick" — DIY COMPOSITE, not a product (resolved)
+
+- Single dataset row: Gerry7070, 2026-06-07, soap field "The Black Stuff -
+  Dublin Rose & Speick shave stick." His own note explains it: "[SOTD,
+  Speick & Rose. - 7 June 2026] June soap challenge... I've combined two
+  soaps for some bonus points!!" — a P-25 composite (two soaps combined
+  for a challenge), not a collab, not a scent-note, not a TBS product.
+- Both halves are real, verified products: TBS Dublin Rose shaving soap
+  (verified soap/the-black-stuff-dublin-rose; maker: Limited Edition
+  Shaving Soap - Dublin Rose, handle shaving-soap-dublin-rose, sold out)
+  + Speick shaving stick (verified soap/speick-shaving-stick).
+- TBS brand facts (maker site theblackstuff.com/products.json, live
+  2026-11-21, 206 products): Irish maker, founder John Larkin, Dublin
+  (Sandyford workshop), founded Jan 2021 (kitchen-table start; first
+  retail shop opened Oct 2026, Jervis Shopping Centre, Dublin). Shaving
+  line: soaps (Black Stout, Citrus Cedarwood Blast, Fresh Lime, Galway
+  Bay Rum, Irish Blast, Dog's Bay Beach, Irish Mountain Rain + LEs incl.
+  Dublin Rose, Arthur's Bane/Choice, Sligo Surfin) + Aftershave Recovery
+  Splashes + shaving brush/bowl. Dublin Rose is a LIMITED EDITION scent
+  across formats (soap, splash, bar, reed diffuser, beard oil, deodorant
+  — most sold out). TBS also sells "FrankenSoaps" (maker-made fusions of
+  two products, Halloween LE) — NOT what Gerry7070 did; his was his own
+  DIY combine, per his note.
+- Dataset: 23 TBS field rows (2025: 10, 2026: 13), 20 of them Dublin Rose.
+- Catalog guidance [catalog]: split unverified/soap/the-black-stuff-
+  dublin-rose-speick-shave-stick (1 use, 1 alias) per P-25 into the two
+  verified entries; never a product entry, never a collab. The TBS
+  Dublin Rose soap entry is verified; the aftershave twin is verified
+  too (aftershave/the-black-stuff-dublin-rose). A full TBS audit (which
+  of the other shaving soaps/splashes have catalog entries) is a new
+  narrow lead (297).
+
+## Watches (suffix cx, cw -> cx): ZERO flips
+- B&M 86/42, CL 12/TBD 4 $70, BlackShip 66/55, BattleBros 11/10 (Non US
+  $16.20, zero BattleSisters), HoM 69/66 (Tusk 19, Mull sold out, Sonder
+  absent, K2 avail, Snippid 0), NA 1,302/647, Maggard 3,158/2,529.
+  All 26 cx files HTTP 200 + valid JSON, validate EXIT 0, all attempt 1
+  (tenth clean run in a row).
+- (220) FG + LGC Hand & Body STILL sold out in cx (~74 h from the Nov 18
+  ~23:10 CST anchor; one-week test not met). (235) LAV: soap/splash/
+  sample avail; balm (lavanille-aftershave-balm) / EdT / HB SOLD OUT —
+  no change. (239) FG splash (fougere-gothique-aftershave-splash) avail;
+  FMM Hand & Body still SOLD OUT — no change. (259) LAV HB True in 0 of
+  95 B&M snapshots. (274) Merkur 46C still absent from Maggard cx.
+  (260) TTS cert STILL BROKEN (titantshaving.com https + http both 000).
+  (181) Seaforth zero hits in HoM cx. (152) zero deo/lip-balm handles in
+  B&M cx. (228) still zero genuine Norse Viking / Relic strings (corpus
+  241,528 rows, max 2026-11-20). Relic site live (curl 200, 2026-11-21).
+- Notes-mining slice >= 2026-11-20: 31 rows, 0 pattern hits.
+  Next slice >= 2026-11-20.

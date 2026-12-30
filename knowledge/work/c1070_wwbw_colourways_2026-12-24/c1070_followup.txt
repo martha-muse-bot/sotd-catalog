@@ -1,0 +1,161 @@
+== BT/OT + Tux Jack product bodies ==
+  'Tux Jack (BT)' created 2026-09-19 price 60.00 avail=False
+    body: 'Field Guide to Knots Handle Height: 73mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with silicone sealant (temporary) rather than two part epoxy (permanent), or sent without being set, pleas'
+    images: ['b_temp_147e40a7-01bc-45ae-b781-7744263a2e92.jpg?v=1789854317', 'b_temp_de253113-039b-496b-901f-88bdb1df3193.jpg?v=1789854317']
+  'Tux Jack (OT)' created 2026-09-19 price 60.00 avail=False
+    body: 'Field Guide to Knots Handle Height: 70mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with silicone sealant (temporary) rather than two part epoxy (permanent), or sent without being set, pleas'
+    images: ['b_temp_9b178e8b-3505-4014-a7e2-e4537c2106e3.jpg?v=1789854446', 'b_temp_94dde6f6-a53e-4f10-a2bd-708f3c399b43.jpg?v=1789854446']
+  'Jack (BT)' created 2026-09-18 price 75.00 avail=False
+    body: 'Field Guide to Knots Handle Height: 75mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with silicone sealant (temporary) rather than two part epoxy (permanent), or sent without being set, pleas'
+    images: ['b_temp_cfda3ccf-d2c3-4d36-9278-2a00d5842ed5.jpg?v=1789755715', 'b_temp_175b1e7d-e38c-40c7-b7d9-9f2b6496736a.jpg?v=1789755715']
+  'Jack (OT)' created 2026-09-18 price 75.00 avail=False
+    body: 'Field Guide to Knots Handle Height: 74mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with silicone sealant (temporary) rather than two part epoxy (permanent), or sent without being set, pleas'
+    images: ['b_temp_d6acd573-39ce-4c05-b44a-d28ac55035df.jpg?v=1789755660', 'b_temp_7baccd29-611a-40df-adff-f012623c16a6.jpg?v=1789755659']
+
+== Polyrhthm vs Polyrhythm bodies ==
+  'Polyrhthm' created 2026-09-23 handle=polyrhthm
+    body: 'Field Guide to Knots Handle Height: 67mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with s'
+  'Polyrhythm' created 2026-08-29 handle=the-gold-standard
+    body: 'Field Guide to Knots Handle Height: 68mm Socket Diameter: 28mm Socket Depth: 17mm Buffed to an ultra fine finish in a super comfortable shape! This handle can be set with a 26mm knot of your choice! If you already have your own knot, you can buy just the handle. If you would like the knot set with s'
+
+== Tux: 2 rows ==
+  authors: [('relided', 2)]
+  distinct strings:
+       2  "Wild West Brushworks 'Enceladus' 26mm Tux"
+  span: 2019-05-05 -> 2019-05-06
+
+== Ecto: 11 rows ==
+  authors: [('A1_Shaves', 11)]
+  distinct strings:
+       9  'Wild West Brushworks Ecto Oumo Manchurian  Badger'
+       2  'Wild West Brushworks Ecto Oumo Manchurian'
+  span: 2022-07-23 -> 2023-02-28
+
+== Enceladus: 20 rows ==
+  authors: [('relided', 20)]
+  distinct strings:
+      18  "Wild West Brushworks 'Enceladus' 26mm Tuxedo"
+       2  "Wild West Brushworks 'Enceladus' 26mm Tux"
+  span: 2019-04-17 -> 2019-05-06
+
+== Amethyst: 36 rows ==
+  authors: [('tim33z', 36)]
+  distinct strings:
+      22  'Wild West Brushworks Amethyst Water'
+       4  'Wild West Brushworks  Amethyst Water Oumo Badger'
+       3  'Wild West Brushworks Amethyst Water Oumo Badger'
+       2  'Wild West Brushworks “Amethyst Water”'
+       2  'Wild West Brushworks "Amethyst Water"'
+       1  'Wild West Brushworks &quot;Amethyst Water&quot;'
+       1  'Wild West Brushworks Amethyst Water Tuxedo'
+       1  'Wild West Brushworks Amethyst Water Oumo'
+  span: 2019-08-09 -> 2023-06-03
+
+== Monsoon: 138 rows ==
+  authors: [('EldrormR', 124), ('nonsenseofsight', 11), ('Aresmsu', 3)]
+  distinct strings:
+     119  'Wild West Brushworks Monsoon 24mm Timberwolf'
+      11  'Wild West Brushworks "Monsoon" 24mm Timberwolf'
+       2  'Wild West Brushworks Monsoon w/ 24mm Timberwolf'
+       2  'Wild West Brushworks Monsoon 24mm timberwolf'
+       1  'Wild West Brushworks Monsoon with 24mm Timberwolf'
+       1  'Wild West Brushworks ‘Monsoon’ with 26mm Turn N Shave Boss fan knot'
+       1  'Wild West Brushworks “Monsoon” with Turn N Shave 26mm BOSS knot'
+       1  'Wild West Brushworks “Monsoon” with Turn N Shave BOSS 26mm'
+  span: 2019-05-17 -> 2022-06-10
+
+== Milky Way: 128 rows ==
+  authors: [('Terciel1976', 122), ('iaregerard', 3), ('nickasimpson', 3)]
+  distinct strings:
+     122  'Wild West Brushworks Milky Way with Fanchurian v8'
+       3  "Wild West Brushworks 'Milky Way' 26mm Sweet Spot"
+       1  'Wild West Brushworks - Milky Way - 26mm Declaration Grooming B9a+'
+       1  'WWBW Milky Way 26mm B9a+'
+       1  'Wild West Brushworks &quot;Milky Way&quot; - 26mm B9a+'
+  span: 2020-10-29 -> 2022-03-05
+
+== Dulce: 37 rows ==
+  authors: [('intertextonics', 29), ('Sleezey-Sleeze', 6), ('majes', 2)]
+  distinct strings:
+      14  'Wild West Brushworks - Dulce 26mm synthetic'
+       8  'Wild West Brushworks - Dulce - 26mm synthetic'
+       5  'Wild West Brushworks - Dulce 26 mm Synthetic'
+       4  'Wild West Brushworks "Dulce" handle with 26mm synthetic horse hair knot'
+       2  'Wild West  Brushworks "Dulce" handle with 26mm synthetic horse hair knot'
+       2  'Wild West Brushworks - Dulce 26mm Synthetic'
+       2  'Wild West Brushworks Dulce with 26mm Cashmere'
+  span: 2020-10-30 -> 2021-05-26
+
+== Sioux: 31 rows ==
+  authors: [('Ramjet615', 29), ('TXDan', 2)]
+  distinct strings:
+       5  'Wild West Brushworks  Sioux / DG B09A  Badger'
+       4  'Wild West “Sioux” / Declaration Grooming B9A'
+       4  'Wild West Brushworks  Sioux Declaration Grooming B9 Badger'
+       3  'Wild West Brushworks - &quot;Sioux&quot; / DG B9A 26mm'
+       2  'Wild West Brushworks &quot;Sioux&quot; / Declaration Grooming B9A 26mm'
+       1  'Wild West Brushworks - [Sioux](https://imgur.com/a/rDZN1me) 26MM Tuxedo Synthetic'
+       1  'Wild West Brushworks Tuxedo (Sioux)'
+       1  'Wild West Brushworks - &quot;Sioux&quot; / Declaration Grooming B9A 26mm'
+       1  'Wild West Brush Works "Sioux" / Declaration Grooming B9A 26mm'
+       1  'Wild West Brushworks &quot;Sioux&quot;/Declaration Grooming B09A 26mm'
+       1  'Wild West Brushworks "Sioux" / Declaration Grooming B09A'
+       1  'Wild West Brushworks “Sioux” 26mm DG B9A (or) Declaration Grooming &quot;Never Say Dye&quot; B11.'
+  span: 2019-11-08 -> 2026-07-12
+
+== Invasion: 29 rows ==
+  authors: [('Eructate', 28), ('chef_s', 1)]
+  distinct strings:
+      17  'Wild West Brushworks - Invasion - 26mm Oumo SHD'
+       7  'Wild West Brushworks - Invasion - 26mm Oumo SHD Manchurian'
+       1  "Wild West Brushworks 'Invasion'"
+       1  'Wild West Brushworks - Invasion - 26mm Oumo SHD Manchurian #TWOBAND #SHD'
+       1  'Wild West Brushworks - Invasion - 26mm Oumo SHD #SHD'
+       1  'Wild West Brushworks - Invasion - 26mm Oumo SHD #SHD #FRANKENBRUSH'
+       1  '[Wild West Brushworks - Invasion - 26mm Oumo SHD ](Picture Link 23)'
+  span: 2019-06-07 -> 2024-11-04
+
+== Copper King: 57 rows ==
+  authors: [('CosmoBarber', 56), ('Mentioned_Videos', 1)]
+  distinct strings:
+      34  'Wild West Brushworks - “Copper King” 26mm Badger'
+      13  'Wild West Brushworks - Copper King - 26mm Badger Bulb'
+       9  '[Wild West Brushworks - Copper King - 26mm Badger Bulb](https://imgur.com/a/ci9Cbt9)'
+       1  "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Prose Splash     ❧ General Notes / TL;DR  S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The Jefferson - Unicorn Bone (srs? uses) Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving 24mm Badger | Grizzly Bay Shire Revisited/Maggard 26mm SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger 28mm (3 uses) | Dogwood Handcrafts - Magic Silk B4 (5 uses) Post: Summer Break Soaps - Field Day | Declaration Grooming B5 Jefferson - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm      Gear Pic :: Video  ❧ General Notes / TL;DR  An old blade makes a return (fo... | Zenith B14 | Semogue 1305 (11 uses) Post: Lucky Tiger After Shave and Face Tonic (a sgrdddy classic) Fragran... | Declaration Grooming B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ 26mm Timberwolf | Omega 10049 Boar"
+  span: 2019-06-15 -> 2022-09-06
+
+== Kokopelli: 9 rows ==
+  authors: [('PigeonMuffin', 8), ('iaregerard', 1)]
+  distinct strings:
+       8  '[WWBW Kokopelli](https://www.etsy.com/shop/WildWestBrushworks) w/ [AP Shave Co. 26mm Synbad](https://apshaveco.com/products/26mm-synbad-shaving-brush-knot?_pos=3&_sid=3b9736375&_ss=r)'
+       1  'Wild West Brushworks - Kokopelli - 26mm SHD'
+  span: 2020-10-05 -> 2021-06-29
+
+== Creamsicle: 104 rows ==
+  authors: [('RedMosquitoMM', 36), ('Impressive_Donut114', 34), ('EavestheGiant', 24), ('wallygator88', 4), ('intertextonics', 3), ('Aresmsu', 3)]
+  distinct strings:
+      21  'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger'
+      18  'Wildwest Creamsicle 26mm Black Mag'
+      11  'Wild West Brushworks “Creamsicle” 26mm Sweet Spot'
+      10  'Wild West Brushworks Creamsicle 26mm 2BED'
+      10  'Wild West Brushworks Creamsicle 2BED 26mm'
+       5  'Wildwest Creamsicle 24mm Tuxedo'
+       4  'Wild West Brushworks Orange Creamsicle 26mm 2BED'
+       4  'Wild West Brushworks Orange Creamsicle'
+       2  'Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger'
+       2  'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot'
+       2  'Wild West Brushworks  Creamsicle 2BED'
+       1  'Wildwest Brushworks Creamsicle - 24mm black mag'
+  span: 2018-01-17 -> 2025-03-30
+
+== PBJ: 39 rows ==
+  authors: [('FredBikes9876', 39)]
+  distinct strings:
+      39  'Wild West Brushworks PBJ SHD Badger'
+  span: 2026-09-10 -> 2026-11-25
+
+== Sioux rows in 2026 ==
+  2026-07-12 Ramjet615: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+
+== 'Monsoon Sky' corpus-wide ==
+  rows: 0

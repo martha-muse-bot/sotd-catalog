@@ -1,0 +1,56 @@
+Evidence note — Run 2026-12-02 ~05:06 CST (learner, suffix fp)
+Thread: (c4-narrow-481) Rasoigoodfellas TFS 80th aftershave listing verify
+PLUS: standing watch cycle fo -> fp; rechecks (478)/(471)/(374); notes-mining
+
+== (481) RESOLVED — Rasoigoodfellas listing verified [catalog] ==
+- Page (browser.open live 2026-12-02, crawled 2026-12-02 11:06 UTC):
+  https://www.rasoigoodfellas.com/prodotto/tfs-dopobarba-80-anniversario-100ml/
+  "TFS dopobarba 80 anniversario 100ml", brand T.F.S Torino, EAN
+  8004214002678, COD 02678, EUR19.95 incl. VAT, Disponibile/instock,
+  2 reviews rated 3.00/5, "Oltre 10 acquistati nel mese scorso".
+  The EUR12.97 sale price in the original related-rail sighting is NOT
+  the current price (sale ended or sighting misread; superseded).
+- Pyramid = soap pyramid (orange/bergamot; vanilla/iris/anise/
+  ylang-ylang/rose; oakmoss/cedarwood) — fourth retail source, same
+  copy family as BU/mijnbaard (Italian distributor copy), so it firms
+  availability/EAN, not independent scent corroboration.
+- INCI on page = BU real aftershave INCI verbatim (Alcohol Denat.,
+  Aqua, Parfum, Polysorbate 20, PEG-40 Hydrogenated Castor Oil,
+  Menthol, Dimethicone Copolyol, Tetrasodium EDTA + same allergens).
+- Q&A on page (established, dated): customer Ferdinando Cozzolino
+  2025-07-12 flagged "you published the soap INCI instead of the
+  aftershave's"; store director Mattia Donghi replied 2025-07-14 that
+  it was corrected. So (a) listing live by 2025-07-12, consistent with
+  June 2025 launch; (b) the retailer soap-INCI trap was real at this
+  store too and was corrected here — current INCI is citable, unlike
+  La Barberia's still-uncorrected copy.
+- Dataset (471): still ZERO TFS 80th aftershave rows; soap 1
+  (geneaut 2026-08-07). Corpus 241,760, max 2026-11-25.
+- (374) field-scoped \bAH\b = 0 all six fields. Notes-mining slice
+  >=2026-11-25: 44 rows, 0 pattern hits. Next >=2026-11-25.
+
+== Watches fo -> fp (27 fp files, all HTTP 200 first attempt) ==
+- Count-plunge guard: all counts identical fo->fp.
+- THREE flips, all TBS restocks False->True: relax-chill-beard,
+  limited-edition-beard-oil-chill-yer-beans,
+  limited-edition-beard-oil-relax-the-cacks (TBS 220/176->179).
+  Rest NO CHANGE: B&M 1/1, CL 12/12, BlackShip 78/70, BattleBros
+  11/10 Non US $16.20 zero BattleSisters, HoM 70/64, NA 1302/572,
+  Maggard 3148/2421.
+- (478) B&M NOT returned: gift card only; updated_at moved to
+  2026-12-02T06:07:00-05:00 (store still actively touched).
+  Escalate ~Dec 15 if no return.
+- Rechecks: (303) Sonder soap+EdP avail; (274) 46C absent (23 Merkur);
+  (181) Seaforth 0; (152) deo/lip absent (moot); (397) Scots Pine
+  splash+sheep soap sold out, balm avail; (398) CF 1; (399) Scott
+  Street 4; (404) CF beard balm stick absent; (396) MR14 kit avail;
+  NA Figarose splash+soap and Samhain splash sold out.
+  (389)/(468) not rechecked (no new route).
+
+== New narrow leads ==
+- (485) Rasoigoodfellas TFS range sweep — Italian retailer carries
+  TFS AS line with EAN/COD + review counts (5/11 EAN 8004214002722
+  seen); sweep vs BU 40 for EANs owed entries need.
+- (486) TFS 80th aftershave 2 reviews at Rasoigoodfellas (3.00/5) —
+  review text may date first retail use / scent impressions; text-web
+  fetch did not surface review bodies, may need live browser (log only).

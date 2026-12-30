@@ -1,0 +1,46 @@
+
+== 'beard & pre-shave oil': 124 rows
+    ('2018-03-23', 'heybobitsme', 'Stirling Unscented Beard & Pre-Shave Oil')
+    ('2018-03-24', 'heybobitsme', 'Stirling Unscented Beard & Pre-Shave Oil')
+    ('2018-03-27', 'heybobitsme', 'Stirling Unscented Beard & Pre-Shave Oil')
+    ('2018-03-28', 'heybobitsme', 'Stirling Unscented Beard & Pre-Shave Oil')
+    ('2018-03-30', 'heybobitsme', 'Stirling Unscented Beard & Pre-Shave Oil')
+
+== 'beard and pre-shave oil': 5 rows
+    ('2018-07-06', 'Jimtasticness', 'Stirling Mountian Man Beard and Pre-Shave Oil')
+    ('2019-09-23', 'Civilized_Pirate', 'Hot shower | Stirling Unscented Beard and Pre-shave Oil')
+    ('2019-09-24', 'Civilized_Pirate', 'Hot shower, CeraVe moisturizing facial cleanser | Stirling Unscented Beard and Pre-shave Oil')
+    ('2019-09-26', 'Civilized_Pirate', 'Hot shower, [Dr Bronner](https://shop.drbronner.com/baby-unscented-pure-castile-liquid-soap-2-oz) | Stirling U')
+    ('2019-10-09', 'Civilized_Pirate', 'Hot shower, [CeraVe Hydrating Cleanser](https://www.cerave.com/skincare/cleansers/hydrating-facial-cleanser) |')
+
+== 'beard & preshave oil': 0 rows
+
+== 'beard oil': 224 rows
+    ('2017-01-30', 'Banes_Pubes', '')
+    ('2017-01-31', 'Banes_Pubes', '')
+    ('2017-03-20', 'rocketk455', '')
+    ('2017-04-08', 'GyMAr', 'Warm Shower | Beard Oil')
+    ('2017-04-10', 'GyMAr', '')
+
+== 'pre-shave oil': 494 rows
+    ('2016-05-30', 'zesty_calco', 'Shower, Homemade Tea tree/Cedar Pre-Shave Oil')
+    ('2016-09-08', 'zesty_calco', 'Shower, Homemade Tea Tree Pre-Shave Oil')
+    ('2016-09-12', 'zesty_calco', 'Shower, Homemade Tea Tree Pre-Shave Oil')
+    ('2016-09-14', 'BigHairyNordic', 'Warm shower and homemade pre-shave oil')
+    ('2016-09-28', 'InappropriateHandle', 'homemade pre-shave oil')
+
+== 'preshave oil': 125 rows
+    ('2017-03-03', 'MyFreakyThrowaway', '')
+    ('2017-03-07', 'MyFreakyThrowaway', '')
+    ('2017-03-22', 'MyFreakyThrowaway', 'Stirling Unscented Preshave Oil')
+    ('2017-03-28', 'MyFreakyThrowaway', 'Coffee and Stirling Preshave Oil')
+    ('2017-04-04', 'MyFreakyThrowaway', 'Stirling Preshave Oil')
+
+== 'pre shave oil': 247 rows
+    ('2016-06-04', 'NoLogonServAvailable', 'Hot shower, Stirling Glacial, Lemon Chill bath soap, Maggard Sweet Orange Pre Shave Oil')
+    ('2016-06-12', 'NoLogonServAvailable', 'Hot microwaved towel and Maggard Lime Pre Shave Oil')
+    ('2016-07-12', 'NoLogonServAvailable', "Hot shower, Grandpa's Pine Tar Soap, Maggard Unscented Pre Shave Oil")
+    ('2016-09-30', 'NoLogonServAvailable', "Hot shower, Grandpa's Pine Tar Soap, Maggard Pre Shave Oil")
+    ('2017-02-05', 'rocketk455', '')
+
+Stirling+oil rows per year: {'2016': 136, '2017': 543, '2018': 803, '2019': 826, '2020': 868, '2021': 722, '2022': 362, '2023': 404, '2024': 254, '2025': 665, '2026': 968}

@@ -1,0 +1,2 @@
+total rows: 241497 | max thread_date: 2026-11-19
+slice >=2026-11-19 rows: 38 | pattern hits: 0

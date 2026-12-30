@@ -1,0 +1,147 @@
+Evidence note — (c4-narrow-373) Stirling near-zero women's scents
+Run 2026-11-24 ~07:06–08:00 CST. Thread: what distinguishes Sweet Stuff +
+Almost Heaven (soap 0 and 2 rows) from Duchess / Queen of Hearts / Evie /
+Witchy Woman (posted regularly)?
+
+DATASET CENSUS (241,610 rows; ungated and Stirling-gated agree)
+- Almost Heaven: 3 hits total. Soap 2: 2017-08-10 HomeLabber_Noob
+  ("Stirling Soap Co - Almost Heaven"), 2020-06-12 MajorMinceMeat
+  ("Stirling Soap co. Almost heaven"). Aftershave-field 1: 2017-01-15
+  kcbeemo ("Barrister and Mann Figgy Puddin' Followed by Stirling
+  Almost Heaven Body Butter"). Fragrance 0.
+- Sweet Stuff: 5 hits. Soap 0 genuine (the one 2018 soap hit is a
+  Catie's Bubbles note false positive). Aftershave 1: 2020-05-04
+  Cigale13-17 ("Stirling Balm, Sweet Stuff"). Fragrance 4: djundjila
+  2022-06-13, 2023-09-05, 2024-06-23, 2025-06-01 — one author, the
+  scent's entire SOTD afterlife.
+- Duchess: 26 hits, soap 17, authors 7. 2021 burst (4) + 2025 (10) /
+  2026 (12) burst, dean_peltons_sister-heavy (soap+aftershave pairs,
+  May–Jul 2025).
+- Queen of Hearts: 54 hits, soap 47, authors 8, continuous 2020–2026
+  (leiaw + USS-SpongeBob heavy).
+- Evie: 50 hits, soap 40, authors 21 (broadest author base of the six).
+- Witchy Woman: 25 hits, soap 21, authors 17; 2026 burst (15 hits).
+
+MAKER LIVE CATALOG (c358 snapshot, 2026-11-23, 823 products)
+- Almost Heaven: 7 products, ALL available. Bath soap created
+  2017-07-23; shave soap 2018-01-11; body butter/lotion 2018-01-16;
+  splash/EdT/balm created 2025-09-29. ALL SEVEN share published_at
+  2025-10-01 — a full-line re-publish. Scent: "luminous, warm floral...
+  jasmine, peony, freesia, and lotus... gold musk, bourbon vanilla,
+  and sandalwood... like fresh linens warmed by golden sunlight."
+  No named inspiration.
+- Sweet Stuff: 0 live products (delisted; soap delist bracket
+  Aug 10, 2024 → Nov 23, 2026 per (368); splash delisted
+  Jun 24, 2026 → Nov 23, 2026). Created 2020-02-07. Scent: caramel,
+  vanilla, musk, "a hint of powder... sophisticated for a woman."
+- Duchess: 8 live. Bath 2019-06-25; shave soap/EdT/shampoo/body
+  butter 2020-06-12; splash 2020-09-04; conditioner 2023-11-09.
+  Copy: "Inspired by Burberry Brit for Women."
+- Queen of Hearts: 10 live. Bath 2019-02-05; shave/EdT/body butter/
+  lotion/shampoo 2020-02-07; splash 2020-09-04; candle/wax melt
+  2024-03-31; conditioner 2023-11-09. Copy: "Joker ain't the only
+  fool that will do anything for this scent!" Notes caramel, vanilla,
+  berries, honeysuckle, amber, sandalwood, jasmine.
+- Evie: 10 live. Bath 2019-02-05; shave etc. 2020-02-07; splash
+  2020-09-04; candle/wax melt 2024-03-31; conditioner 2023-11-09.
+  Notes mango, strawberry, grapefruit, apple, lime, freesia, lily of
+  the valley, vanilla, amber, musk, tonka. Shave-soap tags include
+  'unisex' — the ONLY one of the six with a unisex tag.
+- Witchy Woman: 10 live. Bath 2018-01-04; shave 2018-01-11; EdT
+  2018-10-18; splash 2020-09-04; candle/wax melt 2023-05;
+  conditioner 2023-11-09. Copy: "inspired by Love Spell by
+  Victoria's Secret."
+
+MAGGARD (dz snapshot, 3,151 products)
+- Almost Heaven: 0 listings now.
+- Sweet Stuff: 3 listings (splash avail; EdT sold out; shaving soap
+  5.8oz sold out), all created 2021-03-22.
+- Duchess: 3 (all avail), created 2021-04-21. Queen of Hearts: 2
+  (avail), 2021-03-22. Evie: 2 (avail), 2021-03-22. Witchy Woman: 3
+  (avail), soap/EdT 2021-03-22, splash 2024-03-07.
+
+WAYBACK (c373/; controls: Maggard Duchess handle returned 1 capture;
+Ben Franklin tonic / Executive Man soap healthy in prior runs)
+- Maggard Almost Heaven soap handle: exactly 2 captures ever,
+  2021-09-17 and 2022-01-16. The Sep 2021 snapshot
+  (maggard_ah_20210917.html) read: SKU STIR-SOAP-HEAVEN, $13.75,
+  "available":false in the embedded product JSON — SOLD OUT at
+  capture. Now delisted from Maggard entirely.
+- Stirling Almost Heaven shave-soap page: exactly 2 captures ever,
+  2025-10-15 and 2026-06-25 — ZERO pre-relaunch captures.
+- Stirling Almost Heaven bath-soap page: CDX clean [] (HTTP 200,
+  3 bytes) — zero captures ever.
+- Oct 15, 2025 snapshot (stirling_ah_soap_20251015.html): shave soap
+  IN STOCK — jar $14.45 / refill $11.45 / sample $4.25.
+- FAILED/FLAKY this run (log, do not cite as data): Sweet Stuff
+  Maggard all-captures CDX (HTTP 429, then 000 — the collapsed query
+  in an earlier run gave 1 capture, 2025-07-13); Almost Heaven
+  Maggard wildcard (000, then 503); Almost Heaven body-butter CDX
+  (429). IA rate-limited after heavy use this run.
+
+RESOLUTION
+- Almost Heaven: availability explains the post-2020 zero — sold out
+  at Maggard by Sep 2021 (and delisted since), dark at the maker
+  until the Oct 1, 2025 re-launch (published_at reset on all 7
+  products + zero pre-2025 captures of soap/bath pages). The 2018–
+  2020 thinness (2 posts while live) remains scent-level. The Oct
+  2025 re-launch is a live test: full format range in stock for 13+
+  months, ZERO dataset uses since — the scent is a SOTD non-starter
+  even when stocked.
+- Sweet Stuff: availability does NOT explain it — live at the maker
+  with stock through Aug 2024 (jar 26 on sale), Maggard-listed from
+  Mar 2021, yet zero soap posts in its whole live window: genuine
+  zero-demand. Only SOTD presence is one author's fragrance-field use.
+- The four posted scents: continuously available at maker + Maggard
+  since 2020/2021, all available now. Each also carries a hook that
+  pulls SOTD posters in — Duchess / Witchy Woman named designer dupes
+  (Burberry Brit / Love Spell), Queen of Hearts playful copy, Evie a
+  'unisex' tag (lead-grade interpretation, not established).
+- CORRECTION to (372): Almost Heaven soap rows are 2017 + 2020, not
+  "2017 only" (lineages.md corrected in this run's section).
+
+WATCHES dz→ea (26 files, all HTTP 200, zero 429s; fetch_ea.log;
+watch_diff_dz_ea.py + .txt)
+- TWO flips, both Maggard: Wholly Kaw King of Oud aftershave toner 4oz
+  + artisan aftershave balm 50g, True→False (sold out).
+- Rest NO CHANGE: B&M 86/42; CL 12, same four TBD titles, all avail
+  $70/2 oz (Confluence $75/60 mL, La Petite Prairie $75/2 oz — the
+  diff script's exact-title match missed the "Eau de Toilette"
+  suffix; fix in future diffs); BlackShip 60/51; BattleBros 11/10,
+  Non US $16.20, zero BattleSisters; HoM 70/66, Tusk 19 ALL avail,
+  Indigo $6.00; NA 1,302/636; Maggard 3,151, avail 2,498→2,496.
+  B&M bulk updated_at 2026-11-24T08:07:49-05:00 (Shopify bulk touch).
+
+RECHECKS (ea snapshots unless noted)
+- (220) FG + LGC hand/body still sold out at B&M; Muire Wood absent
+  from HoM ea entirely (one-week test due Nov 25 ~23:06 — not met).
+- (235) B&M Lavanille soap/splash/sample avail; balm/EdT/HB out.
+- (239) NA Figarose splash avail; soap sold out; FG HB out.
+- (259) LAV HB False.
+- (303) HoM Sonder soap + EdP avail, splash/balm absent (only two
+  Sonder handles exist).
+- (274) 46C still absent from Maggard.
+- (304) TBS 207/151 (live 200).
+- (229) Relic live (200), sitemap zero /apache* — still waitlist-only.
+- (260) TTS cert STILL BROKEN (curl 000, exit 52).
+- (181) Seaforth zero in HoM ea; (152) deo/lip zero in B&M ea.
+- (359) Black Ship endgame — NO CHANGE (60/51; Final-title item
+  'Black 32lber Cannon Handle Only – Final Inventory' available:true).
+
+DATASET-COUNT FLAG: recount 241,610 rows reproduces (max thread_date
+2026-11-22; per-file 9544/17488/15441/22045/29267/31542/28304/25028/
+23206/22135/17610). Notes-mining slice ≥ 2026-11-22: 41 rows, 0 pattern
+hits. Next slice ≥ 2026-11-22.
+
+NEW NARROW LEADS: (c4-narrow-374) Almost Heaven re-launch watch — does
+the Oct 2025 re-launch ever produce a dataset use (zero through
+2026-11-22; if zero persists into 2027 the scent is a confirmed
+SOTD non-starter even when stocked); (c4-narrow-375) Sweet Stuff
+Maggard soap sell-out bracket — read the Jul 13, 2025 Wayback
+capture of the Maggard soap page for availability then (created Mar
+2021, sold out by Nov 2026; CDX all-captures query flapped this
+run); (c4-narrow-376) BigCommerce-era Almost Heaven — the 2017-08-10
+soap string and 2017-01-15 body-butter string predate the Shopify
+created_at dates (bath 2017-07-23, shave 2018-01-11); was there an
+almost-heaven-shave/ BigCommerce listing? Ties to (364) migration
+bracket (Apr 2017 → Nov 2019).

@@ -1,0 +1,48 @@
+# (c4-narrow-309) Tag-subset sweep across the full Wholly Kaw maker catalog
+Learner run 2026-11-22 ~07:06 CST. Source: whollykaw.com/products.json, live
+fetch this run (p1 250 products + p2 49 products = 299 total, HTTP 200 both).
+
+## Question
+The (c4-narrow-245) verdict found the La Supérieure DFS 2021 shaving cream's
+10-tag set is a strict subset of Peach Karma's tags (copy/paste artifact).
+Is that a one-off, or does the WK catalog carry other copied tag sets?
+
+## Method
+Full-tag test (all tags incl. family:/line:/attr:/base:/offers:) — strict-subset
+pairs A ⊂ B and exact-duplicate tag sets, cross-line only. Note-only test run
+as a control; it proved non-discriminating (see below).
+
+## Results (fresh pull, 2026-11-22)
+- Strict-subset pairs (full tags): 187, across 88 products — but ZERO are
+  cross-line. Every subset pair is same-line (formats of one scent share the
+  scent's tags; some formats carry fewer tags, e.g. beard oils).
+- Cross-line exact-duplicate tag sets: ZERO.
+- The DFS 2021 cream is the UNIQUE case: its whole 10-tag set is a strict
+  subset of exactly ONE product — the La Supérieure Peach Karma Shaving Cream
+  (14 tags). It escapes the cross-line test only because it carries NO line:
+  tag at all (one of 32 products without one; the Peach Karma cream also has
+  none — both La Supérieure creams lack line tags).
+- Note-only control: DFS cream notes ⊂ Peach Karma cream notes, zero missing
+  (artemisia / blood orange / patchouli / peach / sugar / vanilla — all six
+  in the PK cream set; PK adds raspberry / sandalwood / vetiver).
+- Within-line control holds: Dulci Tobacco soap vs cream note sets are
+  IDENTICAL (cream = soap notes + base/attr tags). DFS cream breaks the
+  pattern (gourmand/peach/sugar/blood orange vs soap's woody/tobacco/oud).
+- Note-only subset test: 300 cross-line pairs — dominated by a shared house
+  accord (cinnamon / cola / hops / makandi root / sugar / vanilla / woody
+  notes, identical across Timber Cask, Roman, London, Cola Bliss). Generic-note
+  overlap, not copying: the note-only test cannot distinguish a house accord
+  from a paste. The full-tag test (family:/line: included) is the right
+  instrument.
+
+## Verdict
+(c4-narrow-309) RESOLVED — the DFS 2021 cream is the ONLY copy/paste tag
+artifact in the 299-product WK catalog. The (245) verdict stands on a fresh
+pull: cream = same scent as the DFS 2021 soap; never cite the gourmand tags
+or peach/sugar/blood-orange notes. No other WK product's tags need a
+correction; no catalog entry changes follow.
+
+## Files
+- c309_wk_products_2026-11-22.json / _p2.json (maker snapshots, this run)
+- c309_tag_subset_sweep.py + c309_sweep_out.txt
+- c309_crossline.py + c309_crossline_out.txt

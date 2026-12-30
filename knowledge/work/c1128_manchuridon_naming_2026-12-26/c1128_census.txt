@@ -1,0 +1,82 @@
+corpus rows: 242991
+manchuridon rows: 112
+--- earliest 15 manchuridon rows ---
+2026-05-07 hugbckt | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-05-19 brokenjaw622 | Rad Dinosaur Creations  ~ISS Special~26mm Manchuridon Badger
+2026-05-21 hugbckt | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-04 brokenjaw622 | Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger
+2026-06-06 hugbckt | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-11 frankieIVfingers | Rad Dinosaur Creations - Spalted Bruise - 26mm Manchuridon Two Band Badger Knot
+2026-06-19 hugbckt | Rad Dinosaur Creations - 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-19 Priusaurus | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-20 frankieIVfingers | Rad Dinosaur Creations - Spalted Bruise - 26mm Manchuridon Two Band Badger Knot
+2026-06-21 Priusaurus | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-25 hugbckt | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-26 Priusaurus | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-28 coco_for_cocoapuffs | Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon
+2026-06-28 Priusaurus | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-29 coco_for_cocoapuffs | Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon
+--- Priusaurus manchuridon rows, dated ---
+2026-06-19 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-21 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-26 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-28 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-06-30 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-07-24 | Chisel & Hound - Tropical Hive2 5664RC  - 26mm Rad Dino Manchuridon Tester
+2026-07-31 | Chisel & Hound - Tropical Hive2 5664RC  - 26mm Rad Dino Manchuridon Tester
+2026-08-23 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-08-24 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-08-27 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+2026-10-15 | Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon
+--- 2Band Tester rows ---
+2026-02-02 Priusaurus | Chisel & Hound - Tropical Hive2 5664RC  - 26mm RDC 2Band Tester
+2026-02-02 Priusaurus | Chisel & Hound - Tropical Hive2 5664RC  - 26mm RDC 2Band Tester
+--- Priusaurus brush rows Feb-May 2026 mentioning RDC / two-band / tester ---
+2026-02-01 | Rad Dinosaur Creations - Embered Phoenix - 24mm Semogue Mistura Mixed Knot
+2026-02-02 | Chisel & Hound - Tropical Hive2 5664RC  - 26mm RDC 2Band Tester
+2026-02-02 | Chisel & Hound - Tropical Hive2 5664RC  - 26mm RDC 2Band Tester
+2026-02-03 | Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2
+2026-02-04 | Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic
+2026-02-05 | Rad Dinosaur Creations - Lowrider - 26mm Rad Dino DinoBoar
+2026-02-07 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-02-08 | Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2
+2026-02-09 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-02-10 | Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2
+2026-02-13 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-02-14 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-02-15 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-02-16 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-02-17 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-02-18 | Rad Dinosaur Creations - Rook - 26mm High Mountain Rex Tester3
+2026-02-19 | Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2
+2026-02-20 | Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+2026-02-21 | Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+2026-02-22 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-02-23 | Rad Dinosaur Creations - Embered Phoenix - 24mm Semogue Mistura Mixed Knot
+2026-02-24 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-02-25 | Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+2026-02-26 | Rad Dinosaur Creations - Lowrider - 26mm Rad Dino DinoBoar
+2026-02-27 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-02-28 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+2026-03-03 | Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+2026-03-05 | Rad Dinosaur Creations - Forest Wood - 26mm Omega Boar
+2026-03-06 | Rad Dinosaur Creations - Lowrider - 26mm Rad Dino DinoBoar
+2026-03-09 | Rad Dinosaur Creations - Rook - 26mm High Mountain Rex Tester3
+2026-03-13 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-03-15 | Rad Dinosaur Creations - Yeti - 26mm AP Shave Co Titanium Synthetic Fan
+2026-03-17 | Rad Dinosaur Creations - Yeti - 26mm AP Shave Co Titanium Synthetic Fan
+2026-03-19 | Rad Dinosaur Creations - Blue Steel Jeffaux - 26mm High Mountain Rex Tester2
+2026-03-21 | Rad Dinosaur Creations - Rook - 26mm High Mountain Rex Tester3
+2026-03-23 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-03-25 | Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+2026-03-27 | Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+2026-03-29 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+Priusaurus Feb-May rows total: 44 selected: 39
+--- any "manchuridon" in notes field only (not brush) before 2026-05-07 ---
+--- hugbckt manchuridon rows ---
+2026-05-07 | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-05-21 | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-06 | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-19 | Rad Dinosaur Creations - 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-06-25 | Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"
+2026-09-06 | Rad Dinosaur Creations - "Cupcake, Destroyer of Worlds" 26mm Manchuridon

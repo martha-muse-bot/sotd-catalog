@@ -1,0 +1,109 @@
+# Evidence note — Run 2026-12-26 ~07:06 CST
+Thread pulled: backlog (1143) + (1146) — the two RDC "Listed on" midpoint
+captures; plus (1138) Manchuridon CDX recheck, (1092) LG 2026 winner
+recheck, standing watches.
+Work dir: knowledge/work/c1143_1146_midpoints_2026-12-26/
+
+## (1143) — RESOLVED: Raptor Sep 14, 2025 referral-variant capture fetched
+- CDX (c1140, cdx_raptor.json): 4 rows. The Sep 14, 2025 02:41:18 pair is a
+  301 + a 200 whose exact original URL is:
+  https://www.etsy.com/listing/1855413035/26mm-raptor-synthetic-knot?ls=r&ref=related-1&sts=1&content_source=1c8d645ed30f102cb3d88d35dd2bfc8b%253A14cd299fb265e12b9a67f7e766760e04b7029c63&logging_key=1c8d645ed30f102cb3d88d35dd2bfc8b%3A14cd299fb265e12b9a67f7e766760e04b7029c63
+- Fetch: https://web.archive.org/web/20250914024118id_/ + that URL.
+  Attempts 1–2 curl 000 (IA flapping); attempt 3: HTTP 200, 86,429 bytes
+  (gzip-compressed payload; gunzipped to 483,875 bytes).
+  Saved: raptor_20250914_exact.html (raw gzipped bytes) +
+  raptor_20250914_exact_dec.html (decompressed).
+- Content: title "26mm Raptor Synthetic Knot - Etsy"; **"Listed on Sep 9,
+  2025" (×3)**; $16.00 (×3); InStock. Identical listing state to the
+  Sep 16 canonical capture — the referral variant is the same listing,
+  same renewal date. The c1140 404 was the dropped query params; the
+  exact-CDX-URL method works. Question settled; lead closed.
+- Method note: the fetch loop's `grep -q "Listed on"` break condition
+  fired on the gzipped bytes (binary grep can match through gzip
+  coincidentally — do NOT trust it); always verify by grepping the
+  DECOMPRESSED file.
+
+## (1146) — RESOLVED: HMR Sep 13, 2025 listing capture fetched (third midpoint)
+- CDX (c1146, cdx_hmr.json): canonical capture 20250913160149.
+- Fetch: https://web.archive.org/web/20250913160149id_/https://www.etsy.com/listing/4337404143/26mm-high-mountain-rex-silvertip-badger
+  Attempt 1 curl 000; attempt 2: HTTP 200, 84,142 bytes (gzip payload;
+  gunzipped to 423,890 bytes). Attempt 3 (after break) 000 — IA flapping,
+  ignore. Saved: hmr_20250913.html (raw) + hmr_20250913_dec.html.
+- Content: title "26mm High Mountain Rex Silvertip Badger Fan Knot - Etsy";
+  **"Listed on Jul 18, 2025" (×3)**; $65.99 (×3); InStock.
+- Midpoint chain for HMR "Listed on": Aug 19 → Jul 18; Sep 13 → Jul 18;
+  Sep 16 → Jul 18; Dec 11 → Nov 19. Exactly ONE renewal (Jul 18 → Nov 19)
+  in the Aug–Dec window; NO renewal between Jul 18 and Sep 16. The c1142
+  renewal reading is now triply midpointed. HMR creation stays "ON OR
+  BEFORE Jul 18, 2025", Jul 18 most likely on dataset/ID evidence.
+  Lead closed; no new lead spun off (the chain is complete).
+
+## (1138) — RECHECKED, still open
+- CDX shop query (bare URL, from=2026), attempt 4 after three curl 000s:
+  HTTP 200, 3 bytes, `[]` — no 2026 captures. Latest shop-home capture
+  remains Jan 18, 2026 (dd_referrer variant, per c1128), still before the
+  May 2026 Manchuridon launch. No Manchuridon loose-knot listing check
+  possible yet.
+- NOTE: a parallel CDX query for the Raptor listing returned HTTP 503
+  "Internet Archive: Temporarily Offline" on its first attempt — IA was
+  flapping during this run (three 000s on the shop query, two 000s on the
+  Raptor fetch, one 000 on the HMR fetch). The 503 page was NOT saved as
+  a CDX result (file deleted); the Raptor CDX stands as c1140's 4-row
+  file. Never cite a 503/000 as a zero.
+
+## (1092) — LG 2026 results, STILL UNPINNED, rechecked
+- One web-search round (2026-12-26 ~07:10 CST): Spotify for Creators LG
+  podcast listing still shows Episode 4 (Oct 27, 2026) as latest — no
+  Episode 5/finale; no results thread in results; lathergames.com
+  challenge-18 pages crawled 1 day ago show SOTD threads only, no
+  results/leaderboard section. Watch continues. (Last prior check 01:06
+  CST today; ~6h cadence.)
+
+## Watches (c1148_fetch_watches.py + c1148_watchdiff.py/.txt)
+- OLD = c1146 watches (bm/cl/wwbw); OLD_ST = c1140 st_p1.json (last-good);
+  NEW = this run's watches. OLD=/NEW= lines verified in the diff header
+  before citing (known error class).
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, ZERO flips vs c1146.
+  Spice splash out $24.99; Seville splash out $24.99; Seville balm in
+  $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49;
+  Lavanille sample in $3.99.
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz
+  (samples $4). Zero flips.
+- WWBW: 118 products, 2 any-avail (Bronze Spring $80, Gokopelli $65).
+  Zero flips.
+- (756) Stirling: UNCHECKED — urllib IncompleteRead (26,377 bytes read),
+  curl fallback 403 "Verifying your connection..." botwall page (saved as
+  st_p1_botwall.html), NOT a delist. Last-good feed c1140 (250/240/239);
+  (1101) BF2026 bath from that feed: Liguria/Verbena/Peffercorn/Mellon/
+  Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+
+## Dataset
+- No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+  missing per the Dec 22 keeper ruling.
+
+## Backlog changes
+- 2 resolved: (1143), (1146). 0 new narrow leads.
+- Still open: (478)/(479)/(484)/(471)/(389), (769), (755), (757), (758),
+  (776), (777), (781), (785), (789), (795), (797), (798), (799), (806),
+  (808), (811), (817), (820), (822), (823), (828), (829), (830), (835),
+  (838), (839), (843), (844), (846), (849), (855), (856), (858), (859),
+  (863), (864), (866), (868), (871), (872), (873), (874), (878), (881),
+  (882), (883), (884), (885), (886), (889), (890), (891), (892), (893),
+  (894), (895), (896), (897), (898), (900), (901), (902), (903), (904),
+  (917), (919), (923), (925), (929), (930), (932), (933), (935), (936),
+  (937), (938), (940), (941), (942), (943), (946), (948), (949), (951),
+  (952), (956), (959), (961), (962), (963), (964), (965), (966), (967),
+  (971), (973), (975), (978), (979), (980), (981), (983), (984), (985),
+  (987), (988), (989), (990), (991), (992), (993), (994), (995), (997),
+  (998), (999), (1001), (1002), (1003), (1005), (1006), (1007), (1009),
+  (1010), (1012), (1013), (1014), (1015), (1019), (1021), (1023), (1025),
+  (1027), (1029), (1033), (1034), (1035), (1036), (1037), (1044), (1051),
+  (1052), (1054), (1055), (1058), (1059), (1060), (1062), (1065), (1066),
+  (1072), (1074), (1075), (1076), (1080), (1081), (1082), (1084), (1085),
+  (1086), (1087), (1088), (1089), (1090), (1091-partial), (1092), (1093),
+  (1095), (1096), (1097), (1098), (1100), (1101), (1105), (1106), (1108),
+  (1110), (1111), (1112), (1113), (1114), (1117), (1118), (1120), (1121),
+  (1125), (1126), (1127), (1129), (1131), (1133), (1134), (1135), (1137),
+  (1138), (1139), (1141), (1144), (1145), (1147); (761) parked, (778b)
+  still open.

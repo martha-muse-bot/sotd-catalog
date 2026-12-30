@@ -1,0 +1,22 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 637 -> 636
+   FLIP: ('edwin-jagger-chatsworth-faux-light-horn-silvertip-badger-shaving-brush-1715006950899', 'AVAIL True->False', False)
+   FLIP: ('henson-aluminum-al13-jet-black-medium-safety-razor-1714777989851', 'AVAIL False->True', True)
+   FLIP: ('parker-resin-pure-badger-shaving-brush-lucite-shaving-brush-stand', 'AVAIL True->False', False)
+Maggard: 3151 -> 3151 products, avail 2512 -> 2506
+   FLIP: ('boker-140209-abalone-6-8-french-point-straight-razor-professionally-honed', 'AVAIL True->False', False)
+   FLIP: ('caties-bubbles-a-midnight-dreary-luxury-shaving-soap-4oz', 'AVAIL True->False', False)
+   FLIP: ('eleven-shaving-barbershop-artisan-aftershave-toner-4oz-alcohol-free', 'AVAIL True->False', False)
+   FLIP: ('layrite-natural-matte-cream-4-25oz', 'AVAIL True->False', False)
+   FLIP: ('mountain-mike-3-english-bridle-leather-strop-chestnut-cotton-webbing-d-rings-handmade-in-usa', 'AVAIL True->False', False)
+   FLIP: ('pre-de-provence-no-63-french-bar-soap-200g', 'AVAIL True->False', False)
+HoM seaforth hits: []
+HoM Tusk variants: 19 avail: 17
+B&M deo/lip handles: []
+BattleBros Non US: []
+BattleSisters hits: []
+BlackShip latest created: 2026-06-14T16:04:33-04:00

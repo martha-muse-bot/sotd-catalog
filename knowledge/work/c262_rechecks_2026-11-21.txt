@@ -1,0 +1,14 @@
+(220) hand-body-soap-fougere-gothique -> SOLD OUT
+(220) hand-body-soap-le-grand-chypre -> SOLD OUT
+(235) lavanille-tallow-shaving-soap-essential-oil-fragrance-oil -> avail
+(235) lavanille-aftershave -> avail
+(235) lavanille-after-shave-balm -> ABSENT
+(235) lavanille-eau-de-toilette-50-ml -> SOLD OUT
+(235) hand-body-soap-lavanille -> SOLD OUT
+(235) lavanille-shaving-soap-sample -> ABSENT
+(239) fougere-gothique-aftershave -> ABSENT
+(239) hand-body-soap-the-full-measure-of-man -> SOLD OUT
+(259) LAV HB present in 95 snapshots, avail True in 0
+(274) 46c handles in Maggard cx: []
+(152) deo/lip handles in B&M cx: []
+(181) seaforth in HoM cx: []

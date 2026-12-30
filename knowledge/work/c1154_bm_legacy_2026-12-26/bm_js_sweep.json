@@ -1,0 +1,1670 @@
+{
+ "sunny-lane-aftershave-splash": {
+  "title": "Sunny Lane Aftershave Splash",
+  "created_at": "2025-10-06T23:48:07-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "sunny-lane-shaving-soap": {
+  "title": "Sunny Lane Shaving Soap",
+  "created_at": "2025-10-06T23:39:55-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    -1,
+    "continue"
+   ]
+  ]
+ },
+ "ubrique-shaving-soap": {
+  "title": "Ubrique Shaving Soap",
+  "created_at": "2025-02-12T20:41:52-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    -1,
+    "continue"
+   ]
+  ]
+ },
+ "barristers-reserve-lavender-aftershave-splash": {
+  "title": "Lavender Aftershave Splash",
+  "created_at": "2017-11-30T21:18:07-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil": {
+  "title": "42 Shaving Soap (Limited Edition)",
+  "created_at": "2015-05-25T11:31:10-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "first-snow-shaving-soap": {
+  "title": "First Snow Shaving Soap",
+  "created_at": "2025-02-12T21:11:01-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    -1,
+    "continue"
+   ]
+  ]
+ },
+ "leviathan-eau-de-toilette-30-ml": {
+  "title": "Leviathan Eau de Toilette, 50 ml",
+  "created_at": "2017-09-14T16:33:19-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "leviathan-aftershave-balm-seasonal": {
+  "title": "Leviathan Aftershave Balm",
+  "created_at": "2020-09-01T18:03:59-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "dorco-stainless-barber-blades-100-ct": {
+  "title": "Dorco Stainless Barber Blades, 100 ct",
+  "created_at": "2025-06-20T21:20:48-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    1,
+    "deny"
+   ]
+  ]
+ },
+ "derby-premium-barber-blades": {
+  "title": "Derby Premium Barber Blades, 100 ct",
+  "created_at": "2025-06-20T21:14:23-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "derby-professional-barber-blades": {
+  "title": "Derby Professional Barber Blades, 100 ct",
+  "created_at": "2025-06-20T21:11:15-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "dorco-prime-platinum-de-blades-10": {
+  "title": "Dorco Prime Platinum DE Blades (10)",
+  "created_at": "2024-06-29T09:38:42-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "barrister-mann-t-shirt": {
+  "title": "Barrister and Mann: The T-Shirt",
+  "created_at": "2026-07-03T11:47:27-04:00",
+  "variants": [
+   [
+    "Dark Chocolate / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Chocolate / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Chocolate / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Chocolate / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Chocolate / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Chocolate / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Black / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Dark Heather / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Navy / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Graphite Heather / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Radiant Orchid / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Heather Military Green / 3XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / S",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / M",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / L",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / 2XL",
+    true,
+    74,
+    "deny"
+   ],
+   [
+    "Indigo Blue / 3XL",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "henson-safety-razor-stand": {
+  "title": "Henson Safety Razor Stand",
+  "created_at": "2024-03-26T13:35:43-04:00",
+  "variants": [
+   [
+    "Aircraft Aluminum",
+    true,
+    1,
+    "deny"
+   ]
+  ]
+ },
+ "henson-al13-safety-razor-medium": {
+  "title": "Henson AL13 Safety Razor - Medium",
+  "created_at": "2024-03-26T12:52:29-04:00",
+  "variants": [
+   [
+    "Jet Black",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Aircraft Aluminum",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Steel Blue",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Tan",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Copper",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "synthetic-shaving-brush": {
+  "title": "Synthetic Shaving Brush",
+  "created_at": "2022-11-24T18:38:43-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "5-for-35-soap-bundle": {
+  "title": "5 for $35 Soap Bundle",
+  "created_at": "2024-07-03T17:07:14-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    -4,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-waits": {
+  "title": "Shaving Soap Sample: Waits",
+  "created_at": "2026-10-16T13:13:41-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-two-walters": {
+  "title": "Shaving Soap Sample: Two Walters",
+  "created_at": "2026-10-16T13:10:25-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-kanno": {
+  "title": "Shaving Soap Sample: Kanno",
+  "created_at": "2026-10-16T13:08:49-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-king": {
+  "title": "Shaving Soap Sample: King",
+  "created_at": "2026-10-16T13:05:12-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-fougere-gothique": {
+  "title": "Shaving Soap Sample: Foug\u00e8re Gothique",
+  "created_at": "2025-05-13T15:50:45-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-le-grand-chypre": {
+  "title": "Shaving Soap Sample: Le Grand Chypre",
+  "created_at": "2023-11-29T12:15:57-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-cheshire": {
+  "title": "Shaving Soap Sample: Cheshire",
+  "created_at": "2023-07-18T09:36:27-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-spice": {
+  "title": "Shaving Soap Sample: Spice",
+  "created_at": "2023-06-26T15:53:11-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-bay-rum": {
+  "title": "Shaving Soap Sample: Bay Rum",
+  "created_at": "2023-06-07T21:16:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-waves": {
+  "title": "Shaving Soap Sample: Waves",
+  "created_at": "2023-02-20T12:10:43-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-seville": {
+  "title": "Shaving Soap Sample: Seville",
+  "created_at": "2022-11-08T11:59:15-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "shaving-soap-sample-muire-wood": {
+  "title": "Shaving Soap Sample: M\u00fbir(e) Wood",
+  "created_at": "2022-09-13T11:34:09-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "fougere-gothique-aftershave-balm": {
+  "title": "Foug\u00e8re Gothique Aftershave Balm",
+  "created_at": "2025-05-20T00:48:59-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "muire-wood-aftershave-balm": {
+  "title": "M\u00fbir(e) Wood Aftershave Balm",
+  "created_at": "2022-09-19T21:57:47-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "waves-aftershave-balm": {
+  "title": "Waves Aftershave Balm",
+  "created_at": "2022-07-20T21:49:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    52,
+    "deny"
+   ]
+  ]
+ },
+ "spice-aftershave-balm": {
+  "title": "Spice Aftershave Balm",
+  "created_at": "2022-07-20T21:34:53-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    3,
+    "deny"
+   ]
+  ]
+ },
+ "lavanille-aftershave-balm": {
+  "title": "Lavanille Aftershave Balm",
+  "created_at": "2022-05-03T13:59:48-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    71,
+    "deny"
+   ]
+  ]
+ },
+ "le-grand-chypre-aftershave-balm": {
+  "title": "Le Grand Chypre Aftershave Balm",
+  "created_at": "2022-04-26T12:41:08-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "bay-rum-aftershave-balm": {
+  "title": "Bay Rum Aftershave Balm",
+  "created_at": "2022-04-26T12:37:09-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "cheshire-aftershave-balm": {
+  "title": "Cheshire Aftershave Balm",
+  "created_at": "2022-04-26T12:34:35-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    63,
+    "deny"
+   ]
+  ]
+ },
+ "unscented-aftershave-balm": {
+  "title": "Unscented Aftershave Balm",
+  "created_at": "2020-07-15T10:38:00-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    41,
+    "deny"
+   ]
+  ]
+ },
+ "seville-aftershave-balm": {
+  "title": "Seville Aftershave Balm",
+  "created_at": "2020-07-15T10:31:14-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-aleppo-soap": {
+  "title": "Relic Soaps: Aleppo Soap",
+  "created_at": "2026-07-14T18:03:39-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-fougere-gothique": {
+  "title": "Hand & Body Soap: Foug\u00e8re Gothique",
+  "created_at": "2025-06-28T12:19:54-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-muire-wood": {
+  "title": "Hand & Body Soap: M\u00fbir(e) Wood",
+  "created_at": "2022-09-19T21:57:09-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-le-grand-chypre": {
+  "title": "Hand & Body Soap: Le Grand Chypre",
+  "created_at": "2022-05-24T11:05:19-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-cheshire": {
+  "title": "Hand & Body Soap: Cheshire",
+  "created_at": "2022-04-12T11:39:13-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-lavanille": {
+  "title": "Hand & Body Soap: Lavanille",
+  "created_at": "2022-04-12T11:36:30-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-barristers-reserve-spice": {
+  "title": "Hand & Body Soap: Spice",
+  "created_at": "2022-01-28T11:17:27-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-barristers-reserve-waves": {
+  "title": "Hand & Body Soap: Waves",
+  "created_at": "2021-02-12T11:05:36-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-the-full-measure-of-man": {
+  "title": "Hand & Body Soap: The Full Measure of Man",
+  "created_at": "2021-02-12T10:32:38-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-cologne-russe": {
+  "title": "Hand & Body Soap: Cologne Russe",
+  "created_at": "2020-07-15T10:49:19-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-barristers-reserve-lavender": {
+  "title": "Hand & Body Soap: Lavender",
+  "created_at": "2020-05-25T11:01:09-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-bay-rum": {
+  "title": "Hand & Body Soap: Bay Rum",
+  "created_at": "2020-05-25T10:57:32-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "hand-body-soap-seville": {
+  "title": "Hand & Body Soap: Seville",
+  "created_at": "2020-05-25T10:55:40-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "savedby-package-protection": {
+  "title": "SavedBy 100% Satisfaction Guarantee",
+  "created_at": "2025-07-11T10:32:05-04:00",
+  "variants": [
+   [
+    "Tier 1",
+    true,
+    -580,
+    "continue"
+   ],
+   [
+    "Tier 2",
+    true,
+    -1633,
+    "continue"
+   ],
+   [
+    "Tier 3",
+    true,
+    -1148,
+    "continue"
+   ],
+   [
+    "Tier 4",
+    true,
+    -789,
+    "continue"
+   ],
+   [
+    "Tier 5",
+    true,
+    -367,
+    "continue"
+   ],
+   [
+    "Tier 6",
+    true,
+    -83,
+    "continue"
+   ],
+   [
+    "Tier 7",
+    true,
+    -22,
+    "continue"
+   ],
+   [
+    "Tier 8",
+    true,
+    -10,
+    "continue"
+   ],
+   [
+    "Tier 9",
+    true,
+    -8,
+    "continue"
+   ],
+   [
+    "Tier 10",
+    true,
+    -1,
+    "continue"
+   ],
+   [
+    "Tier 11",
+    true,
+    -1,
+    "continue"
+   ],
+   [
+    "Tier 12",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 13",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 14",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 15",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 16",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 17",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 18",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 19",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 20",
+    true,
+    -1,
+    "continue"
+   ],
+   [
+    "Tier 21",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 22",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 23",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 24",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 25",
+    true,
+    0,
+    "continue"
+   ],
+   [
+    "Tier 26",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "shaving-soap-sample-lavanille": {
+  "title": "Shaving Soap Sample: Lavanille",
+  "created_at": "2024-01-11T14:29:12-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "allegretto-7-2-eau-de-parfum-by-berceuse-parfum": {
+  "title": "Allegretto 7.2 Eau de Parfum by Berceuse Parfum",
+  "created_at": "2024-11-28T23:17:53-05:00",
+  "variants": [
+   [
+    "Full Bottle (50 ml)",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Grace Note (2 ml)",
+    true,
+    54,
+    "deny"
+   ]
+  ]
+ },
+ "minneapolis-5-3-eau-de-parfum-by-berceuse-parfum": {
+  "title": "Minneapolis 5.3 Eau de Parfum by Berceuse Parfum",
+  "created_at": "2024-11-28T23:05:40-05:00",
+  "variants": [
+   [
+    "Full Bottle (50 ml)",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "Grace Note (2 ml)",
+    true,
+    56,
+    "deny"
+   ]
+  ]
+ },
+ "lavanille-eau-de-toilette-50-ml": {
+  "title": "Lavanille Eau de Toilette, 50 ml",
+  "created_at": "2023-11-21T11:39:30-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "muire-wood-eau-de-toilette-50-ml": {
+  "title": "M\u00fbir(e) Wood Eau de Toilette, 50 ml",
+  "created_at": "2023-11-21T11:32:26-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "cheshire-eau-de-toilette-50-ml": {
+  "title": "Cheshire Eau de Toilette, 50 ml",
+  "created_at": "2023-11-21T11:11:20-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "lavender-interrupted-edp": {
+  "title": "Lavender, Interrupted Eau de Parfum",
+  "created_at": "2023-06-02T22:56:19-04:00",
+  "variants": [
+   [
+    "50 ml Bottle",
+    false,
+    0,
+    "deny"
+   ],
+   [
+    "2 ml Sample Vial",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "bay-rum-eau-de-toilette-50-ml": {
+  "title": "Bay Rum Eau de Toilette, 50 ml",
+  "created_at": "2023-04-18T10:16:03-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "waves-eau-de-toilette-50-ml": {
+  "title": "Waves Eau de Toilette, 50 ml",
+  "created_at": "2023-04-18T10:13:53-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "spice-eau-de-toilette-50-ml": {
+  "title": "Spice Eau de Toilette, 50 ml",
+  "created_at": "2023-04-18T10:12:12-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    59,
+    "deny"
+   ]
+  ]
+ },
+ "le-grand-chypre-eau-de-toilette-50-ml": {
+  "title": "Le Grand Chypre Eau de Toilette, 50 ml",
+  "created_at": "2023-03-16T12:04:35-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "seville-eau-de-toilette-50-ml": {
+  "title": "Seville Eau de Toilette, 50 ml",
+  "created_at": "2023-03-16T11:50:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "fougere-gothique-eau-de-parfum": {
+  "title": "Foug\u00e8re Gothique Eau de Parfum",
+  "created_at": "2017-08-14T18:34:27-04:00",
+  "variants": [
+   [
+    "Bottle, 50 ml",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-aftershave-splash-kanno": {
+  "title": "Sessions Series Aftershave Splash: Kanno",
+  "created_at": "2026-09-22T17:08:34-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-aftershave-splash-waits": {
+  "title": "Sessions Series Aftershave Splash: Waits",
+  "created_at": "2026-09-22T16:44:35-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    24,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-aftershave-splash-two-walters": {
+  "title": "Sessions Series Aftershave Splash: Two Walters",
+  "created_at": "2026-09-22T16:35:24-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    8,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-aftershave-splash-king": {
+  "title": "Sessions Series Aftershave Splash: King",
+  "created_at": "2026-09-22T16:27:30-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    17,
+    "deny"
+   ]
+  ]
+ },
+ "fougere-gothique-aftershave-splash": {
+  "title": "Foug\u00e8re Gothique Aftershave Splash",
+  "created_at": "2025-05-20T01:06:20-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "ubrique-aftershave-splash": {
+  "title": "Ubrique Aftershave Splash",
+  "created_at": "2025-02-12T21:18:46-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    31,
+    "deny"
+   ]
+  ]
+ },
+ "first-snow-aftershave-splash": {
+  "title": "First Snow Aftershave Splash",
+  "created_at": "2025-02-12T21:14:14-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    28,
+    "deny"
+   ]
+  ]
+ },
+ "muire-wood-aftershave-splash": {
+  "title": "M\u00fbir(e) Wood Aftershave Splash",
+  "created_at": "2022-09-19T22:00:05-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    47,
+    "deny"
+   ]
+  ]
+ },
+ "barristers-reserve-waves-aftershave-splash": {
+  "title": "Waves Aftershave Splash",
+  "created_at": "2018-11-05T15:11:17-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "cheshire-aftershave": {
+  "title": "Cheshire Aftershave Splash",
+  "created_at": "2017-07-02T22:02:49-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "bay-rum-aftershave": {
+  "title": "Bay Rum Aftershave Splash",
+  "created_at": "2017-07-02T22:02:35-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "seville-aftershave": {
+  "title": "Seville Aftershave Splash",
+  "created_at": "2017-06-21T17:54:35-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "barristers-reserve-spice-aftershave-splash": {
+  "title": "Spice Aftershave Splash",
+  "created_at": "2017-01-31T17:06:43-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "le-grand-chypre-limited-edition-alcohol-aftershave-splash": {
+  "title": "Le Grand Chypre Aftershave Splash",
+  "created_at": "2015-11-16T20:48:21-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    43,
+    "deny"
+   ]
+  ]
+ },
+ "leviathan-alcohol-aftershave-splash": {
+  "title": "Leviathan Aftershave Splash",
+  "created_at": "2015-09-22T21:05:41-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    74,
+    "deny"
+   ]
+  ]
+ },
+ "lavanille-aftershave": {
+  "title": "Lavanille Aftershave Splash",
+  "created_at": "2015-06-21T11:32:23-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    22,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-shaving-soap-kanno": {
+  "title": "Sessions Series Shaving Soap: Kanno",
+  "created_at": "2026-09-21T18:56:19-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    -1,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-shaving-soap-waits": {
+  "title": "Sessions Series Shaving Soap: Waits",
+  "created_at": "2026-09-21T18:41:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-shaving-soap-two-walters": {
+  "title": "Sessions Series Shaving Soap: Two Walters",
+  "created_at": "2026-09-21T18:32:10-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "sessions-series-shaving-soap-king": {
+  "title": "Sessions Series Shaving Soap: King",
+  "created_at": "2026-09-21T18:07:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "fougere-gothique-shaving-soap": {
+  "title": "Foug\u00e8re Gothique Shaving Soap",
+  "created_at": "2025-05-20T01:13:31-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "unscented-shaving-soap-vegan": {
+  "title": "Unscented Shaving Soap (Vegan)",
+  "created_at": "2024-06-10T21:13:53-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "muire-wood-shaving-soap": {
+  "title": "M\u00fbir(e) Wood Shaving Soap",
+  "created_at": "2022-09-19T22:02:59-04:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "barristers-reserve-waves-shaving-soap": {
+  "title": "Waves Shaving Soap",
+  "created_at": "2018-11-04T10:41:15-05:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "cheshire-shaving-soap": {
+  "title": "Cheshire Shaving Soap",
+  "created_at": "2017-09-22T12:01:40-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "barristers-reserve-spice-shaving-soap": {
+  "title": "Spice Shaving Soap",
+  "created_at": "2017-05-12T22:47:42-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "le-grand-chypre-special-edition-shaving-soap": {
+  "title": "Le Grand Chypre Shaving Soap",
+  "created_at": "2015-11-16T09:20:01-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "lavanille-tallow-shaving-soap-essential-oil-fragrance-oil": {
+  "title": "Lavanille Shaving Soap",
+  "created_at": "2014-11-30T22:49:34-05:00",
+  "variants": [
+   [
+    "Default Title",
+    false,
+    0,
+    "deny"
+   ]
+  ]
+ },
+ "leviathan-shaving-soap-fragrance-oil": {
+  "title": "Leviathan Shaving Soap",
+  "created_at": "2014-09-23T20:01:29-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "seville-shaving-soap": {
+  "title": "Seville Shaving Soap",
+  "created_at": "2014-09-10T22:44:52-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    -1,
+    "continue"
+   ]
+  ]
+ },
+ "bay-rum-shaving-soap-essential-oil-fragrance-oil": {
+  "title": "Bay Rum Shaving Soap",
+  "created_at": "2014-09-10T22:34:27-04:00",
+  "variants": [
+   [
+    "Default Title",
+    true,
+    0,
+    "continue"
+   ]
+  ]
+ },
+ "barrister-mann-gift-voucher": {
+  "title": "Barrister and Mann Gift Card",
+  "created_at": "2014-10-24T21:21:39-04:00",
+  "variants": [
+   [
+    "$15.00",
+    true,
+    -5,
+    "deny"
+   ],
+   [
+    "$25.00",
+    true,
+    -10,
+    "deny"
+   ],
+   [
+    "$50.00",
+    true,
+    -10,
+    "deny"
+   ],
+   [
+    "$100.00",
+    true,
+    -4,
+    "deny"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+# Evidence note — (c4-narrow-442) Mattino listing; (443) TFS Linea Tradizionale + Rasozero + "Pelli Sensibili"; (444) TFS Soap Opera anniversary line; (446) Sera CDX re-run
+Run 2026-11-26 ~19:06–20:20 CST (learner run, suffix ff).
+
+## Sources
+- BdF live pages (curl, 2026-11-26): TFS main category (tcheon-fung-sing-203356736; 27 products); sub-categories 52_72 Tradizionale, 52_87 Rasozero, 52_66 Limited Editions, 52_53 luxury jar, 52_82 Aftershave TFS, 52_56 balms; product pages 1374–1377 (house balms), 1784 (bundle).
+- Wayback CDX (full-URL form) + capture reads: 52_72 (32 captures, 2014-09-02 → 2026-05-14); 52_87 (24 captures, 2019-08-19 → 2026-05-14); 52_66 (32 captures, 2014-09-03 → 2026-04-20); product_ids 1318 ([]) + 1320 ([]) re-run; Rasozero cat captures 2022-01-20, 2023-03-29, 2023-09-29, 2024-02-24, 2026-01-16; Tradizionale cat captures 2014-09-02, 2019-11-21, 2020-10-01, 2021-01-26, 2022-07-04, 2023-03-29; main-cat captures 2019-08-25 → 2024-05-18 (already local).
+- The English Shaving Company TFS brand page (browser.open, live 2026-11-26; 17 products) + Calypso product page (browser.open, live); search excerpts: Credenal product page, my-beard Calypso page, supersafetyrazors 80th Anniversary page, YourShaving Rasozero listings, B&B Rasozero Barbacco threads.
+- Dataset full-corpus census (sotd_20*_full.json only, 241,760 rows, max thread_date 2026-11-25).
+
+## (442) Mattino individual listing — RESOLVED: no BdF listing ever; product exists at TESC
+- Live BdF TFS page: product_id=1318 ZERO hits; Pomeriggio (1319) 2 hits, Sera (1320) 2 hits. CDX for 1318: [] (second run; first was fe run). TESC lists "Tcheon Fung Sing Mattino Shaving Soap 150ml" (£14.00, InStock) — the product exists as a 150 ml luxury jar at retail. On BdF Mattino appears ONLY inside the Barb'ose combi (1658) description ("kleine bakjes... getiteld de Mattino, de Pomeriggio en de Sera").
+- Barb'ose combi (1658) delist bracket: present main-cat 2022-01-20 + 2022-07-04 (2 hits each, incl. image "pomeriggio PIRAMIDE OLFATTIVA"); GONE by main-cat 2023-01-27 — bracket (2022-07-04, 2023-01-27]. (Note: main-cat page-1 pagination — the combi's absence is corroborated by its absence from the 2023-01-27 full-page grep AND the live 2026-11-26 page.)
+- Dataset: exactly 1 row ("TFS - Mattino", Leccinum-scabrum, 2021-07-23).
+
+## (443) Tradizionale + Rasozero + "Pelli Sensibili" — RESOLVED
+### Linea Tradizionale (52_72)
+- Category copy (live): "Dit is de lijn van Tcheon Fung Sing, waarmee ooit in Italië is gestart. De kwaliteit is uitstekend, de ingrediënten zijn natuurlijk en zonder dierlijke vetten. U krijgt bakjes boordevol heerlijke zeep." — the founding line, all-vegetable, 125 ml ciotole.
+- FOUR scents at first capture 2014-09-02: Barba Blu ("Ciotole Barba Blu ('Pura crema da barba Sandalo')" — sandalwood), Barba Gialla ("De nieuwe Barba Gialla, een scheerzeep verrijkt met lime essentiële olie en een sinaasappel cocktail" — lime + orange cocktail), Barba Rosse ("Ciotole Barbe Rosse is een beetje bijzonder: Exclusief, maar niet duur, het heeft de kenmerken van d..." — TRUNCATED, scent unpinned), Barba Verde ("De nieuwe Barba Verde! Een frisse scheerzeep, verrijkt met menthol en eucalyptus essentiële olie" — menthol + eucalyptus). 2014 price €5,95 (excl. BTW €4,92).
+- Delists: Blu present 2019-11-21, gone 2020-10-01 → bracket (2019-11-21, 2020-10-01]. Gialla present 2021-01-26, gone 2022-07-04 → bracket (2021-01-26, 2022-07-04]. Live 2026-11-26: Rosse (196) + Verde (790), €6,95 → €5,95.
+- Dataset: ZERO rows for all four Barba scents and for "Tradizionale" — no entries owed; validator lore only.
+- LEAD inference (not established): "De nieuwe" on Gialla + Verde in Sept 2014 suggests Rosse + Blu are the older two.
+
+### Rasozero (52_87)
+- Jan 2022 grid (7 products): Agrumella soap 125 ml (1451) + aftershave 100 ml (dopobarba) + 1 kg block; Barbacco soap 125 ml (1452) + aftershave 100 ml; Spiffero soap 125 ml (1453) + aftershave 100 ml (1459) + 1 kg block.
+- Cutback sequence: 2023-03-29 grid = 4 (Spiffero aftershave, Agrumella soap, Barbacco soap, Spiffero soap) — Agrumella aftershave + Barbacco aftershave + 1 kg blocks gone, bracket (2022-07-04, 2023-03-29] (Barbacco aftershave present on main-cat 2022-07-04). 2023-09-29 grid = 3 — Barbacco soap gone, bracket (2023-03-29, 2023-09-29]. 2026-01-16 grid = 2 — Spiffero aftershave gone, bracket (2024-02-24, 2026-01-16]. Live 2026-11-26: Agrumella + Spiffero soaps only, €5,95.
+- CORRECTION to the (443) lead: the Rasozero aftershaves were REAL (2022), not a misreading — the current 2-soap listing is the cut-back remainder. (Method note: the main-cat 2023-01-27 capture showing 0 Barbacco was a PAGE-1 pagination artifact — the Rasozero sub-category capture is authoritative; the fe run's pagination warning applies here too.)
+- Functional variants (TESC + YourShaving): Rasozero ALSO sells as three function variants, each soap 125 ml + aftershave 100 ml — Pelli Delicate (Sensitive Skin), Rinfrescante (Refreshing; menthol + sweet almond oil), Protettivo (Protective; shea butter). TESC £6 soap / £10 aftershave, InStock. UNPINNED: how the function axis relates to the scent axis (Agrumella/Barbacco/Spiffero) — BdF sells scents, TESC sells functions; do not merge axes without a label photo.
+- "Linea Pelli Sensibili" premise RETIRED: no TFS line by that name exists anywhere checked. The 73 dataset "Pelli Sensibili" hits are ALL Proraso. The TFS sensitive-skin product is Rasozero Pelli Delicate.
+- Dataset Rasozero (genuine): Spiffero ×1 (76vibrochamp 2019-04-07) + "Spittero" misspelling ×1 (wednesdayshave 2021-02-28); Barbacco soap ×3 (Sensitive-Jump-3041, 2022-09-19 → 2022-10-20); "Rasozero Red" ×3 (psychonaut7343, 2025-04-09/08-03 ×2 — notes describe a tobacco/vanilla/musk frag = Barbacco; "Red" = tub-color descriptor, LEAD fold); "TFS Rasozero Pelli Delicate" ×1 (plathrop01 2026-05-28); "Rasozero - Menthol shaving soap" ×1 (RAZR-540 2026-04-17 = Rinfrescante); "Rasozero Con Aloe Vera" ×1 (RAZR-540 2026-02-22 — unmapped variant, LEAD). "Razozero agrumella aftershave" + "Razorock agrumella" (ButterscotchIll3979, 2026-06-28/07-04, aftershave field) — poster's misspelling of Rasozero Agrumella; NO Agrumella aftershave exists at retail (BdF delisted aftershaves 2023; TESC sells only function-variant aftershaves) — LEAD, do not fold into a soap entry on strings alone.
+- Barbacco corroboration (B&B, firsthand): arrived Jan 30, 2021 (OBIF thread); "smells of tobacco", "almost pure tobacco scented soap" (B&B 519522). Fraganceswiki lists Rasozero - Agrumella / Barbacco / Spiffero.
+
+## (444) Soap Opera anniversary line — RESOLVED
+- Soap Opera = the 76th-anniversary line, SINGLE scent Credenal (TESC: "an artisan shaving soap made to commemorate the 76th Anniversary of the company"; 150 ml, £16.00, InStock; notes Amber, Sandalwood, Juniper Berry, Ginger, Petit Grain, Rosemary; "CREDENAL, the exclusive fragrance"). Retailer spells it "CREDENTAL" in the scent copy — spelling wobble, record both. Launch 2022 (1946 + 76).
+- Calypso is NOT a Soap Opera scent: own TESC page (no anniversary copy, no "Soap Opera" in title); notes bergamot/citrus/lemon/green/melon top, coconut/melon heart (TESC + my-beard.com). Image filename "sapone-barba-calypso-anniversario-tfs_1_.jpg" is a loose thread only. A Calypso aftershave exists per my-beard.com ("combine this shaving soap with the TFS Calypso Aftershave") — LEAD.
+- Dataset: Credenal 0 rows; Calypso 0 genuine rows (186 hits = author "Khalypso" + ATT Calypso razor in jbird996 2026-10-04 notes — false positives).
+- BONUS — 80th Anniversary soap: separate product (supersafetyrazors.com listing; citrus/floral/woody — orange/bergamot top, vanilla/iris/anise/ylang-ylang/rose heart, oakmoss/cedarwood base). 1 dataset row: geneaut 2026-08-07 "TFS - 80 Years Anniversary" ("That was my first use of the TFS 80"). Launch year unpinned (1945 → 2025 vs 1946 → 2026).
+- TESC TFS brand page (17 products, live 2026-11-26): Soap Opera Credenal £16; YOLO £14; Domino P-671 £14; Sera/Mattino/Pomeriggio 150 ml £14; Rasozero Sensitive/Refreshing/Protective soaps £6 + aftershaves £10; Kathmandu £14; Stupefacente £14; Calypso £14; 'Annuendo' Mastro Miche £13.95; Ciotola Rossa £4.95.
+- Dataset presence for the other TESC scents: YOLO 5 rows (Tondere, 2022-10-31 → 2023-01-10, "Tcheon Fung Sing - YOLO - Cream"); Kathmandu 9 rows (hugbckt, 2021-10-26 → 2022-11-30); Ciotola Rossa = Traditional Almond cream in red bowl — 9 genuine rows (S-J-3041 ×8 in notes, 2022-09-15 → 2023-04-09: "Ciotola Rossa (Traditional Almond) - Shaving Cream (in red bowl)" + RightWingVeganUS 2025-03-19 soap-field); Granducato Toscano 12 rows (anchovie7468, 2024-11-21 → 2025-05-30; one "TFS Granducato Toscano Mix"), BdF-listed by 2021-01-26 (Nuovo-category capture), delisted by 2026-11-26, NOT on TESC — delist bracket open; Domino P-671 / Stupefacente / 'Annuendo' Mastro Miche: 0 rows.
+- Mastro Miche: 47 soap-field rows (scents Artiglio, Moonlight Serenade, Peach & Ice, Rive Gauche, Rumizia, Zihuatanejo; 2016-06-15 → 2026-11-15). TFS-made brand per psychonaut7343 firsthand 2025-04-09 ("TFS manufactures for various brands - Razorock, The Goodfellas Smiles, Abylm (in the past, I think), and they also sell their own soaps") + TESC listing 'Annuendo' Mastro Miche under the TFS brand page. Relationship thread parked as new lead (447) — do NOT fold Mastro Miche into TFS entries.
+- TESC founding-date contradiction (for the record): brand page says 1945, product pages say 1946. The 1946 pin stands (BdF 70-jaar 2016 + Credenal 76th 2022).
+
+## (446) Sera product-page CDX — RESOLVED (negative)
+- CDX re-run for product_id=1320 (Sera): [] — zero Wayback captures. Same as 1318 (Mattino, [] re-run this run). No captures exist for either small-tub product page; the CDX file c442_c446_cdx_1320.json now exists (was missing in the fe run).
+
+## (445) — still open (live-browser route only; product page zero Wayback captures).
+
+## (417) BdF balm line — CHANGED (category restructure, not a delist)
+- fe capture (2026-11-26 ~17:06): 52_56 grid = 4 BdF house balms (1377 Distinto, 1374 Esclusivo, 1375 Mistero, 1376 Raffinato), "9,71" ×4.
+- ff capture (2026-11-26 ~19:30): 52_56 grid = 8 products (1784 bundle, 824/825/827 Forte balms, 1773 Trio, 1362 EdT, 1477/1478 Nuovo oils), "9,71" ×0. House balms removed from the category grid.
+- Product pages all still HTTP 200 with correct titles; Distinto page shows "-25%" and €9,71 present — the clearance CONTINUES at product-page level. Verdict: category-assignment cleanup by BdF, not a delist. Watch reworded: clearance continues; grid no longer lists them. Bundle 1784 still live.
+
+## (389) — rechecked, STILL OPEN
+- Balm all-time 14 captures latest 2025-06-20; oil 16 deduped latest 2025-07-26; controls pass (2025 window: 2 balm / 3 oil). Window Jul 8 → Nov 26, 2026: oil 0; balm window query FAILED transiently in the script run — RETRIED manually (c389_balm_window_retry_ff.json): 0 rows. Bracket stands.
+
+## Watches (fe → ff)
+- THREE routine sell-outs: NA edwin-jagger-large-imitation-ivory-large-best-badger-shaving-brush-1715006950898 True→False (1,302/628 → 1,302/627); Maggard mikes-natural-soaps-barber-shop-artisan-shaving-soap-5oz True→False + omega-model-10029-chrome-plastic-handle-boar-shaving-brush-24mm True→False (3,132/2,477 → 3,132/2,475).
+- Rest NO CHANGE: B&M 86/42; CL 12/12 (same four TBD titles, all avail); BlackShip 74/66 (latest created still 2026-11-25T21:43 Beard Brush & Oil Duo); BattleBros 11/10, Non US $16.20, zero BattleSisters; HoM 70/66; TBS 218/164.
+- All 27 ff files verified, all HTTP 200 (7 first-attempt 429s retried clean). B&M bulk updated_at 2026-11-26T20:08:33-05:00 — another Shopify bulk touch.
+
+## Rechecks
+- (235) Lavanille soap/splash/sample avail, EdT/balm/HB out; (239) FG splash avail, FMM HB out; (259) Lavanille HB False; (303) HoM Sonder soap + EdP avail; (274) Merkur 46C still absent (23 Merkur handles); (181) Seaforth zero; (152) deo/lip zero; (396) MR14 kit listed + avail; (397) Scots Pine splash sold out, balm + sheep soap avail; (398)/(399) CF 0 / SR Scott Street [] — exit holds; (404) CF beard balm stick zero-use watch stands; (421) FG + LGC HB still out, no restock yet; (260) TTS cert 000 + DNS sinkhole (198.18.0.2) — uncheckable here; (229) Relic 000 + DNS sinkhole (198.18.0.3) — uncheckable, flapping. NA Figarose splash avail $27 / soap sold out; Samhain splash sold out $14.
+- (374) field-scoped case-sensitive \bAH\b = 0; zero genuine AH uses stands.
+- (379) TBS mystery gift still listed + avail (published 2026-11-24T13:48:52Z); verdict due after Nov 28.
+
+## Dataset / notes mining
+- 241,760 rows, max thread_date 2026-11-25 (unchanged). Notes-mining slice ≥ 2026-11-25: 44 rows, 0 pattern hits. Next slice ≥ 2026-11-25.
+
+## Files
+- Evidence note: this file. Watch snapshots: goal hidden_files/watch-snapshots/ suffix "ff" (27 files). Fetch script knowledge/work/fetch_watches_ff.sh (+ fetch_ff.log). Diff: knowledge/work/watch_diff_fe_ff.py + watch_diff_fe_ff.txt. Rechecks: knowledge/work/c301_watch_rechecks_ff.py (+ .txt not saved — output in log). (389): knowledge/work/c389_recheck_ff.py + c389_recheck_2026-11-26_ff.json + c389_balm_window_retry_ff.json. Notes mining: knowledge/work/c388_notes_mining_ff.py.
+- BdF captures: bdf_tfs_cat_2026-11-26_ff.html; bdf_tfs_52_72/52_87/52_66/52_53/52_82_2026-11-26_ff.html; bdf_balmcat_2026-11-26_ff.html; bdf_bundle1784_2026-11-26_ff.html; bdf_cat_1_6_77_2026-11-26_ff.html; bdf_distinto_balm_2026-11-26_ff.html.
+- CDX: c442_c446_cdx_1318.json ([]); c442_c446_cdx_1320.json ([]); c442_c443_cdx_52_72.json (32); c442_c443_cdx_52_87.json (24); c442_c443_cdx_52_66.json (32).
+- Wayback captures: c443_rasozero_cat_20220120/20230329/20230929/20240224/20260116.html; c443_tradizionale_cat_20140902.html; c443_trad_cat_20191121/20201001/20210126/20220704/20230329.html.
+
+## New narrow leads
+- (447) Mastro Miche / TFS OEM relationship — TFS-made brand? (psychonaut7343 firsthand + TESC listing); map the maker link before validators meet the 47 Mastro Miche rows.
+- (448) Calypso aftershave (my-beard.com mentions it; TESC doesn't list it) + the "anniversario" image filename — which anniversary, if any?
+- (449) 80th Anniversary soap launch year — 2025 (if founded 1945) vs 2026 (if 1946); first retail sighting wanted.
+- (450) Granducato Toscano delist bracket + scent notes (12 dataset rows, single author; BdF-listed 2021-01-26, gone by 2026-11-26).
+- (451) "Rasozero Red" → Barbacco fold confirmation — tub photo wanted (single-author scent-profile match only).
+- (452) "Razozero agrumella" aftershave — poster error or a real product? (No retail trace; ButterscotchIll3979's two 2026 rows.)
+- (453) Barba Rosse scent notes — the 2014 BdF description is truncated mid-sentence; a fuller capture or retailer copy wanted.
+- (454) Rasozero scent-vs-function axes — do the Pelli Delicate/Rinfrescante/Protettivo variants carry the Agrumella/Barbacco/Spiffero scents? Label photo needed; do not merge axes without one.
+- (455) TFS YOLO / Kathmandu / Ciotola Rossa / Granducato dataset presence — validator entry check (YOLO 5, Kathmandu 9, Ciotola Rossa 9, Granducato 12 rows).

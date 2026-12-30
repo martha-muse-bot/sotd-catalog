@@ -1,0 +1,48 @@
+== (e) CL Parfums ==
+CL: old 12 new 12; any-avail 12->12; all-avail 12->12
+  added: []
+  removed: []
+  admiral-eau-de-toilette: Admiral Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  cant-stand-the-rain-eau-de-toilette: Can't Stand the Rain Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  confluence-eau-de-toilette: Confluence Eau de Toilette | TBD=False | avail=True | price=['75.00', '5.00']
+  envoi-eau-de-toilette: Envoi Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  fragrance-sampler-kit-eau-de-toilette-and-parfum-extrait: Fragrance Sampler Set | TBD=False | avail=True | price=['25.00']
+  gift-card: Gift Card | TBD=False | avail=True | price=['10.00', '25.00', '50.00', '100.00', '150.00']
+  la-petite-prairie-eau-de-toilette: La Petite Prairie Eau de Toilette | TBD=False | avail=True | price=['75.00', '5.00']
+  lost-valley-eau-de-toilette: Lost Valley Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  rose-santal-eau-de-toilette: Rose Santal Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  sunrise-on-lasalle-eau-de-toilette: Sunrise on LaSalle Eau de Toilette - To Be Discontinued | TBD=True | avail=True | price=['70.00', '4.00']
+  treget-eau-de-toilette: Treget Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+  weinstrasse-eau-de-toilette-preview-sample: Weinstrasse Eau de Toilette | TBD=False | avail=True | price=['70.00', '5.00']
+== (756) Stirling ==
+Stirling: old 850 new 850; any-avail 822->822; all-avail 808->808
+  added: []
+  removed: []
+-- Goron Spice five formats --
+  goron-spice-shave-soap-3oz: (True, ['10.15'])
+  goron-spice-aftershave-splash-2oz: (True, ['10.15'])
+  goron-spice-eau-de-toilette-cologne: (True, ['25.15'])
+  goron-spice-bath-soap: (False, ['4.35'])
+  goron-spice-post-shave-balm: (True, ['8.95'])
+-- BF2026 bath soaps --
+  liguria-bath-soap: False
+  goron-spice-bath-soap: False
+  yue-bath-soap: False
+  rejuvenation-bath-soap: False
+  senescence-bath-soap: False
+  verbena-bath-soap: True
+  peffercorn-bath-soap: True
+  mellon-bath-soap: True
+  brutish-bath-soap: True
+-- (849) SB-129 --
+  sb-129-eau-de-toilette: (True, ['27.95', '5.20'], 'SB-129 - Eau de Toilette (Cologne)')
+  sb-129-shave-soap: ABSENT (delisted)
+  sb-129-aftershave-splash: ABSENT (delisted)
+-- Discontinued tag set --
+  '2026 Discontinued Products' tag: 7: ['arkadia-solid-cologne', 'campania-solid-cologne', 'dunshire-eau-de-toilette', 'eggnog-aftershave-splash', 'eggnog-shave-soap', 'ozark-mountain-solid-cologne', 'the-fresher-solid-cologne']
+  any discontinued-containing tag: 8: ['agar-shave-soap', 'arkadia-solid-cologne', 'campania-solid-cologne', 'dunshire-eau-de-toilette', 'eggnog-aftershave-splash', 'eggnog-shave-soap', 'ozark-mountain-solid-cologne', 'the-fresher-solid-cologne']
+-- price check: Stirling oil/balm (389 context) --
+  executive-man-beard-pre-shave-oil: (['14.95'], True)
+  executive-man-post-shave-balm: (['9.95'], True)
+  sandalwood-beard-pre-shave-oil: (['14.95'], True)
+  sandalwood-post-shave-balm: (['9.95'], True)

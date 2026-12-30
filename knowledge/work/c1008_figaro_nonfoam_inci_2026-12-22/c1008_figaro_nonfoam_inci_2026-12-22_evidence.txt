@@ -1,0 +1,160 @@
+# Run 2026-12-22 ~00:06 EST — (1005) non-foaming Figaró tube INCI/label read NARROWED; (1006)/(1007) rechecked; watches [catalog]
+
+Thread: backlog (1005) — the last scent route for the CAOLA Figaró
+non-foaming cream (INCI/label read) + (1006) Stone Field range-expansion
+watch + (1007) Gatsby /shaving/ 404 recheck, plus standing watches
+(478)/(756)/(e) and sub-watches (844)/(849)/(846)/(840)/(919)/(925)/(961).
+
+## 1. The (1005) hunt — what was tried
+- whatsinmyjar.com/product/caola-shaving-cream re-read verbatim
+  (crawled 2026-12-22 05:08 UTC): full INCI Water, Stearic acid,
+  Palmitic acid, Glycerin, Palm kernel acid, Potassium hydroxide,
+  Cetearyl alcohol, Sodium hydroxide, Parfum, Lactic acid, Bht,
+  CI 75810, Citronellol, Coumarin, Evernia furfuracea extract,
+  Geraniol, Linalool; $8.50 US. BUT the product photo (CDN PNG,
+  downloaded + read this run, wimj_caola_cream.png) shows the BARBON
+  foaming tube ("Klorofilltartalmú habzó borotvakrém", "Shaving
+  BARBON Cream") — this is the EXPORT Barbon cream already identified
+  in the 02:06 run (c977), NOT a Figaró INCI. Do not re-cite as new;
+  it is the same transcription. Guard: the photo proves the page's
+  INCI belongs to the Barbon foaming cream.
+- Open Beauty Facts API: ZERO products for "figaro shaving cream"
+  AND zero for "caola" — the database holds no CAOLA product at all.
+- INCIdecoder search "figaro" (full HTML parsed): only Italian
+  MilMil76 products (figaro-classic-shaving-foam, figaro-crema-da-
+  barba, figaro-baby-lotion) — no CAOLA Figaró.
+- skincarisma / whatsinmyjar search endpoints: Cloudflare-challenged
+  from curl (transport-blocked, not a negative).
+- Searches EN/HU/DE/RO for the non-foaming INCI (incl. exact
+  "Figaró" "nem habzó borotvakrém" + összetevők/INCI/Evernia; DE
+  "nicht schäumend"; RO "nespumantă"): no INCI anywhere. WorkRigPro
+  again the top hit — AI slop, never cite.
+- SKU search "58631171" (non-foaming article no.): no retailer hits.
+- caola.hu WP REST API (live 2026-12-22, wp-json/wp/v2/search?
+  search=borotvakrém): the maker lists exactly TWO shaving creams —
+  Figaró Habzó Borotvakrém 85 ml (id 2657) and Barbon Classic Habzó
+  Borotvakrém 85 ml (id 2653). NO non-foaming Figaró page exists on
+  the live site.
+- Foaming Figaró live page (252,468 bytes): marketing copy only, no
+  INCI; its "Biztonsági adatlapok" link points to a login-walled
+  SharePoint folder (302 → Authenticate.aspx) — text route exhausted.
+- Wayback CDX (back online this run): non-foaming product-page
+  captures 2022-09-25, 2022-12-03, 2023-10-03, 2024-02-21 (LAST);
+  foaming page captured through 2026-08-11 (2024-04-25, 2024-08-14,
+  2024-12-14, 2025-04-28, 2025-08-11, 2025-12-14, 2026-04-16,
+  2026-08-11) — so the non-foaming absence is a real delist, not a
+  crawl gap.
+- Archived maker pages read verbatim (2022-09-25 captures,
+  wb_figaro_nonfoam_2022.html / wb_figaro_foam_2022.html):
+  non-foaming copy — quick/easy shave; leftover cream doubles as
+  face care, don't wash off, spread with wet hands; "Kellemes illata
+  a borotválkozást követően hosszan tartós marad" (pleasant scent
+  lingers); SKU 58631171. Foaming copy — creamy foam softens beard;
+  "Különleges és bőrbarát összetevői kímélik, hidratálják és
+  rugalmassá teszik a bőrt"; the SAME "Kellemes illata ...
+  hosszan megmarad" line; SKU 58631154. No INCI on either page.
+
+## 2. Verdict: (1005) NARROWED, not resolved [catalog]
+- The non-foaming tube INCI is still unpinned from every text
+  route. Remaining routes: a live-browser label-photo read
+  (eBay/Vatera/Galeria Savaria listing photos or an owner photo)
+  or the maker SharePoint SDS folder (login-walled) — new leads
+  (1009)/(1010).
+- ESTABLISHED: the non-foaming Figaró cream is DELISTED from the
+  maker lineup — delist bracket (2024-02-21, 2026-12-22],
+  consistent with the 2024 revamp (Barbon "Classic" added 2024).
+  A Figaró non-foaming entry, if created, is a discontinued
+  product; dataset strings for it are pre-2024-era purchases /
+  destash.
+- (978) scent-split: still untested, but slightly weakened — the
+  maker's own 2022 pages describe BOTH variants with the identical
+  "pleasant scent lingers" line; no maker-side scent distinction
+  exists. The 1-vs-1-vs-1 nose tally stands.
+- (980)/(984) unchanged: the domestic Barbon cream INCI is still
+  unpinned; the whatsinmyjar INCI is the export Barbon, already
+  recorded (c977) — this run adds no new lichen evidence. The
+  market-split vs temporal-alternative question stands as narrowed
+  in c980.
+
+## 3. Side-find: MilMil76 Figaro NextGen foam [catalog]
+- Spanish retailer cuchilleriamoreno.com lists "Figaro NextGen
+  Shaving Foam 400ml" — "the new generation of Figaro's classic
+  formula, reformulated with triple action", shea butter; INCI:
+  Aqua, Triethanolamine, Palmitic Acid, Stearic Acid, Butane,
+  Glycerin, Laureth-23, Propane, Isobutane, Parfum, Sodium
+  Silicate, Sodium Lauryl Sulfate, Methylparaben, Butyrospermum
+  Parkii Butter, Limonene, Citrus Aurantium Peel Oil. Italian
+  MilMil76 line (triethanolamine/SLS/methylparaben foam base +
+  shea). New narrow lead (1008): catalog check + whether NextGen
+  replaces the Classic foam.
+
+## 4. Watches [catalog]
+- (478) B&M NO CHANGE (90 products, any-avail 45, all-avail 43,
+  zero flips vs 22:06; Spice splash AVAILABLE $24.99 — correct
+  handle barristers-reserve-spice-aftershave-splash; Seville splash
+  sold out — handle seville-aftershave; Ubrique AVAILABLE $24.99).
+  Handle note: the c977 script's B&M splash handles were wrong on
+  both; the correct handles are recorded here — future checks use
+  title search, not those handles.
+- (756) Stirling TWO flips (850 products, any-avail 819->818):
+  Executive Man Post-Shave Balm sold out (any True->False);
+  Sharp Dressed Man Aftershave Splash partial sell-out (all
+  True->False, any still True). Goron Spice soap/splash/balm/EdT
+  in, bath out. Liguria soap/splash/balm/EdT in, bath OUT;
+  Peffercorn all 5 in. CORRECTION: the Dec 21 16:06–22:06 runs'
+  "Liguria all 5 formats IN STOCK" lines were WRONG — Liguria bath
+  soap is (False, False) in all 25 saved run feeds back to c389
+  (Dec 20); it has been sold out throughout. Retire those lines
+  (new lead 1011, resolved as a correction this run). Eggnog
+  splash+soap available (any; full-size variants out, samples in).
+  SB-129 EdT live+available; soap+splash still delisted.
+  Northumbria/Lampasas still absent. BF2026 baths 5 out / 4 in
+  (unchanged). Discontinued-tag set stable at 2 tags.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all
+  available:true).
+- (846) Scent Descriptions visible text identical under
+  same-method comparison (45,204 chars both runs; "Last Updated:
+  11/14/2025"). NOTE: this run's strip+collapse count (45,204)
+  differs from the c1005 note's 45,281 — a method difference, not
+  a page change; old and new files are identical under the same
+  extraction (hash 8d8e7d9325d9...).
+- (919)/(925) TFS NO CHANGE (5.11 soap OutOfStock, 5.11 AS
+  InStock, 75th soap InStock, 75th AS OutOfStock — La Barbería
+  schema.org availability).
+- (961) Gatsby NO CONTENT CHANGE (new URL byte-identical, sha256
+  f4a7e7b5ec70980a); old /shaving/ STILL 404 (355 bytes) — (1007)
+  stays 404; "185" copy error persists (1 occurrence).
+- (1006) Stone Field NO EXPANSION: 376 products, still exactly 6
+  Touque SKUs with unchanged availability (Caprificus soap avail,
+  Meridian soap avail, Brûlé soap OUT, Meridian splash avail,
+  Brûlé splash avail, Caprificus splash OUT; $30/$26 CAD).
+  Taiga/Plume Noire/Limoeiro still zero listings.
+- Touque maker site: 12 products, all is_in_stock=True,
+  is_purchasable=True, prices unchanged ($30 soap / $26 splash
+  CAD). No new scent, no delist.
+
+## 5. Dataset
+No new pull (2026 file 18,991 rows, max 2026-12-20; mtime
+Dec 21 15:30).
+
+## 6. Sources used
+- whatsinmyjar.com/product/caola-shaving-cream (browser.open
+  verbatim 2026-12-22 05:08 UTC) + product photo (CDN PNG,
+  downloaded + read this run).
+- Open Beauty Facts API search (figaro shaving cream; caola) —
+  0 results.
+- INCIdecoder search "figaro" (curl, full HTML parsed).
+- caola.hu WP REST API (wp-json/wp/v2/search, live 2026-12-22)
+  + live foaming Figaró page (252,468 bytes).
+- Wayback CDX (caola.hu figaro URLs; non-foaming + foaming page
+  capture lists) + archived maker pages 2022-09-25
+  (web.archive.org id_ fetches, verbatim).
+- B&B 273653 / 560239 / 267343 / 568241 (search-verbatim
+  re-reads, context for the tally).
+- cuchilleriamoreno.com Figaro NextGen listing
+  (search-verbatim).
+- Live feeds via curl: B&M/CL/Stirling products.json, Stirling
+  Scent Descriptions, La Barbería TFS canonical pages, gatsby.sg
+  (new + old URLs), touqueandtoucan.com WP REST
+  (wc/store/v1/products), stonefieldshave.com/products.json
+  p.1+p.2.

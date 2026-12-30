@@ -1,0 +1,184 @@
+# (1022) DG B17 pass-around — one brush or several? — RESOLVED 2026-12-22 ~12:06 EST
+Learner run 2026-12-22 ~12:06 EST. Census scripts:
+knowledge/work/c1022_b17_passaround_2026-12-22/c1022_b17_census.py (+ .txt),
+c1022_b17_followup.py (+ .txt), watchdiff c1022_watchdiff.py (+ .txt).
+Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20 (no new pull).
+
+## Verdict
+**SEVERAL — at least THREE distinct B17 brushes are established [catalog].**
+The "one brush in circulation (ShavingInCT's)" reading is FALSE as a
+description of B17 overall: it describes only the r/Wetshaving
+pass-around leg. B17 was a small batch (34 DG-attributed rows, 10
+authors, 2024-02-07 → 2025-04-09) but multiple brushes existed. The
+08:06 run's "(1018)" line "B17 — small batch/pass-around (ShavingInCT's
+brush lent around...; Scrooge = the DFS review's test brush)" is
+superseded by the brush-by-brush breakdown below.
+
+## The three established B17 brushes
+
+### Brush A — ShavingInCT's Jefferson Vast(er) 26mm B17: THE pass-around brush
+- Identity: Jefferson handle, Vast(er) pour, 26mm B17 knot. oswald_heist
+  2024-02-14: "gorgeous sparkly purple" handle; OnionMiasma: 26mm.
+  ShavingInCT himself never posted a B17 row — his own Vast(er) is the
+  B12 28mm (2021-05-29+), so he owns (at least) two Vast(er) Jeffersons:
+  B12 28mm (his) and B17 26mm (the pass-around brush).
+- Established legs (loan language in string or note):
+  oswald_heist 2024-02-14 → 02-24, 8 rows ("first try with the
+  passaround B17"; "Vaster w/ B17" ×7; Feb 24: "Final shave with
+  u/ShavinginCT's generously passed-around B17");
+  InfernalInternal 2024-03-02 → 03-04, 3 rows ("Vast(er) B17 on loan
+  from u/ShavinginCT");
+  OnionMiasma 2024-03-11 → 03-12, 2 rows ("Vast(er) B17 on loan from
+  u/ShavinginCT 26mm"; "Off to the next person on Thursday");
+  tsrblke 2024-04-05 → 04-06, 2 rows ("U/shavinginCT B17 Pass Around").
+- Probable legs (timing + bare string, no loan language — lead-grade):
+  EldrormR 2024-02-07 → 02-08, 2 rows, bare "Declaration Grooming
+  B17" — the FIRST DG B17 rows in the corpus, immediately before
+  oswald_heist's Feb 14 "first try with the passaround B17"; two uses
+  then never again fits a first leg, but no loan language and no pour
+  name, so not established;
+  truck_nuts 2024-03-25, 1 row ("my first go with the B17") — fits
+  the chain between OnionMiasma (Mar 12) and souleater7173 (Mar 26);
+  souleater7173 2024-03-26 → 03-29, 4 rows bare "DG B17", then
+  2024-04-13: "miles better than the B17 I tried" — "I tried" = tried,
+  not owned;
+  wyze0ne 2024-04-24 → 04-26, 2 rows ('Declaration Grooming
+  *"Vast(er)"* Jefferson / B17') — exact pour+shape+batch match to the
+  pass-around brush, inside the pass-around window (after tsrblke
+  Apr 5–6, before tsrblke→UbaldJr May 6); no loan note, so lead-grade,
+  but a second Vast(er) B17 is the less parsimonious reading.
+- Chain end: tsrblke 2024-05-06 note: "I sent him u/shavinginCT's B17"
+  → UbaldJr. UbaldJr has ZERO B17 rows corpus-wide — received it but
+  never posted a B17 SOTD. The visible chain goes dark at UbaldJr.
+
+### Brush B — Jefferson Scrooge B17 (BourbonInExile's / the DFS review test brush)
+- BourbonInExile 2024-02-15: 'Declaration Grooming B17 Jeffo "Scrooge"'
+  (1 row, empty note). Distinct pour from Vast(er) — a single brush has
+  one pour — and posted the SAME day oswald_heist was using the
+  pass-around Vast(er) (Feb 15): two different B17 brushes in use on
+  the same day by different authors. ESTABLISHED distinct.
+- The DFS B17 review's test brush is the SAME "Jefferson Scrooge B17"
+  (review test-set list, search-verbatim read 2026-12-22): "This brush
+  was another loaner from a fellow DFS member, new in box. Funny thing,
+  had always held a prejudice against the colouration and patterning of
+  'Scrooge' style brushes..." — so the reviewer's Scrooge B17 was a
+  LOANER, new in box, not the reviewer's own. Two readings, both
+  consistent with ONE Scrooge brush: (a) BourbonInExile IS the DFS
+  reviewer and his Feb 15 SOTD is his loaner use; (b) BourbonInExile
+  owns/lent it and the reviewer is someone else (NomadicDave is a
+  candidate: B&B 636334 #9, DFS DG journal, owns B8–B16 — but his
+  owner list has no B17 and no Scrooge, so unpinned). Review author
+  unpinned from text sources — DFS page is Anubis-blocked (verified
+  again this run, error a70335624c6246c); (1021) stays the live-browser
+  route for the full text + author.
+- "Scrooge" is a pour name, not a soap reference: the reviewer calls it
+  "'Scrooge' style" colouration/patterning, and the test set lists it
+  alongside other pour-named brushes (Jefferson Blood of Kings B15,
+  Jefferson Cold B14, Jefferson Fae B9B). Corpus-wide "Scrooge" brush
+  strings: exactly this 1 row.
+
+### Brush C — frankieIVfingers' Dogwood E(Ph)er Ready 200T 28mm B17
+- 4 rows, 2024-03-29 → 2024-04-26, "Dogwood Handcrafts - E(Ph)er Ready
+  200T - 28mm B17". Dogwood handle + B17 knot (DG's knotting service —
+  B&B 636334 #1: "Have a handle? Send it to him and he will install
+  one of his knots in it"). No loan note; his own brush. ESTABLISHED
+  distinct (Dogwood handle ≠ DG Jefferson).
+
+## Unpinned candidates (NOT established as further brushes)
+- **BourbonInExile's Jefferson Magic Hour B17** (2025-04-09, 1 row):
+  "Declaration B17 Jeffo 'Magic Hour'", note describes a scent ("bright
+  and tropically fruity... smells green and orange and purple"), not the
+  brush. For genuine: DG re-ran pours across batches (Vast(er) B12→B13→
+  B14→B17; Blood of Kings B13/B15/B18; Know It All B14→B16; Magic Hour
+  B8→B11 per NomadicDave's B&B 636334 #9 owner list), so a Magic Hour
+  re-pour with a B17 knot is plausible; BourbonInExile is a DG collector
+  (B11/B13/B14/B15/B16/B17 rows 2024–2025) and has NO Magic Hour B8/B11
+  rows in the corpus, so a slip would need an owned Magic Hour brush he
+  never posted. Against: exactly 1 row; the other 274 corpus "Magic
+  Hour" rows are ALL B8 (2019, Dganjo/K1986). Verdict: lead-grade
+  candidate fourth brush OR batch-number slip — reopen only on a second
+  row or a tub/handle photo. New lead (1024).
+- **wolfpackncsu1's bare "Declaration Grooming B17"** (2024-09-15 →
+  2024-10-17, 4 rows): his ONLY DG brush rows in the corpus. No loan
+  note, no pour. Four months after the pass-around chain went dark at
+  UbaldJr (May 6) — a late pass-around leg would need an unrecorded
+  UbaldJr→…→wolfpackncsu1 path; an owned brush would be a secondhand
+  B17 used 4× in a month then never again. Neither reading has positive
+  evidence. UNPINNED — new lead (1025).
+
+## Supporting facts (established)
+- **Pour re-runs are the DG norm [catalog]:** Vast(er) appears in B12
+  (ShavingInCT 28mm, SwampFoxer), B13 (mammothben 2022-01-24
+  "Declaration B13 Vaster"), B14 (K1986 2022-03-01 "Jefferson Vast(er)
+  B14"), and B17 (pass-around, 26mm). Blood of Kings in B13/B15/B18;
+  Know It All in B14/B16; Magic Hour in B8 (dataset, 274 rows) and B11
+  (B&B 636334 #9 owner list — NomadicDave). A pour name NEVER identifies
+  a batch; batch + pour + handle together identify a brush.
+- **B&B 636334 #9 owner list re-verified verbatim this run** (page 1
+  fetch): B8 Thunderhead; B9A Fae; B9A+ BOK/POTS/Mojo Northern Lights;
+  B11 Deja Blue, Magic Hour, Poison Pond; B13 Sonder, Dumb Courage,
+  Roil; B14 Unicorn Ivory, Cold, Merman, Illusive, Artisan Choice;
+  B15 Spooky, Cotton Candy, Sombre Hour. (Note: "Sombre Hour" = dataset
+  "Somber Hour" spelling variant, already recorded 08:06.) The thread
+  was updated 2026-04-03; later pages (B17 discussion, if any) were NOT
+  read this run — the page-1 fetch covers only posts #1–#20 (Feb 2023).
+- **DFS review snippets harvested this run (search-verbatim):** test set
+  assembled "thanks to the generosity of others": Jefferson Scrooge B17,
+  Washington Space Salmon B16, Jefferson Blood of Kings B15, Jefferson
+  Cold B14, Jefferson Blood of Kings B13, Jefferson SSB B11, Jefferson
+  Fae B9B, Jefferson Chance of Showers B8, Jefferson ABH B7, Jefferson
+  Ti C&R B6, Jefferson Custom Cape Buffalo B5, Jefferson Sol B4,
+  Washington Sandstone B3. Conclusion: "the B17 knot is a legitimate
+  alternative to B3 when soaked properly." Intro: "per direct
+  communication in January 2024" (employee combs knots / sands-polishes
+  handles only). Full text + author still behind Anubis — (1021) open.
+
+## Catalog guidance [catalog]
+- B17 strings split by HANDLE+POUR, never by batch alone: "Vast(er) +
+  B17" (Jefferson 26mm, sparkly purple) = the ShavingInCT pass-around
+  brush — borrower rows (oswald_heist, InfernalInternal, OnionMiasma,
+  tsrblke, wyze0ne) all credit the SAME brush, never separate entries;
+  "Scrooge + B17" = the DFS-review brush, a second brush; "Dogwood
+  E(Ph)er Ready 200T 28mm B17" = a third. Bare "Declaration Grooming
+  B17" / "DG B17" rows (EldrormR ×2, truck_nuts ×1, souleater7173 ×4,
+  wolfpackncsu1 ×4) do NOT name a brush — fold to the B17 batch level
+  only, never to a pour-named brush on a bare string.
+- The 08:06 (1018) "B17 — small batch/pass-around" line is superseded:
+  B17 = small batch, THREE established brushes (pass-around + Scrooge +
+  Dogwood), two unpinned candidates.
+
+## Web sources used
+- damnfineshave "UPDATED: B17 Declaration Grooming Vis-a-vis B2-16
+  Releases" — search-verbatim reads (2 rounds); direct fetch
+  Anubis-blocked again (error a70335624c6246c, 2026-12-22 17:11 UTC).
+- B&B 636334 "Declaration Grooming Knot/Brush Reviews" — page-1 live
+  fetch (posts #1–#20); owner list #9 re-verified verbatim.
+
+## Watches (live feeds 2026-12-22 ~12:06 EST, diffed vs 10:06 feeds)
+- (478) B&M: NO CHANGE — 90 products / 43 avail, zero flips. Spice
+  splash still sold out $24.99; Seville splash sold out $24.99; Ubrique
+  splash AVAILABLE $24.99; Lavanille sample AVAILABLE $3.99.
+- (756) Stirling: NO CHANGE — 850 / 818, zero flips. Goron Spice
+  bath out, rest in; Liguria bath out; Peffercorn all in; Rejuvenation
+  bath out; SB-129 EdT live (handle sb-129-eau-de-toilette, $27.95/$5.20,
+  both variants available).
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, all avail; same
+  four TBD titles (admiral / envoi / cant-stand-the-rain /
+  sunrise-on-lasalle, handles *-eau-de-toilette) still listed, all
+  available:true, $70/2 oz.
+- SBS: NO CHANGE — 66 / 46.
+- (961) Gatsby: NO CHANGE — gatsby.sg/product/facecare/shaving/
+  31,841 bytes, sha f4a7e7b5ec70, byte-identical to 10:06; gel still
+  prints 185g.
+- Method note: the inherited watchdiff list STILL carries the wrong
+  sb-129 handle ("sb-129-eau-de-toilette-cologne") — read ABSENT this
+  run before the feed was re-read; real handle is
+  sb-129-eau-de-toilette (verified from the feed). The diff itself was
+  unaffected (0 flips). The rule stands: always read handles off the
+  feed, never from memory — this is the fourth run to trip on it
+  (c1016, c1017, c1018, now c1022); the script list was NOT fixed this
+  run, so the next run inherits the same trap — FIX THE LIST.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20; 2026 file 18,991 rows).
+B19 watch: 0 brush-field rows (rechecked in c1022 census).

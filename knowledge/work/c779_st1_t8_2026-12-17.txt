@@ -1,0 +1,59 @@
+# (779)/(780) Trowell ST1 + T8 dual-side; (875)/(876) Rejuvenation aftershave correction + EdP/EdT fold rule — evidence note
+Run 2026-12-17 ~19:06 CST. Thread: hardware-lore rotation — backlog leads (779) Trowell ST1 follow-up + (780) T8 dual-sided OC/CC production detail (both from the 2026-12-15 ~07:06 caps census), plus the (874)/(875)/(876) dataset watches from the 17:06 run, (754)/(755)/(776)/(777)/(795) rechecks, and standing watches (478) B&M, (756) Stirling, (e) CL.
+
+## Sources
+- Dataset census sotd_2026_full.json (18,870 rows, max 2026-12-16; no new pull — Dec 17 pull not yet landed): script knowledge/work/c779_st1_watch_census_2026-12-17.py.
+- Web searches 2026-12-17: Trowell ST1 (3 rounds), Trowell T8 OC/CC (2 rounds).
+- Maker retail store logicalcarry.com/products.json?limit=250 (live 2026-12-17, HTTP 200, 49 products; saved knowledge/work/lc_products_2026-12-17.json).
+- Kickstarter ST1 campaign page (browser.open — JS shell only, tagline + creator); Kickstarter T8 updates/comments pages (search excerpts); crowdfund.news ST1 page; shopexspress blog ST1 post (AI filler, no specs).
+- Live feeds (curl, 2026-12-17 ~19:10 CST, all HTTP 200): barristerandmann.com/products.json, chatillonlux.com/products.json, stirlingsoap.com/products.json pp.1–4. Raw: knowledge/work/bm|cl|st1-4_products_2026-12-17_19.json. Diff script knowledge/work/c779_watchdiff_2026-12-17.py (vs the 17:06 feeds).
+
+## Findings (established unless noted)
+
+### (779) Trowell ST1 — ESTABLISHED as a real second model, Kickstarter-live [catalog]
+- ST1 = TROWELL's second razor, a single-blade titanium safety razor with magnetic blade attachment + compact ventilated aluminum travel case. CNC-machined titanium (grade unpinned in text sources).
+- Campaign: Kickstarter, launched Nov 24, 2026, closes Dec 24, 2026. 148 backers, $28,500 raised of a $5,110 goal (557% funded) as of 2026-12-17. Creator TROWELL (same as T8). Sources: crowdfund.news ST1 page (live, $28,500/148 backers/557%); KS campaign page (title + creator + tagline verbatim).
+- Announced to T8 backers in the Nov 30, 2026 T8 update ("ST1 Titanium Razor Is Now Live!").
+- Name decode (LEAD, not established): T8 = Titanium + 8 settings (maker: "T8 isn't a marketing name. It's a designation. T stands for Titanium..."); ST1 plausibly = Single-blade Titanium 1 (first single-blade model). Do NOT cite the decode as maker-confirmed.
+- BLADE FORMAT UNPINNED (new lead 877): no text source names the blade — "single blade" could be single-edge (AC/GEM/half-DE) or one DE blade. Kickstarter 403s curl; the KS page renders as a JS shell in text fetch (tagline only). Remaining routes: live-browser KS page read, or a retail listing on logicalcarry.com after the campaign (ST1 is absent from the 49-product store today — KS-only as of Dec 17, 2026).
+- Dataset: ZERO ST1 strings (new lead 878, first-string watch). T8 rows now 12 / 2 authors (rocketk455 ×11, Current_Leader_4502 ×1), latest 2026-12-14.
+- Catalog: no ST1 entry exists; entry owed only once the blade format is pinned (format decides the catalog slot — do not create a DE entry on the "single blade" wording alone).
+
+### (780) T8 dual-sided OC/CC — RESOLVED, maker-attested [catalog]
+- The standard T8 base plate is dual-sided: one side open comb, one side closed comb. ESTABLISHED by the maker's own Kickstarter update (posts page, ~Dec 1, 2026, $100,000 stretch-goal unlock): "All backers will now be able to freely choose between three base plate configurations: Closed & Open Comb (current standard configuration), Dual Closed Comb, Dual Open Comb."
+- Corroborated at maker-retail level: logicalcarry.com sells the T8 in exactly those three configurations (variants: "Dual Safety Bar (Closed Comb)", "Closed & Open Comb", "Dual Open Comb"), plus separate $39 titanium base plates in all three configurations.
+- Firsthand voices now three: ShaveChat Dec 2026 ("adjustable razor with 2 sides. One OC and the other one CC... setting 3... 10 out of 10"); KS commenter ("the open comb at 3.5 for the with-the-grain pass, and the closed comb for the against-the-grain pass"); KS commenter who "received a new open-comb head" for his T8. The Dec-15 "ShaveChat is the ONLY source" framing is retired.
+- T8 retail specs (maker store, logicalcarry.com, live 2026-12-17) — full spec harvest: Grade 5 titanium (handle, cap, base plate, internal components); standard DE blades; adjustable blade exposure −0.05 mm to +0.25 mm; 90 mm overall / 76 mm handle / 43 mm head / 25 mm head width / 14 mm handle diameter; 56.3 g; hollow-handle construction (balance toward head); finishes High-Polished Silver / Bead-Blasted Gray; hollow insert colors Gray / Purple / Blue / Rose Red; permanent laser markings. Retail $169 (most variants) — two "Closed & Open Comb" variants list $219 (likely a case-included package; cause unpinned — new lead 879). Retail listing created 2026-06-05. Store context: Logical Carry is an EDC/titanium-gadget store (49 products: pens, knives, fidget tools) — TROWELL is an EDC brand, not a shaving-native maker.
+- Catalog: `unverified/razor/trowell-t8` (corroborated) is promotion-ready on this evidence; record the dual-sided plate as a configuration attribute (P-17: one entry, three base-plate configs).
+
+### (875) Rejuvenation non-soap first row — RESOLVED, with a CORRECTION to the 17:06 run [catalog]
+- The first non-soap Rejuvenation row ALREADY EXISTS: 35048467, 2026-12-15, aftershave field "Stirling Soap Co. - Rejuvenation - Aftershave", in the SAME row as the first soap row ("Stirling Soap Co. - Rejuvenation - Soap"). Raw grep of sotd_2026_full.json: exactly 2 occurrences of "rejuvenation", one in each field of that one row. matched_2026.json: soap matched to unverified/soap/stirling (generic), aftershave match = null (no Rejuvenation entries exist in the catalog).
+- CORRECTION: the 2026-12-17 ~17:06 run's "NO Rejuvenation aftershave row exists — soap-only attestation" is WRONG, and its correction of the 2026-12-16 ~11:06 run ("Rejuvenation soap+aftershave") was itself wrong — the Dec-16 run was RIGHT. Likely cause: a per-row single-field classification (soap matched first, aftershave never counted). Method note: census scripts must count per FIELD, not per row, when a row can attest two formats.
+- (875) is therefore RESOLVED the same run it was created: the aftershave row exists (Dec 15). 8 of 9 BF2026 scents now have non-soap attestation in some form; only Liguria + Peffercorn remain zero-genuine overall.
+- Maker-side corroboration: the Rejuvenation aftershave splash is live + available at stirlingsoap.com (this run's feed), as are the balm and EdT; only the bath soap is sold out.
+
+### (876) Stirling "EdP" vs "EdT" poster spellings — RESOLVED, fold rule [catalog]
+- Census (2026-11-01 → 2026-12-16, Stirling-qualified fragrance/aftershave fields): scribe__ wrote "Stirling - Mellon EdP" Dec 10 + Dec 11, then "Stirling - Mellon EdT" Dec 16 — same author, same product, spelling flip. Same author also flip-flops on Christmas Eve (EdT Nov 29, EdP Dec 6 + Dec 15) and writes EdP for Barbershop (Nov 2, Dec 5) while writing EdT for Arkadia and West Indies Lime. 2SaintsDude's "EDP" strings are a separate template pattern (splash + EDP pairs in the aftershave field across many makers).
+- Maker format is EdT: Stirling sells "Eau de Toilette (Cologne)" — the Rejuvenation EdT listing title says so verbatim; no Stirling EdP product exists in the 850-product live catalog.
+- RULE: bare "EdP" on a Stirling fragrance string folds to the Stirling EdT entry (author-scoped spelling variant); NEVER create separate EdP entries for Stirling scents. Revisit only if a maker EdP ever appears.
+
+### Other watches rechecked [catalog]
+- (758) Liguria + Peffercorn: still ZERO genuine rows (Liguria 1 row, jfim88 Lodrino false positive; Peffercorn 0). 8 of 9 BF2026 scents attested.
+- (874) EZ1 PLUS+: still ZERO strings. EZ1 itself 22 rows / 1 author (Kelvinator_61), latest 2026-12-15. (785) EZ1 half stays open (no catalog entry).
+- (754) TroyCraft: still 1 row in the 2026 file (silverlifter 2026-12-11); 2 rows / 2 authors corpus-wide (per the 17:06 run). No new rows.
+- (755) 2023 Hybrid: still ZERO genuine rows.
+- (776)/(777) Touque and Toucan: still exactly 1 genuine row (Kelvinator_61, 2026-12-03, Caprificus; spelled "Toque" in the dataset). Zero rows for Taiga / Plume Noire / Limoeiro (the 5 hits are B&M Taiga false positives); zero second author for Meridian / Brûlé.
+- (795) RDC Blue Skys + Enigma: still ZERO genuine rows.
+- (c4-narrow-27) Fanchurian v32: now 10 rows, all arcaderehab (Grizzly Bay Ghost), 2026-11-08 → 2026-12-12 — still single-author, no C&H-house v32. Watch continues.
+- (c4-narrow-20/26) Snippid brush: 69 any-field rows, all soap/splash/balm/EdP — still ZERO brush-field rows. Last-unit sell-out check needs the HoM live feed (not re-read this run).
+- (769) TTS: not rechecked (sinkholed, live-browser only).
+
+### Standing watches [catalog]
+- (478) B&M NO CHANGE: 90 products, zero flips, zero price changes vs 17:06.
+- (756) Stirling: 849 → 850 products; ONE addition (Yupoong Classics Trucker Snapback Hat - Heather Black — merch, not a scent); zero flips, zero price changes. Goron Spice bath soap + Rejuvenation bath soap still sold out; all four remaining-zero scents' other formats in stock.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants available:true; stall ~8+ weeks.
+
+## Backlog changes
+- Resolved: (779), (780), (875), (876). (785) stays partially open (EZ1 half only).
+- New leads: (877) ST1 blade-format pin (live-browser KS read / logicalcarry retail-listing watch); (878) ST1 first dataset strings watch; (879) T8 $219-variant package contents (case-included?).
+- Still open: (478)/(479)/(484)/(471)/(389), (769), (754), (755), (757), (758), (776), (777), (781), (782), (783), (785), (789), (790), (792), (793), (795), (797), (798), (799), (800), (801), (806), (808), (809), (810), (811), (817), (820), (822), (823), (828), (829), (830), (831), (835), (838), (839), (843), (844), (846), (849), (855), (856), (858), (859), (862), (863), (864), (865), (866), (868), (869), (870), (871), (872), (873), (874), (877), (878), (879); (761) parked, (778b) still open.

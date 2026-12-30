@@ -1,0 +1,128 @@
+# Evidence note — Run 2026-12-25 ~12:06 EST
+Thread: backlog (1093) brokenjaw622's "BrokenDinoDepot" / "322 brush" / "ISS";
+(1092) Lather Games 2026 results watch recheck.
+
+## (1092) LG 2026 results — STILL UNPINNED (rechecked 2026-12-25 ~12:06 EST)
+- Podcast: creators.spotify.com/pod/profile/lgpodcast7/ fetched live 2026-12-25 —
+  episode list in the search index still ends at Episode 4 "S Gritty" (Oct 27, 2026);
+  no Episode 5/finale. Two search rounds (results/winners; champion/winner
+  hugbckt|Priusaurus) found no results thread.
+- Portal: lathergames.com/18/view read live 2026-12-25 — rules, sponsors (16 software /
+  11 hardware), 78 participants, 1,639 SOTDs; NO results/leaderboard section.
+- browser.find "Judge's Choice" on lathergames.com/post/254/18 (Oct 31 thread, 3,310
+  lines): zero hits — no Judge's Choice selection posted there.
+- Verdict: results + Make-a-Brush ballot winner still unpublished as of Dec 25, 2026.
+  Watch continues.
+
+## (1093) RESOLVED — all three are Priusaurus/RDC customs for brokenjaw622
+Sources: full-corpus census sotd_2016–2026_full.json (242,991 rows, max 2026-12-20)
+via c1121_bdd_census.py/.txt + c1121_bdd_census2.py/.txt; verbatim notes
+c1121_bdd_notes.txt; portal lathergames.com/sotd/69/18 (brokenjaw622 LG page,
+Day 1 post) + /post/254/18; web search "Rad Dinosaur ISS Special Manchuridon"
+(zero relevant — MTG pollution); catalog shards brush.json / knot.json / soap.json.
+
+### BrokenDinoDepot / "Ode To Bucket"
+- Corpus-wide: exactly 2 rows, both brokenjaw622. Brush-field row: 2026-10-01,
+  "BrokenDinoDepot Ode To Bucket 26mm Synth" (LG 2026 Day 1, thread 1wurp9f).
+  Notes-field row: 2026-10-14, the Priusaurus thanks (see below).
+- Portal Day-1 post: "BrokenDinoDepot Ode To Bucket 26mm x 1066mm synth".
+  The "1066mm" is a JOKE dimension (a metre-tall bucket brush) — never cite as a
+  measurement. The Oct 1 note does not describe the brush (video-only evidence).
+- Oct 14 note, verbatim (firsthand): "[Priusaurus] ... you helped me with the
+  BrokenDinoDepot without that, the greatest brush to ever grace the Lather Games
+  would not have happened" — Priusaurus helped make it; brokenjaw622's own joke
+  label. P-19 DIY one-off; catalog already carries
+  unverified/brush/brokendinodepot-ode-to-bucket-26mm-synth (corroborated tier).
+
+### "322" brush
+- Corpus-wide: exactly 25 rows, ALL brokenjaw622, one identical string:
+  "Rad Dinosaur Creations -322- RDC 26mm Raptor Synth", 2025-02-15 -> 2026-11-22.
+- First use 2025-02-15 (thread 1ipvwt2), verbatim: Atlas Shaves Day 15, last
+  official shave; soap that day = "Catie's Bubbles - 322 - Soap" (vetiver);
+  "when I think CB and Vetiver, it's 322"; "the prize for being the last shaver
+  standing is a custom raddinosaurcreations handle, so for my last shave I used
+  my custom RDC." The brush is the custom RDC handle, named "-322-" after the
+  CB 322 soap (verified catalog entry soap/caties-bubbles-322).
+- Usage ritual: 17 of the 25 rows fall on the 22nd of the month (the "322" day).
+- Oct 14 note, verbatim: "You made my 322 brush" — Priusaurus-made, firsthand.
+- Knot = RDC Raptor Synthetic (the house synth knot; 375 brush-field rows,
+  16 authors — see below).
+- Catalog already carries unverified/brush/rad-dinosaur-creations-322-rdc-26mm-raptor-synth
+  (corroborated tier, product keyed "Raptor").
+
+### "ISS Special"
+- Corpus-wide: exactly 11 brush-field rows, ALL brokenjaw622:
+  "Rad Dinosaur Creations ~ISS Special~ 26mm Manchuridon Badger",
+  2026-05-19 -> 2026-11-25.
+- First use 2026-05-19 (thread 1thdw00), verbatim: "this new Rad Dino handle is
+  killer as is the new Mancuridon knot." (Note spelling "Mancuridon" — the brush
+  field spells it "Manchuridon".)
+- Oct 14 note, verbatim: "You made my 322 brush, the ISS, and others" —
+  Priusaurus-made, firsthand.
+- "ISS" expansion: UNPINNED — no gloss anywhere. All other corpus "ISS" rows
+  (8, other authors) are space-station prose (SpaceX launch, tuning in the ISS),
+  never a brush. Do NOT guess (space-station theme? initials?).
+- Catalog already carries
+  unverified/brush/rad-dinosaur-creations-iss-special-26mm-manchuridon-badger
+  (corroborated tier, product keyed "Manchuridon").
+
+### Manchuridon — RDC house Manchurian badger knot (new knot finding)
+- Corpus-wide: 117 rows, 9 authors, 2026-05-07 -> 2026-12-18. First row:
+  hugbckt 2026-05-07, 'Rad Dinosaur Creations 26mm Manchuridon "Cupcake,
+  Destroyer of Worlds"'. Authors: coco_for_cocoapuffs 23, Confident_Media_4304 18,
+  InfernalInternal 25, snoo-ting 15, Priusaurus 11, brokenjaw622 11, hugbckt 6,
+  jbird996 6, frankieIVfingers 2. Handles seen: Cupcake, Riverbend Walnut,
+  Unicorn, Trench Line, Chathogany, Canyon, Spalted Bruise, "Dino & Hound"
+  (RDC x C&H collab handle), Nebuloyalty.
+- "Manchuridon" = Manchurian + -don (dinosaur suffix) house knot name; two-band
+  badger per frankieIVfingers "26mm Manchuridon Two Band Badger Knot" and
+  snoo-ting "Manchuridon Two Band 26mm Badger".
+- Spelling: "Mancuridon" appears in brokenjaw622's May 19 note (single attestation,
+  likely typo); the brush field + all other authors use "Manchuridon". Catalog
+  already carries "Nebuloyalty Munchuridon" (a second misspelling) as its own
+  entry — fold-check owed.
+- CATALOG GAP [catalog]: knot.json has NO Manchuridon entry and NO Raptor
+  Synthetic entry (the single "raptor" hit in knot.json sits inside the AP G5C
+  entry's aliases). Both house knots are owed knot entries: Raptor Synthetic
+  (375 rows / 16 authors, 2017–2026 — "Rad Dinosaur Creations RAPTOR Synthetic"
+  26x; "Raptor knot 26mm Synthetic" etc.) and Manchuridon (117 rows / 9 authors,
+  May–Dec 2026).
+
+### Traps / false positives recorded
+- Priusaurus 2026-06-10 note "ISS" hit = "PISSED" substring (unbounded regex) —
+  not a gloss. The note is a judging-points rant (Impressive_Donut114 posted in a
+  six-day-old thread), no brush content.
+- "322" the SOAP (Catie's Bubbles 322, verified) vs "322" the BRUSH (RDC custom)
+  — same name, different products; the brush is named FOR the soap. Never fold
+  a "322" brush string into the soap entry or vice versa.
+- Bare "ISS" in notes = space station, never the brush. Bare "322" in a brush
+  field with no RDC qualifier is unattested — all 25 rows carry the full RDC
+  string.
+
+## Watches — ALL NO CHANGE vs 2026-12-24 18:06 feeds (c1101 watches)
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, 0 flips. Seville balm in
+  $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) still out $1.49.
+  (Spice/Seville splash handles not printed — the watchdiff handle list still
+  carries the stale handles for those two; the zero-flip total covers them.)
+- (e) CL: 12 products, 12/12 avail, 0 flips; same four TBD titles, all
+  available:true, $70/2 oz (samples $4).
+- WWBW: 118 products, 2 avail, 0 flips (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1: 250 products, 240 any-avail, 239 all-avail, 0 flips.
+- Method: urllib + Firefox UA fetched bm/cl/wwbw first try; Stirling urllib
+  IncompleteRead'd (known) — curl --compressed with the same headers worked
+  first try (200, 51,896 bytes). Never cite a 403 as a delist.
+
+## New narrow leads
+- (1121) "ISS" expansion — ask brokenjaw622 or Priusaurus, or a future gloss.
+  Routes: a brokenjaw622/Priusaurus post glossing it; RDC shop/socials listing.
+  Do not guess.
+- (1122) RDC house knots — knot entries owed for Raptor Synthetic + Manchuridon;
+  maker-side listing check (RDC shop/socials) for the Manchuridon knot name;
+  fold-check the catalog's "Nebuloyalty Munchuridon" entry (misspelling) into
+  Manchuridon.
+
+## Files
+- knowledge/work/c1121_bdd_2026-12-25/c1121_bdd_2026-12-25_evidence.txt (this file)
+- c1121_bdd_census.py/.txt, c1121_bdd_census2.py/.txt, c1121_bdd_notes.txt
+- c1121_fetch_watches.py, c1121_watchdiff.py/.txt,
+  watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json

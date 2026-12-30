@@ -1,0 +1,31 @@
+row keys: ['aftershave', 'author', 'blade', 'blade_uses', 'bowl', 'brush', 'comment_id', 'created_utc', 'fragrance', 'notes', 'other', 'preshave', 'rating', 'razor', 'soap', 'thread_date', 'thread_id', 'thread_title']
+sample date fields: {'author': 'justateburrito', 'comment_id': None, 'created_utc': 1462126064, 'thread_id': '4haea3', 'thread_title': 'Daily SOTD Thread - Sunday, 5/1/2016', 'thread_date': '2016-05-01', 'razor': None, 'blade': None, 'blade_uses': None, 'brush': None, 'soap': None, 'preshave': None, 'aftershave': None, 'fragrance': None, 'bowl': None, 'rating': None, 'notes': 'Razor** - Broken glass from the bottle I threw out of frustration when I saw wet_shavers was gone.\nLather** - My tears from the mayhem today\nBrush** -  My shirt as I wipe the tears away', 'other': None}
+
+=== AndImLars brush strings with O<digit> ===
+  x173 'Oumo O4 Venus SHD Badger Brush 26MM'
+  x29 'Oumo O4 Venus SHD Badger Brush 26 MM'
+
+=== AndImLars O4 Venus rows: year distribution ===
+  {'1671': 1, '1672': 3, '1673': 4, '1674': 7, '1675': 7, '1676': 3, '1677': 1, '1683': 2, '1685': 1, '1688': 10, '1689': 11, '1690': 8, '1693': 3, '1694': 8, '1695': 7, '1696': 7, '1698': 2, '1699': 6, '1700': 4, '1701': 6, '1702': 5, '1703': 6, '1704': 2, '1705': 3, '1706': 9, '1707': 7, '1708': 2, '1709': 3, '1710': 8, '1711': 4, '1712': 4, '1713': 1, '1716': 2, '1717': 8, '1718': 11, '1719': 8, '1725': 4, '1731': 1, '1733': 1, '1748': 3, '1749': 9}
+
+=== AndImLars notes mentioning O4/Venus (first 5) ===
+
+=== landreth01 'Oumo Classic' rows: years + variants ===
+  x139 'Oumo Classic New Gen Synthetic 24mm'
+  years: {'': 139}
+
+=== ischiapp 'Oumo Classic' rows ===
+  x38 'Oumo Classic White, Brown Tip Synth, 30x50x115mm, 83g'
+  x11 'Oumo Classic White Brown Tip Synth 30x50mm'
+  x5 'Oumo Classic White, Brown Tip Synth, 30x50mm'
+  x1 'Oumo Classic White'
+  years: {'': 55}
+
+=== ischiapp rows mentioning Babel (any field) ===
+  [None] brush='Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g' notes='SOTD 20230214 Blasone by IschiaPP @ Forio**\n*\n*\n*\nEdwin Jagger DE89 / Maggard Razors MR14\nZamak, Aluminium, 12x41x100mm, 56g (29/27)\n*\nAfter: Weleda Rasierwasser Vor und Nach\n*\nFull size: [1200x900px]'
+
+=== JohnB413 Passion Warhammer rows (years) ===
+  {'': 12}
+
+=== Environmental-Gap380 Passion Warhammer rows (years) ===
+  {'': 109}

@@ -1,0 +1,13 @@
+total rows: 242991
+max date: 2026-12-20
+
+brush-field RSC rows: 1
+authors: {'expoqeteer': 1}
+2026-10-31 expoqeteer | RSC - "The Traveler" - 26 mm AP Shave Co G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, a 21 mm Simpson Sovereign, and most recently a Mühle Aluminum Travel brush with a 21 mm STF knot.  I've also traveled with a full-size 26 mm boar brush.  The full-size boar was nice to shave with but too big for travel.  The Mühle travel brush was a nice size for traveling but just too small to get a nice shave with. | notes: Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg)
+*Season of the Witch from Barrist
+
+expoqeteer total rows: 451
+expoqeteer date range: 2024-09-12 -> 2026-10-31
+expoqeteer rows mentioning RSC anywhere: 1
+2026-10-31 | brush: RSC - "The Traveler" - 26 mm AP Shave Co G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, a 21 mm Simpson Sovereign, and most recently a Mühle Aluminum Travel brush with a 21 mm STF knot.  I've also traveled with a full-size 26 mm boar brush.  The full-size boar was nice to shave with but too big for travel.  The Mühle travel brush was a nice size for traveling but just too small to get a nice shave with. | razor: GEM - Micromatic Open Comb | notes: Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg)
+*Season of the Witch from Barrister and Mann was not only marked specifically for Halloween, with a cauldron and 

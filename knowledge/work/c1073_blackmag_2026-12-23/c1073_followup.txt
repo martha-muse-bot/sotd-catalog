@@ -1,0 +1,93 @@
+56x  'Wild West Dreamsicle 24mm black mag'
+    authors: {'EavestheGiant': 56}  dates: 2018-07-30 .. 2019-02-23
+18x  'Wildwest Creamsicle 26mm Black Mag'
+    authors: {'EavestheGiant': 18}  dates: 2018-01-29 .. 2018-05-07
+15x  'Dogwood Handcrafts Pink And Black Maggard 26mm SHD Fan'
+    authors: {'brokenjaw622': 15}  dates: 2024-11-08 .. 2026-11-20
+4x  'Wild West Dreamsicle 24mm Black mag'
+    authors: {'EavestheGiant': 4}  dates: 2019-06-09 .. 2019-12-10
+3x  'Dogwood Lavaflow w/ 30mm Black Mag'
+    authors: {'ET_Torment': 3}  dates: 2017-08-15 .. 2018-05-19
+2x  'Dogwood Lavaflow w/ 30mm BlackMag synth'
+    authors: {'ET_Torment': 2}  dates: 2018-01-17 .. 2018-01-29
+2x  'Dogwood Lavaflow w/ 28mm Black Mag synth'
+    authors: {'ET_Torment': 2}  dates: 2019-03-03 .. 2019-03-30
+2x  'Wild West dreamsicle 24 mm black mag'
+    authors: {'EavestheGiant': 2}  dates: 2019-12-17 .. 2019-12-19
+2x  'Standard Black Maggard Synthetic'
+    authors: {'wonkynonce': 2}  dates: 2020-03-29 .. 2020-04-12
+1x  'Custom Brass Black Mag'
+    authors: {'Nex_renegade': 1}  dates: 2017-06-20 .. 2017-06-20
+1x  'Black Mag Synthetic'
+    authors: {'Nex_renegade': 1}  dates: 2017-07-20 .. 2017-07-20
+1x  'Dogwood Lava Flow w/ 30mm Black Mag'
+    authors: {'ET_Torment': 1}  dates: 2017-09-08 .. 2017-09-08
+1x  'Dogwood Lavaflow w/ 30mm Black Mag synth'
+    authors: {'ET_Torment': 1}  dates: 2017-09-18 .. 2017-09-18
+1x  'Dogwood Lava Flow w/ 30mm BlackMag'
+    authors: {'ET_Torment': 1}  dates: 2017-12-20 .. 2017-12-20
+1x  'Grizzly Bay 26mm Black mag'
+    authors: {'EavestheGiant': 1}  dates: 2018-12-26 .. 2018-12-26
+1x  '30mm black Maggard synth in a Dogwood LavaFlow handle'
+    authors: {'ET_Torment': 1}  dates: 2019-01-17 .. 2019-01-17
+1x  'Dogwood Lavaflow w/ 30mm black Maggard synth'
+    authors: {'ET_Torment': 1}  dates: 2019-01-30 .. 2019-01-30
+1x  'Grizzly Bay Black Mag'
+    authors: {'EavestheGiant': 1}  dates: 2019-11-07 .. 2019-11-07
+1x  'Black Maggard Synthetic'
+    authors: {'wonkynonce': 1}  dates: 2020-04-26 .. 2020-04-26
+1x  'Dogwood LavaFlow w/ 28mm BlackMag synth'
+    authors: {'ET_Torment': 1}  dates: 2020-04-28 .. 2020-04-28
+1x  'Wildwest Brushworks Creamsicle - 24mm black mag'
+    authors: {'EavestheGiant': 1}  dates: 2020-06-13 .. 2020-06-13
+
+=== EavestheGiant black-mag rows: notes mentioning the knot ===
+  2018-01-29: 'Jan. 29, 2018 - SOTD - DoA**\n-\n-\n-\n-\n-\n-\nRough shave, I didn&#39;t hydrate it enough. I swapped the knot out so I&#39;ll need to get used to that before I&#39;ve got dialed in lathers I imagine. Stuff still performed good and smelled awesome.'
+  2019-06-09: 'June 9, 2019 - SotD - Dance of Agrumes\n*\n*\n*\n*\n*\n*\n*\nThis is my end all be all shave. I freaking love the donkey milk soap base. It&#39;s absolutely my top soap. It performs do damn well, particularly while I use a synthetic brush. I love this scent, it&#39;s my favorite from Wholly Kaw. The spice a'
+  2019-12-19: 'Dec. 19, 2019 - SotD - Puzzle 2019**\nThis was my first shave with the puzzle 2019. It was also my first shave with milk steak. All around it went pretty good. I&#39;m not sure I liked using a synthetic with milk steak though, I had to load that thing with water forever. I&#39;ve got some ideas for a'
+  2020-06-13: 'June 13, 2020 - Lather Games Day 13**\nWorks sucks, because it&#39;s my second week back after being off for a month and a half and it was awesome (corona aside). I had a GREAT shave today. I got to use my first Maggard Razors soap and I was very surprised. The performance was great! Not sure how I&#'
+
+=== all notes-field black-mag rows (any author) ===
+  elSchiz 2016-06-07: brush='Semogue 620' notes='[Tallow Tuesday](https://imgur.com/lrosq4j)\n*\n*\n*\n*\nSoapy Bathman Black Magic was a gift from my wife when I got into WS. With very little reviews at the time I had to evaluate this artisan soap completely on my own. The scent from the description is'
+  ET_Torment 2017-08-15: brush='Dogwood Lavaflow w/ 30mm Black Mag' notes="Last night's SOTE:\nI got my new Dogwood Lavaflow in the mail yesterday and I could hardly wait for the evening to arrive so I could get to shaving.\nNeedless to say the handle is gorgeous and the details held within it are really amazing.  It sure is "
+  greatblackowl 2017-11-10: brush='Maggard B&W 22mm' notes='2017-11-10\n[New Brush!](https://imgur.com/eHlYF4u)\n*\n*\n*\nGiving my old brush to my toddler so he can pretend to shave while I shave. I got the Black Mag in 22mm to replace it, and it is very nice! Somewhat softer on the face than the Plissoft I was u'
+  praise_the_fireborn 2017-12-21: brush='M&F Finest 2XL Ivory' notes="Black Magic**\nI had a perfect shave. This stuff is ridiculously good. I truly didn't need a post shave but damn it felt good. Props to/u/Huckleberryking for sending me this sampler. Im going to order me some mango goodness soon :)"
+  eaterofworld 2018-01-30: brush='28mm Dogwood Handcrafts Seascape/Starscape(?) synthetic' notes="SOTD: 1/30/18**\n-\n-\n-\n-\n-\n-\nIt's been 7 months but I finally got a knot in the Dogwood brush handle I got in the Summer Secret Santa. I'm not sure which handle I have. Thought it was a Starscape at first, but it also looks like the updated Seascape ."
+  Ythin 2018-05-09: brush='C&amp;R/Declaration Collab 30mm' notes='May 9, 2018**\n-\n-\n-\n-\n-\n-\n-\nWidespread dense fog, mainly before 8am. Otherwise, cloudy through mid morning, then gradual clearing, with a high near 61. Calm wind becoming east around 5 mph in the afternoon.  High tide at 7:28 this evening.\nNice shave'
+  purple_ombudsman 2020-01-03: brush='Edwin Jagger Black Anodized Aluminum Travel (Synthetic)' notes='[Jan. 3, 2020 - Travel Trial](https://imgur.com/a/sd0agXy)**\nI&#39;m back to living in two cities again next week for work, so decided to give all the travel stuff I bought over the holidays a run. It worked really, really well. The Stirling dog bowl'
+  Aresmsu 2020-03-30: brush='Brad Sears Arley 28mm' notes="[SOTD 3.30.2020](https://imgur.com/a/66Vtz8j)\nNot a glamorous shave today as I pulled out a few samples. I've used two other soaps from Shannon's Soaps and I find them to be excellent underrated performers. I have a full tub of Silk Pajamas that I've"
+  diverareyouok 2020-06-14: brush='Custom-made (by me) black palm wood handle with 24mm Oumobrush Silk SHD High Mountain White knot' notes='[SOTD - June 14th - Chat’s Choice ](https://imgur.com/gallery/CsGOKWX)\nOH MAN. Stacking items?! How could you have known?! u/Tonality (and the rest of you) should be prepared to be amazed. I stacked once last year when I was living in the Philippines'
+  scribe__ 2020-07-26: brush='Maggard 24mm Marble Synthetic' notes='[**July 26, 2020**](https://youtu.be/ascfjJXDWjo)\nThe label for *Northern Elixir* reminds me heavily of Black Mages from Final Fantasy. Being a Final Fantasy fan boy, obviously I had to get this soap. On top of that, Noble Otter is just fantastic to '
+  PhilosphicalZombie 2020-11-23: brush="Stirling -Lil' Brudder, 22 mm (Synthetic) [Link](https://www.stirlingsoap.com/products/synthetic-shave-brush-22mm-x-51mm-lil-brudder)" notes='2020-11-23 SOTD\nFirst time using a Treet blade.  It did fine.  Want to see how it does on a second use.  Some blades are better after that first run is over.\nBlack Magic (Green) is a clone of Proraso Green and is put out for the barber shop supply ma'
+  [deleted] 2021-01-31: brush='PAA The Starcraft 24mm Synthetic Brush' notes='SOTD 1/31/2021\nThis could eventually dethrone Rawr as my favorite NO set, I burst into happiness everytime I use it. The way the strawberry, vanilla, and bergamot blend together underneath heavy tea leaves is nothing short of black magic. Feeling lik'
+  SirKravsALot 2021-06-30: brush='Yaqi Sagrada Familia Tuxedo 24 mm' notes="[June 30, 2021](http://imgur.com/a/JD2sedS)\nWow, what an experience! Thank you to the others who competed with me, the judges who put up with our crap, and the artisans who provided us with these amazing products and experiences. I'm very thankful to"
+  InfernalInternal 2021-07-20: brush='Dogwood Handcrafts Valley of Ashes 28mm Timberwolf' notes="[July 20, 2021 - 4-piece, 4 times, 4 the win](https://imgur.com/a/qBAdkvq)**\nI've concluded this razor has some black magic in it. I don't know what it is, or how u/VisceralWatch did it, but each day it's successively gotten better (it certainly woul"
+  djundjila 2022-04-21: brush='Zenith 505CB SE' notes='British themes have become somewhat of a leitmotiv in my SOTDs recently, and I happily jumped on the opportunity to bring out my pretty Darwin Hollow Ground Safety Razor again. Today, my favourite tea scented software is *Cheshire* (Even though tea d'
+  ginopono 2022-06-07: brush='Maggard Synthetic #BICOLOR' notes="[June 7, 2022 - r/wetshaving Exclusive](https://i.imgur.com/dEwJ03n.jpg)**\nOff the bat, I feel like I should disclaim that none of the below, while fulfilling the **challenge**, was influenced thereby.\nFirst off, I'd like to extend thanks to u/Semaj3"
+  loudmusicboy 2022-08-17: brush='Semogue 610 Boar' notes='[Aug. 17, 2022 - Austere August 17- Hoggin All The Raw Wisdom of the Gems](https://imgur.com/a/3cE7imu)**\n\\#GEMsofWisdom  WTG/XTG/Buff it up.  This blade felt a bit uncomfortable for the first couple of strokes and then it settled in and I got a bett'
+  Teufelskraft 2023-03-01: brush='Zenith r/wetshaving MOAR BOAR 31 mm boar brush' notes="01.03.2023** - *MOARch ör Die: Birthday edition*\nIt's my 29th birthday and the start of Stirling MOARCH MADNESS! Can't say that I've been more enthusiastic about a birthday shave before.\nI went with a cool drink to celebrate today: Gin Tonic on the r"
+  Teufelskraft 2023-03-12: brush='Zenith [r/wetshaving](https://www.reddit.com/r/wetshaving) MOAR BOAR 31 mm boar brush' notes="12.03.2023** - *yet another Sunday shave*\nQuick Sunday evening head + face shave since I'll have no time to shave in the morning anyways. Starting my internship in mobile care/ambulant nursing tomorrow and there's only early shifts...\nI see almost no"
+  djundjila 2023-03-22: brush='Zenith r/Wetshaving exclusive MOAR BOAR (31 mm × 57 mm bleached boar)' notes="A u/gcgallant-themed shave with his Heljestrand MK Nº 31. I had mistakenly thought that the MK Nº 31 is the full hollow version of the half hollow MK Nº 10 (which is the Heljestrand I own) but now upon picking up the former, I've noticed the consider"
+  loudmusicboy 2023-07-01: brush='Semogue 610 #SMOLL' notes="[Lather Games Day 1- Let's Fuckin' Go!](https://imgur.com/a/Un69g1O)**\nBonjour! Hola! Shalom! Welcome back to the month of insanity known as the Lather Games.\nMacDuff's is a new soap company for me and since Prairie Rumrunner is their Bay Rum adjacen"
+  loudmusicboy 2023-07-05: brush='Shore Shave 26mm Motherlode' notes='[Lather Games Day 5- Canned Shave Goop Day AKA Djudges Revenge Day](https://imgur.com/a/wm67Lzk)**\nForget what I said about Almonday because TODAY is the day I was least looking forward to.  Last year I think I dodged the bullet with this day by usin'
+  Old_Hiker 2024-12-09: brush='Omega 10049' notes="December 9, 2024**\nI swear...soap sticks are black magic. I rub it on my face and work it with a brush and it just keeps multiplying. I was bummed when Palmolive discontinued the soap sticks. It's nothing to write home about next to a good artisan so"
+  PhilosphicalZombie 2025-10-28: brush='Semogue - [Pharos-C3](https://imgur.com/vKkMupD), Black Horse Hair 21mm, Ocean Green Beechwood' notes='2025-10-28 In Search of Week: The Voodoo King, Stereotypes, Cinema and Non P-Zombies.**\nIn Search of:**  Was an American syndicated televisions series which ran from 1977 - 1982 hosted by Leonard Nimoy - searching for *"Lost civilizations, extraterre'
+  loudmusicboy 2026-06-23: brush='AP Shave Co \'Deep Blue" w/26mm G5C' notes="June 23, 2026**\nI don't know what kind of black magic Stirling uses in their soap-making process, but clearly they make their soaps in a manner  to dishearten the folks who decide on a whim to kill a tub.  Sometimes I feel like Stirling tubs are bott"
+
+=== EavestheGiant: all his brush strings 2018-2019 mentioning WWBW/Dreamsicle/Creamsicle ===
+EavestheGiant total rows: 357
+  92x 'Semogue 1250'
+  56x 'Wild West Dreamsicle 24mm black mag'
+  48x 'Dogwood 24mm APLuxury'
+  36x 'Maggard 24mm Synthetic'
+  18x 'Wildwest Creamsicle 26mm Black Mag'
+  16x 'Omega 10049'
+  16x 'Semogue 610'
+  8x 'Wild West Bearcat 26mm maggard shd badger'
+  7x 'Razorock 26mm synthetic'
+  6x 'RazoRock Plissoft 26MM Synthetic'
+  6x 'DG Tropical B9a'
+  5x 'Wildwest Creamsicle 24mm Tuxedo'
+  4x 'Wild West Dreamsicle 24mm Black mag'
+  4x 'Omega Pro 10049'
+  3x 'RazoRock Plissoft 26mm'

@@ -1,0 +1,111 @@
+# Evidence note — Run 2026-12-26 ~05:06 CST — (1119) TFS Wayback CDX retry RESOLVED as a negative; (1142) HMR renewal-cycle check CONFIRMED; watches
+
+## (1119) TFS Wayback CDX retry — RESOLVED as a NEGATIVE (no usable capture exists)
+
+Thread: Wayback CDX retry for a tcheonfungsing.com 80th capture, now that IA is
+back (CDX worked for the Raptor listing wildcard in the 03:06 run).
+
+Queries, all 2026-12-26 ~05:08 CST (11:08 UTC), sandbox curl to
+web.archive.org/cdx/search/cdx:
+1. `url=tcheonfungsing.com&fl=timestamp,original,statuscode,mimetype
+   &filter=statuscode:200&collapse=digest` → exactly ONE row:
+   `20241116152304 https://www.tcheonfungsing.com/ 200 text/html`
+   (cdx_tfs_home.json).
+2. `url=tcheonfungsing.com/*` (no filter, no collapse) → exactly TWO rows:
+   the Nov 16, 2024 home 200 + `20250714175711 http://tcheonfungsing.com/
+   - warc/revisit` (no payload by definition) (cdx_tfs_all_nofilter.json).
+   No 80th product page, no subpage, no other capture exists in the archive.
+3. `url=tcheonfungsing.it/*&filter=statuscode:200&collapse=digest` → `[]`
+   (cdx_tfs_it.json). The .it domain was never captured.
+4. Snapshot fetch of the one 200 capture,
+   `web/20241116152304id_/https://www.tcheonfungsing.com/` → 114-byte HTML
+   shell only: `<script>window.onload=function(){window.location.href="/lander"}</script>`
+   (tfs_home_20241116.html.gz — saved as-is; it is an HTML document, not gzip).
+   The capture holds no readable page content. A plain-URL (non-id_) retry
+   failed on IA flapping (curl exit 52, empty reply) — a transport failure,
+   not a content verdict; not re-tried, because the capture predates the 80th
+   launch (2025) and could not carry 80th content anyway.
+
+VERDICT: (1119) RESOLVED — the Wayback route is EXHAUSTED, not merely
+blocked. The archive holds no capture of any TFS maker page beyond a
+content-free Nov 2024 home-page shell, and no 80th page was ever captured.
+The maker-published 80th pyramid/INCI stays unpinned; remaining routes are
+only DNS restoration of tcheonfungsing.com or a corrected official URL
+surfacing. The (1118) DNS-dead verdict stands; do NOT cite a maker pyramid.
+
+## (1142) HMR renewal-cycle check — CONFIRMED [catalog]
+
+Thread: if the HMR listing was created Jul 18, 2025, the next auto-renewal
+falls ~Nov 18, 2025; a later listing-page capture showing a new "Listed on"
+~Nov 18 would confirm the c1140 renewal reading for HMR too.
+
+CDX, sandbox curl (IA back; first attempt exit 52, retry succeeded):
+`url=etsy.com/listing/4337404143*&fl=timestamp,original,statuscode,mimetype
+&filter=statuscode:200&collapse=digest` → 6 rows (cdx_hmr.json):
+- 20250819062831 canonical (already read c1128: "Listed on Jul 18, 2025")
+- 20250913160149 canonical
+- 20250916043358 canonical
+- 20251211163546 canonical
+- 20250917140529 referral variant (?frs=1&sts=1&logging_key=...)
+- 20250917142139 referral variant (?utm_source=OpenGraph...)
+
+Snapshot fetches (curl -sL + id_ suffix + gunzip):
+- Sep 16, 2025 (20250916043358): 503,195 bytes — "Listed on Jul 18, 2025"
+  (×3), $65.99, InStock. (hmr_20250916.html + .gz)
+- Dec 11, 2025 (20251211163546): 477,085 bytes — "Listed on Nov 19, 2025"
+  (×3), $65.99, InStock. (hmr_20251211.html + .gz)
+
+CONFIRMED: the same listing (same ID, same price, same copy, continuous
+InStock) changed its public "Listed on" date from Jul 18, 2025 to
+Nov 19, 2025 between the Sep 16 and Dec 11 captures — 124 days later,
+i.e. the 4-month Etsy auto-renewal cadence (Jul 18 + 4 months = Nov 18;
+Nov 19 is one day later, consistent with renewal processing). The c1140
+renewal reading now holds for BOTH RDC loose-knot listings (Raptor:
+Sep 9, 2025 renewal; HMR: Nov 19, 2025 renewal). Consequence for (1132):
+the HMR creation pin is now "creation ON OR BEFORE Jul 18, 2025" with Jul 18
+still the most likely creation (first dataset use Jul 28, 2025; 4.3B ID
+series; zero earlier strings) — but the alternative reading (creation
+~Mar 2025 with Jul 18 itself a renewal) is no longer just theoretical:
+it is the same mechanism, one cycle earlier. The Jul-18-most-likely call
+stands on the dataset/ID evidence, not on the "Listed on" date.
+Method note: the first CDX attempt in this run failed (curl exit 52) while
+the retry minutes later succeeded — IA flaps; a single exit-52 is never a
+zero. The Sep 13 capture was not fetched (Sep 16 covers the same window).
+
+## Standing watches — B&M / CL / WWBW NO CHANGE; Stirling UNCHECKED (bot wall)
+
+c1146_fetch_watches.py + c1146_watchdiff.py/.txt; OLD = c1140 feeds.
+- (478) B&M: 90 products / 43 any-avail / 41 all-avail, zero flips. Spot:
+  Spice splash out $24.99; Seville splash out $24.99; Seville balm in
+  $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49;
+  Lavanille sample in $3.99.
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz (samples
+  $4/$5).
+- WWBW: 118 products / 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1: UNCHECKED this run — urllib IncompleteRead, then
+  curl returned the 403 "Verifying your connection..." challenge page
+  (saved as st_p1_botwall.html, 12,840 bytes), same wall as c1128. NOT a
+  delist. Last-good feed c1140 (Dec 26 03:06): 250 p1 / 240 any-avail /
+  239 all-avail; (1101) BF2026 bath from that feed: Liguria/Verbena/
+  Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence
+  out.
+- Method note: the sed copy of the c1140 watchdiff replaced BOTH OLD and
+  NEW paths with c1146 (same error class as c1128/c1140); caught by
+  reading the OLD=/NEW= lines and fixed (OLD=c1140) before citing.
+  Always verify them in a copied watchdiff.
+
+## Dataset
+
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.
+
+## Files in this folder
+
+- c1146_cdx_retries_2026-12-26_evidence.txt (this note)
+- cdx_tfs_home.json, cdx_tfs_all.json, cdx_tfs_all_nofilter.json,
+  cdx_tfs_it.json, tfs_home_20241116.html.gz
+- cdx_hmr.json, hmr_20250916.html + .gz, hmr_20251211.html + .gz
+- c1146_fetch_watches.py, c1146_watchdiff.py, c1146_watchdiff.txt,
+  st_p1_botwall.html, watches/bm_products.json + cl_products.json +
+  wwbw_products.json (no st_p1.json — bot wall, see above)

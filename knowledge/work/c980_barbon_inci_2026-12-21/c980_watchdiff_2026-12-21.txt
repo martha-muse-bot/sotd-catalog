@@ -1,0 +1,46 @@
+fetch https://www.barristerandmann.com/products.json?limit=250 -> watches/bm_products_2026-12-21_04.json HTTP 200
+fetch https://chatillonlux.com/products.json?limit=250 -> watches/cl_products_2026-12-21_04.json HTTP 200
+fetch https://www.stirlingsoap.com/products.json?limit=250&page=1 -> watches/st_p1_products_2026-12-21_04.json HTTP 200
+fetch https://www.stirlingsoap.com/products.json?limit=250&page=2 -> watches/st_p2_products_2026-12-21_04.json HTTP 200
+fetch https://www.stirlingsoap.com/products.json?limit=250&page=3 -> watches/st_p3_products_2026-12-21_04.json HTTP 200
+fetch https://www.stirlingsoap.com/products.json?limit=250&page=4 -> watches/st_p4_products_2026-12-21_04.json HTTP 200
+fetch https://www.stirlingsoap.com/pages/scent-descriptions -> watches/c980_scent_desc.html HTTP 200
+== B&M (478) ==
+B&M: old 90 new 90; any-avail 44->44
+  added: []
+  removed: []
+== CL (e) ==
+CL: old 12 new 12; any-avail 12->12
+  added: []
+  removed: []
+== Stirling (756) ==
+Stirling: old 850 new 850; any-avail 817->817
+  added: []
+  removed: []
+== spot checks ==
+  B&M barristers-reserve-spice-aftershave-splash: sold out
+  B&M seville-aftershave: sold out
+  B&M ubrique-aftershave-splash: AVAILABLE
+  Stirling goron-spice-shave-soap: MISSING
+  Stirling goron-spice-aftershave-splash: MISSING
+  Stirling goron-spice-balm: MISSING
+  Stirling goron-spice-eau-de-toilette: MISSING
+  Stirling goron-spice-bath-soap: sold out
+  Stirling northumbria-shave-soap: MISSING
+  Stirling lampasas-shave-soap: MISSING
+  Stirling eggnog-aftershave-splash: AVAILABLE
+  Stirling eggnog-shave-soap: AVAILABLE
+  Stirling sb-129-eau-de-toilette: AVAILABLE
+  Stirling sb-129-shave-soap: MISSING
+  Stirling sb-129-aftershave-splash: MISSING
+  Stirling the-fresher-solid-cologne: AVAILABLE
+== CL TBD titles ==
+  admiral-eau-de-toilette: Admiral Eau de Toilette - To Be Discontinued avail=True
+  cant-stand-the-rain-eau-de-toilette: Can't Stand the Rain Eau de Toilette - To Be Discontinued avail=True
+  envoi-eau-de-toilette: Envoi Eau de Toilette - To Be Discontinued avail=True
+  sunrise-on-lasalle-eau-de-toilette: Sunrise on LaSalle Eau de Toilette - To Be Discontinued avail=True
+== Stirling discontinued-tag set ==
+  7: ['arkadia-solid-cologne', 'campania-solid-cologne', 'dunshire-eau-de-toilette', 'eggnog-aftershave-splash', 'eggnog-shave-soap', 'ozark-mountain-solid-cologne', 'the-fresher-solid-cologne']
+== Scent descriptions ==
+  old: 615261 chars, stamp=11/14/2025
+  new: 617248 chars, stamp=11/14/2025

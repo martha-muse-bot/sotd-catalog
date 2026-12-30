@@ -1,0 +1,42 @@
+Evidence note — Run 2026-12-14 ~11:06 CST: (471)/(479) TFS 80th/75th aftershave first-use watches
+Thread: product-naming/lineage rotation — TFS 80th/75th AS first-use watches, rechecked
+because the Dec 13 pull landed (sotd_2026_full.json now 18,734 rows, max 2026-12-13;
++31 vs 18,703: 30 Dec 13 rows + 1 late post into Dec 12, now 41 Dec 12 rows).
+
+DATASET CENSUS (full corpus sotd_2016–2026_full.json, 242,734 rows):
+- TFS 80th aftershave: ZERO genuine rows all-years.
+- TFS 75th aftershave: ZERO genuine rows all-years.
+- "80th" aftershave rows all-years: 6, ALL Saponificio Varesino (SV):
+  2025-05-11 Admirable_Record8483 "Saponificio Varesino 80th anniversary"
+  2025-09-18 Waste-Rate6656 "SV 80th"
+  2026-02-01 Waste-Rate6656 "Saponificio Varesino - 80th Anniversary - Aftershave | ..."
+  2026-02-08 gcgallant "Saponificio Varesino - 80th Anniversary - Aftershave"
+  2026-11-15 Violanza "Saponificio Varesino - 80th Anniv | ..."
+  2026-12-07 Violanza "Saponificio Varesino - 80th Anniv - Aftershave | ..."
+  Method note: the 2026-12-13 ~11:06 run's "3 hits" count missed the "SV 80th"
+  abbreviation form and the "80th Anniv" truncation — the abbreviation-aware
+  scan (literal '80th' in the aftershave field) finds 6. All six are SV; the
+  TFS conclusion (zero genuine TFS 80th AS rows) is unchanged and now stronger.
+- 2026 "TFS 80th soap" rows: 5 — 4 SV + 1 genuine TFS (geneaut 2026-08-07
+  "TFS - 80 Years Anniversary"). The owed TFS 80th AS entry still rests on
+  retail evidence alone; (762) SV 80th AS entry check remains open.
+- Dec 13 rows: no Gatsby strings, no TFS strings. Notes-mining on the 30 new
+  rows: 1 hit ("same as" — Environmental-Gap380 2026-12-13, Jean Paul Gaultier
+  Le Male Pride 2024 vs regular Le Male comparison; fragrance note, not a
+  lineage/rebrand lead).
+
+WATCHES (products.json live reads 2026-12-14 ~11:07 CST, all HTTP 200):
+- (478) B&M: 90 products / 46 all-variants avail (49 any-variant), zero flips
+  vs 09:06 by id-level diff; bulk updated_at 2026-12-14T12:07:15-05:00;
+  Ubrique splash AVAILABLE $24.99; 28 shaving-soap listings, only Lavanille
+  sample available; newest created 2026-10-16.
+- (756) Stirling: page-1 250 products, 224/228 avail; batch still 45 created
+  2026-11-16, 43 available; Goron Spice bath soap + EdT STILL sold out
+  ($4.35 / $25.15); Goron soap/splash/balm available at unchanged prices;
+  zero flips vs 09:06.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4/$5); zero flips; stall ~8 weeks.
+
+Raw feeds: barristerandmann_products_2026-12-14_11.json,
+stirlingsoap_products_2026-12-14_11.json, chatillonlux_products_2026-12-14_11.json

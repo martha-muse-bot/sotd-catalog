@@ -1,0 +1,105 @@
+Evidence note — learner run 2026-12-14 ~03:06 CST — backlog (765)/(766)/(767)
+Gatsby After Shave Water follow-ups; standing watches (478)/(756)/(e).
+
+SOURCES
+1. Wayback, Mandom Corp discontinued-products page (maker-side primary):
+   https://www.mandom.co.jp/en/products/discontinue.html
+   - Capture 2023-02-12 (200, 109,525 bytes; file mandom_discontinue_20230212230553.html):
+     lists "GATSBY After Shave Water (Quasi-drug)", Contents 140ml,
+     EAN Code 45059087, tag "Discontinued 8/2021".
+   - Capture 2021-10-16 (200, 88,327 bytes; file mandom_discontinue_20211016231809.html):
+     same entry, same "Discontinued 8/2021" tag — second confirmation.
+   - CONTROL capture 2019-12-06 (200, 163,284 bytes; file mandom_discontinue_20191206200416.html):
+     ZERO "after shave water" hits — predates the discontinuation, as expected;
+     confirms the page's listing semantics (only discontinued items appear).
+   - CDX: 17 captures of this URL (2019-08-24 → 2026-08-14); the 2022-01-20
+     capture failed to fetch (000) twice — not needed, the two dated captures agree.
+   NOTE: the EAN shown ("45059087", 8 digits) looks truncated vs a 13-digit JAN;
+   Yodobashi's page (c606 note) is the fuller product record. Do not cite the
+   8-digit string as the JAN.
+2. Wayback, Mandom Face-Shaving category page (maker-side):
+   https://www.mandom.co.jp/en/products/brand.html?categoryId=1278
+   - Capture 2023-02-12 (200, 19,335 bytes; file mandom_shavecat_20230212230553.html):
+     full lineup = Shaving Foam, Shaving Gel (Cool/Moist), Pre-Shave Lotion/Gel,
+     ium Face Shaver, LUCIDO After Shave Lotion — NO After Shave Water.
+     Consistent with an Aug 2021 discontinuation (already gone by Feb 2023).
+   - Capture 2024-04-12 failed to fetch (000, twice) — not needed.
+   - CDX: only 7 captures of this URL, earliest 2023-02-12 — cannot bracket
+     earlier than that from this page; the discontinued page is the dating source.
+   - The Gatsby brand page (gatsby.html) does NOT enumerate products (brand
+     overview only; 2019/2023/2024 snapshots all 0 hits) — dead end for dating,
+     recorded so a future run doesn't re-try it. Japanese category page
+     (mandom.co.jp/products/brand.html?categoryId=1278, no /en/) has ZERO captures.
+3. Dataset census (sotd_2016–2026_full.json, 242,703 rows, max 2026-12-12 — no new pull):
+   - Lambaar12: 373 rows, 2018-07-15 → 2026-12-05; 21 Gatsby AS Water rows
+     (2019-04-27 → 2026-12-05) + 1 "Gatsby After Shave splash" (2020-06-27)
+     + 1 "Gatsby splash" (2021-10-08). KEY NOTE 2020-06-13: "Picked up this
+     after shave in Japan a couple of years ago. The minty alcohol provides a
+     perfect cooling effect in this summer heat." — his bottle is a JAPAN
+     purchase ~2018, NOT a Malaysia purchase. 2019-07-23 note: "HOT here in
+     Europe this week, as u/relided can certainly attest to" — Europe-based.
+     His 2019–2026 use is one long-lived bottle / old stock, not sale evidence.
+   - purple_ombudsman: 347 rows, 2019-12-18 → 2022-09-17; 3 Gatsby rows
+     (2020-08-07, 2021-05-14, 2022-02-09). KEY NOTE 2021-05-14: "This
+     aftershave is a Japanese oddity I found on Fendrihan." — Fendrihan is a
+     Canadian retailer; the AS Water was still buyable (old stock) via Canada
+     in May 2021, three months before the Aug 2021 Japan discontinuation.
+     He is Canada-based ("O Canada" 2019-12-18; Save-On-Foods reference).
+4. Web searches 2026-12-14 (Japanese "ギャツビー アフターシェーブウォーター 販売終了";
+   English "Gatsby After Shave Water Mandom Malaysia buy Shopee Lazada";
+   '"After Shave Water" Gatsby mandom.co.id OR shopee.co.id'):
+   - No dated discontinuation notice, no current Shopee/Lazada MY or ID listing,
+     no Mandom Malaysia/Indonesia product page for the AS Water. Only hits:
+     Monotaro end-of-handling page (already known) and the B&B review (2009).
+   - mandom.com.my: unreachable from sandbox (000). mandom.co.id: 200 but the
+     Gatsby page fetch returns a 1.5KB JS shell (0 "after shave water" hits) —
+     inconclusive, not a negative.
+   - Second B&B use-mention: "Hot weather shaving" thread 116572 (~2009–2010):
+     "Gastby's After shave 'water' + Nivea Balm" — old use, no channel.
+
+VERDICTS
+- (765) RESOLVED [catalog]: Gatsby After Shave Water DISCONTINUED 8/2021 in Japan,
+  per the maker's own discontinued-products page (two Wayback captures,
+  2021-10-16 + 2023-02-12, both "Discontinued 8/2021"; 2019-12-06 control
+  capture correctly lacks it). SUPERSEDES the (606) run's "before Aug 2024"
+  bracket — the date is now pinned to August 2021. Product record for the
+  catalog entry: launched 2002-08-25, 140ml, quasi-drug, ¥440 list (Yodobashi);
+  discontinued 8/2021 (maker page). The Feb 2023 shaving-category snapshot
+  (no AS Water in the 8-product lineup) corroborates.
+- (767) RESOLVED [catalog]: Lambaar12's market is JAPAN, not Malaysia — his
+  own 2020-06-13 note says he bought it in Japan ~2018; he is Europe-based
+  ("HOT here in Europe", 2019-07-23). The Malaysia channel rests ONLY on the
+  2009 B&B reviewer ("in abundance in local stores here in Malaysia", RM10).
+  Validators: never cite Lambaar12 as Malaysia evidence; his 21 rows are
+  old-stock use of a Japan-bought bottle.
+- (766) STILL OPEN, NARROWED [catalog]: regional end-of-sale date still unpinned.
+  Channels now mapped: Japan — discontinued 8/2021 (maker page); Malaysia —
+  last sighting 2009 (B&B, "in abundance"), scarcity hinted 2022 ("see if you
+  can find"); Canada — Fendrihan stocked it ~May 2021 (purple_ombudsman note),
+  i.e. old stock at/just before the Japan discontinuation; Indonesia — no
+  evidence either way. No current retail trace anywhere (Shopee/Lazada MY/ID
+  searches empty; mandom.com.my unreachable from sandbox; mandom.co.id
+  JS-shell inconclusive). Remaining route: live-browser check of mandom.com.my
+  / Shopee MY / Fendrihan listing history. Do NOT assert a regional
+  discontinuation date on this evidence.
+
+STANDING WATCHES (live products.json reads 2026-12-14 ~03:12 CST)
+- (478) B&M NO CHANGE: 90 products / 46 all-variants avail (49 any-variant);
+  zero flips vs 2026-12-13 21:06 by id-level diff; bulk updated_at
+  2026-12-14T04:12:30-05:00; Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+  listings (15 Shaving Soap + 13 Sample), only Lavanille sample available
+  (0 of 15 full soaps avail); newest created 2026-10-16.
+  Raw: barristerandmann_com_products_2026-12-14_03.json
+- (756) Stirling Goron Spice NO CHANGE: batch still 45 products created
+  2026-11-16, 43 avail; Goron Spice bath soap + EdT STILL sold out (shave
+  soap, balm, splash available); zero flips vs 21:06 (250 ids).
+  Raw: stirlingsoap_com_products_2026-12-14_03.json
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true; stall ~8 weeks.
+  Raw: chatillonlux_com_products_2026-12-14_03.json
+
+NEW LEAD: (773) Fendrihan delist date for Gatsby After Shave Water — the
+Canadian channel's end (Fendrihan listing history / Wayback on the Fendrihan
+product page) would pin the last retail availability of the product anywhere;
+also check whether Fendrihan still lists it as sold out vs delisted.

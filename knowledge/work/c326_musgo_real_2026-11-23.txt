@@ -1,0 +1,163 @@
+Musgo Real (Claus Porto / Ach Brito) — learner run 2026-11-23 ~03:06 CST
+Thread: (c4-narrow-326) Orange Amber cream owed + Oak Moss / Spiced Citrus cream check;
+(c4-narrow-327) Classic 125g "Shaving Soap" format; plus (c4-narrow-342)/(343) close-out
+(Trumper Almond cream + Lime alias gap — validator action verified this run).
+
+DATASET CENSUS (full corpus, sotd_2016-2026_full.json, 241,569 rows, max 2026-11-21)
+- 84 Musgo rows total (all fields). Soap-field strings (routing via matches.soap.id,
+  matched_2016-2026.json, excluding llm variants):
+  - 'Musgo Real Orange Amber Cream' x7 -> soap/musgo-real-classic-scent (MIS-ROUTE)
+    ALL starzzzzzz74, 2023-04-05..2023-10-18. Notes confirm tube shaving cream
+    ("First time with a tube of Musgo Real - Orange Amber shaving cream").
+  - 'Musgo Real - Classic Scent' x3 -> soap/musgo-real-classic-scent (correct)
+  - 'Musgo Real - Classic Scent cream' x1, 'Musgo Real cream' x2, 'Musgo Real
+    Shaving Cream' x1, 'Musgo Real - Shaving Cream' x1, 'Musgo Real - Original'
+    x2, 'Musgo Real - Original cream' x1, 'Musgo Real - Original Scent cream' x1,
+    'Musgo Real' x1, 'Musgo Real Classic' x1, '[Musgo Real - Classic Scent -
+    Shaving Cream](fragrantica...)' x1 -> all soap/musgo-real-classic-scent.
+  - 'Claus Porto - Musgo Real - Cream' x2 (frankieIVfingers 2024) -> Classic
+    (bare cream, no scent; loose default to Classic — the original scent).
+  - 'Musgo Real Spiced Citrus' x2 + 'Musgo Real spiced citrus' x1 + URL-linked
+    Royal Shave 'Musgo Real Spiced Citrus' x1 -> unverified/soap/musgo-real-spiced-citrus.
+  - 'Musgo Real Porto Citrus Spice shaving cream' x1 (ACMEanvils 2016-06-04) ->
+    soap/musgo-real-classic-scent (MIS-ROUTE; Spiced Citrus garble, lead-level fold).
+  - 'Musgo Oakmoss in a tube | 15' x1 (silentisdeath 2016-06-15) ->
+    unverified/soap/15 (P-25 split artifact: "| 15" is a price annotation;
+    the "15" half became a cluster. Never a product.)
+  - 'Musgo Real – Orange' x1 (partyman97_3 2023-09-11, Sample September:
+    "Used the Musgo Real Orange this morning... lathers great") ->
+    unverified/soap/musgo-real (Orange Amber shorthand, sample).
+  - 'Musgo Real Mashup' x3 (partyman97_3 2024-06-23..25) -> unverified/soap/musgo-real.
+    Notes: "I put these all together" (sample use-up) — DIY MIX, NOT a product.
+  - 'Ach Brito - Musgo - Soap' x2 (frankieIVfingers 2024-02-08; brokenjaw622
+    2024-12-16: "That puck went right in the trash") + 'Ach Brito - Musgo' x1
+    (brokenjaw622 2024-06-28) -> unverified/soap/musgo-real. "Puck" = hard
+    shaving soap (Classic Scent, maker = Ach Brito parent company).
+- Fragrance field: 'Musgo Real No. 2' x3 (jesseix 2024-06-12, 2024-06-21,
+  2025-06-11) + 'Musgo Real- *No. 2* EDT' x1; 'Musgo Real No. 4: Lavender' x1
+  (hawns 2017-07-27). Aftershave field: 'Musgo Real Lime Basil' x3
+  (2017-2018, mpontiff/Aken42), 'Musgo Real Spiced Citrus' x1 (2017).
+
+CATALOG STATE (catalog.db, read 2026-11-23)
+- ONE verified Musgo entry: soap/musgo-real-classic-scent (brand Musgo Real,
+  product "Classic Scent"; evidence: Lorenzi retailer listing naming BOTH
+  "Musgo Real Shaving Cream Classic Scent in Tubo 100 ml" AND "Musgo Real
+  Shaving Soap Classic Scent 125 gr"). Aliases include bare-cream forms
+  ("Musgo Real cream", "Musgo Real Shaving Cream", "Musgo Real - Shaving
+  Cream") — these subset-match scented variants and cause the mis-routes.
+- Unverified clusters: soap/musgo-real-spiced-citrus (attested),
+  soap/musgo-real (corroborated, bare), soap/claus-porto-musgo-real-cream,
+  soap/musgo-oakmoss-in-a-tube-15, soap/musgo-real-mashup; aftershave
+  musgo-real-spiced-citrus / musgo-real-lime-basil / musgo-lime-basil;
+  fragrance musgo-real-no-2, musgo-real-no-4-lavender, musgo-real-cologne, etc.
+
+MAKER SITE (clausporto.com, live-browser read 2026-11-23 ~03:09-03:26 CST)
+- Current shaving-cream range = SIX scents, all 100ml, all in stock:
+  Classic Scent $32, Black Edition $38, Essentials $36, 1887 $36,
+  Puro Sangue $36, Alto Mar $36.
+  URLs: clausporto.com/en-us/products/shaving-cream-classic-scent,
+  /shaving-cream-black-edition, /musgo-real-shaving-cream-essentials,
+  /shaving-cream-1887, /shaving-cream-puro-sangue, /shaving-cream-alto-mar.
+- Orange Amber / Spiced Citrus / Oak Moss / Lime Basil: NOT FOUND at the maker
+  in any form — retired from the maker range (not current scents).
+- Shaving Soap Classic Scent: $26, "4,4 oz. Net wt. / 125g", in stock —
+  clausporto.com/en-us/products/shaving-soap-classic-scent. (327) RESOLVED:
+  the 125g IS a hard shaving soap.
+- Only cologne on the maker site: Classic Scent Cologne $85 (100ml).
+  NO No. 2 / No. 4 numbering anywhere on the maker site.
+
+RETAILER (Parfumerie Tresor, live-browser read same run; prices shown with
+"$" and no currency code — currency NOT asserted)
+- Orange Amber Shaving Cream: LISTED, 100ml, in stock (Add to cart active) —
+  parfumerietresor.com/product/orange-amber-shaving-cream/ — $268 as shown.
+  This is the primary-evidence route for the Orange Amber cream entry
+  (maker site no longer lists it).
+- Black Edition Shaving Cream: listed, 100ml, in stock ($380 as shown).
+- Classic Scent Shaving Cream: page exists but OUT OF STOCK at Tresor.
+- Spiced Citrus / Oak Moss / Lime Basil / 1887 shaving creams: NOT FOUND at
+  Tresor (absent from all 3 brand pages; pattern URLs 404).
+- Orange Amber Soap: 160g SOAP-ON-A-ROPE BODY SOAP ("BODY SOAP / 160g /
+  5.6 oz" on pack; cotton cord) — $178 as shown —
+  parfumerietresor.com/product/orange-amber-soap/. NOT a shaving soap.
+  (Correction: earlier guess of 190g was wrong; it is 160g.)
+- No Musgo Real shaving soap at Tresor (pattern URL 404).
+
+COLOGNE NUMBERING (legacy retailer naming, NOT maker naming)
+- Lorenzi (o-lorenzi.it, retailer, live in search 2026-11-23): "Musgo Real
+  Orange Amber Cologne N° 1", "Musgo Real No.2 Oak Moss Cologne",
+  "Musgo Real Agua de Colonia No.3 Spiced Citrus", "Colonia N 4".
+- B&B threads (2012-era): "Musgo Real #1 Orange Amber?" (thread 98822);
+  "First Splash Today Of Musgo Real #2 (Oak Moss)" (thread 303964).
+- Decode: No. 1 = Orange Amber, No. 2 = Oak Moss, No. 3 = Spiced Citrus,
+  No. 4 = Lavender. CORRECTION to this run's working hypothesis: No. 2 is
+  Oak Moss, NOT Orange Amber. jesseix's 'Musgo Real No. 2' fragrance rows
+  (2024-2025) = Oak Moss cologne (legacy stock); 'Musgo Real No. 4:
+  Lavender' = Lavender cologne.
+- Maker site carries NO numbering today — cite the numbering as legacy/
+  retailer naming only, never as a maker title.
+
+FIVE-SCENT 2012 LAUNCH (B&B thread 301912, "Musgo Real shaving cream in 5
+new scents coming soon", last edited Aug 12, 2012)
+- The five: Oak Moss, Lavender, Lime Basil, Spiced Citrus, Orange Amber
+  (plus the original Classic). Firsthand posts confirm all five as shaving
+  creams in 2012. Lime Basil and Lavender creams have ZERO dataset rows
+  and no current retail — historical only, NO entry owed.
+
+CURRENT-RANGE WATCH (zero dataset strings as of 2026-11-23)
+- Essentials, 1887, Puro Sangue, Alto Mar shaving creams (all $36, in stock
+  at the maker) — no entries owed until a dataset string appears.
+- 1887 notes (Niche Beauty): lemon/pink pepper/grapefruit; geranium/cistus/
+  patchouli; vetiver/ambergris/oak moss. Oak Moss survives only as an 1887
+  base note.
+
+VERDICTS [catalog]
+- (326) RESOLVED: Orange Amber cream entry OWED
+  (soap/musgo-real-orange-amber-shaving-cream, cream-suffixed per the
+  Eucris/Rose pattern); primary evidence = Tresor listing above. Creating
+  it should fix the 7 mis-routed starzzzzzz74 rows (same mechanism as the
+  GFT fix). 'Musgo Real – Orange' (partyman97_3) folds to it as
+  author-scoped shorthand.
+- Spiced Citrus cream entry OWED (soap/musgo-real-spiced-citrus-shaving-cream);
+  evidence = Royal Shave listing (2018 dataset URL) + Amazon listing
+  (top5best); retired from maker/Tresor. 4 rows currently on the unverified
+  cluster; 'Musgo Real Porto Citrus Spice shaving cream' folds lead-level.
+- Oak Moss cream entry OWED-but-thin (1 row, single author, 2016); evidence
+  = Amazon listing (top5best "Claus Porto Musgo Real Oak Moss Shave Cream
+  3.4oz"); retired. Validator call whether to create on 1 row.
+- (327) RESOLVED: 125g = hard shaving soap (maker page, 125g, $26, in
+  stock), distinct from the 160g soap-on-a-rope body soap. BUT the verified
+  soap/musgo-real-classic-scent entry is FORMAT-MIXED (cream-tube + hard-soap
+  evidence in one entry) — a split is OWED per the TOBS Sandalwood precedent
+  (c4-narrow-247): cream entry vs hard-soap entry. The Ach Brito puck rows
+  belong to the hard-soap side. Validator call.
+- Bare-cream alias trap: the Classic entry's "Musgo Real cream" /
+  "Musgo Real Shaving Cream" aliases subset-match scented variants
+  (Orange Amber x7, Porto Citrus Spice x1) to Classic. Same mechanism as
+  the Trumper Eucris trap (341). Creating the scent entries should fix the
+  routing; bare strings with no scent token stay loose-default to Classic
+  (the original scent) — P-15-style.
+- 'Musgo Real Mashup' = DIY sample mix, NEVER an entry.
+- 'Musgo Oakmoss in a tube | 15' -> the "| 15" half is a price annotation;
+  the unverified/soap/15 cluster is a P-25 split artifact, never a product.
+
+(342)/(343) CLOSE-OUT (verified this run, 2026-11-23)
+- (343) Almond cream: RESOLVED by validator action between the 01:06 run
+  and this run — verified soap/geo-f-trumper-almond-shaving-cream EXISTS
+  (created 2026-11-23, evidence: MASC + Ede & Ravenscroft). MASC page
+  re-read live this run: "Geo. F. Trumper Almond Shaving Cream",
+  75g tube $26 CAD / 200g jar $38 CAD, in stock; page also states
+  "Available at MASC in both Shaving Cream and Hard Shaving Soap."
+  Census re-run found 7 cream rows (not 6 — + iamhonestlylying 2024-06-12).
+  Sibling soap/geo-f-trumper-almond ALSO created 2026-11-23 (hard soap;
+  evidence E&R refill + Fendrihan wooden-bowl soap; 2 hard-soap rows).
+  Naming followed the Eucris/Rose cream-suffixed pattern.
+- (342) Lime alias gap: RESOLVED — verified soap/geo-f-trumper-limes now
+  carries 'Geo F Trumper Lime' + 'Géo F. Trumper Lime' (decision dated
+  2026-11-23, "Learner c4-narrow-341"). "Sandlewood"/"Cocont" folds remain
+  validator-side (author-scoped misspellings, recorded in the 01:06 run).
+
+WATCHES (dq suffix; fetch started 03:06 run — see learning_log for diff)
+NOTES-MINING: dataset unchanged (241,569 rows, max 2026-11-21); slice
+>= 2026-11-21 = 41 rows, 0 pattern hits. Next slice >= 2026-11-21.
+(340) GFT maker URL: live-browser result dispatched 2026-11-22 ~23:10 —
+STILL NOT LANDED as of this run; do not re-dispatch while possibly in flight.

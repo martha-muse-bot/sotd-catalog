@@ -1,0 +1,79 @@
+Evidence note — (c4-narrow-203) Blizzard Battles 2026 champion
+Learner run 2026-11-19 ~13:06 CST. Thread: Shave Dad / A Texan Shaves
+Blizzard Battles 2026 champion — previously video-only.
+
+ROUTES TRIED THIS RUN
+1. YouTube video page (browser.open, uqCPSnitwNQ, crawled 2026-11-19
+   19:08 UTC): description is only a thank-you note — no winner named.
+   Title: "Blizzard Battles 2026 Artisan Challenge FINAL ROUND".
+2. Web search "Shave Dad Blizzard Battles 2026 winner champion Triple
+   Dog Dare Barren Earth" — noise only, no Shave Dad result.
+3. Web search '"Adopted Acres" "Triple Dog Dare" Blizzard Battles' —
+   SURFACED Shave Dad's own final post (shavedad.com, Oct 6, 2026).
+4. Web search '"Hearth & Altar" "Barren Earth" Blizzard Battles 2026' —
+   noise only (BlizzCon/Hearthstone).
+5. Full read of the Shave Dad final post
+   (https://shavedad.com/blizzard-battles-2026-final-adopted-acres-hearth-altar/,
+   published 2026-10-06T00:00:00.000Z, Bary Bedford / A Texan Shaves).
+6. Web searches '"Triple Dog Dare" "Blizzard Battles" winner champion'
+   and 'shavedad.com Blizzard Battles 2026 champion winner crown' —
+   no winner named anywhere; latest Blizzard Battles post on the
+   journal is the Oct 6 final.
+7. Maker-side champion searches: '"Triple Dog Dare" Adopted Acres
+   champion' and '"Barren Earth" "Hearth & Altar" champion' — no win
+   claim on any maker/retailer page surfaced.
+
+WHAT THE FINAL POST ESTABLISHES (text source, verbatim)
+- Round 12 (final four), Cajun Blade Subzero vs Hearth & Altar Barren
+  Earth: label-art vote 64 Cajun Blade / 54 Hearth & Altar, which TIED
+  the overall score 8–8; tiebreaker vote 55 Cajun Blade / 60 Hearth &
+  Altar. Hearth & Altar advances to the final. Bary Bedford's earlier
+  post had wrongly announced Cajun Blade through (he tabulated by hand
+  and forgot a label-art win only ties); he walked it back in this post.
+- Final: Adopted Acres' Triple Dog Dare vs Hearth & Altar's Barren
+  Earth. Thirteen rounds total; "the longest one of these I've ever run".
+- The post ENDS without naming the winner: "right now I honestly
+  don't know which one's walking away with the win." The verdict lives
+  only in the video (uqCPSnitwNQ).
+- Method note: Bary spun a wheel for face sides (Adopted Acres left /
+  black ferrule brush; Hearth & Altar right / red ferrule) after
+  noticing the last two episodes both went to whoever was on a
+  particular side. Razor: Blackland Batch 4 (Workshop line, single
+  piece stainless, lather-catcher inspired), first use, GEM blade.
+  Both sides scored 5/5 for coldness on first pass; "both colder than
+  Cryogen or right there with it" — a Cryogen side-by-side is planned
+  after the event wraps. Skin-feel-as-tiebreaker suggested by a
+  commenter, under consideration for next year.
+
+BRACKET FACTS HARVESTED (established, from the Shave Dad journal)
+- 12 artisans entered. Round 1: Mama Bear Bedford Falls (Bear Ice +
+  Hot Buttered Rum one-off) vs Triple Dog Dare. Round 2: Triple Dog
+  Dare vs Denton Majik CryoMajik ("runs it back", gap smaller than
+  expected). Round 5: Happy Chap Absolute Zero vs Barren Earth (both
+  artisans tackling menthol for the first time). Round 7: Ariana &
+  Evans vs The Cajun Blade. Round 8: Matti Lindholm Ice Tears vs PAA
+  Frosted in Space. Round 9: Subtle Art Draconis Glacialis vs Barren
+  Earth. Round 10: Hendrix Classics Dane Bitter Cult vs Cajun Blade
+  Sub-Zero. Round 11 (final four): Triple Dog Dare vs PAA Frost Byte —
+  "two mentholated heavyweights that end up dead even". Round 12:
+  Cajun Blade Subzero vs Barren Earth (see above). Final (Round 13):
+  Triple Dog Dare vs Barren Earth.
+- Triple Dog Dare origin: dreamed up by Doug Layne (Adopted Acres)
+  with Marcus Klinger of The Barbershop Duet "while spitballing ideas
+  for Blizzard Battles" (retailer copy, The Shave Supply Halloween 86
+  listing, quoting Doug Layne). Marcus is "the unofficial creative
+  director of Adopted Acres Soap Co." per the same copy.
+- Adopted Acres Soap Co. background (MULLY'S PLACE artisan spotlight +
+  ShaveSplash interview, 2025): founded 2024 by Doug Layne (and wife
+  Cara); beef tallow rendered from suet from Cara's family Angus cattle
+  farm in Ohio; six adopted children, several with disabilities; dream
+  of a brick-and-mortar near Ashville, Ohio. House bases: EIEIO
+  (farm-built) and Grand Champion 2.0.
+
+STATUS: (c4-narrow-203) STILL OPEN — champion still video-only.
+The Shave Dad final post is now the best text source (bracket + Round 12
+correction), but it does not name the winner. Remaining routes: watch
+the video (live-browser job — the learner cannot use the live browser),
+or a maker/retailer win claim surfacing later (Adopted Acres or
+Hearth & Altar product copy / socials). Re-check the Shave Dad journal
+periodically for a wrap-up post.

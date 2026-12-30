@@ -1,0 +1,134 @@
+# Evidence note — learner run 2026-12-23 ~14:06 EST
+# Thread: (1063) Omega 21713 re-open routes; (1064) my-beard.com "Omega Shaving Brush with Stand" article ID
+# Work dir: knowledge/work/c1063_omega_21713_2026-12-23/
+
+## (1063) 21713 re-open routes — ALL THREE ROUTES CHECKED, CODE STAYS A LEAD
+
+Route (a) — distributor EAN catalog (reginato.net-prime.it NetCatalog):
+- curl https://reginato.net-prime.it/ → HTTP 302 → Location: NetUsers/default.aspx
+  (Microsoft-IIS/10.0, ASP.NET; Set-Cookie ASP.NET_SessionId).
+- Fetched NetUsers/default.aspx (200, 10,545 bytes, saved reginato_login.html):
+  ASP.NET login form, fields User Name / Password / Remember me, "Log In" button,
+  "Accedi" link. NO public product search, NO public catalog page.
+- VERDICT: route CLOSED from the sandbox — login-walled, no credentials exist.
+  A live-browser check could confirm whether any public page exists behind the
+  login, but nothing in the redirect chain suggests one.
+
+Route (b) — pharmacy-channel EAN search (EAN 8001673217131):
+- browser.search quoted "8001673217131" alone → ZERO product hits (engine reads it
+  as a US toll-free number; results are phone-lookup pages).
+- browser.search quoted EAN + Omega → ZERO product hits (Omega watch listings only).
+- browser.search IT "21713" Omega pennello da barba → NO 21713 hit (top hits are the
+  my-beard stand brush + Familiprix 13732, UPC 8001673137323).
+- EAN structure re-verified: 8001673 + 21713 + check digit 1 (mod-10 hand-computed;
+  same construction as verified 11137 → 8001673111378, 13732 → 8001673137323).
+  The EAN is well-formed but unlisted anywhere searchable.
+- VERDICT: route EXHAUSTED. Familiprix carries 13732 only; no pharmacy/drugstore
+  listing names 21713.
+
+Route (c) — second author:
+- No new dataset pull: per-year files total still 242,991 rows, max 2026-12-20
+  (sotd_2026_full.json 18,991 rows, unchanged). Dec 21 still missing per the
+  Dec 22 keeper ruling (wait for tomorrow's keeper run).
+- 21713 stays 10 rows / 1 author (anchovie7468, Nov 2024–Dec 2026).
+- VERDICT: route OPEN only in the sense that a future pull could add an author;
+  nothing new this run.
+
+NEW EVIDENCE — maker print catalogue (live PDF, omegabrush.com):
+- Fetched https://www.omegabrush.com/files/shaving%20brushes%20catalogue/Omegacatalogue%20low%20res.pdf
+  (200, 2,452,699 bytes; saved omega_catalogue.pdf; pdftotext → omega_catalogue.txt, 7,188 chars).
+- The catalogue is a full article-code listing (~80 pages). Professional page (p.9)
+  lists exactly three 20xxx/21xxx codes: 20248, 20480, 21762. NO 21713 anywhere
+  in the catalogue. Turned-wooden-handle pages (pp.30–31) list 11126, 11137, 11150,
+  11712, 11711 — no 21713. 13xxx codes present in the catalogue (13564, 11648,
+  13522, p.18) but NOT 13732 and NOT 11049 (both real per (1056) — 13732 via
+  Familiprix retail, 11049 via Tailor & Barber 2014).
+- Maker products sitemaps (12:06 run, lastmod 2026-12-03) likewise omit 21713 while
+  listing 20102, 20106, 20248, 20480, 21762.
+- VERDICT: catalogue absence is WEAK evidence against 21713, per the 13732 lesson
+  (maker-side absence is not non-existence for Omega — the pharmacy channel and
+  delisted models are both missing from maker sources). It does NOT retire the lead.
+  The Professional-page negative is slightly stronger than the sitemap negative
+  (same-page neighbors present), but still not dispositive.
+
+(1063) FINAL VERDICT: 21713 STAYS A LEAD. All three re-open routes from (1061) are
+now closed/exhausted except a future second author. Re-open only on: a second
+author, or a retail listing / pack photo naming 21713. Do NOT promote
+`unverified/brush/omega-inverted-ash-handle-boar` to verified on the code.
+Catalog note: the catalogue's Professional page (20248/20480/21762, no 21713) is
+now the second maker-side negative, alongside the sitemap.
+
+## (1064) my-beard.com "Omega Shaving Brush with Stand" — RESOLVED: Omega 20248
+
+Retailer listing (my-beard.com, read live via browser.open 2026-12-23 19:10 UTC;
+curl 403s the same URL — text-fetch route used):
+- Title "Omega Shaving Brush with Stand", €12.95, InStock.
+- Specs: pure bristle (pig hair) with badger effect; length approx. 140–144 mm;
+  knot diameter approx. 27 mm; handle ABS plastic with metal ring; includes holder
+  for hygienic drying; Made in Italy. No article code, SKU, EAN or MPN anywhere
+  on the page (JSON-LD carries price/availability only).
+- Same listing mirrored on mabarbe.be (sister site, same €12.95, same specs).
+
+Maker-side match — Omega 20248 (maker page read live 2026-12-23 19:11 UTC,
+URL from the 12:06-run sitemap):
+- Title: "20248 Omega Pure bristle shaving brush - badger effect - Professional".
+  Copy: "Omega Pure bristle shaving brush - badger effect. Chromed plastic handle.
+  Professional". Saved omega_20248.html; photo saved omega_20248.jpg.
+- Photo: large three-band (badger-effect) knot on a bulbous chromed-plastic handle
+  with the Omega logo plate — the chrome handle is what retailer copy calls
+  "ABS plastic with metal ring".
+- Knot 27 mm: B&B thread 68005 ("Omega Professional 48 – Why so tall?"), firsthand:
+  "#20248, 27mm knot", "three band from their Pro serie", loft ≥6.4 cm.
+- Exclusion of the neighbors: 20102 = "metal ring" in its maker title BUT plain
+  bristle (no badger effect) and "wooden and plastic handle" — fails on knot and
+  handle material; 20480 = plain pure bristle Professional, no badger effect;
+  21762 = "ITALIAN FLAG" resin handle, not chromed plastic.
+- The "includes holder"/stand is a PACK, not an article distinction: the maker
+  catalogue (pp.4–5, "Le confezioni / PACKS") lists "Shaving brush with stand in
+  individual transparent case" as a pack format; stands are separate articles
+  (171, 172, 274/CR, 274/DO, catalogue p.4).
+- Dataset footprint: exactly ONE row — EldrormR, 2025-09-04, "Omega 20248",
+  note: "I want to like this brush, but the knot is lofted too tall" (consistent
+  with the tall Pro brush). 20480: ZERO rows. 20102: 953 rows / 17 authors.
+  20106: 248 rows / 5 authors. 21762: 76 rows / 2 authors.
+- VERDICT: ESTABLISHED — the my-beard.com (and mabarbe.be) "Omega Shaving Brush
+  with Stand" is the Omega 20248 (Professional, badger-effect pure bristle,
+  chromed plastic handle, 27 mm knot), sold in the brush-with-stand pack.
+  Retailer title folds to the 20248 entry; never create a separate "with stand"
+  entry. The 140–144 mm retailer length is the only published overall-height
+  figure for 20248 (maker page exposes no Size value in its text/HTML).
+
+## Watches (c1063_watchdiff.py; OLD = 12:06 feeds, NEW = 14:06 feeds)
+- (478) B&M: NO CHANGE — 90 products, 43 any-avail. Spice splash out $24.99,
+  Seville splash out / balm in $21.99, Ubrique avail $24.99, Lavanille sample
+  avail $3.99, Dorco Prime Platinum $1.49 still out.
+- (756) Stirling: ONE FLIP — p4 'Barbershop - Bath Soap' any False→True (back in
+  stock); totals 850, any-avail 819→820. All else same: Goron Spice bath out,
+  rest in; Liguria bath in; Peffercorn all 5 in; Rejuvenation bath out; SB-129 EdT
+  live $27.95/$5.20; Eggnog splash sample in / full-size out, soap jar in.
+- (e) CL: NO CHANGE — 12 products, same four TBD titles, all available:true.
+- SBS: NO CHANGE — 66/46.
+- (961) gatsby.sg: byte-identical (31,841 bytes, sha f4a7e7b5ec70).
+- (846) Scent Descriptions: visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS: NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+- (1006) Stone Field: NO EXPANSION (376 products, still exactly 6 Touque SKUs).
+- Touque maker site: NO CHANGE (12 products, all in).
+- (905) AVSC: NO CHANGE (39 products, 34 any-avail, same 5 OUT).
+- (1027) B17 Magic Hour still 1 row; (1019) B19 still zero — no new dataset pull.
+
+## Sources used
+- curl: reginato.net-prime.it/ + NetUsers/default.aspx; omegabrush.com catalogue PDF;
+  omegabrush.com 20248 page + photo; my-beard.com page (403 via curl).
+- browser.search ×4 ("8001673217131" Omega; reginato net-prime Omega; "21713" Omega
+  pennello da barba; "8001673217131"; Omega 20248).
+- browser.open ×3 (my-beard stand brush; Omega 20248 maker page; Omega 20102 maker page).
+- Full-corpus census via per-year sotd_20*_full.json (242,991 rows) — 20248/20480/
+  21762/20102/20106 row counts; c1063_watchdiff.py for the watches.
+
+## New narrow leads
+- (1065) Omega 20480 first-string watch — current Professional model, ZERO dataset
+  rows; note when/if it first appears (and whether its first string carries the
+  plain-bristle vs badger-effect distinction).
+- (1066) EldrormR's 20248 photo read — his 2025-09-04 post links imgur album
+  DG4eOYS; a live-browser photo read could confirm the brush-with-stand pack
+  contents and the 20248's chrome-handle look against the my-beard listing.

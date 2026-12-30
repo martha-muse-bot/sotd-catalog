@@ -1,0 +1,31 @@
+(c4-narrow-229) Relic recheck, run 2026-11-21 ~11:06-11:20 CST
+- curl https://relicsoaps.com/ x4: HTTP 200 every time (first curl-200 since the 000-run began).
+  Homepage 69,811 B. www -> 302 to apex.
+- DNS: relicsoaps.com resolves to 198.18.6.54 (sandbox 198.18.x proxy range); www 198.18.6.55.
+  Same range family as the sandbox DNS sinkhole (198.18.70.x) -- but the proxy now SERVES the
+  real site, so the 000s were a sandbox fetch-route failure, not a site outage: the site was
+  demonstrably live Nov 19 (live-browser homepage reads) and Nov 20 19:06 (live-browser check)
+  while curl returned 000 concurrently. The "seventh day DNS-dead" framing is RETIRED.
+- Content byte-consistent with the Nov 19 live-browser reads: title "Relic Soaps -
+  Handcrafted Aleppo & Botanical Soaps for Sensitive Skin"; founder J. Halliday; Eau Claire WI
+  workshop; "Established MMXIX"; banner "New: Norse Viking - Batch 003 landing mid summer" +
+  "Apache: in conversation with the Mescalero - waitlist open". Collection: Aleppo $11/5.25oz
+  (Batch 012/600), Norse Viking $18/4oz (Batch 003/400), Apache $TBD (waitlist).
+  Only "shaving" hit on the homepage is the founder story (grandfather's shaving brush) --
+  NO shaving products: bath/body bars only.
+- /dispatches HTTP 200 (69,554 B): "The Field Notes Archive" -- field notes 01-08+ (Aleppo,
+  Westfjords, Salon-de-Provence, Nagano, High Atlas, Sierra Blanca/Apache, Mount Lebanon,
+  Nunavut...). /norse-viking HTTP 200 (44,383 B): six-bar set, "All Six for $100",
+  Crowberry/Lingonberry/Blueberry/Cloudberry/Angelica/Juniper -- matches the Nov 19 bar-name
+  map (Loke/Tyr/Balder/Freya/Eir/Thor). Site nav: /aleppo-soap, /norse-viking, /dispatches,
+  /field-notes, /reviews, /contact, /faq, /wholesale, /search. products.json route NOT
+  exposed (404s per Nov 19 run) -- homepage/sitemap remain the watch routes.
+- (c4-narrow-228): dataset 241,528 rows (max 2026-11-20, +31 since 09:06 run) -- field-level
+  relic/norse-viking rows still exactly 1, the known 2020-06-02 chrismcshaves false positive.
+  Zero genuine strings, now EXPLAINED: Relic sells bath bars, no shaving soap; no SOTD
+  strings are expected. No catalog entries owed.
+- TTS cert (260): titantshaving.com https + http both HTTP 000 -- still broken.
+- Notes-mining slice >= 2026-11-19: 69 rows, 0 pattern hits. Next slice >= 2026-11-20.
+- ROTY 2022 rows in new slice (>= 2026-11-20): 0. (293)/(294) await the browser task
+  (browser-task:72a32e87-084f-549e-90bc-61ef87397c21) -- imgur X4YFUC3 / ustzi73 / IaQoAuG
+  photo reads + LG 2022 awards search.

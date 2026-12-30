@@ -1,0 +1,131 @@
+Evidence note — Run 2026-11-23 ~11:06 CST
+Thread: (c4-narrow-237) La Supérieure line — RE-VERIFIED (resolved 2026-11-19;
+this run independently re-derived it, then found the 11-19 19:06 resolution).
+New value this run: catalog flag closures, maker /learn/ base documentation,
+whollykaw.com 403 access change, new misspellings, Maggard CF delist cluster.
+
+=== 1. Maker catalog (saved snapshot 2026-11-19, 299 products; live fetch 403) ===
+- whollykaw.com/products.json p1+p2 live 2026-11-23: HTTP 403 (Cloudflare),
+  both pages. Was HTTP 200 on 2026-11-22. Live maker route BLOCKED this run;
+  the 2026-11-19 snapshot (wk_products_2026-11-19.json + _p2.json) is the
+  reference until access returns. New lead (c4-narrow-352).
+- La Supérieure on the maker site = exactly 3 creams, all Vegan $21.99,
+  all available:true: Dulci Tobacco (dulci-tobacco-shave-cream),
+  Peach Karma (la-superieure-peach-karma-shave-cream), DFS 2021
+  (la-superieure-dfs-2021-shave-cream). NO Lavender cream, NO Lavender soap.
+- Parallel soaps live on the maker site: Dulci Tobacco Shaving Soap
+  (Tallow $29.99 / Vegan $22.99), Peach Karma Shaving Soap (Tallow $29.99 /
+  Vegan $22.99), DFS 2021 / Tobaccowala Shaving Soap (single variant
+  "Crème Fraîche" $26.99, SKU SST-DFS-4896). Toner/balm/splash exist for
+  Dulci Tobacco and Peach Karma; DFS 2021 has a splash only.
+- Lav Sublime Shaving Soap on maker site (p2): Tallow $23.99 / Vegan $21.99,
+  SKUs SST-LS-85 / SSV-LS-361; body: "blend of essential oils of lavender
+  and lime".
+
+=== 2. Maker /learn/ base documentation (Sri-authored, May-Aug 2026) ===
+- Four dairy bases + Vegan, all built on tallow, all containing whole donkey
+  milk: Tallow (beef tallow + donkey milk); Bufala (+ whole water buffalo
+  milk); Siero (+ whole buffalo milk + whey); Crème Fraîche (+ 48-hour-
+  fermented cultured cream, 30-40% butterfat; lactic-acid postbiotic
+  chemistry; no whey, no flax seed; cleaner ingredient deck than Siero).
+  Price ladder: Siero $29.99 / Crème Fraîche $24.99 / Vegan $22.99-23.99.
+  Maker's own warning (learn/wet-shaving): "none of the four dairy bases
+  is tallow-free... all four contain whole donkey milk."
+  Sources: whollykaw.com/learn/creme-fraiche-base (May 5 2026, upd Aug 27
+  2026), /learn/tallow-base (May 5 2026, upd Jul 12 2026), /learn/wet-shaving,
+  /learn/renegade, /learn/jupiter (search excerpts, verbatim).
+- Lav Sublime learn page (May 5 2026, upd May 23 2026): "Lav Sublime is a
+  sublime lavender shaving soap on the Tallow base"; Tallow INCI ends
+  "...Lavandula Angustifolia (Lavender) Oil, Citrus Aurantifolia (Lime)
+  Oil, Linalool, Limonene." Lavender-cream guide (Jun 19 2026, upd Aug 26
+  2026): "WhollyKaw makes lavender-anchored shaving soap rather than a
+  cream."
+
+=== 3. DFS 2021 soap base-era question — NEW LEAD (c4-narrow-351) ===
+- Current maker listing: single variant "Crème Fraîche", $26.99.
+- Dataset: Steves_Shaves 2022-05-01 "Wholly Kaw DFS 2021 Shaving Soap
+  (Siero Formula)" — the only base tag on the soap.
+- Catalog alias on soap/wholly-kaw-dfs-2021-tobaccowala preserves the Siero
+  claim. $26.99 matches neither learn-page ladder price (CF $24.99 /
+  Siero $29.99).
+- Pin whether the soap launched in Siero and moved to Crème Fraîche, or the
+  poster mis-tagged. Routes: dated Wayback captures of the maker soap page;
+  maker statement. (243b) already frames it "Siero-era".
+
+=== 4. Catalog state check 2026-11-23 (catalog_merged shards) ===
+- soap/wholly-kaw-la-sup-rieure-dfs-2021-shave-cream: VERIFIED, EXISTS —
+  the 11-19 "OWED" flag is CLOSED (evidence: maker page).
+- Dulci Tobacco alias flag FIXED: soap/wholly-kaw-dulci-tobacco aliases
+  now just ['Wholly Kaw Dulci Tobacco']; the 'Wholly Kaw La Superieure
+  Dulci Tobacco' alias now sits on the cream entry
+  (soap/wholly-kaw-la-sup-rieure-dulci-tobacco-shave-cream-4oz).
+- (243b) duplicate CLOSED: no soap/wholly-kaw-dfs-2021 entry exists; only
+  soap/wholly-kaw-dfs-2021-tobaccowala (verified).
+- STILL OWED: La Supérieure Lavender soap entry; Sensitive Skin Shaving
+  Cream entry. No entries for either in soap.json.
+- soap/wholly-kaw-lav-sublime (verified) already folds "WK Lav Sublime
+  Concerto" aliases — the Concerto/bare fold stands; maker learn page
+  (May 2026) uses bare "Lav Sublime" for the same lavender+lime compound.
+
+=== 5. B&B 635190 full read (this run, browser.open) ===
+- Published 2023-01-18, updated 2023-02-13, OP NewYorkBuck, 20 posts.
+- #11 (label read): front label only "La Superieure Lavender" + "West
+  Coast Shaving"; WK only on side panel as sole manufacturer/address;
+  labeled "vegan". #13: bought "just over ten dollars" on sale (~late
+  2022). #18: Sri replaced the dud puck directly; replacement lathered
+  fine. NO INCI quoted anywhere in the thread — (c4-narrow-307) still
+  needs a tub-label photo or rendered WCS listing read.
+- WCS listing route: Wayback CDX HTTP 000 x2 this run (transient, retry);
+  WCS products.json Cloudflare-blocked (known); web search surfaces only
+  the B&B thread. No live WCS URL found.
+
+=== 6. Dataset censuses (241,610 rows, max thread_date 2026-11-22) ===
+- 'La Sup' soap-field rows: 22 (incl. misspellings below); DFS 2021 soap
+  rows: 11 (5 authors: kind_simian x6, Jimtasticness x2, Steves_Shaves,
+  Allisnotwellin, schontzm 2025-12-08); Lav Sublime all-field hits: 356
+  (2016-2026); Tobaccowala: 0 rows.
+- Lavender soap: exactly 1 dataset row (Dry_Fly3965 2023-07-27, "Wholly Kaw
+  - La Superieur Lavender"); prototype rows: UbaldJr 2019-11-23 / 2019-12-08 /
+  2019-12-28 (Lavender Shaving Cream prototype, aka "La Supérieure";
+  12-28 tags it Tallow).
+- NEW misspellings harvested: "La Supériuere" / "La Supériuer"
+  (SasquatchAteMyFamily 2021-04-15 / 2021-04-17); "Dulce Tobacco"
+  (OnionMiasma 2022-06-27, "Dulce" for "Dulci"). "Wholly Raw" and
+  "Le Supérieure" were already recorded 11-19.
+- Notes-mining slice >= 2026-11-21: 82 rows, 0 pattern hits. Next >= 2026-11-22.
+
+=== 7. (c4-narrow-308) AMA route narrowed ===
+- Dec 7, 2019 u/whollykaw AMA: web search noise-only (no Reddit thread
+  surfaced); old.reddit.com text fetch policy-blocked ("Domain
+  old.reddit.com is blocked by policy"). Remaining routes: live-browser
+  read of the AMA thread. Per charter, logged and moved on (no live
+  browser for the learner). New lead (c4-narrow-353).
+
+=== 8. Watches (suffix ds; diff dr->ds) ===
+- All 26 ds files HTTP 200 + valid JSON, validate exit 0, ZERO 429s.
+- B&M 86/42, CL 12/12 (same 4 TBD titles, all avail $70/2oz, samples $4),
+  BlackShip 66/55 (latest created 2026-06-14), BattleBros 11/10
+  (Non US $16.20 listed, zero BattleSisters), HoM 70/66 (Tusk 19 variants,
+  Indigo avail; Mull all sold out; Sonder soap avail / splash+balm absent;
+  Snippid 0), NA 1302/638->637, Maggard 3158->3151, avail 2515->2512.
+- Flips: NA Henson AL13 Jet Black Medium True->False. Maggard: B&M Bay Rum
+  Hand & Body soap, Stirling Triumph balm, Sudsy Soapery Pine and Cedar
+  soap True->False; DELISTED (all already sold out in dr): Chiseled Face
+  Blackfern EdP 50ml, Cedar and Spice balm/EdP/soap, Guy Noir splash,
+  Santa Paula splash, Wholly Kaw Cedrati toner. NEW LEAD (c4-narrow-354):
+  CF range exit at Maggard or sold-out cleanup? Check chiseledface.com +
+  other retailers.
+- Rechecks: (220) FG+LGC HB still sold out (one-week test due Nov 25
+  ~23:06, not met). (235) LAV soap/splash avail, balm/EdT/HB out.
+  (239) FG splash avail; FMM HB sold out. (259) LAV HB True in 0 of 116
+  B&M snapshots. (303) Sonder as above. (304) TBS live (theblackstuff.com,
+  200, 207 products): Atlantic Stout / Good Bay Rum / Mountain Tea still
+  Frankensoap body bars only, no shaving formats; Irish Scrub beard oil
+  sold out. (228) Norse Viking 0, Relic 1 known false positive, Apache 8
+  (all 2019 "Apache Personna" blade). (229) Relic live 200, sitemap 82
+  URLs, zero /apache*. (274) 46C absent from Maggard ds. (260) TTS cert
+  still broken (trythatsoap.com 000). (181) Seaforth zero hits in HoM ds.
+  (152) zero deo/lip handles in B&M ds. (14) Sunny Lane soap still listed
+  at NA (barrister-and-mann-sunny-lane-shaving-soap-omnibus-base) but sold
+  out. (31) Figarose splash avail $27 (inventory unreadable from
+  products.json).

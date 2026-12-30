@@ -1,0 +1,143 @@
+corpus rows: 242884 max thread_date: 2026-12-17
+new-pull rows (>=2026-12-17): 14
+
+== (757)/(758) Stirling BF2026 ==
+--- brutish: total 16 rows / 10 authors; new-pull 0
+    soap: 5 rows, 2026-12-02 -> 2026-12-16, authors [('partyman97_3', 3), ('geneaut', 1), ('snoo-ting', 1)]
+    aftershave: 3 rows, 2026-12-14 -> 2026-12-16, authors [('partyman97_3', 3)]
+    notes: 8 rows, 2018-06-11 -> 2025-06-20, authors [('djundjila', 2), ('Zosomeone', 1), ('MalthusTheShaver', 1), ('verdadkc', 1)]
+--- senescence: total 3 rows / 2 authors; new-pull 0
+    soap: 2 rows, 2026-12-10 -> 2026-12-16, authors [('snoo-ting', 1), ('35048467', 1)]
+    aftershave: 1 rows, 2026-12-16 -> 2026-12-16, authors [('35048467', 1)]
+--- verbena: total 175 rows / 60 authors; new-pull 2
+    soap: 40 rows, 2016-06-24 -> 2026-12-17, authors [('EldrormR', 10), ('djundjila', 8), ('MMCZ86', 6), ('oswald_heist', 5)]
+    aftershave: 2 rows, 2016-08-11 -> 2016-11-11, authors [('MMCZ86', 2)]
+    fragrance: 19 rows, 2016-06-03 -> 2021-07-05, authors [('NoLogonServAvailable', 10), ('DuncanPlums', 6), ('sgrdddy', 1), ('wallygator88', 1)]
+    notes: 114 rows, 2016-06-03 -> 2026-12-17, authors [('sgrdddy', 13), ('MMCZ86', 10), ('wallygator88', 10), ('djundjila', 8)]
+    NEW 2026-12-17 scribe__: soap=Stirling - Verbena Soap | as=Renew Lotion | fr=House of Mammoth - Sonder EdP | brush=Zenith B26 Retro Boar
+    NEW 2026-12-17 scribe__: soap=Stirling - Verbena Soap | as=Renew Lotion | fr=House of Mammoth - Sonder EdP | brush=Zenith B26 Retro Boar
+--- mellon: total 19 rows / 12 authors; new-pull 0
+    soap: 1 rows, 2026-12-12 -> 2026-12-12, authors [('snoo-ting', 1)]
+    fragrance: 3 rows, 2026-12-10 -> 2026-12-16, authors [('scribe__', 3)]
+    notes: 15 rows, 2016-08-12 -> 2026-12-10, authors [('airbornesimian', 2), ('OBeardWanKenobe', 2), ('Sensitive-Jump-3041', 2), ('Confident_Media_4304', 2)]
+--- yue: total 90 rows / 43 authors; new-pull 0
+    soap: 6 rows, 2023-09-26 -> 2026-12-06, authors [('PhilosphicalZombie', 3), ('oswald_heist', 1), ('Just_Bit2698', 1), ('35048467', 1)]
+    aftershave: 4 rows, 2023-09-26 -> 2026-12-06, authors [('PhilosphicalZombie', 3), ('35048467', 1)]
+    notes: 80 rows, 2016-08-03 -> 2026-12-05, authors [('loudmusicboy', 13), ('kind_simian', 7), ('chronnoisseur42O', 5), ('bmac92', 5)]
+--- goron spice: total 2 rows / 2 authors; new-pull 0
+    soap: 1 rows, 2026-12-13 -> 2026-12-13, authors [('snoo-ting', 1)]
+    notes: 1 rows, 2026-11-28 -> 2026-11-28, authors [('pi-rho', 1)]
+--- liguria: total 27 rows / 4 authors; new-pull 0
+    soap: 1 rows, 2026-11-15 -> 2026-11-15, authors [('jfim88', 1)]
+    aftershave: 1 rows, 2026-11-15 -> 2026-11-15, authors [('jfim88', 1)]
+    fragrance: 23 rows, 2018-07-15 -> 2021-06-28, authors [('Aresmsu', 19), ('eaterofworld', 4)]
+    notes: 2 rows, 2020-06-03 -> 2022-06-18, authors [('Aresmsu', 1), ('brienc23', 1)]
+--- peffercorn: total 1 rows / 1 authors; new-pull 0
+    notes: 1 rows, 2023-07-11 -> 2023-07-11, authors [('Impressive_Donut114', 1)]
+--- rejuvenation: total 6 rows / 5 authors; new-pull 0
+    soap: 1 rows, 2026-12-15 -> 2026-12-15, authors [('35048467', 1)]
+    aftershave: 1 rows, 2026-12-15 -> 2026-12-15, authors [('35048467', 1)]
+    notes: 4 rows, 2018-10-25 -> 2025-12-23, authors [('UbaldJr', 1), ('fuckchalzone', 1), ('sahenders', 1), ('hugbckt', 1)]
+Liguria product-field rows: 24
+  LIG: 2018-07-15 eaterofworld | ADP | Freezing towel | B&M Adumbrare | AdP Chinotto di Liguria
+  LIG: 2018-07-18 eaterofworld | ADP | Freezing towel | Penhaligon's Bayolea | AdP Chinotto di Liguria
+  LIG: 2018-09-06 eaterofworld | AdP | Freezing towel | MLS CdA | ADP Chinotto di Liguria
+  LIG: 2018-10-18 eaterofworld | ADP | Freezing towel | CL LQV | ADP Chinotto di Liguria
+  LIG: 2019-06-05 Aresmsu | Noble Otter Two Kings | Noble Otter Two Kings, Ariana & Evans balm unscented | Acqua di Parma Chinotto di Liguria
+  LIG: 2019-06-11 Aresmsu | Barrister & Mann Adumbrare | B&M Adumbrare and Ariana & Evans Post Shave Serum unscented | Acqua di Parma Chinotto di Liguria
+  LIG: 2019-07-31 Aresmsu | Declaration Grooming Admiral | Myrsol Metisol Aftershave and Proraso white balm | Acqua di Parma Chinotto di Liguria
+  LIG: 2019-08-07 Aresmsu | Ariana Evans Asian Plum | Ariana Evans Asian Plum and Ariana Evans Unscented Post Shave Serum | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2019-08-16 Aresmsu | Catie’s Bubbles Summer Solstice | Alum block, Thayer’s Unscented Witch Hazel, and Australian Private Reserve Coeur de Vert splash | Acqua di Parma Chinotto di Liguria
+  LIG: 2019-09-07 Aresmsu | None | Thayer’s witch hazel unscented, Mickey Lee Colonia di Agrumi, And Dapper Dragon Scale Polish unscented | Acqua di Parma Chinotto di Liguria
+  LIG: 2019-09-24 Aresmsu | Tallow Steel Sicily | Chatillon Lux Fourth and Pine and Stirling after shave balm unscented | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2019-10-24 Aresmsu | Southern Witchcrafts Pomona | Floid Vigoroso splash and Brickell Instant Relief After Shave balm | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2019-11-25 Aresmsu | Barrister and Mann Le Grand Chypre | Barrister and Mann Le Grand Chypre; Zingari Man Aftershave balm unscented | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2019-12-13 Aresmsu | Barrister and Mann OG Dickens | Barrister and Mann 42 splash and Stirling Soaps aftershave unscented balm | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2020-01-05 Aresmsu | Declaration Grooming Albizia shaving cream | Declaration Grooming Albizia splash; Wholly Kaw After Shave Balm unscented | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2020-01-07 Aresmsu | Wholly Kaw Chypre Parfait | Barrister & Mann Le Grand Chypre splash; Wholly Kaw After Shave balm unscented | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2020-01-22 Aresmsu | Barrister and Mann Seville in Reserve | Barrister and Mann Seville in Reserve; Wholly Kaw Bare Naked Aftershave balm | Acqua di Parma Chinotto di Liguria edt
+  LIG: 2020-06-03 Aresmsu | Tallow + Steel - Rainforest Two | 3/29. | Barrister and Mann - Fougere Angelique | Chatillon Lux unscented Skin Salve | Acqua di Parma Chinotto di Liguria
+  LIG: 2020-06-10 Aresmsu | Ariana & Evans - Vacanza Romana | 10/29 | Ariana & Evans - Vacanza Romana - aftershave splash | Dapper Dragon Scale Polish unscented | Acqua di Parma Cipresso di Liguria edt
+  LIG: 2021-03-25 Aresmsu | Tallow + Steel - Kyoto - Soap | Tallow + Steel - Morikami - Aftershave Splash | Grooming Dept - Unscented - Rejuvenating Serum | Acqua di Parma - Chinotto di Liguria - EdP
+  LIG: 2021-04-14 Aresmsu | Hub City - Aegyptus - Soap | Gentleman's Nod - Sir Winston - Aftershave Splash | Chicago Grooming - Project Lawndale - Balm | Acqua di Parma - Chinotto di Liguria - EdT
+  LIG: 2021-06-12 Aresmsu | Declaration Grooming/Chatillon Lux - Sunrise on Lasalle - Soap | Declaration Grooming/Chatillon Lux - Sunrise on Lasalle - Aftershave Splash | Acqua di Parma - Chinotto di Liguria
+  LIG: 2021-06-28 Aresmsu | [Chiseled Face - Santa Paula - Soap](https://trythatsoap.com/collection/30/?product_type=soap) | [House of Mammoth - Hygge - Balm](https://trythatsoap.com/collection/1163/?product_type=balm) | Acqua di Parma - Chinotto di Liguria
+  LIG: 2026-11-15 jfim88 | Lodrino - Aroma de Liguria | Lodrino - Aroma de Liguria | None
+
+== (776)/(777) Touque and Toucan ==
+  Touque caprificus [soap]: 0 rows
+  Touque caprificus [aftershave]: 0 rows
+  Touque caprificus [fragrance]: 0 rows
+  Touque meridian [soap]: 0 rows
+  Touque meridian [aftershave]: 0 rows
+  Touque meridian [fragrance]: 0 rows
+  Touque taiga [soap]: 0 rows
+  Touque taiga [aftershave]: 0 rows
+  Touque taiga [fragrance]: 0 rows
+  Touque plume noire [soap]: 0 rows
+  Touque plume noire [aftershave]: 0 rows
+  Touque plume noire [fragrance]: 0 rows
+  Touque limoeiro [soap]: 0 rows
+  Touque limoeiro [aftershave]: 0 rows
+  Touque limoeiro [fragrance]: 0 rows
+  Brule (strict, excl. brulee): 0 rows
+  PEFFERCORN notes row: 2023-07-11 Impressive_Donut114 | [July 11, 2023 – LG23 Day 11: Sunny Days](https://i.imgur.com/ReghNfq.jpg)** Before Ron Burgundy made an ass of himself and spoofed his own inclination of reading inappropriate things on the teleprompter before jumping into a swimming pool, Hamilton “Ham” Porter–the Great Hambino–exclaimed the titul
+
+== (754)/(755) ==
+--- troycraft: total 3 rows / 2 authors; new-pull 0
+    brush: 2 rows, 2022-11-02 -> 2026-12-11, authors [('Madflava81', 1), ('silverlifter', 1)]
+    notes: 1 rows, 2022-11-02 -> 2022-11-02, authors [('Madflava81', 1)]
+--- 2023 hybrid: total 0 rows / 0 authors; new-pull 0
+
+== (785)/(874) EZ1 ==
+--- ez1: total 22 rows / 1 authors; new-pull 0
+    razor: 22 rows, 2026-10-23 -> 2026-12-15, authors [('Kelvinator_61', 22)]
+--- ez1 plus: total 0 rows / 0 authors; new-pull 0
+
+== (795) RDC Blue Skys/Enigma ==
+--- blue skys: total 0 rows / 0 authors; new-pull 0
+--- enigma (RDC ctx): total 42 rows / 37 authors; new-pull 0
+    brush: 1 rows, 2016-06-15 -> 2016-06-15, authors [('Mentioned_Videos', 1)]
+    notes: 41 rows, 2016-06-15 -> 2025-06-28, authors [('TheRealSheikYerbouti', 2), ('USS-SpongeBob', 2), ('Jimtasticness', 2), ('Old_Hiker', 2)]
+
+== (797) SBS virtues ==
+  SBS connection: brush-field 0 rows; authors []
+  SBS compassion: brush-field 0 rows; authors []
+  SBS patience: brush-field 0 rows; authors []
+  SBS serenity: brush-field 0 rows; authors []
+  SBS gratitude: brush-field 0 rows; authors []
+  SBS empathy: brush-field 0 rows; authors []
+  SBS authenticity: brush-field 1 rows; authors ['Specialist-Break-495']
+      2026-10-01 Specialist-Break-495: Red Dinosaur Creations/Summer Break Soaps-Authenticity
+
+== (871) Anjali ==
+--- anjali tiger bright: total 14 rows / 2 authors; new-pull 0
+    fragrance: 12 rows, 2023-01-23 -> 2026-10-24, authors [('wallygator88', 11), ('RedMosquitoMM', 1)]
+    notes: 2 rows, 2023-07-07 -> 2024-03-18, authors [('wallygator88', 1), ('RedMosquitoMM', 1)]
+--- anjali iconic island: total 1 rows / 1 authors; new-pull 0
+    fragrance: 1 rows, 2026-12-12 -> 2026-12-12, authors [('RedMosquitoMM', 1)]
+--- anjali chai chai chai: total 1 rows / 1 authors; new-pull 0
+    fragrance: 1 rows, 2026-12-14 -> 2026-12-14, authors [('RedMosquitoMM', 1)]
+--- anjali flame of the forest: total 1 rows / 1 authors; new-pull 0
+    fragrance: 1 rows, 2026-12-16 -> 2026-12-16, authors [('RedMosquitoMM', 1)]
+--- anjali under the mango tree: total 15 rows / 2 authors; new-pull 0
+    fragrance: 13 rows, 2023-06-29 -> 2026-07-10, authors [('RedMosquitoMM', 11), ('wallygator88', 2)]
+    notes: 2 rows, 2023-07-08 -> 2025-05-25, authors [('RedMosquitoMM', 2)]
+
+== (878) ST1 ==
+ST1 razor-field rows: 0
+
+== (899) Raptor 24mm ==
+Raptor 24mm brush rows: 2
+   2017-09-14 whiskyey | 24mm Raptor Wolflaration
+   2026-02-10 tsrblke | Rad Dino Creations Aftermath with 24mm Raptor Synthetic
+
+== (900) BrontoBoar/Black Boarty ==
+  brontoboar: 11 rows, non-Priusaurus: 0
+  black boarty: 31 rows, non-Priusaurus: 0
+
+== (901) ==
+wolflaration rows: 3
+   2017-09-01 DracoJon | 30mm Wolflaration B3
+   2017-09-12 whiskyey | Wolflaration
+   2017-09-14 whiskyey | 24mm Raptor Wolflaration

@@ -1,0 +1,135 @@
+Learner run 2026-11-20 ~15:06-16:00 CST — evidence note (c4-narrow-271/272/273 + Leaf Branch)
+====================================================================================
+
+(c4-narrow-271) HoM Dammusi / Smash / Uitwaaien delist-moment brackets
+------------------------------------------------------------------------------------
+Wayback CDX prefix-form queries (houseofmammoth.com/products/<scent>*, no statuscode
+filter, no collapse): 16 / 25 / 15 captures. ZERO non-200 captures for any of the
+12 product URLs — Wayback never captured a failed fetch, so no 404 brackets the
+delist. Last-200 per product:
+  Dammusi: balm 2025-08-06 (STILL LIVE, avail True in cm); splash 2024-07-16;
+           EdP 2025-10-12; soap 2024-07-16
+  Smash:   balm 2024-09-12 (STILL LIVE, avail True in cm); splash 2023-03-21;
+           EdP 2024-10-11; soap 2025-06-22
+  Uitwaaien: balm 2024-09-12; splash 2024-09-12; EdP 2024-09-12; soap 2025-08-06
+           (zero Uitwaaien products live now)
+Content check of the latest last-200 captures (id_ raw fetches):
+  Dammusi EdP 2025-10-12: "Sold out" x2, "Unavailable" x2 — already sold out
+  Smash soap 2025-06-22: "Sold out" x3, "Unavailable" x2 — already sold out
+  Uitwaaien soap 2025-08-06: "Sold out" x3, "Unavailable" x2 — already sold out
+Our own watch snapshots (83 files, 2026-11-12 -> cl) already show only the two
+balms by 2026-11-12, so the upper bound tightens to 2026-11-12 (not 2026-11-20).
+Brackets (delist moment = removal from the store, after a sold-out linger):
+  Dammusi soap/splash (2024-07-16, 2026-11-12]; EdP (2025-10-12, 2026-11-12]
+  Smash splash (2023-03-21, 2026-11-12]; EdP (2024-10-11, 2026-11-12];
+        soap (2025-06-22, 2026-11-12]
+  Uitwaaien balm/splash/EdP (2024-09-12, 2026-11-12]; soap (2025-08-06, 2026-11-12]
+Files: c271_dammusi_cdx.json, c271_smash_cdx.json, c271_uitwaaien_cdx.json (200-only,
+collapse=digest); c271_*_cdx_all.json (all status codes); c271_dammusi_edp_20251012.html,
+c271_smash_soap_20250622.html, c271_uitwaaien_soap_20250806.html.
+
+(c4-narrow-272) Leaf 6-SKU Maggard delist — MIXED verdict
+------------------------------------------------------------------------------------
+leafshave.com/products.json?limit=250, 2026-11-20 ~15:20 CST (429 on first try,
+200 on retry): 33 products. File: c272_leaf_products.json.
+  - Leaf Two is ALIVE at Leaf: leaf-two-razor (Prism/Chrome/Black, avail True)
+    AND leaf-two-razor-2-1 "Leaf Two (Version 2.1)" (avail True, "updated model...
+    new SKUs and barcodes"). Maggard's Two chrome/prism delists = retailer-only.
+  - Dermaplaner Cover ALIVE at Leaf: dermaplaner-cover, 8 colours incl. White,
+    all avail True. Maggard's white-cover delist = retailer-only.
+  - Single Edge Case ALIVE at Leaf: single-edge-case, Silver/Black $23.20,
+    "Protect your single edge Twig or Thorn razor with this custom hard case."
+    Maggard's aluminum Twig travel case delist = retailer-only (same product
+    family, relisted under a shorter handle).
+  - Leaf Two Case (leaf-two-case, Moss) SOLD OUT at Leaf.
+  - THORN IS LEGACY / RANGE EXIT at Leaf: no standalone Thorn product in the 33;
+    "single-edge-razors" still lists a Thorn/Prism variant (avail True) as part
+    of the 3-model bundle page, but Leaf's own copy: "Twig (Legacy)... Thorn
+    (Legacy)... available while stock lasts."
+  - Sharpologist, "Leaf Branch Razor Review" (updated ~87 days ago):
+    "Leaf Shave is consolidating its fixed-head single-edge line. The new Branch
+    single-edge razor will replace both the mild Twig and the more assertive
+    Thorn as existing inventory sells through." Branch: 1.1mm gap, between Twig
+    (1.0mm, mild) and Thorn (1.2mm, medium); same half-DE blade system.
+    URL: https://sharpologist.com/leaf-branch-razor-review/
+  - leafshave.com Single Edge Bundles page: "Branch is the new version of Twig
+    and Thorn, blending both into one razor."
+VALIDATOR CALLS [catalog]:
+  (a) Twig + Thorn verified entries should be marked legacy / discontinued pending
+      sell-through (maker's own wording: "Legacy... available while stock lasts").
+  (b) LEAF BRANCH MIS-ROUTE: the catalog's verified razor/leaf-leaf-razor entry
+      ("Leaf Razor", evidence: missionrefill.com "The Leaf Razor" — three-blade
+      PIVOTING razor) carries three Branch aliases:
+        'Leaf - Branch Single-Edge Safety Razor', 'Leaf - The Branch Single Edge
+        Razor', 'Leaf - The Branch Single-Edge'
+      Branch is a fixed-head SINGLE-EDGE razor (Twig/Thorn successor), not the
+      pivoting Leaf. Branch needs its own verified entry on maker evidence
+      (leafshave.com/products/single-edge-razors + Sharpologist review above);
+      the three aliases must move off leaf-razor.
+      Dataset census (c272_branch_census.py/.txt): 6 Leaf Branch razor-field
+      strings, 6 rows, 6 authors, 2026-11-03 last — the 3 exact-alias strings
+      plus 'Leaf - The Branch', 'Leaf- Branch', 'Leaf - Branch'. (The other 12
+      "branch" field hits are PAA/Lush Olive Branch etc.)
+Files: c272_leaf_products.json, c272_branch_census.py, c272_branch_census.txt.
+
+(c4-narrow-273) Tusk sample menu — UNDECIDABLE from store data, keep watching
+------------------------------------------------------------------------------------
+HoM cm snapshot (2026-11-20): tusk-shave-soap-sample still 19 variants; Indigo
+avail True, Uitwaaien avail True; Dammusi + Smash absent; Embrace + Fu Dao OUT.
+Variant-list history across all 84 HoM snapshots (2026-11-12 -> cm): BYTE-IDENTICAL
+— same 19 variants, same availability, zero changes in 8 days. The menu is static,
+so its availability flags cannot prove fresh stock of discontinued scents, nor
+can they prove staleness. Discontinuation remains per-format: full-size formats
+gone, Tusk samples still listed. Watch the variant list — a flip to OUT or a
+removal would settle it. No new evidence route found this run.
+
+Watches (cl -> cm), 2026-11-20 ~15:06 run
+------------------------------------------------------------------------------------
+Fetch: fetch_watches_cm.sh (reuse of cl script), 26/26 valid JSON, validate EXIT 0.
+Six first-attempt HTTP 429s again (B&M, CL, BlackShip, HoM, NA p1, Maggard p1),
+all recovered on attempt 2. No HTTP 000.
+Diff (watch_diff_cl_cm.txt):
+  B&M 86->86, avail 44->45: cheshire-eau-de-toilette-50-ml False->True (restock)
+  CL 12->12, avail 12->12; BlackShip 66->66, 55->55; BattleBros 11->11, 10->10
+  HoM 67->67, avail 64->64; NA 1302->1302, avail 647->647
+  Maggard 3159->3158, avail 2534->2533: merkur-46c-travel-set-matte-finish-handle-
+    with-chrome-two-piece-head-closed-comb-de-safety-razor-with-leather-case
+    DELISTED — was avail True in cl, so NOT sold-out cleanup. No discontinuation
+    signal for the 46C in search (long-standing Merkur travel set, still widely
+    listed); most likely a Maggard assortment decision. New lead (274): recheck
+    whether it returns to Maggard.
+Details (watch_details_cm.txt): B&M sessions soaps all SOLD OUT, Kanno splash
+SOLD OUT; CL TBD 4 EdTs still $70 avail; Black Ship final-voyage sets avail;
+Battle Brothers Non US $16.20, zero BattleSisters; HoM Tusk 19, Mull sold out,
+Sonder/K2 absent, Snippid 0; NA B&M Figarose splash avail / soap SOLD OUT,
+Samhain splash SOLD OUT.
+
+Rechecks (cm snapshots unless noted)
+------------------------------------------------------------------------------------
+(220) FG + LGC Hand & Body STILL sold out (hand-body-soap-fougere-gothique False,
+hand-body-soap-le-grand-chypre False); ~40 h from Nov 18 ~23:10 CST anchor;
+one-week test not met.
+(235) LAV balm/EdT/HB out; soap/splash/sample avail — no change.
+(239) FG splash avail; FMM Hand & Body still out — no change.
+(259) LAV Hand & Body True in 0 of 84 snapshots — still the only one meeting
+the one-week test.
+(229) Relic Apache still waitlist-only: relic248 visible text byte-identical to
+relic247 (9,771 chars); sitemap byte-identical (41 URLs, zero /apache*).
+(228) Dataset unchanged (241,497 rows, max 2026-11-19); zero Norse Viking /
+Relic strings stand.
+(260) TTS cert STILL BROKEN: titantshaving.com https + http both HTTP 000.
+(181) Seaforth zero hits in HoM cm (67 products). (152) zero deodorant/lip-balm
+handles in B&M cm (86 products).
+(203)/(230)/(222)/(172)/(217)/(209)/(236)/(238)/(242)/(245)/(251)/(253)/(256)/
+(257)/(258)/(261)/(262)/(264)/(265): no new route attempted; still open.
+Notes-mining slice >= 2026-11-19 (c272_notes_mining.py/.txt): dataset unchanged;
+38 rows in the slice, 0 pattern hits. Next slice >= 2026-11-19.
+
+New narrow leads
+------------------------------------------------------------------------------------
+(c4-narrow-274) Merkur 46C travel set delisted at Maggard while in stock — returns
+or stays gone? Recheck next runs; if it stays gone, check other retailers for a
+Merkur-side signal.
+(c4-narrow-275) Leaf Branch entry owed [catalog]: create verified razor/leaf-branch
+on maker evidence; move the 3 Branch aliases off razor/leaf-leaf-razor; mark
+verified Twig/Thorn entries legacy (sell-through). 6 dataset rows affected.

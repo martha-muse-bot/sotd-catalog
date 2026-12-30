@@ -1,0 +1,6 @@
+rows >= 2026-12-18: 107
+pattern hits: 2
+('2026-12-18', 'Old_Hiker', 'out of business', "December 18, 2026 Not a bad shave. I use Arko once about every year and a half. I mainly use it to do cleansing lathers on new brushes. It's an effective soap, but it's so damn drying on my skin. I used it today for a co")
+('2026-12-18', 'anchovie7468', 'closed', 'Friday 12/18 Shave DecemBOAR Boar Brushes All Month https://imgur.com/a/HmDiDdW Second shave after a full Shobudani progression in June of this Year Edge was super keen, smooth and comfortable for two passes Dirtyver is ')
+TFS 75th any-field rows: 0
+TFS 80th any-field rows: 0

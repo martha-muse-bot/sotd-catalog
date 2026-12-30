@@ -1,0 +1,10 @@
+B&M: 86 -> 86 products, avail 45 -> 45
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 67 -> 67 products, avail 64 -> 64
+NA: 1302 -> 1302 products, avail 647 -> 648
+   FLIP: ('edwin-jagger-alum-block-1715006950899', 'AVAIL False->True', True)
+Maggard: 3158 -> 3158 products, avail 2533 -> 2532
+   FLIP: ('taylor-of-old-bond-street-tobacco-leaf-luxury-aftershave-cream-75ml', 'AVAIL True->False', False)
+HoM seaforth hits: []

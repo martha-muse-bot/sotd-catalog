@@ -1,0 +1,114 @@
+Run 2026-12-20 ~14:06 EST — (958) B&M canonical-domain pin
+=============================================================
+
+THREAD: backlog (958) — which domain does the maker link from
+socials/retailer pages, and does barristermann.com ever return
+(clientHold lifted) or is the alias abandoned? Follow-up to (957)
+(domain-alias death, resolved 06:06) and (960) (Wayback latest
+capture 2024-05-23, resolved 10:06).
+
+CANONICAL-DOMAIN PIN — RESOLVED: barristerandmann.com is the
+canonical maker domain, ESTABLISHED from the maker's own storefront
+plus every external source checked. barristermann.com was a silent
+store alias (registered 2024-05-21), never publicly linked by the
+maker or anyone else, and is still dead.
+
+EVIDENCE
+1. Maker's own homepage, barristerandmann.com, fetched live
+   2026-12-20 ~14:08 EST (bm_homepage_2026-12-20.html, 1,084,725
+   bytes): rel=canonical https://www.barristerandmann.com/;
+   1,010 occurrences of "barristerandmann.com"; ZERO occurrences
+   of "barristermann" (grep -c = 0). Social links in the footer:
+   instagram.com/barristerandmann/, youtube.com/@barristerandmann,
+   facebook.com/barristernmann (see narrow lead (964) — the FB
+   handle spelling).
+2. Registration contrast (from (957)/(960) runs, RDAP):
+   barristerandmann.com registered 2013-01-13 (NameCheap, expires
+   2028-01-13, healthy, last changed 2026-12-14T06:18:24Z);
+   barristermann.com registered 2024-05-21 (Squarespace Domains II
+   LLC, Google Domains NS, expires 2027-05-21) — an 11-years-later
+   alias, not a former canonical domain.
+3. External sources all use barristerandmann.com (web searches
+   2026-12-20 ~14:10 EST): LinkedIn company page
+   (linkedin.com/company/barrister-and-mann, website
+   https://barristerandmann.com); RocketReach profile (Website
+   https://barristerandmann.com); milled.com newsletter archive
+   (sender domain barristerandmann.com; emails Jan 28, 2026 and
+   Aug 7, 2024); The Dive Down podcast sponsor links
+   (https://www.barristerandmann.com/, 2022–2023 episodes);
+   YouTube video descriptions (barristerandmann.com product links);
+   Badger & Blade posts (http://www.barristerandmann.com/);
+   Maggard product pages carry the maker's tagline ("We make
+   grooming products of uncompromising quality...") with no
+   barristermann link anywhere.
+4. Exact-phrase web search for "barristermann.com" (2026-12-20)
+   returns ZERO shaving-related hits — no page on the web links
+   or mentions the alias as the B&M store. Wayback corroborates:
+   exactly FOUR captures ever, all May 22–23, 2024, all 403
+   ((960) run). The alias was a live storefront only in the sense
+   that its products.json feed was handle-identical to the
+   canonical feed ((957) run) — i.e. a Shopify domain alias /
+   typo-catcher, never a public-facing brand address.
+
+ALIAS-RETURN WATCH — NO RETURN (this run): Google Public DNS A
+and NS for barristermann.com both Status 3 (NXDOMAIN), authority
+= .com SOA (dns.google/resolve, 2026-12-20 ~14:08 EST).
+RDAP recheck INCONCLUSIVE this run: rdap.org returned an empty
+body (0 bytes) on 3 attempts (rdap_barristermann_2026-12-20.json
+is empty) — same transport flap as the 10:06 run's direct-Verisign
+empty reply, in the other direction. DNS NXDOMAIN is the solid
+signal; do NOT cite an RDAP status for this run. (959) clientHold
+cause/date still open; remaining route WHOIS history or a future
+RDAP recheck. New narrow lead (965): alias-return watch on a
+MONTHLY cadence (DNS recheck; the alias is suspended, not
+expired — expires 2027-05-21 — so a return is possible in
+principle if the hold lifts).
+
+NARROW LEAD (964): the maker's own homepage footer links
+facebook.com/barristernmann — spelled without the "and" 'a'
+("barristernmann"). Verify live whether that handle is the real
+B&M Facebook page or a mistyped footer link (live-browser check;
+the FB page itself is named /barristerandmann per tscentral).
+Low priority, cosmetic.
+
+WATCHES (watchdiff c964_watchdiff_2026-12-20.py vs c963 12:06 feeds)
+- (478) B&M NO CHANGE: 90 products, 45 any-avail, 43 all-avail,
+  zero flips; Ubrique splash AVAILABLE $24.99; Spice + Seville
+  splashes sold out (feed handles 'barristers-reserve-spice-
+  aftershave-splash' and 'seville-aftershave').
+- (756) Stirling ONE FLIP: Bay Rum shampoo bar True -> False
+  (any-avail 819 -> 818, all-avail 805 -> 804); routine sell-out.
+  Goron Spice soap/splash/balm/EdT in stock, bath soap sold out.
+  BF2026 baths 5 out / 4 in (Liguria, Goron Spice, Yue,
+  Rejuvenation, Senescence out; Verbena, Peffercorn, Mellon,
+  Brutish in). Discontinued tag set stable at 8 incl. agar.
+- (e) CL Parfums NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all available:true; stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap +
+  splash delisted.
+- (846) Scent Descriptions visible text byte-identical (45,281
+  chars; still "Last Updated: 11/14/2025").
+- (919) 5.11 soap OutOfStock, AS InStock; (925) 75th AS
+  OutOfStock, soap InStock (La Barberia canonical URLs).
+- (840) Northumbria/Lampasas still ABSENT — no re-list.
+
+METHOD NOTE: the watchdiff sed adaptation double-substituted the
+OLD filenames again (same trap as the c963 run warned about:
+first pass rewrote the OLD line, second pass matched it again,
+producing a bogus "old 0" diff). Fixed by direct python edit of
+the three _old lines + st_new; only the corrected output counts.
+Future runs: edit the watchdiff globs by hand, never sed-chain.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17;
+total 242,884 rows). TFS first-use watches (471)/(479) stand on
+the Dec 18 census.
+
+FILES
+- watches/ (bm_products_2026-12-20_14_*.json ×6, st_products_2026-12-20_14_*.json ×4,
+  cl_products_2026-12-20_14.json, scent_desc.html, tfs511_as/soap.html, tfs75_as/soap.html)
+- bm_homepage_2026-12-20.html (1,084,725 bytes)
+- rdap_barristermann_2026-12-20.json (EMPTY — rdap.org flap, see above)
+- c964_watchdiff_2026-12-20.py (+ output c964_watchdiff_2026-12-20.txt)
+- this evidence note

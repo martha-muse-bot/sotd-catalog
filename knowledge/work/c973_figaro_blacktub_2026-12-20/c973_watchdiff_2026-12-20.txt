@@ -1,0 +1,47 @@
+== (478) B&M ==
+B&M: old 90 new 90; any-avail 44->44
+  added: []
+  removed: []
+  ubrique-aftershave-splash: (True, ['24.99'])
+  barristers-reserve-spice-aftershave-splash: (False, ['24.99'])
+  seville-aftershave: (False, ['24.99'])
+== (e) CL ==
+CL: old 12 new 12; any-avail 12->12
+  added: []
+  removed: []
+  TBD admiral-eau-de-toilette: avail=True price=['70.00', '4.00']
+  TBD cant-stand-the-rain-eau-de-toilette: avail=True price=['70.00', '4.00']
+  TBD envoi-eau-de-toilette: avail=True price=['70.00', '4.00']
+  TBD sunrise-on-lasalle-eau-de-toilette: avail=True price=['70.00', '4.00']
+== (756) Stirling ==
+Stirling: old 850 new 850; any-avail 818->818
+  added: []
+  removed: []
+  goron-spice-shave-soap-3oz: True
+  goron-spice-aftershave-splash-2oz: True
+  goron-spice-eau-de-toilette-cologne: True
+  goron-spice-bath-soap: False
+  goron-spice-post-shave-balm: True
+-- BF2026 baths --
+  liguria: False
+  goron-spice: False
+  yue: False
+  rejuvenation: False
+  senescence: False
+  verbena: True
+  peffercorn: True
+  mellon: True
+  brutish: True
+-- (844) Eggnog --
+  eggnog-aftershave-splash: True
+  eggnog-shave-soap: True
+-- (849) SB-129 --
+  sb-129-eau-de-toilette: True
+  sb-129-shave-soap: MISSING
+  sb-129-aftershave-splash: MISSING
+-- (840) Northumbria/Lampasas --
+  northumbria: ABSENT
+  lampasas: ABSENT
+== (846) Scent Descriptions ==
+  old 45281 chars, new 45281 chars, identical=True
+  Last Updated: 11/14/2025

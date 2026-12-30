@@ -1,0 +1,160 @@
+# Evidence note — Run 2026-12-23 ~10:06 EST — (1057) Omega 11712 vs 11137 RESOLVED
+
+Thread: backlog (1057) — is Omega 11712 a variant of the 11137 brush or a
+distinct model? Both are ash-wood pure-bristle articles (Bigshopper.ie EAN
+8001673117127 beside 11137's 8001673111378).
+
+## Dataset census (c1057_census.py/.txt)
+Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20. Brush-field
+SUBSTRING census (per the 06:06 method note).
+
+- 11712: exactly 1 row / 1 author — FF0225, "omega 11712 Boar",
+  2018-05-23 (thread 8lhoui, Wednesday SOTD). No other "11712" string
+  anywhere in the corpus.
+- 11137: 504 brush rows / 21 authors (substring census; the 06:06
+  adjacent-pattern count 497 was conservative). Top strings: 'Omega
+  11137' 224x, 'Omega 11137 24mm Boar' 84x, 'Omega 11137 24mm' 46x,
+  'Omega 11137 boar' 36x; '25mm' forms only 8x (5x '25 mm boar brush',
+  3x '- 25mm Boar'). Authors: oswald_heist 124x, peroleu 108x,
+  greggothehobbydude 83x, FZ1Munky 58x, tinyturtlefrog 31x, wyze0ne 22x,
+  RuggerRigger 21x, HuginMuninGlaux 20x, silentisdeath 16x, Pcoutu32 10x,
+  Teufelskraft 7x, others ≤5.
+
+## Web evidence — the maker pages settle it (read live 2026-12-23)
+
+Both articles are LIVE on omegabrush.com (products sitemap lastmod
+2026-12-03; 4 hits each in the sitemap — IT + EN pages + images):
+
+### 11712 — "11712 Omega Pure bristle shaving brush - badger effect"
+https://www.omegabrush.com/11712-omega-pure-bristle-shaving-brush-badger-effect/?lang=en
+- "Omega Pure bristle shaving brush - badger effect - with ash wood handle."
+- Knot: **Bristle Badger Effect**; Handle: Wood; **Size: 115**; Color:
+  Brown; Category: Classic. Single brush, individual transparent case,
+  12-pc cardboard box.
+- Maker photo (wp-content/uploads/2015/09/11712-480x480.jpg, read this
+  run): DARK-stained (near-black) ash STRAIGHT-BARREL handle, chrome
+  ring, "OMEGA MADE IN ITALY / PURA SETOLA" print; knot BANDED — dark
+  band mid-bristle, i.e. the badger-effect dye job made visible.
+- Retail: Bigshopper.ie, "Blaireaux de Rasage Monture Bois Frêne, Poils
+  Pure Soie Omega", EAN 8001673117127 (check digit verified 7 by hand,
+  mod-10), MPN OMEG00026, via eBay €22.35 (InStock, prices updated
+  2026-12-22). The eBay listing photo (i.ebayimg.com, processed
+  2017-06-17, watermark "ORIGINAL SHAVING CO.") shows the identical
+  brush — dark barrel handle, chrome ring, banded knot — confirming the
+  Bigshopper EAN maps to this article.
+
+### 11137 — "11137 Omega Pure bristle shaving brush"
+https://www.omegabrush.com/11137-omega-pure-bristle-shaving-brush/?lang=en
+- "Omega Pure bristle shaving brush with ash wood handle."
+- Knot: **Bristle** (plain); Handle: Wood; **Size: 113**; Color: Brown;
+  Category: Classic. Same packaging.
+- Maker photo (2015/10/11137-480x480.jpg, read this run): LIGHT/natural
+  ash WAISTED handle (turned waist, bulbous base), BLACK ring, UNIFORM
+  blonde knot — a different handle shape and a different knot treatment
+  from the 11712.
+- Retail spec (wish4blades.com, "Omega Boar Shaving Brush 11137 – Ash
+  Wood Handle", read via search 2026-12-23): "The Omega 11137 sets a
+  24 mm boar knot into a turned ash wood handle. Omega publish an
+  overall height of 113 mm." — 24mm knot, 113mm overall.
+- EAN 8001673111378 (Trendyol barcode field; check digit verified 8).
+
+### Verdict: DISTINCT MODELS, not variants [catalog]
+They differ in THREE independent attributes: (1) knot — badger-effect
+banded bristle (11712) vs plain bristle (11137); (2) handle — dark-stained
+straight barrel + chrome ring (11712) vs light waisted ash + black ring
+(11137); (3) maker Size — 115 vs 113. **Never fold 11712 strings into
+11137.**
+
+### Size-field decode — ESTABLISHED [catalog]
+Omega's maker "Size" field = overall height in millimetres: 11137 Size
+113 = "Omega publish an overall height of 113 mm" (wish4blades, citing
+Omega). So 11712 Size 115 = 115mm tall; 11137 = 113mm. Cross-checks:
+11126 (Size 115, badger-effect) is listed by Ubuy at 11.3 cm — a 2mm
+tension vs the maker figure (retailer measurement vs maker-published;
+the maker's own pages carry "dimensions may slightly differ" for
+hand-crafted brushes). The 113-reading is established; the 2mm
+11126 tension is a narrow lead (1062), not a refutation.
+
+### Knot-size notes
+- 11137 = 24mm knot (wish4blades + poster consensus: 158 '24mm'
+  strings vs 8 '25mm'). The 25mm figures are user measurements above
+  the ring (B&B Brush Chronicles #15: "My particular brush measures
+  25mm above the metal ring and 57mm loft") — never cite 25mm as the
+  maker's knot size. The hairingcaring content-farm spec (25mm knot,
+  11.0cm overall, 5.6cm handle, 5.4cm bristle) belongs to the 11137
+  listing family, not a separate article — do not cite it for either
+  model.
+- 11712 knot size: UNPINNED (no retailer or poster gives one; new
+  lead 1060).
+
+### Community attestation beyond the dataset
+- B&B thread 498481, "DIY brush assembly questions", published
+  2016-08-17: the thread starter owns "an omega 11712" as his go-to
+  brush ("my 11712 is my go to brush, i usually bowl lather and it
+  works great") — firsthand ownership, predating the single dataset
+  row (2018) by ~2 years. The 11712 was in retail by Aug 2016 at the
+  latest.
+
+### Sibling check — 11126 (same Size 115 + badger-effect knot)
+Maker page: "11126 Omega Pure bristle shaving brush - badger effect",
+Knot: Bristle Badger Effect, Handle: Wood, Size: 115, Color: Brown,
+Classic. Maker photo (2015/10/11126.jpg, read this run): dark wood
+WAISTED handle (narrow waist, bulbous base), GOLD ring, banded knot.
+So the badger-effect family has (at least) two handle shapes: 11126
+(waisted, gold ring) vs 11712 (straight barrel, chrome ring) — distinct
+models sharing knot + size. Ubuy "Omega 26" = 11126 (Item model number
+11126, "Dark Brown", 11.3 cm tall, ASIN B00GFV60YS) corroborates the
+dark-wood reading.
+
+## Catalog state (catalog/catalog_merged/brush.json, 8,767 entries)
+- 11137: verified `brush/omega-11137` (already; aliases include the
+  '24mm' and '- 25mm Boar' strings).
+- 11712: 1 entry — `unverified/brush/omega-11712-boar` (unverified,
+  alias 'omega 11712 Boar', attestation 1 use / 1 author / 2018,
+  FF0225 thread 8lhoui). **PROMOTABLE to verified** on this run's
+  maker-side evidence (omegabrush.com product page + EAN 8001673117127
+  + B&B firsthand ownership). Never fold into 11137.
+- Bonus sighting (not this thread): `unverified/brush/omega-inverted-ash-handle-boar`
+  (corroborated, 20 uses, 1 author anchovie7468, 2024–2026) carries
+  aliases including "Omega 21713 Ash Handle Boar" — a third ash-handle
+  code. 21713 has ZERO hits in Omega's current products sitemap
+  (checked this run) — but per the 13732 lesson that proves nothing.
+  New lead (1061): is 21713 a real model, and what does "Inverted"
+  mean in anchovie7468's strings?
+
+## Watches (c1057_watchdiff.py/.txt; OLD = c1056 08:06 feeds)
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash out $24.99,
+  Seville splash out / balm in $21.99, Ubrique avail $24.99,
+  Lavanille sample avail $3.99, Dorco Prime Platinum $1.49 out).
+- (756) Stirling NO CHANGE (850/819, zero flips; Goron Spice bath
+  out, rest in; Liguria bath in; Peffercorn all 5 in; Rejuvenation
+  bath out; SB-129 EdT live $27.95/$5.20; Eggnog splash sample in /
+  full-size out, soap jar in).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all
+  available:true; Confluence $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46).
+- (961) gatsby.sg byte-identical to 08:06 (31,841 bytes, sha
+  f4a7e7b5ec70).
+- (846) Scent Descriptions visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in /
+  AS out).
+- (1006) Stone Field NO EXPANSION (376, 6 Touque SKUs).
+- Touque maker site NO CHANGE (12 products).
+- (905) AVSC NO CHANGE (39 products, 34 any-avail).
+- (1027)/(1019): no new dataset pull (242,991 rows, max 2026-12-20)
+  — B17 Magic Hour still 1 row; B19 still zero.
+
+## Method notes
+- Omega maker-page feature tables are the decisive source for
+  model-vs-variant calls: Knot / Handle / Size / Color / Category are
+  all printed per article. Professional-category pages do NOT carry
+  the table (10048 page shows no Knot/Size fields) — Classic pages do.
+- Maker product photos are citable evidence: download and read them
+  (muse.read renders JPEGs) — the 11712 vs 11137 difference is visible
+  in the knot banding, handle colour, handle profile, and ring colour.
+- A content-farm spec table (hairingcaring) that matches NO article's
+  maker spec is not evidence for a third size — check it against the
+  maker pages before citing.
+- EAN check-digit verification (mod-10) re-run this run: 11712 →
+  8001673117127 valid; 11137 → 8001673111378 valid; 13732 →
+  8001673137323 valid.

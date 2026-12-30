@@ -1,0 +1,86 @@
+# Run 2026-12-20 ~00:06 EST — (954) Liguria/Peffercorn zero-row watch RESOLVED (selling, adoption lag); watches [catalog]
+
+## Thread pulled
+Backlog (954), spun off by the 2026-12-19 ~22:06 run: Liguria + Peffercorn are the
+last two of the nine Stirling Black Friday 2026 scents with zero genuine SOTD rows.
+Check Maggard/forum chatter for whether the two scents are actually selling
+(Liguria bath sold out suggests yes) vs. a listing quirk; re-census on the next
+dataset pull.
+
+## Verdict: RESOLVED — SELLING, not a listing quirk; zero rows = adoption lag [catalog]
+- Maker-side, both scents live in all five forms since the Nov 27, 2026 launch
+  (created 2026-11-16, published 2026-11-27, stirlingsoap.com/products.json live
+  2026-12-20 ~00:06 EST): shave soap 3oz $10.15, post-shave balm $8.95, bath soap
+  $4.35, aftershave splash 2oz $10.15, EdT 50ml $25.15.
+- **Liguria bath soap SOLD OUT** (available:false; also out in the Dec 18/19 runs) —
+  units moved, so the scent is selling. The maker Liguria bath-soap page carries
+  1 review (3.00/5) — a buyer exists.
+- Peffercorn: all five formats in stock — no sell-out yet, but live and listed.
+- **Maggard: NEITHER scent stocked** — maggardrazors.com/search?q=liguria and
+  ?q=peffercorn both return "No products found" (fetched live 2026-12-20, HTTP 200).
+  Maker-direct only so far; no second retail channel. This plausibly explains the
+  slow SOTD pickup — Maggard is where many posters buy Stirling.
+- **Forum chatter: NONE found** — two web searches (Stirling Liguria/Peffercorn BF
+  2026; Maggard + both scents) surfaced only the ShaveSplash announcement
+  (2026-11-27) and maker product pages. No B&B / r/Wetshaving review thread for
+  either scent. Negative check at search depth, not exhaustive.
+- **Re-census: no new dataset pull** — sotd_2026_full.json still 18,884 rows /
+  413 threads, max thread_date 2026-12-17 (Dec 18 thread still missing); full
+  corpus 243,294 rows. Liguria: 25 product-field rows, ALL false positives
+  (23 Acqua di Parma Chinotto/Cipresso di Liguria fragrance, Aresmsu x19 +
+  eaterofworld x4, 2018–2021; 2 Lodrino "Aroma de Liguria" soap+aftershave,
+  jfim88 2026-11-15, one row / two fields). Peffercorn: 0 product-field rows.
+  Notes-field hits verified as false positives: Aresmsu 2020-06-03 (AdP Chinotto
+  note), brienc23 2022-06-18 ("Ligurian" etymology quote), Impressive_Donut114
+  2023-07-11 ("Wendy Peffercorn" — Sandlot character reference).
+- Context: launch Nov 27 → dataset only through Dec 17 = ~3 weeks of posting
+  window, minus the missing Dec 18 thread. The other seven scents landed their
+  first rows Dec 2–15; Liguria/Peffercorn are the tail, not an anomaly.
+- First-string watch folds back into (758); no separate (954) watch needed.
+
+## BF2026 bath-soap sell-through (full nine, from this run's feed) [catalog]
+Sold out (5): Liguria, Goron Spice, Yue, Rejuvenation, Senescence.
+In stock (4): Verbena, Peffercorn, Mellon, Brutish.
+Note: earlier runs only printed Goron/Liguria/Rejuvenation/Peffercorn in the
+per-scent loop, so Yue + Senescence bath sell-outs were not previously recorded;
+the Dec 19 22:06 → Dec 20 00:06 diff shows zero flips, so both predate Dec 19
+22:06 — do NOT cite a flip date for either. Bath-soap sell-through is a
+popularity proxy, not a catalog event.
+
+## Scent copy harvested (maker pages, live 2026-12-20)
+- **Liguria** (already in product_lines.md Dec 13 enumeration): bright citrus,
+  Italian Riviera; notes Neroli, Bergamot, Lemon, Blood Orange, Jasmine Sambac,
+  Pitosporum, Clary Sage, Sylkolide, Musk, Amber. Based on Neroli Portofino by
+  Tom Ford.
+- **Peffercorn** (full prose, no note list — from peffercorn-shave-soap-3oz page):
+  "Based on the classic fragrance 'Vacation' by Vacation. Never smelled it?
+  Imagine being transported to decades past. You're not at the beach. Just the
+  pool. Kids are screaming and having fun. The lifeguard is in a red swimsuit
+  with sunglasses looking down at everyone. Every single lounge chair has a
+  tanned body glistening in the sun, covered with an oil that has a smell that
+  you can never forget. This is the scent of that day." (Meta-description
+  truncation at "has a t..." is a Shopify meta cap only — the page body has the
+  full text.)
+
+## Standing watches [catalog]
+- (478) B&M NO CHANGE (90 products / 45 any-avail, zero flips; Ubrique splash
+  AVAILABLE $24.99; Spice splash sold out; Seville splash at handle
+  'seville-aftershave', sold out).
+- (756) Stirling NO CHANGE (850 / 822 any-avail, 808 all-avail, zero flips;
+  Discontinued tag set stable at 7). (844) Eggnog splash + soap still AVAILABLE.
+  (849) SB-129 EdT live + available; soap + splash still delisted.
+- (e) CL NO CHANGE (12 products, same four "To Be Discontinued" titles, all
+  available:true; stall ~8+ weeks).
+
+## New lead
+- (955) Maggard pickup watch for the BF2026 scents — when Maggard lists
+  Liguria/Peffercorn (or any of the nine), SOTD adoption should follow; re-check
+  maggardrazors.com search periodically. Maker-direct-only is the current state.
+
+## Files
+- Census: knowledge/work/c954_lig_pef_census_2026-12-20.py/.txt
+- Watchdiff: knowledge/work/c954_watchdiff_2026-12-20.py/.txt
+- Raw feeds: knowledge/work/c954_lig_pef_2026-12-20/watches/ (bm/cl/st p1–p4
+  products.json, 2026-12-20 ~00:06 EST) + stirling_products.json (p1, same pull)
+- Maggard search pages: knowledge/work/c954_lig_pef_2026-12-20/maggard_{liguria,peffercorn}.html
+- Peffercorn maker page: knowledge/work/c954_lig_pef_2026-12-20/peffercorn_soap.html

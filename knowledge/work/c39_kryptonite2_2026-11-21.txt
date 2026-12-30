@@ -1,0 +1,26 @@
+corpus rows: 241497 | max date: 2026-11-19
+soap-field kryptonite rows: 727
+v2-tagged soap rows: 126 | authors: 5
+v2 authors: Counter({'FredBikes9876': 50, 'socialkittielynx': 38, 'jwoods23': 36, 'pridetwo': 1, 'johnnyxcupcake': 1})
+v2 date range: 2025-06-19 -> 2026-09-28
+distinct v2 soap strings:
+   50 | House Of Mammoth - Kryptonite V2 (green) - Croap
+   35 | House of Mammoth - Kryptonite 2
+   24 | House Of Mammoth - Kryptonite V2 - Puck
+   7 | House Of Mammoth - Kryptonite V2.
+   2 | House of Mammoth - Kryptonite V2
+   2 | House Of Mammoth - Kryptonite V2 soap.
+   2 | House Of Mammoth - Kryptonite V2 Soap.
+   1 | House of Mammoth - Kryptonite 2 Soap (green).
+   1 | House of Mammoth - Kryptonite 2 - None
+   1 | House Of Mammoth - Kryptonite V2 Soap
+   1 | House Of Mammoth - Kryptonite V2 Puck
+tusk-variant soap rows: 27
+   2022-05-23 sahenders | [House of Mammoth - Kryptonite - Soap](https://trythatsoap.com/collection/1627/?product_type=soap) (Tusk)
+   2024-08-01 frankieIVfingers | House of Mammoth - Kryptonite (Tusk) - Soap
+   2024-08-02 frankieIVfingers | House of Mammoth - Kryptonite (Tusk) - Soap
+   2024-08-03 frankieIVfingers | House of Mammoth - Kryptonite (Tusk) - Soap
+   2024-08-04 frankieIVfingers | House of Mammoth - Kryptonite (Tusk) - Soap
+   2024-08-06 frankieIVfingers | House of Mammoth - Kryptonite (Tusk) - Soap
+aftershave-field kryptonite rows: 565 | v2-tagged: 89 | authors: 2
+fragrance-field kryptonite rows: 136 | v2-tagged: 85 | authors: 4

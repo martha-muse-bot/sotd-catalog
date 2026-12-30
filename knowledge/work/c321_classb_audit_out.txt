@@ -1,0 +1,189 @@
+literal-cream alias forms for targets: 23
+dataset rows: 241569
+
+== soap/palmolive-classic-shaving-stick ==
+  alias-matched literal-cream rows: 105  authors: 32  years: {'2017': 1, '2018': 1, '2019': 1, '2020': 9, '2021': 44, '2022': 28, '2023': 6, '2024': 6, '2025': 3, '2026': 6}
+    ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+    ('2018-06-17', 'mkrher', 'Palmolive Classic Shaving Cream')
+    ('2019-04-02', 'SkyWarrior21', 'Palmolive Classic shaving cream')
+    ('2020-01-08', 'benjammin_t_g', 'Palmolive classic cream')
+    ('2020-01-11', 'benjammin_t_g', 'Palmolive classic cream')
+    ('2020-03-14', 'OneMorePartyInLA', 'Palmolive Classic Shaving Cream')
+  raw brand+cream strings NOT alias-matched: 21
+    RAW ('2019-11-24', 'sgrdddy', 'Palmolive** Cream - **Classic | I was stunned at this little mass-produced gem.  The lather was very slick and luxurious and creamy.')
+    RAW ('2020-10-01', 'Teufelskraft', 'Cella Bio Aloe Vera soap + Palmolive Classic cream')
+    RAW ('2020-10-09', 'Teufelskraft', 'Cella Crema Rapida (head), Palmolive Classic soap stick (face)')
+    RAW ('2020-11-11', 'cocobolo_sunrise', 'Palmolive Men Classic shaving cream')
+    RAW ('2021-02-05', 'cocobolo_sunrise', 'Palmolive Men Classic cream')
+    RAW ('2021-03-28', 'cocobolo_sunrise', 'Palmolive Men Classic cream')
+    RAW ('2021-06-17', 'Teufelskraft', "Palmolive - Classic - Shaving Cream | yours is too damn dry! Add water, for fucks sake! Don't try to be Geofatboy with his shaving paste style. It doesn't work for you!")
+    RAW ('2021-06-20', 'djundjila', "[Palmolive - Classic - Cream (brand created 48 years before my dad's birth)](https://trythatsoap.com/collection/1994/?product_type=cream) | 20/29")
+    RAW ('2021-06-20', 'SwampFoxer', '[Palmolive - Classic - Cream](https://trythatsoap.com/collection/1994/?product_type=cream) | 20/29')
+    RAW ('2022-03-15', 'Historical_Acadia666', 'Palmolive Classic Shaving Cream w/ palm oil.')
+  evidence: Palmolive - Shave Stick 50G - Palmolive Classic Shaving Stick with Tallow — Vshod
+
+== soap/maurer-and-wirtz-tabac-original ==
+  alias-matched literal-cream rows: 32  authors: 8  years: {'2020': 2, '2021': 3, '2022': 8, '2023': 5, '2025': 1, '2026': 13}
+    ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+    ('2020-08-12', 'shaveSymptomatic', 'Tabac Shaving Cream')
+    ('2021-07-12', 'Murky_Strike', 'Tabac shaving Cream')
+    ('2021-12-06', 'Murky_Strike', 'Tabac Shaving Cream')
+    ('2021-12-28', 'djundjila', 'Mäurer & Wirtz Tabac Original Cream')
+    ('2022-01-25', 'djundjila', 'Mäurer & Wirtz Tabac Original Cream')
+  raw brand+cream strings NOT alias-matched: 7
+    RAW ('2022-10-11', 'djundjila', 'Mäurer & Wirtz Tabac Original- | Mäurer & Wirtz Tabac Original Cream')
+    RAW ('2022-10-13', 'djundjila', 'Mäurer & Wirtz Tabac Original | Mäurer & Wirtz Tabac Original Cream')
+    RAW ('2022-10-22', 'djundjila', 'Mäurer & Wirtz Tabac Original | Mäurer & Wirtz Tabac Original Cream')
+    RAW ('2022-10-26', 'djundjila', 'Mäurer & Wirtz Tabac Original | Mäurer & Wirtz Tabac Original Cream')
+    RAW ('2025-10-21', 'BrianRampage', 'Tabac Original Cream')
+    RAW ('2025-10-28', 'BrianRampage', 'Tabac Original cream')
+    RAW ('2025-11-06', 'BrianRampage', 'Tabac Original cream')
+  evidence: TABAC by Maurer & Wirtz Shaving Soap with Bowl 4.4 oz for Men
+
+== soap/sir-irisch-moos-sir-irisch-moos ==
+  alias-matched literal-cream rows: 16  authors: 6  years: {'2023': 2, '2025': 9, '2026': 5}
+    ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+    ('2023-12-19', 'loudmusicboy', 'Sir Irisch Moos cream')
+    ('2025-02-04', '35048467', 'SIR - Irisch Moos - Cream')
+    ('2025-03-08', 'JoboozeRum', 'Sir Irisch Moos - Cream')
+    ('2025-03-10', '35048467', 'SIR - Irisch Moos - Cream')
+    ('2025-05-24', 'tsrblke', 'SIR - Irisch Moos - Cream')
+  raw brand+cream strings NOT alias-matched: 4
+    RAW ('2016-09-05', 'ET_Torment', 'Irisch Moos cream')
+    RAW ('2017-06-18', '1Raizen', 'Uber Lather of Sir Irisch Moos + Tabac cream')
+    RAW ('2017-06-18', '1Raizen', 'Uber Lather of Sir Irisch Moos + Tabac cream')
+    RAW ('2017-08-16', 'ET_Torment', 'B&M LLCW w/ Irisch Moos cream')
+  evidence: same maker+scent validated via sibling fragrance/sir-irisch-moos-sir-irisch-moos (photo evidence); the green tube in the photo reads 'Irisch Moos — Rasierseife' (shaving soap stick)
+
+== soap/nivea-sensitive-post-shave-balm ==
+  alias-matched literal-cream rows: 32  authors: 10  years: {'2017': 1, '2019': 3, '2020': 1, '2021': 9, '2022': 3, '2023': 8, '2024': 2, '2025': 3, '2026': 2}
+    ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+    ('2019-09-20', 'jgraybill', 'Nivea Sensitive Shave Cream')
+    ('2019-11-08', 'jgraybill', 'Nivea Sensitive Shave Cream')
+    ('2019-12-11', 'jgraybill', 'Nivea Sensitive Shaving Cream')
+    ('2020-04-30', 'iamsms', 'Nivea - Sensitive Shaving Cream')
+    ('2021-08-16', 'd_bradr', 'Nivea Sensitive shaving cream')
+  raw brand+cream strings NOT alias-matched: 16
+    RAW ('2018-01-29', '6komodo6', 'Nivea Sensitive Skin Cream tub')
+    RAW ('2018-11-13', 'rmic_', '(H) Nivea Sensitive Cream / (F) Barrister and Mann Leviathan')
+    RAW ('2019-01-13', 'USS-SpongeBob', '[Nivea Sensitive Skin Shaving Cream](https://www.nivea.ca/en-ca/products/sensitive-skin-shaving-cream-565940072150055.html)')
+    RAW ('2019-02-12', 'evg4Life', 'NIVEA SENSITIVE SHAVE CREAM IN TUBE')
+    RAW ('2019-02-15', 'evg4Life', 'NIVEA SENSITIVE SHAVE CREAM IN TUBE')
+    RAW ('2019-06-29', 'USS-SpongeBob', '[Sensitive Skin Shaving Cream by Nivea](https://www.nivea.ca/en-ca/products/sensitive-skin-shaving-cream-565940072150055.html)')
+    RAW ('2019-10-21', 'USS-SpongeBob', '[Nivea Sensitive Skin Shaving Cream](https://www.nivea.ca/en-ca/products/sensitive-skin-shaving-cream-565940072150055.html)')
+    RAW ('2020-02-12', 'USS-SpongeBob', 'Nivea Sensitive Shave Cream (Den tour #14/34)')
+    RAW ('2020-06-19', 'LathaLife', 'Nivea Men Sensitive Skin Shaving Cream')
+    RAW ('2022-06-04', 'MrTangerinesky', 'Nivea cream for sensitive skin')
+  evidence: Set sibling aftershave/nivea-sensitive-post-shave-balm (aftershave) is verified on primary evidence; same make
+
+== soap/barbasol-1919-after-shave-balm ==
+  alias-matched literal-cream rows: 6  authors: 3  years: {'2022': 2, '2025': 1, '2026': 3}
+    ('2022-11-04', 'intertextonics', 'Barbasol - 1919 - Cream')
+    ('2022-11-09', 'intertextonics', 'Barbasol - 1919 - Cream')
+    ('2025-06-15', 'tsrblke', 'Barbasol - 1919 - Cream')
+    ('2026-03-19', 'RAZR-540', 'Barbasol 1919 Shaving Cream')
+    ('2026-03-21', 'RAZR-540', 'Barbasol -  1919 Shaving Cream')
+    ('2026-04-09', 'RAZR-540', 'Barbasol 1919 Shaving Cream')
+  raw brand+cream strings NOT alias-matched: 6
+    RAW ('2022-07-28', 'intertextonics', 'Barbasol - Barbasol 1919 Classic Shaving Cream - Cream')
+    RAW ('2024-02-17', '35048467', 'Barbasol - 1919 Classic - Cream')
+    RAW ('2025-12-25', 'plathrop01', 'Barbasol 1919 Classic Shave Cream')
+    RAW ('2026-04-30', 'plathrop01', 'Barbasol 1919 classic shaving cream')
+    RAW ('2026-06-02', 'plathrop01', 'Barbasol 1919 Classic Shaving Cream')
+    RAW ('2026-11-05', 'Reinhold83', 'Barbasol 1919 Brushless cream')
+  evidence: same maker+scent validated via sibling aftershave/barbasol-1919-after-shave-balm (photo evidence)
+
+== soap/the-art-of-shaving-lavender-after-shave-balm ==
+  alias-matched literal-cream rows: 6  authors: 3  years: {'2020': 1, '2021': 3, '2022': 1, '2025': 1}
+    ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+    ('2021-07-15', 'jgraybill', 'The Art of Shaving - Lavender - Cream')
+    ('2021-09-09', 'jgraybill', 'The Art of Shaving - Lavender - Cream')
+    ('2021-09-10', 'jgraybill', 'The Art of Shaving - Lavender - Cream')
+    ('2022-06-09', 'jgraybill', 'The Art of Shaving - Lavender - Cream')
+    ('2025-06-21', 'Gaidin23', 'The Art Of Shaving - Lavender - Cream')
+  raw brand+cream strings NOT alias-matched: 3
+    RAW ('2018-05-13', 'iamsms', 'Art of Shaving Lavender Cream')
+    RAW ('2018-05-23', 'iamsms', 'Art of Shaving Lavender Cream')
+    RAW ('2018-05-24', 'iamsms', 'Art of Shaving Lavender Cream')
+  evidence: same maker+scent validated via sibling aftershave/the-art-of-shaving-lavender-after-shave-balm (photo evidence
+
+== soap/wet-shaving-products-olympus ==
+  alias-matched literal-cream rows: 27  authors: 1  years: {'2024': 27}
+    ('2024-04-16', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-18', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-21', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-23', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-25', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-28', 'jrhunter25', 'WSP Olympus Shave Cream')
+  raw brand+cream strings NOT alias-matched: 1
+    RAW ('2021-06-10', 'RedMosquitoMM', 'WSP - Olympus - Shaving Cream')
+  evidence: Olympus Shaving Cream; Olympus Formula T Shaving Soap — tallow shave soap, maker product page
+
+== soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml ==
+  alias-matched literal-cream rows: 3  authors: 2  years: {'2024': 2, '2025': 1}
+    ('2024-06-12', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+    ('2024-10-10', 'KerblimeySkal', 'Proraso - Shaving Cream Tube: Sensitive Skin')
+    ('2025-06-13', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+  raw brand+cream strings NOT alias-matched: 20
+    RAW ('2019-05-08', 'inTikiwetrust', 'Proraso Sensitive cream')
+    RAW ('2019-09-09', 'JustHereForWatches', 'Proraso Sensitive Cream')
+    RAW ('2020-06-04', 'Mentioned_Videos', "Declaration Grooming - Albizia - Cre... | CTAPT | The Hol... | Catie's Bubbles/Talbot Shaving Inchcolm Luxury Cream Soap | Catie's Bubbles - Dirty Prose | Gillette Pure | Speick | Obsessive Soap Perfectionist - Chypre Cream | West Coast Shaving - Grapefroot - Cream | Alexander Simpson Bay Rum Ultra Glide Shav... | Palmolive - Sensitive - Cream | Taylor of Old Bond Street - Royal Forest - Cream | West Coast Shaving - Grapefroot - Cream | Barbasol Cream | Fendrihan Shaving Cream - Bergamot | Catie's Bubbles - 322 - ... | Proraso - Sandalwood - Cream | Taconic - Bay Rum - Cream | The Body Shop Maca Root | Declaration Grooming - Sellout - Soap")
+    RAW ('2021-12-20', 'esa1975', 'Proraso Sensitive cream')
+    RAW ('2023-07-19', 'AdWorried2804', 'Proraso - Green Tea and Oat Sensitive Skin Cream')
+    RAW ('2023-07-28', 'MrTangerinesky', 'Viking - Shaving Cream Sensitive | It was almost like water, but it did the job done, Proraso is much better and Arko is way beyond that! Should have gone for Arko now that I think about it...')
+    RAW ('2023-09-16', 'RedMosquitoMM', 'Proraso - Sensitive - Shaving Cream')
+    RAW ('2023-12-05', 'KerblimeySkal', 'Sensitive Skin | Proraso - Shaving Cream Tube: Sensitive Skin')
+    RAW ('2024-05-18', 'BossHoggins10', 'Proraso Sensitive Skin Cream')
+    RAW ('2024-05-19', 'BossHoggins10', 'Proraso Sensitive Skin Cream')
+  evidence: Proraso - Shaving Soap in a Bowl, Sensitive Skin, 5.2 oz (150 ml); Maker's own US store: 'Shaving Soap in a Bowl for Sensitive Skin' 5.2 oz, in stock; white/sensitive line, gree
+
+== soap/musgo-real-classic-scent ==
+  alias-matched literal-cream rows: 3  authors: 2  years: {'2022': 2, '2024': 1}
+    ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+    ('2022-09-29', 'USS-SpongeBob', '[Musgo Real - Classic Scent - Shaving Cream](https://www.fragrantica.com/perfume/Claus-Porto/Musgo-Real-Classic-Scent-24277.html)')
+    ('2024-06-12', 'loudmusicboy', 'Musgo Real Shaving Cream')
+  raw brand+cream strings NOT alias-matched: 15
+    RAW ('2016-06-04', 'ACMEanvils', 'Musgo Real Porto Citrus Spice shaving cream')
+    RAW ('2023-04-05', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-04-19', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-05-03', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-05-07', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-06-23', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-09-15', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2023-10-18', 'starzzzzzz74', 'Musgo Real Orange Amber Cream')
+    RAW ('2024-02-07', 'frankieIVfingers', 'Claus Porto - Musgo Real - Cream')
+    RAW ('2024-02-16', 'loudmusicboy', 'Musgo Real - Classic Scent cream')
+  evidence: "Musgo Real Shaving Cream Classic Scent in Tubo 100 ml" and "Musgo Real Shaving Soap Classic Scent 125 gr" — r; "Musgo Real Classic Scent was the first male fragrance to be created by Claus Porto in 1936"; Musgo Real shavi
+
+== soap/crabtree-evelyn-west-indian-lime ==
+  alias-matched literal-cream rows: 3  authors: 1  years: {'2022': 1, '2026': 2}
+    ('2022-12-27', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+    ('2026-06-03', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+    ('2026-10-14', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+  raw brand+cream strings NOT alias-matched: 3
+    RAW ('2017-06-03', 'ACMEanvils', 'Crabtree & Evelyn West Indian Lime shaving cream')
+    RAW ('2019-06-16', 'freshvintage', 'Crabtree &amp; Evelyn West Indian Lime cream | Crabtree &amp; Evelyn West Indian Lime cream')
+    RAW ('2019-07-09', '35048467', 'Crabtree &amp; Evelyn - West Indian Lime - Shave Cream')
+  evidence: Crabtree & Evelyn West Indian Lime Shaving Cream 100g listed InStock at 28.03 GBP — primary store evidence of ; maker-era West Indian Lime mens collection listing includes "Shave Soap in a Bowl 100g ($25.00)" and "Shave Cr; B&B members own/use West Indian Lime pucks in wooden bowls (poster testimony)
+
+== soap/lider-classic-aftershave-lotion ==
+  alias-matched literal-cream rows: 8  authors: 1  years: {'2026': 8}
+    ('2026-05-20', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-05-30', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-06-08', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-06-22', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-07-08', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-07-23', 'Gerry7070', 'Lider- Classic shave cream.')
+  evidence: same maker+scent validated via sibling aftershave/lider-classic-aftershave-lotion (photo evidence)
+
+== sibling entries (do they exist, what is their evidence?) ==
+  soap/palmolive-classic status: verified brand: Palmolive product: Classic
+    ev: retailer product page PALMOLIVE Classic Shaving Cream 100ml — Brand: Palmolive; Line: For Men Classic; Product type: Shaving cream; Format: Tubo; Content: 100 ml; Price 4.5
+    ev: sotd-post Palmolive
+    ev: sotd-post Palmolive
+  soap/nivea-men-sensitive-cream status: verified brand: Nivea Men product: Sensitive Cream
+    ev: photo tube 'NIVEA MEN SENSITIVE CREAM'
+  soap/barbasol-1919-classic-shaving-cream status: verified brand: Barbasol product: 1919 Classic Shaving Cream
+    ev: photo tube reads 'Barbasol 1919 CLASSIC SHAVING CREAM'
+
+saved c321_classb_audit_out.json

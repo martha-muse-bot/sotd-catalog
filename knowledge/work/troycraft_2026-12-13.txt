@@ -1,0 +1,61 @@
+TroyCraft Custom Shaving Brushes — evidence note, learner run 2026-12-13 ~01:06 CST
+================================================================================
+
+DATASET (full corpus, 242,662 rows, max thread_date 2026-12-11 — no new pull):
+- 2022-11-02 Madflava81 | brush: "[TroyCraft 24mm Maggard SHD](https://imgur.com/a/Wxxnc7B)"
+  notes (verbatim, firsthand): "I got this brush yesterday. It's is going to be a gift for my
+  dad along with the Muhle R95 and a tub of B&M Taiga. It's made from Australian Red Gum
+  tree by local brush maker TroyCraft (https://m.facebook.com/TroyCraftCustomShavingBrushes/)"
+  Madflava81 is Australian (SE coast, 2019-11-04 note; 954 rows 2019–2024) — "local" corroborated.
+- 2026-12-11 silverlifter | brush: "TroyCraft Unbleached Boar" | razor: Andrej Martinovs
+  Rigarazor 8/8 Quarter Hollow | photo https://i.redd.it/sqyk0c3jt17i1.jpeg (not read).
+  silverlifter: 39 rows, 2021–2026; brush rotation Zenith Manchurian x16, PAA Peregrino x8,
+  Zenith Unbleached Boar x4 — a serious brush user; his only TroyCraft string.
+- Brush-field census: exactly 2 TroyCraft rows / 2 authors. No other field mentions.
+
+OUTSIDE-DATASET ATTESTATION (third author):
+- B&B "Blackland Brotherhood - B^3", p.102, post #2,031 (page updated 2026-12-07):
+  "BlackBird SS, BIC, TroyCraft 26mm G5C, Tabac Soap, Tuscan Oud Splash, -"
+  Read in full via browser.open 2026-12-13 (crawled 2026-12-08). Poster unnamed in the
+  text crawl. Dec-2026 in-use sighting — maker still in circulation late 2026.
+
+MAKER CHANNEL:
+- Facebook page https://www.facebook.com/TroyCraftCustomShavingBrushes/ — exists,
+  professional account, 140 followers (browser.open 2026-12-13). No posts visible via
+  text fetch (login wall). No website, Etsy shop, or Instagram surfaced in search.
+- Maker's personal name, Australian state/city, and start date all UNPINNED.
+
+KNOT PARSE:
+- "TroyCraft 24mm Maggard SHD" = TroyCraft handle + 24mm Maggard SHD Two Band Badger knot.
+  The knot half is already aliased on verified entry knot/maggard-razors-shd-two-band-badger-knot.
+- "TroyCraft 26mm G5C" = TroyCraft handle + 26mm AP Shave Co G5C synthetic knot
+  (G5C = AP Shave Co 5th-gen synthetic, 20–28mm, Japanese fibers, ultra-soft tips /
+  stiff backbone; glossary.md line 885, established).
+- "TroyCraft Unbleached Boar" = TroyCraft handle + unbleached boar knot (maker unpinned).
+
+CATALOG STATE:
+- brush.json: ZERO TroyCraft entries (14 "troy" hits are all "destroyer" false positives).
+- handle.json: zero TroyCraft entries (12 entries total).
+- knot.json: only the "troycraft 24mm maggard shd" alias on the verified Maggard SHD knot entry.
+- Catalog guidance: brand-level handle entry owed (maker attested, 3 authors, 2022–2026);
+  per P-19 custom one-offs resolve at brand level — no per-brush entries. Knot halves
+  split-credit to their knot entries (SHD already correct; G5C to the AP Shave Co G5C entry).
+
+FALSE FRIEND:
+- "Troycraft" (Lehman's Amish wall mops; Atlee & Mary, 12 years, lehmans.com blog) is an
+  unrelated business — never fold. Bare "Troy" is ambiguous — never auto-apply.
+
+ROUTES EXHAUSTED / STILL OPEN:
+- imgur album Wxxnc7B (2022 brush photo): browser.open BLOCKED by policy ("Domain imgur.com
+  is blocked by policy"); live-browser read is the remaining route — lead (753).
+- Facebook page posts: text fetch login-walled; live-browser read — lead (752).
+- Reddit search for TroyCraft: zero hits (noise only).
+- IP Australia trademark search: no TroyCraft mark surfaced (generic class-21 shaving-brush
+  listings only — noise, do not cite).
+
+B&M (478) WATCH — same run:
+- barristerandmann.com/products.json live 2026-12-13 ~01:06 CST (curl, HTTP 200):
+  90 products; bulk updated_at 2026-12-13T02:07:12-05:00 (Shopify bulk touch, fresh today).
+  Ubrique Aftershave Splash AVAILABLE $24.99 (unchanged since Dec 12 flip).
+  Shaving-soap listings 28, only 1 available (Lavanille sample $3.99). No Ubrique soap listed.
+  NO CHANGE.

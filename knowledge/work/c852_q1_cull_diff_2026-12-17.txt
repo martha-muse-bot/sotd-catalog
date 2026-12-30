@@ -1,0 +1,160 @@
+# (852) Q1-2024 "cull" diff — Stirling sitemap Jan 7 vs Mar 30, 2024
+Learner run 2026-12-17 ~03:06 CST. Diff script knowledge/work/c852_q1_cull_diff.py,
+result knowledge/work/c852_q1_cull_diff_2026-12-17.json; watches script
+knowledge/work/c852_watchdiff_2026-12-17.py; raw feeds bm|cl|st1-4_products_2026-12-17_03.json.
+
+## HEADLINE VERDICT
+The "827 -> 537 products" swing is NOT a Q1-2024 cull event. It is a composite of
+(1) sitemap-capture artifact, (2) seasonal rotation, (3) handle migration, and
+(4) genuine deaths. The cull framing is RETIRED. No single Q1-2024 cull happened;
+the net -290 is dominated by seasonal unpublishes + migration + capture gaps.
+
+## RAW DIFF (saved sitemaps c841_sitemap_2024-01-07.xml / c841_sitemap_2024-03-30.xml)
+- Jan 7, 2024: 827 locs, 826 product URLs. Mar 30, 2024: 537 locs, 536 product URLs.
+- Removed: 404 handles. Added: 114 handles. Net: -290.
+- Both files end with proper </urlset> (no truncation) — the incompleteness is
+  INSIDE the file, not a cut-off tail. (Mar 30 file ends at west-indies-lime-*;
+  Jan 7 ends at witch-hazel-aloe-*.)
+
+## DECOMPOSITION OF THE 404 REMOVED (checked vs live products.json 2026-12-17)
+- 191 live NOW (47% of the "cull" never died):
+  - 67 with published_at BEFORE 2024-03-30 -> ARTIFACT-PROVEN. published_at is
+    the last publish date; a product published 2018-01-05 was never unpublished
+    and re-published, so its absence from the Mar 30 sitemap is a sitemap/capture
+    omission, not a delist. Proven cases include five core standard-line splashes:
+    almond-creme-aftershave-splash, arkadia-aftershave-splash,
+    baker-street-aftershave-splash, bergamot-lavender-aftershave-splash (all
+    published 2018-01-05) and barbershop-aftershave-splash (published 2019-04-03).
+    Also bay-rum-aftershave-splash (published 2023-12-27).
+  - 124 with published_at ON/AFTER 2024-03-30 -> re-published later; bulk months
+    2026-07 (30), 2026-09 (36), 2026-10 (15), 2026-11 (28) — the seasonal
+    re-publish waves. Ambiguous per product: real seasonal unpublish in Q1 2024
+    + later return, OR artifact + routine re-publish. Do NOT cite individually.
+- 213 NOT live now:
+  - 26 same (scent, format) live under another handle -> HANDLE MIGRATION.
+    Main patterns: *-witch-hazel-aloe-200ml -> *-witch-hazel-aloe (bare; 17 scents,
+    the whole witch-hazel line de-suffixed); *-beard-balm-2oz / *-beard-balm-1-2oz
+    -> *-beard-balm (bare); *-shave-soap-1 / *-aftershave-splash-1 dup handles ->
+    bare handle (agar-shave-soap-1, bay-rum-aftershave-splash-1).
+  - 187 NO live (scent, format) pair -> TRUE PRODUCT DEATHS, but the DATE is only
+    first-observed-absence Mar 30, 2024 (see method correction below), confirmed
+    dead by the Dec 17, 2026 live feed + absence from all 6 later sitemap captures
+    (Apr 2024, Jul 2024, Jul 2025, Dec 2025, Jan 2026, Mar 2026).
+    Whole scent lines dead (zero live handles): Bonaparte, Maribor, Solidus,
+    First Light, Nag Champa, Red Eye, Shadow Orchid, Sweet Stuff, Faskally,
+    Intrepid Man, D-503 (already known, (833)/(834)), Bella Roma, Frozen Tundra,
+    Cypress.
+    Format-level deaths inside SURVIVING scents (the scent lives on in other
+    formats): Lavender soap/splash/balm (only lavender-heel-palm-balm survives);
+    Arlen soap/splash/bath/balm (only beard-balm / EdT-cologne / solid-cologne-jar
+    survive); Burgundy soap/splash/balm (only bath/candle/wax survive);
+    Sweet Pecan soap/splash/balm (only bath/candle/wax); Ben Franklin, Black Ice,
+    Gin Tonic reduced to witch-hazel-aloe ONLY; Dunshire reduced to EdT only;
+    Triumph splash/candle/balm/wax dead (beard-balm / EdT / solid-cologne-jar
+    survive); Outdoor Man soap/splash/bath/balm dead (beard-balm / EdT-cologne /
+    solid-cologne-jar survive); Arance Mandarini soap/splash/bath/balm dead
+    (EdT-cologne / solid-cologne-jar survive).
+    Remainder: mostly dead size/sample variants — 50ml EdT handles, 5ml EdT
+    samples, -2oz splash / -3oz soap suffixed handles superseded by bare handles,
+    coffee subscriptions, sample singles, 'copy-of-*' dup handles, stinaless stand.
+
+## DECOMPOSITION OF THE 114 ADDED
+- 18 live now, ALL created BEFORE 2024-01-07 -> renames/re-publishes, NOT new
+  products: 17x *-witch-hazel-aloe (bare, from the -200ml handles) +
+  voskhod-razor-blades-1-pack-of-5-blades.
+- 96 not live now:
+  - 44 present in an EARLIER sitemap (Feb–Dec 2023) -> the JAN 7 CAPTURE WAS
+    ITSELF INCOMPLETE (missed >=44 products that existed). These are lines that
+    existed pre-Jan-2024, appeared in Mar 30, died later: Coconut Lime,
+    Iced Pineapple, Glastonbury, Island Man, Satsuma, Scarn, Stirling Green,
+    The Fresher, Varen, Port-au-Prince, Lime, Gin-Tonic-on-the-Rocks
+    (their death brackets need the Apr 2024–Mar 2026 captures — new lead (854)).
+  - 52 first appear Mar 30, 2024 or later -> genuine Q1-2024 arrivals, now dead:
+    16 coffee samples (breakfast-blend, columbia, costa-rica, decaf-ea-medium,
+    ethiopia, half-caf-medium, house-blend, kenya, mokha-java, papua-new-guinea,
+    peru, rwanda, sumatra, tanzania, copy-of-kenya-espresso-4oz-sample, ground)
+    + format listings for existing scents (conditioner bars / beard balms /
+    pre-shave oils for Coconut Lime, Island Man, Satsuma, Scarn, Stirling Green,
+    The Fresher, West Indies Lime, Gin-Tonic-on-the-Rocks; Port-au-Prince
+    bath/shave soap; The Fresher full line; campania-beard-balm-1-2oz/2oz).
+    NO new scent line launched in Q1 2024 by this diff.
+
+## METHOD CORRECTION — sitemap absence is WEAKER than the (848) rules stated [catalog]
+- The (848) run's "range-truncation check passed; the 827->537 swing is real
+  store-size change, not truncation" is PARTLY RETIRED. The swing is real in the
+  sense that the two captured files differ by 290 locs, but >=67 of the 404
+  "removed" products were continuously published through the Mar 30 capture
+  (published_at proof above), and the Jan 7 capture itself missed >=44 products
+  that existed. Both captures are ~5-10% incomplete in BOTH directions, and the
+  Mar 2026 sitemap (858 locs) still omits 158 currently-live handles while
+  retaining 172 handles that are not live (stale -bath short handles, 'addition-*'
+  brush handles, deton-8-*, d-503-*). The sitemap is a MIXED record: omits some
+  live products, retains some dead ones.
+- REVISED RULE: sitemap PRESENCE is strong evidence (a product was listed at
+  capture time). Sitemap ABSENCE is weak evidence, NEVER sufficient alone for a
+  delist date — it needs live-feed confirmation (not live now) + multi-capture
+  absence. A first-absence date is a first-OBSERVED-absence date, not a pinned
+  unpublish date.
+- CONSEQUENCE FOR (841): the SB-129 EdT bracket (2023-12-12, 2024-01-07] stays as
+  a first-observed-absence bracket, but Jan 7, 2024 must NOT be cited as a pinned
+  unpublish date — Jan 7 is now proven incomplete. The unpublish itself is still
+  established (2-year absence + new handle + published_at reset Feb 2026); the
+  window is (2023-12-12, 2026-02-20] with first observed absence 2024-01-07.
+- The (848) seasonal-shape conclusions STAND: they rest on PRESENCE/RETURN
+  patterns (present winter / absent summer / return next winter), which the
+  artifact finding does not touch. A seasonal absence that later RETURNS is
+  still seasonal; a prolonged absence + no return + live-store absence is still
+  a delist — but the delist DATE is only bracketed by first-observed-absence,
+  never pinned to a single capture.
+- Corroborating check: stirling-spice-shave-soap (the (848) "vanished Nov 2023–
+  Jul 2024" standard-line case) has published_at 2025-02-14 — consistent with a
+  real unpublish + Feb 2025 re-publish, so that case may be genuine; it does not
+  rescue the 67 artifact-proven cases.
+
+## (850) Deton-8 rename sweep — RESOLVED [catalog]
+- The 2026-08-06 published_at batch is 33 products in THREE scent lines:
+  deton8 (10), oro-valley (12), stirling-black (11). Only deton8 changed handles
+  (deton-8-* -> deton8-*); oro-valley and stirling-black already carried their
+  current handles in the Dec 2025, Jan 2026, and Mar 2026 sitemaps — NO rename
+  for them. The Aug 6 batch was a bulk re-publish of three lines; the rename was
+  deton8-only. Sweep closed: no other 2026 handle rename shares this batch.
+- Side note: Stirling Black's EdT + solid cologne (solid-cologne + solid-cologne-jar
+  in the Mar 2026 sitemap) are NOT in the live store — delist bracket
+  (2026-03-02, 2026-12-16] (new lead (853)). Oro Valley's live line (14) has
+  bath-soap + shampoo-bar that the Mar 2026 sitemap omits (artifact) and drops
+  the retired oro-valley-solid-cologne handle (live: solid-cologne-jar only).
+
+## (851) Autumn Glory soap 2025-26 skip — RESOLVED [catalog]
+- The soap DID return: the whole Autumn Glory line (12 handles incl. shave-soap)
+  was re-published 2026-09-04 in the Fall 2026 seasonal batch (45 products:
+  Autumn Glory 12, Alighieri 11, Oud Sigma 10, Pumpkin Spice 9, Burgundy 3 —
+  Burgundy returning only as bath/candle/wax, its soap/splash/balm dead per the
+  Q1-2024 diff above). Autumn Glory shave soap is live + available Dec 17, 2026.
+  The 2025-26 skip was ONE season, not a delist. The EdT was re-published
+  separately (2026-03-08). The 2026-09-04 batch is itself a useful seasonal
+  marker: Fall 2026 re-publish wave.
+- 2026 published_at batch calendar (bulk re-publish waves, from the live feed):
+  2026-01-16 (39), 2026-03-08 (4), 2026-03-13 (4), 2026-03-20 (5),
+  2026-06-04 (8), 2026-07-08 (59), 2026-08-06 (33), 2026-09-04 (45),
+  2026-09-17 (11), 2026-09-18 (27), 2026-10-01 (39), 2026-10-15 (3),
+  2026-11-01 (38), 2026-11-27 (45). Jul 8 / Sep 4 / Oct 1 / Nov 1 / Nov 27 are
+  the big seasonal waves; Aug 6 is the rename batch.
+
+## WATCHES (live feeds 2026-12-17 ~03:06 CST, diffed vs 01:06)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail, zero flips. Ubrique splash
+  AVAILABLE; Spice splash sold out.
+- (756) Stirling NO CHANGE: 844 products, 801 any-avail, zero flips. Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out. Liguria + Peffercorn all 5
+  formats IN STOCK.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true;
+  stall ~8 weeks.
+- (840) Northumbria/Lampasas still absent — no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued Products" tag
+  set stable at 7.
+- (846) Scent Descriptions page NO CHANGE — still "Last Updated: 11/14/2025"
+  (614,574 B live fetch); D-503 present; none of the BF2026 nine, I, Rich Moose,
+  or Arlen present.
+- (849) SB-129: EdT live + available; soap + splash still delisted.
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15).
+  (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked.

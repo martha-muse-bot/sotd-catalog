@@ -1,0 +1,128 @@
+# Run 2026-12-18 ~07:06 CST — (793) RDC house knots: census refresh + maker-side evidence; (821) Boyd RESOLVED; watches no-change
+
+## Thread pulled
+Backlog (793) — RDC house-knot entries owed (High Mountain Rex / Raptor / DinoBoar): pin maker-side
+evidence for the three owed knot entries + refresh the dataset census; plus (821) Boyd = Boyd County
+derivation; plus standing store watches (478) B&M / (756) Stirling / (e) CL Parfums / (846) Scent
+Descriptions page.
+
+## Dataset state
+No new pull. Corpus sotd_2016–2026_full.json = 242,870 rows, max thread_date 2026-12-16 (2026 file
+18,870 rows). Dataset watches (471)/(479)/(754)/(755)/(757)/(758)/(776)/(777)/(797) NOT rechecked —
+no new data.
+
+## Census (script knowledge/work/c898_rdc_knots_census_2026-12-18.py + check2)
+Brush-field, full corpus, max 2026-12-16:
+- High Mountain Rex: 273 rows / 16 authors (was 270/16 on Dec 15; +3 rows), 2025-07-28 → 2026-12-16;
+  sizes named: 26mm ×257 (dominant; no other size attested in a size-naming row).
+- Raptor (raw): 373 rows / 16 authors; RDC-context 362 rows / 14 authors (the Dec 15 figure — the
+  other 11 rows are Wolf Whiskers "Raptor" SHAPE strings, tim33z ×8, 2023, plus whiskyey 2017, see
+  below). Sizes: 26mm ×300, 24mm ×2.
+- DinoBoar: 140 rows / 8 authors (was 135/7; +5 rows, +1 author), 2024-12-27 → 2026-12-16;
+  sizes named: 26mm ×62.
+- Manchuridon: 110 rows / 8 authors (first 2026-05-07), ALL in RDC strings (0 non-RDC rows);
+  "Manchurion" = 1 row, JoboozeRum 2026-06-30, a misspelling of Manchuridon.
+- BrontoBoar: 11 rows / 1 author (Priusaurus only, Aug 2026, 30mm, "I.S.T. Special").
+- Black Boarty: 31 rows / 1 author (Priusaurus only, Aug 2025, 28mm, "X-626").
+
+## Catalog check (knot shard, catalog/catalog_merged/knot.json, 47 entries)
+ZERO RDC-related knot entries — (793) stands: no knot entry exists for High Mountain Rex, Raptor,
+DinoBoar, or Manchuridon.
+
+## Maker-side evidence status (the (793) evidence question)
+- High Mountain Rex — MAKER-SIDE CONFIRMED (already on file, re-verified this run): SBS collab copy,
+  summerbreaksoaps.com/products.json (live): all twelve virtue handles carry "Rad Dinosaur 26mm High
+  Mountain Rex Sivertip knot" (Etsy listing 4337404143). Plus Nate's own Etsy review response
+  (May 14, 2026, Bill review): "I put a lot of effort into customizing my badger knots."
+- Raptor — NO maker-side listing found. Web search zero beyond dataset/djudge mirrors; Etsy shop
+  text fetch (2026-12-18) surfaces reviews only, no listings; Wayback CDX lists 4 shop captures
+  (2025-07-14, 2025-09-16, 2025-09-17, 2026-12-11) but the Dec 11 2026 snapshot fetch FAILED twice
+  (curl 000 — IA flapping, 7th consecutive episode; live-browser route only).
+- DinoBoar — NO maker-side listing found. Web search `"DinoBoar"` zero outside the dataset.
+- Manchuridon — NO maker-side listing found. Web search `"Manchuridon"` zero outside the dataset
+  (only generic Manchurian-badger explainer pages).
+- Etsy shop read 2026-12-18 (browser.open, crawled 13:08 UTC): still 5.0 (50 reviews). New reviews
+  vs Dec 15 read: "K" Aug 22, 2026 (brass-medallion brush, "the knot is incredibly soft yet has
+  excellent backbone"); Bill May 14, 2026 ("another great knot from RadDinasaur Creations") +
+  Nate's customizing-badger-knots reply; May 22, 2026 Enigma review ("when I first saw the Enigma it
+  reminded me of Barney... Instantly knew I had to add it to my collection") — second attestation
+  that an Enigma handle SOLD (the (791) census knew it only as "Etsy review mention"); Enigma
+  still has ZERO SOTD rows, so watch (795) is unchanged.
+
+## Corrections to the record (this run)
+1. **(793) is FOUR knots, not three [catalog]: Manchuridon is a FOURTH owed entry.** 110 rows /
+   8 authors, May–Dec 2026, all RDC-context, badger ("26mm Manchuridon Badger"). The Dec 15 13:06
+   run MISFILED it under "third-party knots in RDC handles" — Manchuridon is RDC's OWN house badger
+   knot (name = Manchurian + -don, dino wordplay; the Dec 9 run had it right as an RDC own knot).
+   Catalog guidance: never fold Manchuridon into generic Manchurian; "Manchurion" folds to it.
+2. **"Rex Silvertip" count refined [catalog]:** the Dec 15 "Bare 'Rex Silvertip' 117 rows / 8
+   authors" figure is the BOTH-WORDS count (rows containing "rex" + "silvertip" anywhere in the
+   brush field: 119 rows / 9 authors now, 117/8 on Dec 15 — the +2/+1 is new data, not an error).
+   But ADJACENT "Rex Silvertip" = 81 rows / 7 authors, and all but ONE of those rows are the FULL
+   "High Mountain Rex Silvertip" string — the genuinely bare "Rex Silvertip" shorthand is ~1–2
+   rows, not 117. The fold rule stands (bare "Rex" in an RDC brush string = High Mountain Rex,
+   never Rex Supply Co.) but the 117 figure must NOT be cited as the bare-shorthand volume.
+3. **"Raptor" has THREE referents [catalog]:** (a) RDC Raptor synthetic knot (dominant, 362/14,
+   2024+); (b) Wolf Whiskers Raptor SHAPE (tim33z ×8, 2023, "Wolf Whiskers Raptor Grey SHD
+   Badger" — the 01:06 "TSE zero strings" era overlap; WW Raptor is a shape, never the RDC knot);
+   (c) whiskyey 2017-09-14 "24mm Raptor Wolflaration" — a singleton predating RDC (first RDC row
+   2024-11-01) and the WW shape attestation; unresolved, never fold to RDC. Bare "Raptor" resolves
+   by context/era: post-2024 RDC strings = the knot; "Wolf Whiskers" strings = the shape.
+4. BrontoBoar (11/1, maker-only) + Black Boarty (31/1, maker-only) are maker-test knots, same class
+   as single-author colorways — NO entries owed; watch only.
+
+## (821) Boyd = Boyd County — RESOLVED [catalog]
+- Dataset: SBS "Boyd" = 12 rows, ALL Ramjet615, 2021-09-02 → 2022-07-23 ("Summer Break Soaps Boyd /
+  Declaration Grooming B13 28mm"; one B14 row 2022-04-18). Single-author → no handle entry owed
+  (single-owner trap, same class as Maize/DeMaranville).
+- Derivation: there is NO municipality named Boyd in Nebraska. "Boyd" is Boyd COUNTY (seat Butte,
+  named for Gov. James E. Boyd, proclaimed Aug 1, 1891; communities Anoka, Bristow, Butte, Gross,
+  Lynch, Monowi, Naper, Spencer — Nebraska Roots county/town list + Wikipedia Boyd County page).
+  The SBS handle is named for the county, not a town — a county-name entry in the SBS Nebraska
+  derivation list (cf. (796) town naming; counties are the documented exception alongside
+  Zuma Tower/GP/DeMaranville).
+
+## Watches
+- (478) B&M: NO CHANGE — 90 products / 46 any-avail, zero flips vs 2026-12-18 05:06 feeds.
+  Spice splash handle is barristers-reserve-spice-aftershave-splash, avail False (still sold out);
+  Ubrique splash AVAILABLE $24.99.
+- (756) Stirling: NO CHANGE — 850 products / 821 any-avail, zero flips. Goron Spice bath soap +
+  Rejuvenation bath soap still sold out.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz (samples $4/$5); stall ~8+ weeks.
+- (846) Scent Descriptions page: NO CHANGE — visible text byte-identical across the 03:06, 05:06 and
+  07:06 fetches (45,283 chars under this run's script/style-stripped normalizer; raw HTML md5
+  differs only in per-fetch theme-config script tokens — never compare raw HTML). Still "Last
+  Updated: 11/14/2025". Method note: strip <script>/<style> before comparing; the naive
+  tag-stripped diff is polluted by 16 theme-config blocks.
+
+## Files
+- Scripts: knowledge/work/c898_rdc_knots_census_2026-12-18.py,
+  knowledge/work/c898_rdc_knots_check2_2026-12-18.py,
+  knowledge/work/c898_boyd_census_2026-12-18.py, knowledge/work/c898_watchdiff_2026-12-18.py
+- Raw feeds: knowledge/work/bm|cl|st1-4_products_2026-12-18_07.json
+- Scent Descriptions: knowledge/work/c898_scent_descriptions_2026-12-18.html (+ text
+  c898_scent_desc_text.txt)
+- Wayback: knowledge/work/c898_rdc_etsy_cdx_2026-12-18.json (4 captures; snapshot fetch FAILED,
+  IA flapping)
+
+## Backlog changes
+- 2 resolved: (793) extended to four knots with maker-side evidence status pinned (High Mountain Rex
+  maker-confirmed; Raptor/DinoBoar/Manchuridon dataset-attested, maker-listing route = Etsy Wayback
+  snapshot / IG, live-browser only); (821) Boyd = Boyd County.
+- New leads: (898) Etsy Wayback Dec 11 2026 shop snapshot read (live-browser; knot-listing titles);
+  (899) RDC knot sizes: Raptor 24mm ×2 rows — which handles / a 24mm Raptor SKU?; (900) BrontoBoar /
+  Black Boarty — maker-test knots or sold lines? (watch for non-Priusaurus rows); (901) whiskyey
+  2017 "Raptor Wolflaration" — Wolf Whiskers custom or another maker? (low priority singleton).
+- Still open: (478)/(479)/(484)/(471)/(389), (769), (754), (755), (757), (758), (776), (777), (781),
+  (782), (783), (785), (789), (792), (795), (797), (798), (799), (806), (808), (811), (817), (820),
+  (822), (823), (828), (829), (830), (831), (835), (838), (839), (843), (844), (846), (849), (855),
+  (856), (858), (859), (863), (864), (866), (868), (871), (872), (873), (874), (877), (878), (879),
+  (880), (881), (882), (883), (884), (885), (886), (889), (890), (891), (892), (893), (894), (895),
+  (896), (897), (898), (899), (900), (901); (761) parked, (778b) still open.
+
+## Reporting
+Routine learning — no report (a four-knot census refresh with two record corrections, a Boyd
+derivation resolution, and four no-change watches is catalog guidance recorded in the knowledge
+files, not a lineage/merge emergency, brand closure, or named-mystery solution beyond the
+already-flagged (793)/(821) threads).

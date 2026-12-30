@@ -1,0 +1,48 @@
+corpus rows: 242991  max date: 2026-12-20
+Christmas Eve: OIL 1 rows / 1 authors span=('2023-01-19', '2023-01-19') | AMB 0
+British Leather: OIL 0 rows / 0 authors span=None | AMB 0
+Bonafide: OIL 0 rows / 0 authors span=None | AMB 0
+Carmichael: OIL 0 rows / 0 authors span=None | AMB 0
+Alighieri: OIL 0 rows / 0 authors span=None | AMB 0
+Oud Sigma: OIL 0 rows / 0 authors span=None | AMB 1
+Autumn Glory: OIL 1 rows / 1 authors span=('2025-11-25', '2025-11-25') | AMB 0
+Sandalwood: OIL 0 rows / 0 authors span=None | AMB 0
+Stirling Black: OIL 0 rows / 0 authors span=None | AMB 0
+Oro Valley: OIL 0 rows / 0 authors span=None | AMB 0
+Deton-8: OIL 0 rows / 0 authors span=None | AMB 0
+Stirling Clubman: OIL 0 rows / 0 authors span=None | AMB 0
+Friends to the End: OIL 0 rows / 0 authors span=None | AMB 0
+I, Rich Moose: OIL 0 rows / 0 authors span=None | AMB 14
+Duke: OIL 0 rows / 0 authors span=None | AMB 0
+Cool Blue: OIL 0 rows / 0 authors span=None | AMB 0
+Campania: OIL 1 rows / 1 authors span=('2026-04-10', '2026-04-10') | AMB 0
+Margaritas in the Arctic: OIL 2 rows / 2 authors span=('2021-04-18', '2021-06-11') | AMB 0
+Ramblin' Man: OIL 4 rows / 1 authors span=('2019-08-02', '2019-12-31') | AMB 0
+Stirling Spice: OIL 0 rows / 0 authors span=None | AMB 0
+Deep Blue Sea: OIL 44 rows / 2 authors span=('2019-06-14', '2020-11-30') | AMB 4
+Haverford: OIL 76 rows / 4 authors span=('2021-06-07', '2025-11-20') | AMB 2
+Piacenza: OIL 0 rows / 0 authors span=None | AMB 1
+Arkadia: OIL 38 rows / 1 authors span=('2018-08-04', '2019-08-24') | AMB 0
+Sandpiper: OIL 34 rows / 5 authors span=('2020-03-26', '2022-12-23') | AMB 7
+Unscented: OIL 171 rows / 12 authors span=('2017-02-11', '2023-04-13') | AMB 126
+Stirling Gentleman: OIL 38 rows / 1 authors span=('2018-08-16', '2019-06-19') | AMB 13
+Sharp Dressed Man: OIL 42 rows / 3 authors span=('2018-07-09', '2023-03-04') | AMB 1
+Ozark Mountain: OIL 43 rows / 3 authors span=('2017-10-12', '2021-01-24') | AMB 0
+Mountain Man: OIL 50 rows / 3 authors span=('2017-01-22', '2018-09-12') | AMB 2
+Executive Man: OIL 46 rows / 6 authors span=('2017-02-19', '2021-11-02') | AMB 0
+Coniferous: OIL 0 rows / 0 authors span=None | AMB 0
+Bergamot Lavender: OIL 47 rows / 3 authors span=('2017-09-10', '2021-06-29') | AMB 1
+Bay Rum: OIL 31 rows / 1 authors span=('2017-02-27', '2018-02-22') | AMB 0
+Barbershop: OIL 3 rows / 3 authors span=('2019-02-08', '2026-04-30') | AMB 11
+Baker Street: OIL 1 rows / 1 authors span=('2017-07-21', '2017-07-21') | AMB 0
+Island Man: OIL 8 rows / 3 authors span=('2017-12-17', '2026-05-17') | AMB 0
+Ben Franklin: OIL 43 rows / 2 authors span=('2017-02-15', '2018-09-27') | AMB 0
+Hipster: OIL 38 rows / 2 authors span=('2019-06-20', '2021-03-04') | AMB 0
+Agar: OIL 34 rows / 4 authors span=('2018-07-30', '2022-11-19') | AMB 0
+Dunshire: OIL 9 rows / 1 authors span=('2018-07-08', '2018-07-26') | AMB 0
+Weekend in Malibu: OIL 0 rows / 0 authors span=None | AMB 0
+
+TOTAL oil rows (sum): 805
+TOTAL amb rows (sum): 183
+scents with >=1 oil row: 24
+zero-oil scents: ['British Leather', 'Bonafide', 'Carmichael', 'Alighieri', 'Oud Sigma', 'Sandalwood', 'Stirling Black', 'Oro Valley', 'Deton-8', 'Stirling Clubman', 'Friends to the End', 'I, Rich Moose', 'Duke', 'Cool Blue', 'Stirling Spice', 'Piacenza', 'Coniferous', 'Weekend in Malibu']

@@ -1,0 +1,167 @@
+# Evidence note — (848) sitemap-presence check for other Fall/Winter scents; (847) Jan 2023 sitemap retry; (840) Northumbria/Lampasas CORRECTION; Deton-8 → deton8 rename
+# Learner run 2026-12-17 ~01:06 CST
+
+## Sources
+- 16 usable saved Wayback captures of Stirling's Shopify product sitemap
+  (sitemap_products_1.xml), Feb 2023 – Mar 2026, from the 2026-12-16 23:06 run:
+  knowledge/work/c841_sitemap_2023-02-03.xml … c841_sitemap_2026-03-02.xml.
+  (2023-01-03 = Wayback 404 stub; 2025-02-17 = 429 page; both unusable.)
+- Live feeds 2026-12-17 ~01:06 CST (curl, browser UA): bm/cl/st1-4_products_2026-12-17_01.json.
+- Saved Dec 16, 2026 feeds (07:06–23:06) for the Northumbria/Lampasas delist timing.
+- Live Scent Descriptions page fetch 2026-12-17 (curl -L): c846_scent_descriptions_2026-12-17.html (614,577 B).
+- Scripts: knowledge/work/c848_matrix.py (raw-text, SUPERSEDED — see traps),
+  c848_matrix2.py (raw-text, JSON), c848_matrix3.py (exact product-URL match —
+  WRONG for suffixed handles, see traps), c848_matrix4.py (CORRECT: prefix match
+  on product-URL handles), c848_watchdiff_2026-12-17.py.
+  Matrices: c848_matrix_2026-12-17.json, c848_matrix3_2026-12-17.json,
+  c848_matrix4_2026-12-17.json. Jan-2023 retries: c848_sitemap_2023-01-03_retry2.xml
+  (4,662 B Wayback 404 page; tries 1/3 HTTP 000 empty reply).
+
+## Method — sitemap presence, CORRECTED (supersedes the 23:06 raw-text grep)
+Test handle PREFIXES against <loc> product URLs only:
+  a product URL matches stem S iff URL handle == S or startswith(S + '-').
+This catches suffix variants (-2oz, -3oz, -cologne), which are DISTINCT handles.
+Two traps, both demonstrated this run:
+  (T1) IMAGE FILENAMES ARE NOT EVIDENCE. <image:loc> CDN filenames persist after
+  unpublish and do NOT mirror handles (Feb 2023: image "deton8-shave-soap-stirling.jpg"
+  while the product handle was "deton-8-shave-soap"). Raw-text grep overstates
+  presence. The 23:06 "SB-129 splash PRESENT Aug 10, 2023" survives this correction
+  ONLY because the hit was a real product URL (sb-129-aftershave-splash-2oz) — verified
+  by context grep this run.
+  (T2) EXACT-HANDLE MATCHING MISSES SUFFIX VARIANTS. Matrix3 (exact match) wrongly
+  reported Northumbria/Lampasas absent from the Dec 6, 2025 sitemap and SB-129 splash
+  absent Aug 2023; the real handles are -2oz/-3oz/-cologne suffixed. The (840) watch
+  script made the same error on live products.json (checked bare handles that never
+  existed) — see the (840) correction below.
+Range-truncation check (files are complete sitemaps, not ID-range slices): every real
+file's max live-matched created_at tracks its capture date (2026-03-02 file: max
+2026-02-19; 2025-12-06 file: max 2025-11-21; 2024-03-30 file: max 2023-11-10), and
+standard-line controls (executive-man, mountain-man, sharp-dressed-man, baker-street,
+barbershop, bay-rum, orange-chill) are present in ALL 16 real captures. The loc-count
+variation (827 Dec 2023 → 537 Mar 2024 → 859 Mar 2026) is real store-size change,
+not truncation. NOTE: Stirling Spice soap vanishes Nov 2023–Jul 2024 and returns Jul
+2025 — even a standard-line product can be unpublished for months; absence alone is
+never a delist (new lead (852) covers the Q1-2024 cull: 827 → 537 locs).
+
+## Final presence matrix (prefix on product URLs; 18 captures; ? = stub/429)
+dates: 2023-01-03(?) 2023-02-03 2023-03-19 2023-06-28 2023-08-10 2023-10-17 2023-11-10
+       2023-12-12 2024-01-07 2024-02-04 2024-03-30 2024-04-01 2024-07-13 2025-02-17(?)
+       2025-07-04 2025-12-06 2026-01-23 2026-03-02
+barbershop-soap            ?YYYYYYYYYYYY?YYYY   (control: present everywhere)
+d-503-soap                 ?Y...YYYY....?.YYY   (seasonal shape, re-verified)
+sb-129-soap                ?............?...Y
+sb-129-splash              ?...Y........?...Y   (Aug 23 = -2oz handle; Mar 26 = bare)
+christmas-eve-soap         ?.....YYY....?.YYY
+autumn-glory-soap          ?Y...YYYY....?....   (ABSENT Dec25–Mar26; LIVE+avail Dec 17, 2026)
+autumn-glory-splash        ?....YYYY....?.YYY   (splash returned 2025–26; soap did not)
+pumpkin-spice-soap         ?Y...YYYY....?.YYY
+eggnog-soap                ?............?.YYY   (new 2025-10-30 seasonal)
+eggnog-splash              ?............?.YYY
+candy-cane-soap            ?YYY..YYY....?YYYY   (listed Mar–Jun 2023, past season)
+candy-cane-splash          ?.....YYY....?.YYY
+gingerbread-man-soap       ?............?.YYY   (shave soap created 2025-10-30)
+chestnuts-roasting-soap    ?............?....   (NEVER — bath/candle/wax only)
+northumbria-soap           ?............?.Y..   (Dec25 only, as -3oz)
+northumbria-splash         ?............?.Y..   (Dec25 only, as -2oz)
+northumbria-edt            ?............?.Y..   (Dec25 only, as -cologne)
+lampasas-soap              ?............?.Y..
+lampasas-splash            ?............?.Y..
+ski-lodge-soap             ?............?....   (NEVER — soap created 2026-10-30)
+apple-waffle-soap          ?............?....   (NEVER — bath/candle/wax only)
+bonafide-soap              ?...Y........?.YYY   (Aug23 = -3oz; Dec25+ = bare, created 2024-09-30)
+hot-apple-cider-soap       ?Y...YYYY....?.YYY
+deton-8-soap               ?Y...YYYY....?.YYY   (handle thru Mar 2026)
+deton8-soap                ?............?....   (never in sitemaps)
+
+## (848) RESOLVED — seasonal-vs-delist method firmed [catalog]
+Seasonal shape confirmed (product-URL prefix) for D-503, Christmas Eve, Autumn
+Glory splash, Pumpkin Spice, Hot Apple Cider, Candy Cane splash: present in winter
+captures, absent in summer, RETURN next winter. Rules now established:
+  (1) test handle prefixes on product URLs (suffix variants are distinct handles);
+  (2) image filenames are not evidence; (3) apply PER PRODUCT, never per scent —
+  Autumn Glory soap skipped 2025–26 while its splash returned; Candy Cane soap
+  stayed listed Mar–Jun 2023 while its splash was unpublished by Feb 2023;
+  (4) a single sitemap absence means nothing (Candy Cane soap listed ~6 months past
+  season; Autumn Glory soap absent Dec25–Mar26 but live+available Dec 17, 2026);
+  the RETURN is the seasonal signal; prolonged absence + no return + live-store
+  absence = delist; (5) published_at + handle-change signature distinguishes a
+  rename/re-publish from a new product (Deton-8 Aug 6, 2026; SB-129 Feb 2026).
+Format traps: Chestnuts Roasting / Apple Waffle / Ski Lodge (pre-Oct-2026) / Gingerbread
+Man (pre-Oct-2025) have NO shave-soap product — a scent on the Scent Descriptions page
+does not imply a soap format. Bonafide soap: 2023 product was the -3oz handle (deleted);
+bare handle re-created 2024-09-30.
+
+## (847) CLOSED AS UNRESOLVABLE — no usable Jan 2023 sitemap capture exists
+The only Jan 2023 CDX row (20230103133838, from/to range URL) returns a Wayback 404
+page on retry (try2 HTTP 404, 4,662 B; tries 1/3 HTTP 000 empty reply). SB-129 soap
+first-death bracket (2022-11-26, 2023-02-03] stands.
+
+## (840) CORRECTED — Northumbria/Lampasas delist story RETIRED [catalog]
+The 17:06 "created 2025-11-21, delisted ~7 weeks after creation" and every "still
+absent — no re-list" watch note since were based on WRONG HANDLES: the watch checked
+bare 'northumbria-shave-soap' / 'northumbria-aftershave-splash' / 'lampasas-shave-soap' /
+'lampasas-aftershave-splash', which NEVER EXISTED. Real handles (from the Dec 6, 2025
+sitemap + Dec 16, 2026 feeds): northumbria-shave-soap-3oz, northumbria-aftershave-
+splash-2oz, northumbria-eau-de-toilette-cologne, northumbria-bath-soap,
+northumbria-post-shave-balm; lampasas-shave-soap-3oz, lampasas-aftershave-splash-2oz,
+lampasas-bath-soap, lampasas-post-shave-balm. CORRECTED TIMELINE:
+  - Created 2025-11-21, full line listed Dec 6, 2025 (sitemap).
+  - Unpublished by Jan 23, 2026 (absent Jan 23 + Mar 2, 2026 sitemaps) — seasonal
+    off-season, same shape as D-503. NOT a delist.
+  - Fragrance formats re-published 2026: northumbria splash 2026-06-30; northumbria
+    EdT + lampasas splash 2026-10-20 (published_at). Soaps/balms/bath soaps never
+    returned. All three remaining handles sold out (avail False) Dec 13–16, 2026.
+  - DELISTED (second death) between Dec 16, 2026 15:06 and 17:06 CST: the three
+    handles are present in st1/st2_products_2026-12-16_15.json and absent from every
+    Dec 16 17:06+ feed and from the Dec 17, 2026 live store. Tags: 'All Black Friday
+    in July Products', 'seasonal'. The Dec 16 17:06/19:06/21:06/23:06 runs' "still
+    absent — no re-list" notes were handle errors, not observations.
+
+## Deton-8 → deton8 handle rename PINNED to 2026-08-06 [catalog]
+Live store (Dec 17, 2026) carries the whole line as deton8-* (bath soap, beard oil,
+conditioner, balm, candle, wax melt, shampoo, post-shave balm, shave soap, splash,
+solid cologne, EdT), all with OLD created_at (2019–2023) and published_at
+2026-08-06 (12:56–19:49, one batch) — a pure handle rename + re-publish, NOT a
+delist/recreate. The Mar 2, 2026 sitemap still has deton-8-* product URLs. New
+product in the same batch: deton8-solid-cologne-jar (created 2026-01-16, published
+2026-03-08 — under the old handle at first, renamed Aug 6 with the rest).
+Catalog: never treat "deton-8" vs "deton8" as two products; old strings/links fold
+into the deton8 entries. New lead (850): sweep for other Aug 6, 2026 re-publish
+batches (other renamed handles?).
+
+## (849) NARROWED — SB-129 splash second delist
+Splash present Mar 2, 2026 sitemap (bare handle), absent live Dec 16/17, 2026.
+Bracket (2026-03-02, 2026-12-16]. Soap bracket (2026-03-13, 2026-12-16] stands
+(last live capture Mar 13). EdT still live + available. Tighter splash bracket needs
+retailer/announcement evidence (no Wayback capture).
+
+## (846) Scent Descriptions page-currency watch — NO CHANGE
+Live fetch 2026-12-17 (curl -L, 614,577 B): still "Last Updated: 11/14/2025";
+D-503 present; none of the BF2026 nine, I, Rich Moose, or Arlen present. The page
+lags launches by 13+ months. Watch continues.
+
+## Watches (live feeds Dec 16 23:06 → Dec 17 01:06)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail, zero flips; Ubrique splash
+  AVAILABLE $24.99; Spice splash sold out; Spice balm $21.99 + EdT $49.99 available;
+  Reserve Spice shaving soap sold out.
+- (756) Stirling ONE flip: Almost Heaven bath soap sold out (True→False);
+  844 products, any-avail 802→801; Goron Spice soap/splash/balm/EdT IN STOCK, bath
+  soap sold out; Liguria + Peffercorn all 5 formats IN STOCK.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles, all
+  available:true, $70/2 oz; stall ~8 weeks.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued Products" tag set
+  stable at 7 (The Fresher/Campania/Ozark Mountain solid colognes, Eggnog splash +
+  shave soap, Dunshire EdT, Arkadia solid cologne).
+- (758) Goron Spice: no new dataset rows (no new pull).
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15). (776)/(777)/(754)/
+  (755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked — no new data.
+
+## New narrow leads
+- (850) Deton-8 rename sweep: which other products share the Aug 6, 2026
+  published_at batch? Other 2026 handle renames (hyphen drops?) to find the same way.
+- (851) Autumn Glory soap 2025–26 skip: soap unpublished while splash stayed — sold-out
+  timing vs deliberate skip? (Availability history not recoverable from sitemaps;
+  retailer/announcement route only.)
+- (852) Q1-2024 cull: store 827 → 537 products (Jan 7 → Mar 30, 2024 sitemaps) — diff
+  the two sitemaps to list what was culled; affects delist brackets for anything
+  "absent" in early 2024.

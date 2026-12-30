@@ -1,0 +1,141 @@
+# Evidence note — (c4-narrow-447) Mastro Miche / TFS + (c4-narrow-319) price fragment
+# Learner run 2026-11-26 ~21:06 CST
+
+## Dataset census (full corpus sotd_20*_full.json, 241,760 rows, max thread_date 2026-11-25)
+- "mastro" substring: 93 rows. False positives: 'Mastro Karve' razor x2 (IschiaPP Frankenrazor),
+  'Mastro Livi' razor/brush x2. Genuine Mastro Miche below.
+- Soap field, 51 rows: Zihuatanejo x17 (ALL Gerry7070, 2025-12-09 -> 2026-02-04, notes = Flickr
+  links only, no provenance); Rumizia x14 + 1 (Marquis90, 2025-07-03 -> 2026-11-15, 15 rows);
+  'mastro miche artiglio' x2; 'Mastro Miche - Moonlight Serenade' x2; Peach & Ice x6
+  ('Peach and Ice' x2, 'Peach & Ice' x2, 'Peach & Ice - Cream' x1, '[Peace and Ice]' x1
+  link-title typo); Rive Gauche x2 (Crossan1983 2024-06-28, Low_Key1782 2025-07-18);
+  'TFS Mastro Miche' x1; IB link '[Tcheon Fung Sing Mastro Miche](italianbarber...) | 15/30' x1.
+- Preshave field ~13 rows: 'Mastro Miche - Preshave soap' x4 + 'Mastro Miche Pre Shave Soap Soap' x3
+  + 'Warm Water Wash | Mastro Miche Pre Shave Soap with Coconut Oil' x3 + variants; heavy
+  author S-J-3041 (31 'mastro' rows total, mostly notes-template mentions of the preshave).
+- Aftershave field 4 rows: 'TFS Mastro Miche' x1; 'Mastro Miche' x1; Moonlight Serenade AS x2
+  (one inside a composite string).
+- Years: 2016 (1) -> 2026 (28). 2026 is the heaviest year: LIVE brand, not destash.
+
+## (319) fragment — RESOLVED
+- Row: sotd_2016_full.json, 2016-06-15, Huckleberryking. Soap field:
+  '[Tcheon Fung Sing Mastro Miche](http://www.italianbarber.com/products/tcheon-fung-sing-mastro-miche-shaving-soap) | 15/30'
+- Notes: 'Shaves: **15/30**' / 'Brands: **15/30**' — the '15/30' is his shave count, NOT a price.
+  Note text: 'Pretty sure nobody else has this soap. It's not bad performance wise. It's their
+  base that has lanolin so the post shave is pretty good. Scent is incredibly light though.'
+- The IB product IS Annuendo (lanolin base + very light scent = Annuendo's profile; TESC
+  Annuendo page: lanolin + shea, 'very subdued scent' per B&B 666073). Italian Barber no
+  longer lists it (search 2026-11-26: zero IB results).
+
+## Maker link — TFS manufactures for Mastro Miche (ESTABLISHED)
+1. B&B 568241 p.4012, Kaldane, 2024-11-09 (verbatim, read live): 'Mastro Miche Code 24-11.
+   This is a fantastic soft soap made by Tcheon Fung Sing with the trusted TFS formula,
+   specifically requested by Mastro Miche to his manufacturer when he turned 60. And the
+   release date was on his birthday, the 24th of November. Hence, the name Code 24-11.'
+   Matching aftershave exists (same post: 'Aftershave: Mastro Miche Code 24-11').
+2. B&B 622889 p.225, newbie's-journey author (firsthand, ingredients quoted): 'Mastro Miche
+   preshave is a glycerin based coconut oil soap bar produced by TFS in Italy. The scent is
+   mainly orchid... Ingredients are Sodium Cocoate, Potassium Cocoate, Aqua, Glycerin,
+   Parfum, Limonene, Linalool, Coumarin.'
+3. Dataset note, psychonaut7343, 2025-04-09 (verbatim): 'The soaps are made by Tcheon Fung
+   Sing who's an Italy based Artisan who manufactures for various brands - Razorock, The
+   Goodfellas Smiles, Abylm (in the past, I think), and they also sell their own soaps.'
+4. B&B 128392 #15,725, 3017 thread, ~Feb 2016 (author header not rendered in text fetch):
+   'The TFS Mastro Miche soap has been more than acceptable... If this TFS w/lanolin
+   formulation is available in the future, scent aside, I would likely buy more.'
+   (lanolin formulation = Annuendo.)
+5. TESC 'About Mastro Miche' (retailer copy, Serendipity page, live 2026-11-26): 'Mastro Miche
+   is an artisanal shaving brand founded by Italian craftsman Michele Boellis... A notable
+   collaboration with Tcheon Fung Sing... This partnership combines Mastro Miche's
+   craftsmanship with Tcheon Fung Sing's long-standing expertise in soap making.'
+   NOTE: TESC says 'collaboration/partnership'; the firsthand sources say TFS manufactures
+   it ('his manufacturer', 'produced by TFS'). Record manufacture, not co-production.
+
+## Founder — Michele Boellis (ESTABLISHED, retailer/secondary)
+- Michele Boellis = founder of Panama 1924 (late 1990s, tribute to grandfather Antonio
+  Boellis, Naples barber since 1924; third generation of the Boellis barber family).
+  Sources: Glowpedia Panama 1924 page; Fendrihan 'Made in Italy' blog; Parfumerie
+  d'Aquitaine journal. EU trademark BOELLIS (EUTM 019207551, filed 2025-06-25) lists
+  Antonio / Michele / Mariaelena Boellis, Napoli 80135.
+- 'Mastro' = Italian 'master (craftsman)'; 'Miche' = short for Michele. Mastro Miche is
+  Boellis's shaving-soap brand, distinct from Panama 1924 (fragrance house).
+
+## Annuendo — a TFS product, NOT a Mastro Miche product (ESTABLISHED)
+- TESC product page (live 2026-11-26, https://www.theenglishshavingcompany.com/en_us/tcheon-fung-sing-annuendo-mastro-miche-shaving-soap.html):
+  'Tcheon Fung Sing 'Annuendo' Mastro Miche Shaving Soap 150ml', SKU TFSANNUENDO,
+  $20.54, InStock. 'Handmade in Italy; 150ml tub; Traditional Italian style soft soap;
+  With lanolin and shea butter; Part of the TFS 'I Personaggi'/'The Characters' range.'
+  Copy: 'Inspired by the Queen song and album of the same name, Tcheon Fung Sing
+  'Innuendo' Mastro Miche Shaving Soap ('Annuendo' in Italian) boasts a complex
+  olfactory pyramid. Head notes of blackcurrant, plum, pineapple, and green citrus.
+  Heart notes of black sandalwood, black orchid, and wood. Bottom notes of cashmere,
+  moss, cedar wood, and tonka bean. Made with shea butter and lanolin...'
+- Reading: 'Mastro Miche' here is the CHARACTER honoured (one of TFS's 'Personaggi'),
+  not the brand. Brand of record = TFS. NEVER create a Mastro Miche Annuendo entry;
+  the TFS Annuendo entry is the product. The 19:06 run's '0 rows' for Annuendo stands
+  (dataset has no bare 'Annuendo' strings; the 2016 IB-title strings ARE Annuendo).
+- In retail by Feb 2016 (B&B 3017 post) / Jun 2016 (IB listing + first dataset use).
+
+## Code 24-11 (ESTABLISHED except year)
+- TFS-made, requested by Michele for his 60th birthday, released on his birthday Nov 24
+  (Kaldane, B&B 568241 p.4012). Year UNPINNED (lead: 2023 inferred — Kaldane was using
+  it 2024-11-09, so a Nov 24, 2024 release is impossible; do not cite a year).
+  HairMaker title: 'Code 24-11 Torino' (Torino = TFS Turin tag).
+
+## Line map (retail, live 2026-11-26)
+- TESC Mastro Miche brand page (ow_brand=518; 7 products): Artiglio, B-Owl, Jack the
+  Shaver, Moonlight Serenade, Peach and Ice, Rumizia, Serendipity. All 125ml, £7.00-9.50.
+  ANOMALY: 'Peek a Boo' appears on TESC general soap pages (£7.50) but NOT in the
+  brand-filtered 7 — delisted vs miscategorized, unpinned (lead 458).
+- HairMaker.gr brand 523: Artiglio, B-Owl, Code 24-11 Torino, Moonlight Serenade,
+  Zihuatanejo (listed under 'Shaving Cream' — the (253) soap/cream label split on the
+  same soft-soap SKU, NOT a second product).
+- Rive Gauche shave stick: ~£4.50 (Crossan1983 Lather Games 2024-06-28: 'more like
+  formed croap'); Connaught Shaving stocked it, now sold out most places (B&B 310894
+  p.62 firsthand: 'old-school packaging... sold out pretty much everywhere... leaning
+  toward artisan production'; 'the scent is good and classic, if you like YSL Rive
+  Gauche you will most likely love this'; soft, Cella-like, falls apart in a holder).
+  'Mastro Miche Revisited Rive Gauche Shaving Stick' (B&B 666073 list) — 'Revisited'
+  is likely that poster's wording, not a line name (lead 459).
+- Serendipity notes (TESC): spicy citrus open; tea/cardamom/rose heart; amber/musk
+  woody base. INCI: stearic, aqua, coconut oil, KOH, NaOH, parfum, castor oil +
+  fragrance allergens. Retailer 'new plant-based formula / triple-mix hot
+  saponification' (cuchilleriamoreno) is marketing — INCI is a standard TFS-style
+  vegetable formula; do NOT treat Serendipity as a different maker.
+- Preshave bar: glycerin/coconut-oil, orchid scent (B&B firsthand). A staple in B&B
+  365-daily-shaves threads (2024-2025).
+- Aftershaves: TESC 'About' says 'soaps and aftershaves'; dataset has Moonlight
+  Serenade AS x2 + Code 24-11 AS (Kaldane). No AS on TESC brand page — line map open
+  (lead 461).
+
+## Zihuatanejo — retail trace FOUND (HairMaker)
+- 'Shaving Cream Zihuatanejo Mastro Miche 125ml' on HairMaker.gr (search excerpt,
+  2026-11-26). No TESC listing. Scent notes unpinned (lead 460). All 17 dataset rows
+  are one author (Gerry7070) — single-author scent, retail-confirmed product.
+
+## Catalog guidance [catalog]
+- Brand of record = Mastro Miche (independent brand, founder Michele Boellis);
+  manufacture attribute = TFS (P-04). NEVER fold Mastro Miche entries into TFS.
+- 'TFS Mastro Miche' / IB-title strings -> TFS Annuendo entry (the TFS 'I Personaggi'
+  product). Bare 'Mastro Miche' soap strings stay Mastro Miche brand.
+- Spelling variants: 'Mastro Miche' (TESC) / 'Mastro Miche' (B&B, accent on e) — same
+  brand; 'Mastro Mich' (B&B 310894) = typo; '[Peace and Ice]' = poster typo for
+  Peach and Ice (author-scoped); 'Peach and Ice' = 'Peach & Ice'.
+- 'Mastro Karve' / 'Mastro Livi' are NOT Mastro Miche (false positives on substring).
+- Zihuatanejo / Rumizia / Artiglio / Moonlight Serenade / Peach and Ice / Rive Gauche
+  (stick) / Code 24-11 / Serendipity / B-Owl / Jack the Shaver / Peek a Boo:
+  Mastro Miche scent entries owed (soap format; Rive Gauche also as stick).
+
+## New narrow leads
+- (456) TFS 'I Personaggi' / 'The Characters' range — who are the other characters?
+  Annuendo is one; map the range (TESC TFS page lists only Annuendo from it).
+- (457) Code 24-11 launch year — 2023 vs 2024 (Kaldane use 2024-11-09 bounds it to
+  <=2023 if the Nov-24-birthday story holds; retailer first-listing dates wanted).
+- (458) Peek a Boo TESC anomaly — absent from brand-filtered page, present on general
+  soap pages: delisted or miscategorized?
+- (459) Rive Gauche 'Revisited' + stick delist bracket (Connaught sold out; when?).
+- (460) Zihuatanejo scent notes + first retail sighting (HairMaker product page).
+- (461) Mastro Miche aftershave line map (Moonlight Serenade AS, Code 24-11 AS —
+  which retailer carries them?).
+- (462) Mastro Miche brand launch year — Annuendo by Feb 2016; when did Boellis
+  launch the brand itself? (Maker site/socials unpinned; search 'mastromiche'.)

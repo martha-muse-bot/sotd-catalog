@@ -1,0 +1,172 @@
+RDC brush-field rows: 2297
+authors: 50
+
+== QUOTED names (20) ==
+  97 rows   1 authors  2024-12-24 -> 2026-11-30  | Nebulagance | authors: ['snoo-ting']
+  70 rows   1 authors  2024-12-27 -> 2026-11-25  | Stardust | authors: ['snoo-ting']
+  36 rows   1 authors  2026-04-16 -> 2026-12-05  | Reznor | authors: ['loudmusicboy']
+  31 rows   1 authors  2026-08-01 -> 2026-10-09  | Bad Dino | authors: ['putneycj3']
+  27 rows   1 authors  2025-10-08 -> 2026-07-22  | Bogues | authors: ['putneycj3']
+  23 rows   1 authors  2026-02-28 -> 2026-12-10  | Ribbed FYP | authors: ['snoo-ting']
+  15 rows   1 authors  2026-07-03 -> 2026-10-21  | Interplanetary | authors: ['expoqeteer']
+  15 rows   1 authors  2026-07-13 -> 2026-11-26  | Trench Line | authors: ['snoo-ting']
+  14 rows   1 authors  2026-04-21 -> 2026-11-30  | 1994 Jacket | authors: ['gcgallant']
+  13 rows   1 authors  2024-11-24 -> 2026-10-31  | Brainard | authors: ['KerblimeySkal']
+   9 rows   1 authors  2025-02-01 -> 2026-10-30  | A 2023 Lather Games Story | authors: ['OnionMiasma']
+   9 rows   1 authors  2026-02-28 -> 2026-05-06  | High Mountain Rex | authors: ['snoo-ting']
+   6 rows   1 authors  2026-05-07 -> 2026-09-06  | Cupcake, Destroyer of Worlds | authors: ['hugbckt']
+   5 rows   1 authors  2026-06-07 -> 2026-11-23  | Resilience | authors: ['hugbckt']
+   3 rows   1 authors  2026-01-23 -> 2026-01-28  | Mackie | authors: ['Impressive_Donut114']
+   3 rows   1 authors  2026-11-25 -> 2026-11-27  | Kodak | authors: ['bmac92']
+   2 rows   1 authors  2026-10-04 -> 2026-10-25  | Atlas | authors: ['hugbckt']
+   1 rows   1 authors  2026-05-07 -> 2026-05-07  | Riverbend Walnut | authors: ['coco_for_cocoapuffs']
+   1 rows   1 authors  2026-05-20 -> 2026-05-20  | Tidal | authors: ['coco_for_cocoapuffs']
+   1 rows   1 authors  2026-10-22 -> 2026-10-22  | INTERPLANETARY | authors: ['expoqeteer']
+
+== DASH-SEPARATED name tokens (no quotes) (82) ==
+ 108 rows   1 authors  2025-05-14 -> 2026-12-04  | Aftermath | authors: ['tsrblke']
+  71 rows   1 authors  2025-09-23 -> 2026-11-21  | Pastime | authors: ['tsrblke']
+  48 rows   1 authors  2024-11-01 -> 2026-10-13  | Tattoo | authors: ['Priusaurus']
+  39 rows   1 authors  2025-09-07 -> 2026-12-14  | Glacial Grove | authors: ['rocketk455']
+  31 rows   1 authors  2025-08-01 -> 2025-08-31  | X | authors: ['Priusaurus']
+  30 rows   1 authors  2026-01-15 -> 2026-10-08  | Afschuwelijk | authors: ['coco_for_cocoapuffs']
+  29 rows   1 authors  2024-12-09 -> 2026-09-12  | Embered Phoenix | authors: ['Priusaurus']
+  28 rows   1 authors  2026-03-25 -> 2026-09-21  | Interplanetary / 26 mm Pure Bliss | authors: ['expoqeteer']
+  25 rows   1 authors  2025-02-15 -> 2026-11-22  | 322 | authors: ['brokenjaw622']
+  24 rows   1 authors  2026-06-06 -> 2026-12-05  | Riverbend Walnut | authors: ['coco_for_cocoapuffs']
+  23 rows   1 authors  2026-11-07 -> 2026-12-14  | Purpadelic Hypnite | authors: ['tsrblke']
+  19 rows   1 authors  2026-02-01 -> 2026-05-03  | Envy | authors: ['coco_for_cocoapuffs']
+  18 rows   1 authors  2024-11-01 -> 2024-11-19  | Emerald Peak | authors: ['BossHoggins10']
+  16 rows   1 authors  2025-01-27 -> 2026-07-13  | Jetson | authors: ['Priusaurus']
+  16 rows   1 authors  2026-02-28 -> 2026-11-18  | Wenge & Wire | authors: ['coco_for_cocoapuffs']
+  14 rows   1 authors  2024-11-02 -> 2026-11-28  | Barista | authors: ['brokenjaw622']
+  14 rows   1 authors  2026-02-26 -> 2026-10-09  | Tidal | authors: ['coco_for_cocoapuffs']
+  14 rows   1 authors  2026-06-01 -> 2026-10-14  | Testing things | authors: ['Priusaurus']
+  14 rows   1 authors  2026-07-07 -> 2026-12-06  | Ore | authors: ['AdWorried2804']
+  13 rows   2 authors  2025-09-12 -> 2026-07-20  | G5C | authors: ['TheStallionPartThree', 'schontzm']
+  13 rows   1 authors  2026-03-13 -> 2026-05-03  | Intergalactic / 26 mm Pure Bliss | authors: ['expoqeteer']
+  12 rows   1 authors  2024-12-01 -> 2026-08-12  | Blue Steel Jeffaux | authors: ['Priusaurus']
+  12 rows   1 authors  2026-02-07 -> 2026-10-06  | Winter Fallout | authors: ['Priusaurus']
+  11 rows   1 authors  2026-08-01 -> 2026-08-28  | I.S.T. Special | authors: ['Priusaurus']
+  10 rows   1 authors  2024-12-07 -> 2026-06-24  | Lowrider | authors: ['Priusaurus']
+   9 rows   1 authors  2024-12-16 -> 2026-07-23  | Forest Wood | authors: ['Priusaurus']
+   9 rows   1 authors  2025-05-01 -> 2025-07-29  | G5C](https://imgur.com/a/SARAeWc) | authors: ['schontzm']
+   9 rows   1 authors  2026-06-19 -> 2026-10-15  | Unicorn | authors: ['Priusaurus']
+   9 rows   1 authors  2026-09-23 -> 2026-11-21  | Fordite | authors: ['schontzm']
+   8 rows   1 authors  2024-12-01 -> 2026-05-08  | Pinkneous | authors: ['brokenjaw622']
+   8 rows   1 authors  2026-09-18 -> 2026-12-09  | Jazz | authors: ['rocketk455']
+   8 rows   1 authors  2026-10-01 -> 2026-12-12  | Big Green Monster | authors: ['coco_for_cocoapuffs']
+   7 rows   1 authors  2026-03-15 -> 2026-07-29  | Yeti | authors: ['Priusaurus']
+   7 rows   1 authors  2026-07-06 -> 2026-11-06  | High Mountain Rex | authors: ['AdWorried2804']
+   7 rows   1 authors  2026-12-05 -> 2026-12-11  | Purpadelic Hypnite With Dinoboar | authors: ['tsrblke']
+   6 rows   1 authors  2025-03-04 -> 2025-03-25  | Blue Flame Raptor Synthetic | authors: ['Crossan1983']
+   5 rows   1 authors  2025-09-09 -> 2025-11-21  | Cirrostratus w./ AP Shave Co. Cashmere Fa | authors: ['socialkittielynx']
+   5 rows   1 authors  2025-09-11 -> 2026-07-03  | Leo | authors: ['frankieIVfingers']
+   5 rows   1 authors  2026-03-13 -> 2026-03-25  | Quench | authors: ['johnnyxcupcake']
+   4 rows   1 authors  2025-06-01 -> 2025-07-08  | Cirrostratus w./ AP Shave Co. Cashmere 28 | authors: ['socialkittielynx']
+   4 rows   1 authors  2026-02-18 -> 2026-06-13  | Rook | authors: ['Priusaurus']
+   3 rows   1 authors  2025-12-19 -> 2025-12-31  | G5C Synthetic | authors: ['schontzm']
+   3 rows   1 authors  2026-03-09 -> 2026-03-24  | Wenge & Wire DinoBoar | authors: ['coco_for_cocoapuffs']
+   3 rows   2 authors  2026-07-16 -> 2026-11-09  | Raptor | authors: ['anchovie7468', 'partyman97_3']
+   3 rows   1 authors  2026-07-24 -> 2026-10-27  | Chathogany | authors: ['Confident_Media_4304']
+   3 rows   1 authors  2026-07-31 -> 2026-09-26  | Chathogany Manchuridon Badger | authors: ['Confident_Media_4304']
+   3 rows   1 authors  2026-10-14 -> 2026-11-17  | Canyon | authors: ['Confident_Media_4304']
+   2 rows   1 authors  2024-12-14 -> 2026-06-17  | Carnival | authors: ['Priusaurus']
+   2 rows   1 authors  2025-07-15 -> 2025-07-23  | Cirrostratus w./ AP Shave Co. Cashmere. | authors: ['socialkittielynx']
+   2 rows   1 authors  2025-07-27 -> 2025-07-28  | APSC Cashmere Bulb | authors: ['josiguuh']
+   2 rows   1 authors  2026-06-11 -> 2026-06-20  | Spalted Bruise | authors: ['frankieIVfingers']
+   2 rows   1 authors  2026-10-29 -> 2026-10-30  | 26 mm Oumo ST | authors: ['expoqeteer']
+   1 rows   1 authors  2024-12-08 -> 2024-12-08  | Phoenix | authors: ['Priusaurus']
+   1 rows   1 authors  2024-12-23 -> 2024-12-23  | Nebulagance | authors: ['snoo-ting']
+   1 rows   1 authors  2025-06-01 -> 2025-06-01  | Blue Flame Raptor Synthetic $PREMIUMPLAST | authors: ['Crossan1983']
+   1 rows   1 authors  2025-06-16 -> 2025-06-16  | Osmosis | authors: ['Lathered_Yeti']
+   1 rows   1 authors  2025-06-28 -> 2025-06-28  | Cirrostratus w./ AP Shave Co. Cashmere Sy | authors: ['socialkittielynx']
+   1 rows   1 authors  2025-07-26 -> 2025-07-26  | APSC Independent Fan | authors: ['josiguuh']
+   1 rows   1 authors  2025-07-30 -> 2025-07-30  | DSCosmetic Plisoft Boar | authors: ['josiguuh']
+   1 rows   1 authors  2025-07-31 -> 2025-07-31  | APSC G5C | authors: ['josiguuh']
+   1 rows   1 authors  2025-12-18 -> 2025-12-18  | Cirrostratus w./ Cashmere Fan | authors: ['socialkittielynx']
+   1 rows   1 authors  2026-02-04 -> 2026-02-04  | Ester | authors: ['SamIAmShepard']
+   1 rows   1 authors  2026-02-08 -> 2026-02-08  | Tidal ( | authors: ['coco_for_cocoapuffs']
+   1 rows   1 authors  2026-03-03 -> 2026-03-03  | Cirrostratus | authors: ['socialkittielynx']
+   1 rows   1 authors  2026-03-13 -> 2026-03-13  | Blizzard Beach | authors: ['coco_for_cocoapuffs']
+   1 rows   1 authors  2026-06-30 -> 2026-06-30  | Royal Glacier | authors: ['JoboozeRum']
+   1 rows   1 authors  2026-07-16 -> 2026-07-16  | Chathogany/Manchuridon | authors: ['Confident_Media_4304']
+   1 rows   1 authors  2026-09-03 -> 2026-09-03  | Uranium Glass Seconds Handle | authors: ['hugbckt']
+   1 rows   1 authors  2026-09-14 -> 2026-09-14  | Canyon Manchuridon Badger | authors: ['Confident_Media_4304']
+   1 rows   1 authors  2026-09-22 -> 2026-09-22  | Green Monster | authors: ['coco_for_cocoapuffs']
+   1 rows   1 authors  2026-10-01 -> 2026-10-01  | Apshaveco G5C | authors: ['TheStallionPartThree']
+   1 rows   1 authors  2026-10-06 -> 2026-10-06  | Nebuloyalty Munchuridon | authors: ['Just_Bit2698']
+   1 rows   1 authors  2026-10-09 -> 2026-10-09  | Lisa Frank Handle | authors: ['hugbckt']
+   1 rows   1 authors  2026-10-10 -> 2026-10-10  | DinoBoar | authors: ['Just_Bit2698']
+   1 rows   1 authors  2026-10-12 -> 2026-10-12  | Tuxedo synth | authors: ['Confident_Media_4304']
+   1 rows   1 authors  2026-10-12 -> 2026-10-12  | Buzzcocks W/ Raptor Synth | authors: ['TheStallionPartThree']
+   1 rows   1 authors  2026-10-15 -> 2026-10-15  | REDACTED!< | authors: ['tomorrows_LG_today']
+   1 rows   1 authors  2026-10-16 -> 2026-10-16  | Merlin DinoBoar | authors: ['Just_Bit2698']
+   1 rows   1 authors  2026-10-22 -> 2026-10-22  | AFTERMATH WITH RAPTOR 26MM SYNTHETIC | authors: ['tsrblke']
+   1 rows   1 authors  2026-10-29 -> 2026-10-29  | Brunk Drush!< | authors: ['tomorrows_LG_today']
+   1 rows   1 authors  2026-11-09 -> 2026-11-09  | Canyon, Manchuridon | authors: ['Confident_Media_4304']
+   1 rows   1 authors  2026-12-10 -> 2026-12-10  | Stone Horizon | authors: ['jbird996']
+
+distinct brush strings: 372
+ 106  Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic
+  68  Rad Dinosaur Creations - Pastime with High Mountain Rex 26mm Badger
+  67  Rad Dinosaur Creations “Elsa” w/ 24mm Semogue Mistura
+  66  Rad Dino 27mm Rorschach Fan
+  64  Rad Dinosaur Creations "Nebulagance" - TurnNShave Quartermoon 26mm Synthetic
+  59  Rad Dinosaur Creations Borealis w/ V25 Fanchurian Knot
+  51  Rad Dinosaur Creations “Go Birds” w/ 26mm Raptor synthetic
+  49  Rad Dinosaur Creations "Stardust" - TurnNShave 26mm Shoat
+  39  Rad Dinosaur Creations - Glacial Grove
+  37  Rad Dinosaur Creations Gold Mine w/v19 Fanchurian Badger
+  37  Rad Dinosaur Creations Ore-Not handle (#43) w/ AP Shave Co. 26mm Pure Bliss SHD Premium Synthetic Knot
+  37  Rad Dinosaur Creations Buckeye Burl - Raptor knot 26mm Synthetic
+  36  RadDinosaurCreations “Reznor” w/26mm AP Shave Co G5C
+  36  RadDinosaurCreations "Reznor" w/26mm G5C
+  33  Rad Dinosaur Creations "Nebulagance" - TurnNShave Quartermoon 26mm synthetic
+  31  Rad Dinosaur Creations - X-626 - 28mm Black Boarty
+  31  Rad Dinosaur Creations w/ 26mm DinoBoar
+  29  Rad Dinosaur Creations - Embered Phoenix - 24mm Semogue Mistura Mixed Knot
+  28  Rad Dinosaur Creations - Interplanetary / 26 mm Pure Bliss
+  28  Rad Dino Creations ""Bad Dino"" with DinoBoar
+  27  Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic
+  26  Rad Dinosaur Creations RAPTOR Synthetic
+  26  Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot
+  25  Rad Dinosaur Creations -322- RDC 26mm Raptor Synth
+  25  Rad Dinosaur Creations - *Stars* w/ AP G5C Synthetic
+  25  Rad Dinosaur Creations custom 26mm Manchuridon
+  23  Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon
+  19  Rad Dinosaur 26mm Soft Tux
+  19  Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+  18  Rad Dinosaur Creations Ocean Sky Rorasch 27mm
+  18  Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger
+  18  Rad Dinosaur Creations - Envy 26mm Boar
+  16  Rad Dinosaur Creations Buckeye Burl with 26mm Raptor knot
+  15  Rad Dinosaur Creations - Jetson - 25mm Muhle STF
+  15  Rad Dinosaur Creations "Trench Line" - Manchuridon Two Band 26mm Badger
+  14  Rad Dinosaur Creations -Barista- 26mm APSCO Synbad
+  14  Rad Dinosaur Creations "1994 Jacket" w/ AP Shave Co  MiG 24mm Premium Hybrid
+  14  Rad Dinosaur Creations "Ribbed FYP" - High Mountain Rex Silvertip 26mm Badger
+  14  Rad Dinosaur Creations Jazz
+  14  Rad Dinosaur Creations - Testing things - 26mm Tester knot
+  13  Rad Dinosaur Creations - Emerald Peak w/ TnS v9 Tip
+  13  Rad Dinosaur Creations - Intergalactic / 26 mm Pure Bliss
+  13  Rad Dinosaur Creations - Afschuwelijk w/ DinoBoar
+  12  Rad Dinosaur Creations Copper Inferno w/ Trotter T1
+  12  AP Shave Co. G5C 26mm x Rad Dinosaur Creations “Atlas” Handle
+  12  Rad Dinosaur Creations “Bleu Egg” w/ 26mm High Mountain Rex
+  12  Rad Dino Creations #1 "Bogues" w/26mm High Mountain Rex Silvertip Badger Fan Knot
+  12  Rad Dinosaur Creations - Winter Fallout - 26mm Rad Dino High Mountain Rex
+  11  Rad Dinosaur Creations "Brainard" w/ Chisel & Hound v25 Fanchurian 26mm
+  11  Rad Dinosaur Creations "Stardust" - TurnNShave 26mm shoat
+  11  Rad Dinosaur Creations  Blue Sky 26mm G5C Synthetic
+  11  Rad Dinosaur Creations - *Emerald Peak* TnS v9 Tip Badger
+  11  Rad Dino Creations #1 ""Bogues"" w/26mm High Mountain Rex Silvertip Badger Fan Knot
+  11  Rad Dinosaur Creations - w/AP Shave Co. Cashmere 26mm Synthetic
+  11  Rad Dinosaur Creations Merlin DinoBoar
+  11  Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar
+  11  Rad Dinosaur Creations - Ore-Not - Resin Handle (#43) w/ AP Shave Co. - Pure Bliss - 26mm SHD Synthetic Knot
+  11  Rad Dinosaur Creations “Indian Rosewood” with 26mm HMW Badger
+  10  Rad Dinosaur Creations - *Copper Inferno* w/ Trotter T1 Badger
+  10  Rad Dinosaur Creations - Tidal w/ Stirling Finest Badger
+
+saved c791_rdc_colorway_census_2026-12-15.json

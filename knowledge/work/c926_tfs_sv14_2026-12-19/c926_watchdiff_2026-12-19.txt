@@ -1,0 +1,888 @@
+--- B&M: (90, 45) -> (90, 45)
+--- CL: (12, 12) -> (12, 12)
+LOAD FAIL c926_tfs_sv14_2026-12-19/watches/st1_products_2026-12-18_01.json [Errno 2] No such file or directory: 'c926_tfs_sv14_2026-12-19/watches/st1_products_2026-12-18_01.json'
+LOAD FAIL c926_tfs_sv14_2026-12-19/watches/st2_products_2026-12-18_01.json [Errno 2] No such file or directory: 'c926_tfs_sv14_2026-12-19/watches/st2_products_2026-12-18_01.json'
+LOAD FAIL c926_tfs_sv14_2026-12-19/watches/st3_products_2026-12-18_01.json [Errno 2] No such file or directory: 'c926_tfs_sv14_2026-12-19/watches/st3_products_2026-12-18_01.json'
+LOAD FAIL c926_tfs_sv14_2026-12-19/watches/st4_products_2026-12-18_01.json [Errno 2] No such file or directory: 'c926_tfs_sv14_2026-12-19/watches/st4_products_2026-12-18_01.json'
+--- Stirling: (850, 823) -> (0, 0)
+  GONE: Almond Creme - Bath Soap
+  GONE: Almost Heaven - Bath Soap
+  GONE: Arkadia - Bath Soap
+  GONE: Baker Street - Bath Soap
+  GONE: Bay Rum Witch Hazel & Aloe
+  GONE: Ben Franklin Witch Hazel & Aloe
+  GONE: Black Ice Witch Hazel & Aloe
+  GONE: Coniferous Witch Hazel & Aloe
+  GONE: Glacial Wintergreen Witch Hazel & Aloe
+  GONE: Lemon Chill Witch Hazel & Aloe
+  GONE: Margaritas in the Arctic Witch Hazel & Aloe
+  GONE: Orange Chill Witch Hazel & Aloe
+  GONE: Tea Tree Witch Hazel & Aloe
+  GONE: Texas on Fire Witch Hazel & Aloe
+  GONE: Unscented Witch Hazel & Aloe
+  GONE: Unscented with Menthol Witch Hazel & Aloe
+  GONE: Vetiver Witch Hazel & Aloe
+  GONE: Bergamot Lavender Witch Hazel & Aloe
+  GONE: Baker Street - Beard & Pre-Shave Oil
+  GONE: Barbershop - Beard & Pre-Shave Oil
+  GONE: Bay Rum - Beard & Pre-Shave Oil
+  GONE: Bergamot Lavender - Beard & Pre-Shave Oil
+  GONE: Coniferous - Beard & Pre-Shave Oil
+  GONE: Executive Man - Beard & Pre-Shave Oil
+  GONE: Mountain Man - Beard & Pre-Shave Oil
+  GONE: Ozark Mountain - Beard & Pre-Shave Oil
+  GONE: Sharp Dressed Man - Beard & Pre-Shave Oil
+  GONE: Stirling Gentleman - Beard & Pre-Shave Oil
+  GONE: Unscented - Beard & Pre-Shave Oil
+  GONE: Autumn Glory - Bath Soap
+  GONE: Barbershop - Bath Soap
+  GONE: Orange Chill - Bath Soap
+  GONE: Bergamot Lavender - Bath Soap
+  GONE: Black Cherry - Bath Soap
+  GONE: British Leather - Bath Soap
+  GONE: Coniferous - Bath Soap
+  GONE: Electric Sheep - Bath Soap
+  GONE: Eucalyptus Mint - Bath Soap
+  GONE: Executive Man - Bath Soap
+  GONE: Facial - Bath Soap
+  GONE: Glacial Lemon Chill - Bath Soap
+  GONE: Honey Oatmeal Shea Butter - Bath Soap
+  GONE: Hot Apple Cider - Bath Soap
+  GONE: Margaritas in the Arctic - Bath Soap
+  GONE: Gatlinburg - Bath Soap
+  GONE: Mentholated - Pre-Shave Soap
+  GONE: Mountain Man - Bath Soap
+  GONE: Naked & Smooth - Bath Soap
+  GONE: Oatmeal Shea Butter - Bath Soap
+  GONE: Peach - Bath Soap
+  GONE: Piacenza - Bath Soap
+  GONE: Pig Trail - Bath Soap
+  GONE: Pumpkin Spice - Bath Soap
+  GONE: Bay Rum - Bath Soap
+  GONE: Sandalwood - Bath Soap
+  GONE: Sandpiper - Bath Soap
+  GONE: Scots Pine Sheep - Bath Soap
+  GONE: Sharp Dressed Man - Bath Soap
+  GONE: Sheep - Bath Soap
+  GONE: Stirling Gentleman - Bath Soap
+  GONE: Stirling Spice - Bath Soap
+  GONE: Tea Tree - Bath Soap
+  GONE: Texas on Fire - Bath Soap
+  GONE: Unscented - Pre-Shave Soap
+  GONE: Vanilla Sandalwood - Bath Soap
+  GONE: Witchy Woman - Bath Soap
+  GONE: Arkadia - Post-Shave Balm
+  GONE: Autumn Glory - Post-Shave Balm
+  GONE: Baker Street - Post-Shave Balm
+  GONE: Barbershop - Post-Shave Balm
+  GONE: Bay Rum - Post-Shave Balm
+  GONE: Christmas Eve - Post-Shave Balm
+  GONE: Coniferous - Post-Shave Balm
+  GONE: Eucalyptus Mint - Post-Shave Balm
+  GONE: Executive Man - Post-Shave Balm
+  GONE: Gatlinburg - Post-Shave Balm
+  GONE: Glacial Lemon Chill - Post-Shave Balm
+  GONE: Margaritas in the Arctic - Post-Shave Balm
+  GONE: Mountain Man - Post-Shave Balm
+  GONE: Orange Chill - Post-Shave Balm
+  GONE: Ozark Mountain - Post-Shave Balm
+  GONE: Piacenza - Post-Shave Balm
+  GONE: Sandalwood - Post-Shave Balm
+  GONE: Sandpiper - Post-Shave Balm
+  GONE: Sharp Dressed Man - Post-Shave Balm
+  GONE: Stirling Gentleman - Post-Shave Balm
+  GONE: Stirling Spice - Post-Shave Balm
+  GONE: Unscented - Post-Shave Balm
+  GONE: Unscented with Menthol - Post-Shave Balm
+  GONE: Aftershave Splash Sample Pack of 5 (5ml Bottles)
+  GONE: Almond Creme - Aftershave Splash
+  GONE: Arkadia - Aftershave Splash
+  GONE: Autumn Glory - Aftershave Splash
+  GONE: Baker Street - Aftershave Splash
+  GONE: Barbershop - Aftershave Splash
+  GONE: Scots Pine - Aftershave Splash
+  GONE: Bergamot Lavender - Aftershave Splash
+  GONE: Black Cherry - Aftershave Splash
+  GONE: British Leather - Aftershave Splash
+  GONE: Coniferous - Aftershave Splash
+  GONE: Electric Sheep - Aftershave Splash
+  GONE: Eucalyptus Mint - Aftershave Splash
+  GONE: Executive Man - Aftershave Splash
+  GONE: Gatlinburg - Aftershave Splash
+  GONE: Glacial Lemon Chill - Aftershave Splash
+  GONE: Margaritas in the Arctic - Aftershave Splash
+  GONE: Mountain Man - Aftershave Splash
+  GONE: Ozark Mountain - Aftershave Splash
+  GONE: Piacenza - Aftershave Splash
+  GONE: Sandalwood - Aftershave Splash
+  GONE: Sandpiper - Aftershave Splash
+  GONE: Sharp Dressed Man - Aftershave Splash
+  GONE: Stirling Gentleman - Aftershave Splash
+  GONE: Stirling Spice - Aftershave Splash
+  GONE: Texas on Fire - Aftershave Splash
+  GONE: Unscented - Aftershave Splash
+  GONE: Vanilla Sandalwood - Aftershave Splash
+  GONE: Starter Kit - Deluxe
+  GONE: Starter Kit - Basic
+  GONE: Starter Kit - Budget
+  GONE: Stainless Steel Handle DE Razor (DE3P1S)
+  GONE: Razor Head
+  GONE: British Leather - Shave Soap
+  GONE: Almond Creme - Shave Soap
+  GONE: Almost Heaven - Shave Soap
+  GONE: Arkadia - Shave Soap
+  GONE: Autumn Glory - Shave Soap
+  GONE: Baker Street - Shave Soap
+  GONE: Barbershop - Shave Soap
+  GONE: Bay Rum - Shave Soap
+  GONE: Bergamot Lavender - Shave Soap
+  GONE: Black Cherry - Shave Soap
+  GONE: Coniferous - Shave Soap
+  GONE: Electric Sheep - Shave Soap
+  GONE: Executive Man - Shave Soap
+  GONE: Frankincense & Myrrh - Shave Soap
+  GONE: Gatlinburg - Shave Soap
+  GONE: Glacial Lemon Chill - Shave Soap
+  GONE: Hot Apple Cider - Shave Soap
+  GONE: Margaritas in the Arctic - Shave Soap
+  GONE: Mountain Man - Shave Soap
+  GONE: Naked & Smooth - Shave Soap
+  GONE: Orange Chill - Shave Soap
+  GONE: Ozark Mountain - Shave Soap
+  GONE: Piacenza - Shave Soap
+  GONE: Pumpkin Spice - Shave Soap
+  GONE: Sandalwood - Shave Soap
+  GONE: Sandpiper - Shave Soap
+  GONE: Scots Pine Sheep - Shave Soap
+  GONE: Sharp Dressed Man - Shave Soap
+  GONE: Stirling Gentleman - Shave Soap
+  GONE: Stirling Spice - Shave Soap
+  GONE: Texas on Fire - Shave Soap
+  GONE: Unscented with Beeswax - Shave Soap
+  GONE: Vanilla Sandalwood - Shave Soap
+  GONE: Witchy Woman - Shave Soap
+  GONE: Unrefined Shea Butter
+  GONE: Camphor - Heel & Palm Balm
+  GONE: Lavender - Heel & Palm Balm
+  GONE: Lemongrass - Heel & Palm Balm
+  GONE: Peppermint - Heel & Palm Balm
+  GONE: Astra Superior Platinum Razor Blades (1 Pack of 5 Blades)
+  GONE: Derby Razor Blades (1 Pack of 5 Blades)
+  GONE: Feather Razor Blades (1 Pack of 10 Blades)
+  GONE: Gillette 7 O'Clock Yellow Razor Blades (1 Pack of 5 Blades)
+  GONE: Shark Razor Blades (1 Pack of 5 Blades)
+  GONE: Gillette Silver Blue Razor Blades (1 Pack of 5 Blades)
+  GONE: Voskhod Razor Blades (1 Pack of 5 Blades)
+  GONE: Stainless Steel Handle DE Razor (DE3P2S)
+  GONE: Stainless Steel Handle DE Razor (DE3P6S)
+  GONE: Stainless Steel Handle DE Razor (DE3P7S)
+  GONE: Synthetic Shave Brush - 26mm x 63mm (Kong)
+  GONE: Synthetic Shave Brush - 22mm x 51mm (Li'l Brudder)
+  GONE: Synthetic Shave Brush - 24mm x 51mm
+  GONE: Finest Badger Shave Brush - 24mm Fan Knot (Butterscotch)
+  GONE: Synthetic Shave Brush Pro-Handle - 26mm x 54mm
+  GONE: Synthetic 2-Band Brush - 24mm x 56mm
+  GONE: Wide Razor & Brush Stand
+  GONE: Agar - Shave Soap
+  GONE: Bergamot Lavender - Shampoo Bar
+  GONE: Rosemary Mint - Shampoo Bar
+  GONE: Barbershop - Shampoo Bar
+  GONE: Shave Tins
+  GONE: Clear Thick Wall Shave Jar - 6oz
+  GONE: Green Thick Wall Shave Jar - 6oz
+  GONE: Green Thick Wall Shave Jar - 4oz
+  GONE: Waterproof Label
+  GONE: Almost Heaven - Body Butter
+  GONE: Autumn Glory - Body Butter
+  GONE: Bay Rum - Body Butter
+  GONE: Bergamot Lavender - Body Butter
+  GONE: Christmas Eve - Body Butter
+  GONE: Coniferous - Body Butter
+  GONE: Executive Man - Body Butter
+  GONE: Gatlinburg - Body Butter
+  GONE: Hot Apple Cider - Body Butter
+  GONE: Margaritas in the Arctic - Body Butter
+  GONE: Mountain Man - Body Butter
+  GONE: Witchy Woman - Body Butter
+  GONE: Unscented - Body Butter
+  GONE: Almond Creme - Body Lotion
+  GONE: Almost Heaven - Body Lotion
+  GONE: Arkadia - Body Lotion
+  GONE: Autumn Glory - Body Lotion
+  GONE: Baker Street - Body Lotion
+  GONE: Barbershop - Body Lotion
+  GONE: Bergamot Lavender - Body Lotion
+  GONE: Christmas Eve - Body Lotion
+  GONE: Executive Man - Body Lotion
+  GONE: Gatlinburg - Body Lotion
+  GONE: Margaritas in the Arctic - Body Lotion
+  GONE: Mountain Man - Body Lotion
+  GONE: Ozark Mountain - Body Lotion
+  GONE: Pumpkin Spice - Body Lotion
+  GONE: Sandpiper - Body Lotion
+  GONE: Sharp Dressed Man - Body Lotion
+  GONE: Witchy Woman - Body Lotion
+  GONE: Unscented - Body Lotion
+  GONE: Lip Balm
+  GONE: Stirling Logo Short-Sleeve T-Shirt
+  GONE: Standard Razor Head
+  GONE: Aggressive Razor Head
+  GONE: Open-Comb Razor Head
+  GONE: Glacial Unscented - Post-Shave Balm
+  GONE: Activated Charcoal - Facial Soap
+  GONE: Frankincense & Myrrh - Aftershave Splash
+  GONE: Frankincense & Myrrh - Bath Soap
+  GONE: Christmas Eve - Aftershave Splash
+  GONE: Eucalyptus Mint - Shave Soap
+  GONE: Sandpiper - Beard & Pre-Shave Oil
+  GONE: Arkadia - Beard & Pre-Shave Oil
+  GONE: Autumn Glory - Beard & Pre-Shave Oil
+  GONE: Piacenza - Beard & Pre-Shave Oil
+  GONE: Rosemary Mint - Bath Soap
+  GONE: Shave Brush
+  GONE: Mentha Scrub - Bath Soap
+  GONE: Orange Chill - Aftershave Splash
+  GONE: Baker Street - Shampoo Bar
+  GONE: Ozark Mountain - Shampoo Bar
+  GONE: Sharp Dressed Man - Shampoo Bar
+  GONE: Witchy Woman - Shampoo Bar
+  GONE: Bay Rum - Aftershave Splash
+  GONE: Tea Tree - Shampoo Bar
+  GONE: Executive Man - Shampoo Bar
+  GONE: Sheep - Shave Soap
+  GONE: Bergamot Lavender - Post-Shave Balm
+  GONE: Orange Chill - Shampoo Bar
+  GONE: Shave Brush
+  GONE: Finest Badger Shave Brush - 24mm Fan Knot (Green)
+  GONE: Synthetic 2-Band Brush - 24mm x 56mm (Green)
+  GONE: Barbershop - Body Butter
+  GONE: Baili Chrome Twist-to-Open DE Razor (BR179)
+  GONE: 4-Slot Chrome-Plated Razor & Brush Stand
+  GONE: Personna Razor Blades (1 Pack of 10 Blades)
+  GONE: Pumpkin Spice - Aftershave Splash
+  GONE: Hot Apple Cider - Aftershave Splash
+  GONE: Autumn Glory - Shampoo Bar
+  GONE: Arkadia - Shampoo Bar
+  GONE: Arkadia - Eau de Toilette (Cologne)
+  GONE: Baker Street - Eau de Toilette (Cologne)
+  GONE: Barbershop - Eau de Toilette (Cologne)
+  GONE: Bay Rum - Eau de Toilette (Cologne)
+  GONE: Executive Man - Eau de Toilette (Cologne)
+  GONE: Gatlinburg - Eau de Toilette (Cologne)
+  GONE: Island Man - Eau de Toilette (Cologne)
+  GONE: Mountain Man - Eau de Toilette (Cologne)
+  GONE: Sharp Dressed Man - Eau de Toilette (Cologne)
+  GONE: Margaritas in the Arctic - Shampoo Bar
+  GONE: Stirling Gentleman - Eau de Toilette (Cologne)
+  GONE: Stirling Alum Block - 45g
+  GONE: Stirling Alum Block - 125g
+  GONE: Bergamot Lavender - Eau de Toilette (Cologne)
+  GONE: Dunshire - Eau de Toilette (Cologne)
+  GONE: Glastonbury - Eau de Toilette (Cologne)
+  GONE: Ozark Mountain - Eau de Toilette (Cologne)
+  GONE: Piacenza - Eau de Toilette (Cologne)
+  GONE: Sandalwood - Eau de Toilette (Cologne)
+  GONE: Sandpiper - Eau de Toilette (Cologne)
+  GONE: Stirling Spice - Eau de Toilette (Cologne)
+  GONE: Witchy Woman - Eau de Toilette (Cologne)
+  GONE: Christmas Eve - Shave Soap
+  GONE: Christmas Eve - Shampoo Bar
+  GONE: Christmas Eve - Bath Soap
+  GONE: Sharp Dressed Man - Body Butter
+  GONE: Candy Cane - Bath Soap
+  GONE: Evergreen Forest - Bath Soap
+  GONE: Vanilla Sandalwood - Body Lotion
+  GONE: Sandalwood - Body Lotion
+  GONE: Unscented - Shampoo Bar
+  GONE: Haverford - Aftershave Splash
+  GONE: Deep Blue Sea - Aftershave Splash
+  GONE: Haverford - Shave Soap
+  GONE: Deep Blue Sea - Shave Soap
+  GONE: Shave Soap Samples (Pack of 5)
+  GONE: Deton-8 - Bath Soap
+  GONE: Deep Blue Sea - Bath Soap
+  GONE: Haverford - Bath Soap
+  GONE: Queen of Hearts - Bath Soap
+  GONE: Evie - Bath Soap
+  GONE: Haverford - Beard & Pre-Shave Oil
+  GONE: Deep Blue Sea - Beard & Pre-Shave Oil
+  GONE: Deep Blue Sea - Post-Shave Balm
+  GONE: Haverford - Post-Shave Balm
+  GONE: Haverford - Eau de Toilette (Cologne)
+  GONE: Hipster - Eau de Toilette (Cologne)
+  GONE: Deep Blue Sea - Eau de Toilette (Cologne)
+  GONE: Shave Brush
+  GONE: Haverford - Shampoo Bar
+  GONE: Shave Brush
+  GONE: Mountain Man - Shampoo Bar
+  GONE: Piacenza - Shampoo Bar
+  GONE: Glacial Lemon Chill - Shampoo Bar
+  GONE: Stirling Spice - Beard & Pre-Shave Oil
+  GONE: Ramblin' Man - Shave Soap
+  GONE: Ramblin' Man - Post-Shave Balm
+  GONE: Ramblin' Man - Shampoo Bar
+  GONE: Ramblin' Man - Beard & Pre-Shave Oil
+  GONE: Ramblin' Man - Aftershave Splash
+  GONE: Ramblin' Man - Eau de Toilette (Cologne)
+  GONE: Ramblin' Man - Bath Soap
+  GONE: Varen - Eau de Toilette (Cologne)
+  GONE: Vanilla Sandalwood - Post-Shave Balm
+  GONE: Duchess - Bath Soap
+  GONE: Duke - Bath Soap
+  GONE: Mosquito Repellent - Essential Oil Blend
+  GONE: Frost Drops - Menthol Additive
+  GONE: Pumpkin Spice - Shampoo Bar
+  GONE: Hot Apple Cider - Shampoo Bar
+  GONE: Refined Shea Butter
+  GONE: Collapsible Silicone Shaving Bowl
+  GONE: Almond Creme - Body Butter
+  GONE: Arkadia - Body Butter
+  GONE: Baker Street - Beard Balm
+  GONE: Barbershop - Beard Balm
+  GONE: Coniferous - Beard Balm
+  GONE: Executive Man - Beard Balm
+  GONE: Haverford - Beard Balm
+  GONE: Bay Rum - Beard Balm
+  GONE: Mountain Man - Beard Balm
+  GONE: Ozark Mountain - Beard Balm
+  GONE: Piacenza - Beard Balm
+  GONE: Sharp Dressed Man - Beard Balm
+  GONE: Stirling Gentleman - Beard Balm
+  GONE: Unscented - Beard Balm
+  GONE: Guitar Picks - 5 pack
+  GONE: Deton-8 - Eau de Toilette (Cologne)
+  GONE: Stirling Green - Eau de Toilette (Cologne)
+  GONE: Electric Sheep - Post-Shave Balm
+  GONE: Yupoong Classics Trucker Snapback Hat - Black/White
+  GONE: Flexfit 110 Snapback Hat - Charcoal/White
+  GONE: Flexfit 110 Snapback Hat - Navy/White
+  GONE: Flexfit Fitted Trucker Hat - Heather/White
+  GONE: Premium Leather Razor/Blade Case - Caramel
+  GONE: Premium Leather Razor/Blade Case - Burgundy
+  GONE: Premium Leather Razor/Blade Case - Milk Chocolate
+  GONE: Evie - Shave Soap
+  GONE: Evie - Body Lotion
+  GONE: Evie - Body Butter
+  GONE: Evie - Eau de Toilette (Cologne)
+  GONE: Evie - Shampoo Bar
+  GONE: Queen of Hearts - Eau de Toilette (Cologne)
+  GONE: Queen of Hearts - Body Butter
+  GONE: Queen of Hearts - Body Lotion
+  GONE: Queen of Hearts - Shampoo Bar
+  GONE: Queen of Hearts - Shave Soap
+  GONE: Pink Clay - Facial Soap
+  GONE: Duke - Aftershave Splash
+  GONE: Duke - Eau de Toilette (Cologne)
+  GONE: Duchess - Eau de Toilette (Cologne)
+  GONE: Duke - Shave Soap
+  GONE: Duke - Shampoo Bar
+  GONE: Duke - Post-Shave Balm
+  GONE: Duchess - Shampoo Bar
+  GONE: Duchess - Shave Soap
+  GONE: Duchess - Body Lotion
+  GONE: Duchess - Body Butter
+  GONE: Triumph - Eau de Toilette (Cologne)
+  GONE: Haverford - Body Lotion
+  GONE: Water-Resistant Canvas/Premium Leather - Dopp Kit
+  GONE: Multicam /Premium Leather - Dopp Kit
+  GONE: Autumn Glory - Eau de Toilette (Cologne)
+  GONE: Triumph - Beard Balm
+  GONE: Deep Blue Sea - Beard Balm
+  GONE: Deep Blue Sea - Body Lotion
+  GONE: Ramblin' Man - Body Lotion
+  GONE: Almond Creme - Shampoo Bar
+  GONE: Sandpiper - Shampoo Bar
+  GONE: Bay Rum - Shampoo Bar
+  GONE: Margaritas in the Arctic - Beard Balm
+  GONE: Arkadia - Beard Balm
+  GONE: Sandpiper - Beard Balm
+  GONE: Bergamot Lavender - Beard Balm
+  GONE: Eucalyptus Mint Witch Hazel & Aloe
+  GONE: Gin & Tonic Witch Hazel & Aloe
+  GONE: Electric Sheep Witch Hazel & Aloe
+  GONE: Margaritas in the Arctic - Beard & Pre-Shave Oil
+  GONE: Deep Blue Sea - Shampoo Bar
+  GONE: Evie - Aftershave Splash
+  GONE: Queen of Hearts - Aftershave Splash
+  GONE: Witchy Woman - Aftershave Splash
+  GONE: Duchess - Aftershave Splash
+  GONE: Colombia - Coffee
+  GONE: Gingerbread Man - Bath Soap
+  GONE: Chestnuts Roasting - Bath Soap
+  GONE: Ceramic Shaving Mug
+  GONE: Vanilla Sandalwood - Shampoo Bar
+  GONE: Beanie - Heather
+  GONE: Beanie - Black
+  GONE: Beanie - Charcoal
+  GONE: Christmas Eve - Eau de Toilette (Cologne)
+  GONE: Christmas Eve - Beard & Pre-Shave Oil
+  GONE: 4oz Sample Bags of Coffee (3-Pack)
+  GONE: Tanzania - Coffee
+  GONE: Alighieri - Bath Soap
+  GONE: Ski Lodge - Bath Soap
+  GONE: Alighieri - Eau de Toilette (Cologne)
+  GONE: Evergreen Forest - Eau de Toilette (Cologne)
+  GONE: Scarn  - Eau de Toilette (Cologne)
+  GONE: Kenya (Espresso) - Coffee
+  GONE: Costa Rica - Coffee
+  GONE: Feather Razor Blades (1 Pack of 5 Blades)
+  GONE: Scots Pine - Post-Shave Balm
+  GONE: Campania - Bath Soap
+  GONE: Haverford - Body Butter
+  GONE: Campania - Body Butter
+  GONE: Campania - Aftershave Splash
+  GONE: Campania - Eau de Toilette (Cologne)
+  GONE: Campania - Shave Soap
+  GONE: Campania - Post-Shave Balm
+  GONE: Campania - Shampoo Bar
+  GONE: Campania - Body Lotion
+  GONE: Papua New Guinea - Coffee
+  GONE: Beard Balm - Sample Pack of 3 (1/2oz Jars)
+  GONE: Deton-8 - Aftershave Splash
+  GONE: Deton-8 - Shave Soap
+  GONE: Deton-8 - Post-Shave Balm
+  GONE: Deton-8 - Shampoo Bar
+  GONE: British Leather - Post-Shave Balm
+  GONE: Pumpkin Spice - Post-Shave Balm
+  GONE: Hot Apple Cider - Post-Shave Balm
+  GONE: Beanie - Navy
+  GONE: All Leather - Dopp Kit
+  GONE: Candy Cane - Aftershave Splash
+  GONE: Candy Cane - Post-Shave Balm
+  GONE: Candy Cane - Shave Soap
+  GONE: Autumn Glory - Candle
+  GONE: Campania - Candle
+  GONE: Candy Cane - Candle
+  GONE: Candy Cane - Shampoo Bar
+  GONE: Christmas Eve - Candle
+  GONE: Haverford - Candle
+  GONE: Hot Apple Cider - Candle
+  GONE: Ozark Mountain - Candle
+  GONE: Pumpkin Spice - Candle
+  GONE: Breakfast Blend - Coffee
+  GONE: Carmichael - Bath Soap
+  GONE: Carmichael - Eau de Toilette (Cologne)
+  GONE: Oro Valley - Eau de Toilette (Cologne)
+  GONE: Light-ish Red - Eau de Toilette (Cologne)
+  GONE: Oro Valley - Bath Soap
+  GONE: Lip Scrub
+  GONE: Autumn Glory - Wax Melt
+  GONE: Christmas Eve - Wax Melt
+  GONE: Haverford - Wax Melt
+  GONE: Ski Lodge - Wax Melt
+  GONE: Ozark Mountain - Wax Melt
+  GONE: Hot Apple Cider - Wax Melt
+  GONE: Chestnuts Roasting - Wax Melt
+  GONE: Evergreen Forest - Aftershave Splash
+  GONE: Evergreen Forest - Shave Soap
+  GONE: Bergamot Lavender - Wax Melt
+  GONE: Candy Cane - Wax Melt
+  GONE: Deep Blue Sea - Wax Melt
+  GONE: Evergreen Forest - Wax Melt
+  GONE: Mountain Man - Wax Melt
+  GONE: Sandpiper - Wax Melt
+  GONE: Evergreen Forest - Post-Shave Balm
+  GONE: E-Gift Card
+  GONE: Electric Sheep - Wax Melt
+  GONE: Decaf (EA) - Coffee
+  GONE: Half-Caf - Coffee
+  GONE: House Blend - Coffee
+  GONE: Glacial Unscented - Pre-Shave Soap
+  GONE: Black Cherry - Wax Melt
+  GONE: Premium Leather Case - Chocolate
+  GONE: Premium Leather Case - Caramel
+  GONE: Premium Leather Case - Burgundy
+  GONE: Sweet Pecan - Bath Soap
+  GONE: Burgundy - Bath Soap
+  GONE: Burgundy - Wax Melt
+  GONE: Burgundy - Candle
+  GONE: Pumpkin Spice - Wax Melt
+  GONE: Sweet Pecan - Wax Melt
+  GONE: Deton-8 - Wax Melt
+  GONE: Sweet Pecan - Candle
+  GONE: Deton-8 - Candle
+  GONE: Evergreen Forest - Candle
+  GONE: Ski Lodge - Candle
+  GONE: Chestnuts Roasting - Candle
+  GONE: Executive Slim (Black) - Coffee Mug
+  GONE: Arkadia - Solid Cologne Tin
+  GONE: Ozark Mountain - Solid Cologne Tin
+  GONE: Candy Cane - Body Lotion
+  GONE: Bonafide - Bath Soap
+  GONE: Oud Sigma - Bath Soap
+  GONE: Stirling Black - Bath Soap
+  GONE: Bonafide - Eau de Toilette (Cologne)
+  GONE: Mediterranean Man - Eau de Toilette (Cologne)
+  GONE: Oud Sigma - Eau de Toilette (Cologne)
+  GONE: SB-129 - Eau de Toilette (Cologne)
+  GONE: Stirling Black - Eau de Toilette (Cologne)
+  GONE: Campania - Beard & Pre-Shave Oil
+  GONE: Campania - Wax Melt
+  GONE: Almond Creme - Wax Melt
+  GONE: Witchy Woman - Wax Melt
+  GONE: Black Cherry - Candle
+  GONE: Almond Creme - Candle
+  GONE: Bergamot Lavender - Candle
+  GONE: Witchy Woman - Candle
+  GONE: Ladies Stirling Logo Short-Sleeve T-Shirt
+  GONE: Bonafide - Candle
+  GONE: Oud Sigma - Candle
+  GONE: Stirling Black - Candle
+  GONE: Bonafide - Wax Melt
+  GONE: Oud Sigma - Wax Melt
+  GONE: Stirling Black - Wax Melt
+  GONE: Mountain Man - Candle
+  GONE: Deep Blue Sea - Candle
+  GONE: Sandpiper - Candle
+  GONE: The Latte (Black) - Coffee Mug
+  GONE: Long Leather Wallet w/ Chain (Brass & Red)
+  GONE: Long Leather Wallet w/ Chain (Brass & Brown)
+  GONE: Long Leather Wallet w/ Chain (Silver & Brown)
+  GONE: Long Leather Wallet w/ Chain (Silver & Red)
+  GONE: Bi-Fold Wallet (Red Threading)
+  GONE: Bi-Fold Wallet (Brown Threading)
+  GONE: Flap Wallet (Brown Threading)
+  GONE: Flap Wallet (Red Threading)
+  GONE: Card Wallet (Red Threading)
+  GONE: Card Wallet (Brown Threading)
+  GONE: Alighieri - Shave Soap
+  GONE: Alighieri - Aftershave Splash
+  GONE: Alighieri - Post-Shave Balm
+  GONE: Alighieri - Body Butter
+  GONE: Alighieri - Shampoo Bar
+  GONE: Alighieri - Wax Melt
+  GONE: Alighieri - Candle
+  GONE: Alighieri - Body Lotion
+  GONE: Oro Valley - Wax Melt
+  GONE: Oro Valley - Shampoo Bar
+  GONE: Oro Valley - Shave Soap
+  GONE: Oro Valley - Body Butter
+  GONE: Oro Valley - Body Lotion
+  GONE: Oro Valley - Post-Shave Balm
+  GONE: Oro Valley - Aftershave Splash
+  GONE: Oro Valley - Candle
+  GONE: Coniferous - Shampoo Bar
+  GONE: Hot Apple Cider - Body Lotion
+  GONE: Witch Hazel & Aloe Samples (Pack of 3)
+  GONE: British Leather - Wax Melt
+  GONE: Gatlinburg - Wax Melt
+  GONE: British Leather - Candle
+  GONE: Ethiopia - Coffee
+  GONE: Candy Cane - Conditioner Bar
+  GONE: Christmas Eve - Conditioner Bar
+  GONE: Christmas Eve - Beard Balm
+  GONE: Alighieri - Beard & Pre-Shave Oil
+  GONE: Deton-8 - Beard & Pre-Shave Oil
+  GONE: Oro Valley - Beard & Pre-Shave Oil
+  GONE: Sandalwood - Beard & Pre-Shave Oil
+  GONE: Alighieri - Beard Balm
+  GONE: Autumn Glory - Beard Balm
+  GONE: Campania - Beard Balm
+  GONE: Deton-8 - Beard Balm
+  GONE: Oro Valley - Beard Balm
+  GONE: Sandalwood - Beard Balm
+  GONE: Cedarwood & Fir - Heel & Palm Balm
+  GONE: Citron - Heel & Palm Balm
+  GONE: Campania - Solid Cologne Tin
+  GONE: Alighieri - Conditioner Bar
+  GONE: Almond Creme - Conditioner Bar
+  GONE: Arkadia - Conditioner Bar
+  GONE: Autumn Glory - Conditioner Bar
+  GONE: Baker Street - Conditioner Bar
+  GONE: Barbershop - Conditioner Bar
+  GONE: Bay Rum - Conditioner Bar
+  GONE: Bergamot Lavender - Conditioner Bar
+  GONE: Campania - Conditioner Bar
+  GONE: Coniferous - Conditioner Bar
+  GONE: Deton-8 - Conditioner Bar
+  GONE: Deep Blue Sea - Conditioner Bar
+  GONE: Duchess - Conditioner Bar
+  GONE: Duke - Conditioner Bar
+  GONE: Evie - Conditioner Bar
+  GONE: Executive Man - Conditioner Bar
+  GONE: Glacial Lemon Chill - Conditioner Bar
+  GONE: Haverford - Conditioner Bar
+  GONE: Hot Apple Cider - Conditioner Bar
+  GONE: Margaritas in the Arctic - Conditioner Bar
+  GONE: Mountain Man - Conditioner Bar
+  GONE: Orange Chill - Conditioner Bar
+  GONE: Oro Valley - Conditioner Bar
+  GONE: Ozark Mountain - Conditioner Bar
+  GONE: Piacenza - Conditioner Bar
+  GONE: Pumpkin Spice - Conditioner Bar
+  GONE: Queen of Hearts - Conditioner Bar
+  GONE: Ramblin' Man - Conditioner Bar
+  GONE: Rosemary Mint - Conditioner Bar
+  GONE: Sandalwood - Conditioner Bar
+  GONE: Sandpiper - Conditioner Bar
+  GONE: Sharp Dressed Man - Conditioner Bar
+  GONE: Tea Tree - Conditioner Bar
+  GONE: Unscented - Conditioner Bar
+  GONE: Vanilla Sandalwood - Conditioner Bar
+  GONE: Witchy Woman - Conditioner Bar
+  GONE: Sandalwood - Shampoo Bar
+  GONE: Ramblin' Man - Beard Balm
+  GONE: Friends to the End - Aftershave Splash
+  GONE: Friends to the End - Shave Soap Jar
+  GONE: Friends to the End - Post-Shave Balm
+  GONE: Friends to the End - Bath Soap
+  GONE: Friends to the End - 50ml Eau de Toilette (Cologne)
+  GONE: Arlen - Eau de Toilette (Cologne)
+  GONE: Outdoor Man - Eau de Toilette (Cologne)
+  GONE: Arance Mandarini - Eau de Toilette (Cologne)
+  GONE: Gingerbread Man - Candle
+  GONE: Zenith Boar Brush - 31mm x 50mm
+  GONE: Zenith Boar Brush - 28mm x 46mm
+  GONE: Gingerbread Man - Wax Melt
+  GONE: Stirling Green - Beard Balm
+  GONE: The Fresher - Solid Cologne Tin
+  GONE: The Fresher - Beard Balm
+  GONE: Light-ish Red - Beard Balm
+  GONE: Island Man - Beard Balm
+  GONE: The Fresher - Eau de Toilette (Cologne)
+  GONE: West Indies Lime - Eau de Toilette (Cologne)
+  GONE: West Indies Lime - Beard Balm
+  GONE: Evie - Candle
+  GONE: Queen of Hearts - Candle
+  GONE: Eucalyptus Mint - Candle
+  GONE: Electric Sheep - Candle
+  GONE: Evie - Wax Melt
+  GONE: Queen of Hearts - Wax Melt
+  GONE: Eucalyptus Mint - Wax Melt
+  GONE: Stirling Black - Aftershave Splash
+  GONE: Stirling Black - Beard & Pre-Shave Oil
+  GONE: Stirling Black - Conditioner Bar
+  GONE: Stirling Black - Post-Shave Balm
+  GONE: Stirling Black - Shampoo Bar
+  GONE: Stirling Black - Shave Soap
+  GONE: Stirling Black - Beard Balm
+  GONE: Mediterranean Man - Beard Balm
+  GONE: Lime Witch Hazel & Aloe
+  GONE: Lemongrass Witch Hazel & Aloe
+  GONE: Carmichael - Aftershave Splash
+  GONE: Oud Sigma - Aftershave Splash
+  GONE: Carmichael - Beard & Pre-Shave Oil
+  GONE: Oud Sigma - Beard & Pre-Shave Oil
+  GONE: Carmichael - Beard Balm
+  GONE: Oud Sigma - Beard Balm
+  GONE: Carmichael - Candle
+  GONE: Carmichael - Conditioner Bar
+  GONE: Oud Sigma - Conditioner Bar
+  GONE: Carmichael - Post-Shave Balm
+  GONE: Oud Sigma - Post-Shave Balm
+  GONE: Carmichael - Shampoo Bar
+  GONE: Oud Sigma - Shampoo Bar
+  GONE: Carmichael - Shave Soap
+  GONE: Oud Sigma - Shave Soap
+  GONE: Carmichael - Wax Melt
+  GONE: Bonafide - Aftershave Splash
+  GONE: Bonafide - Beard & Pre-Shave Oil
+  GONE: Bonafide - Conditioner Bar
+  GONE: Bonafide - Post-Shave Balm
+  GONE: Bonafide - Shampoo Bar
+  GONE: Bonafide - Shave Soap
+  GONE: Bonafide - Beard Balm
+  GONE: Apple Waffle - Bath Soap
+  GONE: Bourbon Pumpkin - Bath Soap
+  GONE: Breakfast Blend - Coffee K-Cups
+  GONE: Colombia - Coffee K-Cups
+  GONE: House Blend - Coffee K-Cups
+  GONE: Cool Blue - Eau de Toilette (Cologne)
+  GONE: Cool Blue - Bath Soap
+  GONE: Cool Blue - Post-Shave Balm
+  GONE: Stirling Clubman - Aftershave Splash
+  GONE: Stirling Clubman - Shave Soap
+  GONE: Stirling Clubman - Post-Shave Balm
+  GONE: Stirling Clubman - Bath Soap
+  GONE: Stirling Clubman - Eau de Toilette (Cologne)
+  GONE: Stirling Clubman - Conditioner Bar
+  GONE: Stirling Clubman - Shampoo Bar
+  GONE: Orange Chill - Body Lotion
+  GONE: Ozark Mountain - Body Butter
+  GONE: I, Rich Moose - Shampoo Bar
+  GONE: I, Rich Moose - Conditioner Bar
+  GONE: I, Rich Moose - Aftershave Splash
+  GONE: I, Rich Moose - Shave Soap
+  GONE: I, Rich Moose - Post-Shave Balm
+  GONE: I, Rich Moose - Bath Soap
+  GONE: I, Rich Moose - Eau de Toilette (Cologne)
+  GONE: Deep Blue Sea - Body Butter
+  GONE: Praia - Eau de Toilette (Cologne)
+  GONE: Almost Heaven - Aftershave Splash
+  GONE: Almost Heaven - Post-Shave Balm
+  GONE: Almost Heaven - Eau de Toilette (Cologne)
+  GONE: Bonafide - Body Lotion
+  GONE: Gingerbread Man - Body Butter
+  GONE: Gingerbread Man - Body Lotion
+  GONE: Eggnog - Aftershave Splash
+  GONE: Gingerbread Man - Aftershave Splash
+  GONE: Eggnog - Shave Soap
+  GONE: Gingerbread Man - Shave Soap
+  GONE: Gingerbread Man - Post-Shave Balm
+  GONE: Apple Waffle - Candle
+  GONE: Bourbon Pumpkin - Candle
+  GONE: Apple Waffle - Wax Melt
+  GONE: Bourbon Pumpkin - Wax Melt
+  GONE: Eau de Toilette (Cologne) Sample Pack of 5 (5ml Bottles)
+  GONE: Livonia - Aftershave Splash (2oz)
+  GONE: Regency Man - Aftershave Splash (2oz)
+  GONE: Alighieri - Solid Cologne Jar
+  GONE: Arkadia - Solid Cologne Jar
+  GONE: Baker Street - Solid Cologne Jar
+  GONE: Barbershop - Solid Cologne Jar
+  GONE: Bay Rum - Solid Cologne Jar
+  GONE: Bonafide - Solid Cologne Jar
+  GONE: Campania - Solid Cologne Jar
+  GONE: Carmichael - Solid Cologne Jar
+  GONE: Deep Blue Sea - Solid Cologne Jar
+  GONE: Executive Man - Solid Cologne Jar
+  GONE: Friends to the End - Solid Cologne Jar
+  GONE: Haverford - Solid Cologne Jar
+  GONE: Island Man - Solid Cologne Jar
+  GONE: Light-ish Red - Solid Cologne Jar
+  GONE: Mediterranean Man - Solid Cologne Jar
+  GONE: Mountain Man - Solid Cologne Jar
+  GONE: Oro Valley - Solid Cologne Jar
+  GONE: Oud Sigma - Solid Cologne Jar
+  GONE: Ozark Mountain - Solid Cologne Jar
+  GONE: Piacenza - Solid Cologne Jar
+  GONE: Ramblin' Man - Solid Cologne Jar
+  GONE: Sandpiper - Solid Cologne Jar
+  GONE: Scarn - Solid Cologne Jar
+  GONE: Sharp Dressed Man - Solid Cologne Jar
+  GONE: Stirling Black - Solid Cologne Jar
+  GONE: Stirling Gentleman - Solid Cologne Jar
+  GONE: Stirling Green - Solid Cologne Jar
+  GONE: Stirling Spice - Solid Cologne Jar
+  GONE: The Fresher - Solid Cologne Jar
+  GONE: Triumph - Solid Cologne Jar
+  GONE: West Indies Lime - Solid Cologne Jar
+  GONE: Christmas Eve - Solid Cologne Jar
+  GONE: Deton-8 - Solid Cologne Jar
+  GONE: Duke - Solid Cologne Jar
+  GONE: Arance Mandarini - Solid Cologne Jar
+  GONE: Stirling Clubman - Solid Cologne Jar
+  GONE: Bergamot Lavender - Solid Cologne Jar
+  GONE: Outdoor Man - Solid Cologne Jar
+  GONE: I, Rich Moose - Solid Cologne Jar
+  GONE: Arlen - Solid Cologne Jar
+  GONE: Coniferous - Solid Cologne Jar
+  GONE: The Replicant - Synthetic Shave Brush
+  GONE: Stirling Black - Body Lotion
+  GONE: Coniferous - Body Lotion
+  GONE: Stirling Clubman - Body Lotion
+  GONE: Stirling Spice - Body Lotion
+  GONE: I, Rich Moose - Body Lotion
+  GONE: Eucalyptus Mint - Body Lotion
+  GONE: Not Quite Heaven - Bath Soap
+  GONE: Bay Rum - Body Lotion
+  GONE: Stirling Spice - Shampoo Bar
+  GONE: Stirling Spice - Conditioner Bar
+  GONE: Cool Blue - Body Butter
+  GONE: Cool Blue - Body Lotion
+  GONE: Cool Blue - Shampoo Bar
+  GONE: Cool Blue - Conditioner Bar
+  GONE: Cool Blue - Aftershave Splash
+  GONE: Cool Blue - Shave Soap
+  GONE: Cool Blue - Beard & Pre-Shave Oil
+  GONE: Duke - Beard & Pre-Shave Oil
+  GONE: I, Rich Moose - Beard & Pre-Shave Oil
+  GONE: Friends to the End - Beard & Pre-Shave Oil
+  GONE: Stirling Clubman - Beard & Pre-Shave Oil
+  GONE: Sandalwood - Solid Cologne Jar
+  GONE: British Leather - Beard Balm
+  GONE: Cool Blue - Beard Balm
+  GONE: Duke - Beard Balm
+  GONE: Friends to the End - Beard Balm
+  GONE: I, Rich Moose - Beard Balm
+  GONE: Outdoor Man - Beard Balm
+  GONE: Stirling Clubman - Beard Balm
+  GONE: Stirling Spice - Beard Balm
+  GONE: Pumpkin Spice - Body Butter
+  GONE: Carmichael - Body Lotion
+  GONE: British Leather - Beard & Pre-Shave Oil
+  GONE: Ski Lodge - Aftershave Splash
+  GONE: Ski Lodge - Shave Soap
+  GONE: Arlen - Beard Balm
+  GONE: Liguria - Eau de Toilette (Cologne)
+  GONE: Peffercorn - Eau de Toilette (Cologne)
+  GONE: Verbena - Eau de Toilette (Cologne)
+  GONE: Yue - Eau de Toilette (Cologne)
+  GONE: Mellon - Eau de Toilette (Cologne)
+  GONE: Goron Spice - Eau de Toilette (Cologne)
+  GONE: Brutish - Eau de Toilette (Cologne)
+  GONE: Senescence - Eau de Toilette (Cologne)
+  GONE: Rejuvenation - Eau de Toilette (Cologne)
+  GONE: Liguria - Aftershave Splash (2oz)
+  GONE: Peffercorn - Aftershave Splash (2oz)
+  GONE: Verbena - Aftershave Splash (2oz)
+  GONE: Yue - Aftershave Splash (2oz)
+  GONE: Mellon - Aftershave Splash (2oz)
+  GONE: Goron Spice - Aftershave Splash (2oz)
+  GONE: Brutish - Aftershave Splash (2oz)
+  GONE: Senescence - Aftershave Splash (2oz)
+  GONE: Rejuvenation - Aftershave Splash (2oz)
+  GONE: Liguria - Bath Soap
+  GONE: Peffercorn - Bath Soap
+  GONE: Verbena - Bath Soap
+  GONE: Yue - Bath Soap
+  GONE: Mellon - Bath Soap
+  GONE: Goron Spice - Bath Soap
+  GONE: Brutish - Bath Soap
+  GONE: Senescence - Bath Soap
+  GONE: Rejuvenation - Bath Soap
+  GONE: Liguria - Post-Shave Balm
+  GONE: Peffercorn - Post-Shave Balm
+  GONE: Verbena - Post-Shave Balm
+  GONE: Yue - Post-Shave Balm
+  GONE: Mellon - Post-Shave Balm
+  GONE: Goron Spice - Post-Shave Balm
+  GONE: Brutish - Post-Shave Balm
+  GONE: Senescence - Post-Shave Balm
+  GONE: Rejuvenation - Post-Shave Balm
+  GONE: Liguria - Shave Soap (3oz)
+  GONE: Peffercorn - Shave Soap (3oz)
+  GONE: Verbena - Shave Soap (3oz)
+  GONE: Yue - Shave Soap (3oz)
+  GONE: Mellon - Shave Soap (3oz)
+  GONE: Goron Spice - Shave Soap (3oz)
+  GONE: Brutish - Shave Soap (3oz)
+  GONE: Senescence - Shave Soap (3oz)
+  GONE: Rejuvenation - Shave Soap (3oz)
+  GONE: Beanie - Spruce
+  GONE: Flexfit Fitted Trucker Hat - Dark Heather/Black
+  GONE: Flexfit Fitted Trucker Hat - Dark Heather/White
+  GONE: Yupoong Classics Trucker Snapback Hat - Heather/White
+  GONE: Yupoong Classics Trucker Snapback Hat - Navy/White
+  GONE: Yupoong Classics Trucker Snapback Hat - Heather/Black
+  BM SPOT: Shaving Soap Sample: Spice | avail False | price 3.99
+  BM SPOT: Shaving Soap Sample: Seville | avail False | price 3.99
+  BM SPOT: Spice Aftershave Balm | avail True | price 21.99
+  BM SPOT: Lavanille Aftershave Balm | avail True | price 21.99
+  BM SPOT: Seville Aftershave Balm | avail True | price 21.99
+  BM SPOT: Hand & Body Soap: Lavanille | avail True | price 9.99
+  BM SPOT: Hand & Body Soap: Spice | avail True | price 9.99
+  BM SPOT: Hand & Body Soap: Seville | avail False | price 9.99
+  BM SPOT: Shaving Soap Sample: Lavanille | avail True | price 3.99
+  BM SPOT: Lavanille Eau de Toilette, 50 ml | avail False | price 49.99
+  BM SPOT: Spice Eau de Toilette, 50 ml | avail True | price 49.99
+  BM SPOT: Seville Eau de Toilette, 50 ml | avail True | price 49.99
+  BM SPOT: Ubrique Aftershave Splash | avail True | price 24.99
+  BM SPOT: Seville Aftershave Splash | avail False | price 24.99
+  BM SPOT: Spice Aftershave Splash | avail False | price 24.99
+  BM SPOT: Lavanille Aftershave Splash | avail True | price 24.99
+  BM SPOT: Spice Shaving Soap | avail False | price 24.99
+  BM SPOT: Lavanille Shaving Soap | avail False | price 24.99
+  BM SPOT: Seville Shaving Soap | avail False | price 24.99
+  CL: Lost Valley Eau de Toilette | avail True
+  CL: Envoi Eau de Toilette - To Be Discontinued | avail True
+  CL: Can't Stand the Rain Eau de Toilette - To Be Discontinued | avail True
+  CL: Treget Eau de Toilette | avail True
+  CL: Sunrise on LaSalle Eau de Toilette - To Be Discontinued | avail True
+  CL: Confluence Eau de Toilette | avail True
+  CL: La Petite Prairie Eau de Toilette | avail True
+  CL: Gift Card | avail True
+  CL: Weinstrasse Eau de Toilette | avail True
+  CL: Rose Santal Eau de Toilette | avail True
+  CL: Fragrance Sampler Set | avail True
+  CL: Admiral Eau de Toilette - To Be Discontinued | avail True

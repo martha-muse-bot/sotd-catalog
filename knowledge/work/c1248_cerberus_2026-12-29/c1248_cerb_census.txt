@@ -1,0 +1,22 @@
+FIELD HITS: {'notes': 610, 'soap': 610, 'aftershave': 821, 'fragrance': 714, 'brush': 3}
+
+notes: sotd_2021_full.json nonsenseofsight 2021-06-02
+  ..."challenge. A mix of two or more soaps to create a ... um... Cerberus style monster lather. But I've really enjoyed the more lyrical suggesti"
+
+soap: sotd_2021_full.json PigeonMuffin 2021-08-19
+  ...'[House of Mammoth/Declaration Grooming - Cerberus](https://trythatsoap.com/collection/2606/?product_type=soap)'
+
+aftershave: sotd_2021_full.json PigeonMuffin 2021-08-19
+  ...'[House of Mammoth/Noble Otter - Cerberus](https://trythatsoap.com/collection/2606/?product_type=aftershave)'
+
+fragrance: sotd_2021_full.json PigeonMuffin 2021-08-19
+  ...'[House of Mammoth/Declaration Grooming - Cerberus](https://trythatsoap.com/collection/2606/?product_type=eaudeparfum) | 1'
+
+brush: sotd_2023_full.json Crossan1983 2023-07-21
+  ...'Declaration Grooming - Cerberus Fougere B15'
+
+--- brush-field rows ---
+  sotd_2023_full.json Crossan1983 2023-07-21: 'Declaration Grooming - Cerberus Fougere B15'
+  sotd_2024_full.json Scorpio93x 2024-03-15: 'DG Cerberus Fougere - 28mm B15'
+  sotd_2024_full.json Scorpio93x 2024-03-29: 'DG cerberus fougere 28mm'
+brush-field total: 3

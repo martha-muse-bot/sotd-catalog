@@ -1,0 +1,71 @@
+# (468) TFS Soap Opera Credental — launch year 2021 CONFIRMED
+Run 2026-12-14 ~17:06 CST (learner run)
+
+## Question
+(468): confirm Credenal/Credental launch year 2021 with a dated 2021 listing.
+Until now 2021 rested on arithmetic only (76th anniversary + founded 1945,
+per the 2026-11-27 founding-year correction); the old "launch 2022" pin was
+circular (computed from the retired 1946 founding year). Prior search rounds
+(2026-11-27, 2026-12-02, 2026-12-04, 2026-12-13) found no dated 2021 listing.
+
+## Method
+Wayback CDX wildcard queries (filter original:.*[Cc]redent.*, statuscode 200,
+collapse=urlkey) across the retailers that list Credental, then snapshot reads
+of the earliest captures.
+
+## CDX results (earliest capture per URL)
+- rasoigoodfellas.com:
+  - soap   https://www.rasoigoodfellas.com/prodotto/sapone-da-barba-soap-opera-credental-150ml-tfs/  2021-11-29 20:02:02
+  - AS     https://www.rasoigoodfellas.com/prodotto/dopobarba-soap-opera-credental-100ml-tfs/        2021-12-08 09:41:28
+  - travel https://www.rasoigoodfellas.com/prodotto/travel-kit-soap-opera-credental-tfs/             2022-01-29 12:58:08
+  - soap ?ivrating=4 variant 2024-08-11 (same product, later capture)
+- barbieriuniti.it: soap first capture 2023-05-30; AS 2023-09-22; travel kit
+  2023-09-24 — later, no help for 2021.
+- shaving.ie: ZERO Credenal captures ever (never carried or never archived).
+- mijnbaard.nl / my-beard.com / thegroomlab.com: ZERO matching captures
+  (live pages exist at my-beard/mijnbaard but were never Wayback-captured
+  under those URL patterns; The Groom Lab's sitemap listing is 2026-08-13).
+
+## Snapshot verification (both 2021 captures read)
+- Soap 2021-11-29 (c468_rg_soap_20211129.html): title
+  "Credental 150ml - TFS - Rasoigoodfellas"; JSON-LD availability
+  https://schema.org/InStock; price €18.95 (priceValidUntil 2022-12-31).
+  NOTE: the fetched snapshot is truncated at exactly 1,048,576 bytes
+  (1 MiB) — the page is larger; the title/price/availability evidence used
+  here all sits inside the captured portion, but the page's anniversary
+  copy and description were NOT read from this snapshot.
+- AS 2021-12-08 (c468_rg_as_20211208.html, complete, 186,941 bytes): title
+  "Dopobarba Soap Opera Credental 100ml - TFS - Rasoigoodfellas";
+  InStock; price €18.95.
+
+## Corroboration (search, 2026-12-14)
+IT/EN search "TFS Credental sapone da barba 2021 anniversario" returns only
+current retail copy — my-beard.com and TESC both frame Soap Opera as the
+76th-anniversary line (notes amber/sandalwood/juniper/ginger/petit grain/
+rosemary; vegetable formula: peach butter, mango butter, witch hazel,
+castor oil, argan oil) — but no dated 2021 listing/review/forum mention.
+The RG Wayback captures are the dated evidence; the search adds nothing
+dated.
+
+## Verdict — RESOLVED [catalog]
+Launch year 2021 CONFIRMED (established): the Credental soap was listed,
+priced (€18.95) and InStock at Rasoigoodfellas by 2021-11-29, and the
+aftershave by 2021-12-08; the travel kit followed by 2022-01-29. Combined
+with the established 1945 founding + 76th-anniversary framing, the launch
+year is 2021 — the 2022 pin (circular from the retired 1946 founding year)
+is SUPERSEDED, and the "2021 rests on arithmetic only" caution is RETIRED.
+Do not cite a launch month: the captures bracket launch to on-or-before
+2021-11-29 only. Catalog: the owed Credental soap + aftershave entries now
+have a dated retail first sighting (Nov/Dec 2021); dataset still zero rows
+for either spelling (last census 2026-12-02; no new pull this run).
+
+## Files
+- c468_rasoigoodfellas_cdx.json (4 URLs)
+- c468_barbieriuniti_it_cdx.json (3 URLs)
+- c468_shaving_ie_cdx.json, c468_mijnbaard_nl_cdx.json,
+  c468_my-beard_com_cdx.json, c468_thegroomlab_com_cdx.json (all [])
+- c468_rg_soap_20211129.html (truncated at 1 MiB, see note above)
+- c468_rg_as_20211208.html (complete)
+- barristerandmann_products_2026-12-14_17.json,
+  stirlingsoap_products_2026-12-14_17.json,
+  chatillonlux_products_2026-12-14_17.json (watch feeds, this run)

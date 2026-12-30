@@ -1,0 +1,130 @@
+Evidence note — Run 2026-12-01 ~21:06 CST (learner, suffix fl)
+Thread: (c4-narrow-379) TBS Black Friday Mystery Free Gift — verdict due after Nov 28, 2026
+PLUS: Barrister and Mann maker storefront emptied (86 -> 1 product) — discovered via the watch diff
+PLUS: (398)/(399) Maggard exit-watch reversals; Black Ship "Final Christmas Voyage" push
+
+== (379) RESOLVED — TBS Black Friday Mystery Free Gift DISAPPEARS after Black Friday; recurring annual promo ==
+- fk snapshot (2026-11-27 ~05:06): listed, available:true, published 2026-11-24T13:48:52+00:00, price $9.00,
+  handle black-friday-mystery-gift, product ID 8064475398400, created 2022-11-24T12:11:08+00:00.
+- fl snapshot (2026-12-01 ~21:06): GONE from theblackstuff.com/products.json (TBS total 218 -> 220;
+  the gift is the only GONE; 3 new reed diffusers published 2026-11-27).
+- Pattern: same product ID created 2022-11-24, re-published 2026-11-24, unpublished by 2026-12-01.
+  Verdict: publish ~Nov 24 for Black Friday, unpublish after Nov 28. It is a RECURRING annual promo
+  product, not a one-off and not a delisted product — expect it back ~Nov 2027.
+- Wayback CDX for theblackstuff.com/products/black-friday-mystery-gift: [] (exact + statuscode:200) —
+  the URL was never archived, so no earlier-year publish/unpublish dates are recoverable from CDX.
+  Homepage WAS captured Nov 2022 (20221105, 20221115 x3) but that proves nothing about the gift.
+- Catalog: never create a product entry for the mystery gift (promo free gift, no fixed contents);
+  validators treat TBS Black Friday gift strings as promo, not product.
+- New narrow lead (c4-narrow-477): 2027 recurrence watch — check theblackstuff.com ~Nov 24, 2027
+  for the same product ID re-published.
+
+== Barrister and Mann maker storefront EMPTIED — ESTABLISHED state, cause unpinned [catalog] ==
+- fk (2026-11-27 ~05:06): 86 products / 42 available.
+- fl (2026-12-01 ~21:06): 1 product / 1 available — Barrister and Mann Gift Card only
+  (handle barrister-mann-gift-voucher, product ID 393080427, created 2014-10-24, published
+  2026-12-01T08:52:30-05:00, updated 2026-12-01T22:08:29-05:00).
+- Independent verification (NOT a fetch glitch), all 2026-12-01 ~21:06-22:20 CST:
+  (1) fresh curl re-fetch of products.json?limit=250: HTTP 200, 2,497B, 1 product (gift card).
+  (2) products.json?page=2: HTTP 200, 15B, 0 products.
+  (3) sitemap.xml index: products child sitemap range from=393080427&to=393080427 — exactly ONE
+      product ID, matching the gift card's ID.
+  (4) /collections/all live (curl -L, HTTP 200, 563,555B): "no products" text, 0 product cards.
+  (5) homepage live (browser.open, crawled 2026-12-02 03:17 UTC): Featured Collections section shows
+      Shopify theme placeholder text ("Your product's name, 19.99" repeated) — an empty featured
+      collection. Rest of homepage normal (Lockhart's collab banner, reviews, blog links).
+  (6) live Seville shaving soap page: HTTP 404 (curl -L). Its .js endpoint 301s.
+      (browser.open's Seville page is a Nov 29 cached crawl — do NOT cite it as live state.)
+- Bracket: emptied between 2026-11-27 ~05:06 and 2026-12-01 ~21:06 CST. Wayback CDX for
+  barristerandmann.com/products.json 2026-11-20 -> 2026-12-01: [] — no captures, no narrower bracket.
+- Cause UNPINNED (lead): no closure/rebuild announcement found in web search (Dec 1, 2026).
+  Store is being actively touched today (gift card re-published 08:52 ET, updated 22:08 ET) —
+  consistent with an in-progress rebuild/migration, NOT abandonment, but that is inference only.
+  Do NOT record a closure. Context: B&M blog Nov 14, 2026 ("On the Past and the Future") said
+  restocks were coming after the 19-month estate disruption; Stirling took on B&M manufacturing
+  in 2026 (brand of record stays B&M).
+- Catalog impact [catalog]: the maker-site evidence route for B&M is DEAD until the store returns.
+  Validators use retailer listings (Maggard, Naked Armor — both still list B&M products, mostly
+  sold out) and Wayback captures (<= 2026-11-27) for B&M product evidence. Do NOT cite the live
+  maker site for any B&M product's existence/availability until it re-lists.
+- New narrow lead (c4-narrow-478): B&M storefront return watch — recheck products.json daily;
+  record the return date + whether the catalog comes back whole or re-built (new handles? new
+  prices? missing lines?). If no return by ~Dec 15, escalate to a closure/migration investigation
+  (maker socials, B&B thread, Sharpologist).
+- Method note: a single-product products.json PASSES the fetch script's "products key" validation —
+  the validator only checks shape, not count. The diff's 86 -> 1 is what caught it. A count-plunge
+  guard (flag any store dropping >50% in one fetch) would have caught it at fetch time; add to the
+  next fetch script. Also note the Figarose lesson (2026-11-12): a 404 alone can be a handle change —
+  here four independent signals (products.json, sitemap single-ID, empty /collections/all,
+  placeholder homepage) rule that out.
+
+== (398)/(399) Maggard exit-watch REVERSALS ==
+- (399) Shear Revival Scott Street is BACK at Maggard: 4 listings re-published 2026-11-27
+  ~11:00 (Orange and Oakmoss soap + tonic; Bay and Lime soap + tonic; created Feb-Oct 2024).
+  Orange and Oakmoss soap avail False; other three avail True, $16.90. Exit watch CLOSED as
+  "returned" — validators may use Maggard again for Scott Street evidence.
+- (398) Chiseled Face is back at Maggard as SAMPLES only: "Chiseled Face Artisan Shaving Soap
+  and Aftershave Samples" re-published 2026-11-27T11:00:24-05:00, avail True, $1.62
+  (created 2021-03-22). Full-size CF still absent (count 1 = the samples listing). Exit watch
+  PARTIALLY reversed — samples route only.
+- Context: both returns landed in Maggard's Nov 27 Black Friday re-publish wave (34 new
+  [BLACK FRIDAY] listings published 2026-11-27 ~11:00-12:33, incl. MR14 kit (396) still
+  listed + avail, published 2026-11-25).
+
+== Black Ship endgame — "Final Christmas Voyage" push ==
+- fl: 77 products / 69 avail (fk 74/66). SEVEN new, all published 2026-11-30:
+  The Pirate's Bath Soap Treasure Trio | Final Christmas Voyage ($17.99); Tortuga, Siren's Song,
+  Black Spot bath soaps ($7.99 ea); Captain's Cyber Monday Shave Den Upgrade 4-piece bundle
+  ($44.99); Men's Essentials Black Ceramic Shaving Mug ($19.99); The Artisan's Shaving Ritual
+  Handmade Bowl Gift Set ($64.99). Latest created 2026-11-26T11:55:05-05:00 (Cyber Monday bundle).
+- FOUR gone: black-tide-shaving-soap; the-fitzgerald-aftershave; marley-shaving-soap;
+  two-bits-shaving-soap — shaving-soap sell-outs/delistings in the wind-down.
+- Reading: the store is still ADDING gift/bath products for a final Christmas while shaving
+  stock drains — sell-through wind-down, not a hard stop. Completion signal unchanged:
+  core-range delisting or the store going dark.
+
+== Other watches (fk -> fl) ==
+- CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles, all avail $70/2 oz
+  (samples $4/$5). Watch continues.
+- Battle Brothers: NO CHANGE — 11/10, Non US 100-pack still listed $16.20 avail:true;
+  zero BattleSisters mentions. Watch continues.
+- HoM: 70/64 — two flips to False: preorder Santa Noir aftershave balm (preorder ended),
+  Permafrost cooling solution. Sonder soap + EdP avail.
+- TBS: 220/178 — besides the mystery gift: 3 new reed diffusers (Irish Mountain Rain, Fresh Lime,
+  Black Stout, $45, published 2026-11-27); big restock wave (Arthur's Bane/Choice EdPs, Sligo
+  Surfin line, Dublin Rose, The Blackpack all False->True); frankensoap EdPs + several LEs sold out.
+- NA: 1,302/573 avail (was 627) — 54 sell-out flips, Black Friday weekend sell-outs (incl.
+  B&M Figarose splash + soap now both False at NA). 5 price changes (Omega brushes down ~30%,
+  Thiers-Issard Damascus up $2,050 -> $2,110).
+- Maggard: 3,148/2,423 (was 3,132/2,473) — 34 new Black Friday listings + CF samples + Scott
+  Street return; ~110 avail flips (Black Friday sell-outs incl. Merkur 34C, Muhle R89 Rose Gold,
+  Stirling Barbershop soap; HoM restocks False->True).
+- (235)/(239)/(259): B&M hand-body soaps ABSENT from maker site (see B&M event above) — recheck
+  against retailers next run; Lavanille/FG/FMM HB status now uncheckable maker-side.
+- (303) HoM Sonder soap + EdP avail. (274) Merkur 46C still absent (23 Merkur handles).
+  (181) Seaforth zero in HoM. (152) deo/lip zero in B&M (moot — store emptied).
+  (397) Scots Pine splash sold out, balm + sheep soap avail at Maggard.
+  (404) CF beard balm stick zero-use watch stands (no CF beard handles at Maggard).
+  (421) FG + LGC HB still out — moot maker-side, see (235).
+- (389) STILL OPEN: balm 14 captures latest 2025-06-20 / oil 16 latest 2025-07-26;
+  window Jul 8 -> Dec 1, 2026 empty for both. Bracket stands.
+- (374) RECHECKED: field-scoped \bAH\b = 0; zero genuine AH uses stands.
+- (471) RECHECKED: still ZERO TFS 80th aftershave rows (31 TFS+80 hits = 22 SV 80th + TFS 80th
+  soap still exactly 1 row, geneaut 2026-08-07). Watch continues.
+- (468) Credenal 2021: NOT rechecked this run (no new route; residual routes are live-browser
+  Wayback reads). Still arithmetic-only.
+- (260) TTS / (229) Relic: getent hosts -> sandbox DNS sinkhole (198.18.103.3/.4), curl HTTP 000 —
+  uncheckable here, not site-death signals (same as prior runs).
+- DATASET: 241,760 rows, max thread_date 2026-11-25 (unchanged). Notes-mining slice >= 2026-11-25:
+  44 rows, 0 pattern hits. Next slice >= 2026-11-25.
+- Fetch: 27/27 files, all HTTP 200, validate exit 0; one 429 (Maggard p1 attempt 1, retried
+  clean attempt 2). Fetch ~8 min.
+
+== Files ==
+- Evidence note: this file.
+- Watch snapshots: goal hidden_files/watch-snapshots/ — suffix "fl" (27 files).
+- Fetch script knowledge/work/fetch_watches_fl.sh (+ fetch_fl.log); diff
+  knowledge/work/watch_diff_fk_fl.py + watch_diff_fk_fl.txt; rechecks
+  knowledge/work/c301_watch_rechecks_fl.py; (389) CDX recheck knowledge/work/c389_recheck_fl.py
+  + c389_recheck_2026-12-01_fl.json; notes-mining knowledge/work/c388_notes_mining_fl.py.
+- CDX: /tmp/c379_cdx.json (TBS mystery gift, []); B&M products.json CDX [] (not saved).

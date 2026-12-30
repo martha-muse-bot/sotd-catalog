@@ -1,0 +1,76 @@
+# (773) Fendrihan delist date for Gatsby After Shave Water — evidence note
+Run 2026-12-14 ~05:06 CST. Thread: backlog lead (773) from the 2026-12-14 ~03:06 Gatsby run.
+Parent lead (766): regional end-of-sale for Gatsby After Shave Water (Japan discontinued 8/2021, established (765)).
+
+## Sources
+- Wayback CDX, exact URL `www.fendrihan.com/products/gatsby-after-shave-water` (no collapse):
+  10 captures, ALL status 200:
+  2020-09-23 22:39:16, 2020-11-24 15:11:08, 2021-02-27 15:37:18, 2021-09-27 10:34:55,
+  2023-10-03 00:45:42, 2024-04-14 17:28:13, 2024-08-08 00:57:40, 2024-11-07 09:42:29,
+  2025-02-16 15:31:01, 2025-06-22 21:05:12.
+  Raw: knowledge/work/c773_fendrihan_gasw_all.json
+- Wildcard CDX (`fendrihan.com/products/*` + filter `original:.*gatsby.*`) also surfaced the
+  sibling Gatsby pages (pre-shave lotion/gels, 2020-09 → 2021-05 captures).
+  Raw: knowledge/work/c773_fendrihan_gatsby_cdx2.json
+  (bare `*gatsby*` wildcard returned [] — query-form artifact, cf. (768) method note.)
+- Snapshots read via curl (id_ raw): 2021-02-27, 2021-09-27, 2023-10-03, 2024-04-14,
+  2024-08-08, 2024-11-07, 2025-02-16, 2025-06-22.
+  Raw: knowledge/work/fendrihan_gasw_*.html
+- Live page curl 2026-12-14 ~05:2x CST: HTTP 404, title "404 Not Found – Fendrihan".
+  Raw: knowledge/work/fendrihan_gasw_live.html
+- Live-browser confirmation of the 404: CONFIRMED (browser-task:e98969fd-270d-5af8-9efa-1578bd0861c4,
+  ran 05:10–05:11 CST 2026-12-14): tab title "404 Not Found – Fendrihan", H1 "Page not found",
+  "The page you're looking for doesn't exist or has moved." No product title/price/availability.
+  The text-fetch 404 and the live-browser 404 agree, so the delist claim stands.
+  (A first specialist pass was blocked on the catalog API and did not load the page; the
+  second pass loaded the URL directly and confirmed the 404.)
+- Fendrihan live predictive search `search/suggest.json?q=gatsby` (2026-12-14): 3 results, ZERO
+  Gatsby products (irrelevant Fendrihan house items only). Raw: fendrihan_gatsby_suggest.json.
+  (Shopify predictive search is fuzzy — corroboration only, not proof on its own.)
+
+## Findings (established unless noted)
+- Fendrihan listing: "Gatsby After-Shave Water", SKU MD-1073, $10.00 USD, type Aftershave,
+  published 2020-07-10, created 2020-07-08 (Shopify meta in the snapshots). Page title
+  "Gatsby After-Shave Water — Fendrihan". Description carries a "Japan" country tag.
+- In stock at $10.00 on 2021-02-27 AND 2021-09-27 (available:true, JSON-LD InStock).
+  This brackets purple_ombudsman's ~May 2021 purchase: he bought a live, in-stock listing.
+- SOLD OUT by 2023-10-03 (available:false, JSON-LD OutOfStock), and out of stock at every
+  capture after: 2024-04-14, 2024-08-08, 2024-11-07, 2025-02-16, 2025-06-22.
+  Sell-out bracket: (2021-09-27, 2023-10-03].
+- Fendrihan reclassified the product into its "Discontinued products" collection
+  (vendor field "Discontinued", tags ["Discontinued","instock-only"]) between the
+  2021-09-27 capture (no "Discontinued" string) and the 2023-10-03 capture (present).
+  CAUTION: "Discontinued" here is Fendrihan's housekeeping vendor/collection label, NOT a
+  Mandom statement — it marks that Fendrihan stopped carrying it, nothing about Mandom's
+  production status (already established: Japan discontinued 8/2021).
+- Page stayed live (sold out) through the last capture 2025-06-22. Live page 404s Dec 2026.
+  Delist bracket: (2025-06-22, 2026-12-14] — exact delist date unpinned; live-browser
+  confirmation of the 404 pending at note time.
+- No other Fendrihan Gatsby product shows in live search; the sibling Gatsby gel/pre-shave
+  pages have no captures after May 2021 (not checked live — outside this lead's scope).
+
+## Consequence for (766)
+- Canadian channel end is now bracketed, not just "stocked ~May 2021": live sale ran
+  Jul 2020 → sold out between Sep 2021 and Oct 2023; listing removed between Jun 2025 and
+  Dec 2026. (766) remains open only for the exact delist date and the Malaysia/Indonesia
+  tails; the Canada leg is closed to a bracket.
+- purple_ombudsman's rows (2021) are live-stock purchases, not destash; Lambaar12's rows
+  (Japan ~2018 purchase) stay old-stock use. Both consistent with the Japan 8/2021
+  discontinuation: Fendrihan sold through remaining stock after Mandom stopped production.
+
+## Standing watches (same run, no change)
+- (478) B&M: 90 products / 46 all-variants avail (49 any-variant); zero flips vs the
+  2026-12-14 03:06 feed by id-level diff; bulk updated_at 2026-12-14T06:07:21-05:00;
+  Ubrique splash AVAILABLE $24.99; newest created 2026-10-16.
+  (Soap-count note: this run's broad 'soap' filter counts 41 listings incl. hand & body
+  soap, 7 avail; prior runs' "28 shaving-soap listings, only Lavanille sample avail"
+  is the narrower shaving-soap filter — not a change, a counting difference.)
+- (756) Stirling BF2026 batch: 45 products created 2026-11-16, 43 avail; Goron Spice bath
+  soap + EdT STILL sold out (shave soap, balm, splash available); zero flips.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz; stall ~8 weeks.
+- Dataset: NO new pull (sotd_2026_full.json still 18,703 rows, max 2026-12-12; Dec 13 pull
+  due 09:15 CST). Dataset-dependent watches (757)/(758), (471)/(479), (754), (755), (761),
+  (468) NOT rechecked — no new data. Notes-mining slice already covered — no re-run.
+- Raw feeds: knowledge/work/barristerandmann_products_2026-12-14_05.json,
+  stirlingsoap_products_2026-12-14_05.json, chatillonlux_products_2026-12-14_05.json.

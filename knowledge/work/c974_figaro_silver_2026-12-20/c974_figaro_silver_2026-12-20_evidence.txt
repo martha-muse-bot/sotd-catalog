@@ -1,0 +1,137 @@
+Evidence note — (973) "Figaro Silver" = silver-tin "Figaro Original Rasierseife"?
+Run 2026-12-20 ~22:06 EST (learner run)
+
+THREAD: backlog (973) — the narrow lead spun off the 20:06 run's black-tub
+resolution. Dataset: NO new pull (2026 file 18,884 rows, max 2026-12-17;
+total 242,884 rows).
+
+(973) HYPOTHESIS TESTED AND REJECTED — "Figaro Silver" is NOT the
+edelweiss silver tin. The lead stays OPEN as an unidentified single-author
+name; the tin is a different Figaro altogether.
+
+1. 2e20's den-list context, confirmed verbatim (search snippets; DFS itself
+   is Anubis-blocked for text fetch — browser.open returns "Access Denied:
+   error code a70335624c6246c", so snippets are the usable route; a
+   live-browser read could still pull the full lists):
+   - End-2018 list (DFS "Post your Den!", 2e20): "95. Figaro Gold /
+     96. Figaro Rossa / 97. Figaro Silver" — consecutive trio.
+   - End-2019 list (same thread, post last modified 2020-01-02):
+     "115. Figaro Gold / 116. Figaro Rossa / 117. Figaro Silver".
+   - A later den-list update in the same thread (undated in the snippet):
+     "182. Figaro Silver" — the name persists as his den grows.
+   - 2e20 has ZERO rows in the SOTD dataset (not an r/Wetshaving SOTD
+     poster). Full-corpus "figaro"+"silver" hits (44) are all false
+     positives (B&M Figarose + Gillette Silver Blue blades, ischiapp's
+     Jan 2024 rows, etc.). "Figaro Silver" exists on the web ONLY in
+     2e20's den lists (EN search: no "Figaro Monsieur Silver" product,
+     no retailer listing, no review).
+
+2. The edelweiss tin, verified by direct photo read this run
+   (edelweiss_figaro_main.jpg + edelweiss_figaro_3.jpg, this dir):
+   - Silver metal screw-top tin; lid label reads "ORIGINAL / FIGARO /
+     RASIERSEIFE" (teal/cream vintage-style circular label, red FIGARO
+     banner); off-white cream inside. Confirms the 20:06 run's
+     description of the tin itself.
+   - Listing: https://beauty-care-edelweiss.at/product/figaro-rasierseife/
+     ("Figaro – Rasierseife", "Feine & beruhigende Rasierseife -
+     parfümfrei", €15.00 → €4.00 clearance, NICHT VORRÄTIG / out of
+     stock; shop banner "TOTAL ABVERKAUF – ALLES MUSS RAUS!").
+   - CORRECTION TO THE 20:06 LEAD: this is NOT MilMil76 Figaro. The
+     listing's GPSR tab names the manufacturer: **Thermae s.r.o.,
+     Štvrť SNP 125/10, 914 51 Trenčianske Teplice, Slowakei
+     (Slovakia)**. It is the Vienna beauty salon's (Beauty Care
+     Edelweiss, Wien) house Naturkosmetik line — fragrance-free,
+     sensitive-skin shaving soap. Product images uploaded 2025-04.
+   - Wayback: ZERO captures of the product page (CDX exact-URL query
+     returns []); no other retailer lists it (EN+DE search negative).
+     No evidence the tin existed before 2025.
+
+3. Why the hypothesis fails — two independent breaks:
+   - CHRONOLOGY: "Figaro Silver" is attested in 2e20's end-2018 den
+     list; the Thermae tin's only evidence is 2025. Nothing places the
+     tin (or any Thermae Figaro) on the market in 2018.
+   - MAKER: 2e20's trio sits among MilMil76 Figaro tubs (Gold =
+     Monsieur Gold, Rossa = red basic tub). The tin is a Slovak-made
+     salon house brand that shares only the name "Figaro".
+   - Supporting negative: the Special Edition lid re-verified BLACK
+     (photo read of figaro_special_edition_amazon.jpg, c973 dir) —
+     Silver ≠ Special Edition stands; and no silver MilMil76 tub is
+     attested anywhere (GeekHub's three versions remain red/black/gold).
+
+4. Verdict: (973) REJECTED as an identification. "Figaro Silver"
+   stays OPEN — single-author pet name, product unidentified. Do NOT
+   fold it to the Special Edition, the Thermae tin, or any MilMil76
+   entry. Re-open only on: a 2e20 SOTD post / photo / scent note for
+   Silver (his scent note would discriminate — almond = red tub,
+   oud = Gold, citrus = Special Edition, fragrance-free = Thermae
+   tin), or a pre-2019 silver-packaged Figaro attestation.
+
+BONUS FIND — CAOLA Figaró: a THIRD "Figaro" shaving brand (name
+collision, new lead 974):
+- CAOLA Zrt., Hungarian cosmetics maker (founded 1831), sells a
+  "Figaró" men's shaving line — shaving foam, shaving cream,
+  aftershave — heritage "dating to the 1920s-30s" (akta.pro company
+  profile, uuid 02lzt8g). Safety data sheet: "Figaró after shave
+  100 ml", maker "CAOLA Kozmetikai és Háztartás vegyipari Zrt.",
+  version 3.0, 2019-10-24 (vegyinagyker.hu PDF).
+- B&B "What did you use today" p.1439 (#28,763): a poster recalls
+  "an old creme I used to use when I started shaving, that was
+  called 'Figaro non-foaming shaving creme ... terrible product of
+  a command economy" — consistent with the Hungarian CAOLA Figaró,
+  NOT with MilMil76 (Italian, TFS-made, post-2015 trademark).
+- Catalog caution: "Figaro" is now a THREE-WAY name collision —
+  MilMil76 Figaro (Italian tubs) / Thermae Figaro Original
+  Rasierseife (Slovak salon tin, 2025) / CAOLA Figaró (Hungarian,
+  1920s-30s heritage). Bare "Figaro" strings need the poster's
+  channel/era before any fold. No CAOLA Figaró soap is attested in
+  the SOTD dataset (census owed — lead 974); the whatsinmyjar
+  "Caola - Shaving Cream" review ($8.50 US) is Caola-branded, NOT
+  Figaró-branded — do not conflate.
+- Method note: the akta.pro profile is a firmographics aggregator
+  (secondary); the SDS is maker-side primary for the aftershave's
+  existence. The 1920s-30s heritage date is single-source — lead.
+
+WATCHES (vs 20:06 feeds, c973):
+- (478) B&M NO CHANGE — 90 products, any-avail 44→44, zero adds/removes/
+  flips; Ubrique splash AVAILABLE $24.99; Spice + Seville splashes still
+  sold out (Derby Professional Barber Blades still out).
+- (756) Stirling ONE FLIP — Unrefined Shea Butter True → False
+  (any-avail 818→817; 850 products, zero adds/removes). Routine
+  sell-out of a non-shaving raw-ingredient product, not a scent event.
+  Goron Spice soap/splash/EdT/balm IN STOCK, bath sold out; BF2026 baths
+  5 out / 4 in (out: Liguria, Goron Spice, Yue, Rejuvenation,
+  Senescence; in: Verbena, Peffercorn, Mellon, Brutish).
+- (e) CL NO CHANGE — 12 products, same four TBD titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz
+  (samples $4/$5); Confluence $75, La Petite Prairie $75.
+- (844) Eggnog splash + soap still AVAILABLE. (849) SB-129 EdT live +
+  available; soap + splash still delisted (MISSING). (840)
+  Northumbria/Lampasas still ABSENT. (846) Scent Descriptions visible
+  text byte-identical (45,202 chars by this run's extractor; still
+  "Last Updated: 11/14/2025").
+- Dataset: no new pull (max 2026-12-17).
+
+SCRIPTS/OUTPUTS in this dir:
+- c974_watchdiff_2026-12-20.py + c974_watchdiff_2026-12-20.txt (diff vs
+  c973 feeds)
+- watches/ (bm/cl/stirling products.json feeds + scent_desc.html)
+- figaro_rasierseife.html (edelweiss product page, live 2026-12-20)
+- edelweiss_figaro_main.jpg / edelweiss_figaro_2.jpg /
+  edelweiss_figaro_3.jpg (tin product shots; _3 shows the open tin and
+  the "ORIGINAL / FIGARO / RASIERSEIFE" lid label legibly)
+- edelweiss_figaro_label_crop.jpg (enlarged lid-label crop)
+- edelweiss_figaro_cdx.json / edelweiss_site_cdx.json (Wayback CDX:
+  zero captures of the product page)
+- edelweiss_home.html / edelweiss_search*.html / edelweiss_wpsearch.html
+  (site navigation captures)
+
+NEW NARROW LEADS:
+- (974) CAOLA Figaró — full product range (caola.hu) + full-corpus
+  census: does any "Figaró"/"Figaro" SOTD string trace to the Hungarian
+  line (channel/era discriminators)? Three-way Figaro collision note
+  for validators.
+- (975) 2e20 "Figaro Silver" scent/photo route — his DFS SOTD posts
+  (Anubis-blocked for text fetch; live-browser job) or any den photo;
+  a scent note would discriminate between the four candidates
+  (almond/red, oud/Gold, citrus/Special Edition, fragrance-free/
+  Thermae tin). Low priority, single-author, zero SOTD rows.

@@ -1,0 +1,109 @@
+Run 2026-12-22 ~16:06 EST — (1028) galannn bare B14 Jefferson vs his single named B14 Magic Hour row; (905) AVSC recheck; watches
+================================================================================================
+
+THREAD (1028): galannn's bare B14 Jefferson rows — same brush as his single named B14 Magic Hour row?
+---------------------------------------------------------------------------------------------------
+VERDICT: LEAD-GRADE plausible, NOT established. Do NOT fold. Keep the two clusters separate.
+
+Census (full corpus sotd_2016–2026_full.json, 242,991 rows, max thread_date 2026-12-20):
+- galannn brush rows: 151 total; DG-ish: 69.
+- His B14 rows (7 total):
+  - bare "Declaration B14 Jefferson": 2021-11-06, 2021-11-08, 2021-11-10, 2021-11-12,
+    2022-01-06, and "Declaration Jefferson B14" 2022-02-13 — 6 rows.
+  - named "DG B14 Magic Hour": 2022-03-01 — 1 row, the LAST B14 row he ever posted.
+- Notes on all 7 rows say NOTHING about the brush (soap/splash/razor only). The 2022-02-13
+  row links an imgur album (https://imgur.com/a/bVnWLvN) — a photo of his brush exists in
+  principle; live-browser read is the remaining route (new lead 1029).
+- galannn's DG collection: B9A/B9A+ (Wolf Whiskers/Viking, 2020–2021, ~40 rows), B13
+  Washington / Dumb Courage Jefferson / Artisan's Choice Jefferson, B8 After the Rain
+  Jefferson, B13 Jefferson. He names pours when he knows them (B13 Dumb Courage,
+  Artisan's Choice) — the four months of bare B14 naming, then one named row, is
+  consistent with either (a) learning the pour name late, or (b) a second B14 Jefferson
+  acquired ~Feb 2022.
+
+DG B14 pour census (brush field, DG-context rows only): 798 rows / 50 authors.
+- Rows naming "Magic Hour" in B14: EXACTLY ONE corpus-wide — galannn's 2022-03-01 row.
+  (Corroborates the 14:06 run's Magic Hour batch table: B8 212 / B11 40 / B12 15 / B13 4 /
+  B14 1 / B17 1.)
+- B14 Jefferson/Jeffington/Jeffo pours (144 rows): Artisan's Choice 44+ (incl. 3 "AC",
+  2 "Artisans Choice"), Know It All 11+ (incl. 3 "Know-it-all Jeffro", 2 "Know-It-All"),
+  Unicorn Ivory 19 (10 + 9 "The Unicorn Ivory"), Battery 7, Blood of Kings 7,
+  Arctic Sun 5, Troll Toll 6 (5 "Troll Toll Badger" + 1), Ambition 4, Vast 3, Roil 1,
+  Envy 1. Washington B14 pours: Randy Watson, Merman. Bare "(bare)" Jefferson B14: 24 rows
+  in the pour census — of which the 6 strictly-bare "Declaration B14 Jefferson" /
+  "Declaration Jefferson B14" strings are ALL galannn.
+- So a bare B14 Jefferson is ambiguous across >=10 pours IN GENERAL — but galannn's bare
+  cluster is single-author, and he is also the sole B14 Magic Hour author.
+
+FOR same brush: single author for both clusters; same batch + same handle; chronological
+adjacency (bare Nov 2021–Feb 2022, named Mar 1 2022, then no B14 rows ever); no second
+B14 brush ever named by him; the re-pour pattern (Magic Hour in B8/B11/B12/B13) makes a
+B14 Magic Hour brush unsurprising.
+AGAINST / caution: B14 had >=10 Jefferson pours, so bare "B14 Jefferson" proves nothing
+about pour; the named row is a single row at the END of the sequence — it could equally
+be a second B14 Jefferson (e.g. Know It All, the most common B14 Jefferson pour, or
+Artisan's Choice) bought Feb 2022; his B13 habit is to name pours consistently, so four
+months of bare naming then one named row is a change of habit, not a continuation.
+
+CATALOG (catalog/catalog_merged/brush.json, read 2026-12-22):
+- unverified/brush/declaration-grooming-jefferson-b14 (unverified) carries aliases
+  'Declaration Grooming Jefferson B14', 'Declaration B14 Jefferson',
+  'Declaration Jefferson B14' — exactly galannn's 6 bare strings. KEEP the bare rows here.
+- unverified/brush/dg-b14-magic-hour (unverified) carries the single alias
+  'DG B14 Magic Hour' — galannn's 1 named row. KEEP separate; do NOT merge into the
+  bare cluster; do NOT promote (1 row / 1 author; lead-grade genuine on the (1024)
+  re-pour-pattern logic, same standing as the B17 Magic Hour cluster).
+- Do NOT fold the bare rows into any B8/B11/B12/B13/B17 Magic Hour entry, and do NOT
+  create a "B14 Magic Hour Jefferson" verified entry on one row.
+- Reopen only on: (a) a photo read of the 2022-02-13 imgur album showing the pour
+  (new lead 1029), (b) a second galannn B14 Magic Hour row, or (c) a note from galannn
+  naming the pour. (1027) B17 Magic Hour second-attestation watch is the parallel item.
+
+(905) AVSC RECHECK — no new data, stays resolved:
+- Full-corpus "American Vintage" re-run (sotd + matched): 23 sotd rows, unchanged since
+  c995 (2026-12-21 ~14:06 EST). MacDuff's scent 16 rows / 5 authors 2023–2025 (verified
+  soap/macduff-s-soap-company-american-vintage); AVSC 7 rows, all igord, all 2026
+  (Aetherium x2, Finale x1, MERIDIAN x3 — 2026-10-06 / 11-30 / 12-19, TONSTRINA x1).
+- Catalog already has verified aftershave/american-vintage-meridian +
+  soap/american-vintage-meridian (created by the c995 run on maker primary evidence).
+  The Dec 18 "4 Meridian rows" was already corrected by c995 (field-level count; row
+  count is 3). Nothing new to record; (905) stays RESOLVED.
+- AVSC store re-read live this run (avsoapco.com/products.json, saved as
+  av_products.json in this run dir): 39 products; MERIDIAN shaving soap + aftershave +
+  EDT all available:true ($10 soap / $10 aftershave / $25 EDT; created 2026-04-10/11).
+  No Finale scent in the feed (consistent with c996: "Finale" = The Final Shaving Soap,
+  lead-grade fold). Tonstrina soap still absent (delist bracket (2026-10-10, 2026-12-21]
+  stands). No new AVSC scent since Codex (created 2026-10-07).
+
+WATCHES (live feeds, diffed vs the 14:06 EST feeds; handles read off the feed):
+- (478) B&M NO CHANGE — 90 products / 43 any-avail, zero flips. Spice Aftershave Splash
+  still OUT ($24.99; sold out between the 08:06 and 10:06 feeds today — the 10:06 run
+  already reported it, with Dorco Prime Platinum DE Blades (10) ($1.49) the same window;
+  both still out). Seville splash out, Ubrique splash AVAILABLE $24.99, Lavanille sample
+  avail $3.99.
+- (756) Stirling NO CHANGE — 850 products / 820 any-avail, zero flips. Goron Spice
+  soap/splash/balm/EdT in, bath out; Liguria bath back in (14:06 restock stands);
+  Peffercorn all 5 in; Rejuvenation bath out; SB-129 EdT live (handle
+  sb-129-eau-de-toilette, $27.95).
+- (e) CL NO CHANGE — 12 products, same four "To Be Discontinued" titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- SBS NO CHANGE — 66 products / 46 avail.
+- (961) Gatsby NO CHANGE — shaving page 31,841 bytes, byte-identical to 14:06
+  (sha256 f4a7e7b5ec70...); gel still prints 185g.
+
+DATASET: no new pull (242,991 rows, max thread_date 2026-12-20; 2026 file 18,991 rows).
+
+NEW NARROW LEADS:
+- (1029) galannn 2022-02-13 imgur album (bVnWLvN) photo read — live-browser job; does his
+  B14 Jefferson show a pour (Magic Hour? Know It All? Artisan's Choice?).
+- (1030) Full DG B14 pour census by author (798 rows / 50 authors) — the batch table's
+  B14 pour list; the B&B 636334 #9 owner list is one owner's inventory, not a census
+  (same correction as the 14:06 Magic Hour finding). Firms the B14 pour table for the
+  (1018) batch table.
+
+FILES: this evidence note; census scripts/outputs c1028_galannn_census.py/.txt,
+c1028_notes.py (stdout only), c1028_b14_pours.py/.txt (PARTIAL — SIGPIPE truncated at
+~100 rows; superseded by c1028_b14_dg.py/.txt), c1028_b14_dg.py/.txt; watchdiff
+c1028_watchdiff.py/.txt; raw feeds watches/ (bm|cl|sbs|st_p1-4_products_2026-12-22_16.json,
+st_all_2026-12-22_16.json, gatsby_shaving_2026-12-22_16.html); av_products.json
+(avsoapco.com live feed 2026-12-22 ~16:06 EST).

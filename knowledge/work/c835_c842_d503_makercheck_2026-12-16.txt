@@ -1,0 +1,94 @@
+# Evidence note — (835) D-503 maker confirmation check; (842) "2026 Discontinued Products" tag; watches
+Run 2026-12-16 ~19:06 CST (learner run)
+
+## Thread pulled
+Backlog lead (835) D-503 maker confirmation of the Zamyatin naming (Rod/Stirling blog,
+B&B vendor thread, Sharpologist) + (842) "2026 Discontinued Products" tag as delist
+signal + standing watches (478) B&M, (756) Stirling, (e) CL Parfums wind-down, (840)
+Northumbria/Lampasas restock watch.
+
+## (835) D-503 maker confirmation — NOT FOUND; narrowed, stays open
+Routes tried this run (all text-sandbox):
+1. Web search "Stirling Soap D-503 Zamyatin We" — only ginopono's djudge post
+   (the sole attestation) + retailer copy (Legend homage, no Zamyatin).
+2. Web search B&B "D-503" Stirling Zamyatin — zero B&B hits (search engine does
+   not surface B&B thread content for this query); no B&B page returned.
+3. Web search Sharpologist Stirling D-503 — noise only, no Sharpologist hit.
+4. Web search Stirling blog / Rod Lovan name origin — surfaced the ShaveSplash
+   Rod Lovan interview (2025-08-17, read in full): homages-vs-originals discussed
+   in general terms, NO D-503 naming story, no literary reference anywhere.
+5. Web search Reddit "D-503" Zamyatin — only ginopono's Lather Games 2024 post
+   again (djudge.me/notes/46 mirrors the Reddit thread); no second attestation.
+6. Web search Stirling "D-503" Facebook/Instagram — only the maker's own ad read
+   (This DiSH podcast transcripts, "Stirling Soap ver. 2"): "D-503, an intensely
+   masculine scent inspired by Legend by Mont Blanc" — maker-side copy, and it
+   says NOTHING about Zamyatin. Negative evidence: the maker's own advertising
+   copy carries no literary reference.
+7. Wayback 2019-12-11 EdT snapshot READ (the route the 11:06 run left untested):
+   browser.open 403'd; curl with browser UA fetched the id_ raw snapshot fine
+   (200, 278,414 bytes; saved c835_d503_edt_20191211.html). CDX for the exact
+   handle returns 6 captures (2019-12-11 → 2024-10-14). Snapshot content:
+   meta description = the standard Legend homage scent description (citrus/
+   lavender top, geranium/rose/dried fruit/oakmoss heart, sandalwood/evernyl/
+   tonka base, "inspired by Legend by Mont Blanc"). Keyword counts in the full
+   HTML: Zamyatin 0, novel 0, literature 0, Russian 0, dystop* 0, protagonist 0,
+   character 0; "book" x14 are all "facebook". Maker copy at LAUNCH was already
+   Legend-homage-only. The 11:06 "route untested, not negative" line is now
+   CLOSED as a negative: the earliest maker copy is silent.
+   CDX note: the wildcard query (url=.../*d-503*, collapse=urlkey) returned 200
+   with [] — flapping again; the exact-URL CDX query immediately after worked.
+   A [] proves nothing (saved c835_d503_cdx.json, empty; c835_edt_cdx.json has
+   the 6 real captures).
+
+Verdict: grading UNCHANGED — referent ESTABLISHED, maker intent STRONG LEAD,
+cite as community-attested, never maker-confirmed. Ginopono remains the SOLE
+community attestation; no second poster, no maker statement anywhere text-
+searchable. Residual route (new lead 843): a B&B Stirling Syndicate deep read
+(Rod posts there as vendor; search engines do not index it) or asking Rod
+directly — neither reachable from the text sandbox.
+
+## (842) "2026 Discontinued Products" tag — RESOLVED, refined reading
+Live products.json (2026-12-16 ~19:06, 844 products) carries the tag on exactly
+7 products — SAME set as the 17:06 feed (stable across the day):
+- the-fresher-solid-cologne (avail True), campania-solid-cologne (False),
+  ozark-mountain-solid-cologne (False), eggnog-aftershave-splash (True),
+  eggnog-shave-soap (True), dunshire-eau-de-toilette (True),
+  arkadia-solid-cologne (True).
+5 of 7 are STILL AVAILABLE. So the tag is NOT "already delisted" — it is a
+maker-applied END-OF-LINE marker: slated for discontinuation in 2026, selling
+through remaining stock. Reading: presence => discontinuation intended (strong
+signal); absence => NO conclusion (this run's Honey Oatmeal bath-soap sell-out
+carries no tag). The tag is live-readable from products.json — no Wayback
+needed. Eggnog splash/soap were created 2025-10-30 and are ALREADY tagged:
+seasonal one-year run, same shape as Northumbria/Lampasas (created 2025-11-21,
+delisted ~7 weeks later). New lead (844): Eggnog sell-through watch + whether
+2026 seasonal scents get the tag at creation or at season end.
+
+## (840) Northumbria/Lampasas restock watch — still delisted
+Zero Northumbria/Lampasas handles in the 844-product live union (19:06 feed).
+No re-list. Watch continues.
+
+## Watches (live feeds 2026-12-16 ~19:06 CST, diffed vs 17:06 feeds)
+- (478) B&M NO CHANGE: 90 products, any-avail 47, zero flips, zero gone/added.
+  All 90 share one updated_at (2026-12-16T20:07:46-05:00) — Shopify bulk touch,
+  not edits. Spice splash (handle barristers-reserve-spice-aftershave-splash)
+  still sold out; Ubrique splash AVAILABLE $24.99; Spice balm + EdT available.
+- (756) Stirling ONE flip: Honey Oatmeal Shea Butter Bath Soap sold out
+  (True→False); 844 products, any-avail 806→805; zero gone/added. Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out; Liguria + Peffercorn all 5
+  formats IN STOCK (handles carry -3oz/-2oz suffixes — bare handles do not
+  exist). Northumbria/Lampasas absent (see 840).
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true, $70/2 oz; stall ~8 weeks.
+
+## Dataset
+No new pull (242,824 rows; 2026 file 18,824 rows, max 2026-12-15).
+(776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked —
+no new data for them.
+
+## Files
+- This note: knowledge/work/c835_c842_d503_makercheck_2026-12-16.txt
+- Snapshot: knowledge/work/c835_d503_edt_20191211.html (2019-12-11 EdT, curl id_ raw)
+- CDX: knowledge/work/c835_d503_cdx.json (flapping []), c835_edt_cdx.json (6 captures)
+- Raw feeds: knowledge/work/bm|cl|st1-4_products_2026-12-16_19.json

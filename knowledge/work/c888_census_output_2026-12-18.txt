@@ -1,0 +1,64 @@
+corpus rows scanned: 242870
+
+===== campania (batch 2021-04-27; launch check: any string before Apr 2021?)
+  first ANY:    ('2021-05-05', 'nonsenseofsight', ['soap', 'notes'], '[Barrister and Mann - Seville - Balm](https://trythatsoap.com/collection/27/?product_type=balm)')
+  first BALM:   ('2021-05-29', 'n1cho7as', '[Thayers - Cucumber - Toner](https://trythatsoap.com/collection/1579/?product_type=toner) | [Zingari - Rescue Potion - Serum](https://trythatsoap.com/collection/1858/?product_type=serum) | [Zingari - ')
+  first SPLASH: ('2021-05-29', 'n1cho7as', '[Thayers - Cucumber - Toner](https://trythatsoap.com/collection/1579/?product_type=toner) | [Zingari - Rescue Potion - Serum](https://trythatsoap.com/collection/1858/?product_type=serum) | [Zingari - ')
+  first EDT:    ('2021-05-30', 'scribe__', 'Stirling - Campania Eau de Toilette')
+  per-year rows: {'2021': 35, '2022': 34, '2023': 47, '2024': 14, '2025': 20, '2026': 31}
+
+===== candy-cane (batch 2021-10-31; launch check: any string before Oct 2021?)
+  first ANY:    ('2016-07-08', 'fuzzydice82', ['notes'], 'Extra Lather & Cold Water | (none) - Used a little bit of Nivea Q10 Face Lotion')
+  first BALM:   ('2020-06-27', 'nickasimpson', "[Zingari - Rescue Potion - Serum](https://trythatsoap.com/collection/1858/?product_type=serum) | [Zingari - Unscented - Balm](https://trythatsoap.com/collection/1462/?product_type=balm) | Gunn's Candy")
+  first SPLASH: ('2021-11-14', 'intertextonics', 'Stirling - Candy Cane - Aftershave')
+  first EDT:    ('2019-06-25', 'adoreyou', "Moonalisa Holiday Moxie: We've all been there!! Seasonal Yuletide greetings, Mall Santa's, employee parties! The scent of freshly-cut Christmas trees, steaming mugs of apple cider, orange peels, cinna")
+  per-year rows: {'2016': 1, '2017': 1, '2018': 1, '2019': 4, '2020': 7, '2021': 1, '2022': 3, '2023': 12, '2024': 24, '2025': 3}
+
+===== evergreen-forest (batch 2021-12-08; launch check: any string before Dec 2021?)
+  first ANY:    ('2017-06-07', 'jdubba', ['notes'], 'Sapone di Paolo &mdash; *Albera')
+  first BALM:   ('2025-01-12', 'socialkittielynx', 'Zingari Man - Sego unscented balm. | Stirling - Evergreen Forest splash.')
+  first SPLASH: ('2021-01-02', 'PhilosphicalZombie', 'Barber up - Alum Block | Stirling  - Evergreen Forest [Link](https://www.stirlingsoap.com/collections/aftershave-splash/products/evergreen-forest-aftershave-splash-2oz)')
+  first EDT:    None
+  per-year rows: {'2017': 3, '2018': 1, '2019': 3, '2020': 12, '2021': 33, '2022': 28, '2023': 25, '2024': 17, '2025': 11, '2026': 4}
+
+===== deep-blue-sea (batch 2020-09-04; balm-format check: balm strings before Sep 2020?)
+  first ANY:    ('2019-03-02', 'NoPantsJake', ['soap', 'aftershave'], 'Stirling Deep Blue Sea')
+  first BALM:   ('2020-03-13', '[deleted]', 'Stirling Soap Deep Blue Sea Balm')
+  first SPLASH: ('2019-06-04', 'Ythin', 'Stirling Soap Co. - Deep Blue Sea (Aftershave)')
+  first EDT:    ('2019-06-04', 'Ythin', 'Stirling Soap Co. - Deep Blue Sea')
+  per-year rows: {'2019': 36, '2020': 77, '2021': 105, '2022': 89, '2023': 204, '2024': 97, '2025': 111, '2026': 87}
+
+===== margaritas-in-the-arctic (batch 2020-09-04; balm-format check)
+  first ANY:    ('2016-05-05', 'RealDavyJones', ['aftershave', 'notes'], 'Extra lather/MLS Italian Stallion A.S. Milk | Margaritas in the Arctic')
+  first BALM:   ('2016-07-10', 'pjokinen', 'Nivea Balm | Stirling Margaritas in the Arctic Witch Hazel')
+  first SPLASH: ('2016-06-18', 'airbornesimian', "*Extra lather, cold water splashes, Stirling Soap Company* Margaritas in the Arctic *Witch Hazel & Aloe, Captain's Choice* Lime *Aftershave.")
+  first EDT:    ('2024-04-16', 'OnionMiasma', 'Stirling Soap Co. - Margaritas in the Arctic')
+  per-year rows: {'2016': 43, '2017': 74, '2018': 36, '2019': 40, '2020': 140, '2021': 123, '2022': 146, '2023': 118, '2024': 133, '2025': 58, '2026': 91}
+
+===== sandpiper (batch 2020-09-04; balm-format check)
+  first ANY:    ('2016-10-14', 'jdubba', ['aftershave'], 'Stirling Soap Co. &mdash; Sandpiper | Eucerin &mdash; Rich Creme')
+  first BALM:   ('2016-11-11', 'starvinghippo', 'Stirling Sandpiper and balm')
+  first SPLASH: ('2017-06-17', 'moebimoebi', '[Stirling Soap Co. - Sandpiper - Aftershave](https://trythatsoap.com/collection/359/?product_type=aftershave)')
+  first EDT:    ('2019-01-11', 'shredsofmetal', 'Stirling Sandpiper')
+  per-year rows: {'2016': 13, '2017': 44, '2018': 52, '2019': 110, '2020': 177, '2021': 107, '2022': 65, '2023': 77, '2024': 28, '2025': 30, '2026': 13}
+
+===== christmas-eve (batch 2023-11-01; balm-format check: balm strings before Nov 2023?)
+  first ANY:    ('2016-05-05', 'repete66219', ['notes'], '')
+  first BALM:   ('2018-01-09', 'mjanth', 'Nivea Sensitive Balm / Stirling Christmas Eve')
+  first SPLASH: ('2019-12-05', 'CosmoBarber', 'Stirling - Christmas Eve Splash')
+  first EDT:    ('2019-06-25', 'miRNA183', 'Stirling’s Christmas Eve. The scent very much reminds me of how my grandparents’ house smelled during Christmas. I think the combination of vanilla and cranberry with the woodiness of pine just nails ')
+  per-year rows: {'2016': 29, '2017': 26, '2018': 62, '2019': 75, '2020': 185, '2021': 179, '2022': 155, '2023': 118, '2024': 157, '2025': 145, '2026': 74}
+
+===== oro-valley (batch 2023-11-08; balm-format check)
+  first ANY:    ('2021-12-03', 'intertextonics', ['soap', 'aftershave', 'notes'], '[Zingari - Unscented - Balm](https://trythatsoap.com/collection/1462/?product_type=balm) | Stirling Soap Co. - Oro Valley - Aftershave')
+  first BALM:   ('2021-12-03', 'intertextonics', '[Zingari - Unscented - Balm](https://trythatsoap.com/collection/1462/?product_type=balm) | Stirling Soap Co. - Oro Valley - Aftershave')
+  first SPLASH: ('2021-12-03', 'intertextonics', '[Zingari - Unscented - Balm](https://trythatsoap.com/collection/1462/?product_type=balm) | Stirling Soap Co. - Oro Valley - Aftershave')
+  first EDT:    ('2023-07-23', 'ginopono', 'Stirling Soap Co. - Oro Valley | Trickhole.')
+  per-year rows: {'2021': 5, '2022': 14, '2023': 26, '2024': 56, '2025': 110, '2026': 19}
+
+===== sandalwood (batch 2023-11-08; balm-format check (Stirling sandalwood only))
+  first ANY:    ('2016-05-01', 'merikus', ['preshave'], 'Extra Lather | Witch Hazel (alcohol based) | Roam Koyvu')
+  first BALM:   ('2016-05-04', 'kaesees', 'Barclay Crocker Sandalwood & Juniper balm')
+  first SPLASH: ('2016-05-15', 'ACMEanvils', 'Cold water, Dickenson Witch hazel with lime essential oil, DR Harris sandalwood aftershave splash')
+  first EDT:    ('2016-06-02', 'unbrownloco', 'St. James of London Sandalwood and Bergamot')
+  per-year rows: {'2016': 372, '2017': 455, '2018': 425, '2019': 730, '2020': 1157, '2021': 1273, '2022': 1128, '2023': 1074, '2024': 779, '2025': 718, '2026': 609}

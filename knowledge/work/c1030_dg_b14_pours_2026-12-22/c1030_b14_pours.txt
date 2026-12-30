@@ -1,0 +1,214 @@
+DG B14 brush rows: 798
+authors: 50
+top authors: [('Marquis90', 139), ('merikus', 80), ('jeffm54321', 61), ('35048467', 50), ('WheezySoul', 46), ('Ramjet615', 45), ('InfernalInternal', 42), ('twagshot', 25), ('JoboozeRum', 24), ('EldrormR', 24), ('frankieIVfingers', 21), ('sahenders', 21), ('brokenjaw622', 20), ('Semaj3000', 17), ('Letitroll13', 16)]
+
+=== pour totals (pour | rows | authors | handles) ===
+   129   1 authors  'Dogwood / Mammoth yellow label release'  handles={'(no handle)': 129}
+    87   3 authors  'Artisan s Choice'  handles={'(no handle)': 43, 'jefferson': 44}
+    78   2 authors  'Nebula'  handles={'(no handle)': 78}
+    69  12 authors  '(bare)'  handles={'jefferson': 22, '(no handle)': 45, 'jeffington': 2}
+    60   2 authors  'Dogwood Handcrafts /'  handles={'(no handle)': 60}
+    40   3 authors  'Dogwood Handcrafts'  handles={'(no handle)': 40}
+    38   4 authors  'Know It All'  handles={'jefferson': 3, 'jeffington': 10, '(no handle)': 25}
+    27   3 authors  'Troll Toll'  handles={'jefferson': 6, '(no handle)': 21}
+    21   1 authors  '*Know It All*'  handles={'(no handle)': 21}
+    20   3 authors  'Artisan&#39;s Choice'  handles={'washington': 1, '(no handle)': 18, 'jeffington': 1}
+    18   1 authors  'Envy'  handles={'(no handle)': 2, 'jeffington': 1, 'washington': 15}
+    17   3 authors  'Unicorn Ivory'  handles={'(no handle)': 7, 'jeffo': 5, 'jeffington': 5}
+    17   1 authors  'Dogwood Handcraft'  handles={'(no handle)': 17}
+    17   1 authors  'Dogwood Handcrafts Ivory'  handles={'(no handle)': 17}
+    16   1 authors  '4Dogwood w/ Hybrid 2 Band'  handles={'(no handle)': 16}
+    15   3 authors  'Blood of Kings'  handles={'(no handle)': 8, 'jefferson': 7}
+    14   1 authors  'Washo Randy Watson'  handles={'(no handle)': 14}
+    13   2 authors  'Randy Watson'  handles={'washington': 13}
+     9   1 authors  'The Unicorn Ivory'  handles={'jefferson': 9}
+     8   1 authors  'AC'  handles={'jeffo': 3, '(no handle)': 5}
+     7   2 authors  'Battery'  handles={'jeffington': 7}
+     6   1 authors  'Dogwood w/ Hybrid 2 Band'  handles={'(no handle)': 6}
+     5   2 authors  'Ambition'  handles={'jefferson': 4, '(no handle)': 1}
+     5   1 authors  'Arctic Sun'  handles={'jefferson': 5}
+     4   1 authors  'BoK2.0'  handles={'(no handle)': 4}
+     3   1 authors  'Artist&#39;s Choice'  handles={'(no handle)': 3}
+     3   1 authors  'Vast'  handles={'jefferson': 3}
+     3   1 authors  'Dogwood Handcrafts handle with'  handles={'(no handle)': 3}
+     3   1 authors  'Know It All Jeffro'  handles={'(no handle)': 3}
+     3   1 authors  "Artisan's Choice 2 band"  handles={'(no handle)': 3}
+     3   1 authors  'Dogwood /'  handles={'(no handle)': 3}
+     3   1 authors  'BoK'  handles={'(no handle)': 3}
+     2   2 authors  "Artisan's Choice"  handles={'jeffington': 1, 'jefferson': 1}
+     2   1 authors  'WWBW'  handles={'(no handle)': 2}
+     2   1 authors  'Ambition with on loan from /u/ShavinginCT'  handles={'(no handle)': 2}
+     2   1 authors  'Cold'  handles={'(no handle)': 2}
+     2   1 authors  'Elite Razor beehive w/'  handles={'(no handle)': 2}
+     1   1 authors  'Vie Long Peleón Horse Hair | Wild West works Copper King | Maggard Marble Synthetic Post: Catie s Bubbles Dirty Prose Splash ❧ General Notes / TL;DR S... | Omega 40033 Boar Shaving | Rubberset 400 B5 | B8 The Unicorn Bone Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving | Grizzly Bay Shire Revisited/Maggard | DogWOOD Handcrafts Maggard 2 Band | Dogwood Handcrafts Magic Silk B4 Post: Summer Break Soaps Field Day | B5 Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm Gear Pic :: Video ❧ General Notes / TL;DR An old blade makes a return Post: Lucky Tiger After Shave and Face Tonic Fragran... | B7 ... | JohnB/Dogwood Handcrafts Acrylics w/ Timberwolf | Omega 10049 Boar'  handles={'jefferson': 1}
+     1   1 authors  'Roil'  handles={'jefferson': 1}
+     1   1 authors  'Merman'  handles={'washington': 1}
+     1   1 authors  'Magic Hour'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts Nematta'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts Fougere Nematta /'  handles={'(no handle)': 1}
+     1   1 authors  'Troll Toll by'  handles={'(no handle)': 1}
+     1   1 authors  'Summer Break Soaps Boyd /'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts Nemata /'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts #'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts # #TWOBAND'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts/'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood hybrid with'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood handle'  handles={'(no handle)': 1}
+     1   1 authors  'Vastness'  handles={'washington': 1}
+     1   1 authors  'Illusive'  handles={'(no handle)': 1}
+     1   1 authors  '/ Dogwood Handcrafts Resin Hybrid'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcraft HoM yellow label release'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood handcraft HoM yellow label release prototype'  handles={'(no handle)': 1}
+     1   1 authors  'It All'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood handcraft HoM yellow label unreleased'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcraft unreleased HoM yellow label'  handles={'(no handle)': 1}
+     1   1 authors  'Groom BoK'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handcrafts HoM yellow label prototype'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood'  handles={'(no handle)': 1}
+     1   1 authors  'Dogwood Handle with Mammoth Yellow label Release'  handles={'(no handle)': 1}
+     1   1 authors  'Mammoth Yellow label Release'  handles={'(no handle)': 1}
+
+=== bare (no pour) rows ===
+count: 69
+  2021-11-06 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-08 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-10 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-12 u/galannn | 'Declaration B14 Jefferson'
+  2021-11-27 u/J33pGuy13 | '[Declaration 28mm B11 Pearl of the Stars](https://imgur.com/XCMlnDL) | [Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-11-29 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-12-03 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-12-08 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2021-12-10 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-12-16 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2021-12-18 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-12-27 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2021-12-28 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2022-01-06 u/galannn | 'Declaration B14 Jefferson'
+  2022-01-07 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2022-01-11 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2022-01-12 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2022-01-12 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2022-01-14 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2022-02-04 u/J33pGuy13 | '[Declaration 28mm B14 Know it All](https://imgur.com/4IfYWin)'
+  2022-02-13 u/galannn | 'Declaration Jefferson B14'
+  2022-02-20 u/merikus | 'Declaration Grooming - B14'
+  2022-02-22 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2022-02-27 u/merikus | 'Declaration Grooming - B14'
+  2022-03-06 u/merikus | 'Declaration Grooming - B14'
+  2022-04-11 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2022-04-14 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-15 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-16 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-17 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-18 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-20 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-26 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-29 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-04-30 u/Ramjet615 | 'Declaration Grooming Jeffington B14'
+  2022-05-05 u/JoboozeRum | 'Declaration Grooming Jefferson B14'
+  2022-05-25 u/Ramjet615 | 'Declaration Grooming Jeffington B14'
+  2022-06-28 u/JoboozeRum | 'Declaration Grooming B14'
+  2022-07-15 u/JoboozeRum | 'Declaration Grooming B14'
+  2022-07-29 u/JoboozeRum | 'Declaration Grooming B14'
+  2022-09-22 u/ShavingInCT | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)'
+  2022-11-08 u/JoboozeRum | 'Declaration Grooming B14'
+  2022-11-09 u/JoboozeRum | 'Declaration Grooming B14'
+  2023-02-03 u/JoboozeRum | 'Declaration Grooming B14'
+  2023-02-07 u/JoboozeRum | 'Declaration Grooming B14'
+  2023-02-27 u/J33pGuy13 | 'DG B14'
+  2023-05-29 u/iamsms | 'Declaration Grooming B14'
+  2023-06-16 u/iamsms | 'Declaration Grooming B14 28mm'
+  2023-07-16 u/ChrisDaBombz | 'Declaration Grooming B14'
+  2024-02-06 u/iamsms | 'Declaration Grooming B14'
+  2024-03-03 u/hugbckt | 'DG B14'
+  2024-03-05 u/hugbckt | 'DG B14'
+  2024-03-08 u/hugbckt | 'DG B14'
+  2024-03-12 u/bmac92 | 'DG B14'
+  2024-03-27 u/bmac92 | 'DG B14'
+  2024-04-05 u/jwoods23 | 'Declaration Grooming B14'
+  2024-04-06 u/jwoods23 | 'Declaration Grooming B14'
+  2024-04-09 u/jwoods23 | 'Declaration Grooming B14'
+  2024-04-14 u/iamsms | 'Declaration Grooming B14'
+  2024-07-11 u/iamsms | 'Declaration Grooming B14'
+  2024-07-18 u/iamsms | 'Declaration Grooming B14'
+  2024-07-18 u/iamsms | 'Declaration Grooming B14'
+  2024-07-22 u/iamsms | 'Declaration Grooming B14'
+  2024-07-27 u/iamsms | 'Declaration Grooming B14'
+  2024-07-27 u/iamsms | 'Declaration Grooming B14'
+  2024-07-31 u/iamsms | 'Declaration Grooming B14'
+  2024-08-06 u/iamsms | 'Declaration Grooming B14'
+  2024-10-06 u/iamsms | 'Declaration Grooming B14'
+  2025-05-22 u/jesseix | 'DG B14'
+
+=== pour x author matrix (pours with >=2 authors) ===
+  'Artisan s Choice' (87 rows): {'WheezySoul': 45, '35048467': 34, 'domjcroce': 8}
+  'Nebula' (78 rows): {'merikus': 77, 'GUTLMaster': 1}
+  '(bare)' (69 rows): {'JoboozeRum': 16, 'iamsms': 13, 'J33pGuy13': 12, 'ShavingInCT': 7, 'galannn': 6, 'merikus': 3, 'hugbckt': 3, 'jwoods23': 3, 'Ramjet615': 2, 'bmac92': 2, 'ChrisDaBombz': 1, 'jesseix': 1}
+  'Dogwood Handcrafts /' (60 rows): {'jeffm54321': 59, 'Ramjet615': 1}
+  'Dogwood Handcrafts' (40 rows): {'InfernalInternal': 36, 'brokenjaw622': 3, 'LaTuskFamilia': 1}
+  'Know It All' (38 rows): {'EldrormR': 23, 'BourbonInExile': 13, 'xgoldenjackalx': 1, 'bigwalleye': 1}
+  'Troll Toll' (27 rows): {'Banedon38': 15, 'Ramjet615': 10, 'A1_Shaves': 2}
+  'Artisan&#39;s Choice' (20 rows): {'35048467': 13, 'Ramjet615': 4, 'twagshot': 3}
+  'Unicorn Ivory' (17 rows): {'solyomb': 7, 'frankieIVfingers': 5, 'BEARDoc669': 5}
+  'Blood of Kings' (15 rows): {'snoo-ting': 7, 'MikeFightsBears': 4, 'VisceralWatch': 4}
+  'Randy Watson' (13 rows): {'frankieIVfingers': 9, 'Jgalaxy': 4}
+  'Battery' (7 rows): {'frankieIVfingers': 6, 'Isthisnamegood67': 1}
+  'Ambition' (5 rows): {'ShavingInCT': 4, 'Zimora': 1}
+  "Artisan's Choice" (2 rows): {'Ramjet615': 1, 'WheezySoul': 1}
+
+=== single-author pours ===
+  'Dogwood / Mammoth yellow label release' (129 rows): {'Marquis90': 129}
+  '*Know It All*' (21 rows): {'sahenders': 21}
+  'Envy' (18 rows): {'Ramjet615': 18}
+  'Dogwood Handcraft' (17 rows): {'Semaj3000': 17}
+  'Dogwood Handcrafts Ivory' (17 rows): {'brokenjaw622': 17}
+  '4Dogwood w/ Hybrid 2 Band' (16 rows): {'Letitroll13': 16}
+  'Washo Randy Watson' (14 rows): {'twagshot': 14}
+  'The Unicorn Ivory' (9 rows): {'namziah': 9}
+  'AC' (8 rows): {'twagshot': 8}
+  'Dogwood w/ Hybrid 2 Band' (6 rows): {'rocksalt131': 6}
+  'Arctic Sun' (5 rows): {'Jgalaxy': 5}
+  'BoK2.0' (4 rows): {'JoboozeRum': 4}
+  'Artist&#39;s Choice' (3 rows): {'35048467': 3}
+  'Vast' (3 rows): {'K1986': 3}
+  'Dogwood Handcrafts handle with' (3 rows): {'dmbtech': 3}
+  'Know It All Jeffro' (3 rows): {'InfernalInternal': 3}
+  "Artisan's Choice 2 band" (3 rows): {'Ramjet615': 3}
+  'Dogwood /' (3 rows): {'Marquis90': 3}
+  'BoK' (3 rows): {'JoboozeRum': 3}
+  'WWBW' (2 rows): {'InfernalInternal': 2}
+  'Ambition with on loan from /u/ShavinginCT' (2 rows): {'nick7790': 2}
+  'Cold' (2 rows): {'SaintBandicoot': 2}
+  'Elite Razor beehive w/' (2 rows): {'jesseix': 2}
+  'Vie Long Peleón Horse Hair | Wild West works Copper King | Maggard Marble Synthetic Post: Catie s Bubbles Dirty Prose Splash ❧ General Notes / TL;DR S... | Omega 40033 Boar Shaving | Rubberset 400 B5 | B8 The Unicorn Bone Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving | Grizzly Bay Shire Revisited/Maggard | DogWOOD Handcrafts Maggard 2 Band | Dogwood Handcrafts Magic Silk B4 Post: Summer Break Soaps Field Day | B5 Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm Gear Pic :: Video ❧ General Notes / TL;DR An old blade makes a return Post: Lucky Tiger After Shave and Face Tonic Fragran... | B7 ... | JohnB/Dogwood Handcrafts Acrylics w/ Timberwolf | Omega 10049 Boar' (1 rows): {'Mentioned_Videos': 1}
+  'Roil' (1 rows): {'frankieIVfingers': 1}
+  'Merman' (1 rows): {'BVsaPike': 1}
+  'Magic Hour' (1 rows): {'galannn': 1}
+  'Dogwood Handcrafts Nematta' (1 rows): {'Ramjet615': 1}
+  'Dogwood Handcrafts Fougere Nematta /' (1 rows): {'Ramjet615': 1}
+  'Troll Toll by' (1 rows): {'Ramjet615': 1}
+  'Summer Break Soaps Boyd /' (1 rows): {'Ramjet615': 1}
+  'Dogwood Handcrafts Nemata /' (1 rows): {'Ramjet615': 1}
+  'Dogwood Handcrafts #' (1 rows): {'OneSheepDog': 1}
+  'Dogwood Handcrafts # #TWOBAND' (1 rows): {'OneSheepDog': 1}
+  'Dogwood Handcrafts/' (1 rows): {'jeffm54321': 1}
+  'Dogwood hybrid with' (1 rows): {'rocksalt131': 1}
+  'Dogwood handle' (1 rows): {'rocksalt131': 1}
+  'Vastness' (1 rows): {'Ramjet615': 1}
+  'Illusive' (1 rows): {'MrMoneyFitness': 1}
+  '/ Dogwood Handcrafts Resin Hybrid' (1 rows): {'jeffm54321': 1}
+  'Dogwood Handcraft HoM yellow label release' (1 rows): {'Marquis90': 1}
+  'Dogwood handcraft HoM yellow label release prototype' (1 rows): {'Marquis90': 1}
+  'It All' (1 rows): {'EldrormR': 1}
+  'Dogwood handcraft HoM yellow label unreleased' (1 rows): {'Marquis90': 1}
+  'Dogwood Handcraft unreleased HoM yellow label' (1 rows): {'Marquis90': 1}
+  'Groom BoK' (1 rows): {'JoboozeRum': 1}
+  'Dogwood Handcrafts HoM yellow label prototype' (1 rows): {'Marquis90': 1}
+  'Dogwood' (1 rows): {'InfernalInternal': 1}
+  'Dogwood Handle with Mammoth Yellow label Release' (1 rows): {'Marquis90': 1}
+  'Mammoth Yellow label Release' (1 rows): {'Marquis90': 1}
+
+=== (1027) B17 Magic Hour second-attestation check ===
+B17 Magic Hour rows: 1
+  2025-04-09 u/BourbonInExile | 'Declaration B17 Jeffo "Magic Hour"'
+B19 brush rows: 0

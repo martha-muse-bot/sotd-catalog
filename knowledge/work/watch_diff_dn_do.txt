@@ -1,0 +1,13 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 642 -> 638
+   FLIP: ('taconic-shave-urban-woods-shaving-cream-4-oz', 'AVAIL True->False', False)
+   FLIP: ('vintage-1905-simon-pure-cutlery-co-straight-razor', 'AVAIL True->False', False)
+   FLIP: ('vintage-solingen-5-jahre-garantie', 'AVAIL True->False', False)
+   FLIP: ('vintage-trade-mark-silver-steel-straight-razor-set', 'AVAIL True->False', False)
+Maggard: 3158 -> 3158 products, avail 2519 -> 2518
+   FLIP: ('proraso-eucalyptus-oil-and-menthol-aftershave-splash-100ml', 'AVAIL True->False', False)
+HoM seaforth hits: []

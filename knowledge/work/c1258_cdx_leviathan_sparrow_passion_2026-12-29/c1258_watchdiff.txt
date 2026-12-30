@@ -1,0 +1,31 @@
+OUMO: old 591 / new 591
+  Oumo flips: 0
+  ST-3 'super-fiber-st-3-shaving-brush-knot' | 'Super Fiber ST-3 shaving brush knot' | created 2026-07-24T00:38:40-07:00 | avail [False, True, True, True, False, True, True, True, True, True, True, True, True, True, True, True]
+  ST-3 listings: done (none printed = zero)
+  2026-KNOT 'elixir-finest-two-band-shaving-brush-knot' | 'Elixir-1 Finest Two-band shaving brush knot' | created 2025-11-27T01:37:26-08:00 | avail True | updated 2026-12-29T11:13:17-08:00
+  2026-KNOT 'epoch-2-two-band-badger-handtied-knot' | 'Epoch-2 two band badger handtied knot' | created 2026-04-14T01:30:23-07:00 | avail False | updated 2026-12-29T11:13:17-08:00
+  2026-KNOT 'golden-tip-x-2-shaving-brush-knot' | 'Golden Tip (X-2) Shaving brush knot' | created 2026-12-24T00:32:34-08:00 | avail True | updated 2026-12-29T11:13:15-08:00
+  2026-KNOT 'zhuquepre-order' | 'ZhuQue(Pre-Order)' | created 2026-02-05T01:35:47-08:00 | avail True | updated 2026-12-29T11:13:17-08:00
+== bm_products.json: old 98 / new 98
+  flips: 0
+  B&M available (first-variant): 55/98
+  B&M shared updated_at: ['2026-12-29T14:13:28-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p2.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p3.json: old 250 / new 250
+  flips: 1
+    ('executive-man-eau-de-toilette', 'True->False $29.95->$29.95', 'Executive Man - Eau de Toilette (Cologne)')
+  Stirling page total: 250
+== st_p4.json: old 100 / new 100
+  flips: 0
+  Stirling page total: 100

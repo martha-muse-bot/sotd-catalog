@@ -1,0 +1,132 @@
+genuine brush rows: 2541; authors: 90
+
+quoted handle names: 33
+  'Blue and Purple': 85 rows / 1 authors
+  'Nebula': 60 rows / 2 authors
+  'Copper King': 34 rows / 1 authors
+  'Creamsicle': 16 rows / 2 authors
+  'Monsoon': 13 rows / 2 authors
+  'Ag': 10 rows / 1 authors
+  'Copper Shadow': 8 rows / 1 authors
+  'Sioux': 5 rows / 1 authors
+  'Starry Night': 4 rows / 1 authors
+  'Amethyst Water': 4 rows / 1 authors
+  'Dulce': 4 rows / 1 authors
+  'Egon': 3 rows / 1 authors
+  'Black Pearl': 3 rows / 1 authors
+  'Venom': 3 rows / 1 authors
+  'Ice': 3 rows / 1 authors
+  'Space': 2 rows / 1 authors
+  'Aweigh': 2 rows / 1 authors
+  'Scheifele': 2 rows / 1 authors
+  'Samurai': 2 rows / 1 authors
+  'Hallows': 2 rows / 1 authors
+  'Ahoy': 1 rows / 1 authors
+  'Odin': 1 rows / 1 authors
+  'sea glass': 1 rows / 1 authors
+  'Sunrise Glow': 1 rows / 1 authors
+  'Boomtown': 1 rows / 1 authors
+  'Stardust': 1 rows / 1 authors
+  'coin': 1 rows / 1 authors
+  '2018VP1': 1 rows / 1 authors
+  'Bob': 1 rows / 1 authors
+  'Parfait': 1 rows / 1 authors
+  'White Flame': 1 rows / 1 authors
+  'Valley': 1 rows / 1 authors
+  'HGS': 1 rows / 1 authors
+
+2025-2026 rows (author, date, brush):
+  gcgallant 2025-01-01: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+  Eructate 2025-01-13: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-01-21: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  gcgallant 2025-01-24: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  Eructate 2025-01-28: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  sahenders 2025-01-31: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+  Eructate 2025-02-11: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-02-21: '[Wild West Brushworks - Shock - 26mm Timberwolf](Picture Link 24)'
+  sahenders 2025-02-24: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+  gcgallant 2025-03-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  Eructate 2025-03-04: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-03-07: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-03-24: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  gcgallant 2025-03-29: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  RedMosquitoMM 2025-03-30: 'Wild West Brushworks “Creamsicle” 26mm Sweet Spot'
+  Eructate 2025-03-31: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-04-02: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  ashbeowulf_returns 2025-04-03: 'Wild West Brushworks with Black Synth knot'
+  Eructate 2025-04-09: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-04-25: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  Eructate 2025-04-29: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+  gcgallant 2025-05-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-05-16: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  W5IEM 2025-05-29: 'Wild West Brushworks Synthetic'
+  gcgallant 2025-05-30: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-06-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-06-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  Impressive_Donut114 2025-06-24: 'Wild West Brushworks Hallows Maggard SHD 26mm'
+  Impressive_Donut114 2025-06-26: 'Wild West Brushworks Hallows Maggard SHD 26mm $SHD'
+  gcgallant 2025-07-03: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+  gcgallant 2025-07-09: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  Ramjet615 2025-07-11: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  gcgallant 2025-07-15: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-07-17: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-07-19: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  Ramjet615 2025-07-24: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  Ramjet615 2025-09-09: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  W5IEM 2025-09-14: 'Wild West Brushworks Synthetic'
+  Ramjet615 2025-09-19: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  W5IEM 2025-09-20: 'Wild West Brushworks Synthetic'
+  gcgallant 2025-10-31: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2025-12-20: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2026-01-01: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+  gcgallant 2026-01-09: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  W5IEM 2026-01-22: 'Wild West Brushworks Synthetic'
+  gcgallant 2026-03-31: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  gcgallant 2026-04-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  W5IEM 2026-05-04: 'Wild West Brushworks Synthetic'
+  StopTheHumans 2026-05-24: 'Wild West Brushworks handle with a Maggard HD knot'
+  sahenders 2026-05-30: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+  Ramjet615 2026-07-12: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  gcgallant 2026-09-04: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  FredBikes9876 2026-09-10: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-13: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-14: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-16: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-18: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-22: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-09-24: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-01: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-02: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-05: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-06: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-07: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-11: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-17: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-19: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-20: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-23: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-25: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-26: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-27: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-28: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-29: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-10-31: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-02: 'Wild West Brushworks PBJ SHD Badger'
+  gcgallant 2026-11-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  FredBikes9876 2026-11-03: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-04: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-05: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-06: 'Wild West Brushworks PBJ SHD Badger'
+  Impressive_Donut114 2026-11-08: 'Wild West Brushworks 26mm Maggard SHD'
+  FredBikes9876 2026-11-09: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-10: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-12: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-13: 'Wild West Brushworks PBJ SHD Badger'
+  gcgallant 2026-11-14: 'Wild West Brushworks Blue Space 26mm Cashmere'
+  FredBikes9876 2026-11-17: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-18: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-19: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-20: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-23: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-24: 'Wild West Brushworks PBJ SHD Badger'
+  FredBikes9876 2026-11-25: 'Wild West Brushworks PBJ SHD Badger'

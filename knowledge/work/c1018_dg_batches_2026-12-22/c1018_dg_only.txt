@@ -1,0 +1,132 @@
+
+== B12: total 228 | DG-ctx 221 | Zenith 0 | other 7
+  DG first: 2021-05-25 last: 2026-12-14
+  DG years: [('2021', 145), ('2022', 30), ('2023', 23), ('2024', 9), ('2025', 5), ('2026', 9)]
+  DG authors: 22 [('Ramjet615', 40), ('el_charminman', 36), ('EH52', 35), ('BourbonInExile', 13), ('Letitroll13', 13)]
+  DG first 3 rows:
+    Mr_OneMoreTime 2021-05-25 | "Declaration Grooming: Chat's Choice B12 | Very soft, verrrry gelly (near b10 levels) with just a little quasi-scritch added from a small handful of what seem to be non-treated hairs dispersed throughout the knot. It adds a unique and interesting texture to what would otherwise be your typical soft gel knot. Looking forward to using it some more and seeing how it evolves over time, especially with the dark hairs."
+    Mr_OneMoreTime 2021-05-27 | "Declaration Grooming: Chat's Choice B12"
+    ShavingInCT 2021-05-29 | '[DG Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)'
+  OTHER rows (non-DG, non-Zenith):
+       4  'Kent B12 Silvertip'
+       2  'Bristle Brushworks B12 Hucklaration'
+       1  'Pile of B12 Tips'
+
+== B13: total 1328 | DG-ctx 1272 | Zenith 0 | other 56
+  DG first: 2021-07-09 last: 2026-12-05
+  DG years: [('2021', 335), ('2022', 382), ('2023', 284), ('2024', 170), ('2025', 65), ('2026', 36)]
+  DG authors: 51 [('truebill47', 257), ('WheezySoul', 127), ('WudULikADrinkPackage', 96), ('35048467', 85), ('sgrdddy', 70)]
+  DG first 3 rows:
+    Secret_Squirrel2 2021-07-09 | 'Dogwood Declaration B13 26mm'
+    BVsaPike 2021-07-20 | 'Declaration Grooming Jefferson B13 Nebula'
+    frankieIVfingers 2021-07-21 | 'Prometheus Handcrafts - Matte Bone - 28mm DG B13'
+  OTHER rows (non-DG, non-Zenith):
+       9  'Jefferson Dumb Courage B13'
+       8  'SBS Blair B13'
+       7  'Jefferson Roil B13'
+       7  'Jefferson Bone 28mm B13'
+       6  'Washington AC B13'
+       5  'SBS Blair with 28mm B13'
+       3  'Paladin 26mm B13'
+       2  'B13 Roil (on loan)'
+       1  'Jefferson Roil - B13'
+       1  'Doglaration &quot;Bleeding Barbershop&quot; B13'
+
+== B14: total 1132 | DG-ctx 1035 | Zenith 50 | other 48
+  DG first: 2020-06-01 last: 2026-12-16
+  DG years: [('2020', 1), ('2021', 31), ('2022', 423), ('2023', 157), ('2024', 206), ('2025', 133), ('2026', 84)]
+  DG authors: 55 [('Marquis90', 189), ('merikus', 80), ('jeffm54321', 62), ('EldrormR', 59), ('nickasimpson', 50)]
+  DG first 3 rows:
+    Mentioned_Videos 2020-06-01 | "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Prose Splash     ❧ General Notes / TL;DR  S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The Jefferson - Unicorn Bone (srs? uses) Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving 24mm Badger | Grizzly Bay Shire Revisited/Maggard 26mm SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger 28mm (3 uses) | Dogwood Handcrafts - Magic Silk B4 (5 uses) Post: Summer Break Soaps - Field Day | Declaration Grooming B5 Jefferson - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm      Gear Pic :: Video  ❧ General Notes / TL;DR  An old blade makes a return (fo... | Zenith B14 | Semogue 1305 (11 uses) Post: Lucky Tiger After Shave and Face Tonic (a sgrdddy classic) Fragran... | Declaration Grooming B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ 26mm Timberwolf | Omega 10049 Boar"
+    galannn 2021-11-06 | 'Declaration B14 Jefferson'
+    Ramjet615 2021-11-06 | 'Declaration Grooming &quot;Troll Toll&quot; Jefferson B14'
+  OTHER rows (non-DG, non-Zenith):
+      13  "[Noble Otter 'Hot Pink' with B14](https://imgur.com/zPVeRbQ)"
+       7  'Dogleration B14'
+       5  'Noble Otter B14'
+       3  'Jefferson Vast(er) B14'
+       3  '[B14 Doglaration](https://www.instagram.com/p/CY1o-eQhgWE/)'
+       3  'Jeffo B14 AC'
+       2  "Noble Otter 'Hot Pink' B14"
+       2  "NO 'Hot Pink' B14"
+       2  'Rubberset B14'
+       1  'Washo Randy Watson B14'
+  Zenith first: 2017-01-19 | Zenith top: [('Zenith B14 Boar 28mm', 43), ('Zenith B14', 2), ('Zenith XL Boar B14 (28x50)', 1)]
+
+== B15: total 868 | DG-ctx 671 | Zenith 164 | other 33
+  DG first: 2022-03-20 last: 2026-12-15
+  DG years: [('2022', 221), ('2023', 197), ('2024', 142), ('2025', 62), ('2026', 49)]
+  DG authors: 39 [('rocketk455', 150), ('chronnoisseur42O', 75), ('truck_nuts', 68), ('InfernalInternal', 65), ('EldrormR', 64)]
+  DG first 3 rows:
+    ShavingInCT 2022-03-20 | '[DG Jefferson Pearl of the Stars 28mm B15](https://i.imgur.com/LlhkgYy.mp4)'
+    JoboozeRum 2022-03-25 | 'Declaration Grooming B15 Artisan&#39;s Choice Jeffington'
+    Zimora 2022-03-25 | 'Declaration Grooming B15 Artisan’s Choice'
+  OTHER rows (non-DG, non-Zenith):
+      17  '5DG B15 All Might True Form Washington  Badger'
+       5  'BristleBrushwerks Bay Laruel Burl B15'
+       4  'Butchwood Grooming 28mm B15'
+       3  'Jeffington Somber Hour B15'
+       2  'Semogue B15'
+       1  'SBS Hamilton B15'
+       1  '5DG B15 All Might True Form Washington Badger'
+  Zenith first: 2022-08-01 | Zenith top: [('Zenith B15 (506 U/L) 27.5mm Boar', 78), ('Zenith B15', 50), ('Zenith Olive Wood / B15 Boar', 32)]
+
+== B16: total 756 | DG-ctx 605 | Zenith 132 | other 20
+  DG first: 2022-12-29 last: 2026-10-27
+  DG years: [('2022', 1), ('2023', 197), ('2024', 236), ('2025', 120), ('2026', 51)]
+  DG authors: 27 [('frankieIVfingers', 129), ('putneycj', 73), ('OnionMiasma', 68), ('djundjila', 65), ('putneycj3', 56)]
+  DG first 3 rows:
+    ShavingInCT 2022-12-29 | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)'
+    ShavingInCT 2023-01-03 | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)'
+    BourbonInExile 2023-01-05 | 'Dogclaration B16 28mm "America, F**k Yeah!"'
+  OTHER rows (non-DG, non-Zenith):
+      12  '6DG B16 Thaw Washington  Badger'
+       4  'Dogleration B16'
+       3  '[Dogleration B16](https://imgur.com/a/f2uMAiz)'
+       1  'Dogclaratio B16'
+  Zenith first: 2019-03-14 | Zenith top: [('Zenith B16', 38), ('Zenith - B16 24mm Boar', 32), ('Zenith B16 24mm', 25)]
+
+== B17: total 42 | DG-ctx 32 | Zenith 8 | other 2
+  DG first: 2024-02-07 last: 2025-04-09
+  DG years: [('2024', 31), ('2025', 1)]
+  DG authors: 10 [('oswald_heist', 8), ('souleater7173', 4), ('frankieIVfingers', 4), ('wolfpackncsu1', 4), ('InfernalInternal', 3)]
+  DG first 3 rows:
+    EldrormR 2024-02-07 | 'Declaration Grooming B17'
+    EldrormR 2024-02-08 | 'Declaration Grooming B17'
+    oswald_heist 2024-02-14 | 'Declaration B17'
+  OTHER rows (non-DG, non-Zenith):
+       1  'U/shavinginCT B17 Pass Around'
+       1  'u/shavinginCT B17 Pass Around'
+  Zenith first: 2019-03-04 | Zenith top: [('Zenith B17 short scrubby boar', 4), ('Zenith B17', 3), ('Zenith B17 #STUBBY', 1)]
+
+== B18: total 255 | DG-ctx 223 | Zenith 32 | other 0
+  DG first: 2024-11-01 last: 2026-12-17
+  DG years: [('2024', 19), ('2025', 156), ('2026', 48)]
+  DG authors: 6 [('truebill47', 89), ('tsrblke', 71), ('frankieIVfingers', 22), ('brokenjaw622', 21), ('Gaidin23', 19)]
+  DG first 3 rows:
+    Gaidin23 2024-11-01 | 'Dogwood Handcrafts  Declaration B18 Badger'
+    Gaidin23 2024-11-07 | 'Dogwood Handcrafts  Declaration B18 Badger'
+    Gaidin23 2024-11-16 | 'Dogwood Handcrafts  Declaration B18 Badger'
+  Zenith first: 2025-08-01 | Zenith top: [('Zenith 26mm B18 Boar', 32)]
+
+== anomaly rows: B12 2019, B14 pre-2021, B16 2019, B17 pre-2024 ==
+  B12 shadowman-12 2019-05-28 | 'Kent B12 Silvertip'
+  B12 shadowman-12 2019-06-03 | 'Kent B12 Silvertip'
+  B12 shadowman-12 2019-06-05 | 'Kent B12 Silvertip'
+  B12 shadowman-12 2019-06-05 | 'Kent B12 Silvertip'
+  B14 JohnB413 2017-01-19 | 'Zenith XL Boar B14 (28x50)'
+  B14 JohnB413 2017-01-31 | 'Zenith "Big Scrubby" B14 (28x50)'
+  B14 JohnB413 2017-04-12 | 'Zenith "Big Scrubby" Boar - B14 (28x50)'
+  B14 Mentioned_Videos 2020-06-01 | "Vie-Long Peleón Horse Hair | Wild West Brushworks - “Copper King” 26mm Badger | Maggard 24mm Marble Synthetic (like, 500 uses) Post: Catie's Bubbles - Dirty Prose Splash     ❧ General Notes / TL;DR  S... | Omega 40033 Boar Shaving Brush | Rubberset 400 B5 | B8 - The Jefferson - Unicorn Bone (srs? uses) Post: Shave Ship Armada Blossom + Zingariman Rescue Potion | West Coast Shaving 24mm Badger | Grizzly Bay Shire Revisited/Maggard 26mm SHD Fan | DogWOOD Handcrafts - Maggard 2-Band Badger 28mm (3 uses) | Dogwood Handcrafts - Magic Silk B4 (5 uses) Post: Summer Break Soaps - Field Day | Declaration Grooming B5 Jefferson - Unicorn Ivory | WWB Timberwolf Post: Stubble Buster Game + Nivea balm      Gear Pic :: Video  ❧ General Notes / TL;DR  An old blade makes a return (fo... | Zenith B14 | Semogue 1305 (11 uses) Post: Lucky Tiger After Shave and Face Tonic (a sgrdddy classic) Fragran... | Declaration Grooming B7 -... | JohnB/Dogwood Handcrafts Acrylics w/ 26mm Timberwolf | Omega 10049 Boar"
+  B14 miRNA183 2020-06-01 | 'Zenith B14'
+  B14 miRNA183 2020-06-11 | 'Zenith B14'
+  B14 wallygator88 2020-12-10 | 'Zenith B14 Boar 28mm'
+  B16 mrfrancii 2019-03-14 | 'Zenith B16'
+  B17 mpontiff 2019-03-04 | 'Zenith B17'
+  B17 benjammin_t_g 2019-09-28 | 'Zenith B17'
+  B17 benjammin_t_g 2019-10-05 | 'Zenith B17 short scrubby boar'
+  B17 benjammin_t_g 2019-10-07 | 'Zenith B17 short scrubby boar'
+  B17 benjammin_t_g 2019-12-10 | 'Zenith B17 short scrubby boar'
+  B17 mpontiff 2020-01-21 | 'Zenith B17'
+  B17 benjammin_t_g 2020-06-14 | 'Zenith B17 short scrubby boar'
+  B17 Impressive_Donut114 2022-06-10 | 'Zenith B17 #STUBBY'

@@ -1,0 +1,12 @@
+Evidence note — Run 2026-12-02 ~17:06 CST (learner)
+Thread: (c4-narrow-498) Stirling companion check Goron/Mellon/Yue/Verbena/Peffercorn/Liguria; plus (478), (492) check-digit.
+- Web searches 2026-12-02: site:stirlingsoap.com Goron/Mellon/Yue/Liguria balm/aftershave = no results;
+  "Goron Spice" balm/splash/EdT = only Stirling Spice (different scent) noise; Mellon/Peffercorn/Liguria
+  Stirling balm = aifindme mirror only, newest-12 = exactly 9 soaps + 3 balms (Rejuvenation/Senescence/Brutish),
+  read 2026-11-29, 859 products. No companion attested; absence != proof, (498)/(494) stay open.
+- Maker Goron page live 2026-12-02: $10.15 InStock, meetup sample-set scent, Santal 33-based; no companion named.
+- (492) Kathmandu AS EANs 8004214002647 and 8004214001497 BOTH pass EAN-13 check digit (computed 2026-12-02);
+  check-digit cannot resolve conflict; label photo / BU listing needed.
+- (478) B&M products.json live 2026-12-02: 1 product gift card only, updated_at 2026-12-02T18:07:48-05:00.
+- Dataset unchanged 242,017 rows max 2026-12-01; notes slice >=2026-12-01: 43 rows, 0 pattern hits.
+New leads: (500) Kathmandu EAN label/BU route; (501) Stirling companions recheck on next mirror/Maggard refresh.

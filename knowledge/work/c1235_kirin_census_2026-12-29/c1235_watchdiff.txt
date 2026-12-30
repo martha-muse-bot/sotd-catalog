@@ -1,0 +1,29 @@
+OUMO: old 592 / new 591
+  DELISTED: 'ding-rainbow-sea-shaving-brush-handle' | 'Ding - ‘Rainbow Sea’ shaving brush handle' | created 2026-12-22T04:14:12-08:00 | was avail False
+  KIRIN kirin-natural-super-badger-hair-knot: avail=[False, False, False, True, True, True, False, True] prices=['104.80', '122.50', '82.20', '92.60'] updated=2026-12-29T01:11:03-08:00
+  KIRIN kirin-2-natural-super-badger-hair-knot: avail=[True, True, True, True, True, True, True, True] prices=['104.80', '122.50', '82.20', '92.60'] updated=2026-12-29T01:11:00-08:00
+  2026-KNOT 'elixir-finest-two-band-shaving-brush-knot' | 'Elixir-1 Finest Two-band shaving brush knot' | created 2025-11-27T01:37:26-08:00 | avail True
+  2026-KNOT 'epoch-2-two-band-badger-handtied-knot' | 'Epoch-2 two band badger handtied knot' | created 2026-04-14T01:30:23-07:00 | avail False
+  2026-KNOT 'zhuquepre-order' | 'ZhuQue(Pre-Order)' | created 2026-02-05T01:35:47-08:00 | avail True
+== bm_products.json: old 98 / new 98
+  flips: 0
+  B&M available (first-variant): 55/98
+  B&M shared updated_at: ['2026-12-29T04:11:12-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p2.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p3.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p4.json: old 100 / new 100
+  flips: 0
+  Stirling page total: 100

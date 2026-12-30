@@ -1,0 +1,90 @@
+== FULL ROW 2024-12-31 Priusaurus ==
+{
+ "author": "Priusaurus",
+ "comment_id": null,
+ "created_utc": 1735656844,
+ "thread_id": "1hq992y",
+ "thread_title": "Tuesday SOTD Thread - Dec 31, 2024",
+ "thread_date": "2024-12-31",
+ "razor": "EldrormR Industries - MM24",
+ "blade": "GEM PTFE",
+ "blade_uses": null,
+ "brush": "Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic",
+ "soap": "House of Mammoth - Smash Soap",
+ "preshave": "Hot Shower",
+ "aftershave": "House of Mammoth - Smash Splash | Zingari Man - Unscented Sego Balm",
+ "fragrance": "House of Mammoth - Smash EdP",
+ "bowl": null,
+ "rating": null,
+ "notes": "December 31, 2024**\nDelicious December: Day 31.\nA month of gourmands in the books and closed with a SMASH! Here's to a great 2025!",
+ "other": {
+  "": [
+   "Post,"
+  ]
+ }
+}
+
+== Priusaurus Dec 2024 rows with 'raptor' anywhere ==
+  2024-12-31 brush='Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic'
+
+== notes-field Raptor + won/PIF/giveaway/prize/gifted/loan ==
+  2018-01-10 dendj55 brush=None
+    notes: '- -\nSoap - Abbate Y La Mantia Krokos\nBrush - Wolf Whiskers "Raptor in Posiedon\'s Lair"\nRazor - Wolfman Guerrilla OC\nPost - Chatillon Lux Unconditional Surrender\n- -\nSo I was sent this Wolfman Guerrilla OC as a Christmas gift by a friend and wet shaver. Aside from being absolutely floored by the generosity and the gesture, I know very little about the hardware. I have used (through loans) a Wolfman'
+  2019-03-14 K1986 brush='Yaqi Synthetic 26mm'
+    notes: '[SOTN March 14 2019](https://i.imgur.com/PsBTxEm.jpg)\n-\n-\n-\nBlade**: Astra SP (Shave #2?)\n-\n-\nThanks u/cosmobarber for the theme today - it made me realize how much better the Rockwell razor is compared to what I started with. This was not a pleasant shave - I nicked myself in on my chin and neck, so a couple of weepers. Post shave, in this case also included some polysporin. lol.\nRest of the item'
+  2019-06-03 stunnar brush='RazoRock F-400'
+    notes: "One:\nTwo:\nClose game yesterday for the Raptors. Unfortunately, they didn't win, but it was fantastic that they were really putting up a fight.\nHave a wonderful week!"
+  2019-06-04 CosmoBarber brush='Stirling Finest Badger'
+    notes: '[June 4, 2019 - Staring Stirling](https://i.imgur.com/PujXTZc.jpg)**\nMay the force be with Stirling Soaps. They have more scents than anyone out there I believe. They have quality soaps at a great price. Their samples are nearly an ounce. They have affordable and good quality brushes, good starter kits, and a [brand new store](https://youtu.be/rFiXZ3Vso-U)  that should be on the list of the seven '
+  2025-06-01 JoboozeRum brush='Rad Dino Lavender Milkglass w/ 26mm Raptor $RESIN'
+    notes: "[June 1, 2025](https://imgur.com/a/2025-06-01-0NDZHeq)\nMassepain and Amaretto Speciale go well together and CB's Luxury Cream always produces fantastic lather. Smash is a delicious and intoxicating boozy peach that made me seriously consider running to the liquor store and getting my shaker out.\nDaily Challenge:** I mean, using a sweet gourmand should be homage enough for the king of gourmands, bu"
+  2025-09-23 tsrblke brush='Rad Dinosaur Creations - Pastime with High Mountain Rex 26mm Badger'
+    notes: "September 23rd, 2025**\n$discord\nWhen one gets their LG prize, it should be used as soon as possible. So, I put together the entire theme. When choosing prizes I knew if I ended up with u/priusaurus's prize what I'd do. I had already discussed it with him prior to LG as an idea I had been kicking around.\nSince about 2022 I've had some pieces of bat remnant from the Louisville Slugger Factory tour s"
+  2025-09-28 oswald_heist brush='Rad Dinosaur Creations “Go Birds” w/ Raptor synthetic'
+    notes: '[September 28 2025](https://imgur.com/a/9gph9bP)**\nI received my Lather Games prize, an Eagles themed Kelly green and white brush from RDC. Overall I’m very happy with how it turned out and had a great shave with it this morning. Looking forward to getting to know the Raptor knot more.'
+  2026-07-16 AdWorried2804 brush='Rad Dinosaur Creations - Ore-Not - handle (#43) w/ AP Shave Co. - Pure Bliss - 26mm SHD Synthetic Knot'
+    notes: 'July 16, 2026 – Join Us July Thursday**\nFor the JuJ Day 16 targets, I used my MdC Vetyver soap, I used my RDC Ore-Not since I do not have a RDC Raptor knot, and I used my ATT H1 since I do not have a ATT S1 razor. 1 exact and 2 brand matches. Happy shaving and have a wonderful day.'
+
+== anchovie7468 2025-02-01 full notes ==
+{
+ "author": "anchovie7468",
+ "comment_id": null,
+ "created_utc": 1738431335,
+ "thread_id": "1if0scl",
+ "thread_title": "Saturday SOTD Thread - Feb 01, 2025",
+ "thread_date": "2025-02-01",
+ "razor": "WECK Sextoblade Hair Shaper",
+ "blade": "FROMM Hair Cut Blade (6X)",
+ "blade_uses": null,
+ "brush": "Rad Dinosaur Creations RAPTOR Synthetic (Won)",
+ "soap": "Ginger's Garden VIZIER Soap (Won)",
+ "preshave": null,
+ "aftershave": "Osage/Mennen Splash Mix | PAA Good Vibrations Aftershave (Won)",
+ "fragrance": null,
+ "bowl": null,
+ "rating": null,
+ "notes": "Saturday 2/1 Shave\nFIXED/FRUGAL February Day 1\n16th Annual One Blade in February Challenge\nSame Razor/Blade/Brush/Soap All Month\nNew Month and New Razor Challenge\nAll Equipment and Software are low cost or no cost (Won)\nThree Pass with WECK\nTouch Ups with Shiled ALU Half DE\nOverall a Great Shave to Start the Month",
+ "other": null
+}
+
+== tsrblke 2025-05-14 full notes ==
+{
+ "author": "tsrblke",
+ "comment_id": null,
+ "created_utc": 1747243216,
+ "thread_id": "1km7zk4",
+ "thread_title": "Wednesday SOTD Thread - May 14, 2025",
+ "thread_date": "2025-05-14",
+ "razor": "Gillette - SuperSpeed",
+ "blade": "Gillette 7 O'Clock (Yellow)",
+ "blade_uses": 10,
+ "brush": "Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic",
+ "soap": "House of Mammoth - You and I (Will Die) - Soap",
+ "preshave": null,
+ "aftershave": "House of Mammoth - You and I (Will Die) - Aftershave",
+ "fragrance": "House of Mammoth - You and I (Will Die)",
+ "bowl": null,
+ "rating": null,
+ "notes": "May 14th, 2025**\n$discord\nYesterday I got a message from a former classmate that my dissertation mentor had passed away after a short battle with Stage 4 lung cancer. The whole thing started and ended so fast when I reached out to a different classmate he had never even heard she was sick. She leaves behind 2 kids who are the same age as mine, which makes it hit even harder.\nThe strange circumtances of my graduate school career and plus my department hiring younger academics meant my \"mentors\" were in my general age cohort. It created an interesting dynamic where disserations were edited while feeding babies, meetings had over diaper changes, etc.\nWhile it perhaps won't mean anything to you all, I'm going to take this space to write a few interesting stories in memory.\nFirstly, while my mentor knew full and well I'm wierd, the idea I'd have a hobby involving...well any grooming at all would stun her. See I wandered the halls in beat up t-shirts and shorts, reguarly several days unshaven, and got a haircut like every 2-3 months. Mostly because I was cheap and perhaps a bit lazy. I've changed a lot since then, for a variety of reasons.\nShe would not be surprised I ammassed a hoard of stuff though. Once, when discussing my applying for a job, she noted that the job in question required someone who's attidude veered into \"do not give a shit if you don't like what I'm saying, it's gotta be said.\" We both knew this and she said \"to be frank you're a good replacement because you are....\" she paused for a long time, her mind working on words. I looked up \"it's ok, you can say 'an asshole' we both know this job needs one and I'm that.\"\nShe paused some more \"I was going to put it as \"delightfully autistic\" because you aren't mean.\"\nThis became a bit of a moniker for me for the rest of my disseration work when she needed to get my attention about something.\nAnother curious thing is that my mentor shared the same name as my wife. I won't use their real names, but I always referred to her by her full name and my wife by the single syllable nick name. Think \"Cath\" and \"Catherine.\" In my head, this distinction was clear and unwavering....less so for my fellow students. So I was having a long conversation with a fellow student once that must have at various points referenced both individuals. (We were probably discussing our respective post graduation plans or disseratation progress.) And I said, \"well Cath and I were laying in bed last night talking..\" And he immediately cut me off. \"I'm sorry WHAT?\" I looked at him and said \"c'mon man we've known each other 5 years, keep up with the nomenclature.\" We chuckled for a long bit after that.\nMy mentor also helped me when I was going through some mental stuff. Mental health is important, and she had similar issues so it was good to have someone to help navigate tough situations, who had been there before.\nShe made me a better writer, and a better person (though still an asshole I guess.) And she'll be missed. She had moved to take a new job and we didn't talk as much as we should have the last few years but I'm glad I got to reach out a few months ago before she got very sick and catch up.",
+ "other": null
+}

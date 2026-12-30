@@ -1,0 +1,11 @@
+corpus files: 11
+TFS 75th rows (any field): 0
+TFS 75th rows (aftershave field): 0
+TFS 80th rows (any field): 0
+TFS 80th rows (aftershave field): 0
+
+aftershave shard entries: 8632
+  TFS AS entry: unverified/aftershave/speick-men-aftershave-tfs-witch-hazel | brand: None | product: None | status: unverified
+  TFS AS entry: unverified/aftershave/tfs-mastro-miche | brand: None | product: None | status: unverified
+soap shard entries: 9560
+  TFS anniv soap entry: unverified/soap/tfs-80-years-anniversary | brand: Tcheon Fung Sing | product: 80 Years Anniversary | status: corroborated

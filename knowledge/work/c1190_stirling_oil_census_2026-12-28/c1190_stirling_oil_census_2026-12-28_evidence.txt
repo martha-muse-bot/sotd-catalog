@@ -1,0 +1,167 @@
+# Evidence note — (1190) Stirling oil-line dataset census + (1192) retitle bracket
+Run 2026-12-28 ~01:06 CST (learner run)
+
+## Thread pulled
+Backlog (1190) — Stirling Beard & Pre-Shave Oil line dataset census: which of the
+36 maker-listed oil scents have dataset attestations vs zero rows (catalog entry
+build order). Secondary (1192) — oil retitle date ("pre-shave oil" → "Beard &
+Pre-Shave Oil"). Standing watches rechecked (B&M / CL / WWBW / Stirling feeds).
+
+## Sources
+- Maker store feeds, live curl 2026-12-28 ~07:09 UTC: stirlingsoap.com/products.json
+  p1–p4 (st_p1_fresh.json, st_p2_fresh.json in this dir) — 36 Beard & Pre-Shave Oil
+  products, all $14.95, all available:true, identical set to the Dec 27 (c1168)
+  census (added: none; removed: none; price/avail changes: none).
+- Full-corpus census, sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20.
+  Scripts in this dir: c1190_census.py (v1, killed — field-level, too slow),
+  c1190_census2.py (v2, killed — field-level, preshave-soap pollution),
+  c1190_census3.py (v3/v3b/v3c — segment-level iterations), c1190_census4.py (v4/v4b),
+  c1190_census5.py (v5), c1190_census6.py (v6), c1190_census7.py (v7/v7b FINAL).
+  Final results: c1190_results_v7.json (+ c1190_census7b.txt).
+- Retitle scripts: c1192_retitle.py/.txt, c1192_followup.py/.txt, c1192_firsts.json.
+- Island Man follow-up: c1190_islandman.py/.txt. Thin-scent verification:
+  c1190_thin.py/.txt. Spot checks: c1190_spotcheck.py/.txt.
+- Catalog check: catalog/catalog_merged/*.json — zero real Stirling oil entries
+  (10 id-hits are unverified multi-product junk clusters or 'toil' substring
+  false positives, e.g. 'eau-de-toilette'); no 'oil'/'preshave' category exists.
+- Watches: c1190_fetch_watches.py, c1190_watchdiff.py/.txt, watches/ (bm/cl/wwbw/st_p1/st_p2).
+
+## Method (v7, final — the method traps matter as much as the numbers)
+Segment = one '|' piece or one line of the preshave/other fields, plus notes lines
+≤160 chars (template product lines). A segment counts for scent S iff it contains
+'stirling' AND an oil token (oil | preshave | pre-shave | beard) AND NO soap-word
+(preshave-soap, soap-bar, bar, shampoo, bath, butter, cube) AND S in one of two
+forms — A: Stirling['s| Soap Co.| Soap Company] S [allowed follow]; B: Stirling...
+(preshave|beard|oil)... S. 'OIL' = the word 'oil' occurs AFTER the scent match;
+'AMB' = preshave/beard render form with no 'oil' word; 'balm' after the scent =
+the Beard Balm product, counts for nothing.
+Retired false positives, each verified by reading the row:
+- Field-level census: Stirling Pre-Shave Soap rows pollute any 'preshave' token
+  (v2 killed; 7,028 field-level 'stirling+oil' rows are mostly the soap).
+- Notes blobs: a Stirling soap line + 'oil' on another line (SDM 2016-05-08 =
+  wife's 'RazoRock Essential Oil of Lavender' line; Banes_Pubes 2017-01-30/31
+  Baker Street soap + 'WK Beard Oil prototype' line; Coniferous 2021-06-02,
+  Dunshire/worbx 2023-07-13) — fixed by line-splitting (v3c).
+- Long notes prose lines: 'oil warmers' (Christmas Eve, kind_simian ×2),
+  'essential-oil-sharp-edge' (Coniferous), 'fragrant oil' (Cool Blue),
+  'coconut oil' (Stirling Black = Black Cherry aftershave + coconut oil),
+  'fragrance oil' (Campania/WheezySoul is 'fragrance oil he discovered' about
+  Smilez for Miles), 'Oil of Olay' (Sandalwood) — fixed by the ≤160-char notes
+  cap + preshave/other-first design (v5) and the oil-after-scent rule (v7).
+- Prefix collisions: 'Stirling Black Cherry' ≠ 'Stirling Black'; 'Stirling
+  Vanilla Sandalwood' ≠ 'Sandalwood' — fixed by the allowed-follow guard (v4).
+- Beard Balm: 'Stirling Deep Blue Sea Beard Oil + Mountain Man Beard Balm'
+  falsely credits Mountain Man; 107 Unscented + 9 Barbershop AMB rows were
+  beard balm — fixed by the oil-after-scent / balm-after-scent rule (v7).
+- v6 bugs (fixed in v7): FOLLOW consumed the oil token so 'oil-after-scent'
+  saw nothing (Arkadia 39→0, Gentleman 38→0); a vacuous pat_a match returned
+  None before pat_b was tried (CosmoBarber 'Stirling Pre-Shave Oil - Barbershop'
+  rows lost). v6 numbers are VOID; cite v7 only.
+- (1168) correction: its 'Oct 19 Island Man' 2026 row is NOT an oil row (other
+  field is Tags-only; the match was notes prose). The 2026 Island Man rows are
+  May 17 ×2 (other-field 'Beard Oil' dicts) + Jun 28 ×1 (seventiesfro notes line
+  'Beard: Stirling Island Man oil'). 2026 oil total stays 7 rows / 4 posts
+  (Apr 10 Campania 1, Apr 30 Barbershop 3 rows = 1 OIL + 2 AMB renders,
+  May 17 Island Man 2, Jun 28 Island Man 1) — composition corrected, total kept.
+
+## Findings — (1190) RESOLVED [catalog]
+FINAL census (v7b): 1,001 oil rows; 26 of 42 scents attested (20 of 36 live +
+all 6 delisted candidates); 16 live scents with ZERO oil rows.
+- Attested live (20), oil rows / authors / span:
+  Unscented 179/14 (2017-02-11→2023-04-13; heybobitsme 141 — daily-use
+  concentration), Sharp Dressed Man 106/4 (2018-07-05→2023-03-04; EH52 63
+  notes-template lines + rocketk455 33), Haverford 76/4 (pi-rho 73),
+  Baker Street 69/2 (EH52 68 notes-template lines + ItchyPooter 1),
+  Mountain Man 51/4 (rocketk455 40), Executive Man 48/6 (rocketk455 35),
+  Bergamot Lavender 48/3 (rocketk455 44), Ben Franklin — see delisted,
+  Ozark Mountain 43/3 (rocketk455 41), Deep Blue Sea 42/2 (rocketk455 33),
+  Arkadia 39/1 (rocketk455 ONLY), Stirling Gentleman 38/1 (rocketk455 ONLY),
+  Hipster — see delisted, Sandpiper 36/5, Agar — see delisted,
+  Bay Rum 32/1 (rocketk455 ONLY), Stirling Spice 16/1 (seventiesfro ONLY),
+  Barbershop 7/4 (2018-05-07→2026-04-30; CosmoBarber 4, jadedfaith7 raw 1,
+  EldrormR 1, wawmbocawmbo 1; + 3 AMB renders incl. jadedfaith7 ×2),
+  Ramblin' Man 4/1 (rocketk455 ONLY), Margaritas in the Arctic 2/2,
+  Christmas Eve 1/1 (pencilneckco 2023-01-19), Autumn Glory 1/1
+  (LarskiTheSage 2025-11-25), Campania 1/1 (geneaut 2026-04-10).
+- Attested DELISTED (6) — oil exists in the dataset but NO live oil listing
+  in the 36-product store line (re-fetched today; scents still live in other
+  formats): Island Man 7/3 (2017-12-17→2026-06-28; Beezmeister 2017,
+  WheezySoul ×5 2021, JoelB ×2 2026-05-17, seventiesfro 2026-06-28),
+  Ben Franklin 44/2 (2017-02-15→2018-09-27; rocketk455 38), Hipster 38/2
+  (2019-06-20→2021-03-04), Agar 34/4 (2018-07-30→2022-11-19),
+  Dunshire 9/1 (Jimtasticness ONLY, 2018-07-08→2018-07-26),
+  Weekend in Malibu 30/1 (EmuEducator ONLY, 2020-07-24→2020-08-31).
+  Delist dates unpinned — new lead (1193).
+- Zero-oil live scents (16): British Leather, Bonafide, Carmichael, Alighieri,
+  Oud Sigma, Sandalwood, Stirling Black, Oro Valley, Deton-8, Stirling Clubman,
+  Friends to the End, I, Rich Moose, Duke, Cool Blue, Piacenza, Coniferous.
+  AMB hints: I, Rich Moose 14 AMB (mpark6288 2025-08 'Stirling - I, Rich Moose
+  - Preshave' renders — likely oil per the (1168) render rule, single author;
+  new lead (1194)); Oud Sigma 1 AMB; Stirling Clubman 1 AMB.
+- Multi-author (≥2) attested: 16 scents (Unscented, SDM, Haverford, Baker St,
+  Mountain Man, Executive Man, Bergamot Lavender, Ben Franklin, Ozark Mountain,
+  Deep Blue Sea, Hipster, Sandpiper, Agar, Barbershop, Island Man, Margaritas).
+  Single-author attested: 10 (Arkadia, Stirling Gentleman, Bay Rum, Ramblin'
+  Man, Weekend in Malibu, Dunshire, Stirling Spice, Christmas Eve, Autumn
+  Glory, Campania). Poster-frequency trap is heavy: rocketk455 dominates 10+
+  scents' counts; EH52's notes-template lines are 63 of SDM's 106 and 68 of
+  Baker Street's 69.
+- Build order [catalog]: multi-author first (Unscented, SDM, Haverford,
+  Executive Man, Sandpiper, Mountain Man, Bergamot Lavender, Ozark Mountain,
+  Deep Blue Sea, Hipster, Agar, Barbershop, Island Man, Ben Franklin,
+  Margaritas, Baker Street); single-author second; the 16 zero-row live scents
+  are retail-only entries (Marte precedent) if validators build them at all.
+  The 6 delisted oils are entries owed on dataset evidence alone (no live
+  listing to cite — cite the dataset rows + the retired listing pattern).
+- Category question [catalog]: the catalog has NO oil/preshave category — the
+  36 entries need a category decision (preshave? skincare? new 'oil'?) before
+  building. New lead (1197), validator/Martha call.
+- AMB pool [catalog]: 217 AMB rows, dominated by Unscented 189 (SoWasR3d 116
+  'Prep - Stirling unscented pre shave' + ohyeahyesmaam 37 — oil vs soap
+  shorthand, unresolvable on strings alone; new lead (1195)) and I, Rich Moose
+  14. AMB rows are NOT oil rows; never fold them into counts without a second
+  signal.
+- Sister line [catalog]: a Beard Balm line exists in parallel (Barbershop balm
+  rows 2020–2021, pencilneckgeekster; 'Beard Oil & Balm' combo segments) —
+  never fold balm rows into oil entries. Balm-line census is a new lead (1196).
+
+## Findings — (1192) ADVANCED, not resolved [catalog]
+Dataset bracket for the retitle, multi-author this run:
+- OLD name in poster use: 'Stirling Unscented Preshave Oil' from 2017-03-03
+  (MyFreakyThrowaway), 'Stirling Preshave Oil' 2017-03-07/22/28, 2017-04-04.
+- NEW name in poster use: 'Stirling Unscented Beard & Pre-Shave Oil' from
+  2018-03-23 (heybobitsme), second author 2018-04-12 (Mentioned_Videos,
+  'Stirling Unscented Beard & Pre-Shave Oil'), third 2018-07-06
+  (Jimtasticness, 'Stirling Mountian Man Beard and Pre-Shave Oil' — sic).
+  2018 'Beard & Pre-Shave Oil' rows: 113 (heybobitsme daily Unscented use
+  dominates). Old phrasing persists as poster shorthand through 2025-09-04
+  (pi-rho 'Stirling Soap Co. - Haverford Preshave Oil'), so late 'Preshave Oil'
+  strings do NOT date the product.
+- Maker-side retitle date STILL UNPINNED — needs a Wayback product-page
+  bracket (live-browser job; the (1192) item stays open on that route only).
+  Dataset bracket: old Mar 2017 → new Mar–Apr 2018. The 'beard-pre-shave-oil'
+  slug was live by June 2020 (per (1168)).
+
+## Watches — ALL NO CHANGE vs Dec 27 23:06 feeds [catalog]
+- (478) B&M: 98 products, ZERO flips (availability/price). Note: this run's
+  watchdiff counts 56 available (first-variant basis); the Dec 27 runs' '58'
+  used a different count basis — flips=0 is the signal, not the absolute.
+- (e) CL: 12 products, ZERO flips; same four 'To Be Discontinued' titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available.
+- WWBW: 118 products, ZERO flips; available still 2 (Bronze Spring $80,
+  Gokopelli $65).
+- (756) Stirling: p1/p2 250 each, ZERO flips vs c1168 feeds; oil line still 36.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.
+
+## Backlog changes
+1 resolved (1190); (1192) advanced with bracket (maker-side date still open);
+5 new narrow leads: (1193) delisted-oil delist dates (Wayback bracket for
+Island Man / Ben Franklin / Hipster / Agar / Dunshire / Weekend in Malibu
+oils); (1194) I, Rich Moose AMB renders (mpark6288 2025-08 ×14 — oil or
+another preshave?); (1195) Unscented AMB pool (SoWasR3d 116 + ohyeahyesmaam 37
+'Stirling unscented pre shave' — oil or Pre-Shave Soap shorthand?);
+(1196) Stirling Beard Balm line census (parallel line — same scents?);
+(1197) oil entry category decision (no oil/preshave category in the catalog).

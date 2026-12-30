@@ -1,0 +1,122 @@
+# Evidence note — Run 2026-12-26 ~11:06 CST — (1145)/(1147) Raptor forward watch: no 2026 captures; (1139) HMR still listed Mar 3, 2026 (403 capture); (1138)/(1092)/(1137) rechecked; watches
+
+## (1145)/(1147) Raptor forward watch — CANNOT ADVANCE on Wayback [catalog]
+
+Thread: the Raptor listing's next auto-renewal after Sep 9, 2025 falls ~Jan 9,
+2026 (then ~May 9, ~Sep 9, 2026); a listing-page capture after that date
+should read a new "Listed on" date. Today is Dec 26, 2026, so the expected
+current "Listed on" is ~Sep 9, 2026 if renewals continued.
+
+CDX, sandbox curl 2026-12-26 ~11:08 CST:
+`url=etsy.com/listing/1855413035*&output=json&fl=timestamp,original,statuscode,digest&collapse=digest`
+→ 4 rows (cdx_raptor_2026.json), latest Dec 11, 2025:
+- 20250916043403 canonical 200
+- 20251211163547 canonical 200
+- 20250914024118 referral-variant pair (301 + 200)
+ZERO 2026 captures of the Raptor listing page. The forward watch cannot be
+checked from Wayback at all — no post-Sep-2026 capture exists to read. The
+renewal question (did auto-renew continue through the shop break?) stays open
+and needs the live-browser route (new lead 1148).
+
+## (1139) HMR "first batch" — ADVANCED: still listed Mar 3, 2026; restock still open [catalog]
+
+CDX, same query shape: `url=etsy.com/listing/4337404143*&output=json
+&fl=timestamp,original,statuscode,digest&collapse=digest` → 8 rows
+(cdx_hmr_2026.json):
+- 20250819062831 canonical 200 (read c1128: "Listed on Jul 18, 2025")
+- 20250913160149 canonical 200 (read c1146: Jul 18, 2025)
+- 20250916043358 canonical 200 (read c1142: Jul 18, 2025)
+- 20251211163546 canonical 200 (read c1142: "Listed on Nov 19, 2025")
+- 20250821094430 referral variant 301 (user_profile click)
+- **20260303025402 referral variant 403 — NEW ROW (see method note)**
+- 20250917140529 referral variant 200 (shop_home_feat_2)
+- 20250917142139 referral variant 200 (OpenGraph share)
+
+The Mar 3, 2026 capture's original URL carries
+`?pf_from=shop_home&frs=1&sts=1&click_key=…&click_sum=…&ref=shop_home_feat_1&sr_prefetch=1`
+— the HMR listing was in the shop home's FEATURED slot 1 on Mar 3, 2026.
+Fetched via the exact CDX original URL (id_ suffix, 2026-12-26 ~11:12 CST):
+the file is NOT gzip (951 bytes, saved as hmr_20260303.html.gz + copy
+hmr_20260303_dec.html) — it is a Cloudflare JS-challenge page:
+`<title>etsy.com</title> … "Please enable JS and disable any ad blocker"`.
+No listing content, no price, no stock, no "Listed on".
+
+VERDICT: (1139) ADVANCED, not resolved. The HMR listing was still live and
+featured on the shop home on Mar 3, 2026 — the "still listed" evidence
+extends Dec 11, 2025 → Mar 3, 2026. But the 403 capture carries zero stock
+data, so the second-batch/restock question (is the Dec-2025 InStock unit the
+same first batch, or a restock?) is still open. Next step is the live-browser
+listing read (1148).
+
+METHOD NOTE — CDX filter, not new indexing: c1146's 05:06 run today reported
+6 HMR rows because its query carried `&filter=statuscode:200`. This run's
+query has NO statuscode filter, so the 301 and the 403 rows appear. The Mar 3,
+2026 row was in the index all along; the 200-filter hid it. Never claim a CDX
+row "appeared since the last run" without comparing the queries' filters —
+and never cite a "latest capture" without stating the filter used.
+
+## (1138) Manchuridon loose-knot listing — RECHECKED, still open [catalog]
+
+CDX shop query (bare URL, from=2026): `[]` (cdx_shop_2026b.json; second
+confirmation today after c1140's identical result). No 2026 shop-home
+captures; latest remains Jan 18, 2026 (dd_referrer variant), still before the
+May 2026 Manchuridon launch. No Manchuridon loose-knot listing check possible
+yet.
+
+## (1137) RDC shop "taking a short break" — UNCHECKED, still a live-browser job [catalog]
+
+Live Etsy shop fetch 403s from this sandbox (bot block — same as every prior
+run). One web-search round ("Rad Dinosaur Creations" Etsy shop, ~11:13 CST)
+returns no shop-status signal at all: Etsy category pages, djudge.me SOTD
+mirrors, the ShaveCompass Artisan Atlas RDC listing (crawled 2 days ago,
+brushes only), a Ray Moonie podcast page. Nothing says whether the break
+lifted. The break notice dates to Dec 25, 2026 (yesterday); today is Dec 26,
+still the holiday window — recheck again in a later run. Do NOT record a
+closure on a break notice alone.
+
+## (1092) Lather Games 2026 winner — STILL UNPINNED, rechecked [catalog]
+
+One web-search round (~11:10 CST): Spotify for Creators LG podcast listing
+still shows Episode 4 (Oct 27, 2026) as the latest episode — no Episode 5 /
+finale; no results thread surfaced; lathergames.com pages show SOTD threads
+only. Watch continues; the podcast remains the announcement channel.
+
+## Watches — ALL NO CHANGE vs c389 (09:06) feeds [catalog]
+
+OLD = c389_recheck_2026-12-26/watches; OLD_ST = c1140 (Stirling last-good);
+NEW = this run. OLD=/NEW= lines verified in the diff header before citing.
+- (478) B&M: 90 products, 43 any-avail, 41 all-avail, zero flips (Spice
+  splash out $24.99; Seville splash out $24.99; Seville balm in $21.99;
+  Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille
+  sample in $3.99).
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz (samples $4).
+- WWBW: 118 products, 2 any-avail (Bronze Spring $80, Gokopelli $65), zero
+  flips.
+- (756) Stirling p1: 250 products, 240 any-avail, 239 all-avail, zero flips
+  vs c1140 (urllib IncompleteRead again; curl fallback HTTP 200, 805,056
+  bytes, first try). (1101) BF2026 bath: Liguria/Verbena/Peffercorn/Mellon/
+  Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+
+## Dataset
+
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.
+
+## New narrow lead
+
+- (1148) Live-browser read of both RDC loose-knot listing pages (Raptor
+  1855413035, HMR 4337404143): listing pages render during the shop break
+  (c1129 proved it Dec 25) — one read gives current "Listed on" dates
+  (expected ~Sep 9, 2026 Raptor / ~Nov 19, 2026 HMR if renewals continued)
+  plus stock state, closing (1145)/(1147) and (1139) together.
+
+## Files
+
+- cdx_raptor_2026.json (4 rows, latest Dec 11, 2025)
+- cdx_hmr_2026.json (8 rows incl. 20260303025402 403)
+- cdx_shop_2026b.json (`[]`)
+- hmr_20260303.html.gz (951-byte Cloudflare challenge page, NOT gzip) +
+  hmr_20260303_dec.html (copy)
+- c1148_fetch_watches.py, c1148_watchdiff.py/.txt,
+  watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json

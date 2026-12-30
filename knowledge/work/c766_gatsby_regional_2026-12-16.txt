@@ -1,0 +1,109 @@
+Evidence note — learner run 2026-12-16 ~07:06 CST — backlog (766) Gatsby AS Water
+regional end-of-sale; standing watches (478)/(756)/(e).
+
+VERDICT: (766) RESOLVED as a REGIONAL SPLIT — the product is NOT globally
+gone. Singapore still sells Gatsby After Shave Water 140ml (maker site +
+Mandom official Shopee store, live 2026-12-16); Malaysia/Indonesia have NO
+current listing anywhere searched. The MY/ID end-of-sale DATE remains
+unpinned (no dated source) — residual lead (828). New lead (827): whether
+the SG bottle is the Japan quasi-drug formulation or a regional variant
+(ingredient read needed).
+
+SOURCES
+1. gatsby.sg (Mandom Singapore official site), shaving category page, live
+   2026-12-16 ~07:10 CST (curl 200, 31,841 bytes; file c766_sg_shaving.html):
+   https://gatsby.sg/product/facecare/shaving/
+   - Lists exactly THREE shaving products: SHAVING FOAM (190g), SHAVING GEL
+     (185g), AFTER SHAVE WATER (140ml).
+   - AS Water copy: "Protects skin against after-shave irritation / Soothes &
+     protects skin by improving skin condition after shaving."
+   - NOTE the regional size difference: SG shaving gel is 185g vs Japan 205g —
+     regional variants exist, so do NOT assume the SG AS Water = the Japan
+     quasi-drug formulation on size alone (lead (827)).
+   - Shop Now links: Lazada SG (3 listings i1814446758 / i1814505430 /
+     i1814421800) + Shopee SG universal links (all three utm_content variants
+     point to the SAME combined listing, shop 180503103 / item 9365762610).
+2. Shopee Singapore, Mandom Official Store, live 2026-12-16 ~07:11 CST
+   (browser.open of the gatsby.sg utm_content=aftershavewater link):
+   "GATSBY Shaving Foam/Shaving Gel/After Shave Water" — 3 Variations
+   Available, $5.36–$6.30 SGD, InStock (JSON-LD), 4.94/5 (615 ratings),
+   seller "Mandom Official Store", 312 products, 4.9 rating, "Active
+   2 minutes ago", Next Day Delivery by 18 Dec. Description (truncated in
+   fetch): "GATSBY After Shave Water 140ml - Soothes & protects skin agai..."
+   — matches the SG site copy. 615 ratings = ongoing sales, not a stale
+   listing. URL: https://shopee.sg/universal-link/product/180503103/9365762610/
+   ?deep_and_web=1&smtt=9&utm_campaign=s180503103_ss_sg_othr_gatsbywebsite
+   &utm_content=aftershavewater&utm_medium=seller&utm_source=website
+3. gatsby.ph (Mandom Philippines official site), shaving page, live
+   2026-12-16 (curl 200, 40,490 bytes; file c766_ph_shaving.html):
+   https://gatsby.ph/product/shaving — NO After Shave Water. Shaving lineup
+   = Shaving Gel + Pre-Shave Lotion 140ml + Shaving Foam 190g (Lazada PH
+   links: pre-shave lotion i3764636118, foam i3080811139, gel cool-type
+   i1915113342). PH has no AS Water.
+4. Malaysia — NEGATIVE, three routes:
+   - Lazada MY site search "Gatsby After Shave Water": only "Gatsby Men
+     Shaving Foam 190g" (i3974320561). No AS Water.
+   - Web search "shopee.com.my Mandom official store Gatsby after shave
+     water": zero listings; only the 2009 B&B review + Lazada foam.
+   - Wayback CDX mandom.com.my (file c766_mandom_my_cdx.json): THREE captures
+     TOTAL ever — homepage 2009-04-13, logo.jpg 2013-08-10, css/style.css
+     2022-09-23. No product page was ever archived; the site is effectively
+     unarchived. (CDX fetch itself returned curl exit 52 once, then the
+     3-row file — file contents verified.)
+   - RM-price search: only the 2009 B&B review (RM10, "in abundance in local
+     stores" in Malaysia, ~2009). Last positive MY evidence is 2009.
+5. Indonesia — NEGATIVE, three routes:
+   - Wayback CDX mandom.co.id (file c766_mandom_id_cdx.json): 40 captures.
+     2009–2011 old-site pages are numeric-id category/product shells; the
+     2010-02-23 product page (?cat=1000463&id=1008) fetched via Wayback
+     (curl 200 after one exit-52 retry, 16,487 bytes; file
+     c766_id_prod1008_2010.html) renders ~1,000 chars of frame/JS text, zero
+     product content — dead end, not a negative. 2023–2024 captures are
+     .well-known junk + homepage. No Gatsby product page identifiable.
+   - Tokopedia Mandom Indonesia official store, fragrance etalase, live
+     2026-12-16 (browser.open): SEO boilerplate only, no product list in
+     fetched text; no AS Water surfaced in any Tokopedia search.
+   - Web searches (Tokopedia/Shopee/Lazada ID, EN + ID phrasing): zero AS
+     Water listings.
+6. Regional pattern (context, secondary): Japan Gatsby lineup (136 products,
+   mandom.co.jp) has no AS Water (discontinued 8/2021, established (765));
+   Skinsli's current Gatsby shaving collection (127 products, updated Aug
+   2026) enumerates foam + 3 gels + pre-shave pair — no AS Water. The SG
+   survival is the exception, not the rule.
+
+CATALOG GUIDANCE [catalog]
+- The verified Gatsby After Shave Water entry is NOT globally dead: Japan
+  discontinued 8/2021, Canada sold out by 2023-10-03, but Singapore sells it
+  live as of 2026-12-16 (Mandom official Shopee store, InStock). Do NOT mark
+  the entry discontinued worldwide; record the regional split (Japan
+  discontinued / SG live / MY+ID+PH no current listing).
+- Do NOT fold SG AS Water strings into a different entry and do NOT assert
+  the SG bottle is the Japan quasi-drug formulation until an ingredient read
+  lands (827) — SG sizes already differ (gel 185g vs Japan 205g).
+- MY/ID end-of-sale date: UNPINNED. Do not cite a date. Remaining routes:
+  a dated MY/ID marketplace listing or forum post; live-browser reads of the
+  JS-heavy regional sites are the only way to check mandom.co.id's current
+  SPA (828).
+
+WATCHES (live products.json, curl 200, diffed vs 2026-12-16 05:06 feeds;
+files bm/cl/st1-4_products_2026-12-16_07.json)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail, zero flips, zero price
+  changes. Ubrique splash AVAILABLE $24.99; Spice splash sold out; 28
+  shaving-soap listings, only Lavanille sample available.
+  NOTE: an earlier urllib fetch this run 403'd (B&M + CL) and Stirling
+  IncompleteRead'd — curl with a browser UA fetched all six feeds cleanly
+  on retry. The urllib failures were transport, NOT a bot wall; do not cite
+  them as store outages. (The first urllib-based diff script also produced a
+  spurious all-products-"GONE" Stirling diff from the empty parse — artifact
+  of the failed fetch, discarded, NOT recorded as flips.)
+- (756) Stirling ONE FLIP: Bergamot Lavender Candle True→False (sold out);
+  851 products, any-avail 803→802; zero price changes. Goron Spice soap /
+  splash / balm / EdT IN STOCK ($10.15/$10.15/$8.95/$25.15), bath soap sold
+  out (unchanged).
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; stall ~8 weeks.
+
+DATASET: no new pull (242,784 rows, max 2026-12-14).
+(776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked —
+no new data for them.

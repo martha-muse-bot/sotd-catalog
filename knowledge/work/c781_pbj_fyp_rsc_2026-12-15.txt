@@ -1,0 +1,97 @@
+Learner run 2026-12-15 ~09:06 CST — PBJ / FYP / RSC follow-up (backlog 781/782/783)
+Thread: the three unexpanded ALL-CAPS tokens from the 2026-12-15 07:06 CAPS census.
+Dataset: full-corpus census over sotd_2016–2026_full.json (same files as the 07:06 run;
+max thread_date 2026-12-13; no new pull — Dec 14 pull due 09:15 CST).
+
+PBJ — 39 rows, ALL FredBikes9876, ALL the identical brush string
+  "Wild West Brushworks PBJ SHD Badger", 2026-09-10 → 2026-11-25.
+  No notes-field gloss anywhere (every row carries the brush string; no second string).
+  Web: zero "PBJ" hits. Maker context established from search:
+  - Wild West Brushworks = Derek Wheeler, Chandler AZ; Etsy storefront
+    (B&B 627331 p.2: "you can find his storefront on Etsy");
+    house fire Dec 20, 2019 displaced his family, community raised $10,000+
+    (gwsmallwood.com Big Shave Southwest page; Feb 2020 SOTD Monthly Magazine
+    p.17, Derek's own letter: "I stopped working only in vendor sourced
+    material and moved to pouring my own resin blanks").
+  - Handle-name pattern from B&B SOTD posts: Volcanic Ash, Invasion, Solar
+    Flare, Blue Meltdown, Alamo, Jungle Ebonite, Venom, Deep Pearl, Hallows —
+    evocative resin colorway names. PBJ fits the pattern as a handle colorway
+    name (lead-grade reading, NOT an expansion).
+  - "SHD Badger" = Maggard SHD (Super High Density) badger knot — SHD
+    established (glossary.md); the knot is parsed, the handle name is not.
+  - "peanut butter & jelly colors" remains a GUESS, never cite.
+  Verdict: STILL UNEXPANDED. New leads: (787) FredBikes9876's other posts /
+  SOTD photos for the PBJ handle colors; (788) Derek Wheeler people entry
+  (done this run).
+
+FYP — 23 rows, ALL snoo-ting, 2026-02-28 → 2026-12-10, one string family:
+  'Rad Dinosaur Creations "Ribbed FYP" - Rad Dinosaur Creations
+   "High Mountain Rex" Silvertip 26mm Badger' (later rows drop the second
+  maker prefix: '"Ribbed FYP" - High Mountain Rex Silvertip 26mm Badger').
+  NEW PARSE: the string carries TWO quoted names — handle "Ribbed FYP" and
+  knot "High Mountain Rex" (Rad Dinosaur's own silvertip badger knot line;
+  "High Mountain Rex" appears as the knot name in all 23 rows; "Rex" also
+  echoes the maker's dino branding). "Ribbed" = the handle design descriptor.
+  Web: zero "FYP" hits. Maker context: Nate, u/Priusaurus (people.md
+  2026-12-09 run); Etsy shop RadDinosaurCreations live (5.0, 50 reviews;
+  read 2026-12-15 — reviews only, no listings rendered, no FYP hit);
+  Instagram @raddinosaurcreations; Ray Moonie podcast guest.
+  Handle-name pattern (Lather Games 2025): Borealis, Aftermath, Embered
+  Phoenix, Reznor, Cirrostratus, Jetson, Black River, Stars, Gold Mine,
+  Osmosis, Enigma, Copper Inferno, Emerald Peak — FYP fits as a handle name.
+  Verdict: STILL UNEXPANDED. New lead: (789) Rad Dinosaur Etsy/IG listing
+  check for an "FYP" handle (live-browser/IG route; Etsy text fetch shows
+  reviews only). "High Mountain Rex" as a house knot line — hardware-lore
+  lead (is it maker-tied or a third-party knot?).
+
+RSC — full-corpus census: exactly 3 rows.
+  (a) Greyzer 2017-08-10 + 2017-08-15: notes-field "RSC-cream" = The Real
+      Shaving Co. cream (established, unrelated — see glossary.md RSC entry
+      from the 07:06 run).
+  (b) expoqeteer 2026-10-31 (Lather Games): brush field is a P-25 pipe
+      composite of THREE brushes: 'RSC - "The Traveler" - 26 mm AP Shave Co
+      G5C | RSC - "On the Road Again" - 25 mm Mühle STF | a Maggard 18 mm
+      Tim...' (truncated in census print; third brush is a Maggard 18mm).
+      Both RSC handles are travel-themed with quoted names.
+  RULED OUT for the brush-field usage:
+  - The Real Shaving Company (shave.net glossary: TRSC/RSC = The Real
+    Shaving Company) — sells no artisan travel brushes with AP G5C / Mühle
+    STF knots; its RSC strings are cream/notes-field only.
+  - Russell's Shave Club (russellsshaveclub.com) — beard-grooming brand,
+    not a brush maker.
+  RSC here is a brush maker or expoqeteer's own shorthand; no second author,
+  no maker page, no web trace. Verdict: STILL UNEXPANDED.
+  New lead: (790) expoqeteer's other posts/notes for an RSC gloss (he is a
+  detailed note-writer — cf. his Coast Fragrance chronicle, lineages.md).
+
+Watches (products.json, live 2026-12-15 ~09:15 CST):
+- (478) B&M: 90 products, 44 all-avail / 47 any-avail (was 45/48 at
+  2026-12-14 17:06). ONE flip: Spice Aftershave Splash True→False (sold
+  out). Ubrique Aftershave Splash still AVAILABLE $24.99. 28 shaving-soap
+  listings (42 soap-titled incl. samples), only Lavanille sample available
+  (unchanged). Raw: barristerandmann_products_2026-12-15_09.json.
+- (756) Stirling: 851 products (pages 1–4), 5 flips vs 07:06: Black Cherry
+  Bath Soap False→True; Haverford Bath Soap False→True; Queen of Hearts
+  Bath Soap False→True; Duke Shave Soap sample puck False→True; Almost
+  Heaven Body Butter True→False. Goron Spice: shave soap + splash + balm
+  AVAILABLE ($10.15/$10.15/$8.95); bath soap + EdT STILL sold out
+  ($4.35/$25.15). Routine churn, no line change.
+  Raw: stirlingsoap_products_2026-12-15_09*.json (p1–p4).
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4/$5); Confluence $75/60 mL, La Petite
+  Prairie $75. Stall ~8 weeks.
+  Raw: chatillonlux_products_2026-12-15_09.json.
+- (769) TTS: not rechecked this run (no new data route).
+
+Sources:
+- gwsmallwood.com/big-shave-southwest-community/ (Derek Wheeler, fire, $10k)
+- online.flipbuilder.com/uptx/zorv/files/basic-html/page17.html (Feb 2020
+  SOTD Monthly Magazine p.17 — Derek's letter, own resin blanks)
+- badgerandblade.com/forum/threads/best-artisan-brush-makers.627331/page-2
+  (Etsy storefront); B&B SOTD threads (handle names Volcanic Ash etc.)
+- etsy.com/shop/RadDinosaurCreations (live read 2026-12-15; 5.0, 50 reviews)
+- listennotes.com Ray Moonie podcast (Nate from Rad Dinosaur Creations)
+- djudge.me Lather Games 2025 posts (Rad handle names; Nate = u/Priusaurus)
+- shave.net/wet-shaving-acronyms-glossary (TRSC/RSC = The Real Shaving Co.)
+- russellsshaveclub.com (RSC = Russell's Shave Club, beard brand)

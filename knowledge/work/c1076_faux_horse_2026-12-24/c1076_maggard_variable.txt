@@ -1,0 +1,35 @@
+TITLE: Brush Knot Options (Variable)
+CREATED: 2021-03-22T09:01:47-04:00 UPDATED: 2026-12-24T02:08:22-05:00
+VENDOR: Hidden TYPE: 
+BODY: <p>Build a Brush Kit Knot options</p>
+VARIANTS:
+   Timberwolf Synthetic 28mm 13.95 avail= True sku= MAG-KNOT-TIMBER-28
+   Timberwolf Synthetic 26mm 12.95 avail= True sku= MAG-KNOT-TIMBER-26
+   Mixed 70/30 26mm 29.95 avail= True sku= MAG-KNOT-MIX-26
+   Mixed 70/30 24mm 24.95 avail= True sku= MAG-KNOT-MIX-24
+   2-Band Fan Badger 26mm 32.95 avail= True sku= MAG-KNOT-2B-FAN-26
+   2-Band Fan Badger 24mm 29.95 avail= True sku= MAG-KNOT-2B-FAN-24
+   Silvertip Badger 28mm 57.95 avail= True sku= MAG-KNOT-STIP-28
+   Silvertip Badger 26mm 49.95 avail= True sku= MAG-KNOT-STIP-26
+   Silvertip Badger 24mm 42.95 avail= True sku= MAG-KNOT-STIP24
+   SHD Fan Badger 26mm 62.95 avail= False sku= MAG-KNOT-SHD-FAN-2B-26
+   SHD Fan Badger 24mm 52.95 avail= True sku= MAG-KNOT-SHD-FAN-2B-24
+   Brown Synthetic 24mm 11.95 avail= True sku= MAG-KNOT-BROWN-24
+   Black/White Tip Synthetic 24mm 11.95 avail= True sku= MAG-KNOT-BW-24
+   Timberwolf Synthetic 24mm 11.95 avail= True sku= MAG-KNOT-TIMBER-24
+   Beige Synthetic 24mm 11.95 avail= True sku= MAG-KNOT-BEIGE-24
+   Brown Synthetic 26mm 12.95 avail= True sku= MAG-KNOT-BROWN-26
+   Black/White Tip Synthetic 26mm 12.95 avail= True sku= MAG-KNOT-BW-26
+   Black/White Tip Synthetic 28mm 13.95 avail= True sku= MAG-KNOT-BW-28
+   Standard Synthetic 22mm 8.95 avail= True sku= MAG-KNOT-22
+   Standard Synthetic 24mm 9.95 avail= True sku= MAG-KNOT-24
+   Standard Synthetic 26mm 9.95 avail= True sku= MAG-KNOT-26
+   2-Band Bulb Badger 26mm 32.95 avail= True sku= MAG-KNOT-2-BAND-26
+   2-Band Bulb Badger 24mm 29.95 avail= True sku= MAG-KNOT-2-BAND-24
+   2-Band Bulb Badger 28mm 39.95 avail= True sku= MAG-KNOT-2-BAND-28
+   SHD Bulb Badger 28mm 74.95 avail= True sku= MAG-KNOT-SHD-BULB-2B-28
+   SHD Bulb Badger 26mm 62.95 avail= True sku= MAG-KNOT-SHD-BULB-2B-26
+   SHD Bulb Badger 24mm 52.95 avail= True sku= MAG-KNOT-SHD-BULB-2B-24
+   SHD Fan Badger 28mm 74.95 avail= True sku= MAG-KNOT-SHD-FAN-2B-28
+OPTIONS: [{'name': 'Knot Type', 'position': 1, 'values': ['Timberwolf Synthetic 28mm', 'Timberwolf Synthetic 26mm', 'Mixed 70/30 26mm', 'Mixed 70/30 24mm', '2-Band Fan Badger 26mm', '2-Band Fan Badger 24mm', 'Silvertip Badger 28mm', 'Silvertip Badger 26mm', 'Silvertip Badger 24mm', 'SHD Fan Badger 26mm', 'SHD Fan Badger 24mm', 'Brown Synthetic 24mm', 'Black/White Tip Synthetic 24mm', 'Timberwolf Synthetic 24mm', 'Beige Synthetic 24mm', 'Brown Synthetic 26mm', 'Black/White Tip Synthetic 26mm', 'Black/White Tip Synthetic 28mm', 'Standard Synthetic 22mm', 'Standard Synthetic 24mm', 'Standard Synthetic 26mm', '2-Band Bulb Badger 26mm', '2-Band Bulb Badger 24mm', '2-Band Bulb Badger 28mm', 'SHD Bulb Badger 28mm', 'SHD Bulb Badger 26mm', 'SHD Bulb Badger 24mm', 'SHD Fan Badger 28mm']}]
+IMAGES: ['https://cdn.shopify.com/s/files/1/0504/8143/0706/products/Maggard-Razors-Knots-placeholder-categories.jpg?v=1616418122', 'https://cdn.shopify.com/s/files/1/0504/8143/0706/products/Maggard-Razors-28mm-Timberwolf-Shaving-Brush-Knot_30861c2c-eecc-43a1-863a-6f70e5f66697.jpg?v=1616418122', 'https://cdn.shopify.com/s/files/1/0504/8143/0706/products/Maggard-Razors-26mm-Timberwolf-Shaving-Brush-Knot_35c92269-7017-404e-bbb1-c180387a14f8.jpg?v=1616418122', 'https://cdn.shopify.com/s/files/1/0504/8143/0706/products/Maggard-Razors-Badger-Boar-Mixed-Shaving-Brush-Knot-26mm_a038112a-92fb-4a76-8e0a-2b420a3831e9.jpg?v=1616418122', 'https://cdn.shopify.com/s/files/1/0504/8143/0706/products/Maggard-Razors-Badger-Boar-Mixed-Shaving-Brush-Knot-24mm_ddaa19fc-f60f-4951-bc93-8ef6cbca7b7e.jpg?v=1616418122']

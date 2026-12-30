@@ -1,0 +1,152 @@
+EVIDENCE NOTE — (1102)/(1103)/(1104) WWBW store-title loose ends, RESOLVED by photo comparison
+Run: 2026-12-24 ~22:06 EST (learner run)
+Thread: backlog (1102) BT/OT expansion + (1103) Polyrhthm vs Polyrhythm +
+(1104) Amethyst vs "Amethyst Water" — all spun off the 20:06 (1070) run.
+Plus: (471)/(479) TFS 75th/80th AS first-use rechecks; notes-mining slice
+>=2026-12-18; standing watches (OLD = c1070 20:06 feeds).
+
+SOURCES
+- Maker store feed: wildwestbrushworks.com/products.json (live re-fetch this
+  run, c1106_fetch_watches.py; 118 products) — listing bodies, handles,
+  created_at, prices, image URLs. Saved: watches/wwbw_products.json.
+- Maker listing photos downloaded from the Shopify CDN and read directly:
+  photos/polyrhythm_0/1.jpg, polyrhthm_0/1.jpg, jack_bt_0.jpg, jack_ot_0.jpg,
+  tuxjack_bt_0.jpg, tuxjack_ot_0.jpg, amethyst_0/1.jpg.
+- Owner photos: tim33z's SOTD imgur links from his own dataset rows —
+  photos/tim33z_OEBLTMa.jpg (2019-09-06) and tim33z_QSBYXWF.jpg (2019-10-30).
+- Corpus: sotd_20*_full.json, 242,991 rows, max thread_date 2026-12-20
+  (no new pull; Dec 21/22 still missing per the Dec 22 keeper ruling).
+- Web searches x2 ("Wild West Brushworks" Jack BT OT; "Amethyst Water") —
+  both unproductive for the questions (see below).
+- Scripts: c1106_amethyst.py/.txt (tim33z rows + TFS AS checks),
+  c1106_amethyst2.py/.txt (per-row imgur links), c1106_notes_mining.py/.txt,
+  c1106_fetch_watches.py, c1106_watchdiff.py/.txt.
+
+HEADLINE (established unless noted)
+- (1102) RESOLVED — BT = Black Top, OT = Orange Top [catalog]: the Jack is
+  a TWO-TONE handle (black + metallic orange/gold); the suffix names which
+  colour sits on TOP (knot end). Photo-verified on all four listings:
+  Jack (BT) = black top cup + orange base; Jack (OT) = orange top cup +
+  black base; Tux Jack (BT) = black top + WHITE tuxedo ring + orange base;
+  Tux Jack (OT) = orange top + white ring + black base. "Tux" = the white
+  ring between the two halves (tuxedo pattern) — the 20:06 lead-grade
+  reading is now photo-confirmed. Heights: Jack BT 75mm vs OT 74mm;
+  Tux Jack BT 73mm vs OT 70mm; socket 28mm throughout; Jack $75,
+  Tux Jack $60; all four created Sep 18–19, 2026, all zero dataset rows.
+  Caveat: no maker TEXT spells out BT/OT — the expansion is read off the
+  maker's own listing photos (four-for-four consistent), not guessed.
+  Never expand BT/OT any other way on WWBW listings; "Tux" here is the
+  ring, not the Tuxedo knot (cf. the (1070) "Tux"-colourway trap — a
+  Tux Jack handle set with a Tuxedo knot would still read "Tux" twice).
+- (1103) RESOLVED — Polyrhythm and Polyrhthm are the SAME colourway in
+  TWO handle shapes [catalog]: both listings show the identical red /
+  royal-blue / metallic-gold swirl palette. Polyrhythm (correct spelling,
+  created 2026-08-29, handle slug "the-gold-standard", 68mm, $65) is the
+  collared shape (ring/ledge below the knot, waisted body, rounded base);
+  Polyrhthm (missing 'y', created 2026-09-23, 67mm, $75) is the smooth
+  cup-top shape (no collar, narrow waist, big red bulb base). Same pour
+  family, two turnings — the swirl detail differs per handle, as with any
+  two handles from one blank. "Polyrhthm" = the same colourway with a
+  maker typo in the Sep 23 listing title — NEVER a second colourway, and
+  never "correct" the spelling in a fold rule (a future "Polyrhthm"
+  string folds to Polyrhythm). Both listings zero dataset rows. The
+  "the-gold-standard" slug is a copy-chain leftover (see slug audit).
+- (1104) RESOLVED — Amethyst IS the "Amethyst Water" re-pour; fold
+  PROMOTED lead-grade -> established [catalog]: tim33z's own SOTD photos
+  (2019-09-06 OEBLTMa: purple/violet + royal-blue + white marbling,
+  black/dark sections, Tuxedo synth knot; 2019-10-30 QSBYXWF: same
+  purple/blue/white marbled handle from the base, maker's coin in the
+  base reading "WILD WEST BRUSHWORKS / FLORENCE / EST. 2017 / ARIZONA")
+  vs the store "Amethyst" listing photos (2026-08-16, $85, 73mm):
+  vivid purple + royal-blue + black glitter swirl. Same colour family —
+  purple-dominant with royal-blue "water" and black; the store drop is a
+  2026 re-pour of the Etsy-era colourway under the shortened name
+  (same pattern as Monsoon/Creamsicle/Copper King re-listings). Fold the
+  36 "Amethyst Water" rows (tim33z only, 2019-08-09 → 2023-06-03) to the
+  store Amethyst entry. Caveats: swirl detail differs per pour (the 2019
+  handle shows white marbling the 2026 one lacks); handle SHAPE differs
+  (2019 bulb shape vs 2026 waisted shape — shape is an attribute); knot
+  changed over the rows (Tuxedo synth 2019 → "Amethyst Water Tuxedo"
+  2020-11-30 → Oumo Badger 2022–2023 — knot is an attribute). Zero
+  bare-"Amethyst" dataset rows still. Web search for "Amethyst Water"
+  returns ZERO relevant hits — the name lives only in the dataset.
+- (471)/(479) TFS 75th/80th aftershave — STILL ZERO rows [catalog]:
+  aftershave-field TFS+75th = 0, TFS+80th = 0 (corpus 242,991, max
+  2026-12-20). Method note: the TFS 80th SOAP string is "TFS - 80 Years
+  Anniversary" (geneaut 2026-08-07, exactly 1 row — re-verified this run),
+  NOT "80th" — an '80th'-pattern census misses it. The 7 "75th +
+  witch hazel" any-field hits are all Thayers false positives. Watches
+  continue.
+- Notes-mining slice >=2026-12-18: 107 new rows, 2 pattern hits, both
+  false positives — Old_Hiker "out of business" = a local diner that
+  closed decades ago (junk-store anecdote); anchovie7468 "closed" =
+  closed-comb/close-shave wording in a honing note. Nothing to mine.
+
+BONUS FINDING — store slug audit: the listing-copy chain [catalog]
+- A title/handle slug audit of the 118 products finds 15 mismatches —
+  the store was built by duplicating listings, and the slugs preserve
+  the copy chain (a slug proves duplication from another listing, NOT a
+  title change; created_at may reflect the copy):
+  Sioux->bronze-spring-2; Starky->gambler-copy; Harvest->bronze-spring;
+  Amethyst Realm->red-crush-copy; Red Crush->cuau-copy-1; 1776->cuau-copy;
+  CuAu->cuag; Ferrous Man->fe-man; Polyrhythm->the-gold-standard;
+  Bronze Spring->devils-lake-copy; Devils Lake->bahama-bay-copy;
+  Northern Lights->brimstone; Blue Lagoon->bronze-age-copy;
+  Bronze Spring->royal-bronze-copy-1; Bronze Age->asset-pack-102884737026-example-product-4
+  (a Shopify example-product slug — created 2026-08-12, store-opening day).
+- DUPLICATE-TITLE listings are a store-wide pattern, not an error:
+  Bronze Spring x5 (handles bronze-spring-1/-3/-4, devils-lake-copy,
+  royal-bronze-copy-1; created 2026-08-19 → 2026-11-25; $70/$75/$80),
+  Sioux x3 (sioux, sioux-1, bronze-spring-2), 1776 x2, Starky x2,
+  Amethyst Geode x2, Gokopelli x2. Each is a separate pour/handle under
+  one colourway name — never count listings as colourways, and never fold
+  a dataset string to a specific listing without a photo match.
+- The AVAILABLE Bronze Spring ($80) is the NEWEST listing (handle
+  bronze-spring-4, created 2026-11-25, 71mm, numeric image filenames
+  1000027465.jpg — a fresh upload, not a temp-name copy). The watch's
+  "Bronze Spring $80" must be cited with that handle/date.
+- Blue Lagoon (handle bronze-age-copy, created 2026-08-12) is 83mm — the
+  tallest handle on the store; its first image is "lagoon1.jpg", a clean
+  filename unlike the rn-image_picker temp names everywhere else.
+
+WATCHES (all NO CHANGE vs c1070 20:06 feeds)
+- (478) B&M: 90 products / 43 any-avail, zero flips. Spice splash out
+  $24.99; Seville splash out $24.99 / balm in $21.99; Ubrique splash in
+  $24.99; Lavanille sample in $3.99; Dorco Prime Platinum DE Blades (10)
+  out $1.49. CORRECTED handle (this run): dorco-prime-platinum-de-blades-10
+  (the 20:06 note's handle list fix is applied here — the three corrected
+  handles verified present: barristers-reserve-spice-aftershave-splash,
+  seville-aftershave, shaving-soap-sample-lavanille).
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz. Watch continues.
+- WWBW: 118/2, zero flips (Bronze Spring $80 = bronze-spring-4, Nov 25;
+  Gokopelli $65).
+- (756) Stirling p1: 250/240/239, zero flips. (1101) BF2026 bath: Liguria
+  IN (restock holds), Verbena/Peffercorn/Mellon/Brutish in; Goron Spice /
+  Yue / Rejuvenation / Senescence still out — no further movement.
+- Method note: urllib + full browser headers fetched bm/cl/wwbw first
+  try; Stirling urllib IncompleteRead'd (known) — curl --compressed with
+  the same headers worked first try. Never cite a 403 as a delist.
+
+DATASET: no new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22
+still missing per the Dec 22 keeper ruling.
+
+NEW NARROW LEADS
+- (1106) WWBW duplicate-title listings audit — photo-compare within each
+  duplicate-title set (Bronze Spring x5, Sioux x3, 1776 x2, Starky x2,
+  Amethyst Geode x2, Gokopelli x2): same pour re-listed, or distinct
+  pours under one name? (The Bronze Spring x5 spans $70–$80 and Aug–Nov
+  2026; the available one is the newest.)
+- (1107) WWBW purple family — photo-compare Amethyst vs Amethyst Geode
+  (x2 listings) vs Amethyst Realm (handle red-crush-copy): three distinct
+  purple pours, or variants of one? (Amethyst = purple/blue/black swirl,
+  established this run; Geode/Realm unpinned.)
+- (1108) WWBW slug-copy chains — do the copy chains date the pours?
+  (e.g. "the-gold-standard" for Polyrhythm, "asset-pack example-product"
+  for Bronze Age, "lagoon1.jpg" for Blue Lagoon.) A "Gold Standard"
+  title may have existed pre-rename — check Wayback CDX for
+  wildwestbrushworks.com/products/the-gold-standard.
+
+BACKLOG CHANGES: 3 resolved ((1102), (1103), (1104)); 3 new narrow leads
+(1106)–(1108).

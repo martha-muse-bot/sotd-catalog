@@ -1,0 +1,109 @@
+# Evidence note — (c4-narrow-456) TFS 'I Personaggi' range, other characters?
+Run 2026-11-26 ~23:06 CST. Thread: map the other characters in TFS's 'I Personaggi' /
+'The Characters' range (Annuendo = "Mastro Miche" is the one attested member).
+
+## Sources used
+- TESC Annuendo product page, live read 2026-11-26 (browser.open):
+  https://www.theenglishshavingcompany.com/en_us/tcheon-fung-sing-annuendo-mastro-miche-shaving-soap.html
+  — "Part of the TFS 'I Personaggi'/'The Characters' range" (bullets + details).
+- TESC TFS brand page (17 products, search-result JSON-LD + live reads 2026-11-26):
+  only Annuendo carries the range label; no other product mentions it.
+- BdF (barbieredifigaro.nl) TFS manufacturer page, live curl 2026-11-26
+  (saved work/bdf_tfs_cat_2026-11-26_fh.html, limit=100): 27 products, the full BdF
+  TFS assortment — NO Annuendo, ZERO "Personaggi" mentions anywhere on the page.
+- shaving.ie TFS page (curl 200, 2026-11-26): 0 "annuendo", 0 "personaggi".
+- Web searches EN + IT, 2026-11-26: "Personaggi" + TFS surfaces ONLY the TESC
+  Annuendo page; "I Personaggi" + Tcheon (IT) surfaces nothing shaving-related.
+- Wayback CDX (http form, worked 2026-11-26): tcheonfungsing.com has exactly ONE
+  capture ever — homepage 2024-11-16, 540 bytes (saved work/c456_tfs_cdx.json).
+  Capture read (work/c456_tfs_home_20241116.html): 114-byte redirect stub to
+  "/lander" — parked-domain pattern. Live site fetch 000 from this sandbox
+  (unreachable; cannot distinguish parked from sandbox DNS sinkhole — the
+  archive stub is the evidence, not the live 000).
+- Dataset full-corpus census (sotd_20*_full.json, 241,760 rows, max 2026-11-25):
+  TFS soap-field strings listed in full in the run log; no string carries a
+  Personaggi label; person-named candidates checked (see below).
+
+## Verdict: RESOLVED as single-member-attested (Annuendo only)
+- Annuendo is the ONLY product attested as an 'I Personaggi' member, and the
+  range name itself is attested ONLY on the TESC Annuendo page (retailer copy).
+  No maker-side corroboration exists anywhere checkable: no TFS maker product
+  list survives (site parked; sole archive capture is a lander stub), BdF and
+  shaving.ie carry no Annuendo and no range mention, and EN+IT web search finds
+  no second member.
+- Do NOT assume a wider range exists. If a future TFS soap surfaces with a
+  person-name and a Personaggi label, add it then; until then the range = {Annuendo}.
+- Re-open route: live-browser read of the TFS/IB listings, or a retailer page that
+  names the range on a second product.
+
+## Person-named TFS candidates checked (all negative for Personaggi membership)
+- "TFS Figaro" (purplegiraffe_, 2016 x4): NOT a character tribute — "Figaro" is
+  the Italian grocery-store Figaro brand. 76vibrochamp 2019-11-24: "Figaro Red
+  (TFS Barbe Rosse; same as Razorock Classic)"; Teufelskraft 2020-09-29:
+  'Figaro Monsieur "Fruits" (made by Tcheon Fung Sing)'. Figaro = TFS-made
+  (see (316) note below). "TFS Figaro" strings are plausibly the Figaro Red
+  soap, but purplegiraffe_ never says "Red" — fold is LEAD-grade only.
+- "TFS Dracaris" (x6): "Dracaris/Dracarys" is a word (dragonfire command), not a
+  person; no Personaggi label anywhere.
+- "Tcheon Fung Sing diVino", "Vecchia Torino", "Assoluto 72 Primavere",
+  "Domino P-671", "Farinik", "5/11", "TFS - Red": none is a person/character
+  tribute; none carries the range label.
+
+## (316) Figaro-as-TFS-made — STILL A LEAD, strengthened, bar unchanged
+- The (253) run set the bar at "Italian Barber copy or maker statement".
+  This run's IB search returned no Figaro/TFS copy. The two dataset voices
+  (76vibrochamp 2019, Teufelskraft 2020) were ALREADY in the (253) census and
+  were counted there as "single poster each" — they are not new evidence.
+  What is new this run: the two voices attest DIFFERENT Figaro products
+  (Red soap; Monsieur Fruits soap) in different years, i.e. the TFS link is
+  not one poster's one claim — but per the (253) bar it stays a lead until an
+  IB/maker source lands. Do not promote on dataset voices alone.
+- NEW narrow lead (c4-narrow-463): IB's Figaro product pages — do they name TFS
+  as maker (live-browser route; IB pages were not reached this run)?
+
+## Bonus findings (curiosity-compounds)
+- (315) progress — HairMaker Mandorla page (retailer maker-text, live in search
+  results 2026-11-26): "The 1000 ml shaving soap has a bitter almond stronger
+  cream and it's barber's favourite shaving soap." A 1000 ml red-almond barber
+  size EXISTS — supports the (315) hypothesis that Eructate's "TFS - Barber
+  Soap" is the 1000 ml barber size, but does not resolve it (his strings name
+  no scent). Still open.
+- TFS OEM, maker-side confirmation — same HairMaker Mandorla page: "Our
+  handicraft manufacturing processes let us produce some dedicated productions
+  for the companies that want personalized products, without imposing great
+  orders." Maker-side (retailer-relayed) confirmation that TFS does private
+  label — corroborates psychonaut7343's firsthand OEM note (lineages.md
+  2026-11-26 ~21:06 run). The TFS-as-OEM lead is now two-source (community
+  firsthand + maker-side copy); upgrade to established is a catalog/learner
+  judgment call — recorded here as strengthened lead, not yet promoted,
+  because the HairMaker text is retailer-relayed maker copy, not the maker
+  site itself.
+- Sharpologist Rasozero Spiffero review quotes IB copy: Rasozero soaps are
+  "handcrafted in Torino, Italy by master soapmaker Paola Barile" — second
+  attestation of Paola as current maker (via retailer copy).
+- NEW narrow lead (c4-narrow-464): TFS 75th-anniversary "Witch Hazel & Oak"
+  shaving cream — La Barberia comparison table lists "75th Witch Hazel & Oak"
+  as a TFS cream; dataset has 1 soap-field row ("TFS 75° witch hazel & oak
+  WTG..."). 75th = 2020 (founded 1945) or 2021 (founded 1946). Retail listing
+  + dataset census wanted.
+- NEW narrow lead (c4-narrow-465): Paola Barile — granddaughter or niece?
+  TESC brand copy says "granddaughter Paola Barile"; Sharpologist Classic
+  Almond review says "most recently a niece, Paola Barile". Two secondary
+  sources disagree; lineages.md currently carries BOTH wordings in different
+  entries (7838 "niece", 8589 "granddaughter"). Do not cite a relationship
+  until a primary source (maker bio, interview) settles it.
+- Founding-year tension, third witness: HairMaker Mandorla page says "In
+  Turin, in 1945..." — a third 1945 attestation (supersafetyrazors + TESC
+  brand page already). The 1946 pin STANDS (BdF 2016 "70 jaar" + Credenal
+  76th-anniversary arithmetic); 1945 remains the retailer-copy outlier
+  reading. No change.
+
+## Files touched this run
+- product_lines.md (run section, (456) resolution + (315) progress + (464))
+- lineages.md (run section, (456) + OEM strengthening + (465) tension)
+- product_aliases.md (run section, Figaro lead strengthening + "TFS Figaro" fold)
+- backlog.md (run line; (456) resolved, (316) annotated, new leads (463)–(465))
+- learning_log.md (this entry)
+- work/bdf_tfs_cat_2026-11-26_fh.html (BdF TFS full assortment, 27 products)
+- work/c456_tfs_cdx.json (CDX: sole tcheonfungsing.com capture)
+- work/c456_tfs_home_20241116.html (114-byte /lander stub)

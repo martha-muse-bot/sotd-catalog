@@ -1,0 +1,259 @@
+# (807) SBS name-extraction completeness re-check + (802) Wayback drop history — 2026-12-15 ~21:06 CST
+
+## Thread
+Backlog (807), from the 19:06 run: the (796) 75-name SBS handle list was
+already proven a lower bound (Berwyn missed outright, `&quot;` names
+undercounted, Ogallala found only via catalog cross-check). Independent
+re-extraction with a different method + Wayback drop history (802).
+
+## Method
+- Pass 3 (z_sbs_census3_2026-12-15.py): html.unescape FIRST, brand tokens
+  `summer break|SBS`, quoted names (straight/curly/single/star), bare tokens.
+- Pass 3b CORRECTED (z_sbs_census3b_2026-12-15.py): fixed the systematic
+  bug — bare-token regex #1 lacked re.I (capital-"Summer Break" never
+  matched) and regex #2 returned only the first token (often "Soaps"
+  itself, skipped) without scanning further. Now finditer over bare
+  tokens, first non-SKIP/non-KNOT token wins.
+- Dash-token scan (independent): tokens right after "Summer Break - ".
+- Wayback: CDX + raw snapshot reads of
+  summerbreaksoaps.com/collections/shaving-brushes (2019-04-25,
+  2020-11-12, 2021-01-29).
+- Verification: Wikipedia List of municipalities in Nebraska (528;
+  read 2026-12-15) via browser.find per name.
+
+## Verdict [catalog]
+**The (796) list is superseded: 109 names extracted (corrected pass),
+~102 genuine distinct dataset-attested handle names after artifact
+removal, + 8 maker-listed-only names from Wayback = ~110 SBS handle
+names known.** The town pattern survives every new name: 8 more
+Nebraska municipalities confirmed from the dataset, 4 more from
+Wayback listings.
+
+## Root cause (method note for future censuses)
+census2/census3's bare-token branch was case-sensitive against a
+capitalized brand ("Summer Break") and single-match. Any UNQUOTED
+bare-token name after "Summer Break Soaps" was missed; quoted names
+survived (the quote loop is brand-independent), which is why the miss
+was partial and silent. Curly quotes (“ ”) were also missed by
+census2's straight-quote regex, and `&quot;` entities were missed
+until unescape. Lesson: a census that finds a name only via ONE
+extraction path must be re-run with a second path before the list is
+called complete; quoted-name counts are the floor, bare-token counts
+the ceiling check.
+
+## New genuine names vs the 76-name list (dataset-attested)
+Nebraska municipalities (all verified on the Wikipedia 528 list,
+read 2026-12-15):
+- **Rosalie — 47 rows / 1 author (oswald_heist, 2024-07-28 → 2026-11-21).**
+  Village, Thurston Co., pop. 156. Curly-quoted — census2 miss.
+- **Blair — 15 rows / 3 authors (J33pGuy13, Scorpio93x, twagshot,
+  2021-08-31 → 2022-09-02).** City, Washington Co., pop. 7,997.
+  **NEW H1 multi-author handle-entry candidate** (bare "SBS Blair B13"
+  strings — census2's brand token never matched "SBS").
+- **Stanton — 33 rows / 1 author (Zimora, 2024-07-31 → 2024-08-31).**
+  City, Stanton Co., pop. 1,506. Curly-quoted — census2 miss.
+  (Was listed as a verified municipality in the 796 note but its row
+  count was never recorded.)
+- **Harbine — 7 rows / 1 author (Misplaced_Texan, 2021-01-29 →
+  2021-06-20).** Village, Jefferson Co., pop. 52.
+- **Byron — 2 rows / 1 author (gfdoto, 2020-12-24 → 2021-01-20).**
+  Village, Thayer Co., pop. 86.
+- **Brewster — 2 rows / 2 authors (J33pGuy13, RedMosquitoMM,
+  2021-11-11 → 2021-12-31).** Village, Blaine Co., pop. 9 — the
+  smallest municipality in the SBS set so far. Thin H1 candidate.
+- **Obert — 2 rows / 1 author (J33pGuy13, 2022-07-08 → 2022-07-24).**
+  Village, Cedar Co., pop. 22.
+- **Hoskins — 1 row / 1 author (sapat1, 2023-06-27).** Village,
+  Wayne Co., pop. 273.
+- **Tarnov — 1 row / 1 author (JoboozeRum, 2024-08-01).** Village,
+  Platte Co., pop. 47.
+Non-town / other new names:
+- **Archie — 14 rows / 1 author (BourbonInExile, 2020-10-22 →
+  2021-10-29).** NOT a Nebraska municipality (list search: no match).
+  First-name lead (see new lead 811).
+- **Ezra — 7 rows / 1 author (Seraph_VI, 2020-11-13 → 2021-01-01).**
+  NOT a municipality. First-name lead (811).
+- **Will — 3 rows / 1 author (JoboozeRum, 2023-08-04 → 2023-08-06,
+  "SBS Will Elite 26mm HMW").** First-name lead (811).
+- **Johnny — 1 row / 1 author (jpq3366, 2021-01-02).** First-name lead.
+- **Purple Gold — 1 row / 1 author (DoctorRotor, 2021-06-23,
+  "Summer Break Soaps - Purple Gold - SHD - 28mm").** Colorway-
+  descriptive name (purple + gold resin), not a town.
+- **Cannonball — 1 row / 1 author (iceblock4ever, 2021-06-08).**
+  Scent-matched handle (SBS Cannonball soap; cf. Rope Swing,
+  Mountain Laurel).
+- **Mountain Laurel — 139 rows / 3 authors (BVsaPike,
+  PhilosphicalZombie, ahjoyc2, 2021-03-23 → 2026-11-25).** Scent-
+  matched PIF handle from the Mar 2021 Mountain Laurel release
+  (London Razors tie-in; rocketk455's 2021-03-12 note: "celebrate
+  the release date of Mountain Laurel"). Strings in markdown-link
+  form ("[Mountain Laurel, synthetic 26mm Maggard knot](...) (from
+  London Razors Mountain Laurel release PIF)") — invisible to both
+  census passes' name parsers, found by direct string search.
+  **NEW H1 multi-author handle-entry candidate** (scent-matched,
+  not town).
+- **Joy — 19 rows / 1 author (lakes1964, 2025-09-25 → 2026-01-13).**
+  RDC×SBS collab virtue handle. Was missing from the 76-name list
+  ENTIRELY — the regex bug's cleanest exhibit (dash-separated,
+  unquoted, after capital-"Summer Break Soaps").
+- Baseline-json gaps now counted (known in the 796 note, missing from
+  census2's json): Nemaha 29/1 (2SaintsDude), Tommy 18/1
+  (brokenjaw622), Memphis 17/1 (PhilosphicalZombie), Lucas 1/1
+  (Str8_Razor, 2024-06-14), Ponca 1/1 (iaregerard, 2021-03-06).
+- **GP — 181 rows / 2 authors (rocketk455 + rocketk456, 2021-03-12 →
+  2026-12-08).** Full count (census3's 174 was short 7 rows; the
+  GP-notes dump confirms 181). Both authors are the maker's accounts
+  — effectively maker-only. **Expansion STILL UNKNOWN (799 stays
+  open):** zero glosses in all 181 notes; the single "grandpa"
+  mention (2021-03-12) refers to a replated 1912 razor, not the
+  brush.
+- Collab-virtue first rows: **Optimism 1 row** (Admirable-Nobody-946,
+  2025-10-03), **Authenticity 1 row** (Specialist-Break-495,
+  2025-10-03). Zero-row virtues now SIX: Connection, Compassion,
+  Patience, Serenity, Gratitude, Empathy — (797) watch updated.
+- **Remington = Rimington typo [catalog]:** Ramjet615's single
+  2021-07-28 "SBS Remington DG B11 28mm" sits amid his 12 Rimington
+  rows with the SAME knot (DG B11 28mm), same window. Author-scoped
+  misspelling — fold into Rimington, never a separate name.
+
+## Artifacts identified (never names)
+- **London** — "London Razors" (Mountain Laurel PIF partner), 43 rows
+  all PhilosphicalZombie PIF strings. Discard.
+- **FRANKENBRUSH / RESIN** — Lather Games hashtag tags
+  ($FRANKENBRUSH $RESIN), e.g. ginopono's "Summer Break $FRANKENBRUSH
+  $RESIN". Discard.
+- **"unknown handle"** — expoqeteer, 6 rows Jun 2026: the poster does
+  not know the name. An unnamed-handle sighting, not a name.
+- **"Loan"** — "(On Loan)" annotations (jwoods23's Naponee, 6 rows)
+  and PhilosphicalZombie's "Summer Break Soaps - Loan, with DG B3/B16
+  Knot" (2 rows): a borrowed brush whose name is unrecorded. Discard.
+- **Copper King** — Wild West Brushworks handle inside a multi-brush
+  string (Mentioned_Videos, 2020-06-01). The quote-loop grabbed the
+  wrong quoted name. Discard.
+- **Declataion** — wallygator88's typo of "Declaration" (BXX knot).
+  Discard.
+- **Dec** — raymoonie's "Summer Break**Dec. 11, 2024 | ..." pasted
+  date header inside the brush field. Discard.
+- **Boti** — knot brand (Crossan1983, "SBS Boti NC Chubby"). Discard.
+- **Blue Swirled Without Name** — PhilosphicalZombie, 2024-06-11:
+  a genuinely unnamed SBS handle ("Summer Break Soaps - Blue Swirled
+  Without Name, 26mm Maggard SHD"). Not a name; second unnamed-handle
+  sighting alongside expoqeteer's.
+- Baseline junk keys retired: census2's 'Soaps-' and
+  'Soaps-Authenticity' were never names.
+- **SpringView = Springview** (case variant of the known 24-row name).
+
+## (802) Wayback drop history — RESOLVED (bracketed)
+Shaving Brushes collection snapshots (web.archive.org, read live
+2026-12-15):
+- **2019-04-25:** collection copy reads "These beautiful and unique
+  shaving brushes were turned by our friends at Lentfer Custom
+  Woodworks" (lentfercustomwoodworks.com) — but ZERO products listed.
+  Pre-own-handle era. NEW LEAD (809): Lentfer as SBS's pre-2020
+  brush source — did any Lentfer brush ever sell through SBS?
+- **2020-11-12:** FIRST own-handle batch, all $45, all sold out:
+  Boyd (28mm), Byron (26mm), Elba (26mm), Hendley (28mm),
+  Hitchcock (26mm), Rimington (28mm). Collection copy (maker-side
+  confirmation of the third-party-knot model): "We try to keep most
+  Maggard Razor's knot options in stock... purchase the handle with
+  the, 'handle only' option... We are also willing to ship our
+  handles directly to Declaration Grooming for knotting."
+- **2021-01-29:** SECOND batch, all $45: Edgar (28mm), Hooper
+  (28mm), Loper (26mm — the ONLY one still available), Meadow Grove
+  (28mm), Osceola (26mm), Ponca (Purple and Yellow) (28mm), Tilden
+  (26mm), Wynot (26mm).
+- **EIGHT Wayback-only names — ZERO SBS brush rows corpus-wide:**
+  Elba, Hendley, Hitchcock, Edgar, Loper, Meadow Grove, Osceola,
+  Wynot. Loper + Wynot are zero corpus-wide entirely. Maker-listed
+  products with no dataset presence — no entries owed; catalog note
+  only. Town verification: Elba (Village, Howard, pop. 199),
+  Hendley (Village, Furnas, pop. 22), Edgar (City, Clay, pop. 431),
+  Meadow Grove (Village, Madison, pop. 267), Osceola (City, Polk,
+  pop. 883), Wynot (Village, Cedar, pop. 221) — all municipalities;
+  Hitchcock = COUNTY only (Hitchcock Co.; no municipality);
+  **Loper = NOT a municipality** (list search: no match) — derivation
+  lead (810): unincorporated community? surname?
+- **TRAPS:** "Hendley" in the fragrance field (166 rows / 17 authors)
+  is Hendley Perfumes (Mown, Amora, Rosenthal, Blond...) — an indie
+  perfume house, NOT the SBS handle. "Osceola" in soap/fragrance
+  (1 row each) is Wild West Shaving Co Osceola (Bay Rum &
+  Grapefruit). Never fold either into the SBS handle names.
+- Drop-history bracket: own-handle line launched between the
+  2019-04-25 (Lentfer, empty) and 2020-11-12 snapshots; earliest
+  dataset handle strings Jun 2020 (Field Day 2020-06-01). Exact
+  first-drop date still unpinned (residual: later CDX snapshots for
+  2021+ batches — new lead 812).
+- Raw snapshots saved: work/sbs_brushes_collection_20190425.html,
+  work/sbs_brushes_collection_20201112.html,
+  work/sbs_brushes_collection_20210129.html.
+
+## (803) Zuma Tower — RESOLVED (strengthened)
+20 rows / 3 authors now: reguyw_nothingtolose 2 (Oct 2020, earliest),
+el_charminman 14 (Feb 2021 → Feb 2022), SSG-M 4 (Feb–Apr 2022) — all
+DG B10 28mm. The SSG-M rows are the census3 find. H1 candidacy
+strengthened; one handle passed along vs three of one drop stays
+open, but 3 authors is the point. Note reguyw's strings predate
+el_charminman's by ~4 months.
+
+## (804) Confidence virtue series — RESOLVED
+Virtue-word scan over the full 109-name corrected list: the ONLY
+virtue words are Confidence (pre-collab, 207 rows, maker's own daily
+brush) + the 12 RDC-collab virtues (Joy, Courage, Resilience,
+Honesty, Optimism, Authenticity + the six zero-row ones). Confidence
+is the LONE pre-collab virtue handle — no virtue series predates the
+collab.
+
+## H1 candidate list — UPDATED [catalog]
+Multi-author SBS handle-entry candidates (Dogwood/H1 rule):
+- Crofton 62/4 (strongest), Naponee 16/3, Geneva 70/2, Steinauer
+  36/2, Barada 24/2, Seneca 17/2, Elsie 2/2 (thin), Zuma Tower
+  20/3 (strengthened this run), **Blair 15/3 (NEW)**, **Mountain
+  Laurel 139/3 (NEW, scent-matched PIF)**, **Brewster 2/2 (NEW,
+  thin)**, Berwyn 6/2 (thin). Kearney NOT a candidate (maker's
+  accounts only). GP NOT a candidate (maker-only).
+
+## Counts (full corpus sotd_2016–2026_full.json, 242,784 rows, max 2026-12-14)
+- SBS brush-field rows: 3,975 (summer break|SBS brand tokens;
+  census2's 3,606 was the "summer break"-only count).
+- Corrected extraction: 109 names; genuine distinct dataset-attested
+  names ≈ 102 (minus 6 artifacts + 1 case duplicate); + 8 Wayback-
+  only maker-listed names = ~110 SBS handle names known.
+- The (796) "75 names" figure is SUPERSEDED.
+
+## Watches (live products.json, 2026-12-15 ~21:10 CST)
+- **(478) B&M NO CHANGE** — 90 products, 47 any-avail / 44 all-avail,
+  zero flips vs 19:06 (id-level diff); Ubrique splash AVAILABLE
+  $24.99; Spice splash + shaving soap sold out; 28 shaving-soap
+  listings, only Lavanille sample available.
+- **(756) Stirling NO CHANGE** — 851 products, 804/784, zero flips;
+  Goron Spice EdT still IN STOCK ($25.15), bath soap still sold out;
+  shave soap/splash/balm available.
+- **(e) CL Parfums wind-down NO CHANGE** — 12 products, same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true, $70/2 oz; stall ~8 weeks.
+- Dataset: no new pull (max 2026-12-14). (776)/(777)/(754)/(755)/
+  (757)/(758)/(471)/(479)/(389)/(769) not rechecked — no new data.
+
+## Sources
+- Dataset censuses sotd_2016–2026_full.json (242,784 rows, max
+  2026-12-14): scripts + outputs knowledge/work/z_sbs_census3_2026-12-15.{py,txt,json},
+  z_sbs_census3b_2026-12-15.{py,txt}, z_sbs_names3b_2026-12-15.json,
+  z_sbs_gp_rows_2026-12-15.json.
+- Wikipedia, List of municipalities in Nebraska (read 2026-12-15;
+  528 municipalities; page crawled 2026-10-31).
+- web.archive.org CDX + raw snapshots: summerbreaksoaps.com/
+  collections/shaving-brushes (2019-04-25, 2020-11-12, 2021-01-29).
+- barristerandmann.com / stirlingsoap.com (p1–p4) / chatillonlux.com
+  products.json (live 2026-12-15 ~21:10 CST).
+
+## New narrow leads
+- (809) Lentfer Custom Woodworks — SBS's pre-2020 brush source?
+  (2019 collection copy names them; zero products listed then.)
+- (810) "Loper" derivation — not a municipality; unincorporated
+  community? surname? (only available handle in the Jan 2021 batch.)
+- (811) First-name handles (Archie, Ezra, Will, Johnny, Tommy,
+  Lucas) — named after people in Kyle's life? (Maker IG/drop-post
+  route; low priority.)
+- (812) SBS drop history, 2021+ batches — later Wayback collection
+  snapshots (2021-2023) for the Crofton/Geneva-era batches; per-
+  handle drop dates.

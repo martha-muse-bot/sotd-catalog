@@ -1,0 +1,87 @@
+total rows: 242991
+sparrow hits (field-level): 55
+Counter({('2023', 'brush'): 24, ('2024', 'brush'): 6, ('2023', 'notes'): 5, ('2022', 'notes'): 3, ('2024', 'notes'): 3, ('2017', 'notes'): 2, ('2018', 'notes'): 2, ('2021', 'brush'): 2, ('2025', 'brush'): 2, ('2025', 'notes'): 2, ('2016', 'notes'): 1, ('2021', 'notes'): 1, ('2022', 'brush'): 1, ('2022', 'aftershave'): 1})
+
+brush-field rows: 35
+   20x  'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'  authors=1 ['ischiapp']
+    8x  'Farvour Turn Craft “Jack Sparrow” 26mm G5C'  authors=1 ['RedMosquitoMM']
+    3x  'Chisel & Hound/Oumo *Geaux* 28mm Sparrow S-1 Knot'  authors=1 ['sahenders']
+    2x  'Chisel & Hound *Geaux* 28mm Oumo Sparrow S-1 Synthentic Knot'  authors=1 ['sahenders']
+    1x  'Oumo Sparrow 29mm'  authors=1 ['Ali4451']
+    1x  'Grizzly Bay - Oumo Sparrow ST1 #PREMIUMPLASTIC'  authors=1 ['Str8_Razor']
+
+brush classification:
+  B combo Oumo Babel Nebula: 20
+  D other: 8
+  B combo C&H Geaux: 5
+  C? Sparrow handle/knot ambiguous: 1
+  B combo Grizzly Bay: 1
+
+--- B combo C&H Geaux (5 rows) ---
+  2023-07-16 sahenders :: 'Chisel & Hound/Oumo *Geaux* 28mm Sparrow S-1 Knot'
+  2023-11-23 sahenders :: 'Chisel & Hound/Oumo *Geaux* 28mm Sparrow S-1 Knot'
+  2023-12-11 sahenders :: 'Chisel & Hound/Oumo *Geaux* 28mm Sparrow S-1 Knot'
+  2024-11-15 sahenders :: 'Chisel & Hound *Geaux* 28mm Oumo Sparrow S-1 Synthentic Knot'
+  2025-03-10 sahenders :: 'Chisel & Hound *Geaux* 28mm Oumo Sparrow S-1 Synthentic Knot'
+
+--- B combo Grizzly Bay (1 rows) ---
+  2024-06-27 Str8_Razor :: 'Grizzly Bay - Oumo Sparrow ST1 #PREMIUMPLASTIC'
+
+--- B combo Oumo Babel Nebula (20 rows) ---
+  2023-02-14 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-02-16 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-03-12 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-03-19 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-03-26 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-04-28 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-05-02 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-05-04 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-05-06 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-05-14 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-05-19 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-06-16 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-08-17 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-09-03 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-09-14 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-11-13 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-11-15 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2023-11-17 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2024-01-06 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+  2024-01-11 ischiapp :: 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+
+--- C? Sparrow handle/knot ambiguous (1 rows) ---
+  2023-06-04 Ali4451 :: 'Oumo Sparrow 29mm'
+
+--- D other (8 rows) ---
+  2021-12-22 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2021-12-28 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2022-04-28 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2023-09-28 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2023-12-31 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2024-09-01 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2024-11-26 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+  2025-04-11 RedMosquitoMM :: 'Farvour Turn Craft “Jack Sparrow” 26mm G5C'
+
+non-brush field hits:
+  aftershave 2022-06-24 RedMosquitoMM :: 'Long Rifle Soap Co. - Voyageur - Shave Tonic | Hopefully I don&#39;t run out of sunscreen too quickly, but at least this Long Rifle Soap Co. tonic will help kee'
+  notes      2016-06-14 Mentioned_Videos :: 'Videos in this thread: [Watch Playlist &#9654;](http://subtletv.com/_r4o0ejk?feature=playlist)\nVIDEO|COMMENT\n-|-\n[Jack Sparrow (feat. Michael Bolton)](https://y'
+  notes      2017-02-15 huntingrum :: 'Todays shave was a new experience for me. As i am currently on week 2 of a 6 week+ fieldwork program I decided I would partake in the industries age old pastime'
+  notes      2017-04-23 no_anesthesia_please :: 'SOTD 4/23/17**\n-\n-\n-\n-\n-\nMusic:  **"At the Soundless Dawn" by Red Sparrows**\nI figured I\'d post today\'s shave as it\'s the first time in two weeks that I *haven\''
+  notes      2018-03-30 youarebreakingthings :: "-\n-\n-\n-\nSong in head:** Captain Jack Sparrow by Lonely Island\nCan't complain about the shave, but this song has been stuck in my head the last 3 days."
+  notes      2018-04-02 Mesingw :: "Summoning Spring***\n-\n-\n-\n-\nIn theory, Spring was 2 weeks ago and now...there's 3 inches of snow outside my window and it is still coming down. All the sparrows"
+  notes      2021-06-04 ShavingInCT :: "[**June 4, 2021 - LG Day #4 - MOIMO Day**](https://i.imgur.com/oPG6HRZ.jpg)\nROTY**\nTop 'o the evenin' to ya! it's yer favahrite shavin' leprechaun from the Nutm"
+  notes      2022-06-14 Specialist-Quiet-833 :: '06.14.2022- Vegan Day and a SW Sequel**\nI don’t have many Vegan soaps so continuing the weeks with a Southern Witchcrafts double header. Gravefruit II was the f'
+  notes      2022-06-21 RedMosquitoMM :: '[June 21, 2022 - LG2022 - Day Twenty-One - Non-Spooky Summer Solstice](https://i.imgur.com/iqjBSCU.jpg)**\nI haven&#39;t had any terribly [*spoooooky*](https://c'
+  notes      2022-09-01 AntwonPeachFuzz :: "Theme Thursday SOTD\nI've never read the old man and the sea but I do know for a fact that the first three pirates of the Caribbean movies are one of the greates"
+  notes      2023-06-07 ischiapp :: '[**SOTD 20230607 ABC by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2023/06/sotd-20230607.html)\n*\nBrush:\nAlexander Simpson Trafalgar, Size T3, Sovereign S'
+  notes      2023-07-18 djanovshaving :: '[Lather Games Day 18](https://imgur.com/a/vgzXlBj)\n*\n*\n*\n*\n*\n*\n*\nToday I tried to insert [pirate note](https://imgur.com/a/U3dE200)!!!! [Spooky](https://imgur.c'
+  notes      2023-07-20 Impressive_Donut114 :: '[July 20, 2023 – LG23 Day20: Dupelgänger Day](https://i.imgur.com/LveH3yS.jpg)**\n[Daily Challenge](https://youtu.be/kKMoZXJS9xo)**\nSome days the djudges do make'
+  notes      2023-09-02 AntwonPeachFuzz :: "SOTD Sep. 2, 2023**\nYou should get Plunder before it's gone because it's real nice. It reminds me of Monarch (which is why I paired them today) but like a smoky"
+  notes      2023-12-05 ischiapp :: '[**SOTD 20231205 Tempo by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2023/12/sotd-20231205.html)\n*\nBabel Nebula, Sparrow S1, 27x50x115mm, 93g\n*\nLuxury Sh'
+  notes      2024-06-02 BatmanBrady :: "Ahoy, me hearties! Gather 'round, ye landlubbers, for a tale of a shave that be smoother than a mermaid's song and swifter than a pirate's blade. This be yer ol"
+  notes      2024-06-02 iamhonestlylying :: '[Day 2](https://imgur.com/a/lM3nyjC)\nBay Rum is one of those scents that there seems like damn near every artisan makes one. Kinda like Barbershop scents. But u'
+  notes      2024-07-30 MalthusTheShaver :: 'Sometimes Even A Little Can Be Too Much...**\nTuesday 7/30/24\nSelected Product Highlights:\nRazor***: The Blackbird is the Vladimir Putin of my razor connection. '
+  notes      2025-06-03 djanovshaving :: '[03.06.2025](https://imgur.com/a/95LCyVQ) **\n*\n*\n*\n*\n*\n*\nThis is my revenge! Coz I know how much you [like PAA](https://imgur.com/a/kIty7zo)! Ha Ha Ha Ha [Ha Ha'
+  notes      2025-06-30 iamhonestlylying :: '[Day 30 – We Did It!](https://imgur.com/a/GEahK7I)\nSoap Theme Justification: This is my favorite soap.\nRelevant Post Shave &\nWe fucking did it!\nThirty goddamn d'
+
+wrote c1212_sparrow_rows.json

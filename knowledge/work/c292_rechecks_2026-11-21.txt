@@ -1,0 +1,13 @@
+hand-body-soap-fougere-gothique -> SOLD OUT
+hand-body-soap-le-grand-chypre -> SOLD OUT
+hand-body-soap-the-full-measure-of-man -> SOLD OUT
+fougere-gothique-aftershave-splash -> avail
+lavanille-aftershave-balm -> SOLD OUT
+lavanille-eau-de-toilette-50-ml -> SOLD OUT
+lavanille-tallow-shaving-soap-essential-oil-fragrance-oil -> avail
+lavanille-aftershave -> avail
+LAV HB True count in all B&M snapshots (259): 0
+deo/lip handles in B&M ct (152): []
+46c handles in Maggard ct (274): []
+seaforth hits in HoM ct (181): []
+cheshire soap (flip): False

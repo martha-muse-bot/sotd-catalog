@@ -1,0 +1,125 @@
+TOTAL rows containing 'american vintage' (any field, sotd+matched): 46
+--- sotd_2023_full.json 2023-04-05 u/RedMosquitoMM
+    [/soap] 'Macduffs Soap Company - American Vintage - Shave Soap'
+    [/notes] "SOTD Apr 5, 2023**\nMacDuffs scents often include a creamy, sweet accord that I find offputting, and I'm pretty sure that accord includes some rosewood, but the same note in American Vintage here is beautiful. On paper, this tobacco and leather fragrance looks to be similar to Gratiot League Square, but it's more woody and generally cleaner. (GLS is a favorite for its robust qualities, so I'm happy they're quite different). It's sweetness and woody tones reminded me immediately of WSP Mahogany, but instead of spice and that weird bubblegum note, there's a smooth, comforting leather accord. American Vintage is really impressing me and it stands out as one of the best leather scents I've tried. Cool label too."
+--- sotd_2023_full.json 2023-05-01 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/notes] 'May 1, 2023 - American Vintage**\nAmerican Vintage is a great aged-leather fragrance, balanced effortlessly between citrus, tobacco, and various woody notes. I can see this sample not lasting long. Opulence has a similar scent profile, replacing the leather note with a floral accord.'
+--- sotd_2023_full.json 2023-05-18 u/Allisnotwellin
+    [/soap] 'TRC/Macduffs- American Vintage'
+    [/aftershave] 'TRC/ Macduffs- American Vintage- Aftershave'
+--- sotd_2023_full.json 2023-05-28 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- sotd_2023_full.json 2023-07-10 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+    [/notes] '[Jul 10, 2023 - Musical Monday](https://i.imgur.com/rYSdQ9C.jpeg)**\nMusical Monday started with the sweet cherry, spice, and leather notes in Runaway (á la Cherry Bomb); leading into the nuanced tobacco, mahogany, and worn leather of American Vintage; and finally the bold leather, tobacco, and nutty amber notes of Fake Yellow Light.\nMusicly, Runaway honors Cherie Currie and Joan Jett of the band Runaways, while American Vintage is a "tribute to classic guitars and late night gigs." Fake Yellow Light is an homage to Ten by Jimmy Eat World.\nThe classic Red Tip Super Speed was so smooth with the Voskhod today, and gave such a great BBS. I\'ll definitely be using this combo as part of my regular razor rotation.\n\\#photocontest leather'
+--- sotd_2023_full.json 2023-07-10 u/RedMosquitoMM
+    [/notes] "[**LG23-10: Musical Monday**](https://i.imgur.com/igzZFqM.jpg)\n**LG\nTags:** `#FOF`\nI found Musical Monday to be a surprisingly challenging theme, but a compelling one. Even pulling from the strategic samples reserve, I scrounged up just four viable options in my den: Runaway, American Vintage, Fern Concerto Menthol (on deck for Fougère Friday), and [my colored-pencil rendered House of Mammoth selection](https://i.imgur.com/igzZFqM.jpg). I like the more esoteric themes added to the calendar this year. They encourage creativity and—combined with sponsor points and 30 unique soapers—help narrow down my selections for the days that have countless on-theme options.\nGetting back to my musical shave, I covered three different genres. The combination is…jarring.\nFirst up, everybody’s favorite meme genre, jazz. “Mood Indigo” is one of those songs that’s almost always great, including that lurching cut from *Mingus, Mingus, Mingus, Mingus, Mingus* and the Duke’s classic take. Lately I’ve enjoyed [Frank Morgan’s reserved approach](https://open.spotify.com/track/5SspiTRC07JfkWaAiLP6B3?si=6c4a72ab0dde454b) to a standard. I don’t pull out [this soap](https://i.imgur.com/igzZFqM.jpg) often since I burned out on it during my first Austere August, but I love Ben’s calming, nocturnal tribute to the song. The soap is more vetiver and rum forward, while the fragrance reveals more lively pepper nuances, but the distinctive blueberry note is always there in various degrees of strength. The fragrance is what I reach for when going out on a fall or winter evening; it’s seen me through restaurant dinners, an opera, and multiple rock concerts. I once wrote a piece for my college newspaper about listening to *Kind of Blue* walking through campus at night in the midwest snow. Using this HoM scent reminds me of that particular beautiful, lonely, formative evening:\n> Indigo smells like you've left that blues club late at night, tired but feeling good, a little less alone. You take a look up at the night sky and breathe a bit, and sort of unconsciously hum the tune.\nWhich brings me to my aftershave and genre number two. Flamingo Trance is one of my favorite bay rums, spiking the expected notes with a generous dose of tropical fruit. While the name technically refers to putting people in a trance with your dope smellz, the neon label and name suggests kaleidoscopic electronica concerts—bass thumping along at “a tempo generally lying between 135–150 beats per minute” (thanks Wikipedia!). Does it smell like Trance music? I assume an indoor ‘90s rave smells like Ecstasy sweat, body spray, and spilled beer. If that’s an accurate description, then  no, tropical-fruited bay rum doesn’t match the vibe. But then again, Flamingo Trance would be the smell of an outdoor festival in Miami; now we’re on theme.\nAnd finally, moving from pulsing nightclubs to seedy smoke-filled bars, I sprayed on Banshee Ambré. Black Rabbit Perfumery is an Etsy perfumer whose “conceptual perfumes” have a distinct Pacific Northwest flavor (for example, Fire Walk With Me). Banshee Ambré and Banshee Noir are dark fragrances inspired by post-punk and dancing at goth bars. This heavy combination of earthy notes, black leather, and billowing clouds of both incense and clove cigarette smoke captures “Temple of Love” blasting from the stage, lights flashing above and bodies crammed together in front of beat up amps. It reminds me of Christophe Laudamiel’s Club Design / Scent Tattoo, but less bondage-sexy and more Bang Bang Bar grime. I haven’t tried Banshee Noir, but I can’t imagine Banshee Ambré without its sweet amber accord, which has got to be the difference between “ugh, go take a shower” and “[go take a shower *right now*](https://media.tenor.com/93cuLqLpKz0AAAAC/harley-quinn-margot-robbie.gif)”."
+--- sotd_2023_full.json 2023-09-25 u/Allisnotwellin
+    [/soap] 'Macduffs/TRC American Vintage'
+--- sotd_2023_full.json 2023-10-05 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+    [/notes] '[Oct 5, 2023 - Theme Thursday: Football](https://i.imgur.com/VMZC6b9.jpeg)**\nDirty, grassy, and leathery scents being on theme, the first thing that came to mind was Dirtyver and American Vintage. Great shave!'
+--- sotd_2023_full.json 2023-10-17 u/RedMosquitoMM
+    [/soap] '**Lather:** Macduffs Soap Company - American Vintage - Shave Soap'
+--- sotd_2024_full.json 2024-01-16 u/Admirable-Nobody-946
+    [/soap] 'Macduffs soap co - American Vintage'
+--- sotd_2024_full.json 2024-01-22 u/Sloppy_badger
+    [/notes] 'Jan. 22nd, 2024 SOTD\nBrush- Wald Nimbus A1 Bloodline\nSoap/splash- Macduffs American Vintage\nRazor- Paradigm Salient\nPost- ZM unscented Sego balm'
+--- sotd_2024_full.json 2024-02-14 u/Admirable-Nobody-946
+    [/soap] 'Macduffs Soap Co. - American Vintage Soap'
+--- sotd_2024_full.json 2024-03-18 u/Allisnotwellin
+    [/soap] 'Macduffs - American vintage'
+--- sotd_2024_full.json 2024-07-04 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/notes] "[Jul 4, 2024 - American Vintage](https://i.imgur.com/w57jlZU.jpeg)**\nCelebrating Independence Day with American Vintage from a Canadian soapmaker. I also realized that I used a Macduff's colab soap yesterday. No complaints here."
+--- sotd_2025_full.json 2025-02-28 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- sotd_2025_full.json 2025-03-25 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- sotd_2026_full.json 2026-05-20 u/igord
+    [/soap] 'American Vintage Aetherium'
+    [/aftershave] 'American Vintage Aetherium Aftershave | Neutrogena Ultra Gentle Face Gel Hydrator Gel'
+--- sotd_2026_full.json 2026-05-21 u/igord
+    [/soap] 'American Vintage Finale'
+--- sotd_2026_full.json 2026-05-27 u/igord
+    [/soap] 'American Vintage Aetherium'
+    [/aftershave] 'American Vintage Aetherium Aftershave | Neutrogena Ultra Gentle Face Gel Hydrator Gel'
+--- sotd_2026_full.json 2026-10-06 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | Neutrogena Ultra Gentle Face Gel Hydrator'
+--- sotd_2026_full.json 2026-10-10 u/igord
+    [/soap] 'American Vintage TONSTRINA'
+    [/aftershave] 'American Vintage TONSTRINA | Neutrogena Ultra Gentle Face Gel Hydrator'
+--- sotd_2026_full.json 2026-11-30 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | La Roche-Posay Toleriane Double Repair Face Moisturizer'
+--- sotd_2026_full.json 2026-12-19 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | La Roche-Posay Toleriane Double Repair Face Moisturizer'
+--- matched_2023.json 2023-04-05 u/RedMosquitoMM
+    [/soap] 'Macduffs Soap Company - American Vintage - Shave Soap'
+    [/notes] "SOTD Apr 5, 2023**\nMacDuffs scents often include a creamy, sweet accord that I find offputting, and I'm pretty sure that accord includes some rosewood, but the same note in American Vintage here is beautiful. On paper, this tobacco and leather fragrance looks to be similar to Gratiot League Square, but it's more woody and generally cleaner. (GLS is a favorite for its robust qualities, so I'm happy they're quite different). It's sweetness and woody tones reminded me immediately of WSP Mahogany, but instead of spice and that weird bubblegum note, there's a smooth, comforting leather accord. American Vintage is really impressing me and it stands out as one of the best leather scents I've tried. Cool label too."
+--- matched_2023.json 2023-05-01 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/notes] 'May 1, 2023 - American Vintage**\nAmerican Vintage is a great aged-leather fragrance, balanced effortlessly between citrus, tobacco, and various woody notes. I can see this sample not lasting long. Opulence has a similar scent profile, replacing the leather note with a floral accord.'
+--- matched_2023.json 2023-05-18 u/Allisnotwellin
+    [/soap] 'TRC/Macduffs- American Vintage'
+    [/aftershave] 'TRC/ Macduffs- American Vintage- Aftershave'
+--- matched_2023.json 2023-05-28 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- matched_2023.json 2023-07-10 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+    [/notes] '[Jul 10, 2023 - Musical Monday](https://i.imgur.com/rYSdQ9C.jpeg)**\nMusical Monday started with the sweet cherry, spice, and leather notes in Runaway (á la Cherry Bomb); leading into the nuanced tobacco, mahogany, and worn leather of American Vintage; and finally the bold leather, tobacco, and nutty amber notes of Fake Yellow Light.\nMusicly, Runaway honors Cherie Currie and Joan Jett of the band Runaways, while American Vintage is a "tribute to classic guitars and late night gigs." Fake Yellow Light is an homage to Ten by Jimmy Eat World.\nThe classic Red Tip Super Speed was so smooth with the Voskhod today, and gave such a great BBS. I\'ll definitely be using this combo as part of my regular razor rotation.\n\\#photocontest leather'
+--- matched_2023.json 2023-07-10 u/RedMosquitoMM
+    [/notes] "[**LG23-10: Musical Monday**](https://i.imgur.com/igzZFqM.jpg)\n**LG\nTags:** `#FOF`\nI found Musical Monday to be a surprisingly challenging theme, but a compelling one. Even pulling from the strategic samples reserve, I scrounged up just four viable options in my den: Runaway, American Vintage, Fern Concerto Menthol (on deck for Fougère Friday), and [my colored-pencil rendered House of Mammoth selection](https://i.imgur.com/igzZFqM.jpg). I like the more esoteric themes added to the calendar this year. They encourage creativity and—combined with sponsor points and 30 unique soapers—help narrow down my selections for the days that have countless on-theme options.\nGetting back to my musical shave, I covered three different genres. The combination is…jarring.\nFirst up, everybody’s favorite meme genre, jazz. “Mood Indigo” is one of those songs that’s almost always great, including that lurching cut from *Mingus, Mingus, Mingus, Mingus, Mingus* and the Duke’s classic take. Lately I’ve enjoyed [Frank Morgan’s reserved approach](https://open.spotify.com/track/5SspiTRC07JfkWaAiLP6B3?si=6c4a72ab0dde454b) to a standard. I don’t pull out [this soap](https://i.imgur.com/igzZFqM.jpg) often since I burned out on it during my first Austere August, but I love Ben’s calming, nocturnal tribute to the song. The soap is more vetiver and rum forward, while the fragrance reveals more lively pepper nuances, but the distinctive blueberry note is always there in various degrees of strength. The fragrance is what I reach for when going out on a fall or winter evening; it’s seen me through restaurant dinners, an opera, and multiple rock concerts. I once wrote a piece for my college newspaper about listening to *Kind of Blue* walking through campus at night in the midwest snow. Using this HoM scent reminds me of that particular beautiful, lonely, formative evening:\n> Indigo smells like you've left that blues club late at night, tired but feeling good, a little less alone. You take a look up at the night sky and breathe a bit, and sort of unconsciously hum the tune.\nWhich brings me to my aftershave and genre number two. Flamingo Trance is one of my favorite bay rums, spiking the expected notes with a generous dose of tropical fruit. While the name technically refers to putting people in a trance with your dope smellz, the neon label and name suggests kaleidoscopic electronica concerts—bass thumping along at “a tempo generally lying between 135–150 beats per minute” (thanks Wikipedia!). Does it smell like Trance music? I assume an indoor ‘90s rave smells like Ecstasy sweat, body spray, and spilled beer. If that’s an accurate description, then  no, tropical-fruited bay rum doesn’t match the vibe. But then again, Flamingo Trance would be the smell of an outdoor festival in Miami; now we’re on theme.\nAnd finally, moving from pulsing nightclubs to seedy smoke-filled bars, I sprayed on Banshee Ambré. Black Rabbit Perfumery is an Etsy perfumer whose “conceptual perfumes” have a distinct Pacific Northwest flavor (for example, Fire Walk With Me). Banshee Ambré and Banshee Noir are dark fragrances inspired by post-punk and dancing at goth bars. This heavy combination of earthy notes, black leather, and billowing clouds of both incense and clove cigarette smoke captures “Temple of Love” blasting from the stage, lights flashing above and bodies crammed together in front of beat up amps. It reminds me of Christophe Laudamiel’s Club Design / Scent Tattoo, but less bondage-sexy and more Bang Bang Bar grime. I haven’t tried Banshee Noir, but I can’t imagine Banshee Ambré without its sweet amber accord, which has got to be the difference between “ugh, go take a shower” and “[go take a shower *right now*](https://media.tenor.com/93cuLqLpKz0AAAAC/harley-quinn-margot-robbie.gif)”."
+--- matched_2023.json 2023-09-25 u/Allisnotwellin
+    [/soap] 'Macduffs/TRC American Vintage'
+--- matched_2023.json 2023-10-05 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+    [/notes] '[Oct 5, 2023 - Theme Thursday: Football](https://i.imgur.com/VMZC6b9.jpeg)**\nDirty, grassy, and leathery scents being on theme, the first thing that came to mind was Dirtyver and American Vintage. Great shave!'
+--- matched_2023.json 2023-10-17 u/RedMosquitoMM
+    [/soap] '**Lather:** Macduffs Soap Company - American Vintage - Shave Soap'
+--- matched_2024.json 2024-01-16 u/Admirable-Nobody-946
+    [/soap] 'Macduffs soap co - American Vintage'
+--- matched_2024.json 2024-01-22 u/Sloppy_badger
+    [/notes] 'Jan. 22nd, 2024 SOTD\nBrush- Wald Nimbus A1 Bloodline\nSoap/splash- Macduffs American Vintage\nRazor- Paradigm Salient\nPost- ZM unscented Sego balm'
+--- matched_2024.json 2024-02-14 u/Admirable-Nobody-946
+    [/soap] 'Macduffs Soap Co. - American Vintage Soap'
+--- matched_2024.json 2024-03-18 u/Allisnotwellin
+    [/soap] 'Macduffs - American vintage'
+--- matched_2024.json 2024-07-04 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/notes] "[Jul 4, 2024 - American Vintage](https://i.imgur.com/w57jlZU.jpeg)**\nCelebrating Independence Day with American Vintage from a Canadian soapmaker. I also realized that I used a Macduff's colab soap yesterday. No complaints here."
+--- matched_2025.json 2025-02-28 u/sahenders
+    [/soap] 'MacDuffs Soap Company - American Vintage - Soap'
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- matched_2025.json 2025-03-25 u/sahenders
+    [/aftershave] 'MacDuffs Soap Company - American Vintage - Aftershave (Alcohol Free)'
+--- matched_2026.json 2026-05-20 u/igord
+    [/soap] 'American Vintage Aetherium'
+    [/aftershave] 'American Vintage Aetherium Aftershave | Neutrogena Ultra Gentle Face Gel Hydrator Gel'
+    [/matches/aftershave/split[0]/part] 'American Vintage Aetherium Aftershave'
+--- matched_2026.json 2026-05-21 u/igord
+    [/soap] 'American Vintage Finale'
+--- matched_2026.json 2026-05-27 u/igord
+    [/soap] 'American Vintage Aetherium'
+    [/aftershave] 'American Vintage Aetherium Aftershave | Neutrogena Ultra Gentle Face Gel Hydrator Gel'
+    [/matches/aftershave/split[0]/part] 'American Vintage Aetherium Aftershave'
+--- matched_2026.json 2026-10-06 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | Neutrogena Ultra Gentle Face Gel Hydrator'
+    [/matches/aftershave/split[0]/part] 'American Vintage MERIDIAN'
+--- matched_2026.json 2026-10-10 u/igord
+    [/soap] 'American Vintage TONSTRINA'
+    [/aftershave] 'American Vintage TONSTRINA | Neutrogena Ultra Gentle Face Gel Hydrator'
+    [/matches/aftershave/split[0]/part] 'American Vintage TONSTRINA'
+--- matched_2026.json 2026-11-30 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | La Roche-Posay Toleriane Double Repair Face Moisturizer'
+    [/matches/aftershave/split[0]/part] 'American Vintage MERIDIAN'
+--- matched_2026.json 2026-12-19 u/igord
+    [/soap] 'American Vintage MERIDIAN'
+    [/aftershave] 'American Vintage MERIDIAN | La Roche-Posay Toleriane Double Repair Face Moisturizer'
+    [/matches/aftershave/split[0]/part] 'American Vintage MERIDIAN'

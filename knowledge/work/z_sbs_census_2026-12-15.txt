@@ -1,0 +1,155 @@
+SBS brush-field rows: 3606
+authors: 83
+
+== QUOTED names (16) ==
+  81 rows   1 authors  2022-11-15 -> 2025-09-12  | Tekamah | authors: ['wyze0ne']
+  59 rows   1 authors  2024-12-29 -> 2026-12-12  | Elyria | authors: ['snoo-ting']
+  54 rows   1 authors  2024-08-01 -> 2025-09-03  | Burton | authors: ['wyze0ne']
+  32 rows   1 authors  2025-08-01 -> 2025-09-01  | Verdel | authors: ['KerblimeySkal']
+  14 rows   2 authors  2023-10-18 -> 2024-02-28  | Naponee | authors: ['OnionMiasma', 'SamIAmShepard']
+  13 rows   1 authors  2023-10-04 -> 2024-02-27  | Mood Indigo | authors: ['OnionMiasma']
+   7 rows   1 authors  2023-09-02 -> 2023-09-16  | Geneva | authors: ['OnionMiasma']
+   6 rows   1 authors  2021-05-12 -> 2021-05-25  | Seneca | authors: ['wyze0ne']
+   5 rows   1 authors  2026-06-07 -> 2026-11-23  | Resilience | authors: ['hugbckt']
+   4 rows   1 authors  2022-09-02 -> 2022-09-05  | Crofton | authors: ['wyze0ne']
+   2 rows   1 authors  2020-10-15 -> 2020-10-16  | Kindergarden | authors: ['Ythin']
+   2 rows   1 authors  2023-12-01 -> 2023-12-02  | Council Bluffs | authors: ['OnionMiasma']
+   1 rows   1 authors  2021-06-03 -> 2021-06-03  | Tilden | authors: ['Dbc00per']
+   1 rows   1 authors  2022-11-06 -> 2022-11-06  | Elkhorn | authors: ['Ramjet615']
+   1 rows   1 authors  2023-01-20 -> 2023-01-20  | Knox | authors: ['Zosomeone']
+   1 rows   1 authors  2024-06-03 -> 2024-06-03  | Devaney | authors: ['BVsaPike']
+
+== DASH-SEPARATED name tokens (no quotes) (42) ==
+  27 rows   1 authors  2024-11-26 -> 2026-04-08  | Nemaha (Custom Resin Handle | authors: ['2SaintsDude']
+  27 rows   1 authors  2026-01-14 -> 2026-11-22  | Unbleached Zenith | authors: ['snoo-ting']
+  19 rows   1 authors  2021-06-03 -> 2024-03-11  | Seneca | authors: ['ChangoBat']
+  19 rows   1 authors  2025-09-25 -> 2026-01-13  | Joy | authors: ['lakes1964']
+  17 rows   1 authors  2024-07-04 -> 2026-06-04  | Memphis, | authors: ['PhilosphicalZombie']
+  10 rows   1 authors  2021-10-31 -> 2023-07-27  | Synthetic | authors: ['Degensfromupcountry']
+   7 rows   1 authors  2026-07-06 -> 2026-11-06  | Courage | authors: ['AdWorried2804']
+   7 rows   1 authors  2026-09-29 -> 2026-12-08  | GP B11 | authors: ['rocketk455']
+   6 rows   1 authors  2026-06-01 -> 2026-06-07  | unknown handle / 28 mm TurnNShave Tip Fan | authors: ['expoqeteer']
+   6 rows   1 authors  2026-09-15 -> 2026-11-19  | DeMaranville B15 | authors: ['rocketk455']
+   6 rows   1 authors  2026-09-30 -> 2026-12-11  | Kearney B10 | authors: ['rocketk455']
+   4 rows   1 authors  2025-05-24 -> 2025-06-20  | B11 | authors: ['raymoonie']
+   3 rows   1 authors  2020-08-11 -> 2020-10-05  | Hastings | authors: ['chrismcshaves']
+   3 rows   1 authors  2021-06-02 -> 2022-01-25  | Mountain Laurel Handle, synthetic | authors: ['PhilosphicalZombie']
+   3 rows   1 authors  2023-07-10 -> 2023-07-18  | Custom | authors: ['ginopono']
+   2 rows   1 authors  2022-06-19 -> 2022-06-28  | Elsie Handle | authors: ['imblasted']
+   2 rows   1 authors  2023-11-17 -> 2024-03-11  | Boti NC | authors: ['Crossan1983']
+   2 rows   1 authors  2024-06-12 -> 2025-06-06  | Berwyn Handle | authors: ['Priusaurus']
+   2 rows   1 authors  2024-07-29 -> 2024-07-30  | Loan, | authors: ['PhilosphicalZombie']
+   2 rows   1 authors  2024-09-05 -> 2024-09-13  | Ohio~wa~ | authors: ['Impressive_Donut114']
+   2 rows   1 authors  2026-09-09 -> 2026-09-19  | Confidence B9a | authors: ['rocketk455']
+   1 rows   1 authors  2020-06-01 -> 2020-06-01  | Field Day | authors: ['Mentioned_Videos']
+   1 rows   1 authors  2021-03-06 -> 2021-03-06  | Ponca B11 | authors: ['iaregerard']
+   1 rows   1 authors  2021-06-08 -> 2021-06-08  | Declaration Grooming | authors: ['DoctorRotor']
+   1 rows   1 authors  2021-06-21 -> 2021-06-21  | Rimington / Declaration Grooming | authors: ['Ramjet615']
+   1 rows   1 authors  2021-06-23 -> 2021-06-23  | Purple Gold | authors: ['DoctorRotor']
+   1 rows   1 authors  2021-07-31 -> 2021-07-31  | Cushing | authors: ['purple_ombudsman']
+   1 rows   1 authors  2022-06-06 -> 2022-06-06  | Declaration Grooming B11 | authors: ['imblasted']
+   1 rows   1 authors  2022-06-11 -> 2022-06-11  | Elsie Handle / Declaration Grooming | authors: ['imblasted']
+   1 rows   1 authors  2023-07-02 -> 2023-07-02  | Berwyn | authors: ['Priusaurus']
+   1 rows   1 authors  2024-05-14 -> 2024-05-14  | Knight Knot | authors: ['brokenjaw622']
+   1 rows   1 authors  2024-06-11 -> 2024-06-11  | Blue Swirled Without Name, | authors: ['PhilosphicalZombie']
+   1 rows   1 authors  2024-06-14 -> 2024-06-14  | Boti NC #FRANKENBRUSH #SHD | authors: ['Crossan1983']
+   1 rows   1 authors  2024-06-14 -> 2024-06-14  | Lucas | authors: ['Str8_Razor']
+   1 rows   1 authors  2024-12-26 -> 2024-12-26  | Knight Synthetic Knot on loan from u/brok | authors: ['Priusaurus']
+   1 rows   1 authors  2024-12-30 -> 2024-12-30  | Knight Synthetic knot | authors: ['Priusaurus']
+   1 rows   1 authors  2025-06-02 -> 2025-06-02  | Nemaha | authors: ['2SaintsDude']
+   1 rows   1 authors  2025-06-27 -> 2025-06-27  | Nemaha Custom Resin Handle | authors: ['2SaintsDude']
+   1 rows   1 authors  2025-10-03 -> 2025-10-03  | Optimism Brush | authors: ['Admirable-Nobody-946']
+   1 rows   1 authors  2025-10-16 -> 2025-10-16  | APSCO Pure Bliss | authors: ['Specialist-Quiet-833']
+   1 rows   1 authors  2026-10-01 -> 2026-10-01  | Authenticity | authors: ['Specialist-Break-495']
+   1 rows   1 authors  2026-10-14 -> 2026-10-14  | Dundy Boar | authors: ['Just_Bit2698']
+
+distinct brush strings: 449
+ 317  Summer Break Soaps Maize 26mm Timberwolf
+ 165  Summer Break Kearney B10
+ 163  Summer Break Confidence B9a
+ 139  Summer Break GP B11
+ 107  Summer Break Alvo 26mm Maggards Mixed
+ 101  Summer Break DeMaranville B15
+  58  Summer Break Soaps - *Ord* w/ TnS Quartermoon Synthetic
+  53  Summer Break Sheridan w/ 26 mm Synbad
+  50  Summer Break Soaps B9A
+  50  Summer Break Soaps *Grant* W/Maggard Boar
+  49  Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard knot](https://i.imgur.com/Zk63C7Z.jpg) (from London Razors Mountain Laurel release PIF)
+  46  Summer Break Soaps *"Tekamah"* / 26mm AP Shave Co. G5C
+  44  Summer Break Soaps "Elyria" - TurnNShave v9 Tip 28mm Badger
+  42  Summer Break DeMaranville B15.
+  41  Summer Break Soaps 'Rope Swing' 28mm Maggards SHD Bulb
+  41  Summer Break Confidence B9a.
+  40  Summer Break Soaps handle, 28mm Declaration Grooming B11
+  35  Summer Break Soaps 26mm APSC Synbad Fan
+  34  Summer Break GP B11.
+  34  Summer Break Soaps “Dundy” Maggard Boar 26mm
+  33  Summer Break Soaps &quot;Kindergarden&quot; / Declaration Grooming 26mm B10
+  33  Summer Break Soaps 28mm Synthetic
+  33  Summer Break Soaps “Stanton” w/ V8 Tip
+  33  Summer Break Soaps Handle w/ 26mm Quartermoon Synthetic
+  32  Summer Break Soaps *Grant* w/Maggard 26mm Boar
+  32  Summer Break “Rosalie” w/ 28mm TnS Tip V8
+  32  Summer Break Steinauer 26mm Zenith Boar
+  32  Summer Break Soaps "Verdel" w/ TurnNShave Shoat fan 26mm
+  31  Summer Break ***Albion*** | Turn n Shave ***Quarter Moon*** 26mm Synthetic
+  31  Summer Break Soaps *"Tekamah"* / 26mm G5C
+  31  Summer Break Soaps Sprague 28mm Griffith High Mountain HD Fan
+  30  Summer Break DG B11
+  30  Summer Break Kearney B10.
+  29  Summer Break Soaps 'Geneva' 28mm B16
+  28  Summer Break Soaps / Maggard SHD
+  28  Summer Break Soaps 'Mood Indigo' / Maggard Synthetic 28mm
+  27  Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)
+  27  Summer Break Soaps - Unbleached Zenith 28mm Boar
+  26  Summer Break Soaps *"Burton"* / Omega Pro 49 boar
+  26  Rad Dinosaur Creations x Summer Break Soaps Courage handle w/ RDC 26mm High Mountain Rex Three-Band Silvertip knot
+  24  Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg) (from SBS/London Razors tie-in PIF)
+  24  Summer Break Soaps 'Geneva' B16  28mm
+  24  Summer Break Soaps Ord w/ TnS Quartermoon
+  23  Summer Break Soaps w/Maggard 28mm Silvertip Badger
+  21  Summer Break Soaps Pierce w/ Maggard 26mm Boar
+  18  Summer Break Soaps Crofton 26mm AP MiG
+  18  Summer Break Soaps “Tommy” 28mm V8 Badger Badger
+  18  Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger
+  17  Summer Break Soaps handle with 28mm boar
+  17  Summer Break Soaps Elk Horn 28mm Boar
+  16  Summer Break Soaps DG B11 Declaration Grooming B11 Badger
+  15  SummerBreak 26m SHD
+  15  Summer Break 28mm Knight Knot
+  14  Summer Break Soaps &quot;Archie&quot; with 26mm Big Cypress silvertip badger bulb
+  14  Summer Break Soaps
+  14  Declaration Bxx 26mm in Summer Break Soaps handle
+  14  Summer Break Crofton w/ 26mm G5C 52mm loft
+  14  Summer Break Soaps 26mm TnS TIP V9 Fan
+  14  Summer Break “Rosalie” w/ 28 mm TNS Tip V8
+  13  Summer Break 26m SHD
+  13  Summer Break Soaps "Mood Indigo" 28mm Maggard Synthetic
+  13  Summer Break Soaps "Naponee" 26mm B3
+  13  Summer Break Soaps  Otoe  Badger
+  13  Summer Break Soaps Red
+  13  Summer Break Soaps "Elyria" - TurnNShave v9 28mm badger
+  12  Summer Break Soaps Springview Maggards G5A 28mm
+  12  Summer Break Soaps 28mm DG B11
+  12  Summer Break Garland W/28mm Elite High Mountain White Badger Badger
+  12  Summer Break Soaps Murdock v25 Fanchurian Badger
+  11  Summer Break Soaps Seneca 2BED
+  11  [Summer Break Soaps Zuma Tower B10 28mm](https://i.imgur.com/eXTH5xu.jpg)
+  11  Summer Break Soaps *Hopper* 28mm Boti Stone Middle Flower SHD Knot
+  11  Summer Break Soaps Declaration Grooming B13  Badger
+  11  Summer Break Soaps Springview 28mm Zenith Bleached
+  11  Summer Break Soaps Barada 26mm 2-Band Fan
+  10  Summer Break Soaps - Seneca - Synbad
+  10  Summer Break Soaps 28mm Declaration B11
+  10  Summer Break Soaps 26mm TnS TIP V9
+  10  Summer Break Soaps *"Burton"* / 26mm G5 Fan Synthetic
+   9  Summer Break soaps - Synthetic 26mm
+
+== Nebraska-town-looking tokens in quoted/dash names ==
+     1 rows   1 authors  | Elkhorn
+    81 rows   1 authors  | Tekamah
+     7 rows   1 authors  | Geneva
+     3 rows   1 authors  | Hastings
+     6 rows   1 authors  | Kearney B10
+
+saved z_sbs_census_2026-12-15.json

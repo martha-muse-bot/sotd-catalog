@@ -1,0 +1,132 @@
+Run 2026-12-18 ~11:06 CST — new-pull watch sweep (Dec 17 pull landed)
+================================================================
+Thread pulled: oldest open first-string watches against the new Dec 17
+pull — (757)/(758) Stirling BF2026 nine scents, (776)/(777) Touque and
+Toucan, (754) TroyCraft, (755) 2023 Hybrid, (785) EZ1, (874) EZ1 PLUS+,
+(795) RDC Blue Skys/Enigma, (797) SBS zero-row virtues, (871) Anjali
+singletons + Tiger Bright, (878) Trowell ST1, (899) Raptor 24mm rows,
+(900) BrontoBoar/Black Boarty, (901) whiskyey Raptor Wolflaration —
+plus standing store watches (478)/(756)/(e) and (769) TTS recheck.
+
+Dataset: full corpus sotd_2016-2026_full.json, 242,884 rows (was 242,870),
+2026 file 18,884 rows (was 18,870), max thread_date 2026-12-17. New-pull
+rows (>=2026-12-17): 14 — the Dec 17 thread is only partially pulled so
+far; recheck again on the next pull.
+
+Census script: knowledge/work/c905_watch_sweep_2026-12-18.py
+(full output knowledge/work/c905_watch_sweep_2026-12-18.txt).
+Watch diff: knowledge/work/c905_watchdiff_2026-12-18.py
+(output knowledge/work/c905_watchdiff_2026-12-18.txt).
+Raw feeds: bm|cl|st1-4_products_2026-12-18_11.json (this work dir).
+
+FINDINGS (established unless noted)
+-------------------------------
+(757)/(758) Stirling BF2026 — NO new rows in the Dec 17 pull; 7 of 9
+  attested stands (Brutish 5 soap/3 as; Senescence 2/1; Verbena 40 soap
+  rows incl. scribe__ 2026-12-17 "Stirling - Verbena Soap" — the census
+  double-print was one row matching soap+notes; Mellon 1 soap/3 fr;
+  Yue 6/4; Goron Spice 1 soap 2026-12-13 + 1 notes row 2026-11-28;
+  Rejuvenation 1/1, 2026-12-15).
+  Liguria STILL ZERO GENUINE: 24 product-field rows, 23 = Acqua di
+  Parma Chinotto/Cipresso di Liguria fragrance (Aresmsu x19, eaterofworld
+  x4, 2018-07-15 -> 2021-06-28) + 1 Lodrino "Aroma de Liguria" soap+as
+  (jfim88, 2026-11-15). No Stirling Liguria string exists.
+  Peffercorn STILL ZERO GENUINE: the single corpus hit is a 2023-07-11
+  notes-row prose joke — Impressive_Donut114, Lather Games Day 11:
+  "...my own Wendy Peffercorn moment..." (Sandlot reference), fragrance
+  that day was Paris Hilton for Men. Never a Stirling string.
+
+(776) CORRECTION — Touque Meridian/Brule have ZERO genuine rows; the
+  "second-author watch" premise was wrong.
+  - "Meridian" rows (4, igord, 2026-10-06 + 2026-11-30, soap+as) are
+    AMERICAN VINTAGE MERIDIAN — a different brand entirely. Never fold
+    bare "Meridian" to Touque.
+  - "Brule": loose 'br.l.' census = 31 rows, ALL false positives —
+    MalthusTheShaver's "brilliant" prose (x~20), STG210 "Erin-Go-Braless",
+    "Brillantine" (Tres Flores). Strict br[uû]l[eé] pattern = 0 rows in
+    every field. No Touque Brule string exists.
+  - (776) REFRAMED: first-string watch for Meridian/Brule (not second
+    author). Caprificus still exactly 1 row (Kelvinator_61, 2026-12-03,
+    soap+splash in one row, spelled "Toque and Toucan"). Catalog: six
+    Touque entries still owed on retail primary evidence; dataset weight
+    unchanged (1 row / 1 author).
+(777) Taiga / Plume Noire / Limoeiro: still ZERO genuine Touque rows
+  (Taiga's 567 corpus rows are B&M etc.; Touque-qualified = 0).
+
+(754) TroyCraft: 2 brush rows (Madflava81 2022-11-02, silverlifter
+  2026-12-11) + 1 notes row; no new rows. (755) 2023 Hybrid: still zero.
+(785) EZ1: still 22 rows, ALL Kelvinator_61, 2026-10-23 -> 2026-12-15;
+  no new rows. (874) EZ1 PLUS+: still zero.
+(795) Blue Skys: still zero genuine. Enigma: 42 rows but only 1 brush
+  row (2016 Elgar false positive) + 41 notes prose rows — no RDC Enigma
+  handle rows. No change.
+(797) SBS virtues: six zero-row virtues remain (Connection, Compassion,
+  Patience, Serenity, Gratitude, Empathy). Authenticity: 1 row
+  (Specialist-Break-495, 2026-10-01, "Red Dinosaur Creations/Summer
+  Break Soaps-Authenticity") — already recorded Dec 16.
+(871) Anjali: three Dec 2026 singletons STILL singletons (Iconic Island
+  2026-12-12, Chai Chai Chai 2026-12-14, Flame of the Forest 2026-12-16,
+  all RedMosquitoMM). CORRECTION: Tiger Bright = 12 fragrance rows /
+  2 authors (wallygator88 x11 + RedMosquitoMM 2024-03-18) — the Dec 17
+  run's "11" missed RedMosquitoMM's row; two-author status already met.
+  Under the Mango Tree = 13 fragrance rows (12 pure + 1 layered Chris
+  Rusak Caji string, 2025-05-25).
+(878) ST1: still ZERO razor-field rows.
+(899) RESOLVED — a 24mm Raptor SKU EXISTS: tsrblke 2026-02-10 "Rad Dino
+  Creations Aftermath with 24mm Raptor Synthetic" (1 row, 1 author).
+  The other 24mm row is whiskyey 2017 (the (901) singleton, unrelated).
+  RDC Raptor sizes: 26mm dominant (x300 of 362 RDC-context rows),
+  24mm x2 total (1 RDC-context). Knot entry should carry both sizes.
+(900) BrontoBoar / Black Boarty: still ALL Priusaurus (11 / 31 rows) —
+  no non-maker rows; watch only.
+(901) NARROWED — "Wolflaration" is a TWO-author 2017 term, not a
+  whiskyey singleton: DracoJon 2017-09-01 "30mm Wolflaration B3" +
+  whiskyey 2017-09-12 "Wolflaration" + 2017-09-14 "24mm Raptor
+  Wolflaration". Web search ("Wolflaration" shaving brush) returns zero
+  attestation — only generic Wolf Whiskers pages. Dataset-only term,
+  identity unpinned; "B3" suffix undecoded. Remaining routes: a 2017-era
+  WW listing or a photo of either brush.
+
+(769) TTS: STILL sinkholed — trythatsoap.com resolves to 198.18.13.9
+  (sandbox DNS sinkhole); curl http/https both 000. Uncheckable from
+  this sandbox; live-browser route only.
+
+WATCHES [catalog]
+-----------------
+(478) B&M NO CHANGE (90 products, 46 any-avail / 44 all-avail, zero
+  flips vs 09:06; Ubrique splash AVAILABLE $24.99; Spice splash sold out).
+(756) Stirling TWO flips — Duchess body lotion + Witchy Woman body
+  lotion sold out (True->False); 850 products, any-avail 821->819,
+  all-avail 801->799. Goron Spice bath + Rejuvenation bath still sold
+  out; Goron Spice soap/splash/balm/EdT in stock; Liguria + Peffercorn
+  all 5 formats in stock.
+(e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles,
+  all available:true; stall ~8+ weeks).
+(840) Northumbria/Lampasas still absent — no re-list.
+(844) Eggnog splash + soap still AVAILABLE (bare handles
+  eggnog-aftershave-splash / eggnog-shave-soap — the -2oz/-3oz suffixed
+  handles do not exist; do not read a suffixed lookup as delisted);
+  "2026 Discontinued Products" tag set stable at 7.
+(849) SB-129: EdT live + available; soap + splash still delisted.
+(858) Fresher solid cologne present + available, tagged, published
+  2026-10-23.
+(846) Scent Descriptions page NOT re-fetched (checked 3x Dec 18 already,
+  byte-identical).
+
+NEW LEAD
+--------
+(905) American Vintage MERIDIAN — check the catalog for an entry
+  (4 rows, igord, 2026-10-06 -> 2026-11-30, soap + aftershave).
+  Bare "Meridian" must never auto-fold to Touque.
+
+METHOD NOTES
+------------
+- A Touque-qualified census must match the poster's spelling too:
+  Kelvinator_61 wrote "Toque and Toucan" (no 'u') — a 'touque'-only
+  filter misses the only genuine Caprificus row. Qualify on
+  (touque|toque) + scent, then eyeball.
+- 'br.l.' as a regex matches "brilliant" — always use a strict
+  br[uû]l[eé] pattern and print the strings.
+- Per-field census double-counts a row that matches in two fields
+  (scribe__ Verbena Dec 17 = ONE row, soap+notes) — count per field,
+  report per row.

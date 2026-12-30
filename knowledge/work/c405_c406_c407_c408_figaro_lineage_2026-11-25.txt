@@ -1,0 +1,62 @@
+EVIDENCE NOTE — Figaro lineage thread (c4-narrow-405/406/407/408)
+Learner run 2026-11-25 ~19:06–20:30 CST
+Thread: (405) vintage Figaro P.160 vs modern Figaro Monsieur — same brand lineage or only the name?
+Spun off: (406) "Fitness for Men" identity; (407) "Figaro (Hungarian) shaving cream"; (408) MilMil76 "Figaro AS Gel EDT Lotion".
+
+DATASET CENSUS (sotd_2016–2026_full.json, 242,124 rows, max thread_date 2026-11-24):
+- 'figaro' substring rows: 296; excl. B&M Figarose: 126.
+- P.160 strings: hawns 2017-03-03 'Figaro P160 Tipo Duro'; Hyvasuomi79 2018-05-12 'Figaro P160', 2018-06-28 'Figaro P.160'; NoLogonServAvailable 2018-06-28 'Figaro P.160' (note: production stopped ~2009/2010).
+- Monsieur strings: 'Figaro Monsieur Gold (Barbershop)' aftershave MrGreatKing 2017-11-22; 'Figaro Monsieur Gold' soap jvela91 2020-01-30; 'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)' Teufelskraft 2020-09-29; 'Figaro Monsieur - Tobacco Woods' aftershave Teufelskraft 2021-12-20 → 2022-07-14; 'Figaro Monsieur splash' uselessgreggy 2022-01-31 → 2022-02-04; 'Figaro Monsieur - Bluice splash' djanovshaving 2023-07-30; 'Figaro - Monsieur - Aftershave' NoBudsChill 2024-03-17; 'Figaro - Bluice - Aftershave' NoBudsChill 2024-05-05/26; 'Figaro Face Cream/ASB' Greyzer 2021-02-08 → 2021-05-19 (×11).
+- 'TFS Figaro' soap: purplegiraffe_ 2016-05-25, 2016-06-14, 2016-07-07, 2016-09-03; 'Figaro' bare soap macG70 2016-06-20, 2017-05-05, 2017-07-26; 'Figaro Crema de Barba' macG70 2017-06-19; 'Figaro Red (TFS Barbe Rosse; same as Razorock Classic)' 76vibrochamp 2019-11-24; 'Figaro Red' _pxe 2021-03-15.
+- 'fitness for men' / 'fitness for man': ZERO dataset strings, all years.
+- duki92 2022-02-04 note (verbatim): "Warm shower / Danidom Boar shaving brush / Figaro (Hungarian) shaving cream / iKon Tek on Muhle R41 handle / Red Personna 4x shave / Nivea Deep comfort aftershave + cream / [a bit of lather pron](https://ibb.co/JjdXKz3)". His other 2022 notes name Lider shaving cream, Danidom boar, Brion aftershave — Central/Eastern-European drugstore kit.
+- ischiapp 'Figaro AS Gel EDT Lotion' ×5, 2023-12-02 → 2024-01-19 (aftershave field, per backlog (408)).
+
+SOURCE 1 — B&B 392937 "P.160 - ode to an amazing product", post #12 (TSR seller's info, read verbatim 2026-11-25):
+"This is the very original FIGARO p.160 produced by Elberel Italiana from at least before 1997. Elberel Italiana was acquired in 2004 by Biochimica S.p.A. and renamed Nuova Elberel. They also reformulated their shaving soaps, replacing the tallow with vegetable substitutes for all their retail sizes and slightly reformulating the P.160 with additional addictives and having the name 'Figaro' removed from the professional 1kg pack, which was then produced until 2009 and discontinued. The Figaro brand was bought by MilMil76 in 1997 from Elberel, and it could have been then that the retail pack (red tub - originally white with red lid) may have changed formulation, as there are suggestion that the cream was still produced by Elberel for MilMil76 whilst all other products with the Figaro brand (deodorants, shaving foams, etc) are produced directly by MilMil76."
+Original formula given: Aqua, Stearic Acid, Tallow, Cocos nucifera, Potassium Hydroxide, Sodium Hydroxide, Parfum, Potassium Carbonate, Tetrasodium EDTA.
+Same thread #20 (read verbatim): "In comments in Facebook Joe says he is bringing back the original P160 formulation under the Razorock name in May." (2014; Joe = Italian Barber.) #7: "some of the original folks may be involved in its re-entering production" (hedged).
+
+SOURCE 2 — B&B 412939 "Razorock soap types?", #11 (Jul 2014, read verbatim): "I know one example is the RazoRock Classic, which is literally Figaro in a different tub." #14 line list (read verbatim): "RR Classic = Fitness for Men / Figaro" + "P-160 - almond marzipan, copy of P160 Tipo Morbido I think".
+
+SOURCE 3 — B&B 383523 "Razorock Makes Soap For Which Companies?", #6 (Jan 2014, read verbatim): quotes the same line list: "RR Classic = Fitness for Men / Figaro"; "La Famiglia = Tcheon Fung Sing (TFS)".
+
+SOURCE 4 — B&B 666675 "2 inexpensive soaps", #40, guest 129157, 2025-03-15 (read verbatim): "In truth I use the Figaro MiliMil76 which costs a little less but is the same soap as TFS red bowl." Second community voice for MilMil76 Figaro = TFS Red Bowl (almond). (First voice: B&B 483637 Mirx 2016, per the 17:06 run — Figaro Monsieur Gold "made for mimil76", TFS-made, milmil76-distributed.)
+
+SOURCE 5 — WIPO Madrid Monitor (search result, not opened): MIL MIL 76 S.P.A., Via Sciarei 8, I-28064 LANDIONA (NO), Italy; international registrations 1990 (basic IT 13.02.1990, 522 519) and 1991 (02.05.1991, 544 781), designations incl. HU (Hungary). Establishes Mil Mil 76 S.p.A. as a real Italian personal-care company with 1989–1991 trademark filings.
+
+SOURCE 6 — Makeup.uk brand page "Mil Mil" (search result): 48 products incl. "Mil Mil Figaro Shaving Cream", "Mil Mil Figaro Shaving Foam", "Mil Mil Figaro After Shave Gel Lotion". Retail corroboration of the "Mil Mil Figaro" brand form and of the AS Gel Lotion product (408). (Also: makeupstore.com review of the same AS Gel Lotion — "peppery... strong alcohol aroma".)
+
+SOURCE 7 — B&B 273653 "Hungarian Shaving Creams" (search result, not opened): "Barbon, Figaro, Balea and Derby shave creams... Three of these creams are made in Budapest, Hungary by a company called Caola Cosmetics Ltd Founded in 1831! (Barbon, Figaro and Derby)". "The Figaro has a warmish herbaceous scent (a bit like Musgo Real, but not as strong)". Also: "NOS Figaro blades" with a 1950s Hungarian DE razor. Establishes a SEPARATE Hungarian Figaro (Caola, Budapest) — a name collision with the Italian Figaro.
+
+SOURCE 8 — hairmaker.gr Figaro brand page (search result): "Aftershave Lotion Figaro Dopobarba Bluice 400ml" — the Italian Figaro "Bluice" aftershave (Dopobarba = aftershave), matching dataset 'Figaro - Bluice' strings. Retail corroboration that Bluice is a MilMil76 Figaro aftershave.
+
+SOURCE 9 — B&B 290989 "Fume Shaving Soap" (search snippet): "I've tried Fitness for Men and VDH DeLuxe, both of which have similar lists... The list is not tallow based, nor is the list for Fitness for Men." + B&B User:Sabre collection (search snippet): "Fitness For Man (Italy)*" among creams. Only attestations of the Fitness for Men name beyond the 2014 line list. No maker or seller named anywhere.
+
+SOURCE 10 — TFS background (search snippets, hairmaker.gr TFS Mandorla page; supersafetyrazors TFS 80th): TFS founded Turin 1945 (1946 per English Shaving Co. copy), still family-run; Mandorla = "Ciotola Rossa" (Red Bowl), bitter-almond soap; TFS does "dedicated productions for the companies that want personalized products" (private-label mechanism behind Figaro Monsieur / MilMil76 Figaro).
+
+NEGATIVE CHECKS:
+- "Nuova Elberel" / "Elberel Italiana" / Biochimica: web search returns ONLY B&B 392937 — the 2004 acquisition + rename + 2009 discontinuation rest on that single community post. No second source found.
+- "Fitness for Men" + TFS / Italian Barber: three search rounds return only the 2014 line list + Sabre + 290989 — no maker, seller, or product page. Maker/seller unpinned.
+- wiki-brand.com FIGARO page (search snippet): "FIGARO is an Italian brand... part of Mirato S.p.A.... FIGARO was founded in 1997" — WEAK corroboration only (AI-generated brand directory; "founded 1997" matches the 1997 MilMil76 purchase; Mirato S.p.A. is a real Landiona (NO) cosmetics maker, same town as Mil Mil 76 — possible parent, unpinned). Do NOT cite as a source; note as consistency only.
+
+VERDICTS (confidence per charter):
+- (405) RESOLVED — SAME BRAND LINEAGE, different makers: the Figaro brand passed Elberel Italiana → MilMil76 (bought 1997). P.160 = Elberel-made (pre-1997 → 2009); modern Figaro (Monsieur line, red-bowl soap, Bluice AS) = MilMil76 brand, TFS-made. The 17:06 run's "whether (a) and (b) share a company/brand lineage or only the name is unpinned" is now answered: SAME BRAND, and the maker changed Elberel → TFS. Confidence: ESTABLISHED at community-corroborated level for the brand transfer (single detailed source + Mil Mil 76 corporate reality + two independent TFS-made voices); the 2004 Biochimica/Nuova Elberel acquisition detail stays LEAD (single source).
+- (406) PARTIALLY RESOLVED — "Fitness for Men" (also spelled "Fitness for Man") = the pre-RazoRock name of the same Italian non-tallow almond soap as RazoRock Classic / Figaro (B&B 2014 line list, twice quoted; Sabre lists it as an Italian cream; 290989: non-tallow). Maker/seller UNPINNED — no source names either; do not assert TFS-made for it (the line list equates the SOAP, not the maker). Zero dataset strings — no catalog entry owed on the name alone.
+- (407) RESOLVED — SEPARATE HUNGARIAN BRAND: duki92's "Figaro (Hungarian) shaving cream" = Caola Cosmetics Ltd (Budapest, founded 1831) Figaro cream — NOT the Italian MilMil76 Figaro. TWO Figaro shaving brands share the name; never fold Hungarian strings into Italian entries. (Residual: duki92's photo ibb.co/JjdXKz3 unread — live-browser job; verdict does not depend on it. Also: Caola Figaro blades (NOS, 1950s) noted, no entry — zero dataset blade strings.)
+- (408) RESOLVED — "Figaro AS Gel EDT Lotion" = Mil Mil Figaro After Shave Gel Lotion (retail-listed at Makeup.uk / makeupstore.com; ischiapp ×5, 2023–2024). MilMil76 Figaro aftershave line. Fold rule: ischiapp's strings → the Mil Mil Figaro AS Gel Lotion product (aftershave format); "EDT" in his string is his own descriptor, not a separate EdT product — no EdT evidenced.
+
+CATALOG GUIDANCE [catalog]:
+- Figaro brand group = ONE group: Elberel-era P.160 (soap, discontinued 2009) + MilMil76-era TFS-made line (Monsieur soaps/splashes, red-bowl soap, Bluice AS, AS Gel Lotion, Face Cream/ASB). P.160 is its own entry (never TFS attribute); Monsieur-era entries carry TFS manufacture attribute (P-04) + MilMil76 brand-of-record.
+- RazoRock Classic = the P.160-formula revival (Joe/Italian Barber, May 2014; "literally Figaro in a different tub") — RR Classic stays its own entry with the Figaro/P.160 lineage noted, never folded into Figaro. RazoRock also sells a separate "P.160" product (copy of Tipo Morbido; 2025 B&B: "shaves the same as Classic in spite of a trace amount of tallow").
+- Hungarian Figaro (Caola) = a DIFFERENT brand group; bare "Figaro" strings need the (Hungarian)/Caola marker or Italian context to disambiguate — duki92's is the only Hungarian-attested dataset string so far.
+- "Fitness for Men"/"Fitness for Man" — no entry owed (zero dataset strings); if a string ever appears, it is the RR Classic / Figaro almond soap, maker unpinned.
+
+NEW NARROW LEADS:
+- (410) Mil Mil 76 ↔ Mirato S.p.A. relationship — is MilMil76 a Mirato subsidiary/brand, or independent? (Landiona (NO) shared town; wiki-brand claims Figaro "part of Mirato".)
+- (411) Elberel → Biochimica 2004 acquisition second source (Italian corporate/trademark record; Nuova Elberel current status).
+- (412) "Fitness for Men" seller — was it an Italian Barber pre-RazoRock label, a TFS house label, or a third party? (eBay/Italian Barber archive route.)
+- (413) RazoRock Classic maker — TFS or the "original folks" (B&B 392937 #7 hedged)? Ingredient-list comparison RR Classic vs TFS Red Bowl vs MilMil76 Figaro would settle it.
+- (414) Caola Figaro line map — current Caola Figaro SKUs (cream, aftershave, blades?) and whether the cream is still sold (Pasteur Pharmacy / Shaveabuck listings).
+- (415) duki92 photo read (ibb.co/JjdXKz3) — confirm Caola tube (live-browser job).
+- (416) MilMil76 Figaro current retail line — full SKU list (makeup.uk 48 Mil Mil products; hairmaker.gr Figaro page) for the catalog's Figaro entries.

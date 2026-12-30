@@ -1,0 +1,49 @@
+Kryptonite 2 live-listing recheck — 2026-11-21 ~09:06 CST (learner run, thread (c4-narrow-39) recheck)
+================================================================================================
+BACKGROUND: (c4-narrow-38)/(c4-narrow-39) were RESOLVED 2026-11-11 ~17:06 via Wayback captures
+(2025-07-15) — but the 2026-11-11 ~15:06 run had found NO v2 soap/splash in the LIVE maker store
+(only EdP + balm listed), and every run-line since has carried (39) in its "still open" list
+(a stale carry-over — the item was resolved, the list was never struck). This run rechecked the
+LIVE maker store to correct the record.
+
+LIVE READ houseofmammoth.com/products.json?limit=250, 2026-11-21 ~09:15 CST (HTTP 200, 342,501 B):
+- 'Kryptonite v2 shaving soap' | handle kryptonite-shaving-soap | created 2021-09-15T00:07:36-04:00
+  (v1 slug, retitled) | published 2026-11-20T18:15:18-05:00 | available True | $28.00
+  Body: "brand new for May 2025"; WS-23; notes lime, lemongrass, lime blossom, cypress, fir,
+  cedar, oakmoss, clean notes; $1/tub to Restore NYC. Tags: final, Kryptonite, shaving soap.
+- 'Kryptonite v2 aftershave splash' | handle kryptonite-2-aftershave-splash | created 2025-05-11
+  | published 2026-11-20T18:15:02-05:00 | available True | $25.00. Same v2 copy/notes; US-only ship.
+- 'Kryptonite eau de parfum (2025)' | handle kryptonite-eau-de-toilette | created 2025-05-16
+  | published 2026-08-15 | available True | $125/48ml, $6/2ml sample.
+  Body: "This scent has never been available as a perfume until now (May 2025)."
+- 'Kryptonite v2 aftershave balm with pump' | handle kryptonite-aftershave-balm-with-pump-copy
+  | created 2025-05-16 | published 2026-08-15 | available True | $25.00.
+
+CONFIRMED in the cv watch snapshot (houseofmammoth_products_2026-11-21cv.json, identical
+342,501 B): both v2 soap + splash live and available. The Nov 20 18:15 republish predates
+today's 07:06 run, so the listings were live for the whole day — the availability-diff
+did not flag it because nothing flipped availability; published_at moved, not avail.
+
+VERDICT [catalog]: v2 soap + splash retail evidence is now LIVE maker-side, not Wayback-only.
+The 2026-11-11 "delisted/sold out maker-side" state is SUPERSEDED — HoM re-published both
+listings 2026-11-20 18:15 (whether a restock or a relist is unpinned; both available True).
+Validators: cite the live listings (houseofmammoth.com/products/kryptonite-shaving-soap and
+/products/kryptonite-2-aftershave-splash) for soap/house-of-mammoth-kryptonite-2 and
+aftershave/house-of-mammoth-kryptonite-2. No kryptonite-2 entry of any status exists yet in
+the catalog shards (checked 2026-11-21) — the three owed entries from the 11-11 verdict
+(fragrance + aftershave + soap) remain owed; the v1 fragrance-entry disposition (c4-narrow-40)
+is still a validator call.
+
+MAGGARD (cu snapshot, 2026-11-21 ~07:06): Kryptonite soap/splash/balm listings exist but ALL
+sold out (avail False) and carry NO "v2" in their titles (v1-era listings, $29/$25/$25) —
+Maggard cannot settle v2; maker store is the clean evidence route.
+
+DATASET (full corpus, 241,497 rows, max 2026-11-19 — unchanged): v2-tagged soap rows 126 / 5
+authors (FredBikes9876 50, socialkittielynx 38, jwoods23 36, pridetwo 1, johnnyxcupcake 1),
+2025-06-19 → 2026-09-28 — identical to the 2026-11-11 census. Aftershave v2: 89 rows / 2
+authors. Fragrance v2: 85 rows / 4 authors. Tusk-variant rows (27) are v1-era (2022, 2024).
+
+CORRECTION: the backlog run-lines' "still open" list has carried (c4-narrow-39) since 11-11
+despite its resolution that day — struck from the carried list this run. (c4-narrow-40)
+(v1 fragrance-entry disposition, validator call) and (c4-narrow-41) (Shire 2 launch date —
+RESOLVED 2026-11-11 19:06, April 2023) are unaffected.

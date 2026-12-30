@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifying your connection...</title>
+
+    <style type="text/css">
+        *{box-sizing:border-box;margin:0;padding:0}html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}body{padding:0;margin:0;line-height:2.7rem}a{color:#303030;border-bottom:1px solid #303030;text-decoration:none;padding-bottom:1rem;transition:border-color 0.2s ease-in}svg{width:40%}a:hover{border-bottom-color:#A9A9A9}h1{font-weight:400;margin:0 0 1.4rem 0}p{font-size:1.5rem;margin:0}.page{padding:4rem 3.5rem;margin:0;display:flex;min-height:100vh;flex-direction:column}.text-container--main{flex:1;display:flex;align-items:start;margin-bottom:1.6rem;margin:auto}.action{border:1px solid #A9A9A9;padding:1.2rem 2.5rem;border-radius:6px;text-decoration:none;margin-top:1.6rem;display:inline-block;font-size:1.5rem;transition:border-color 0.2s ease-in}.action:hover{border-color:#000}@media all and (min-width:500px){.text-container--main{align-items:start}.page{padding:7.5rem 10.5rem}}
+    </style>
+<meta http-equiv="refresh" content="360"></head>
+
+<body>
+  <div class="page">
+    <div class="text-container text-container--main">
+      <div>
+        <h1 data-i18n="content-title">Your connection needs to be verified before you can proceed</h1>
+        <div class="cf-injected-html"><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'Cq_a6I3nRywDDivRy3cAa9ryFga7INimpq2mxu6jmgNjvJ4dxK6UqJjbnrXztU4Wqr8WXIrRGmfZ9rECibhdo1xVxHwyA39Q_J35yPzmTu8ITTibymCFjZuFSIlAGEED',cITimeS: '1798391303',cRay: 'a709ed4c9a1f3919',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/products.json?limit=250\u0026page=1\u0026__cf_chl_tk=Cpq2DDPnpIqbzWX6sfF4ivJL3F7d5e7ljz-m7h3rOcpNU1vuxC8sGB82WoKzBnyXkDUw8umH7QxFx6hyZsVy0A0n1SsTmxMvMCzSmtmoCZOm9HdAYT0Cl5eMII9Y0IwZEIDeVIFjgFz8Co9fqyRD6P73dLPN06ig7CrkKqkjwioLyKssG6xNWht5EkRGCWQHYRFSM1js",cvId: '3',cZone: 'www.stirlingsoap.com',fa:"/products.json?limit=250\u0026page=1\u0026__cf_chl_f_tk=Cpq2DDPnpIqbzWX6sfF4ivJL3F7d5e7ljz-m7h3rOcpNU1vuxC8sGB82WoKzBnyXkDUw8umH7QxFx6hyZsVy0A0n1SsTmxMvMCzSmtmoCZOm9HdAYT0Cl5eMII9Y0IwZEIDeVIFjgFz8Co9fqyRD6P73dLPN06ig7CrkKqkjwioLyKssG6xNWht5EkRGCWQHYRFSM1js",md: 'Ci5H39TeQGgzsqF9dd3qgMdBzuNEgAkM-m6svw3oYTi0sSmcPcgM8cPfKsF2mHuCdIEU1EiL77be6CZETSdvVuZddJ8zw6iB6EQJLQu5nMnzQ_CNxyby9SHDW2A52Zlmw33GsmV0U3rWGf874BKzkbAqqhXHtPK1HkyC54RnBXzetW50k_GiE9dUja0Xh3wcJtosnwh_cY3DUEHedNotr5j8f5Dj4NwNhY7Ecib3_MufU6Uj5L1H71S31EqoDreh6yMU4zxrA6z4GRmTL8dZVJ-mkSChNSJh0Fb5vED98881QHmsIu-DETD-PpJp2My4UG3FnXqrdOn5HXven8LqS10YFvsth4ETIAo-ccRaB-84Q3SKamYxU-q5noQA6jqorC4wvCW3gRbdkDk3dqnzKXRoihUV_3slkjwtVgj6nTGIMamsXoXkhWlwgOkxLv7nsZqIytPEInJvDrBWjowb_6kNatEfIJJkPmQa6ixg8RKSpJjQE9glWEXgW0XcF7BI4pOSInnjbvPOQ0f5VET4O_1dY3j7EEcEqJRllBdtH_6khxeK45c4egIq5mmkFZwFcsT0wN6d8Htztawa',mdrd: '',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a709ed4c9a1f3919';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/products.json?limit=250\u0026page=1\u0026__cf_chl_rt_tk=Cpq2DDPnpIqbzWX6sfF4ivJL3F7d5e7ljz-m7h3rOcpNU1vuxC8sGB82WoKzBnyXkDUw8umH7QxFx6hyZsVy0A0n1SsTmxMvMCzSmtmoCZOm9HdAYT0Cl5eMII9Y0IwZEIDeVIFjgFz8Co9fqyRD6P73dLPN06ig7CrkKqkjwioLyKssG6xNWht5EkRGCWQHYRFSM1js"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var t = {
+  "bg": {
+    "content-title": "Връзката Ви трябва да се провери, преди да продължите",
+    "title": "Проверка на връзката Ви..."
+  },
+  "bn": {
+    "content-title": "এগোনোর আগে আপনার সংযোগ যাচাই করতে হবে",
+    "title": "আপনার সংযোগ যাচাই করা হচ্ছে…"
+  },
+  "ca": {
+    "content-title": "Cal verificar la connexió abans de continuar",
+    "title": "S’està verificant la connexió..."
+  },
+  "cs": {
+    "title": "Vaše připojení se ověřuje...",
+    "content-title": "Než budete moct pokračovat, je nutné ověřit vaše připojení"
+  },
+  "da": {
+    "title": "Bekræfter din forbindelse ...",
+    "content-title": "Din forbindelse skal bekræftes, før du kan fortsætte"
+  },
+  "de": {
+    "title": "Deine Verbindung wird verifiziert ...",
+    "content-title": "Deine Verbindung muss verifiziert werden, bevor du fortfahren kannst"
+  },
+  "el": {
+    "content-title": "Για να συνεχίσετε, πρέπει να επαληθευτεί η σύνδεσή σας",
+    "title": "Επαλήθευση της σύνδεσής σας..."
+  },
+  "en": {
+    "title": "Verifying your connection...",
+    "content-title": "Your connection needs to be verified before you can proceed"
+  },
+  "es": {
+    "title": "Verificando la conexión...",
+    "content-title": "Se debe verificar tu conexión antes de poder continuar"
+  },
+  "et": {
+    "content-title": "Enne jätkamist tuleb sinu ühendust kontrollida",
+    "title": "Ühenduse kontrollimine..."
+  },
+  "eu": {
+    "content-title": "Jarraitu ahal izateko, konexioa egiaztatu behar da",
+    "title": "Konexioa egiaztatzen..."
+  },
+  "fi": {
+    "title": "Yhteyttäsi todennetaan...",
+    "content-title": "Yhteytesi on todennettava ennen kuin voit jatkaa"
+  },
+  "fr": {
+    "title": "Connexion en cours de vérification...",
+    "content-title": "Votre connexion doit être vérifiée avant que vous puissiez continuer"
+  },
+  "gl": {
+    "content-title": "É necesario verificar a túa conexión antes de poderes continuar",
+    "title": "Verificando a túa conexión..."
+  },
+  "gu": {
+    "content-title": "આગળ વધતાં પહેલાં તમારા કનેક્શનની ચકાસણી જરૂરી છે",
+    "title": "તમારા કનેક્શનની ચકાસણી થઈ રહી છે…"
+  },
+  "hi": {
+    "title": "आपका कनेक्शन वेरिफ़ाई हो रहा है...",
+    "content-title": "इससे पहले कि आप आगे बढ़ें आपके कनेक्शन को वेरिफ़ाई करना होगा"
+  },
+  "hr": {
+    "content-title": "Prije nastavka potrebno je provjeriti vezu",
+    "title": "Provjera veze…"
+  },
+  "hu": {
+    "content-title": "A folytatáshoz ellenőrizni kell a kapcsolatát",
+    "title": "Kapcsolat ellenőrzése..."
+  },
+  "id": {
+    "content-title": "Koneksi Anda perlu diverifikasi sebelum Anda dapat melanjutkan",
+    "title": "Memverifikasi koneksi Anda..."
+  },
+  "it": {
+    "title": "Verifica connessione...",
+    "content-title": "È necessario verificare la tua connessione prima di procedere"
+  },
+  "ja": {
+    "title": "接続を確認しています...",
+    "content-title": "続行するには接続の確認が必要です"
+  },
+  "ka": {
+    "content-title": "გასაგრძელებლად საჭიროა შენი კავშირის შემოწმება",
+    "title": "კავშირის შემოწმება..."
+  },
+  "ko": {
+    "title": "연결 확인 중...",
+    "content-title": "계속 진행하려�

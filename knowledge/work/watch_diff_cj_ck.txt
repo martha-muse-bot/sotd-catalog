@@ -1,0 +1,10 @@
+B&M: 86 -> 86 products, avail 45 -> 44
+   FLIP: ('cheshire-shaving-soap', 'AVAIL True->False', False)
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 67 -> 67 products, avail 64 -> 64
+NA: 1302 -> 1302 products, avail 650 -> 650
+Maggard: 3165 -> 3165 products, avail 2535 -> 2534
+   FLIP: ('barrister-and-mann-muire-wood-hand-and-body-soap-4-75oz', 'AVAIL True->False', False)
+HoM seaforth hits: []

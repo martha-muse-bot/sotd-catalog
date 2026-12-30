@@ -1,0 +1,155 @@
+EVIDENCE NOTE — Run 2026-12-17 ~07:06 CST — (855) Wayback grid-fill retry
+=========================================================================
+Thread: backlog (855) — fetch the 6 grid-filling Stirling sitemap captures
+(2024-11-08, 2025-03-19, 2025-04-06, 2025-08-18, 2025-09-25, 2025-10-22)
+that were unreachable in the 05:06 run, to tighten the Jul 2024 -> Jul 2025
+gap in the (854) brackets.
+
+ROUTE CORRECTION (the 05:06 failure, diagnosed this run) [catalog]
+- The 05:06 fetch script used the bare URL
+  https://stirlingsoap.com/sitemap_products_1.xml — Wayback id_ 404s on it.
+- CDX prefix queries (2026-12-17) pin the captures' EXACT original URLs:
+  https://www.stirlingsoap.com/sitemap_products_1.xml?from=11443774150&to=<id>
+  (www host + Shopify from/to range params). The `to=` endpoint rises
+  monotonically: 2024-11-08 -> 8689378328744; 2025-03-19 -> 8842732732584;
+  2025-04-06 -> 8890826162344; 2025-08-18 -> 9069307855016;
+  2025-09-25 -> 9118310564008; 2025-10-22 -> 9155224043688.
+- Corrected fetcher: knowledge/work/c855_fetch_sitemaps.py (exact originals,
+  5 attempts, 20-100s backoff; 429 = 1,867-byte HTML, 000 = retry).
+- Wayback still flaky (000 / RemoteDisconnected / 429 between 200s), but
+  retries land: 2024-11-08 saved 1st try; 2025-04-06 and 2025-08-18 each
+  needed a retry after a dropped connection.
+
+GRID-FILL STATUS: 4 OF 6 (partial — (855) stays open)
+- SAVED: c855_sitemap_2024-11-08.xml (864 locs), c855_sitemap_2025-03-19.xml
+  (784), c855_sitemap_2025-04-06.xml (790), c855_sitemap_2025-08-18.xml (806).
+- MISSING: 2025-09-25 + 2025-10-22 — the fetch process was SIGTERM'd
+  (runtime delivery: exitSignal 15, after the 2025-08-18 save) before
+  reaching them; a re-run of c855_fetch_sitemaps.py (skips saved files)
+  was started this run to complete them — result pending at note time.
+- Matrix (20 captures + live 07:06 feed): knowledge/work/c855_matrix.py +
+  c855_matrix_2026-12-17.json/.txt. The Aug 2025 -> Dec 2025 gap (4 months)
+  is now the widest remaining gap for the (2025-08-18, 2025-12-06] brackets;
+  the Sep/Oct captures would narrow those.
+
+BRACKET TIGHTENING vs (854) [catalog] (first-observed-absence brackets;
+presence strong, absence weak — (852) method)
+- Coconut Lime / Iced Pineapple / Island Man shaving+body formats (6-7 each):
+  (2025-07-04, 2025-12-06] -> (2025-08-18, 2025-12-06].
+- Gin-Tonic-on-the-Rocks bath-soap + conditioner-bar:
+  (2024-07-13, 2025-07-04] -> (2024-07-13, 2024-11-08].
+- Gin-Tonic shampoo-bar + shave-soap: (2024-07-13, 2025-07-04] ->
+  (2025-04-06, 2025-07-04].
+- Satsuma most formats: (2024-07-13, 2025-07-04] -> (2024-07-13, 2024-11-08];
+  satsuma beard-balm-1-2oz + scarn beard-balm-1-2oz/-2oz +
+  stirling-green beard-balm-1-2oz/-2oz: -> (2025-04-06, 2025-07-04].
+- Island Man beard-balm -1-2oz/-2oz, The Fresher beard-balm -1-2oz/-2oz:
+  (2024-07-13, 2025-07-04] -> (2024-07-13, 2024-11-08].
+- Stirling Green shave-soap-1 + solid-cologne: (2025-07-04, 2025-12-06] ->
+  (2025-07-04, 2025-08-18].
+- Scarn beard-pre-shave-oil: (2025-07-04, 2025-12-06] -> (2025-08-18, 2025-12-06].
+- Port-au-Prince shave-soap: (2024-07-13, 2025-07-04] SUPERSEDED — see below.
+
+THE NOV 2024 TROUGH (seasonal off-season, now established) [catalog]
+- Of the 81 target handles: 70 present Jul 2024, only 11 present Nov 2024,
+  61 present Mar 2025, 61 Apr 2025.
+- The 11 present in Nov 2024 are 10 Stirling Black (year-round line) +
+  lime-beard-pre-shave-oil. Every seasonal target was out in Nov 2024;
+  51 returned by Mar 2025.
+- The Nov 2024 capture is the LARGEST in the set (864 locs) — a big capture
+  missing exactly the seasonal set is a genuine off-season unpublish, not
+  capture noise. This firms the (848) seasonal-shape rule with a second
+  winter trough (the first was the 2023-24 D-503/SB-129 pattern).
+
+BATH SOAP IS THE CANARY FORMAT [catalog]
+- Absent Jul 2024 but present Mar 2024 — exactly 7 handles, ALL bath soaps
+  (+ lime-post-shave-balm): glastonbury, lime, port-au-prince, scarn,
+  stirling-green, varen bath-soap. In 6 of the 12 lines the bath soap was
+  the first format to go (summer 2024), months ahead of the Nov 2024
+  line-wide pull, while shave soaps stayed listed. Catalog: a bath-soap
+  absence does not imply a line death, and a bath-soap return does not
+  imply a shave-soap return — check per format (already the rule; this is
+  the clearest instance).
+
+PORT-AU-PRINCE: TWO DEATHS + STAGED RETURN (corrects (854)) [catalog]
+- Mar 2024: bath-soap + shave-soap only. Nov 2024: WHOLE LINE OUT (zero
+  handles). Mar/Apr 2025: 50ml EdT + balm return (soaps still out).
+  Jul 2025: EdT (handle migrated: port-au-prince-50ml-eau-de-toilette ->
+  port-au-prince-eau-de-toilette) + balm. Aug 2025: shave-soap returns too
+  (bath never returns). Dec 2025: EdT only (balm + soap gone).
+  Mar 2026: whole line out again (matches maker-confirmed Discontinued +
+  zero live handles).
+- Shave-soap brackets SUPERSEDED: first death (2024-07-13, 2024-11-08];
+  return by 2025-08-18; second death (2025-08-18, 2025-12-06]. The (854)
+  single bracket (2024-07-13, 2025-07-04] conflated the two deaths.
+  The soap's 4-consecutive-capture absence (Nov 2024, Mar/Apr/Jul 2025)
+  with line-mates present in Jul 2025 rules out capture noise.
+- EdT second death: (2025-12-06, 2026-03-02]; balm second death:
+  (2025-08-18, 2025-12-06]. EdT handle migration mid-2025 is a new
+  trap class: a handle change mid-line-life (not a rename batch).
+
+(857) CONFIRMED — Island Man / The Fresher / Stirling Green format drops
+[catalog]
+- Island Man live handles (07:06 feed) are fragrance-only, all published
+  2026-03-20 (beard-balm, EdT, solid-cologne-jar); shaving formats
+  last-present 2025-08-18, absent Dec 2025, NOT in the Mar 2026 re-publish
+  -> drop confirmed.
+- The Fresher live: beard-balm + solid-cologne-jar (published 2026-09-17),
+  EdT (2025-08-25), solid-cologne tin (2026-10-23); no shaving formats;
+  shaving formats last-present 2025-08-18 -> drop confirmed.
+- Stirling Green live: EdT (2026-02-02), beard-balm (2026-12-04),
+  solid-cologne-jar (2026-01-16); no shaving formats; shave-soap-1
+  (2025-07-04, 2025-08-18] + solid-cologne (2025-07-04, 2025-08-18] ->
+  drop confirmed. (857) RESOLVED.
+
+(858) The Fresher tin — STILL OPEN (no change)
+- the-fresher-solid-cologne (the TIN handle; '-tin' suffixed handle does
+  not exist — same handle-guess error class as (840)/(853)): present +
+  available:true in the 07:06 feed, tagged '2026 Discontinued Products',
+  published 2026-10-23. Tagged discontinued but still in stock; delist
+  not complete. Watch continues.
+
+WATCHES (live feeds 2026-12-17 ~07:06 CST, diffed vs 05:06) [catalog]
+- (478) B&M: NO CHANGE (90 products, 47 any-avail, zero flips; Ubrique
+  splash AVAILABLE $24.99; Spice splash sold out).
+- (756) Stirling: NO CHANGE (844 products, 801 any-avail, zero flips;
+  Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold out; Liguria
+  + Peffercorn all 5 formats IN STOCK).
+- (e) CL Parfums wind-down: NO CHANGE (12 products, same four TBD titles,
+  all available:true; stall ~8 weeks).
+- (840) Northumbria/Lampasas: still absent.
+- (844) Eggnog splash + soap still AVAILABLE; '2026 Discontinued
+  Products' tag set stable at 7 (The Fresher/Campania/Ozark Mountain/
+  Arkadia solid-cologne tins, Eggnog splash + soap, Dunshire EdT).
+- (846) Scent Descriptions page: NO CHANGE — content byte-identical after
+  whitespace/entity normalization; still 'Last Updated: 11/14/2025';
+  D-503 present; none of BF2026 nine, I, Rich Moose, Arlen present.
+- (849) SB-129: EdT live + available; soap + splash still delisted.
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15).
+
+SOURCES
+- Wayback CDX prefix queries (stirlingsoap.com/sitemap_products*),
+  2026-12-17; 4 saved sitemap captures (c855_sitemap_2024-11-08,
+  2025-03-19, 2025-04-06, 2025-08-18.xml); live B&M/CL/Stirling
+  products.json + Scent Descriptions page (curl, browser UA,
+  2026-12-17 ~07:06 CST); scripts c855_fetch_sitemaps.py,
+  c855_watchdiff_2026-12-17.py, c855_matrix.py; raw feeds
+  bm|cl|st1-4_products_2026-12-17_07.json.
+
+ADDENDUM — Oct-22 capture landed (attempt 4, after 3 dropped connections)
+=========================================================================
+- c855_sitemap_2025-10-22.xml SAVED (749 locs). Grid-fill now 5 of 6;
+  only 2025-09-25 remains missing (CDX-listed, playback-404 split-brain).
+- Matrix re-run (21 captures + live): brackets tightened again —
+  the (2025-08-18, 2025-12-06] group (Coconut Lime x6, Iced Pineapple x6,
+  Island Man x6, The Fresher x5, Port-au-Prince shave-soap, Scarn
+  beard-pre-shave-oil) is now (2025-08-18, 2025-10-22]. Oct-22 target
+  presence 14/81 (seasonal lines out by Oct 2025; Port-au-Prince down to
+  the EdT alone — staged second death confirmed).
+- Stirling Green solid-cologne: present Oct 2025 after an Aug 2025 absence
+  — bracket now (2025-10-22, 2025-12-06] (last death); the Aug-2025 absence
+  is single-capture, so it reads as either a brief unpublish + fall
+  re-list or capture noise — do not cite a cologne death in Aug 2025.
+- Remaining gap: Aug 18 -> Oct 22 (9 weeks) for the (2025-08-18,
+  2025-10-22] brackets; the Sep-25 capture would narrow those. New lead
+  (859) covers the Sep-25 retry.

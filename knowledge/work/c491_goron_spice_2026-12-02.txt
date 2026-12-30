@@ -1,0 +1,27 @@
+Evidence note — Run 2026-12-02 ~13:06 CST (learner)
+Thread: (c4-narrow-491) Stirling Goron Spice promotion identity
+PLUS: (478) B&M recheck. Watch cycle not run (last suffix fs).
+
+== (491) RESOLVED [catalog] ==
+Maker page https://www.stirlingsoap.com/products/goron-spice-shave-soap-3oz
+(browser.open live 2026-12-02): "Goron Spice - Shave Soap (3oz)", $10.15,
+InStock. Scent description: Maggard Razors meetup 2026 attendees' sample-set
+scent; based on Le Labo Santal 33; sandalwood/leather/papyrus/Virginia cedar/
+cardamom/violet/iris/amber. 3.0oz hot-poured into 4oz green jars.
+Discovery: aifindme mirror (read from stirlingsoap.com 2026-11-29, 859
+products) listed Goron Spice $10.15 in stock — retail live by 2026-11-29.
+Companion AS/balm/EdT: web search found none (lead 494; absence != proof).
+
+Catalog: zero Goron entries. Verified soap/stirling-soap-co-maggard-meetup-2026
+(photo i.imgur.com/rVVXiKx.jpeg) + aftershave sibling (set-cross-validation).
+Dataset: 242,017 rows, max 2026-12-01 (unchanged); goron in 1 row
+(pi-rho 2026-11-28 notes), zero product strings.
+Batch lead (496): mirror newest-12 also Rejuvenation/Senescence/Brutish/
+Mellon/Yue/Verbena/Peffercorn/Liguria 3oz $10.15 (+balms $8.95 for first 3);
+none in catalog.db as Stirling entries.
+
+(478) B&M NOT returned: products.json 1 product gift card,
+updated_at 2026-12-02T14:08:33-05:00.
+
+New leads: (494) Goron companions; (495) catalog rename soap->Goron Spice
+canonical + meetup alias, AS disposition; (496) Nov-29 3oz batch identity.

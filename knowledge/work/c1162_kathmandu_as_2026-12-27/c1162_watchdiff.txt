@@ -1,0 +1,34 @@
+OLD = /home/hatch/workspace/sotd/knowledge/work/c1163_tfs_marte_2026-12-27/watches
+OLD_ST = /home/hatch/workspace/sotd/knowledge/work/c1163_tfs_marte_2026-12-27/watches
+NEW = /home/hatch/workspace/sotd/knowledge/work/c1162_kathmandu_as_2026-12-27/watches
+== B&M ==
+  old: 98 products, 58 any-avail, 56 all-avail
+  new: 98 products, 58 any-avail, 56 all-avail
+  flips: 0
+  watch barristers-reserve-spice-aftershave-splash (('Default Title', False, '24.99'),)
+  watch seville-aftershave (('Default Title', False, '24.99'),)
+  watch seville-aftershave-balm (('Default Title', True, '21.99'),)
+  watch ubrique-aftershave-splash (('Default Title', True, '24.99'),)
+  watch dorco-prime-platinum-de-blades-10 (('Default Title', False, '1.49'),)
+  watch shaving-soap-sample-lavanille (('Default Title', True, '3.99'),)
+  distinct updated_at values: 1 ['2026-12-27T14:08:39-05:00']
+== CL ==
+  old: 12 products, 12 any-avail, 12 all-avail
+  new: 12 products, 12 any-avail, 12 all-avail
+  flips: 0
+  TBD: Envoi Eau de Toilette - To Be Discontinued (('2 oz', True, '70.00'), ('2mL sample sprayer', True, '4.00'))
+  TBD: Can't Stand the Rain Eau de Toilette - To Be Discontinued (('2 oz', True, '70.00'), ('2mL sample', True, '4.00'))
+  TBD: Sunrise on LaSalle Eau de Toilette - To Be Discontinued (('60 mL', True, '70.00'), ('2 mL', True, '4.00'))
+  TBD: Admiral Eau de Toilette - To Be Discontinued (('2 oz Bottle', True, '70.00'), ('2 mL Sample w/Atomizer', True, '4.00'))
+== WWBW ==
+  old: 118 products, 2 any-avail, 2 all-avail
+  new: 118 products, 2 any-avail, 2 all-avail
+  flips: 0
+  avail: Bronze Spring (('Default Title', True, '80.00'),)
+  avail: Gokopelli (('Default Title', True, '65.00'),)
+  LOAD FAIL /home/hatch/workspace/sotd/knowledge/work/c1163_tfs_marte_2026-12-27/watches/st_p1.json 'utf-8' codec can't decode bytes in position 8005-8006: unexpected end of data
+  LOAD FAIL /home/hatch/workspace/sotd/knowledge/work/c1162_kathmandu_as_2026-12-27/watches/st_p1.json [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1162_kathmandu_as_2026-12-27/watches/st_p1.json'
+== Stirling p1 ==
+  old: UNREADABLE
+  new: UNREADABLE
+  UNCHECKED this run (missing feed) — not a delist

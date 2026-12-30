@@ -1,0 +1,106 @@
+# Evidence note — (c4-narrow-368) Stirling Sweet Stuff shave soap anomaly
+Run 2026-11-24 ~03:06 CST. Thread: Sweet Stuff shave-soap page live-captured
+Sep 29, 2020, yet ZERO dataset soap-field strings 2020–2022 (and all years).
+
+## Question as posed
+Live page captured Sep 29, 2020, zero dataset soap strings 2020–2022 — real
+shave soap nobody posted, or mislabeled bath-soap listing? Read the Sep 2020
+capture.
+
+## Answer: REAL shave soap; the zero is a genuine absence, explained by the
+## scent's women's-market positioning, not by a mislabeled page.
+
+### Maker side (Wayback snapshots, CDX healthy for the Sweet Stuff queries)
+- Shave-soap page `sweet-stuff-shave-soap`: created/published 2020-02-07
+  (embedded product JSON, 2020-09-29 capture). 11 captures 2020-09-29 →
+  2024-08-10, all HTTP 200.
+- Sep 29, 2020 page (verbatim): "Sweet Stuff - Shave Soap", $3.50 sample /
+  $10.35 refill puck / $13.60 jar; tallow formula (Beef Tallow, Stearic
+  Acid, ..., Lanolin); scent "A sweet, intoxicating blend of caramel,
+  vanilla, musk, and a hint of powder. This scent is flirty and fun and yet
+  sophisticated for a woman."; 55 reviews. NOT a mislabeled bath soap.
+- Tags Sep 2020 (no discontinued tag): benzoin, caramel, fragrance, musk,
+  musky, powdery, standard, stirling, sweet, sweet stuff, vanilla, women.
+- Tags Apr 17, 2024: "All Products Being Discontinued" ADDED (single tag).
+  Tags Aug 10, 2024: BOTH "All Discontinued and Seconds Products" +
+  "All Products Being Discontinued". Discontinuation-tag bracket:
+  Sep 27, 2023 (clean) → Apr 17, 2024 (tagged).
+- Aug 10, 2024 stock state: Shave Jar 5.8oz available:true, 26 in stock,
+  $12.11 (compare $14.25, on sale); Refill Puck sold out (qty 0);
+  Sample Puck sold out (qty -1). Sell-through, not restock.
+- Last capture Aug 10, 2024; ABSENT from the live 823-product catalog
+  Nov 23, 2026 (c358 stirling_p1–p6.json — only Sweet Pecan remains).
+  Delist bracket (soap): Aug 10, 2024 → Nov 23, 2026.
+- Sister formats, same scent (CDX): bath soap 2020-09-30 → 2025-02-08
+  (9 captures); body butter 2020-09-30 → 2024-05-30; aftershave splash
+  `sweet-stuff-aftershave-splash` first capture 2023-12-09, last
+  2026-06-24 — but the splash product itself was created 2020-09-04
+  (embedded JSON in the 2026-06-24 capture; first-capture date is a
+  capture gap, not a launch date). No post-shave-balm, EdT, shampoo-bar,
+  deodorant, or lip-balm handles exist under sweet-stuff-*.
+- Splash Jun 24, 2026 capture: image v=1781398670 (~Jun 2026 re-upload);
+  page live then. Splash delist bracket: Jun 24, 2026 → Nov 23, 2026
+  (absent from the live 823). Bath-soap delist bracket: Feb 8, 2025 →
+  Nov 23, 2026.
+
+### Dataset side (full census, sotd_2016–2026_full.json, 241,610 rows)
+- ZERO "sweet stuff" strings in the SOAP field in ANY year (the one 2018
+  soap hit is a false positive — Catie's Bubbles Revolution note text).
+- All genuine uses (6 rows):
+  - aftershave 2020-05-04: "Stirling Balm, Sweet Stuff" (Cigale13-17) —
+    a BALM string.
+  - fragrance 2022-06-13, 2023-09-05, 2024-06-23, 2025-06-01: all
+    djundjila, "Stirling Soap Co. – Sweet Stuff" — scent-layering use;
+    format unpinned from the strings (bath soap most likely; EdT also
+    exists per Maggard evidence — see catalog entries below).
+  - notes 2023-05-23 (SilverRavenSo): "I still need to try sweet stuff"
+    — the "special or seasonal release" remark in that note is about
+    Bella Roma, NOT Sweet Stuff; do not cite it for Sweet Stuff.
+- So: a real tallow shave soap, live Feb 2020 → ~2024, with 55 reviews
+  by Sep 2020, that NO SOTD poster ever put in the soap field. The
+  women's-market copy ("sophisticated for a woman", tag "women") in a
+  male-dominated SOTD community is the working explanation (lead-grade
+  inference, not established — no sales-by-gender data exists).
+
+### Catalog state (catalog_merged shards, 2026-11-23)
+- aftershave/stirling-soap-co-sweet-stuff-aftershave-splash-100ml —
+  VERIFIED, attested by the single 2020 balm string (alias "Stirling
+  Balm, Sweet Stuff"), evidence = Maggard splash page. NOTE for
+  validators: the attestation is a BALM string folded onto a SPLASH
+  entry — the balm/splash fold deserves a look, not assumed correct.
+- fragrance/stirling-soap-co-sweet-stuff — VERIFIED, evidence = Maggard
+  EdT 50ml page; attested by djundjila's fragrance strings.
+- NO soap entry exists (no dataset soap string can attest one) and none
+  is owed on current evidence. If a future "Sweet Stuff" soap-field
+  string appears, the entry is maker-evidenced (this note + captures).
+
+### Method notes
+- A product page's Shopify tags are a discontinuation signal: compare the
+  tag set across captures; the "All Products Being Discontinued" tag
+  arrival brackets the decision even when the page stays live for months
+  after (sell-through).
+- A capture's first date is NOT a launch date (splash created Sep 2020,
+  first captured Dec 2023); read created_at from the embedded product JSON.
+- grep -c "All Discontinued" misses the tag "All Products Being
+  Discontinued" — always extract the tags JSON, not a substring grep.
+
+## (c4-narrow-369) `-aftershave-splash-stirling` handles — STILL OPEN
+- The suffixed handles are SYSTEMATIC, not a few duplicates: 21 distinct
+  scents across the Oct 2020–Jan 2021 collection grids (agar, christmas-eve,
+  deep-blue-sea, duke, electric-sheep, eucalyptus-mint, glastonbury,
+  haverford, hipster, hot-apple-cider, iced-pineapple, intrepid-man,
+  island-man, lavender-sage, scots-pine-sheep, stirling-green, varen,
+  weekend-in-malibu, tangerine, triumph, + a "-man" truncated match).
+- CDX product-handle queries for tangerine/varen/triumph/weekend-in-malibu
+  `-aftershave-splash-stirling` returned EMPTY — but the CONTROL
+  (ben-franklin-witch-hazel-aloe, known 3 captures) returned EMPTY in the
+  same batch, then healthy 3 rows minutes later (http=000 on one retry).
+  CDX is FLAPPING again; the empties are NOT meaningful negatives.
+  Do not conclude these handles were never archived. Retry when CDX is
+  healthy, with a working control in the same batch. Open question
+  remains: separate duplicate listings, or legacy handles (redirects)?
+
+## (c4-narrow-370) Tuscany + Unscented soap-page capture gaps — STILL OPEN
+- CDX for `tuscany-shave-soap` / `unscented-shave-soap` returned empty in
+  two batches — same flap as (369) (control empty in the second batch).
+  NOT a meaningful negative. Retry when CDX is healthy, with control.

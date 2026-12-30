@@ -1,0 +1,153 @@
+== capture handle counts (completeness test) ==
+  2023-02-03: 651 handles
+  2023-03-19: 669 handles
+  2023-06-28: 745 handles
+  2023-08-10: 714 handles
+  2023-10-17: 744 handles
+  2023-11-10: 763 handles
+  2023-12-12: 827 handles
+  2024-01-07: 827 handles
+  2024-02-04: 658 handles
+  2024-03-30: 537 handles
+  2024-04-01: 538 handles
+  2024-07-13: 692 handles
+  2024-11-08: 864 handles
+  2025-03-19: 784 handles
+  2025-04-06: 790 handles
+  2025-07-04: 781 handles
+  2025-08-18: 806 handles
+  2025-10-22: 749 handles
+  2025-12-06: 803 handles
+  2026-01-23: 834 handles
+  2026-03-02: 859 handles
+
+== ben-franklin handle presence ==
+  ben-franklin-100ml-aftershave-splash: 2023-02-03 -> 2023-08-10 n=4 2023-02-03,2023-03-19,2023-06-28,2023-08-10
+  ben-franklin-100ml-aftershave-splash-1: 2023-02-03 -> 2023-08-10 n=4 2023-02-03,2023-03-19,2023-06-28,2023-08-10
+  ben-franklin-aftershave-splash: 2023-10-17 -> 2026-03-02 n=14 2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04,2024-11-08,2025-03-19,2025-04-06,2025-07-04,2025-08-18,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  ben-franklin-aftershave-splash-1: 2023-10-17 -> 2024-02-04 n=5 2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04
+  ben-franklin-bath: 2023-02-03 -> 2024-02-04 n=9 2023-02-03,2023-03-19,2023-06-28,2023-08-10,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04
+  ben-franklin-beard-pre-shave-oil: 2023-02-03 -> 2024-07-13 n=12 2023-02-03,2023-03-19,2023-06-28,2023-08-10,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04,2024-03-30,2024-04-01,2024-07-13
+  ben-franklin-post-shave-balm: 2024-02-04 -> 2024-02-04 n=1 2024-02-04
+  ben-franklin-shampoo-bar: 2023-02-03 -> 2024-07-13 n=12 2023-02-03,2023-03-19,2023-06-28,2023-08-10,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04,2024-03-30,2024-04-01,2024-07-13
+  ben-franklin-shave-soap: 2023-02-03 -> 2025-04-06 n=14 2023-02-03,2023-03-19,2023-06-28,2023-08-10,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04,2024-03-30,2024-04-01,2024-07-13,2025-03-19,2025-04-06
+  ben-franklin-witch-hazel-aloe: 2024-03-30 -> 2025-08-18 n=6 2024-03-30,2024-04-01,2024-07-13,2025-03-19,2025-04-06,2025-08-18
+  ben-franklin-witch-hazel-aloe-1oz: 2025-03-19 -> 2025-04-06 n=2 2025-03-19,2025-04-06
+  ben-franklin-witch-hazel-aloe-200ml: 2023-02-03 -> 2024-02-04 n=9 2023-02-03,2023-03-19,2023-06-28,2023-08-10,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-02-04
+
+== Scent Descriptions normalized diff (old c861 vs new c862) ==
+  delete: old[0:1]='\nScent Descriptions\n– Stirling Soap Company\nGo Gift Cards\nInstall Go Gift Cards f'
+         new[0:0]='Scent Descriptions &ndash; Stirling Soap Company Go Gift Cards Install Go Gift C'
+  replace: old[19:21]='\nScent Descriptions\n– Stirling Soap Company\nGo Gift Cards\nInstall Go Gift Cards from Shopify App Stor'
+         new[18:26]='Scent Descriptions &ndash; Stirling Soap Company Go Gift Cards Install Go Gift Cards from Shopify App Stor'
+  replace: old[43:44]='\nScent Descriptions\n– Stirling Soap Company\nGo Gift Cards\nInstall Go Gift Cards from Shopify App Store\nSkip to content\nPause'
+         new[48:49]='Scent Descriptions &ndash; Stirling Soap Company Go Gift Cards Install Go Gift Cards from Shopify App Store Skip to content Pause'
+  replace: old[57:58]='\nScent Descriptions\n– Stirling Soap Company\nGo Gift Cards\nInstall Go Gift Cards from Shopify App Store\nSkip to content\nPause slideshow\nPla'
+         new[62:63]='Scent Descriptions &ndash; Stirling Soap Company Go Gift Cards Install Go Gift Cards from Shopify App Store Skip to content Pause slideshow Pla'
+  replace: old[102:103]='Stirling Soap Company\nGo Gift Cards\nInstall Go Gift Cards from Shopify App Store\nSkip to content\nPause slideshow\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON OR'
+         new[107:108]='Stirling Soap Company Go Gift Cards Install Go Gift Cards from Shopify App Store Skip to content Pause slideshow Play slideshow FREE U.S. DOMESTIC SHIPPING ON OR'
+  replace: old[118:119]='mpany\nGo Gift Cards\nInstall Go Gift Cards from Shopify App Store\nSkip to content\nPause slideshow\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVE'
+         new[123:124]='mpany Go Gift Cards Install Go Gift Cards from Shopify App Store Skip to content Pause slideshow Play slideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVE'
+  replace: old[134:135]='rds\nInstall Go Gift Cards from Shopify App Store\nSkip to content\nPause slideshow\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nIns'
+         new[139:140]='rds Install Go Gift Cards from Shopify App Store Skip to content Pause slideshow Play slideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Ins'
+  replace: old[149:150]='Gift Cards from Shopify App Store\nSkip to content\nPause slideshow\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook'
+         new[154:155]='Gift Cards from Shopify App Store Skip to content Pause slideshow Play slideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook'
+  replace: old[201:202]='use slideshow\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite naviga'
+         new[206:207]='use slideshow Play slideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site naviga'
+  replace: old[211:212]='how\nPlay slideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearc'
+         new[216:217]='how Play slideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Searc'
+  replace: old[221:222]='lideshow\nFREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nS'
+         new[226:227]='lideshow FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search S'
+  replace: old[230:231]='FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling S'
+         new[235:236]='FREE U.S. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling S'
+  replace: old[238:239]='. DOMESTIC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Comp'
+         new[243:244]='. DOMESTIC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Comp'
+  replace: old[246:247]='IC SHIPPING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSear'
+         new[251:252]='IC SHIPPING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Sear'
+  replace: old[254:255]='ING ON ORDERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n     '
+         new[259:260]='ING ON ORDERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Accou'
+  replace: old[264:265]='ERS $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Accou'
+         new[269:270]='ERS $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart '
+  replace: old[266:267]='S $75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account'
+         new[271:272]='S $75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . '
+  replace: old[268:269]='$75 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0'
+         new[273:274]='$75 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . '
+  replace: old[270:271]='5 AND OVER!\ninstagram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n '
+         new[275:276]='5 AND OVER! instagram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . '
+  replace: old[286:287]='agram\nInstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n'
+         new[291:292]='agram Instagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation '
+  replace: old[293:294]='nstagram\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite '
+         new[298:299]='nstagram Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close S'
+  replace: old[300:301]='m\nFacebook\nYouTube\ntwitter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigat'
+         new[305:306]='m Facebook YouTube twitter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search S'
+  replace: old[322:323]='tter\nTwitter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearc'
+         new[327:328]='tter Twitter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All '
+  delete: old[329:339]='itter\nPinterest\n.\n.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n       '
+         new[334:334]='itter Pinterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Produc'
+  replace: old[347:348]='.\n.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n '
+         new[342:343]='nterest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop P'
+  delete: old[349:357]='.\nSite navigation\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          '
+         new[344:344]='erest . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Pe'
+  replace: old[362:363]='tion\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Pr'
+         new[349:350]=' . . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal'
+  replace: old[364:365]='on\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Prod'
+         new[351:352]=' . . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal P'
+  replace: old[366:367]='\nSearch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Produc'
+         new[353:354]=' . Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Pro'
+  replace: old[368:369]='earch\nSearch\nStirling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products'
+         new[355:356]=' Site navigation Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Produ'
+  replace: old[384:385]='rling Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop '
+         new[371:372]=' Search Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Ea'
+  replace: old[390:391]='Soap Company\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPerso'
+         new[377:378]='h Search Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de T'
+  replace: old[397:398]='mpany\nSearch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Pro'
+         new[384:385]='h Stirling Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilette'
+  replace: old[404:405]='earch\n          Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n '
+         new[391:392]='ing Soap Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colo'
+  delete: old[411:421]='         Account\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n                 '
+         new[398:398]='p Company Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) '
+  delete: old[426:436]='t\n0\n        Cart\n.\n.\n.\nSite navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n                          Bath S'
+         new[403:403]='pany Search Account 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid'
+  delete: old[449:459]='Site navigation\nClose\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n                          Bath Soap\n                   '
+         new[416:416]='ccount 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Esse'
+  delete: old[465:466]='Close\nSearch\nSearch\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n                          Bath Soap\n                          '
+         new[422:422]=' 0 Cart . . . Site navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential '
+  delete: old[483:509]='h\nCancel\n          Home\n          All Products\n          Shop \nPersonal Products\n                          Bath Soap\n                          Eau de Toilettes (Colognes)\n               '
+         new[439:439]='e navigation Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Bod'
+  delete: old[519:545]='l Products\n          Shop \nPersonal Products\n                          Bath Soap\n                          Eau de Toilettes (Colognes)\n                          Solid Cologne\n           '
+         new[449:449]='on Close Search Search Cancel Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion B'
+  delete: old[573:599]='                 Bath Soap\n                          Eau de Toilettes (Colognes)\n                          Solid Cologne\n                          Essential Oils & Blends\n               '
+         new[477:477]='l Home All Products Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrub'
+  delete: old[613:639]='             Eau de Toilettes (Colognes)\n                          Solid Cologne\n                          Essential Oils & Blends\n                          Body Lotion\n                 '
+         new[491:491]='ducts Shop Personal Products Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracke'
+  delete: old[663:689]='                 Solid Cologne\n                          Essential Oils & Blends\n                          Body Lotion\n                          Body Butter\n                          Lip'
+         new[515:515]='ucts Bath Soap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care'
+  delete: old[701:727]='                   Essential Oils & Blends\n                          Body Lotion\n                          Body Butter\n                          Lip Balms & Scrubs\n                      '
+         new[527:527]='ap Eau de Toilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & C'
+  delete: old[739:765]='ends\n                          Body Lotion\n                          Body Butter\n                          Lip Balms & Scrubs\n                          Dry & Cracked Skin\nHair & Beard Ca'
+         new[539:539]='ilettes (Colognes) Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & Conditioner B'
+  delete: old[784:810]='                        Body Butter\n                          Lip Balms & Scrubs\n                          Dry & Cracked Skin\nHair & Beard Care\n                          Shampoo & Condit'
+         new[558:558]='Solid Cologne Essential Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Sha'
+  replace: old[829:830]='                 Lip Balms & Scrubs\n                          Dry & Cracked Skin\nHair & Beard Care\n                          Shampoo & Conditioner Bars\n         '
+         new[577:578]='tial Oils & Blends Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Sh'
+  delete: old[847:873]='ip Balms & Scrubs\n                          Dry & Cracked Skin\nHair & Beard Care\n                          Shampoo & Conditioner Bars\n                          Beard & Pre-Shave Oil\n    '
+         new[595:595]=' Body Lotion Body Butter Lip Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Star'
+  delete: old[900:926]='cked Skin\nHair & Beard Care\n                          Shampoo & Conditioner Bars\n                          Beard & Pre-Shave Oil\n                          Beard Balm\nShave Products\n     '
+         new[622:622]='p Balms & Scrubs Dry & Cracked Skin Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftersh'
+  delete: old[948:974]='      Shampoo & Conditioner Bars\n                          Beard & Pre-Shave Oil\n                          Beard Balm\nShave Products\n                          Starter Kits\n              '
+         new[644:644]=' Cracked Skin Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave S'
+  replace: old[985:986]='                      Beard & Pre-Shave Oil\n                          Beard Balm\nShave Products\n                          Starter Kits\n                          '
+         new[655:656]='in Hair & Beard Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Sh'
+  delete: old[1000:1026]='       Beard & Pre-Shave Oil\n                          Beard Balm\nShave Products\n                          Starter Kits\n                          Shave Soap\n                          Aft'
+         new[670:670]=' Care Shampoo & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch'
+  delete: old[1039:1065]='                Beard Balm\nShave Products\n                          Starter Kits\n                          Shave Soap\n                          Aftershave Splash\n                        '
+         new[683:683]=' & Conditioner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch Hazel & Aloe'
+  delete: old[1076:1102]='ucts\n                          Starter Kits\n                          Shave Soap\n                          Aftershave Splash\n                          Pre-Shave Soaps\n                   '
+         new[694:694]='ner Bars Beard & Pre-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch Hazel & Aloe Beard & Pr'
+  delete: old[1120:1146]='                          Shave Soap\n                          Aftershave Splash\n                          Pre-Shave Soaps\n                          Post-Shave Balm\n                     '
+         new[712:712]='re-Shave Oil Beard Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch Hazel & Aloe Beard & Pre-Shave Oil Beard '
+  delete: old[1162:1188]='                     Aftershave Splash\n                          Pre-Shave Soaps\n                          Post-Shave Balm\n                          Witch Hazel & Aloe\n                  '
+         new[728:728]='rd Balm Shave Products Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch Hazel & Aloe Beard & Pre-Shave Oil Beard Balm Shea Butter'
+  delete: old[1204:1230]='                       Pre-Shave Soaps\n                          Post-Shave Balm\n                          Witch Hazel & Aloe\n                          Beard & Pre-Shave Oil\n            '
+         new[744:744]='oducts Starter Kits Shave Soap Aftershave Splash Pre-Shave Soaps Post-Shave Balm Witch Hazel & Aloe Beard & Pre-Shave Oil Beard Balm Shea Butter Alum/Styptic Ha'
+  delete: old[1249:1275]='                    Post-Shave Balm\n                          Witch Hazel & Aloe\n                          Beard & Pre-Shave Oil\n                          Beard Balm\n               

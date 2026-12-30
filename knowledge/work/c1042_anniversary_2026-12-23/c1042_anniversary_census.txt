@@ -1,0 +1,220 @@
+corpus rows: 242991 from 11 files
+
+=== 'anniversary special' any field: 6 rows ===
+authors: {'PhilosphicalZombie': 1, 'intertextonics': 1, 'Aresmsu': 2, 'Environmental-Gap380': 1, 'plathrop01': 1}
+date range: 2021-01-17 -> 2026-03-31
+by year: {'2021': 4, '2022': 1, '2026': 1}
+  2021-01-17 PhilosphicalZombie: brush='Maggard Razors Timberwolf Synthetic Shaving Brush, 24mm [Link](https://www.maggardrazors.com/product/maggard-razors-blue-swirl-24mm-synthetic-shaving-brush-two-piece-resin-handle/)' notes="2021-01-17 SOTD  With Grindermonk soap - 'Tis the Saison (2nd use)**\nContinuing on my second run through the soaps from [u/grindermonk](https://www.reddit.com/u"
+  2021-03-21 intertextonics: brush='Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar' notes='March 21, 2021 - Sunday Shave: Noble Otter Lonestar**\nIts the first shave of the week and I decided to try out my new Noble Otter Lonestar set. I’ve been intere'
+  2021-04-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb' notes='[SotD - 4.7.2021](https://imgur.com/a/fyTbOgZ)**\nThis is my first time using the Hawk open comb. I was hoping that it would help with the lack of efficiency fro'
+  2021-09-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb' notes='[Sept. 7, 2021 - SotD](https://imgur.com/a/lEsRwWT)**\nI get mostly honey from this soap and not much raspberry. Smells good though so no complaints.'
+  2022-10-07 Environmental-Gap380: brush='Oumo Warhammer Passion 29mm Fan 5th Anniversary Special Edition' notes='[**October 7, 2022 - Orange You Glad It’s Friday?**](https://imgur.com/aO2v0PK)\nJust got the new brush as a 24th anniversary present. This knot is huge when it '
+  2026-03-31 plathrop01: brush='Omega 10019 boar' notes='March 31, 2026 - My First Saponificio Varesino shave**\nMy first experience with SV, and it lived up to the hype it gets here. The lather was thick and slick and'
+
+=== 'anniversary' in brush field: 301 rows ===
+authors: {'I_Like_a_Clean_Bowl': 12, 'jdubba': 1, 'ChangoBat': 29, 'gouzilla': 1, 'vigilantesd': 2, 'assistantpigkeeper': 1, 'spazztik88': 1, 'intertextonics': 1, 'Aresmsu': 2, '4423433523253313': 1, 'Environmental-Gap380': 108, 'AdWorried2804': 90, 'EldrormR': 8, 'whosgotthepudding': 1, 'souleater7173': 5, 'Lathered_Yeti': 2, 'SuperLuck5116': 36}
+date range: 2017-04-16 -> 2026-11-29
+by year: {'2017': 10, '2018': 16, '2019': 14, '2020': 5, '2021': 6, '2022': 11, '2023': 54, '2024': 94, '2025': 54, '2026': 37}
+  2017-04-16 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes="April 16**\nI realized that I hadn't used my E2 for awhile, looked it up and it was two weeks. That isn't good so out it came and as always it delivered a smooth"
+  2017-05-06 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes="May 6 - Heavy Rain Day Shave**\nRaining hard and its cool. Been doing this for a couple of days and isn't done yet. Searched for a logical soap, took a sniff of "
+  2017-05-13 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='May 13 - Ahhh, Valobra!**\nIts really hard to beat Valobra. It can be matched by a few but never exceeded IMO. It always makes an excellent shaving lather, slick'
+  2017-06-01 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes="June 1**\nI don't do *Games*.:-) I am out to use up the soaps that I have and my choice is based upon weather and mood.\nGreat shave from great kit. Not a thing t"
+  2017-06-06 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='June 6**\nIts still raining, cool and gloomy so its Sherlock, a great boar and the Stealth Slant. Smoothly efficient shave with great post shave feel.'
+  2017-06-10 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='June 10**\nAnother look at the MR3 as my travel razor for a 10 day trip coming up. It shaves really well. What it lacks in ultimate closeness is made up for in z'
+  2017-07-26 jdubba: brush='Omega &mdash; *B & B 10th Anniversary Boar' notes="&nbsp;\nFirst go with the B & B badger brush.  Slightly firm and still a little scritchy.  It's easy to tell from this shave that about 10-15 more shaves and thi"
+  2017-08-04 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='August 4**\nThis could easily have been an Italian month shave. Anything with the name Valobra on the package is a have to have for me.\nSmooth shave as always fr'
+  2017-08-24 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='August 24 - Thursday: Tabac**\nA cooler, overcast day just rolled into Upstate NY so it seemed perfect for *Tabac* and it most certainly was. This is a seriously'
+  2017-10-19 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='OCtober 19**\nBodhisattva is unlike anything I have ever smelled before and the base lathers like mad.'
+  2018-01-14 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='January 14**\nA brutally cold sub-zero morning that required a shave that is kind to my face. This is it and it was an excellent call.'
+  2018-04-15 I_Like_a_Clean_Bowl: brush='Omega B&B Boar - 10th Anniversary' notes='April 15**\nPine Tar is a dynamite shaving soap and makes for a great shave. I always enjoy it, particularly in the latest ice storm.\nI picked up the Mamba a few'
+  2018-05-07 I_Like_a_Clean_Bowl: brush='Omega B&B LE Boar - 10th Anniversary' notes='May 7**\nThe great advantage that you get with an unscented soap is that you can use any post shave scent that you want with it. When that soap is Valobra you al'
+  2018-06-07 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='-\n[June 7, 2018 - Lavendursday](https://imgur.com/3hWsHXI)\nThis is my personal favorite Lavender. I still have my OG Tub and a couple backups of the second run.'
+  2018-06-11 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='-\n[June 11, 2018 - Menthol Monday](https://imgur.com/9LmUf7d)\nLooks like Arctic Hydra is getting one more run with lots of menthol. This is the V1 base that I d'
+  2018-06-12 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='-\n[June 12, 2018 - Tobacco Tuesday](https://imgur.com/5SrirRE)\nI&#39;m really enjoying the fan knot on this brush. Perfect amount of backbone. Going to get some'
+  2018-06-19 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='-\n[June 19, 2018 - Testify Tuesday](https://imgur.com/0uldHIM)\nI always have a love hate relation with the bison soap. I always get a bit of bison funk from the'
+  2018-06-29 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='-\n[June 29, 2018 - Freaky Friday](https://imgur.com/uCUNZKP)\nI have the experimental version of Pomona. I think the makers tweaked the scent notes a bit and add'
+  2018-07-02 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='July 2, 2018**\n-\n-\n-\n-\n-\n-\nFelt like using Rose Santal EdP. Looking forward to using my back log of soaps during the lather games. Going to try out Tuesday tomo'
+  2018-07-05 ChangoBat: brush='TurnNShave - First anniversary #10 26mm' notes='July 5, 2018**\n-\n-\n-\n-\n-\n-\nReally digging Tuesday. I think it&#39;s the ultimate office friendly scent. Whoops missed there was a theme. Probably would have use'
+  2018-09-28 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Sept. 28, 2018**\n-\n-\n-\n-\n-\nGreat shave this morning. Wanted some pipe tobacco slathered on my face. Connecticut Shade did the job!'
+  2018-10-01 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Oct. 1, 2018**\n-\n-\n-\n-\n-\nHard to wake up Monday. I&#39;ve been debating what knot to put in a empty Dogwood handle. I&#39;m thinking some sort of new synth from'
+  2018-10-11 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Oct. 11, 2018**\n-\n-\n-\n-\n-\nI couldn&#39;t find my Nocturne sample. :( Oh well. I don&#39;t care for pumpkin and noone of the top tier god level artisans have any'
+  2018-10-13 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Oct. 13, 2018**\n-\n-\n-\n-\n-\nWoke up sick as a dog. Congestion, headache, etc. The only cure is a menthol bomb. Arctique was one of the first tubs I killed. The ol'
+  2018-10-28 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Oct. 28, 2018**\n-\n-\n-\n-\n-\nFinally bit the bullet and ordered a APR set. Since I dig boozy and tobacco scents, I ended up choosing this one. Reminds me of Porch '
+  2018-11-07 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Nov. 7, 2018**\n-\n-\n-\n-\n-\nBeen using my B6 a lot. I can say I prefer it over my B5 and B3. It really is my favorite so far. Wanted to use this cream. I usually p'
+  2019-01-20 gouzilla: brush='Badger & Blade 40 Anniversary Boar' notes='Soap/AS: Chieseled Face Ghost Town Barber\n&#x200B;\nshave 20 on nacet. I dare say it is smoother than it was at shave 1. This blade just keeps getting better.\nSi'
+  2019-01-30 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Jan. 30, 2019**\n-\n-\n-\n-\n-\nFinally got to use my PIF set of razor and soap. I waited on my MLS order for the splash and kept forgetting it at work. I really dig '
+  2019-02-12 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Feb. 12, 2019**\n-\n-\n-\n-\n-\nIn a rush this morning. Needed the easiest soap to lather and a quick synth. Probably would have been quicker if I used a milder razor'
+  2019-03-06 ChangoBat: brush='TurnNShave - First anniversary #10' notes='March 6, 2019**\n-\n-\n-\n-\n-\nMore time with the Rockwell. Full shave with the highest setting 6. Not too bad to be honest. Still not as aggressive as my iKon B1 St'
+  2019-03-13 ChangoBat: brush='TurnNShave - First anniversary #10' notes='March 13, 2019**\n-\n-\n-\n-\n-\n-\nTSM lineup including the limited frag. This scent had to grow on me. Pretty good stuff.'
+  2019-04-04 ChangoBat: brush='TurnNShave - First anniversary #10' notes='April 4, 2019 - April Fool&#39;s! - pick a product you thought you didn&#39;t like but learned to love, or vice versa**\n-\n-\n-\n-\n-\nPromises, probably one of the '
+  2019-05-13 ChangoBat: brush='TurnNShave - First anniversary #10' notes='May 13, 2019**\n-\n-\n-\n-\n-\nNot feeling good today and went home early. Warm shower and shave. Hope it&#39;s not the flu.'
+  2019-06-22 vigilantesd: brush='Artesenia Romera 30mm Anniversary Brush 2 band Manchurian bulb Blonde Buffalo Horn' notes='[Saturday June 22, 2019 - Gourmand Day](https://imgur.com/a/chTtoPw)\nFor today’s Lather Games I decided I’d push the boundaries a bit of what gourmand is. Tea i'
+  2019-06-22 vigilantesd: brush='Artesenia Romera 30mm Anniversary Brush 2 band Manchurian bulb Blonde Buffalo Horn' notes='[Saturday June 22, 2019 - Gourmand Day](https://imgur.com/a/chTtoPw)\nFor today’s Lather Games I decided I’d push the boundaries a bit of what gourmand is. Tea i'
+  2019-06-27 ChangoBat: brush='TurnNShave - First anniversary #10' notes='[June 27, 2019 - Vegan Day](https://imgur.com/siqHkpo)\n*\n*\n*\n*\n*\n*\nBig fan of the new soap base. This and Wholly Kaw&#39;s current Vegan base are top level IMO.'
+  2019-06-30 assistantpigkeeper: brush='Leo Frilot (Perfect Woodworks) TSM 5th anniversary Brush w/blood knot | 30/30' notes='Day 30: Dirty 30\n*\n*\n*\n*\n*\n*\nSo for this, our final day of the games, dedicated to dirty scents (including vetiver), and sponsor by the spooky nose /u/C_Bubbles'
+  2019-07-16 ChangoBat: brush='TurnNShave - First anniversary #10' notes='July 16, 2019**\nGot to use my new to me Dart today. I really like the weight and feel of the razor. Pretty good on the aggressive scale so far. Been using the G'
+  2019-07-21 ChangoBat: brush='TurnNShave - First anniversary #10' notes='July 21, 2019**\nOh no, water heater has failed me this morning. Cold shave. It&#39;s going to be a long day. Have to clean out my parents old house.'
+  2019-07-22 ChangoBat: brush='TurnNShave - First anniversary #10' notes='July 22, 2019**\nShaved last night. Hot water should be fixed tomorrow. Had a crazy day yesterday cleaning out my parents old house. Too much crap.'
+  2020-01-14 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Jan. 14, 2020**\nBeen trying to document my shaves a bit more. Really digging the R41 lately. Vespers is fantastic.'
+  2020-02-09 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Feb. 9, 2020**\nLate shave. Nice and relaxing.'
+  2020-02-12 spazztik88: brush='28mm Black Eagle 1st anniversary' notes='[**back to some faves**](https://www.instagram.com/p/B8ef18jnM1P/?igshid=1oa5gzkpe01jk)'
+  2020-06-25 ChangoBat: brush='TurnNShave - First anniversary #10' notes='[June 25, 2020 - Christmas in July…but in June](https://imgur.com/TxmH52F)**\nThrough the Woods is up there on my favorite Holiday Scents. Gingerbread and Forest'
+  2020-12-06 ChangoBat: brush='TurnNShave - First anniversary #10' notes='Dec. 5, 2020**\nIt&#39;s been a year since I used this. Latha is still a good soap base. Love the scent. Big fan of Fig. Cluster Fig, Souq, Summer Fig, etc.'
+  2021-03-21 intertextonics: brush='Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar' notes='March 21, 2021 - Sunday Shave: Noble Otter Lonestar**\nIts the first shave of the week and I decided to try out my new Noble Otter Lonestar set. I’ve been intere'
+  2021-04-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb' notes='[SotD - 4.7.2021](https://imgur.com/a/fyTbOgZ)**\nThis is my first time using the Hawk open comb. I was hoping that it would help with the lack of efficiency fro'
+  2021-05-05 ChangoBat: brush='TurnNShave - First anniversary #10' notes='May 5, 2021**\nI got bored and found a cheap clone razor on Amazon for $5. So I compared the head on this razor to my V3A since I originally thought it was just '
+  2021-06-10 ChangoBat: brush='TurnNShave - First anniversary #10' notes='[June 10, 2021 - C.R.E.A.M.](https://imgur.com/VVWT4Ti)**\nI&#39;ve been a big fan of CB from the early days of the 8oz tubs. I still have an 8oz of LPdlV and LM'
+  2021-09-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb' notes='[Sept. 7, 2021 - SotD](https://imgur.com/a/lEsRwWT)**\nI get mostly honey from this soap and not much raspberry. Smells good though so no complaints.'
+  2021-11-22 4423433523253313: brush='Omega/Badger & Blade Essential Boar (10th Anniversary)' notes='November 22, 2021**\nAnnoyingly, this is a good razor. A *really* good razor.'
+  2022-10-07 Environmental-Gap380: brush='Oumo Warhammer Passion 29mm Fan 5th Anniversary Special Edition' notes='[**October 7, 2022 - Orange You Glad It’s Friday?**](https://imgur.com/aO2v0PK)\nJust got the new brush as a 24th anniversary present. This knot is huge when it '
+  2022-10-26 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='October 26, 2022**\nTaking a break today, and got in a nice shave. Switched razors to the Pearl Blaze today. The razor is mild like the King C Gillette, but a li'
+  2022-10-27 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='October 27, 2022**\nCouldn’t think of a good clashing combination, so I went with a cold versus warm. Cannonball with its cooling agents is a hot weather, go to '
+  2022-10-31 Environmental-Gap380: brush='Oumo 29mm 5th Anniversary SE' notes='October 31, 2022 - Mammoth Ween**\nHappy Halloween! Still waiting to learn if the rain forecast is going to cancel the parade this evening. Today is the first ti'
+  2022-12-03 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Badger' notes='December 2, 2022**\nToday I got up and took my daughter to a swimming lesson. Afterwards, we went to a craft fair at the rec center. My daughter bought a present'
+  2022-12-05 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Badger' notes='December 5, 2022 - Mammoth Monday**\nI took a break to have a lunchtime shave. The House of Mammoth - Hygge is quickly becoming a favorite. I got out my huge fan'
+  2022-12-17 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Badger' notes='December 17th, 2022**\nI am still fighting this cold, but right now the medication has cleared my sinuses to the point I can smell the soap and splash again. I m'
+  2022-12-21 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Badger Fan' notes='December 21, 2022 - Noble Mammoth**\nI saw a similar shave yesterday, so had to try the combo. They really work great together. Taking my mom Xmas shopping in a '
+  2022-12-23 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 23rd, 2022**\nToday did the flip side of my Wednesday shave. These two Christmas themed scents play well together. As with Wednesday, the splash fragran'
+  2022-12-24 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 24th, 2022 - Santa’s On His Way**\nThe cold front hit us today. Temps are down in the teens (18F right now). Almost had to go out for some last minute g'
+  2022-12-31 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 31, 2022**\nHappy New Year! Seeing off the year with a shave tonight. Well at least 6 hours are left before 2023. Brought out the soap eater err big bru'
+  2023-01-07 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger' notes='January 7th, 2022**\nContinuing the samples this month, today it is one I’ve wanted to try for a while, Passiflora. I should have used a smaller brush today. Thi'
+  2023-01-14 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='January 14, 2022 - Otterday**\nThis morning I took my daughter to her second tennis lesson. I think she is the oldest in her group there. She’s almost 9 and is a'
+  2023-01-20 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='January 20, 2023**\nLazy day shave this evening. Decided to skip samples and grabbed Bell Ringer. I picked the big puffy brush to get tons of lather. It was a gr'
+  2023-01-28 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary' notes='January 28, 2023 - Otterday**\nBeen a busy day already and it is barely past noon. I got up to take my daughter to her tennis lesson. She just started this year.'
+  2023-02-06 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='February 6th, 2023 - Mammoth Monday**\nI waited until after dinner for today’s shave. Didn’t have any time this morning, and ran some errands at the end of the d'
+  2023-02-11 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='February 11th, 2023 - Otterday**\nSometimes the weekends feel busier than the work week. I had to get up and take my daughter to her tennis lesson. Then it was c'
+  2023-04-15 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger' notes='April 15, 2023 - Otterday**\nHappy Otterday everybody! I’m having a bit of a frustrating day today. Before taking my daughter to her tennis lesson, we were looki'
+  2023-04-17 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger' notes='April 17, 2023 - Mammoth Monday**\nWell back to work again, yet another Monday is upon us. Had very little scheduled to do, but ended up staying busy all day. Be'
+  2023-04-22 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger' notes='April 22, 2023 - Otterday**\nBusy Saturday with my daughter’s tennis lesson in the morning, we replaced our list passport photos, did some shopping, and had lunc'
+  2023-05-13 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='May 13, 2023 - Otterday**\nHappy Otterday everyone! Already been a busy day with taking my daughter to tennis. Then came hime to the cat coughing up a hairball o'
+  2023-05-15 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='May 15, 2023 - Mammoth Monday**\nContinuing the slow kill of Alive again. I actually saw a glimmer of the bottom after scooping tonight. Still undecided on Feath'
+  2023-06-01 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='June 1, 2023**\nAnother long day is dragging me down. My wife has had a return of her long Covid  symptoms that had mostly gone away last fall. There are some st'
+  2023-06-19 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='June 19, 2023 - Mammoth Monday**\nMuch better shave tonight. I didn’t push things and got better results. HoM as usual made a great lather with the Tusk base. Hy'
+  2023-07-13 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='[**July 13, 2023 - Hippy Hippy Shave**](https://imgur.com/PyNUx4s)\nToday’s theme:\nI went to a college that is a bastion of the modern hippy culture, CU Boulder.'
+  2023-09-02 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5Th Anniversary Fan' notes='Sep. 2, 2023 - Otterday**\nFirst DE shave in just over a month now felt really effortless to get bbs. I really enjoyed having my trusted Karve back in hand. I’m '
+  2023-09-08 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='Sep. 8, 2023**\nThankfully Friday made it here. This short week has felt twice as long. Tonight I decided I needed some aroma therapy with some Earl Grey tea. I '
+  2023-09-25 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='September 25, 2023 - Mammoth Monday**\nI think it has been a week since my last Weck shave. First two passes were ok, but I pushed things with a third pass. Spla'
+  2023-10-12 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='October 12, 2023**\nI didn’t deliberately try for the theme, but the name is a play on peaches and cream, so it’s theme adjacent. After seeing the announcement o'
+  2023-10-21 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='October 21, 2023 – Stirling Saturday**\nGreat Haverford scent, great Stirling lather, ok Schick shave. A combo of new blade and improved technique resulted in a '
+  2023-10-22 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="October 22, 2023 – Stirling Sunday**\nWhen I was a wee lad (five decades ago) English Leather was popular amongst my young adult cousins. I don't have much scent"
+  2023-10-27 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="October 27, 2023 – Noble Friday**\nI really enjoyed Noir et Vanille's scent and the lather delivered an easygoing BBS shave. The weekend is almost here!"
+  2023-11-11 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="November 11, 2023 – Stirling Saturday**\nRan back the Hawk and two shaves in I'm pleased with the state of my Hawk shaving technique. The D-503 smelled great and"
+  2023-11-12 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='November 13, 2023 – Mammoth Monday**\nTrying to apply what I learned yesterday; I broke out the Type I and focused on using a light touch. I was inconsistent wit'
+  2023-11-13 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='November 13, 2023 – Mammoth Monday**\nTrying to apply what I learned yesterday; I broke out the Type I and focused on using a light touch. I was inconsistent wit'
+  2023-11-20 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="November 20, 2023 – Mammoth Monday**\nThis is the 10th shave with the Oumo, and the gel tips just started their break in process. I didn't anticipate the knot sh"
+  2023-11-22 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="November 22, 2023 – I'm an Idiot Wednesday**\nI intended to load ~33% more soap than normal to compensate for the Oumo being in break-in lather hog mode (post-sh"
+  2023-11-23 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='November 23, 2023 – Thanksgiving Thursday**\nIt took a few detours, but my [LG23 prize](https://metapixl.com/p/AdWorried/633259983992285388) has arrived! Thank y'
+  2023-11-24 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='November 24, 2023 – Fougère Friday**\nI ran back the MM24 to continue working on my GEM technique. It was mostly a smooth ride, but I still need to work on my te'
+  2023-11-25 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='November 25, 2023 – Stirling Saturday**\nI have a follow-up check with the skid doc so I didn\'t want to risk a GEM mishap. The Hawk is fast becoming my "autopilo'
+  2023-12-10 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 10, 2023 – Holiday Spirit Sunday**\n*Bowl Lather; WTG/ATG/Cleanup Passes; DFS+ Result*\nMy old lathering technique did not suit the Oumo, so I broke it o'
+  2023-12-11 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 11, 2023 – Holiday Spirit/Mammoth Monday**\n*Bowl Lather; WTG/ATG/Cleanup Passes; BBS Result*\nFirst time using Voices and I like it. It may not be consi'
+  2023-12-12 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="December 12, 2023 – Holiday Spirit Tuesday**\n*Bowl Lather; WTG/ATG/Cleanup Passes; DFS Result*\nI was not very happy with today's shave. In the continued effort "
+  2023-12-13 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='*December 13, 2023 – Holiday Spirit Wednesday**\n*Face Lather; WTG/ATG/Cleanup Passes; DFS+ Result*\nI took a break from bowl-lathering and returned to my shaving'
+  2023-12-14 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="*December 14, 2023 – Holiday Spirit Thursday**\n*Face Lather; WTG/ATG/Cleanup Passes; DFS+ Result*\nMy nose took a day off, so I wasn't able to pick out Burgundy'"
+  2023-12-15 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='*December 15, 2023 – Holiday Spirit Friday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nEnjoyable scent, ok lather, descent shave, fantas'
+  2023-12-16 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='*December 16, 2023 – Holiday Spirit Saturday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nI was in a bit of a sour mood, so I broke out C'
+  2023-12-17 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='*December 17, 2023 – Holiday Spirit Sunday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nMy best face lather yet with the Oumo led to a th'
+  2023-12-18 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nI spent the weekend watching my son participate in a youth soccer tournament, which inspired m'
+  2023-12-18 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 18, 2023 - Mammoth Monday**\nWith the fragrance of the year post dropping on a Monday, I just had to use my choice of Rumble. Now I smell like a bit of '
+  2023-12-19 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; DFS Result*\nI'm now consistently face-building slick, protective lather with the Oumo and today was no exc"
+  2023-12-20 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="December 20, 2023 – Holiday Spirit Wednesday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; DFS Result*\nI really enjoyed Christmas Eve. I'm glad I got "
+  2023-12-20 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 20, 2023**\nI’m off work now until Jan. 2nd. Trying to figure out what to give my brother for his birthday tomorrow. Yeah, a bit late, but at least if I'
+  2023-12-21 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 21, 2023 – Holiday Spirit Thursday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nThe Oumo continues to be a lather hog and consid'
+  2023-12-22 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 22, 2023 – Holiday Spirit Friday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nI consistently get 5 ++ shaves out of a Platinum a'
+  2023-12-23 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 23, 2023 – Holiday Spirit Saturday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nI have a lengthy honey-do list to plow through, '
+  2023-12-23 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 23, 2023 - Merry Otterday**\nI actually shaved earlier, but forgot to post. My daughter really liked this scent. Having another holiday shave weekend.'
+  2023-12-24 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 2, 2023 – Christmas Eve Sunday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nAn absolutely fantastic shave. Myrrh & Tonka was a n'
+  2023-12-25 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 25, 2023 – Christmas Monday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; DFS+ Result*\nScent, lather, hardware & frag delivered a great shave'
+  2023-12-25 Environmental-Gap380: brush='Oumo Passion Warhammer 29mm 5th Anniversary Fan' notes='December 25, 2023**\nMerry Christmas! My daughter loved all her presents, now we are going to go see “Wonka”.'
+  2023-12-26 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 26, 2023 – Moosday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nNo frag burn issues, just slick, protective lather which led to '
+  2023-12-27 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 27, 2023 – Holiday Spirit Wednesday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nEffortless lather led to an efficient shave. Po'
+  2023-12-28 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="December 28, 2023 – Holiday Spirit Thursday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nIt's taken a while, but I believe I've finally f"
+  2023-12-29 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='December 29, 2023 – Holiday Spirit Thursday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nFantastic shave. I could get use to this! Happy '
+  2023-12-30 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="December 30, 2023 – Holiday Spirit Friday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; DFS Result*\nI'm about to take the family on a mini vacation to"
+  2024-01-03 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='January 03, 2024 – Sample Kill Wednesday!**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nIn 2023 I bought enough soap to last a lifetime, s'
+  2024-01-04 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="January 04, 2024 – Sample Kill Thursday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nI didn't have a soap which met today's theme since m"
+  2024-01-05 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes='January 05, 2024 – Sample Kill Friday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nParallel with my Sample Kill Project, I decided to kil'
+  2024-01-06 AdWorried2804: brush='Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot' notes="January 06, 2024 – Sample Kill Saturday**\n*Precision Load; Face Lather; WTG/ATG/Cleanup Passes; BBS Result*\nDidn't have a lot of time to shave so I broke out th"
+
+=== WWBW + anniversary: 16 rows ===
+authors: {'chillaxdude7': 2, 'iaregerard': 1, 'intertextonics': 3, 'InfernalInternal': 1, 'Aresmsu': 2, 'Terciel1976': 1, 'w3strnwrld': 1, 'sahenders': 1, 'gcgallant': 2, 'OnionMiasma': 1, 'Impressive_Donut114': 1}
+date range: 2019-05-03 -> 2024-10-25
+by year: {'2019': 2, '2021': 7, '2022': 2, '2023': 4, '2024': 1}
+  2019-05-03 chillaxdude7: brush='Custom Wildwest Brushworks “Blackbeard”' notes='Friday’s SOTD\n-\n-\n-\n-\nPost Shave** Barrister and Mann Seville Reserve\nWhat better way to start off the weekend than shaving with the almighty Seville! On a side'
+  2019-06-06 chillaxdude7: brush='Custom Wildwest Brushworks “Blackbeard”' notes='Lather Games Shave #6\n-\n-\n-\n-\nWith this D-Day shave, what other artisan to use than Strike Gold Shaving. Not a household artisan name in r/wetshaving but I have'
+  2021-02-17 iaregerard: brush='WWBW Milky Way 26mm B9a+' notes='[Feb. 17, 2021 - Anniversary](https://i.imgur.com/Ci8Nc9d.jpg)**\nTwo years ago yesterday, I got married. This shave although updated, can&#39;t really reflect m'
+  2021-03-21 intertextonics: brush='Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar' notes='March 21, 2021 - Sunday Shave: Noble Otter Lonestar**\nIts the first shave of the week and I decided to try out my new Noble Otter Lonestar set. I’ve been intere'
+  2021-03-23 InfernalInternal: brush='Wild West Brushworks Gila with 26mm Tuxedo knot' notes='[March 23, 2021 - Settantesimo LXX](https://imgur.com/a/0HiBiSZ)**\nAlways a good day to use some SV. I love the lather and feel of the aftershave. Hyping myself'
+  2021-04-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb' notes='[SotD - 4.7.2021](https://imgur.com/a/fyTbOgZ)**\nThis is my first time using the Hawk open comb. I was hoping that it would help with the lack of efficiency fro'
+  2021-06-19 Terciel1976: brush='Wild West Brushworks Milky Way with Fanchurian v8' notes='June 19, 2021 - Seville Saturday**\nIt&#39;s my anniversary and Seville is my wife&#39;s favorite. Some things aren&#39;t complicated.'
+  2021-09-07 Aresmsu: brush='Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb' notes='[Sept. 7, 2021 - SotD](https://imgur.com/a/lEsRwWT)**\nI get mostly honey from this soap and not much raspberry. Smells good though so no complaints.'
+  2021-10-07 w3strnwrld: brush='Wild West Brushworks Valley 26 mm Two Band Badger Fan' notes='October 7, 2021**\n-\n-\n-\n-\n-\nI\'m really enjoying this themed threads every Thursday. Coincidentally, this is 8 days shy of my 1 year "anniversary" with DE Shavin'
+  2022-03-03 intertextonics: brush='Wild West Brushworks - 26mm synthetic' notes='March 3, 2022 - Theme Thursday: USS-SpongeBob Appreciation**\nTodays theme is a celebration of USS-SpongeBob’s SOTD streak and asks us to shave with either an aq'
+  2022-11-01 sahenders: brush='Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot' notes="[Nov 1, 2022 - 💣 War 💣](https://i.imgur.com/13ikbbe.jpeg)**\nThe combination of Death and Damocles from yesterday's shave was very close to War. It traded the gu"
+  2023-03-01 intertextonics: brush='Wild West Brushworks' notes='Mar. 1, 2023**\nIt’s time for a headshave and since it’s the five year anniversary of u/rocketk455 bringing the wetshave world Summer Break Soaps, I couldn’t thi'
+  2023-09-07 gcgallant: brush=None notes='Today I shaved with Saponificio Varesino 70^th Anniversary. I used my Wild West Brushworks Deep Pearl 26mm badger brush and a Tanifuji Spalding 6/8" straight ra'
+  2023-09-12 OnionMiasma: brush='Wild West Brushworks "Nebula" 2 Band Badger 26mm' notes='[September 12, 2023 - Second Annual Shave Against Suicide](https://imgur.com/B9Oza5O)**\nThanks to everyone who has joined in. I’ll do a drawing later this week '
+  2023-09-16 gcgallant: brush='Wild West Brushworks Blue Space 26mm Cashmere' notes='[September 16, 2023](https://imgur.com/UAihvqr)**\n&nbsp;\n_2 passes.   Face lather.  Excellent shave._\nVery nice shave today. I enjoy having this Tanifuji in my '
+  2024-10-25 Impressive_Donut114: brush='Wild West Brushworks Hallows Maggard SHD 26mm' notes='[October 25, 2024 – Coffee and Cool](https://i.imgur.com/Axvq4cr.jpeg)**\nThese days I’m pretty simple when it comes to coffee. The one rule, it can’t sit in my '
+
+=== distinct 'anniversary' brush strings ===
+  94x 'Oumo Passion Warhammer 29mm 5th Anniversary Fan'
+  90x 'Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot'
+  34x 'RSWC anniversary brush with MiG knot 26 mm'
+  22x 'TurnNShave - First anniversary #10'
+  11x 'Omega B&B Boar - 10th Anniversary'
+  8x 'AuroraGrooming Mauricio w/ Oumo 5 Year Anniversary knot'
+  7x 'TurnNShave - First anniversary #10 26mm'
+  5x 'Aurora Grooming Mauricio w/ Oumo 5 Year Anniversary'
+  4x 'Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger'
+  3x 'Oumo Passion Warhammer 29mm 5th Anniversary Badger'
+  2x 'Artesenia Romera 30mm Anniversary Brush 2 band Manchurian bulb Blonde Buffalo Horn'
+  2x 'Oumo - Passion Warhammer 29mm 5th Anniversary Fan'
+  1x 'Omega &mdash; *B & B 10th Anniversary Boar'
+  1x 'Omega B&B LE Boar - 10th Anniversary'
+  1x 'Badger & Blade 40 Anniversary Boar'
+  1x 'Leo Frilot (Perfect Woodworks) TSM 5th anniversary Brush w/blood knot | 30/30'
+  1x '28mm Black Eagle 1st anniversary'
+  1x 'Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar'
+  1x 'Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb'
+  1x 'Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb'
+  1x 'Omega/Badger & Blade Essential Boar (10th Anniversary)'
+  1x 'Oumo Warhammer Passion 29mm Fan 5th Anniversary Special Edition'
+  1x 'Oumo 29mm 5th Anniversary SE'
+  1x 'Oumo Passion Warhammer 29mm 5th Anniversary Badger Fan'
+  1x 'Oumo Passion Warhammer 29mm 5th Anniversary'
+  1x 'Oumo Passion Warhammer 29mm 5Th Anniversary Fan'
+  1x 'Aurora Grooming w/ 5th Anniversary Oumo'
+  1x 'Rad Dinosaur Creations – ‘Mosasaur’ w/ 28mm Oumo 5^(th) Anniversary fan knot'
+  1x 'Sawdust Creation Studios – ‘Slurpee’ w/ 28mm Oumo 5^(th) Anniversary fan knot'
+  1x 'RSWC anniversary Brush with MiG knot and Highlander handle'
+  1x 'RSWC anniversary'
+
+=== 'creamsicle' brush rows: 126 ===
+authors: {'EavestheGiant': 24, 'BVsaPike': 3, 'RedMosquitoMM': 36, 'intertextonics': 3, 'Aresmsu': 3, 'wallygator88': 4, 'uselessgreggy': 4, 'Impressive_Donut114': 34, 'Ramjet615': 4, 'jrhunter25': 10, '[deleted]': 1}
+date range: 2018-01-17 -> 2025-03-30
+by year: {'2018': 23, '2020': 4, '2021': 37, '2022': 30, '2023': 14, '2024': 17, '2025': 1}
+distinct strings:
+  21x 'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger'
+  18x 'Wildwest Creamsicle 26mm Black Mag'
+  11x 'Wild West Brushworks “Creamsicle” 26mm Sweet Spot'
+  10x 'Wild West Brushworks Creamsicle 26mm 2BED'
+  10x 'Wild West Brushworks Creamsicle 2BED 26mm'
+  5x 'Wildwest Creamsicle 24mm Tuxedo'
+  4x 'Wild West Brushworks Orange Creamsicle 26mm 2BED'
+  4x 'Wild West Brushworks Orange Creamsicle'
+  4x 'Sawdust Creations Studio Creamsicle handle with a 26mm AP Shave Co Cashmere Synthetic knot'
+  3x 'Unknown Creamsicle 26mm SHD'
+  2x 'Declaration Grooming Orange Creamsicle B8 Jefferson'
+  2x 'Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger'
+  2x 'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot'
+  2x 'Wild West Brushworks  Creamsicle 2BED'
+  2x 'Declaration Grooming  Jefferson “Creamsicle” B15 SHD  Badger'
+  1x 'Declaration Grooming Orange Creamsicle B8 Jefferson | 7/30'
+  1x 'Wildwest Brushworks Creamsicle - 24mm black mag'
+  1x '[Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger](https://imgur.com/a/ByGtwdc)'
+  1x 'Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar'
+  1x 'Wild West Brushworks - Creamsicle - 26mm Shoat Boar Knot'
+  1x 'Wild West Brushworks “Creamsicle” 26mm SweetSpotBadger'
+  1x 'Wild West Brushworks - Creamsicle - 26mm shoat boar knot'
+  1x 'Wild West Brushworks - Anniversary Speci

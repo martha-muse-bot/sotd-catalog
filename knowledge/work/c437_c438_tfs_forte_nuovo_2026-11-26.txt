@@ -1,0 +1,83 @@
+TFS "Forte" / "Linea Intenso Nuovo" evidence note — learner run 2026-11-26 ~15:06 CST
+Resolves backlog (c4-narrow-437) and (c4-narrow-438); narrows (435) further.
+
+SOURCES
+- B&B 293626 (2012-05-23, Eric, firsthand) — BdF shop thread; (420) run.
+- B&B 310388 #17 (Eric, 2012-10-27) — TFS lineup post: "Cannella e Arancio Amaro" full name.
+- B&B 295082 "TFS hard soap?" (2013) — "Bergamotto Neroli Intenso" dure, available from June 15th (2013).
+- B&B 410011 "Tcheon Fung Sing" (published 2014-06-26) — Eric #12 (June 2014): "Since TFS have their
+  'Linea Intenso' line-up, they have the perfect scents to match soaps with preshaves (they are already
+  available in the bergamotto neroli forte, zagara e gelsomino forte and ginestra di taormina forte),
+  aftershavebalms (available in all scents) and soon to be released hard soaps." User #17 (last edited
+  2014-06-28) still lists "Tcheon Fung Sing - Canella Arancio Amara (Soft Soap)".
+- B&B 428466 "Is Tcheon Fung Sing hard soap disappearing?" (published 2014-10-25, updated 2014-10-27) —
+  #8 (thread starter): "So will all the scents in the Linea Intenso be sold as Forte? Is 'Forte' replacing
+  'Intenso?'" #9: BN hard soap ordered from BdiF "is the one labeled 'Forte'... hoarding it in screw-top
+  tins until I run out of my Intenso. Probably sometime during my proposed 2015 Total Restraint."
+  #10 (Eric): "US vendors already have the latest forte versions of the linea intenso, also in hard soaps."
+  #12 (Eric): "Crazy Sandalwood and Sottozero were added to the linea intenso, not too long ago... They
+  are already available in the US too." + "the as splashes may very well come out in 2015".
+- Wayback CDX barbieredifigaro.nl/tcheon-fung-sing-203356736 (collapse=digest, statuscode 200): 43 captures
+  2014-08-19 → 2026-04-20. Raw id_ reads (this run): 2014-08-19, 2015-01-09, 2015-03-15, 2016-03-19,
+  2017-02-12, 2018-02-23, 2018-04-28, 2019-08-25, 2021-01-26, 2023-01-27, 2024-05-18.
+- Live BdF TFS category page (bdf_tfs_cat_2026-11-26.html, fc run) — current structure.
+- supersafetyrazors.com TFS 80th Anniversary + RasoZero pages (search excerpts): TFS = Tcheon Fung Sing,
+  Turin, founded 1945 by Tcheon Fung Sing, Chinese master soap maker arrived Italy 1930.
+
+FINDINGS
+(437) "Intenso → Forte rename" — PREMISE CORRECTED, then resolved.
+  There was NO line rename Intenso → Forte. "Forte" is a strengthened-scent VERSION suffix applied to
+  the Linea Intenso scents; the line stayed "Linea Intenso" until the 2018–2019 split (see (438)).
+  - Forte pre-shaves exist by June 2014 (Eric, B&B 410011 #12: BN / Zagara / Ginestra "already available").
+  - Forte soaps + balms + hard soaps ("dure") exist by 2014-08-19 (BdF capture: "TFS Scheerzeep Arancio
+    Amaro Forte 150", "...dure"; balms BN/Ginestra/Tabacco Verde/Zagara "Forte"; "Linea Intenso Integrale"
+    combo = 5 soaps + 5 balms already listed).
+  - US vendors stocked Forte hard soaps by Oct 2014 (Eric, B&B 428466 #10; thread-starter #9 bought a
+    "Forte"-labeled BN hard puck from BdF).
+  - The June 2013 "Bergamotto Neroli Intenso" dure (B&B 295082) is the last pre-Forte naming sighting,
+    so the Forte-version launch bracket is (2013-06-15, 2014-06-26].
+  - "Cannella e" DROP: last sighting 2014-06-28 (B&B 410011 #17, "Canella Arancio Amara"); ZERO
+    "cannella" anywhere on the BdF TFS page by 2014-08-19 (full-page case-insensitive count = 0, incl.
+    the "Arancio Amaro Forte" soap/balm/dure/refill titles). Drop bracket (2014-06-28, 2014-08-19] —
+    it went with the Forte relaunch. Maker-side attribution: the Forte relaunch was maker-driven
+    (Eric: "US vendors already have the latest forte versions"), so the rename is maker-side with high
+    confidence; the jar-label verbatim (435) still needs a photo read — retailer titling is not a label
+    transcription.
+  - BdF copy on the current BN Forte soap: "De vernieuwde Bergamotto Neroli Forte 150 ml, met sterkere
+    geur en toegevoegde amandelolie" (the renewed BN Forte, stronger scent + added almond oil) — the
+    Forte version = stronger scent + sweet almond oil, matching the 2014 B&B note that Intenso soaps
+    "just have the added sweet almond oil and the heavier scent in comparison to the original hard soaps".
+(438) "Forte" vs "Linea Intenso Nuovo" — RESOLVED: the (438) premise is corrected the same way.
+  Forte is NOT a line; it is the product-level suffix on the ORIGINAL Intenso scents. The line-level
+  split is Originale vs Nuovo:
+  - Original line = "Linea Intenso" through 2018-04-28 (BdF capture: category "TFS Linea Intenso", no
+    Nuovo/Originale anywhere; "TFS Linea Intenso Plus" combo also present since at least 2017-02-12).
+  - By 2019-08-25 the split exists: categories "TFS Linea Intenso Nuovo" + "TFS Linea Intenso Originale".
+    Split bracket (2018-04-28, 2019-08-25].
+  - Nuovo = FOUR scents (BdF copy, verbatim on the Mandarino Tachibana aftershave: "Tcheon Fung Sing
+    heeft een nieuwe lijn intenso uitgebracht, waarbinnen 4 verschillende geuren en per..."): Bergamotto
+    Neroli (new version, aftershave + cologne 2019–2021), Mandarino Tachibana, Rabarbaro Italiano,
+    Tabacum Crepito. Nuovo products carry NO "Forte" suffix.
+  - Originale = the original line retrospectively renamed: the five Forte scents (BN, Zagara e Gelsomino,
+    Tabacco Verde, Arancio Amaro, Ginestra di Taormina) + Crazy Sandalwood / Sottozero context (2014
+    additions to the Intenso line per Eric #12; "pre e dopo Rz alle 6!" = six preshaves incl. Crazy
+    Sandalwood). Current BdF Originale listing is down to the "Linea Intenso Originale" soap + Combi
+    ("nu de laatste serie verkrijgbaar" — now the last series available) — the line is in sell-through.
+  - Nuovo BN aftershave + cologne present 2019-08-25 and 2021-01-26, ABSENT by 2023-01-27 (delist
+    bracket (2021-01-26, 2023-01-27]); Nuovo soaps exist only for Rabarbaro Italiano + Tabacum Crepito
+    (125 ml, 2023 capture; Tabacum only by 2024-05-18) — no Nuovo BN soap, no Nuovo Mandarino soap seen.
+  - Catalog rule: "Forte" on a TFS string = the post-2014 strengthened version of an Originale scent;
+    "Linea Intenso Nuovo" strings are the four-scent new line, never fold Nuovo BN into Originale BN
+    Forte. The (432) Arancio Amaro fold rule stands (short form = Cannella shortening, Forte-era name).
+
+NEW NARROW LEADS
+- (c4-narrow-439) Nuovo soap launch/delist brackets: when did Rabarbaro Italiano + Tabacum Crepito
+  soaps launch (between 2019-08-25 and 2023-01-27), and when did the Rabarbaro soap delist (between
+  2023-01-27 and 2024-05-18)? BdF captures in the gap (2021-01-26 shows no Nuovo soaps — check
+  2022-01-20 / 2022-07-04 captures) would pin it.
+- (c4-narrow-440) TFS "Linea Intenso Plus" combo — contents + dates (first seen 2017-02-12; "Alle 6
+  preshaves" — is Plus the six-preshave bundle, distinct from Integrale's 5+5?).
+- (c4-narrow-441) TFS current lines beyond BdF: "Mattino / Pomeriggio / Sera" small-tub series
+  ("De nieuwe serie van TFS") + "Forti Sensazioni 70" + "One Shot" LE EdT — launch dates + dataset
+  strings? (One Shot EdT already on BdF by 2017-02-12 as "De nieuwste geur van TFS, beperkte oplage".)
+- (435) still open: TFS Cannella jar-label verbatim (photo read / live-browser route only now).

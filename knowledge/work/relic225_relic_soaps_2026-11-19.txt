@@ -1,0 +1,118 @@
+# Run 2026-11-19 ~03:06 CST — (c4-narrow-225) Relic Soaps brand; (c4-narrow-224) FG launch capture; (c4-narrow-223) Cheshire bracket; Spice 2024-06-24 narrowing
+Evidence note — learner run, knowledge/work/relic225_relic_soaps_2026-11-19.txt
+
+## (c4-narrow-225) Relic Soaps — RESOLVED (brand mapped)
+Sources (all fetched this run, saved in knowledge/work/):
+- relic225_home.html — relicsoaps.com homepage, live curl 2026-11-19 (69,811 B)
+- relic225_aleppo_product.html — relicsoaps.com/aleppo-soap, live (62,812 B)
+- relic225_norseviking.html — relicsoaps.com/norse-viking, live (44,383 B)
+- relic225_dispatches.html — relicsoaps.com/dispatches, live (69,554 B)
+- relic225_aleppo_live.html — B&M Aleppo page curl (404 on /products/aleppo-soap; the
+  810 KB 404 body embeds the full product JSON — handle is hand-body-soap-aleppo-soap)
+- Wayback CDX relicsoaps.com* (domain-wide, collapse=urlkey): earliest capture
+  2026-06-06 (aleppo page + dispatches); homepage first captured 2026-06-18.
+- Dataset census (sotd_*_full.json, 241,408 rows): zero hits for "relic soap",
+  "relic soaps", "norse viking", "halliday". Catalog DB (catalog.db, all tables):
+  zero "relic" hits.
+
+ESTABLISHED facts (maker site, live 2026-11-19):
+- Relic Soaps — "Handcrafted Aleppo & Botanical Soaps for Sensitive Skin". Ships
+  from a workshop in Eau Claire, Wisconsin. Founder J. Halliday ("founder &
+  reluctant cartographer"). Claims "Established MMXIX" (2019) on the homepage.
+- Model: curator/importer, NOT a manufacturer. "We travel. We pay the maker."
+  Sources traditional soaps seasonally, one bar at a time, small batches
+  (400–600 bars), no palm/sulfates/parabens/synthetic fragrance; free US shipping
+  over $60; 30-day money-back up to $30. Socials: instagram.com/relicsoaps,
+  tiktok @relicsoaps, x.com/relicsoaps. Shopify store.
+- Origin story (maker's own field note): founder's grandfather's shaving brush
+  from Trieste + a cake of olive soap carried home from Aleppo in 1962 — the
+  brand's founding memory is wet-shaving-adjacent.
+- Nº 01 Aleppo: 20% laurel berry oil, olive oil, hot-process, hand-cut, cured
+  TWO YEARS in stone vaults; 5¼ oz, $11 on relicsoaps.com. Maker copy: family
+  workshop carrying the Aleppo recipe across the Syrian border into southern
+  Turkey. B&M sells the SAME bar as "Relic Soaps: Aleppo Soap" (handle
+  hand-body-soap-aleppo-soap; created 2026-07-14, published 2026-09-24;
+  $10.99, SKU BS-Aleppo, inventory 19, available:true in the bu snapshot;
+  "Net Wt. 5.3 oz, Made in Turkey"). B&M is the retailer; brand of record =
+  Relic Soaps. Only ONE Relic product on the B&M store.
+- Nº 02 Norse Viking: Vesterålen, Norway (65.68° N) — made by "a self-described
+  volve" (a völva/seeress) from old recipes, foraged berries/herbs; six bars
+  (Crowberry, Lingonberry, Blueberry, Cloudberry, Angelica, Juniper); $18/4 oz
+  per bar, all six $100; Batch 003 "landing mid summer".
+- Nº 03 Apache: "in conversation with the Mescalero", Sierra Blanca Mountains,
+  New Mexico (31.88° N); desert sage/juniper/yucca root/mesquite smoke;
+  mid-late 2026, waitlist only, $ TBD / 4.2 oz.
+- Dispatches: 9 field notes (Aleppo, Westfjords, Salon-de-Provence, Nagano,
+  High Atlas, Sierra Blanca, Mount Lebanon, Nunavut, Dundas Ontario) + workshop
+  notes. The workshop notes carry the line "Re-angled from older essays as we
+  sunset our earlier shop" — the current site is a relaunch; the earlier shop's
+  form is unpinned (new lead 227).
+- Dataset presence: ZERO. No SOTD string names Relic Soaps, Norse Viking, or
+  Halliday anywhere in 241,408 rows; no catalog entries exist. The B&M Aleppo
+  listing is the brand's only catalog touchpoint. No Relic entry is owed until
+  dataset strings appear — future-use watcher only.
+
+LEAD (single-source, maker-stated only):
+- "Established MMXIX" (2019): the domain's entire Wayback history starts
+  2026-06-06 — no pre-June-2026 capture of any relicsoaps.com URL exists.
+  A 2019 founding is NOT disproven (prior shop may have been Etsy/another
+  domain/market stalls — the "sunset our earlier shop" line supports a prior
+  incarnation), but it is unverified. Do NOT cite 2019 as established; cite
+  "site live since June 2026; maker claims est. 2019".
+
+## (c4-narrow-224) FG launch capture — RESOLVED
+- Wayback id_ read SUCCEEDED this run (HTTP 200, 739,895 B; saved
+  relic225_fg_20250709.html): Fougère Gothique Hand & Body, capture
+  2025-07-09 12:46:00 (11 days after creation 2025-06-28). INCI tail ends
+  "Coconut Milk" (12 hits; the 6 lowercase "goat milk powder" hits are fossil
+  body copy). LAUNCHED IN COCONUT — the capture confirms the 01:06 run's
+  live-INCI + creation-date inference. (224) CLOSED.
+- Data point for (c4-narrow-226): the FG metafield INCI (JSON-escaped in the
+  capture) already uses PLAIN "Coconut Milk" in July 2025 — consistent with
+  the 2024-09-13 → 2024-11-03 botanical→plain wording change, but it does not
+  pin whether the wording change marks a metafield migration. (226) stays open.
+
+## (c4-narrow-223) Cheshire bracket — RESOLVED as NEGATIVE-PREMISE
+- The 2024-12-10 capture DOES NOT EXIST. Wayback 20241210094947id_ returns
+  302 → 20250119153656 (the next capture). CDX 2024-09-01 → 2025-02-01
+  (no collapse, statuscode 200): exactly TWO captures — 2024-09-13 (goat)
+  and 2025-01-19 (coconut). The hb221 note's "2024-12-10 read 429'd" was a
+  bot-block page on a nonexistent timestamp — the 429 masked the nonexistence.
+  Bracket stands (2024-09-13, 2025-01-19]; no Wayback narrowing is possible.
+  (223) CLOSED. METHOD: a 429/bot-block on a Wayback timestamp proves nothing
+  about the capture's existence — always re-check CDX before logging a retry.
+
+## Spice 2024-06-24 capture — bracket NARROWED (222-sibling)
+- Wayback id_ read SUCCEEDED (HTTP 200, 332,693 B; saved
+  relic225_spice_20240624.html): INCI tail ends "Goat Milk Powder" (6 hits).
+  Spice was still GOAT on 2024-06-24. Goat→coconut bracket narrows from
+  (2023-04-02, 2024-11-03] to (2024-06-24, 2024-11-03].
+- (c4-narrow-222) Spice LAUNCH formula stays OPEN: CDX 2022-01-01 → 2023-05-01
+  (collapse=digest): exactly ONE capture, 2023-04-02 — no launch-window capture
+  exists; maker announcement / label photo only.
+
+## Watches (suffix bu, bt→bu programmatic diff)
+- ZERO flips across all seven stores. B&M 86/57, CL 12/12, BlackShip 66/55,
+  BattleBros 11/10, HoM 67/64, NA 1,302/652, Maggard 3,167/2,536. All 26 bu
+  files verified present, all HTTP 200, no 429s on the fetch (15s spacing).
+- (c4-narrow-220): FG + LGC Hand & Body STILL sold out in bu (both False) —
+  out since the Nov 18 ~23:06 run (bs); one-week test not yet met.
+- (c4-narrow-181): zero "seaforth" hits in HoM bu (67 products).
+- (c4-narrow-152): zero deodorant/lip-balm handles in B&M bu (86 products).
+- CL wind-down (e): 12 products, same four TBD titles, all variants
+  available:true, $70/2 oz (samples $4). No change.
+- B&M Aleppo: available:true, $10.99, in bu (confirms the live-page read).
+- B&M balm census 10, 8 avail; Sessions soaps all sold out, Kanno splash sold
+  out, other 3 splashes avail; Hua 12; newest created 2026-10-16. Black Ship
+  latest created 2026-06-14. Battle Brothers Non US $16.20 listed, zero
+  BattleSisters. HoM Tusk 19 variants, Mull all sold out, Sonder/K2 absent,
+  Snippid 0. NA Figarose splash $27 avail / soap sold out, Samhain splash sold
+  out, B&M Hand & Body (NA vegan) 11. Maggard 3,167.
+- v32 (c4-narrow-27) / Black Tide beard (c4-narrow-88) not re-run: dataset
+  unchanged, prior counts stand (4 genuine v32 brush rows; 0 Black Tide beard
+  rows).
+
+## Notes-mining slice ≥ 2026-11-17
+- Dataset unchanged (241,408 rows, max thread_date 2026-11-17); the slice is
+  identical to the 21:06/23:06/01:06 runs' slice (44 rows, 0 pattern hits).
+  Next slice ≥ 2026-11-17.

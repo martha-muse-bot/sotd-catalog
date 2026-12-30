@@ -1,0 +1,107 @@
+EVIDENCE NOTE — Run 2026-12-24 ~10:06 EST — (782) FYP re-check + (792) later-photo read [catalog]
+Thread: backlog (782) Rad Dinosaur "Ribbed FYP" expansion (oldest open item of the
+PBJ/FYP/RSC trio, Dec 15) + (792) snoo-ting's later FYP photos for a second angle
+or listing name. Census + photo reads + Etsy/Wayback/web re-checks.
+
+SOURCES
+- Full-corpus census: sotd_2016–2026_full.json via sotd_20*_full.json glob,
+  242,991 rows, max thread_date 2026-12-20. Script c1089_census.py, output
+  c1089_census.txt, snoo-ting rows JSON c1089_snooting_fyp_rows.json.
+- Photos read visually (downloaded from media.wetshav.ing):
+  fyp_2026-09-13.jpg (2026-09-13 row), fyp_2026-12-10.jpg (2026-12-10 row),
+  fyp_2026-03-01.jpg (downloaded, not re-read — Feb 28 first-use photo already
+  read Dec 15); enlarged base-coin crops fyp_coin_2026-12-10.jpg,
+  fyp_coin_2026-09-13.jpg. Prior read: fyp_brush_snooting_2026-02-28.jpg (Dec 15).
+- Etsy shop read live via browser.open, crawled 2026-12-24 15:10 UTC:
+  etsy.com/shop/RadDinosaurCreations (reviews only, 5.0 (50)).
+- Wayback CDX (curl, 2026-12-24): etsy.com/shop/RadDinosaurCreations, from=2026
+  -> [] (empty); collapse=digest all-time -> same 4 captures as Dec 18
+  (20250714202123, 20250916043351, 20250917102723, 20251211163531).
+  Files cdx_etsy_rdc_2026.json, cdx_etsy_rdc_all.json.
+- Web searches 2026-12-24: "Rad Dinosaur" FYP shaving brush; snoo-ting
+  "Ribbed FYP" brush; Priusaurus "Rad Dinosaur" custom brush ribbed teal
+  resin; Priusaurus FYP reddit wetshaving; raddinosaurcreations instagram
+  FYP brush — all zero FYP hits.
+- Standing watches: B&M / CL / WWBW / Stirling products.json, curl, 2026-12-24
+  ~10:15 EST, saved watches/bm_products.json, cl_products.json,
+  wwbw_products.json, st_p1.json. Note: Stirling 403s on a Mozilla UA today;
+  default curl UA returns 200 (805,056 bytes, 250 products p1).
+
+FINDINGS
+1. Census re-verified, UNCHANGED: exactly 23 brush-field FYP rows, ALL
+   snoo-ting, 2026-02-28 -> 2026-12-10; ZERO new rows Dec 11-20; ZERO second
+   author. Two string forms: short 'Rad Dinosaur Creations "Ribbed FYP" -
+   High Mountain Rex Silvertip 26mm Badger' x14; long form (maker repeated
+   before the knot name) x9. Every row carries a media.wetshav.ing photo URL.
+2. Any-field "FYP" = 45 rows, but 22 are imgur-URL-substring FALSE POSITIVES
+   (image IDs containing "fyp": 0ewFypJ, FYPpnHd, cFYpH, wfypVtZ, efYpUVJ,
+   3FypVrJ, LWp3fyp, fYpjFSf, KJFYPcd, etc.) — never cite 45; the genuine
+   count is 23 brush-field rows.
+3. (792) RESOLVED — later photos read, NO listing name, medallion identified:
+   - 2026-09-13 and 2026-12-10 photos show the SAME brush: teal/blue-green
+     marbled ribbed resin handle, footed base, silvertip knot with dark band
+     (knot visibly fuller/bloomed by Dec — normal break-in, not a re-knot).
+   - Enlarged base crop (Dec 10): the footed base carries a round inset
+     medallion with a dinosaur silhouette and rim lettering — NO "FYP" text,
+     NO listing name anywhere on the handle.
+   - The medallion is BRASS — corroborated by the Aug 22, 2026 Etsy review:
+     "the brass medallion on the base is a beautiful detail" (reviewer "K",
+     Nate responded Aug 22, 2026). RDC house detail, ESTABLISHED: Nate sets
+     a brass dino medallion into his handle bases.
+4. snoo-ting context: 869 total rows; zero "fyp" / zero "rad dino" in his
+   notes; 33 "priusaurus" notes are @-tags, not narration; 2 "custom" notes
+   are unrelated (Chisel & Hound rows). His RDC handles: Nebulagance 97,
+   Stardust 71, Ribbed FYP 23, Trench Line 15 — FYP is one of four RDC
+   handles he owns; first-use note (2026-02-28) is the only brush narration
+   ("first shave with this new brush... knot much softer than my other
+   badgers"). No gloss of FYP anywhere in 869 rows.
+5. Etsy re-read 2026-12-24: shop live, 5.0 (50 reviews), reviews through
+   Aug 22, 2026; text fetch surfaces REVIEWS ONLY, no listings — no FYP
+   listing. Etsy leg of (789) re-confirmed exhausted via text fetch.
+   SIDE FIND — (795) Enigma: an Etsy buyer review (Nate responded May 22,
+   2026) names the Enigma handle: "When I first saw the Enigma it reminded
+   me of Barney (fitting for the brand) and those paper cups from the 90s."
+   Enigma is a REAL RDC handle name, maker-channel attested (buyer + maker
+   response). Dataset rows still ZERO — (795) stays open as a first-string
+   watch; Blue Skys still zero rows (commissioned milk-glass handle, djudge).
+6. Wayback: NO 2026 captures of the Etsy shop page (CDX []); latest capture
+   Dec 11, 2025 — predates the FYP brush's first dataset use (Feb 28, 2026).
+   Wayback route for an FYP listing is exhausted (nothing to capture).
+7. Web: five search rounds, zero FYP hits. Nate's IG is unindexed for FYP;
+   the IG leg of (789) remains live-browser-only.
+8. (782) VERDICT — STILL UNEXPANDED, all text routes exhausted. FYP stays a
+   lead-grade handle colorway name (Ribbed = form, photo-confirmed; FYP =
+   the colorway name, pattern-consistent with Nate's evocative naming).
+   "For You Page" (TikTok) is a GUESS, never cite. Remaining routes: maker's
+   IG (live-browser job) or asking Nate / a future snoo-ting gloss. New
+   narrow lead (1089).
+
+WATCHES
+- (478) B&M NO CHANGE: 90 products / 43 available (same as Dec 24 04:06/08:06).
+- (e) CL NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all variants available:true.
+- WWBW NO CHANGE: 118 products / 2 available (Bronze Spring $80, Gokopelli $65).
+- Stirling p1 fetched (250 products); no diff run — count-only spot check.
+- (1027)/(1019): no new dataset pull (max 2026-12-20, unchanged) — B17 Magic
+  Hour still 1 row; B19 still zero, per prior runs.
+
+BACKLOG CHANGES
+- 1 resolved: (792) later FYP photos (answered — same brush, brass dino
+  medallion, no listing name).
+- (782) narrowed: expansion unpinned, all text routes exhausted; remaining
+  routes are live-browser IG / maker contact only.
+- (795) updated: Enigma now maker-channel attested (Etsy review, Nate
+  response May 22, 2026); still zero dataset rows — watch continues.
+- 1 new narrow lead: (1089) FYP expansion — maker IG live-browser read, or
+  Nate's drop-post / a future snoo-ting gloss.
+- (789) Etsy leg re-confirmed exhausted; IG leg still open (live browser).
+
+CATALOG GUIDANCE
+- "Ribbed FYP" = ONE single-author RDC handle (snoo-ting, 23 rows); handle
+  colorway name, knot = RDC High Mountain Rex Silvertip 26mm (house knot,
+  established Dec 15). No handle entry owed (single-author, (791) negative).
+  Never auto-apply "FYP" — bare "FYP" outside an RDC string is a TikTok/URL
+  false positive.
+- RDC brass base medallion is a house detail (established): a "brass
+  medallion on the base" in an RDC review/photo is Nate's maker mark, not a
+  separate product.

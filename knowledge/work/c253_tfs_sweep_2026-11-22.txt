@@ -1,0 +1,221 @@
+# (c4-narrow-253) TFS soap/cream label-split sweep — evidence note 2026-11-22
+
+Thread: sweep ALL TFS scents for soap-vs-cream label splits (same-SKU double
+labels?), following (248) which resolved YOLO that way. Created 2026-11-20
+~01:06 run; pulled 2026-11-22 ~11:06.
+
+## Dataset census (full corpus, 241,569 rows, max thread_date 2026-11-21)
+Script: knowledge/work/c253_tfs_census.py; output: c253_tfs_census_out.txt.
+- 276 field hits, 129 distinct strings, years 2016–2026 (peak 2025: 50).
+- Cream-form strings exist for exactly FIVE scent clusters:
+  1. YOLO — 'Tcheon Fung Sing - YOLO - Cream' x5 (Tondere, 2022–2023) — (248) RESOLVED.
+  2. Purissima — 'Tcheon Fung Sing - Purissima - Cream' x4 (anchovie7468) +
+     'Tcheon Fung Sing Crema Purissima Per Barba' x32+3+2 (same author cluster,
+     2025) — 'crema per barba' is the Italian label name, not a cream format.
+  3. Classic Almond — 'Tcheon Fung Sing- Classic Almond cream.' x1
+     (socialkittielynx, 2024-07-03) + 'TFS** - **Classic Almond' x1.
+  4. Traditional Almond — 'Tcheon Fung Sing (TFS) – Traditional Almond -
+     Shaving Cream (in bowl)' x1 (Sensitive-Jump-3041, 2022-09-15).
+  5. Rasozero Barbacco — 'Tcheon Fung Sing (TFS) – Rasozero Barbacco –
+     Shaving’Cream (in bowl)' x3 (Sensitive-Jump-3041, 2022-09–10).
+- Every other TFS scent string is soap-form. No cream-form strings for
+  Kathmandu, Dracaris, Tabacco Verde, Granducato Toscano, Bergamotto Neroli,
+  Mandarino Tachibana, Ginestra di Taormina, Zagara & Gelsomino, Cannella
+  Arancio Amaro, Sweet Orange, diVino, Mastro Miche, Vecchia Torino, etc.
+- Other TFS-adjacent strings in the census (not soap/cream):
+  - 'Mondial (TFS) Crema Bergamotto Neroli' x3 (poster attributes Mondial to TFS).
+  - 'Figaro Red (TFS Barbe Rosse; same as Razorock Classic)' x1; 'Figaro
+    Monsieur "Fruits" ( made by Tcheon Fung Sing)' x1.
+  - 'Abbate y la Mantia - Crumiro Soap | Abbate y la Mantia's original TFS
+    formula isn't bad...' x1 (firsthand: Abbate's ORIGINAL formula was TFS).
+  - 'TFS - NASA Marte' aftershave x5; 'TFS Assoluto 72 Primavere AS' x2;
+    'TFS Witch Hazel' aftershave x7+; 'TFS - Vecchia Torino EdT' fragrance x1.
+  - 'TFS - 80 Years Anniversary' x1 (geneaut, 2026-08-07) = TESC '80th
+    Anniversary Shaving Soap 150ml' (2025, 80th year of the 1945 founding).
+  - 'TFS - Red - Soap' x17 + 'TFS Red Croap' x3 + 'TFS Red' x2 +
+    'Tcheon Fung Sing - TFS Red' x3 + 'TFS Ciotola Rossa' x1 + 'TFS Red
+    (Almond)' x2 — all anchovie7468 (2025), all the red-bowl almond.
+  - 'TFS - original shave soap.' x8 + variants x7+ — same author's red bowl.
+  - 'Tcheon Fung Sing TORINO Red Puck' x1 (anchovie7468, 2024-12-22) — same.
+  - 'Tcheon Fung Sing - Barber Soap' x4 (Eructate, 2022–2024) — the 1000ml
+    barber size? Unpinned; likely the red-bowl almond in barber format.
+  - 'Tcheon Fung Sing - Sweet Orange (yellow tub)' x1 — confirms Ciotola
+    Gialla = Sweet Orange.
+
+## Catalog state (catalog.db, 2026-11-22; 26 TFS-ish rows incl. 1 false positive)
+Verified soap entries: Crema Purissima per Barba, Yolo, Kathmandu, Rasozero
+Pelli Delicate, Farinik. Corroborated: Granducato Toscano, 80 Years
+Anniversary. Unverified clusters incl. classic-almond-cream (1 row),
+tfs-traditional-almond-shaving-cream-in-bowl (1 row),
+tfs-rasozero-barbacco-shaving-cream-in-bowl (3 rows), barber-soap,
+torino-red-puck, rabarbaro-italiano, tabacco-verde, sweet-orange (+yellow-tub
+twin), ginestra-di-taormina (+'do' misspelling twin), mastro-miche-15-30,
+vecchia-torino, italian-fern (soap + aftershave twins), lagara-gelsomino
+(misspelling of Zagara), linea-intenso-zagara-gelsomino-forte-sample-repack.
+NO catalog entry for diVino (2 rows), Dracaris (10 rows), Tabacco Verde as a
+verified entry (unverified only), or Barbacco.
+
+Verified Purissima entry ALREADY carries the aliases: 'TFS** - **Classic
+Almond', 'TFS - Red - Soap', 'TFS Red', 'TFS Red Croap', 'TFS Red (Almond)',
+'Ciotola Rossa', 'Tcheon Fung Sing Ciotola Rossa', 'Tcheon Fung Sing -
+Purissima - Cream', 'TFS original.', 'TFS- Original', 'TFS - Original Soap.',
+'TFS - original shave soap.', 'TFS - Original shave soap.', 'TFS- original
+shave soap.', 'TFS- Original shave soap.', 'Tcheon Fung Sing TORINO Soap',
+'HC&C – Tcheon Fung Sing – Crema Purissima per Barba', 'Tcheon Fung Sing
+soap', 'Tcheon Fung Sing TFS', 'TFS Torrino'. Its evidence ALREADY shows the
+double label: safetyrazors.com.au 'Ciotola Rossa Shaving Soap 125ml' (photo:
+red bowl, lid embossed 'TCHEON FUNG SING / CREMA PURISSIMA PER BARBA /
+conf. 125ML / TORINO / dal 1945') vs shavingtime.co.uk 'TFS Shaving Cream
+Purissima Per Barba - Classic Almond Scent 125ml'.
+
+## Web findings (2026-11-22)
+1. Sharpologist, 'Tcheon Fung Sing Classic Almond Shave Soap Review'
+   (https://sharpologist.com/tcheon-fung-sing-classic-almond-shave-soap-a-nutty-experience/):
+   'Classic Almond Shave Soap (sometimes listed by vendors as Ciotola Rossa –
+   literally Red Bowl – or, somewhat inaccurately, Torino...) has been around
+   since the late 1940's.' Sold in a 125ml red plastic tub; 'quite soft,
+   putting it squarely in the "croap" (somewhere between a cream and a harder
+   soap) consistency'. Ingredients: Stearic Acid, Aqua, Cocos Nucifera Oil,
+   KOH, NaOH, Parfum, Potassium Carbonate. Founder history: born China, moved
+   to Italy 1930, interned in WWII refugee camp, married Italian woman,
+   started Turin company; daughter Gabriella Tcheon, now niece Paola Barile;
+   original scents almond/sandalwood/tobacco.
+2. HairMaker.gr Mandorla page
+   (https://hairmaker.gr/en/artisan-shaving-soap/1647-tcheon-fung-sing-mandorla-shaving-soap-125gr-8004214000018.html,
+   read verbatim 2026-11-22): maker-text Ciotola system — 'Ciotola Rossa'
+   (bitter almond; the 1000ml has 'a bitter almond stronger cream' and is the
+   barber's favourite); 'Ciotola Blu' (Sandalo, Oriental); 'Ciotola Gialla'
+   (citrus: sweet orange + lime); 'Ciotola verde' (menthol crystals,
+   Eucalyptus globulus, balsamic notes). Also: 'Our handicraft manufacturing
+   processes let us produce some dedicated productions for the companies that
+   want personalized products' (private-label confirmation, maker-side).
+   Same page calls the product 'shaving soap' in the title and 'shaving cream'
+   in the body copy — the split lives inside ONE retailer's page.
+   HairMaker's Shaving Creams category lists 'Shaving Cream Yolo Tcheon Fung
+   Sing 150ml' (cream label) while TESC lists the same 150ml tub as soap.
+3. TESC TFS brand page
+   (https://www.theenglishshavingcompany.com/en_us/shop-by-brand/tcheon-fung-sing.html):
+   15 products, ALL titled 'Shaving Soap': Soap Opera Credenal, YOLO, Domino
+   P-671, Sera, Mattino, Pomeriggio, Kathmandu, Stupefacente, 80th
+   Anniversary, Calypso, 'Annuendo' Mastro Miche, Ciotola Rossa (125ml) +
+   Rasozero Sensitive Skin / Refreshing / Protective (125ml). No 'Classic
+   Almond' or 'Traditional Almond' listing — Ciotola Rossa IS the almond.
+4. Rasozero Barbacco is REAL (pre-2019 trio): B&B PIF thread 601888 p.6
+   (2021-01-31): 'Soap: Tcheon Fung Sing Rasozero Barbacco'; B&B Agrumella
+   thread 565589: 'I have all three rasozeros... the spiffero and the
+   tobacco... I will get Barbacco next... Barbacco smells like a marshmallow.
+   They claim that the scent is tobacco'; 'I guess you could get Razorock
+   classic and compare it to figaro red or the tfs red traditional.'
+   Original trio = Spiffero (mint/eucalyptus), Agrumella (lemon), Barbacco
+   (tobacco). Relaunch (discontinued 2019, reborn with new formulas/
+   fragrances/packaging per Super Safety Razors) = Sensitive Skin (Pelli
+   Delicate), Refreshing (Rinfrescante, citrus+menthol, green), Protective
+   (Protettivo, anise/licorice). Relaunch names are NOT the old names; do
+   NOT fold Barbacco into Pelli Delicate.
+5. 'Traditional Almond': ZERO web attestation of a distinct product (exact-
+   phrase search 2026-11-22). Only support for the fold: B&B 'tfs red
+   traditional' (Agrumella thread) + the dataset string shares author and
+   '(in bowl)' title format with the Barbacco strings (retailer-title copy).
+   The '(in bowl)' retailer itself is unpinned (exact-phrase search
+   noise-only). Verdict: author-scoped alias to Purissima, never a product.
+6. TFS-made brands (community-consensus, multiple independent B&B
+   attestations + maker-side private-label copy above):
+   - RazoRock La Famiglia line (soaps + aftershave balms) made by TFS,
+     branded RazoRock for North America (B&B 288827 #1: 'The new line of
+     Soaps that RazoRock is bringing to market are the Tcheon Fung Sing
+     Soaps. They are being made by TFS and branded with the RazoRock label
+     for the North American market.'; B&B 310388: 'It's only the RazoRock La
+     Famiglia line... which are made by TFS.'; B&B 565589: 'It resembles
+     Razorock because it essentially is the same thing. Tcheon fung sing
+     makes lots of Razorock stuff.').
+   - Mondial / Antica Barberia Mondial: 'The same TFS soap is sold under the
+     Mondial label, I believe' (B&B 598070); 'The Mondial soft soap/cream is
+     the Tcheon Fung Sing I referenced. Rebranded.' (B&B 639572); 'Several
+     years ago Mondial soaps were always produced by TFS' (B&B 666091).
+     Caveat: one poster rates Mondial Tabacco Verde's performance below TFS
+     TV despite the same scent — same-scent equivalence is scent-by-scent,
+     not blanket; do NOT fold Mondial entries into TFS entries on brand
+     alone.
+   - Abbate y la Mantia ORIGINAL formula was TFS (dataset firsthand note +
+     B&B 595365: TFS produces 'both branded TFS and for other brands
+     (Razorock, Abbate Y La Mantia and many others)').
+   - Matador: 'Matador is just Tcheon Fung Sing' (B&B 412569, single claim)
+     — LEAD only.
+   - Figaro: dataset 'Figaro Red (TFS Barbe Rosse; same as Razorock
+     Classic)' + 'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)' —
+     LEAD (single poster each); Figaro is an Italian Barber house brand per
+     community lore, needs a second source.
+7. Linea Intenso 'Dure' hard soaps: B&B 289693 p.2 — 'Bergamotto Neroli
+   Dure, a hard soap instead of the croap we all know. It has the same scent
+   as the croap but much more subdued'; also Cuore di Lavanda + Sandalo
+   Boise in Dure form. Dataset: ZERO 'Dure' strings — preventive note only.
+8. diVino: B&B 561844 — 'TFS has developed an exclusive formula using
+   grapeseed oil and refined coconut oil... first shaving soap with
+   grapeseed oil... fruity and floral notes of almonds and honey on a base
+   of precious woods'; founder won Gold Medal for shaving products, first
+   Turin fair, Oct 7, 1951; grand-daughter Paola Barile runs the operation.
+   Dataset strings link dambiro.de product page. NO catalog entry — owed.
+9. vshod sitemap lists TFS Farinik + TFS Hercules shaving soaps 150ml.
+   Hercules: zero dataset strings; retail-only note.
+10. TFS 'LE Pelli Sensibili' (almond, sensitive, WCS ~2012, B&B 386262):
+    lead — same as Rasozero Pelli Delicate, or an earlier sensitive almond?
+    Different eras; do NOT fold without evidence.
+11. Leisureguy snippet ('This Tcheon Fung Sing shaving cream (quite firm)
+    is not in the same league as their soap...') — which SKU is unpinned
+    from the snippet; residual lead, possibly the 1000ml barber cream.
+
+## Verdicts [catalog]
+- SWEEP VERDICT: the TFS soap/cream split is a RETAILER-LABEL split on the
+  same Italian soft-soap (croap) SKU, never two products — confirmed for
+  YOLO (248) and Purissima, and the mechanism (croap texture + 'crema per
+  barba' Italian naming) generalizes across the line. NO cream-form sibling
+  is owed for ANY TFS scent. Validators: never create a cream entry on
+  'Cream'/'cream' label wording alone for TFS; fold cream-form strings into
+  the soap entry.
+- Classic Almond cluster (unverified, 1 row socialkittielynx 2024): FOLD
+  into verified soap/tcheon-fung-sing-crema-purissima-per-barba — Classic
+  Almond IS Purissima (Sharpologist + shavingtime evidence already on the
+  entry). The 'TFS** - **Classic Almond' alias is already there; the
+  socialkittielynx string is the only unaliased form.
+- Traditional Almond cluster (unverified, 1 row Sensitive-Jump-3041 2022):
+  FOLD into verified Purissima as an author-scoped alias — no distinct
+  product exists; 'traditional' attaches to the red almond in community use.
+- Rasozero Barbacco cluster (unverified, 3 rows, 1 author, 2022): GENUINE
+  pre-2019 Rasozero scent (tobacco, 'smells like a marshmallow'), entry
+  OWED on retailer/label primary evidence (B&B firsthand use is community
+  attestation, not primary). Do NOT fold into Rasozero Pelli Delicate —
+  different scent, different era (pre-2019 trio vs 2019 relaunch).
+- diVino: entry OWED (2 dataset rows; B&B review thread + dambiro.de
+  retailer listing as evidence routes).
+- Sweet Orange / Sweet Orange (yellow tub): SAME product (Ciotola Gialla),
+  merge the two unverified clusters.
+- 'TFS - 80 Years Anniversary' = TESC '80th Anniversary Shaving Soap
+  150ml' — corroborated entry's naming confirmed; no action.
+- Ciotola color system (established, retailer copy of maker text): Rossa =
+  bitter almond (Purissima); Blu = Sandalo; Gialla = sweet orange + lime;
+  Verde = menthol/eucalyptus. Bowl color is a SCENT code, never a product
+  name on its own — bare 'Ciotola Rossa' folds to Purissima (already an
+  alias); a future bare 'Ciotola Blu/Gialla/Verde' folds to the mapped scent.
+- TFS-made brands: RazoRock La Famiglia, Mondial/Antica Barberia, Abbate
+  original formula — manufacture attributes, never brand folds.
+
+## New narrow leads spun off
+- (312) Leisureguy's 'TFS shaving cream (quite firm)' — which SKU (1000ml
+  barber cream?); read the full post.
+- (313) Ciotola Verde identity — is it Sottozero Forte (HairMaker lists
+  'Tcheon Fung Sing Sottozero Forte Shaving Soap Menthol 150gr')? One
+  retailer/maker confirmation wanted; never conflate with Tabacco Verde.
+- (314) TFS LE Pelli Sensibili (WCS ~2012) vs Rasozero Pelli Delicate —
+  same product renamed, or two sensitive almonds? Era check.
+- (315) 'TFS - Barber Soap' (Eructate x4, 2022–2024) — the 1000ml barber
+  size of the red almond, or a distinct barber product? Label photo wanted.
+- (316) Figaro as a TFS-made house brand — second source (Italian Barber
+  copy or maker statement) before recording as established.
+- (317) Matador = TFS — single B&B claim; second source wanted.
+- (318) TFS Hercules (vshod listing) — any dataset string ever? zero in
+  this census; watch-only.
+- (319) Mastro Miche line map (Zihuatanejo, Annuendo, Artiglio...) — TFS
+  sub-line or separate brand? The catalog's mastro-miche-15-30 entry id
+  carries a price fragment ('15/30') — validator hygiene note.
+- (320) '(in bowl)' retailer — which retailer titles TFS products 'Shaving
+  Cream (in bowl)'? Sensitive-Jump-3041's two strings are the only trace.

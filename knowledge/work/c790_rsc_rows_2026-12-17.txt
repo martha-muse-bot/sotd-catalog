@@ -1,0 +1,139 @@
+total rows: 242870
+RSC rows: 3
+
+{
+ "author": "Greyzer",
+ "comment_id": null,
+ "created_utc": 1502362193,
+ "thread_id": "6srwu0",
+ "thread_title": "Thursday SOTD Thread - Aug 10, 2017",
+ "thread_date": "2017-08-10",
+ "razor": "Feather AS-D2",
+ "blade": "Feather",
+ "blade_uses": 6,
+ "brush": "Mühle STF 21mm in faux horn",
+ "soap": "The Real Shaving Co Moisturising Shave^2 Cream",
+ "preshave": "Warm Shower and Marseille Soap",
+ "aftershave": null,
+ "fragrance": "Boss Bottled",
+ "bowl": null,
+ "rating": null,
+ "notes": "-\n-\n-\n-\n-\nAfter:** Thayers Alcohol Free Unscented Witch Hazel Toner\nAnother One Bites The Dust! Finally the RSC-cream is finished.\nNext up in my killing-off Quest is a stick of Palmolive, grated in a bowl.\nI've been trying to reduce the number of colognes too, but my wife bought me a huge bottle of Boss Bottled.\nI wonder if her loathing of the Knize Ten I bought has anything to do with that...",
+ "other": null
+}
+---
+{
+ "author": "Greyzer",
+ "comment_id": null,
+ "created_utc": 1502803911,
+ "thread_id": "6tstbr",
+ "thread_title": "Tuesday SOTD Thread - Aug 15, 2017",
+ "thread_date": "2017-08-15",
+ "razor": "Feather AS-D2",
+ "blade": "Feather",
+ "blade_uses": 2,
+ "brush": "Mühle STF 21mm in faux horn",
+ "soap": "Palmolive Shave Stick grated in a bowl",
+ "preshave": "Warm Shower and Marseille Soap",
+ "aftershave": null,
+ "fragrance": "Boss Bottled",
+ "bowl": null,
+ "rating": null,
+ "notes": "-\n-\n-\n-\n-\nAfter:** Thayers Alcohol Free Unscented Witch Hazel Toner\nI think I underloaded the Palmolive a bit, the lather didn't give as much protection as I'd like.\nThe soap itself can best be described as adequate. The smell is very boring even compared to my RSC cream, but the lather is perfectly acceptable. I never planned to buy it, but acquired it when I forgot my soap on holiday in Germany. It was 85 cent if I remember correctly.\nI think I'll use it up before going to the next soap on my Kill-List.",
+ "other": null
+}
+---
+{
+ "author": "expoqeteer",
+ "comment_id": null,
+ "created_utc": 1793490731,
+ "thread_id": "1xk2iar",
+ "thread_title": "Saturday Lather Games SOTD Thread - Oct 31, 2026",
+ "thread_date": "2026-10-31",
+ "razor": "GEM - Micromatic Open Comb",
+ "blade": "Accutec Pro GEM",
+ "blade_uses": 15,
+ "brush": "RSC - \"The Traveler\" - 26 mm AP Shave Co G5C | RSC - \"On the Road Again\" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, a 21 mm Simpson Sovereign, and most recently a Mühle Aluminum Travel brush with a 21 mm STF knot.  I've also traveled with a full-size 26 mm boar brush.  The full-size boar was nice to shave with but too big for travel.  The Mühle travel brush was a nice size for traveling but just too small to get a nice shave with.",
+ "soap": "Barrister and Mann - Season of the Witch",
+ "preshave": "Maggard - Pre-Shave Oil",
+ "aftershave": "Barrister and Mann - Season of the Witch aftershave splash | Thayers - Unscented Facial Toner | Zingari Man - Unscented aftershave balm",
+ "fragrance": "None",
+ "bowl": null,
+ "rating": null,
+ "notes": "Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg)\n*Season of the Witch from Barrister and Mann was not only marked specifically for Halloween, with a cauldron and a witch's broom brush, but it also has spooky labeling and artwork.  Theme achieved.*\n*He's given up on trying to pair a fragrance with Season of the Witch.  Nothing he's tried has really worked out for him.  So he's not even making an attempt at FoF today (so sad).*\n*The brushes are the star of this SOTD, though.  I was inspirational for the creation of one brush, but I'll let him tell the story of the brushes and how they came to be.*\nThanks, Red.\nThe first brush is \"[On the Road Again](https://imgur.com/a/on-road-again-IN4GuaX)\" and was inspired directly by Red.  It's made up entirely of LEGO pieces from my childhood that my parents saved and that spent many years in their attic followed by a number of years in my attic.  I recently brought it down to see what I've got and maybe remake some of Red's old LEGO space sets (I went nuts over the space sets when I was a kid and I thought it might make him happy to be home again).  I ended up putting a bunch of LEGO wheels and wheel parts on an axle, and this is what I ended up with.  The 25 mm Mühle STF knot fit perfectly in the wheel hub on the top.  The whole assembly is a little flexible and a bit wobbly, but it lathered quite well as long as I held the brush mostly by the top-most gold-colored wheel rim.  The STF knot is a bit floppy when not constrained by a ferrule, but it was *very* soft.\nThe second brush is a brush that I've been working on for several months.  I've tried traveling with several different\nThus was born a crazy idea (and one of the motivations for getting a 3D printer) — I would design and print a brush in which the knot collapses into its own handle like the Mühle, but also accepts full-size 26 or 28 mm knots.  After [twenty-two iterations](https://i.imgur.com/jExMuGc.mp4), [The Traveler](https://i.imgur.com/kgt3iK3.mp4) was created.  Give the knot a quarter turn and it comes out of the top of the handle.  Remove the bottom cap, align the knot with the slots in the bottom of the handle, and slide it into the brush handle.  Put the cap back on and you're ready to travel!\nSince it's a full-size 26 mm knot, it lathers perfectly.  I can't wait to take it on my next trip.  The only oddity is the hollow handle is unusually lightweight.  It takes a bit of getting used to after shaving with heavier solid resin brushes for so long.\nThis is our first Later Games and it's been a blast.  We've enjoyed hearing about all the craziness and we hope that some of you have enjoyed reading our posts as much as we've enjoyed writing them.\n*Catch you on the flipside*\n🪒 Happy *Cosmic* Shaves! 🚀\n\\~ Red & Expoqeteer\nP.S. Note to the djudges: if having two brushes DQs us for the special challenge, then please just consider \"The Traveler\" as our official \"Make a Brush\" entry and forget you ever read about the other one.  🙂\nETA: Almost forgot - they wanted me to show you [their Halloween costumes](https://i.imgur.com/eN8gP3S.jpeg)",
+ "other": {
+  "Tags": [
+   "$ROTY $discord"
+  ]
+ }
+}
+---
+
+expoqeteer rows: 451
+{
+ "author": "expoqeteer",
+ "comment_id": null,
+ "created_utc": 1784406839,
+ "thread_id": "1uznp58",
+ "thread_title": "Saturday SOTD Thread - Jul 18, 2026",
+ "thread_date": "2026-07-18",
+ "razor": "GEM - Micromatic Open Comb (MMOC)",
+ "blade": "Accutec Pro - GEM",
+ "blade_uses": 19,
+ "brush": "BM3DC - The Traveler / 25 mm Mühle STF",
+ "soap": "Barrister and Mann - Seville",
+ "preshave": "Maggard Razors - pre-shave oil",
+ "aftershave": "Thayers - Unscented Facial Toner, Hâttric - Classic aftershave splash",
+ "fragrance": null,
+ "bowl": null,
+ "rating": null,
+ "notes": "Saturday 18 July 2026** — Join us July, Day 18: Seville\n🪒 Happy Shaves! 🪒\n$discord",
+ "other": null
+}
+---
+{
+ "author": "expoqeteer",
+ "comment_id": null,
+ "created_utc": 1784506497,
+ "thread_id": "1v0hcvx",
+ "thread_title": "Sunday SOTD Thread - Jul 19, 2026",
+ "thread_date": "2026-07-19",
+ "razor": "GEM - Micromatic Open Comb (MMOC)",
+ "blade": "Accutec Pro - GEM",
+ "blade_uses": 20,
+ "brush": "BM3DC - The Traveler / 25 mm Mühle STF",
+ "soap": "Spearhead - Seaforth! Black Watch",
+ "preshave": "Maggard Razors - pre-shave oil",
+ "aftershave": "Thayers - Unscented Facial Toner, Shulton - Old Spice Burley",
+ "fragrance": null,
+ "bowl": null,
+ "rating": null,
+ "notes": "Sunday 19 July 2026** — Join us July, Day 19: Black Watch\nI think the GEM blade is hitting that phase where the performance begins to fall off, but it should mellow out over the next couple of shaves. Or at least that's what happened last time I used a GEM blade for this long. We'll see...\n🪒 Happy Shaves! 🪒\n$discord",
+ "other": null
+}
+---
+{
+ "author": "expoqeteer",
+ "comment_id": null,
+ "created_utc": 1793490731,
+ "thread_id": "1xk2iar",
+ "thread_title": "Saturday Lather Games SOTD Thread - Oct 31, 2026",
+ "thread_date": "2026-10-31",
+ "razor": "GEM - Micromatic Open Comb",
+ "blade": "Accutec Pro GEM",
+ "blade_uses": 15,
+ "brush": "RSC - \"The Traveler\" - 26 mm AP Shave Co G5C | RSC - \"On the Road Again\" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, a 21 mm Simpson Sovereign, and most recently a Mühle Aluminum Travel brush with a 21 mm STF knot.  I've also traveled with a full-size 26 mm boar brush.  The full-size boar was nice to shave with but too big for travel.  The Mühle travel brush was a nice size for traveling but just too small to get a nice shave with.",
+ "soap": "Barrister and Mann - Season of the Witch",
+ "preshave": "Maggard - Pre-Shave Oil",
+ "aftershave": "Barrister and Mann - Season of the Witch aftershave splash | Thayers - Unscented Facial Toner | Zingari Man - Unscented aftershave balm",
+ "fragrance": "None",
+ "bowl": null,
+ "rating": null,
+ "notes": "Saturday 31 October 2026 - EOLG-1: [All Hallows Eve](https://i.imgur.com/qgeWbhI.jpeg)\n*Season of the Witch from Barrister and Mann was not only marked specifically for Halloween, with a cauldron and a witch's broom brush, but it also has spooky labeling and artwork.  Theme achieved.*\n*He's given up on trying to pair a fragrance with Season of the Witch.  Nothing he's tried has really worked out for him.  So he's not even making an attempt at FoF today (so sad).*\n*The brushes are the star of this SOTD, though.  I was inspirational for the creation of one brush, but I'll let him tell the story of the brushes and how they came to be.*\nThanks, Red.\nThe first brush is \"[On the Road Again](https://imgur.com/a/on-road-again-IN4GuaX)\" and was inspired directly by Red.  It's made up entirely of LEGO pieces from my childhood that my parents saved and that spent many years in their attic followed by a number of years in my attic.  I recently brought it down to see what I've got and maybe remake some of Red's old LEGO space sets (I went nuts over the space sets when I was a kid and I thought it might make him happy to be home again).  I ended up putting a bunch of LEGO wheels and wheel parts on an axle, and this is what I ended up with.  The 25 mm Mühle STF knot fit perfectly in the wheel hub on the top.  The whole assembly is a little flexible and a bit wobbly, but it lathered quite well as long as I held the brush mostly by the top-most gold-colored wheel rim.  The STF knot is a bit floppy when not constrained by a ferrule, but it was *very* soft.\nThe second brush is a brush that I've been working on for several months.  I've tried traveling with several different\nThus was born a crazy idea (and one of the motivations for getting a 3D printer) — I would design and print a brush in which the knot collapses into its own handle like the Mühle, but also accepts full-size 26 or 28 mm knots.  After [twenty-two iterations](https://i.imgur.com/jExMuGc.mp4), [The Traveler](https://i.imgur.com/kgt3iK3.mp4) was created.  Give the knot a quarter turn and it comes out of the top of the handle.  Remove the bottom cap, align the knot with the slots in the bottom of the handle, and slide it into the brush handle.  Put the cap back on and you're ready to travel!\nSince it's a full-size 26 mm knot, it lathers perfectly.  I can't wait to take it on my next trip.  The only oddity is the hollow handle is unusually lightweight.  It takes a bit of getting used to after shaving with heavier solid resin brushes for so long.\nThis is our first Later Games and it's been a blast.  We've enjoyed hearing about all the craziness and we hope that some of you have enjoyed reading our posts as much as we've enjoyed writing them.\n*Catch you on the flipside*\n🪒 Happy *Cosmic* Shaves! 🚀\n\\~ Red & Expoqeteer\nP.S. Note to the djudges: if having two brushes DQs us for the special challenge, then please just consider \"The Traveler\" as our official \"Make a Brush\" entry and forget you ever read about the other one.  🙂\nETA: Almost forgot - they wanted me to show you [their Halloween costumes](https://i.imgur.com/eN8gP3S.jpeg)",
+ "other": {
+  "Tags": [
+   "$ROTY $discord"
+  ]
+ }
+}
+---

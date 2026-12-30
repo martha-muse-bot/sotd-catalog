@@ -1,0 +1,75 @@
+== (220) FG + LGC Hand & Body one-weel test — NOT YET DUE (due 2026-11-25 ~23:06); state in el: ==
+  B&M Hand & Body products: 13
+    hand-body-soap-aleppo-soap | Relic Soaps: Aleppo Soap | avail True | pub 2026-09-24T11:15:23-04:00
+    hand-body-soap-bay-rum | Hand & Body Soap: Bay Rum | avail True | pub 2026-07-07T08:48:42-04:00
+    hand-body-soap-cologne-russe | Hand & Body Soap: Cologne Russe | avail False | pub 2026-07-07T08:48:22-04:00
+    hand-body-soap-the-full-measure-of-man | Hand & Body Soap: The Full Measure of Man | avail False | pub 2026-07-07T08:48:01-04:00
+    hand-body-soap-lavanille | Hand & Body Soap: Lavanille | avail False | pub 2026-07-07T08:47:44-04:00
+    hand-body-soap-le-grand-chypre | Hand & Body Soap: Le Grand Chypre | avail False | pub 2026-07-07T08:47:26-04:00
+    hand-body-soap-fougere-gothique | Hand & Body Soap: Fougère Gothique | avail False | pub 2026-07-07T08:47:08-04:00
+    hand-body-soap-muire-wood | Hand & Body Soap: Mûir(e) Wood | avail False | pub 2023-03-15T23:30:35-04:00
+    hand-body-soap-cheshire | Hand & Body Soap: Cheshire | avail True | pub 2022-04-12T11:39:13-04:00
+    hand-body-soap-barristers-reserve-spice | Hand & Body Soap: Spice | avail True | pub 2022-01-28T11:18:05-05:00
+    hand-body-soap-barristers-reserve-waves | Hand & Body Soap: Waves | avail True | pub 2021-02-12T11:36:23-05:00
+    hand-body-soap-barristers-reserve-lavender | Hand & Body Soap: Lavender | avail True | pub 2020-05-25T12:00:01-04:00
+    hand-body-soap-seville | Hand & Body Soap: Seville | avail True | pub 2020-05-25T12:00:01-04:00
+  B&M FG / LGC / Lavanille handles: 18
+    fougere-gothique-aftershave-splash | Fougère Gothique Aftershave Splash | avail True | pub 2026-11-18T10:40:48-05:00
+    lavanille-tallow-shaving-soap-essential-oil-fragrance-oil | Lavanille Shaving Soap | avail True | pub 2026-11-09T12:22:51-05:00
+    lavanille-aftershave | Lavanille Aftershave Splash | avail True | pub 2026-11-09T12:19:59-05:00
+    le-grand-chypre-limited-edition-alcohol-aftershave-splash | Le Grand Chypre Aftershave Splash | avail True | pub 2026-11-09T12:18:44-05:00
+    shaving-soap-sample-le-grand-chypre | Shaving Soap Sample: Le Grand Chypre | avail False | pub 2026-07-07T08:54:02-04:00
+    shaving-soap-sample-lavanille | Shaving Soap Sample: Lavanille | avail True | pub 2026-07-07T08:53:34-04:00
+    shaving-soap-sample-fougere-gothique | Shaving Soap Sample: Fougère Gothique | avail False | pub 2026-07-07T08:53:12-04:00
+    le-grand-chypre-eau-de-toilette-50-ml | Le Grand Chypre Eau de Toilette, 50 ml | avail False | pub 2026-07-07T08:52:33-04:00
+    lavanille-eau-de-toilette-50-ml | Lavanille Eau de Toilette, 50 ml | avail False | pub 2026-07-07T08:50:09-04:00
+    hand-body-soap-lavanille | Hand & Body Soap: Lavanille | avail False | pub 2026-07-07T08:47:44-04:00
+    hand-body-soap-le-grand-chypre | Hand & Body Soap: Le Grand Chypre | avail False | pub 2026-07-07T08:47:26-04:00
+    hand-body-soap-fougere-gothique | Hand & Body Soap: Fougère Gothique | avail False | pub 2026-07-07T08:47:08-04:00
+    le-grand-chypre-aftershave-balm | Le Grand Chypre Aftershave Balm | avail False | pub 2026-07-07T08:45:00-04:00
+    lavanille-aftershave-balm | Lavanille Aftershave Balm | avail False | pub 2026-07-07T08:44:31-04:00
+    fougere-gothique-aftershave-balm | Fougère Gothique Aftershave Balm | avail False | pub 2026-07-07T08:42:51-04:00
+    le-grand-chypre-special-edition-shaving-soap | Le Grand Chypre Shaving Soap | avail False | pub 2026-07-07T08:40:36-04:00
+    fougere-gothique-shaving-soap | Fougère Gothique Shaving Soap | avail False | pub 2026-07-07T08:39:50-04:00
+    fougere-gothique-eau-de-parfum | Fougère Gothique Eau de Parfum | avail False | pub 2025-12-27T10:45:15-05:00
+== (235) Lavanille ==
+  B&M Lavanille: 6
+    lavanille-tallow-shaving-soap-essential-oil-fragrance-oil | Lavanille Shaving Soap | avail True | pub 2026-11-09T12:22:51-05:00
+    lavanille-aftershave | Lavanille Aftershave Splash | avail True | pub 2026-11-09T12:19:59-05:00
+    shaving-soap-sample-lavanille | Shaving Soap Sample: Lavanille | avail True | pub 2026-07-07T08:53:34-04:00
+    lavanille-eau-de-toilette-50-ml | Lavanille Eau de Toilette, 50 ml | avail False | pub 2026-07-07T08:50:09-04:00
+    hand-body-soap-lavanille | Hand & Body Soap: Lavanille | avail False | pub 2026-07-07T08:47:44-04:00
+    lavanille-aftershave-balm | Lavanille Aftershave Balm | avail False | pub 2026-07-07T08:44:31-04:00
+== (239) FG splash / FMM HB sold out ==
+  B&M Fougere Gothique: 6
+    fougere-gothique-aftershave-splash | Fougère Gothique Aftershave Splash | avail True | pub 2026-11-18T10:40:48-05:00
+    shaving-soap-sample-fougere-gothique | Shaving Soap Sample: Fougère Gothique | avail False | pub 2026-07-07T08:53:12-04:00
+    hand-body-soap-fougere-gothique | Hand & Body Soap: Fougère Gothique | avail False | pub 2026-07-07T08:47:08-04:00
+    fougere-gothique-aftershave-balm | Fougère Gothique Aftershave Balm | avail False | pub 2026-07-07T08:42:51-04:00
+    fougere-gothique-shaving-soap | Fougère Gothique Shaving Soap | avail False | pub 2026-07-07T08:39:50-04:00
+    fougere-gothique-eau-de-parfum | Fougère Gothique Eau de Parfum | avail False | pub 2025-12-27T10:45:15-05:00
+  B&M Fougere Mammoth / FMM: 0
+== (259) LAV HB False ==
+  B&M Lavender Hand & Body: 1
+    hand-body-soap-barristers-reserve-lavender | Hand & Body Soap: Lavender | avail True | pub 2020-05-25T12:00:01-04:00
+== (303) HoM Sonder ==
+  HoM Sonder: 2
+    sonder-soap | Sonder shaving soap (2025) | avail True | pub 2026-11-21T16:56:12-05:00
+    sonder-edp | Sonder eau de parfum (2025) | avail True | pub 2025-07-27T13:07:03-04:00
+== (274) Merkur 46C absent from Maggard ==
+  Maggard Merkur 46C: 0
+   (count of merkur handles overall: 23 )
+== (181) Seaforth zero in HoM ==
+  HoM Seaforth: 0
+== (152) deo/lip zero in B&M ==
+  B&M deodorant / lip: 0
+== (359) Black Ship endgame ==
+   Black Ship el: 63 products / 54 avail; latest created: 2026-11-24T23:25:45-05:00
+  Black Ship Final-title items: 1
+    black-32lber-cannon-handle-only | Black 32lber Cannon Handle Only – Final Inventory | avail True | pub 2026-06-12T01:33:41-04:00
+== (374) Almost Heaven re-launch watch ==
+   Dataset unchanged this run (241,663 rows, max thread_date 2026-11-23) -> zero AH uses still.
+== (379) TBS mystery gift — verdict due after Nov 28, 2026 ==
+  TBS mystery gift: 1
+    black-friday-mystery-gift | Black Friday Mystery Free Gift | avail True | pub 2026-11-24T13:48:52+00:00
+   TBS el: 214/159, no change vs ei.

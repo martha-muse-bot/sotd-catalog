@@ -1,0 +1,19 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 638 -> 637
+   FLIP: ('henson-aluminum-al13-jet-black-medium-safety-razor-1714777989851', 'AVAIL True->False', False)
+Maggard: 3158 -> 3151 products, avail 2515 -> 2512
+   FLIP: ('barrister-and-mann-bay-rum-hand-and-body-soap-4-75oz', 'AVAIL True->False', False)
+   FLIP: ('chiseled-face-blackfern-artisan-eau-de-parfum-50ml', 'DELISTED', False)
+   FLIP: ('chiseled-face-cedar-and-spice-artisan-aftershave-balm-4oz', 'DELISTED', False)
+   FLIP: ('chiseled-face-cedar-and-spice-artisan-eau-de-parfum-50ml', 'DELISTED', False)
+   FLIP: ('chiseled-face-cedar-and-spice-tallow-shaving-soap-4oz', 'DELISTED', False)
+   FLIP: ('chiseled-face-guy-noir-aftershave-splash-100ml', 'DELISTED', False)
+   FLIP: ('chiseled-face-santa-paula-aftershave-splash-100ml', 'DELISTED', False)
+   FLIP: ('stirling-soap-co-triumph-aftershave-balm-4oz', 'AVAIL True->False', False)
+   FLIP: ('the-sudsy-soapery-pine-and-cedar-artisan-tallow-shaving-soap-5-5oz', 'AVAIL True->False', False)
+   FLIP: ('wholly-kaw-cedrati-artisan-aftershave-toner-4oz', 'DELISTED', False)
+HoM seaforth hits: []

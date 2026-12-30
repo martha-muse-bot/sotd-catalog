@@ -1,0 +1,27 @@
+Watch diff — ex (2026-11-26 ~03:06) -> ey (2026-11-26 ~05:06)
+All stores ew -> ex (both full sets).
+
+== B&M (ex->ey) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ex->ey) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ex->ey) ==  old 72/64 avail  ->  new 72/64 avail
+  NO CHANGE
+
+== Battle Brothers (ex->ey) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ex->ey) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ex->ey) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (ex->ey) ==  old 1302/630 avail  ->  new 1302/630 avail
+  NO CHANGE
+
+== Maggard (ex->ey) ==  old 3132/2479 avail  ->  new 3132/2479 avail
+  NO CHANGE
+

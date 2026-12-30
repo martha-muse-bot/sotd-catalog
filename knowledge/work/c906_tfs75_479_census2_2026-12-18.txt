@@ -1,0 +1,11 @@
+TFS 75 rows: 1
+  75 | sotd_2021_full.json 2021-10-29 Maffaxxx | soap=TFS 75° witch hazel & oak WTG, rice starch baby powder ATG | AS=rice starch baby powder | frag=Cella cologne | notes=Oct. 29, 2021
+&#x200B;
+So after all the advices and informations I collected yesterday from all of you (so kind, really)
+TFS 80 rows: 1
+  80 | sotd_2026_full.json 2026-08-07 geneaut | soap=TFS - 80 Years Anniversary | AS=TOBS - Sandalwood | Thayers - Milky Toner | Stirling - Frost Drops | frag=None | notes=7 Aug 2026**
+That was my first use of the TFS 80, and the scent really opened up on lathering. I think I am going to enj
+TFS 75-bare product-field rows: 1
+  75-bare | sotd_2021_full.json 2021-10-29 Maffaxxx | soap=TFS 75° witch hazel & oak WTG, rice starch baby powder ATG | AS=rice starch baby powder | frag=Cella cologne
+TFS 80-bare product-field rows: 1
+  80-bare | sotd_2026_full.json 2026-08-07 geneaut | soap=TFS - 80 Years Anniversary | AS=TOBS - Sandalwood | Thayers - Milky Toner | Stirling - Frost Drops | frag=None

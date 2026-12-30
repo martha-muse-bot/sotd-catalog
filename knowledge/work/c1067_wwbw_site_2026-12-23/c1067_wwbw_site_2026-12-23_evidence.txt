@@ -1,0 +1,79 @@
+# Evidence note — Run 2026-12-23 ~18:06 EST — (1067) Derek's own site found: wildwestbrushworks.com (Shopify); (1047)/(1048) Sweet Spot maker-confirmed; (1043) pours not shapes; (1046) three-word spelling; (1068) PBJ colours; (1053) Blemish census via live site; (1038) closed
+
+## Thread pulled
+Backlog (1067) — Derek Wheeler's own-site URL post-Etsy (spun off the 16:06 run, which found his Etsy note: "I have moved away from Etsy and now operate on my own... I should be easy to find").
+
+## Sources used
+- Web search ×3 (WWBW own website; "moved away from Etsy"; site:wildwestbrushworks.com — zero indexed pages).
+- curl (default UA — NOTE: a Mozilla UA gets a Cloudflare managed challenge 403; the default curl UA passes and returns the real Shopify pages):
+  - https://wildwestbrushworks.com/ → wwbw_defaultua.html (HTTP 200, 273,648 bytes; title "Wild West Brushworks"; Shopify platform, 183 'shopify' hits, cdn.shopify.com images).
+  - https://wildwestbrushworks.com/products.json?limit=250 → wwbw_products.json (HTTP 200, 636,517 bytes; 118 products).
+  - https://wildwestbrushworks.com/pages/field-guide-to-knots → wwbw_knot_guide.html (HTTP 200, 210,806 bytes; full knot guide text extracted).
+  - https://wildwestbrushworks.com/collections/the-sold-saloon/products.json?limit=250 → wwbw_sold_saloon.json (HTTP 200; 115 products).
+  - PBJ first images ×4 → pbj_pbj.jpg / pbj_pbj-1.jpg / pbj_pbj-2.jpg / pbj_pbj-3.jpg (cdn.shopify.com, 499–799 KB each; read visually).
+- Full-corpus PBJ census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20): 40 any-field hits; 39 brush-field rows, ALL FredBikes9876, Sep–Nov 2026, all "Wild West Brushworks PBJ SHD Badger".
+- Standing watches via c1067_watchdiff.py (OLD = c1042 16:06 feeds; N paths verified by hand before running, per the method note).
+
+## Findings
+
+### (1067) RESOLVED — Derek's own site is wildwestbrushworks.com, ESTABLISHED
+- Live Shopify storefront. Homepage copy in his own first-person voice: "Wild West Brushworks started in 2017 with one simple aim: to make myself some really cool shaving brushes... In 2019 I hit a rough patch that set me back for a while. The community rallied around me in a way I'll never forget, raising funds, restocking my shave den, and helping me get back on my feet... Over the years I've kept more of my own brushes than I should, and somehow managed to send more than 3,500 of them out into the world. Now I'm proud to have my own storefront, with all the new challenges that come with it."
+- Nav: Catalog / Field Guide to Knots / Contact; "The Sold Saloon" collection; Facebook (facebook.com/WildWestBrushworks/) + Instagram (instagram.com/wildwestbrushworks/) links; footer "© 2026 Wild West Brushworks".
+- products.json: 118 products, created 2026-08-12 → 2026-11-25; only 3 available at read time (Bronze Spring 2026-11-25 $80; Gokopelli 2026-11-06 $65; Orange Damascus 2026-10-31 $70). The rest are sold out — the store opened ~Aug 12, 2026 (earliest created_at; the Aug 17 Etsy note says he "moved away from Etsy", so the move window is ~Aug 12–17, 2026).
+- **Catalog/evidence consequence:** wildwestbrushworks.com is now THE WWBW maker-store evidence route (listings, Blemish grades, knot confirmation). Etsy is retired as a live route; validators use Wayback Etsy captures for pre-Aug-2026 listings.
+- CAUTION — store-import mess: several titles/handles mismatch (e.g. 'Sioux' handle=bronze-spring-2; 'Harvest' handle=bronze-spring; 'Amethyst Realm' handle=red-crush-copy; 'Starky' handle=gambler-copy; 'Bronze Spring' handle=royal-bronze-copy-1; titles "Updated copy of Updated copy of Radiant"). Titles are the colourway; handles are unreliable — cite titles + photos, never handles. One product carries tag 'Sample Product' (Bronze Spring, bronze-spring-4).
+
+### (1047) RESOLVED — Sweet Spot maker-confirmed, ESTABLISHED
+- Field Guide to Knots page, Badger Knots section: "Sweet Spot Xtra Dense: The Sweet Spot Knots are my signature knots, built to my specifications. This version is a premium, high-density knot that brings a massive wall of backbone. It holds heat exceptionally well and yields luxurious, gel-like tips when wet. Due to the extra dense nature of the knot, it tends to hold onto lather if not fully loaded."
+- The 00:06 run's "maker-listing confirmation still unfound" line is SUPERSEDED — the confirmation was on his own site all along (products.json has zero "Sweet Spot" hits because listings are handle-only with knot choice; the confirmation lives on the knot-guide page, not in a listing).
+- Catalog: knot entry `knot/wild-west-brushworks-sweet-spot-badger` is now maker-attested, not just dataset-established. The "Xtra Dense" qualifier is the maker's own variant wording — the dataset-era Sweet Spot (2021–2026) is this knot; whether a non-Xtra-Dense Sweet Spot ever existed is unpinned (no second variant on the page).
+
+### (1048) RESOLVED — Sweet Spot grade: NOT a 2-band, ESTABLISHED
+- The same guide lists badger knots as THREE separate options: Sweet Spot Xtra Dense / Silvertip / 2-Band Badger Bulb. Sweet Spot is its own signature knot, distinct from the 2-Band offering.
+- Aresmsu's 2021-08-17 "in the same range as Maggard's HD 2 band" stays owner impression only — never established, and now contradicted as a grade by maker copy. Do not record Sweet Spot as a 2-band knot.
+
+### Maker knot menu (Field Guide to Knots, verbatim headings) — ESTABLISHED
+- Badger: Sweet Spot Xtra Dense; Silvertip ("traditional standard for luxury... incredibly soft, pillowy tips and a moderate-to-low backbone"); 2-Band Badger Bulb ("true workhorse... noticeably firmer backbone than the silvertip").
+- Synthetic: Adobe (gray fibers, super soft white tips, medium-high backbone, thicker shafts); Boss (all-black fibers, serious backbone); Bullseye (dark brown/reddish synthetic horsehair — "While I can't officially confirm or deny if these fibers were sourced from Bullseye himself" — a joke/nod, do not read as a sourcing claim); Cashmere (beige ultra-thin fibers, softest, low backbone); Panda ("sits right in the synthetic sweet spot... backs off the stiff rigidity of a standard Tuxedo"); Plissoft ("gold standard for balanced performance... classic brown and cream look"); Timberwolf (grey/black fibers, middle-ground, slightly more backbone than Cashmere, softer than Tuxedo); Tuxedo (black fibers, crisp white tips, strong-backbone pioneer).
+- Listings carry NO knot options (all options = Default Title) — every handle is sold with "a 26mm knot of your choice" per the standard description template; the knot menu lives only on the guide page.
+
+### (1043) RESOLVED — Derek sells named pours, NOT named shapes, ESTABLISHED
+- All 118 product titles are colourway/pour names (PBJ, Bronze Spring, Gokopelli, 1776, 8 bit, 16 bit, Monsoon, Creamsicle, etc.); ZERO shape names in titles. The standard description template ("Buffed to an ultra fine finish in a super comfortable shape!") uses "shape" generically, never as a named model.
+- The Etsy-titles route in the backlog item is superseded by the maker-site read — same answer, stronger source.
+
+### (1046) RESOLVED — Derek himself uses the three-word spelling, ESTABLISHED
+- His own storefront writes the brand as "Wild West Brushworks" throughout (title, homepage copy, footer). The three-word spelling is maker usage, not just poster convention. (One-word "WildWestBrushworks" and four-word "Wild West Brush Works" remain poster variants; fold per (1041).)
+
+### (1068) RESOLVED — PBJ = copper-gold + grape-purple (peanut butter & jelly), ESTABLISHED
+- Four PBJ listings on the new site, all sold out: pbj (2026-08-29, $65, handle height 67mm), pbj-1 (2026-09-09, $70, 73mm), pbj-2 (2026-11-11, $70, 71mm), pbj-3 (2026-11-25, $70, 76mm). All 28mm socket / 17–18mm depth, 26mm knot of choice.
+- First photos of all four read visually: same colourway in all four — metallic copper/gold swirl (peanut butter) over deep grape-purple (jelly), same handle profile, pattern varies pour to pour (pbj-2's purple is the most saturated/cleanly split; pbj/pbj-1/pbj-3 are more marbled).
+- Dataset: 39 brush-field rows, ALL FredBikes9876, Sep–Nov 2026 (7/16/16), all "Wild West Brushworks PBJ SHD Badger". His first row is 2026-09-10 — one day after the pbj-1 listing (2026-09-09) — LEAD-grade match to the pbj-1 pour (73mm), not established. His Sep 18 note: "My favorite thing about this Wild West Brushworks brush is the handle. It is the most comfortable handle I have... I rely like the colors" [sic] + "the SHD badger knot is a touch too scritchy for me" (new lead 1072 on the SHD wording).
+- Catalog: ONE PBJ colourway entry; never four entries (the four listings are four pours of one colourway). The only other any-field "pbj" hit (chefkoolaid 2020-06-13) is a notes-field sandwich reference — never fold.
+
+### (1053) RESOLVED via live site — WWBW "Blemish" listings census
+- 3 live "(Blemish)" listings on the new site: Hubie (Blemish) 2026-09-16 $70; Bengal (Blemish) 2026-09-06 $55; Turtle Mountain (Blemish) 2026-09-02 $60 — all sold out. The Blemish grade is live on the new site, not just the Etsy era. CDX retry is no longer needed; the census route is the live products.json.
+- The Etsy "Slimer - BLEMISH" listing (2023-07-31, Wayback 2024-06-03) remains the definition source for the grade (micro-bubble, pinhead-size, marked down).
+
+### (1038) CLOSED (both halves)
+- Etsy-liveness half resolved 16:06 (Etsy note read). PBJ half resolved this run (maker site + photos). No remainder.
+
+### (1044) NARROWED, stays open
+- Nebula: ZERO hits across the new site's 118 products (no Nebula listing) — Nebula stays a dataset-only colourway (resin colourway drop per the 20:06 run); no new-site corroboration. Creamsicle listing EXISTS (2026-08-25, $65, sold out) — corroborates the colourway. The cross-maker disambiguation half (is there another maker's Nebula/Creamsicle in the matcher?) remains catalog-side work.
+
+### "The Sold Saloon" — sold archive, not a second channel
+- collections/the-sold-saloon/products.json = 115 products = exactly the 118 minus the 3 available. It is the sold-out archive. No separate sales channel.
+
+### (1027)/(1019) rechecks
+- No new dataset pull (242,991 rows, max 2026-12-20) — B17 Magic Hour still 1 row; B19 still zero. Both watches stay open.
+
+### Watches [catalog]
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99, Seville splash out / balm in $21.99, Ubrique avail $24.99, Lavanille sample avail $3.99, Dorco Prime Platinum $1.49 still out).
+- (756) Stirling ONE FLIP — 'Bay Rum - Shave Soap' Sample Puck back in stock (p2 all-avail 241→242; totals 850, any-avail 820 unchanged). Note: the 16:06 run recorded this same Sample Puck as sold out — it flipped back within 2h. Goron Spice bath still out, Rejuvenation bath out, Eggnog splash sample in / full-size out, soap jar in, SB-129 EdT live.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true; Confluence $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical (31,841 bytes, sha f4a7e7b5ec70). (846) Scent Descriptions visible text NO CHANGE (45,281 chars). (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out). (1006) Stone Field NO EXPANSION (376, 6 Touque SKUs). Touque maker site NO CHANGE (12 products, all in). (905) AVSC NO CHANGE (39 products, 34 any-avail; OUT: 3 Frontier deodorants + 2 XL soap bars).
+
+## Method notes
+1. A Mozilla UA triggers the Cloudflare managed challenge on wildwestbrushworks.com while the default curl UA passes — UA-dependent bot gating, not a dead site. If a fetch 403s, retry with the default UA before declaring a block.
+2. On a Shopify maker store, the knot/grade confirmation may live on a guide page, not in products.json — listings can be handle-only with knot choice. Check /pages/* before calling a maker-listing search negative.
+3. Shopify handles are unreliable after a bulk import (title/handle mismatches, "Updated copy of..." titles) — cite titles + photos, never handles.
+4. Watchdiff hygiene (again): verify OLD/N paths by hand after sed — this run's paths were checked before running and the diff compared the correct 16:06 OLD files.

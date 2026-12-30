@@ -1,0 +1,156 @@
+Learner run 2026-12-23 ~12:06 EST — (1061) Omega 21713 ash-handle code + "Inverted" meaning
+Thread: backlog (1061), spun off the 10:06 run (1057): anchovie7468's
+"Inverted Ash Handle" cluster (corroborated entry
+unverified/brush/omega-inverted-ash-handle-boar, 20 uses, 1 author,
+2024-2026) carries "Omega 21713" strings; is 21713 a real model, and
+what does "Inverted" mean?
+
+== DATASET CENSUS (full corpus sotd_2016-2026_full.json, 242,991 rows,
+max 2026-12-20; no new pull — Dec 21 still missing per the Dec 22
+keeper ruling) ==
+Script/output: c1061_census.py / c1061_census.txt.
+- anchovie7468: 791 rows total. Brush rows containing "invert": 15,
+  ALL his, no other author anywhere in the corpus uses "invert" in
+  the brush field.
+- "21713" in brush field: 10 rows, ALL anchovie7468:
+    2x 'Omega 21713 Ash Handle Boar', 2x '... BOAR',
+    1x 'Omega 21713 Ash Wood Inverted Handle Boar',
+    1x 'Omega 21713 Ash Wood Inverted Handle BOAR',
+    1x 'Omega 21713 Ash Inverted Handle BOAR',
+    1x 'Omega 21713 Ash Wood Reverse Handle BOAR',
+    1x 'Omega 21713 Ash Wood BOAR',
+    1x 'Omega 21713 Inverted Ash Handle BOAR'.
+  Date span of the 21713 rows: 2024-11-22 .. 2026-12-14.
+- "17042": exactly 1 row, anchovie7468, 2026-09-22,
+  'Omega 17042 Ash Handle Inverted Boar' (no photo link in notes).
+- "11047 Inverted Ash Handle": exactly 1 row, anchovie7468,
+  2026-02-24, 'Omega 11047 Inverted Ash Handle BOAR' (no photo link).
+  He separately uses the 11047 Mighty Midget in 30+ rows with
+  different strings ('Mighty Mixed Midget' etc.), so the one-off is
+  a slipped code prefix on the ash-handle brush, not a second brush.
+- Bare "Inverted Ash Handle" forms (no code): 9 rows, 2025-12-24 ..
+  2026-11-06, all anchovie7468.
+
+== PHOTO EVIDENCE (primary; the decisive source this run) ==
+anchovie7468's SOTD notes link imgur albums; album pages fetch fine
+via curl (the old "imgur blocked" note is stale for direct curl —
+album HTML + i.imgur.com images both returned 200 this run).
+Four photos, ONE physical brush in all four:
+- 2026-06-07 "Omega Inverted Ash Handle Boar" — imgur album zsTvcCf,
+  image 9nVKae5 (anchovie_20260607_9nVKae5.jpg).
+- 2026-10-20 "Omega – Ash Handle Inverted BOAR" — album FrJew3S,
+  image rGdPogK (anchovie_rGdPogK.jpg).
+- 2026-11-06 "Omega – Ash Wood Inverted Boar" — album GFCvPHV,
+  image 2bVArk6 (anchovie_2bVArk6.jpg).
+- 2026-12-14 "Omega 21713 Inverted Ash Handle BOAR" — album GxqlNXW,
+  image iP907FG (anchovie_iP907FG.jpg).
+What the photos show, all four: LIGHT ash-wood handle, truncated-cone
+taper — WIDE at the knot end, NARROWING toward the base (the reverse
+of a conventional handle that flares at the foot); BANDED boar knot
+(dark band mid-bristle = the badger-effect dye job); stamp reads
+"OMEGA / MADE IN ITALY / PURA SETOLA" (logo + PURA SETOLA only — NO
+article number is stamped on the handle); no metal ring.
+"Inverted" = his descriptor for that handle taper. "Reverse Handle"
+(1 row, same brush) is his synonym for the same shape.
+The brush is NOT the 11137 (light WAISTED handle, black ring, uniform
+blonde PLAIN knot — maker photo, 10:06 run) and NOT the 11712 (dark-
+stained straight barrel, chrome ring — maker photo, 10:06 run): it
+differs from both in handle colour/profile AND knot banding. It is a
+fourth member of the ash-wood family: light ash + badger-effect band,
+no ring. The catalog's 2026-12-06 validator fold (21713 forms into the
+inverted cluster, NOT into 11137) is corroborated by the photos.
+Knot size: unpinned (no spec found; not measurable from the photos).
+
+== "21713" AS AN ARTICLE NUMBER — STAYS A LEAD ==
+No independent attestation found (routes exhausted this run):
+- Maker site: 0 hits in products-sitemap.xml + products-sitemap2.xml
+  (re-fetched live 2026-12-23; lastmod 2026-12-03). NOTE: per the
+  13732 lesson, maker absence is NOT a negative — but it is also not
+  attestation.
+- EAN: 8001673217131 (hand-computed mod-10 check digit 1, same
+  8001673 + 5-digit-article structure verified for 11137/13732/80265/
+  80266) — exact-phrase web search returns ZERO hits (watch results
+  only, no brush listing).
+- Retail: EN + IT web searches ("Omega 21713" / "Omega 21713 pennello
+  da barba pura setola" / quoted-21713 buy/Amazon/eBay) — only
+  anchovie7468's own posts (r/Wetshaving SOTD, B&B "What did you use
+  today" p.4049 + DecemBOAR 2024 p.47, The Shaving Cadre SOTD Dec 2026
+  mirror). eBay search page fetched but returned no 21713 mention.
+- Wayback CDX omegabrush.com/*21713*: IA "Temporarily Offline" on
+  first attempt, empty on retry — INCONCLUSIVE, not a zero. CDX for
+  *17042* returned [] (no captures).
+- Plausibility context (not attestation): the 21xxx family is real —
+  the current maker sitemap carries 20102, 20106, 20248, 20480, 21762,
+  all Professional category (21762 = "ITALIAN FLAG" resin-handle pure
+  bristle, maker page read live this run; B&B collection thread lists
+  a member owning "Omega 21762" alongside 81052/10065/10066/10810/
+  40033/10086). A 21713 Professional ash-handle boar fits the
+  numbering pattern. The handle stamp carries no article number, so
+  anchovie7468's code must come from packaging or the listing he
+  bought from — it cannot be read off the brush.
+VERDICT: "21713" stays a LEAD (single-author code, 10 rows over 2
+years, stable — but no second source). Entry
+unverified/brush/omega-inverted-ash-handle-boar stays corroborated;
+do NOT promote to verified on the code. The BRUSH itself (distinct
+Omega ash-handle boar, badger-effect banded knot, inverted-taper
+handle) is photo-established.
+- "17042": single row, no photo, no web attestation — stays a lead;
+  the row is the same brush with a slipped code prefix (same
+  "Inverted" descriptor, same author). Keep folded per the Dec 6
+  decision; re-open only on a second attestation.
+
+== METHOD NOTES ==
+(1) A poster's imgur albums are a first-class photo-evidence route:
+album HTML via curl yields the image IDs; i.imgur.com serves the
+full-size JPEGs. The old "imgur blocked for text fetch" note is stale
+for curl — retest browser.open before assuming a block.
+(2) "Inverted"/"Reverse" as author shape descriptors: when one author
+applies the same odd descriptor to several codes, census the codes
+against his other strings first — the 11047 one-off is a slip, not a
+second brush (parallel-use test, cf. the 11049 case).
+(3) Omega handle stamps carry logo + PURA SETOLA only — a code in a
+poster's string can never be verified off the brush itself; it needs
+packaging, a listing, or a second author.
+
+== WATCHES (watchdiff c1061_watchdiff.py/.txt; OLD = c1057 10:06 feeds) ==
+ALL NO CHANGE, zero flips: (478) B&M 90/43 (Spice splash out $24.99,
+Seville splash out / balm in $21.99, Ubrique avail $24.99, Lavanille
+sample avail $3.99, Dorco Prime Platinum $1.49 still out). (756)
+Stirling 850/819 (Goron Spice bath out, Liguria bath in, Peffercorn
+all 5 in, Rejuvenation bath out, SB-129 EdT live $27.95/$5.20, Eggnog
+splash sample in / full-size out, soap jar in). (e) CL NO CHANGE (12
+products, same four TBD titles, all available:true). SBS NO CHANGE
+(66/46). (961) gatsby.sg byte-identical to 10:06 (31,841 bytes, sha
+f4a7e7b5ec70). (846) Scent Descriptions visible text NO CHANGE
+(45,281 chars). (919)/(925) TFS NO CHANGE (5.11 soap out / AS in;
+75th soap in / AS out). (1006) Stone Field NO EXPANSION (376, 6
+Touque SKUs). Touque maker site NO CHANGE (12 products). (905) AVSC
+NO CHANGE (39 products, 34 any-avail).
+(1027)/(1019): no new dataset pull — B17 Magic Hour still 1 row,
+B19 still zero.
+
+== NEW NARROW LEADS ==
+(1063) 21713 re-open routes: distributor catalog with Omega EANs
+(reginato.net-prime.it NetCatalog lists Omega articles with EANs —
+check whether their catalog carries 21713 / EAN 8001673217131);
+pharmacy-channel search for EAN 8001673217131; a second author.
+(1064) my-beard.com "Omega Shaving Brush with Stand" (live, €12.95):
+badger-effect pure bristle, 140–144 mm, ~27 mm knot, ABS handle +
+metal ring + holder — which Omega article is it? The listing never
+names the code; specs fit no ash-handle model in the family (wrong
+handle material, includes a stand). Pin the article or leave as an
+unnamed-code retail listing.
+(1060) 11712 knot size, (1062) Size-vs-retailer 2mm tension: still
+open, untouched this run.
+
+== FILES ==
+c1061_census.py/.txt; c1061_watchdiff.py/.txt; raw feeds watches/
+(bm|cl|st_p1-4|sbs|av 12.json, st_all_2026-12-23_12.json,
+gatsby_shaving_2026-12-23_12.html, scent_desc_2026-12-23_12.html,
+stonefield_p1/p2_2026-12-23_12.json, touque_wc_2026-12-23_12.json,
+tfs511/tfs75 soap/as 12.html); omega_sitemap.xml,
+omega_products_sitemap1/2.xml, omega_codes_sitemap.txt;
+imgur album HTML imgur_zsTvcCf.html, imgur_FrJew3S.html,
+imgur_GFCvPHV.html, imgur_GxqlNXW.html; photos
+anchovie_20260607_9nVKae5.jpg, anchovie_rGdPogK.jpg,
+anchovie_2bVArk6.jpg, anchovie_iP907FG.jpg; ebay_21713.html.

@@ -1,0 +1,72 @@
+corpus rows: 242991
+keys sample: ['author', 'comment_id', 'created_utc', 'thread_id', 'thread_title', 'thread_date', 'razor', 'blade', 'blade_uses', 'brush', 'soap', 'preshave', 'aftershave', 'fragrance', 'bowl', 'rating', 'notes', 'other']
+rows mentioning raptor anywhere: 429
+brush-field raptor rows: 375
+107 | Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic
+51 | Rad Dinosaur Creations “Go Birds” w/ 26mm Raptor synthetic
+37 | Rad Dinosaur Creations Buckeye Burl - Raptor knot 26mm Synthetic
+27 | Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic
+26 | Rad Dinosaur Creations RAPTOR Synthetic
+25 | Rad Dinosaur Creations -322- RDC 26mm Raptor Synth
+19 | Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic
+16 | Rad Dinosaur Creations Buckeye Burl with 26mm Raptor knot
+8 | Wolf Whiskers Raptor Grey SHD Badger
+7 | Rad Dinosaur Creations *Atlas II* 26mm Raptor Synthentic Knot
+6 | Rad Dinosaur Creations - Blue Flame Raptor Synthetic
+6 | RAD Dinosaur Creations Raptor
+3 | Rad Dinosaur Creations “Go Birds” w/ Raptor synthetic
+3 | Rad Dinosaur Creations  ~Dranks~ W/ 26mm RDC Raptor Synth
+2 | Rad Dinosaur Creations *Atlas II* 26mm Raptor Knot
+2 | Rad Dinosaur Creations “Buzzcocks” W/ Raptor Synth
+2 | Rad Dinosaur Creations - Raptor
+2 | RAD Dinosaur Creations Raptor - Michigan
+1 | 24mm Raptor Wolflaration
+1 | Rad Dinosaur Creations - Tattoo - 26mm Raptor Synthetic
+1 | Rad Dinosaur Creations RAPTOR Synthetic (Won)
+1 | Rad Dinosaur Creations - Blue Flame Raptor Synthetic $PREMIUMPLASTIC $RESIN
+1 | Rad Dinosaur Creations *Atlas II* 26mm Raptor Synthentic Knot $RESIN
+1 | Rad Dinosaur Creations >!EXPUNGED!< w/ Raptor Synthetic  $RUSTYBUTTRUSTY $STAINLESSLESS
+1 | Rad Dino Lavender Milkglass w/ 26mm Raptor $RESIN
+1 | Rad Dinosaur Creations - Aftermath with Raptor Synthetic 26mm $resin
+1 | Spot Prints 3D – “Captain America” w/ 26mm Rad Dinosaur Creations Raptor Synthetic knot **$HOLLOW $TOLL
+1 | Rad Dinosaur Creations - Aftermath with Raptor Synthetic 26mm
+1 | Rad Dinosaur Creations >!EXPUNGED!< w/ Raptor Synthetic | AP Shave Co. G5C 26mm x Rad Dinosaur Creations “Atlas” Handle
+1 | RAD Dinosaur Creations RAPTOR Synthetic
+1 | RAD Dinosaur Creations Raptor Synthetic
+1 | Rad Dino Creations Aftermath with 24mm Raptor Synthetic
+1 | RDC X FNZN “Buzzcoks” Raptor Synth
+1 | Rad Dinosaur Creations - Quench w/ Raptor Synthetic
+1 | RadDino - Quench with Raptor Knot
+1 | RadDino - Quench w/ Raptor
+1 | RadDino’s Quench w/ Raptor
+1 | RAD Dinosaur Creations “Raptor” - Massachusetts
+1 | Rad Dinosaur Creations - >!EXPUNGED!< w/ Raptor Synthetic
+1 | Rad Dino - Buzzcocks W/ Raptor Synth
+authors: [('tsrblke', 111), ('oswald_heist', 54), ('bmac92', 53), ('Priusaurus', 47), ('anchovie7468', 39), ('brokenjaw622', 29), ('sahenders', 10), ('tim33z', 8), ('Crossan1983', 7), ('TheStallionPartThree', 5)]
+raptor rows with fibre-ish notes: 26
+None K1986 | brush: Yaqi Synthetic 26mm | notes: [SOTN March 14 2019](https://i.imgur.com/PsBTxEm.jpg) - - - Blade**: Astra SP (Shave #2?) - - Thanks u/cosmobarber for the theme today - it made me realize how much better the Rockwell razor is compared to what I started with. This was not a pleasant shave - I nicked myself in on my chin and neck, s
+None K1986 | brush: Yaqi 24mm Silvertip bulb | notes: [April 17, 2019 - Try That Soap Recommendation](https://i.imgur.com/lnnI4bv.jpg)** - - - - - - - First time using Adagio - I wasn't too thrilled about the scent of the soap off the puck so I've been putting it off. TTS recommendation kept suggesting it so I decided to give it a go. Wow. Once this th
+None K1986 | brush: Stirling Badger Fan [Knot Pic](https://i.imgur.com/iARfOPF.jpg) | notes: [June 10, 2019 - By popular request](https://i.imgur.com/mVTYih6.jpg)** This is a scent that the GF loves and a combo that I've really started to like a lot. I believe I have dialed in the Excelsior base really nicely and this brush just feels so good - the perfect amount of backbone, even if the ti
+None K1986 | brush: Jefferson Ice Rider - B7 | notes: [June 13, 2019 - Declaration Station](https://i.imgur.com/bsFoawZ.jpg)** Generally badger brushes do not work well with samples. There's little soap and loading takes a long time. I did it anyway, thought I had enough soap on there, great first pass and bam - no lather left. The B7 is a very dense b
+None Scorpio93x | brush: Grizzly Bay Fanchurian | notes: [June 7, 2022 - LatherGames day 7 -  r/Wetshaving Exclusive](https://i.imgur.com/FjVEjoR.jpg)** So it is r/wetshaving soap day... opted out for u/mammothben&#39;s Santa Noir, which is my only r/wetshaving exclusive set... I really wanted to get my hands on u/C_Bubbles dirty prose... unfortunately co
+None anchovie7468 | brush: Rad Dinosaur Creations RAPTOR Synthetic (Won) | notes: Saturday 2/1 Shave FIXED/FRUGAL February Day 1 16th Annual One Blade in February Challenge Same Razor/Blade/Brush/Soap All Month New Month and New Razor Challenge All Equipment and Software are low cost or no cost (Won) Three Pass with WECK Touch Ups with Shiled ALU Half DE Overall a Great Shave to 
+None Priusaurus | brush: Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic | notes: February 8, 2025** Seems like a lot of people Airbudding today. When this competition started, I thought to myself: The only things that are gonna knock a lot of people out were things like APR, MLS, and Bufflehead. Then, it happened on the morning of the 7th of February: Bufflehead – Elephant Walk 
+None anchovie7468 | brush: Rad Dinosaur Creations RAPTOR Synthetic | notes: Saturday 2/15 Shave FIXED/FRUGAL February Day 15 16th Annual One Blade in February Challenge Same Razor/Blade/Brush/Soap All Month Fourth Use FROMM has smoothed out a bit Back to the SSDD software I did three light passes today and didn't push BBS Dried Down to a Very Acceptable DFS Shave
+None JoboozeRum | brush: Rad Dino Lavender Milkglass w/ 26mm Raptor $RESIN | notes: [June 1, 2025](https://imgur.com/a/2025-06-01-0NDZHeq) Massepain and Amaretto Speciale go well together and CB's Luxury Cream always produces fantastic lather. Smash is a delicious and intoxicating boozy peach that made me seriously consider running to the liquor store and getting my shaker out. Dai
+None Priusaurus | brush: Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic | notes: June 10, 2025** The morning air in my shave den hummed with a different kind of energy. It wasn't merely the promise of a sharp blade and smooth skin; it was the reverence for a rare moment. Today, I was going to open the tub of Summer Break Soaps - Bellringer, a scent that, to our collective sorrow
+None Lathered_Yeti | brush: Spot Prints 3D – “Captain America” w/ 26mm Rad Dinosaur Creations Raptor Synthetic knot **$HOLLOW $TOLL | notes: 6/19/2025 SOTD – LG Day #18 – [**Juneteenth**](https://en.wikipedia.org/wiki/Juneteenth) [6-19-25 SOTD - LG Day #19 - Juneteenth](https://ibb.co/Lhq4Mtmp) * * * * * * ‘Merica, EFF YA! With Memorial Day still somewhat in the rearview mirror and Independence Day in the forefront, today’s theme had me 
+None hugbckt | brush: Rad Dinosaur Creations >!EXPUNGED!< w/ Raptor Synthetic | AP Shave Co. G5C 26mm x Rad Dinosaur Creations “Atla | notes: [June 27, 2025](https://i.imgur.com/z6E0pGZ.jpeg)** Theme Justification:** Kryptonite v1 famously has WS-23 (synthetic coolant) in it. $FOF: Citrus and evergreens and more citrus and some spicey goodness. Not a dickhole but they’re close. SSL got me another compliment from a random stranger. The dou
+None Priusaurus | brush: Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic | notes: [**September 1, 2025**](https://i.imgur.com/tE57flv.jpeg) Life has felt un-steady for the last couple of days, so I feel like I needed this today. Nice to get a change of hardware/software too. Plus, Steady++ $Discord
+None tsrblke | brush: Rad Dinosaur Creations - Pastime with High Mountain Rex 26mm Badger | notes: September 23rd, 2025** $discord When one gets their LG prize, it should be used as soon as possible. So, I put together the entire theme. When choosing prizes I knew if I ended up with u/priusaurus's prize what I'd do. I had already discussed it with him prior to LG as an idea I had been kicking aro
+None oswald_heist | brush: Rad Dinosaur Creations “Go Birds” w/ Raptor synthetic | notes: [September 29 2025](https://i.imgur.com/R0QnJaf.jpeg)** Another fine shave with the new brush, the Raptor knot has good backbone and a springy feel to it that prevents it from being too soft and mushy. Uitwaaien is underrated, it made for a great Mammoth Monday shave. $discord
+None tsrblke | brush: Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic | notes: November 5th, 2025** $discord Was given this sample by u/snoo-ting. Off the puck I got basically ash. But when lathered softer notes came out and it was a pretty nice experience. (He also kindly threw in Gravefruit 1 and 2 for me to try.) Opted to pair it with recess because of the off the puck funk
+None oswald_heist | brush: Rad Dinosaur Creations “Go Birds” w/ 26mm Raptor synthetic | notes: [April 21 2026](https://i.imgur.com/ufMuwNP.jpeg)** Splash kill! I bought this splash on my first visit to Pasteur's in NYC back in 2023, which means this bottle lasted about two and a half years. Great drier sandalwood scent with a nice mild cooling, I think this is a good recommendation if anyone 
+None tsrblke | brush: Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic | notes: May 6, 2026** Full disclosure up front u/Chicagogroominco sent me this cream for "shipping cost." Which actually means I bought a bottle of Montrose Beach, paid shipping for that and she included the cream. It is more than half a tub, almost full. So quite genrous. Apparently Vida is mixing up the s
+None brokenjaw622 | brush: Rad Dinosaur Creations -322- RDC 26mm Raptor Synth | notes: [Jun. 28, 2026](https://i.imgur.com/PQlF1Do.png)** I am a sucker for Rose scents so I took a shot on this one. I am glad I did. First thing I look for in a soap after scent is ease of use when making a lather. I did bowl load because the soap comes in a metal tin and I have this thing about the tin 
+None oswald_heist | brush: Rad Dinosaur Creations “Go Birds” w/ 26mm Raptor synthetic | notes: [July 29 2026](https://i.imgur.com/CzupLEx.jpeg)** Still waffling on whether or not I should brain bown for AA or not. On one hand it's a good reason to put 31 more shaves on it. On the other it even after 31 more shaves it still isn't going anywhere, so why not join one of the software contests? $d
+None tsrblke | brush: Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic | notes: August 31, 2026** Last day. Meeting with my software vendor all day. I want to assure u/drake_mallard_1991 despite system shenanigans I was on point this month.
+None anchovie7468 | brush: RAD Dinosaur Creations Raptor | notes: Wednesday 9/30 Shave SE-ptember 2026 All Single Edge Blades Two Pass perfection resulted in as close to BBS as possible Simple 1-4-8-12K Synthetic progression was Banger Wonderful RAD Dino brush that I won in a giveaway WS Blue puck and Cool Wave Aftershave are a scent match Goodbye Single Edge Sept
+None tsrblke | brush: Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic | notes: October 7, 2026** One could wax about the effect of breast cancer today. But honestly, I think anyone who knows more than 3 woman pretty much can speak form experience here, so there’s not much to say. It’s so pervasive it’s hard not to be aware of it. As far as scents go, nominally, “floral” is mor
+None Priusaurus | brush: Rad Dinosaur Creations - Tattoo - 26mm Rad Dino Raptor Synthetic | notes: October 13, 2026** Thanks to u/hugbckt for being an all-around good person and picking something that’s in my wheelhouse. My first impression of this sample was “Synthetic Vanilla”. Slightly sweet, but not overpowering. My first thought was something cookie related. Or almond? But almond often comes
+None tsrblke | brush: Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic | notes: [**October 23, 2026**](https://imgur.com/UQxZy8J) I used 3 fougeres today from 3 different artisans. The description on Fougere Classique quotes Paul Parquet: “If God had given ferns a scent, they would smell like Fougère Royale.” (Fougere Classique is based on Fougere Royal). The problem here is….G
+None anchovie7468 | brush: RAD Dinosaur Creations – Raptor | notes: Monday 11/9 Shave [https://imgur.com/a/FU1VuYk](https://imgur.com/a/FU1VuYk) MDC Monday One of the finest shaving instruments to grace a face I could certainly use this razor every day of the week MDC lived up to it’s reputation and only needed a few swirls Raptor synthetic produced copious amounts 

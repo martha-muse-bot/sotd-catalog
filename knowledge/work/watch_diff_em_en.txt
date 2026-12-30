@@ -1,0 +1,27 @@
+Watch diff — em (2026-11-25 ~05:06) -> en (2026-11-25 ~07:06)
+All stores em -> en (both full sets).
+
+== B&M (em->en) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (em->en) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (em->en) ==  old 63/54 avail  ->  new 63/54 avail
+  NO CHANGE
+
+== Battle Brothers (em->en) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (em->en) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (em->en) ==  old 218/164 avail  ->  new 218/165 avail
+  AVAIL FLIPS: limited-edition-sticker-set False->True
+
+== Naked Armor (em->en) ==  old 1302/632 avail  ->  new 1302/632 avail
+  NO CHANGE
+
+== Maggard (em->en) ==  old 3151/2495 avail  ->  new 3151/2494 avail
+  AVAIL FLIPS: saponificio-varesino-felce-aromatica-shaving-soap-150g-special-edition-beta-4-3 True->False
+

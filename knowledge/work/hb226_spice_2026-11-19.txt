@@ -1,0 +1,109 @@
+# Run 2026-11-19 ~09:06 CST — Spice launch formula narrowed; INCI wording migration bracketed; CR bracket narrowed
+
+## (c4-narrow-222) Spice launch formula — NARROWED to a goat-leaning LEAD (not established)
+
+Maker-side pin (B&M products.json, bw snapshot 2026-11-19):
+- Hand & Body Soap: Spice, handle `hand-body-soap-barristers-reserve-spice`,
+  created_at 2022-01-28T11:17:27-05:00, published_at 2022-01-28T11:18:05-05:00,
+  $9.99, available:true in bx.
+- Launch date pinned: 2022-01-28. First Wayback capture 2023-04-02 (goat INCI,
+  already read in the 01:06 run).
+
+CDX all-time census for the Spice slug (collapse=digest, statuscode 200):
+exactly 8 captures, first 2023-04-02 09:30:06, then 2023-09-21, 2024-02-25,
+2024-06-24, 2024-11-03, 2025-01-16, 2025-05-15, 2025-08-15. No launch-window
+capture exists anywhere — confirmed again this run. (Wildcard
+`products/*spice*` CDX query returned [] — do not read anything into that;
+the exact-slug census is the record.)
+
+Body-copy route RETIRED: the "debut our brand new vegetable bar soap ...
+goat milk powder" body on the live Spice page is a LINE-WIDE TEMPLATE, not
+launch copy — it is byte-identical on Cheshire, Fougère Gothique, Muire Wood
+and Waves live pages (hb221_*.html, checked this run). FG launched in
+COCONUT (2025) yet carries the same goat-era "debut" body. The body proves
+only that the template was applied line-wide during/after the goat era; it
+cannot date Spice's launch formula. (The 2023-04-02 Spice capture already
+carries the template body + 5.25 oz + goat INCI — consistent, not decisive.)
+
+Other routes exhausted this run:
+- Web search "Spice hand body soap launch 2022" + B&B-targeted search:
+  no launch announcement, no 2022 forum first-use; noise only (NA retailer
+  copy preserves the goat-era INCI: palm oil ... Goat Milk Powder).
+- Naked Armor Spice "(Vegan)" listing created 2024-12-15 — post-switch, no help.
+- Dataset: only 1 hand-body soap-field row in the whole corpus — no owner
+  first-use signal available.
+
+Inference (LEAD grade): GOAT-leaning. (a) Launch 2022-01-28, when the line's
+tallow→goat conversion was already underway (Seville switched by Nov 2021);
+(b) every other 2022-launched Hand & Body scent launched in goat (Cheshire
+2022-04-12, LGC 2022-05-24, Muire 2022-09-19; Lavanille 2022-04-12 same
+pattern); (c) no 2022 tallow launch exists in the line — the last tallow
+launches were Waves/FMM (Feb 2021). Launching a new scent in a formula the
+maker was actively retiring, then converting it within ~14 months, is the
+less parsimonious reading. STAYS OPEN pending a 2022 label photo / owner
+first-use note / maker statement. Do NOT record Spice as a goat launch
+established — lead only.
+
+## (c4-narrow-226) Botanical→plain INCI wording migration — BRACKET NARROWED to (2024-09-13, 2024-10-10]
+
+Saved-capture grep (hand-body INCI tail; counts are clean — "Coconut Milk"
+is NOT a substring of "Cocos Nucifera (Coconut) Milk"):
+- FMM 2024-09-13: botanical x6, plain x0 (hb221_fmm_20240913.html)
+- FMM 2024-11-03: botanical x0, plain x6
+- Muire 2024-10-10: botanical x0, plain x6 (hb221_muire_20241010.html)
+- Spice 2024-11-03: plain x6; Waves 2024-12-02: plain x8; Muire 2024-12-14: plain x8
+- Waves 2024-09-13 / Spice 2024-06-24 / Cheshire 2024-09-13 / Cheshire 2024-12-10:
+  0/0 both forms (still goat at capture — uninformative for wording).
+
+CDX in-window check (2024-09-14 → 2024-10-09) over six Hand & Body slugs:
+exactly ONE capture — Cologne Russe 2024-09-21 16:40:08 (hb226_cr_20240921.html).
+Read (note: curl saved raw gzip; gunzipped before grep): Goat Milk Powder x6,
+zero coconut of either form. CR was still GOAT on 2024-09-21, so it says
+nothing about the wording migration — but it NARROWS the CR goat→coconut
+bracket (see below).
+
+Migration bracket now (2024-09-13, 2024-10-10]: last botanical FMM 2024-09-13,
+first plain Muire 2024-10-10. Consistent with a store-wide metafield edit in
+that window; exact date would need a capture inside the window (none exists
+for any Hand & Body slug — CDX-verified). (c4-narrow-226) RESOLVED as a
+bracket. NOTE: the 01:06 run's "by Nov 2024" is superseded by this bracket.
+
+## BONUS: Cologne Russe goat→coconut bracket NARROWED to (2024-09-21, 2024-12-02]
+
+CR 2024-09-21 capture (above) prints Goat Milk Powder x6 — CR still goat on
+2024-09-21. Old bracket (2024-09-13, 2024-12-02] (17:06 run) tightens to
+(2024-09-21, 2024-12-02]. New narrow lead: no further narrowing available
+from Wayback (next CR capture is the 2024-12-02 coconut one).
+
+## (c4-narrow-203) Blizzard Battles 2026 champion — rechecked, still video-only
+
+Web search "Shave Dad Blizzard Battles 2026 winner champion" 2026-11-19:
+noise only (esports "Blizzard" hits). No winner post surfaced; YouTube page
+still the only source per the 01:06 run's verification. Still open;
+live-browser transcript read remains the only route.
+
+## (c4-narrow-229)/(c4-narrow-228) Relic rechecks 2026-11-19 ~09:2x
+
+- Apache STILL waitlist-only: homepage FAQ (relic233_home_2026-11-19.html,
+  69,811 B): "When does the Apache bar release?" — "Honestly — we don't know
+  yet. We're evaluating bars from a wild-sage harvester in the Sierra Blanca,
+  and we've opened earl[y waitlist]..."; sitemap (relic233_sitemap_2026-11-19.xml,
+  44 URLs): zero /apache* URLs. Summer-2026 hope has passed with no launch.
+- (c4-narrow-228): dataset unchanged (241,408 rows, max 2026-11-17), so the
+  07:06 census stands — still zero Norse Viking SOTD strings. No re-census run.
+
+## Dataset / notes-mining
+
+Full-corpus census 2026-11-19: 241,408 rows, max thread_date 2026-11-17 —
+UNCHANGED. Notes-mining slice ≥ 2026-11-17 identical to prior runs (44 rows,
+0 pattern hits). Next slice ≥ 2026-11-17. v32 (c4-narrow-27) / Black Tide
+beard (c4-narrow-88) not re-run (dataset unchanged, prior counts stand).
+
+## Files saved this run
+
+- knowledge/work/hb226_spice_2026-11-19.txt (this note)
+- knowledge/work/hb226_cr_20240921.html (Wayback CR capture, gunzipped)
+- knowledge/work/relic233_home_2026-11-19.html, relic233_sitemap_2026-11-19.xml
+- knowledge/work/fetch_watches_bx.sh
+- goal hidden_files/watch-snapshots/ — suffix "bx" (26 files; see learning_log
+  run entry for the diff)

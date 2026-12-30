@@ -1,0 +1,124 @@
+Learner run 2026-12-23 ~00:06 EST — (1040) "Sweet Spot" house-knot confirmation
+Thread: backlog (1040), spun off the 2026-12-22 20:06 WWBW run.
+Dataset: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20 (no new pull;
+Dec 21 still missing — keeper runs later today).
+
+CENSUS (c1040_sweet_spot_census.py/.txt, c1040_sweet_spot_dates.txt,
+c1040_sweet_spot_rows.txt)
+- Pattern sweet[\s-]?spot, case-insensitive, brush field: 115 rows, 6 authors.
+- ALL 115 are Wild West Brushworks; ZERO non-WWBW brush rows.
+- Span 2021-02-07 → 2026-01-01. By year: 2021: 52, 2022: 33, 2023: 19,
+  2024: 7, 2025: 3, 2026: 1 (dataset presence fades after 2023; cause unpinned).
+- Authors: RedMosquitoMM 47 (2021-02-07 → 2025-03-30), sahenders 34
+  (2021-07-07 → 2023-10-26), gcgallant 27 (2022-04-19 → 2026-01-01),
+  wallygator88 3, nickasimpson 3, Aresmsu 1.
+- Knot size: 114/115 are 26mm; the one unsized row is Aresmsu's Carbon Teal
+  ("Wild West Brushworks - Carbon Teal | Wild West Brushworks - Sweet Spot
+  Badger").
+- Handles carrying it: Creamsicle (~39 rows), Matador (~33), Deep Pearl (26),
+  Ag (~11), Milky Way (3), Carbon Teal (1). Forms: "26mm Sweet Spot Badger",
+  "26mm Sweet Spot Badger Knot", bare "26mm Sweet Spot", one-word
+  "SweetSpotBadger" (×1, RedMosquitoMM).
+- All-field "sweet spot" = 611 rows — mostly the generic idiom in notes
+  ("hitting the sweet spot", "5/8ths is my sweet spot"); only the
+  WWBW-qualified brush-field strings name the knot.
+
+FIRSTHAND OWNER NOTES (the confirmation — all verbatim from dataset notes)
+1. Aresmsu, 2021-08-17 (new-brush-day review, Carbon Teal): "I have several
+   handles from Derek at WWB... I had not previously purchased a knot from
+   him so I thought I would give it a try. There are very few reviews online
+   about his Sweet Spot Badger so I took a chance on this one. He set it much
+   lower than I prefer... Tips are very white, slightly curled, and there is
+   a bit of gelling. Overall, it's a nice knot. In the same range as Maggard's
+   HD 2 band."
+2. RedMosquitoMM, 2021-12-07: "I have two Wild West Brushworks Sweet Spot
+   knotted brushes on hand and this silver one feels much scrubbier than its
+   Creamsicle counterpart. Looking at the two side by side, I'd guess the
+   'Ag' is set deeper." — "Ag" = silver handle; same knot, different set depth.
+3. RedMosquitoMM, 2022-12-21: "Derek's Sweet Spot knots are a terrific value
+   and this one, as set, is one of my favorites overall."
+4. sahenders, 2021-10-10: "The Sweet Spot badger seems to work really well
+   with lathering Milksteak..." (Matador brush).
+5. RedMosquitoMM, 2022-06-13: "this one felt different than my other Sweet
+   Spot, but also different than any other brush I've used" — set-depth
+   variance, same knot (the Ag cluster's long alias carries the same point:
+   "my other brush with this knot feels different... it's a short loft").
+6. RedMosquitoMM, 2021-09-08: "This knot does hit the 'sweet spot' for me
+   between backbone, softness, and density." — idiom wordplay about the knot,
+   not a second product.
+
+WEB SEARCHES (all negative for maker-side attestation)
+- browser.search "Sweet Spot" badger knot "Wild West Brushworks": B&B threads
+  mention Derek/WWBW generally; zero "Sweet Spot" knot mentions.
+- browser.search site:badgerandblade.com "Sweet Spot" "Wild West": only the
+  generic "sweet spot" idiom (knot-size/loft threads).
+- browser.search etsy "Sweet Spot Badger" Wild West: no WWBW listing surfaced
+  (Etsy results are unrelated sellers). Etsy 403s text fetch from the sandbox,
+  so a live Etsy listing cannot be ruled out from here — live-browser check
+  stays open as new lead (1047), folded into (1038).
+
+CATALOG STATE (catalog/catalog_merged/, read 2026-12-23)
+- knot.json: 47 entries, NO Sweet Spot entry. House-knot precedent exists:
+  knot/chisel-and-hound-fanchurian-v8 + v21 (verified), knot/maggard-razors-
+  shd-two-band-badger-knot (verified).
+- brush.json: the knot lives only inside per-handle brush clusters:
+  unverified/brush/wild-west-brushworks-ag-26mm-sweet-spot (unverified,
+  5 uses/1 author); ...-creamsicle-26mm-sweet-spot (corroborated, 8);
+  ...-deep-pearl-26mm-sweet-spot-badger (corroborated, 16);
+  ...-matador-26mm-sweet-spot-badger-knot (unverified, 11);
+  ...-milky-way-26mm-sweet-spot (unverified, 3);
+  unverified/brush/wild-west-deep-pearl-sweet-spot-badger-26mm (unverified, 1,
+  punctuation variant). Matcher maps e.g. "wild west brushworks creamsicle
+  26mm sweet spot" → generic "Wild West Brushworks — Badger".
+- Note: catalog per-entry "uses" counts are smaller than the 115-row census
+  (clustered/matched strings only); the census is the row-level truth.
+
+VERDICT (1040) RESOLVED — ESTABLISHED as Derek Wheeler's house badger knot
+- "Sweet Spot" IS the house badger knot of Wild West Brushworks (Derek
+  Wheeler, Chandler AZ): name + maker + badger + 26mm standard size, first
+  dataset use 2021-02-07. Basis: 115 brush rows / 6 authors, all WWBW, plus
+  three firsthand purchase/ownership notes naming it as Derek's knot. The
+  20:06 "lead-grade pending maker confirmation" line is SUPERSEDED.
+- GRADE: owner-described only — Aresmsu's "same range as Maggard's HD 2
+  band" + white/curled/gelling tips is consistent with a 2-band badger but
+  is ONE owner's impression, not a maker spec. Do NOT record "2-band" as
+  established (new lead 1048).
+- SET-DEPTH VARIANCE: feel varies with set depth (Ag scrubbier = set deeper;
+  short-loft note) — ONE knot; never split Sweet Spot entries by feel.
+- CATALOG GUIDANCE [catalog]: a knot-category entry is OWED —
+  knot/wild-west-brushworks-sweet-spot-badger (parallel to Fanchurian v8/v21,
+  Maggard SHD). The per-handle brush clusters stay separate (different
+  handles = different brushes under P-26/H1); the knot is an attribute of
+  each, not a reason to merge handles. Bare "Sweet Spot" in a WWBW brush
+  string = this knot; bare "sweet spot" in NOTES = the generic idiom, never
+  a knot. "SweetSpotBadger" (one word) folds in.
+- RESIDUAL: maker-listing confirmation (Etsy) still unpinned — new lead
+  (1047), live-browser job, folds into (1038).
+
+WATCHES (c1040_watchdiff.py/.txt; OLD = c1039 22:06 feeds)
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99,
+  Seville out, Ubrique avail $24.99, Lavanille sample avail $3.99, Dorco
+  Prime Platinum $1.49 still out).
+- (756) Stirling NO CHANGE (850 total, any-avail 819, zero flips; Goron
+  Spice bath out, Liguria bath in, Peffercorn all 5 in, Rejuvenation bath
+  out, SB-129 EdT live, Eggnog splash sample in / full-size out, soap jar in).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true;
+  Confluence $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical to 22:06
+  (31,841 bytes, sha f4a7e7b5ec70); gel still prints 185g.
+- (846) Scent Descriptions visible text NO CHANGE (45,281 chars, same sha).
+- (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+- (1006) Stone Field NO EXPANSION (376 products, still exactly 6 Touque SKUs).
+- Touque maker site NO CHANGE (12 products, all in stock).
+- (905) AVSC NO CHANGE (39 products, 34 any-avail; same 5 OUT: 3 Frontier
+  deodorants + Heirloom/Aetherium XL bars).
+- (1027) B17 Magic Hour still 1 row; (1019) B19 still zero — no new dataset
+  pull, both watches stay open.
+- METHOD NOTE: the inherited watchdiff had a latent TFS bug — old TFS files
+  are timestamped (tfs511_soap_2026-12-22_22.html) but the call used
+  nm + ".html"; fixed this run (line 123) and re-ran clean.
+
+NEW NARROW LEADS: (1047) Sweet Spot maker-listing confirmation — live-browser
+read of etsy.com/shop/WildWestBrushworks for a Sweet Spot knot listing
+(folds into (1038)); (1048) Sweet Spot grade — 2-band? (needs a listing or
+Derek statement; owner impressions only so far).

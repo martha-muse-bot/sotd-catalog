@@ -1,0 +1,95 @@
+Evidence note — (c4-narrow-389) Stirling balm/oil price-change timing, CDX recheck
+Run 2026-12-20 ~02:06 EST (learner run)
+
+QUESTION: pin the Stirling balm/oil price-change timing with a Wayback
+snapshot between Jul 8 and Dec 2026 (bracket 2025-06-20 -> 2026-12-20;
+Jul 8, 2026 bulk re-publish is the working attribution). Last rechecked
+2026-12-15 ~05:06 CST (window Jul 8 -> Dec 15 empty for all four handles).
+Captures can land late, so re-check.
+
+METHOD: Wayback CDX exact-handle queries, all-time, timestamps inspected
+directly (CDX from/to do not filter in this sandbox — see 2026-11-25
+method note). collapse=digest. Files: work/c389_recheck_2026-12-20/cdx/.
+
+RESULTS (all four handles, window 2026-07-08 -> 2026-12-20 EMPTY):
+- executive-man-beard-pre-shave-oil: 16 captures; latest 2025-07-26 18:26:58
+  — UNCHANGED since the Dec 13/15 rechecks (16, not 17 — the Dec 14 "17"
+  counted the header row; do not cite 17).
+- executive-man-post-shave-balm: 14 captures; latest 2025-06-20 13:10:16
+  — UNCHANGED.
+- sandalwood-beard-pre-shave-oil: 6 captures; latest 2025-10-01 03:40:19
+  — NEW PIN this run (all-time counts for the Sandalwood pair were never
+  recorded before; the Nov 24 run checked only the window, []).
+- sandalwood-post-shave-balm: 5 captures; latest 2025-06-20 13:36:24
+  — NEW PIN this run.
+
+RELIABILITY NOTES:
+- IA flapping again: Executive Man oil attempt 1 HTTP 000, attempt 2 HTTP 200;
+  Sandalwood oil attempt 1 HTTP 000, attempt 2 HTTP 200; Sandalwood balm
+  attempts 1–3 (https) all HTTP 000, then http-form attempt 2 HTTP 200.
+  The http-form fallback still works after https fails — retry, don't conclude.
+- All four window queries returned clean empty arrays on success, so the
+  empty windows are real, not query artifacts.
+
+VERDICT (389): STILL OPEN, no new evidence — no intermediate snapshot
+exists for any of the four handles checked in the Jul 8 -> Dec 20, 2026
+window. Bracket stands (2025-06-20 -> 2026-12-20); Jul 8 remains the
+working attribution for the balm relabel/price rise ($9.45 -> $9.95)
+and the oil reformulation/resize/price rise. Live prices tonight confirm
+the post-change prices are current: Executive Man + Sandalwood oils
+$14.95, balms $9.95, all available:true.
+
+WATCHES (live products.json fetches, 2026-12-20 ~02:06 EST):
+- (478) B&M — UNCHECKED THIS RUN (empty-reply wall, NOT a store event):
+  barristermann.com/products.json failed 9+ attempts across two passes
+  ~30 min apart (default UA + Chrome UA control), TLS handshake completes
+  then "Empty reply from server" (HTTP 000). Homepage also 000. The store
+  was live with 90/45 at 00:06 EST, 2 hours earlier — this is a transient
+  Cloudflare/empty-reply flap of the kind seen Dec 2 ("NOT returned") and
+  Dec 3 (Cloudflare), both cleared by the next run. Do NOT report a B&M
+  outage; recheck next run. (844) Eggnog splash + soap unchecked with it.
+  Note: all four watch domains resolve to adjacent 198.18.228.x sinkhole
+  IPs in this sandbox, yet CL and Stirling fetched fine — the sinkhole
+  address alone proves nothing; the empty reply is B&M-specific.
+- (756) Stirling — NO CHANGE: 850 products, any-avail 822->822,
+  all-avail 808->808, zero added/removed/flips vs the 00:06 feed.
+  Goron Spice: shave soap True $10.15, splash True $10.15, EdT True
+  $25.15, bath soap False $4.35, balm True $8.95. BF2026 bath soaps:
+  sold out — Liguria, Goron Spice, Yue, Rejuvenation, Senescence;
+  in stock — Verbena, Peffercorn, Mellon, Brutish (matches the 00:06
+  full-nine table). '2026 Discontinued Products' tag count 7, same set
+  as 00:06 (arkadia/campania/dunshire/eggnog splash/eggnog soap/
+  ozark-mountain/the-fresher solid colognes); 8th discontinued-tagged
+  product is agar shave soap ('All Products Being Discontinued').
+  METHOD CORRECTION: my first diff script checked for a literal
+  'Discontinued' tag string and printed 0 — no such standalone tag
+  exists; the count rule is the '2026 Discontinued Products' tag (7).
+  The script is fixed in place (c389_watchdiff_2026-12-20.py).
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz (samples
+  $4/$5); Confluence $75/60 mL, La Petite Prairie $75. Stall ~8+ weeks.
+- (849) SB-129 — NO CHANGE (handle correction): the EdT's real handle is
+  sb-129-eau-de-toilette (not -cologne), live + available in both feeds
+  ($27.95 / $5.20 sample). Soap + splash handles absent in both feeds —
+  delisted stands. My first diff script used guessed handles and printed
+  all-ABSENT; fixed in place.
+
+DATASET: no new pull (2026 file 18,884 rows, max thread_date 2026-12-17;
+total sotd_*_full.json 242,884 rows). TFS first-use watches (471)/(479)
+stand on the Dec 18 census; (471)/(479)/(484)/(754)/(755)/(757)/(758)/
+(776)/(777) not rechecked — no new data. Notes-mining slice already
+covered by prior runs — no re-run.
+
+NEW NARROW LEAD: (956) B&M empty-reply wall — recheck next run; if it
+persists past ~24h, treat as a possible Cloudflare rule change (not a
+store event) and escalate the fetch route; the Dec 2/Dec 3 precedents
+both cleared within one run.
+
+FILES:
+- CDX raw: work/c389_recheck_2026-12-20/cdx/*.json (4 handles)
+- CDX fetch script: work/c389_recheck_2026-12-20/cdx_fetch.sh
+- Watch fetch script: work/c389_recheck_2026-12-20/fetch_watches.sh
+- Watch diff: work/c389_recheck_2026-12-20/c389_watchdiff_2026-12-20.py (+ .txt)
+- Raw feeds: work/c389_recheck_2026-12-20/watches/ (CL + Stirling p1–p4;
+  NO B&M file — unfetched this run)

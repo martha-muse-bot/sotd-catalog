@@ -1,0 +1,155 @@
+# (794) Summer Break Soaps brand check + RDC × SBS "Courage" collab — 2026-12-15 ~15:06 CST
+
+## Thread
+Backlog (794), from the 13:06 RDC census: AdWorried2804's 35-row
+"RDC x Summer Break Soaps Courage" handle — is Summer Break Soaps a
+catalog brand, and what is the collab?
+
+## Verdict [catalog]
+**Summer Break Soaps IS a catalog brand — already present** (4 verified
+soap entries + 4 verified aftershave entries: Bell Ringer, History 101,
+Picture Day, Teacher's Pet). The brand was never missing; it was never
+given a full lineage entry. This run supplies it, plus the collab series.
+
+## Brand facts — ESTABLISHED
+- **Founders:** Kyle + wife **April**, Kearney, Nebraska; both work in
+  education (maker's own intro post, Damn Fine Shave, Nov 2018, user
+  summerbreaksoaps: "My name is Kyle. I, along with my wife, make up
+  Summer Break Soaps. We both work in and are passionate about
+  education."); djudge.me LG 2025 thread independently: "a husband
+  (Kyle) and wife (April) duo making solid shaving products out of
+  Kearney, Nebraska."
+- **Maker handle:** u/rocketk455 = Kyle (already in people.md; the
+  "real name unpinned" line is now SUPERSEDED — Kyle is maker-attested).
+- **Opened March 1, 2018** (maker intro post; corroborated by lineages.md
+  "Brand dates" — launch reveals Feb 13–16, 2018, opening day Mar 1).
+- **Launch scents (four):** Teacher's Pet, History 101, Brain Break,
+  Shh! (unscented) — djudge: "When established in March of 2018, they
+  initially only offered four scents"; rocketk455's own Feb 13–16, 2018
+  SOTD reveals match (Teacher's Pet 2/13, History 101 2/14, Brain Break
+  2/15, Shh! 2/16). Picture Day + Field Day followed (April 2018).
+- **Still ACTIVE Dec 2026:** maker site summerbreaksoaps.com live
+  (Shopify); products.json live-read 2026-12-15: **66 products**,
+  newest created 2026-07-19 (Evergreen Bath Soap); shampoo bars added
+  Jul 2026 (Evergreen / Teacher's Pet / Cannonball!); also sells blades
+  (Shark, Gillette Platinum, Nacet, Astra) and Maggard knots.
+- **Full scent range (maker site, Dec 2026):** Teacher's Pet, History
+  101, Brain Break, Shh!, Picture Day, Field Day, Cannonball!, Daydream,
+  Prom King, Rope Swing, Steady, Trouble Maker, Valedictorian, Woodshop,
+  Homecoming, Bell Ringer, Winter Break, Evergreen, Everything Nice,
+  Recess, Back to School, Remote Learning, ROTY (annual), Graffiti
+  (merch). Soap $20, aftershave $20, EdP $40, bath soap $6.50.
+- **Base (maker copy, Shaving Soap Samples page):** stearic acid, beef
+  tallow, glycerin, coconut milk, aloe, shea, grapeseed, coconut oil,
+  sunflower oil, kokum butter, yogurt powder, castor oil, lanolin,
+  jojoba, tocopheryl acetate, bentonite clay. Rope Swing + Cannonball!
+  share the same base list (Cannonball! uses a synthetic menthol/cooling
+  agent, WS-23 per the Rope Swing note — maker copy).
+- **Shorthand:** SBS = Summer Break Soaps (already glossary.md; the
+  iKon razor-field collision stands).
+- **Catalog state:** verified soap + aftershave entries exist ONLY for
+  Bell Ringer, History 101, Picture Day, Teacher's Pet. The rest of the
+  range (Trouble Maker, Steady, Daydream, Woodshop, Valedictorian, Rope
+  Swing, Cannonball!, Prom King, etc.) sits in unverified clusters —
+  entries owed (798, validators). "Summer Break Soaps" also appears in
+  3,583 brush-field rows / 83 authors — SBS is itself a HANDLE maker
+  (see new lead 796).
+
+## The RDC × SBS collab — ESTABLISHED [catalog]
+- **TWELVE virtue-named handles**, all created 2025-09-06 and published
+  2025-09-12 on summerbreaksoaps.com, all sold out (avail 0/1):
+  Connection $125, Joy $150, Compassion $150, Patience $125,
+  Optimism $150, Authenticity $125, Serenity $150, Gratitude $150,
+  Honesty $150, Empathy $150, Courage $150, Resilience $150.
+- **Occasion:** part of the **"Steady" release** in collaboration with
+  **r/Wetshaving's 4th Annual Shave Against Suicide**; "the majority of
+  the profits from these brushes will be donated to the **JED
+  Foundation**" (maker copy on every handle page, products.json
+  body_html — primary source).
+- **Construction:** resin handle poured by one maker and turned by the
+  other — roles SWAP per handle (Joy: poured by Kyle/SBS, turned by
+  Nate/RDC; Courage + Resilience: poured by Nate, turned by Kyle).
+  Each contains an RDC **26mm High Mountain Rex Silvertip knot** and "a
+  special coin designed for the collaboration."
+- **Dataset attestations** (brush field, full corpus 242,784 rows, max
+  2026-12-14): Joy 19 rows / 1 author (lakes1964, 2025-09-25 →
+  2026-01-13); Courage 35 / 1 (AdWorried2804, 2026-01-06 → 2026-11-06);
+  Resilience 5 / 1 (hugbckt, 2026-06-07 → 2026-11-23); Honesty 9 / 1
+  (brokenjaw622, 2025-09-19 → 2026-10-14); Optimism 1 / 1 (2025-10-03).
+  ZERO rows: Connection, Compassion, Patience, Authenticity, Serenity,
+  Gratitude, Empathy — first-string watch (797).
+- **No handle entry is owed for any of the twelve** — all five attested
+  handles are single-author, consistent with the (791) RDC census
+  (zero multi-author colorways). The series is a lineage fact, not a
+  catalog-entry queue item. The KNOT in every handle is the owed
+  High Mountain Rex entry (793) — the collab corroborates it.
+- **CORRECTION to the 13:06 run:** "Honesty" (brokenjaw622, 9 rows) was
+  listed among "new RDC colorway names beyond the djudge 19" — it is
+  NOT an RDC colorway; it is one of the twelve SBS collab handles.
+  Same for the other four attested virtues — they are collab handles,
+  not colorways.
+- **TRAP [catalog]:** bare "Courage" in a brush string is TWO products:
+  DG Jefferson **"Dumb Courage"** (2021, ~30 rows, K1986/ShavingInCT/
+  galannn/BVsaPike) vs RDC×SBS **Courage** (2026, 35 rows, AdWorried2804
+  only). Year + co-makers decide; never fold across the two.
+- **Maker-side quirks (not catalog facts):** the Courage product's
+  Shopify handle slug is "rad-dinosaur-creations-x-summer-break-soaps-
+  empathy" (Courage product, Empathy slug — a listing mix-up); the
+  Resilience product slug is "resilient" (adjective) vs title
+  "Resilience". Never cite slugs as product names.
+
+## SBS handles — new lead (796), NOT resolved this run
+SBS brush-field footprint is 3,583 rows / 83 authors — SBS sells its own
+resin handles, many named (top: Maize 317 rows, Kearney B10 165+30,
+Confidence B9a 163+41, GP B11 107+34, Alvo 107, DeMaranville 101+42,
+Sheridan 53, Tekamah 46+31, Elyria 44, Dundy 34, Stanton 33, Geneva 29,
+Nemaha 27, Albion 31, Sprague 31, Burton 26, Grant 50+32, Rosalie 32,
+Steinauer 32, Verdel 32, "Kindergarden" 33, "Mood Indigo" 28). The names
+read as **Nebraska towns** (Kearney, Tekamah, Elyria, Dundy, Stanton,
+Geneva, Nemaha, Albion, Sprague, Burton, Grant, Rosalie, Steinauer,
+Verdel, DeMaranville, Sheridan, Maize is a town too) — hypothesis only,
+needs a maker-page check + a multi-author census per the Dogwood/H1
+rule before any handle entry. (796)
+
+## Watches rechecked this run (products.json, live 2026-12-15 ~15:10 CST)
+- (478) B&M NO CHANGE (90 products, 47 any-avail / 44 all-avail, zero
+  flips vs 13:06; Ubrique splash AVAILABLE $24.99; bulk updated_at
+  2026-12-15T16:10:46-05:00, recurring Shopify bulk touch).
+- (756) Stirling — RESTOCK WAVE CONTINUES: **Goron Spice EdT BACK IN
+  STOCK** (False→True, $25.15, single variant) — first availability
+  since the batch sold out; Bonafide + British Leather bath soaps
+  restocked; Sheep bath soap restocked. Sell-outs: Sharp Dressed Man
+  bath soap (True→False); Vanilla Sandalwood + Baker Street shave soaps
+  partial (one variant out each). Totals: any-avail 801→804,
+  all-avail 783→784; 851 products. Goron shave soap + splash still
+  available ($10.15).
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD
+  titles, all variants available:true, $70/2 oz; stall ~8 weeks).
+- (769) TTS STILL OPEN — trythatsoap.com curl http/https both 000
+  (sandbox DNS sinkhole). Uncheckable, not a negative. Live-browser
+  route only.
+- Dataset: no new pull (242,784 rows, max 2026-12-14). (776)/(777)/
+  (754)/(755)/(757)/(758)/(471)/(479)/(389) not rechecked — no new data.
+
+## Sources
+- summerbreaksoaps.com/products.json (live 2026-12-15, 66 products;
+  raw: knowledge/work/sbs_products_2026-12-15.json) — maker primary
+  evidence for the collab series (titles, created/published dates,
+  prices, availability, body_html occasion + construction), the scent
+  range, and current activity.
+- Damn Fine Shave, "Introduction and Scent Descriptions"
+  (summerbreaksoaps, Nov 2018; https://damnfineshave.com/thread-introduction-and-scent-descriptions?pid=224608)
+  — Kyle's first-person founding story (opened 3/1/18, educators,
+  launch scents).
+- djudge.me Lather Games 2025 threads (Jun 25, 2025 posts) — Kyle +
+  April, Kearney NE, four launch scents, Trouble Maker 2nd place
+  r/Wetshaving scent of the year 2024.
+- Dataset census sotd_2016–2026_full.json (242,784 rows, max
+  2026-12-14) — virtue-name attestations, Courage split, SBS brush
+  footprint.
+- Catalog shards catalog/catalog_merged/{soap,aftershave,brush}.json —
+  4 verified SBS soap + 4 verified aftershave entries; corroborated
+  cluster unverified/brush/rad-dino-creations-x-summer-break-soaps-
+  resilience-w-rdc-high-mountain-rex-silve.
+- Raw watch feeds knowledge/work/*_products_2026-12-15_15*.json
+  (B&M, CL, Stirling p1–p4).

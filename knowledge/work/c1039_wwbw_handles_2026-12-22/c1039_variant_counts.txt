@@ -1,0 +1,17 @@
+corpus rows: 252535
+max thread_date: 2026-12-20
+rows by year: [('2016', 19088), ('2017', 17488), ('2018', 15441), ('2019', 22045), ('2020', 29267), ('2021', 31542), ('2022', 28304), ('2023', 25028), ('2024', 23206), ('2025', 22135), ('2026', 18991)]
+three-word variant genuine brush rows: 52 authors: 11
+'Wildwest' brush rows: 194 authors: ['EavestheGiant', 'Kispian', 'Letitroll13', 'OnionMiasma', 'chef_s', 'chefkoolaid', 'chillaxdude7', 'duffmanasu', 'jpq3366', 'peasantcore', 'rhconway', 'rocksalt131', 'smallbag', 'truck_nuts']
+   duffmanasu 2017-06-21 'WildWest Brushworks w/ Tuxedo knot'
+   EavestheGiant 2018-01-17 'Wildwest Creamsicle 24mm Tuxedo'
+   EavestheGiant 2018-01-18 'Wildwest Creamsicle 24mm Tuxedo'
+   EavestheGiant 2018-01-21 'Wildwest Creamsicle 24mm Tuxedo'
+   EavestheGiant 2018-01-22 'Wildwest Creamsicle 24mm Tuxedo'
+   EavestheGiant 2018-01-26 'Wildwest Creamsicle 24mm Tuxedo'
+   EavestheGiant 2018-01-29 'Wildwest Creamsicle 26mm Black Mag'
+   EavestheGiant 2018-01-31 'Wildwest Creamsicle 26mm Black Mag'
+Nebula WWBW rows all spellings: 74 authors: ['Madflava81', 'Marquis90', 'OnionMiasma']
+Creamsicle WWBW rows all spellings: 104 authors: ['Aresmsu', 'EavestheGiant', 'Impressive_Donut114', 'RedMosquitoMM', 'intertextonics', 'wallygator88']
+Monsoon WWBW rows all spellings: 138 authors: ['Aresmsu', 'EldrormR', 'nonsenseofsight']
+WWBW genuine brush rows all spellings: 2734 authors: 98

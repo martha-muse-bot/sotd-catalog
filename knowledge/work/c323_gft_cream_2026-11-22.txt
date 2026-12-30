@@ -1,0 +1,103 @@
+# (c4-narrow-323) GFT "GFT"-scent cream — evidence note, 2026-11-22 ~23:06 CST
+
+## Lead as written (256 run)
+GFT "GFT"-scent cream: 2 rows, 1 author (35048467, 2021, "Geo. F. Trumper -
+GFT - Cream"). Product is real (NST 2012 scent list), but verify the TTS
+collection + a retailer listing before creating.
+
+## Dataset census (full corpus, 241,569 rows, max thread_date 2026-11-21)
+- "GFT" + "cream" in the soap field: 11 rows, but only 4 are the GFT-SCENT
+  cream; the other 7 are GFT Sandalwood cream (neinu x7, 2022 — the
+  verified sandalwood cream entry's strings).
+- The GFT-scent cream footprint is 4 rows / 3 authors (the lead's "2 rows,
+  1 author" understates it — it counted only the exact
+  "Geo. F. Trumper - GFT - Cream" string):
+  - 2017-08-19 diametral | "GFT cream (sample)"
+  - 2020-06-04 K1986 | "[Geo F. Trumper Soft Shaving Cream](https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/)"
+  - 2021-01-02 35048467 | "Geo. F. Trumper - GFT - Cream"
+  - 2021-01-03 35048467 | "Geo. F. Trumper - GFT - Cream"
+- Full "GFT" soap-field census (19 rows): the 4 cream rows above + 7
+  Sandalwood cream + 2 "GFT Violets" + 2 Spanish Leather (one is the
+  composite "GFT Spanish Leather | 23") + 1 GFT Rose + 1 "GFT Eucris
+  (Sample)" + 1 composite "Chiseled Face Cryogen + GFT Limes" + 1
+  "GFT cream (sample)" (counted above).
+
+## Retailer verification (two independent listings — the lead's bar is met)
+- Maggard (watch snapshot dn, 2026-11-22): "Geo F. Trumper GFT Shaving
+  Cream, 200g" — LISTED, variants available:false (sold out, not
+  delisted). Handle geo-f-trumper-gft-shaving-cream-200g.
+- Ede & Ravenscroft (shop.edeandravenscroft.com, search result live
+  2026-11-22): "Geo F Trumper GFT 200g Shaving Cream Bowl" £22.00 AND
+  "Geo F Trumper GFT 75g Shaving Cream Tube" £16.00 — both bowl and tube
+  formats live at a second retailer.
+- Corroboration: NST 2012 Trumper cream review lists GFT among the nine
+  cream scents (256 run); the maker URL itself was poster-linked in 2020
+  (K1986 row above).
+
+## Maker page status
+- The 2020 poster-linked maker URL
+  https://www.trumpers.com/products/fragrance-ranges/gft/gft-soft-shaving-cream/
+  now returns HTTP 404 via text fetch (2026-11-22) — the maker site has
+  restructured since 2020 (the /products/fragrance-ranges/ path is gone).
+- Live-browser recovery dispatched 2026-11-22 ~23:10 CST to read the exact
+  URL and, if 404, find the current GFT shaving cream page via the site's
+  own navigation. Result pending at note time — fold in when it lands.
+  [RESULT: ]
+
+## TTS collection
+- NO TryThatSoap collection link for a GFT cream exists anywhere in the
+  dataset (full-corpus grep for trythatsoap+GFT rows: the GFT rows carry
+  TTS links for OTHER products only, e.g. Eucris cream collection 2394,
+  Almond cream collection 2414). The lead's "verify the TTS collection"
+  presumes a collection that does not surface in the data.
+- trythatsoap.com itself is unreachable from this sandbox (curl 000, cert
+  broken — watch (260), still broken 2026-11-22). TTS check NOT
+  performable here and NOT needed: two retailer listings + the
+  poster-linked maker URL + the NST scent list exceed the TTS bar.
+  Do not block the entry on TTS.
+
+## Catalog state (live catalog.db, 2026-11-22)
+- NO verified or unverified entry for a GFT-scent shaving cream exists.
+  The nearest clusters:
+  - unverified/soap/gft-cream-sample (1 use / 1 author / 2017, the
+    diametral sample row) — a sample-string cluster, not a product entry.
+  - unverified/soap/trumper (bare-brand cluster, 1 use / 2024) — the two
+    35048467 rows route here (matched_2021.json, tier unverified).
+- Verified Trumper cream entries exist for coconut, rose, Spanish
+  Leather, sandalwood, eucris — GFT is the missing sixth cream (Almond
+  and Violet creams are the other two owed per the 256 run).
+- ROUTING FIND [catalog]: the K1986 2020 row routes to
+  soap/geo-f-trumper-eucris-shaving-cream by subset-rev (tier-1) in
+  matched_2020.json — a LIVE MIS-ATTRIBUTION: a GFT-scent cream row
+  currently credits the Eucris cream entry. Creating the GFT cream entry
+  (with the maker-URL alias and the "Geo. F. Trumper - GFT - Cream"
+  strings) would fix this row's routing. The diametral sample row routes
+  correctly to the gft-cream-sample cluster; the 35048467 rows sit on the
+  bare-trumper cluster.
+
+## Verdict: RESOLVED — product VERIFIED, entry owed [catalog]
+- Geo. F. Trumper GFT Soft Shaving Cream is a real, currently retailed
+  product (200g bowl + 75g tube; Maggard + Ede & Ravenscroft).
+- Validator action: create `soap/geo-f-trumper-gft-shaving-cream`
+  (naming to match the sibling cream entries, e.g.
+  soap/geo-f-trumper-eucris-shaving-cream), evidence = Maggard listing
+  (geo-f-trumper-gft-shaving-cream-200g) + Ede & Ravenscroft GFT bowl/tube
+  listings (+ maker URL if the live-browser read recovers a current one).
+  Aliases: "Geo. F. Trumper - GFT - Cream", "GFT cream (sample)" (fold
+  the sample cluster in or alias it — the sample is the same product),
+  the K1986 markdown-link string. Attestation on creation: 4 uses /
+  3 authors / 2017, 2020, 2021.
+- After creation, re-check the K1986 row's routing (should leave Eucris)
+  and the 35048467 rows (should leave the bare-trumper cluster).
+- No soap (hard) GFT-scent product is evidenced — cream only; do NOT
+  create a GFT soap entry on this evidence (consistent with the 256-run
+  matrix: GFT is among the 9 creams, not among the 7 hard soaps).
+
+## Narrow leads spun off
+- (c4-narrow-340) GFT cream maker URL — fold in the live-browser result
+  when it lands (current trumpers.com GFT cream URL, or confirm the
+  range page no longer lists a cream).
+- (c4-narrow-341) The Eucris subset-rev trap: "Geo F. Trumper Soft
+  Shaving Cream" + a GFT URL routes to Eucris cream — check whether
+  other maker-URL-linked cream strings route to the wrong sibling
+  (subset-rev on the brand+format words, URL ignored).

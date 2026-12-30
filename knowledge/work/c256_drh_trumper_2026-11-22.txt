@@ -1,0 +1,114 @@
+(c4-narrow-256) — "- Soap" suffix as author-scoped loose-usage pattern: DRH/Trumper census
+Run 2026-11-22 ~13:06 CST. Script: knowledge/work/c256_drh_trumper_census.py
+(+ add-on census in the same run). Output: c256_drh_trumper_census_out.txt.
+Dataset base: sotd_*_full.json, 241,569 rows, max thread_date 2026-11-21.
+Method: norm() = c244 (URL-strip, non-alnum -> space, lowercase); token-level
+'soap'/'cream' checks; ROW-level counts only (no alias-list double-count).
+
+PREMISE CORRECTION (established): DRH and Trumper are NOT "cream-only
+makers". Both sell parallel soap+cream for most scents.
+- DRH creams in ALL NINE scents: Almond, Arlington, Eucalyptus, Lavender,
+  Marlborough, Rose, Sandalwood, Twenty Nine, Windsor — Naked Armor trial-pack
+  copy: "every variety of shaving cream of D.R. Harris & Co: Almond, Arlington,
+  Eucalyptus, Lavender, Marlborough, Rose, Sandalwood, Twenty Nine, and
+  Windsor" (nakedarmor.com, trial-size pack page). Maker URL for Almond cream:
+  drharris.co.uk/product/almond-luxury-lather-shaving-cream-tube-75g (cited in
+  a dataset string). DRH soaps: Almond, Arlington, Lavender, Marlborough,
+  Sandalwood, Windsor (+ sticks); Eucalyptus and Rose are cream-only.
+- Trumper creams in NINE scents: Almond, Coconut, Eucris, GFT, Limes, Rose,
+  Sandalwood, Spanish Leather, Violet — Now Smell This 2012 review: "Geo F
+  Trumper shaving cream comes scented with violet, sandalwood, extract of
+  limes, rose, coconut, almond, Spanish leather, Eucris or GFT (a cologne
+  blend)". Trumper hard soaps in SEVEN scents: Almond, Coconut, Eucris, Limes,
+  Rose, Sandalwood, Violet — TESC refill listings (Sandalwood/Limes/Eucris/
+  Rose/Almond/Coconut refills 80g, InStock) + crewexperience range page
+  (VIOLET SHAVING SOAP / REFIL; VIOLET SHAVING CREAM IN BOWL/TUBE).
+
+CENSUS (696 DRH/Trumper soap-field rows), per scent, 'soap'-worded /
+'cream'-worded / bare:
+- DRH Almond 25: soap 6 / cream 7 / bare 12. Soap authors beslayed 2,
+  sgrdddy 2, namziah 1, dpunkadellic 1. Cream incl. maker-URL Almond cream
+  string + "Luxury Lather Almond Shaving Cream" sample string.
+- DRH Arlington 203: soap 33 (22 TTS) / cream 26 / bare 144. Soap authors
+  iamsms 9, CosmoBarber 6, VisceralWatch 5, BossHoggins10 4...
+- DRH Lavender 18: soap 4 / cream 2 / bare 12 (separate catalog entries).
+- DRH Marlborough 51: soap 16 (8 TTS) / cream 6 / bare 29. Soap author
+  loudmusicboy 12.
+- DRH Rose 14: soap 0 / cream 8 / bare 6. ZERO loose-"soap" usage.
+- DRH Sandalwood 66: soap 21 / cream 9 / bare 37. Both-words authors:
+  35048467, sublingual, youarebreakingthings (both formats real).
+- DRH Twenty Nine 24: soap 6 / cream 18 / bare 0. Soap = FireDragonMonkey x6
+  ONLY, all 2024; same author cream x16 same year.
+- DRH Windsor 152: soap 36 / cream 22 / bare 94.
+- GFT Coconut 13: soap 1 (XSATC 2018, "Coconut Oil Shave Soap") / cream 4 /
+  bare 8.
+- GFT Eucris 14: soap 0 / cream 6 / bare 8 (separate catalog entries).
+- GFT Limes 35: soap 9 / cream 22 / bare 4. Soap authors: ChangoBat x8
+  (2018-2021, "Extract of Limes Shaving Soap in Wooden Bowl" x4, "Hard
+  Shaving Soap" x1, TTS soap label x1) + Jdoki x1.
+- GFT Rose 29: soap 5 / cream 13 / bare 12 (separate catalog entries).
+- GFT Sandalwood 19: soap 2 (kaesees x2, 2020, "hard soap") / cream 9 / bare 8.
+- GFT Spanish Leather 27: soap 1 (Ramjet615 2023) / cream 17 / bare 9.
+- GFT Violet 6: soap 0 / cream 4 / bare 2. Cream strings: "Violet cream",
+  "Violet Soft Shaving Cream", "Violet - Cream" (35048467 x2, beslayed,
+  OutlawDan86).
+Add-on census:
+- DRH Eucalyptus 14 rows: cream 13 (8 authors, 2016-2025), bare 1, soap 0.
+  Catalog has NO Eucalyptus entry at all.
+- DRH Bay Rum 0 rows.
+- GFT "GFT" scent cream 2 rows (35048467 x2, 2021, "Geo. F. Trumper - GFT -
+  Cream").
+- GFT Almond 8 rows: cream 7 + "Geo. Trumper Almond Hard Puck" x1. Catalog
+  has NO Almond entry at all. Almond 'soap'-worded: 0 rows.
+- DRH Rose 'soap'-worded recheck: 0 rows (confirmed).
+
+VERDICT — (c4-narrow-256) RESOLVED [catalog]:
+1. The Moon Soaps loose-"soap" pattern does NOT generalize to DRH/Trumper.
+   For genuinely cream-only scents posters essentially never type "soap":
+   DRH Rose 0/14, GFT Spanish Leather 1/27 (single row), GFT Coconut 1/13
+   (single row). The cream-only 'soap' authors (ChangoBat, Jdoki, Ramjet615,
+   XSATC, kaesees) have ZERO overlap with the 251 Moon Soaps plain-'soap'
+   author set (31 authors) — no cross-maker "soap-for-cream" author habit.
+2. What the 'soap' strings on "cream-only" catalog scents mostly ARE is
+   evidence of REAL soaps the catalog lacks: GFT Limes soap (ChangoBat x8,
+   wooden-bowl/hard-soap wording; confirmed real — shopmasc "Limes Hard
+   Shaving Soap (80g)", Fendrihan "Limes Shaving Soap with Wooden Bowl",
+   TESC refill InStock), GFT Sandalwood soap (kaesees x2 "hard soap";
+   confirmed real — TESC "Sandalwood Wooden Shaving Bowl & Soap" InStock,
+   Fendrihan bowl CDN$46.50), GFT Coconut soap (XSATC x1; confirmed real —
+   TESC "Coconut Oil Shaving Soap Refill 80g" InStock, Fendrihan bowl).
+3. ONE clean author-scoped loose-usage case: FireDragonMonkey / DRH Twenty
+   Nine — 6 'soap' + 16 'cream' strings, all 2024, one author, cream-only
+   product (Twenty Nine cream confirmed: SalonCentric, NA bowl+tube,
+   HairMaker; no soap listing anywhere). The catalog's single Twenty Nine
+   entry (soap category, both aliases) is the right shape; no sibling owed.
+   All other "both words" authors (35048467, sublingual, youarebreakingthings
+   on Sandalwood; Boar_is_better on Arlington; dpunkadellic on Lavender;
+   reddeckwinning on GFT Rose) sit on scents where BOTH formats are real —
+   consistent with owning both, not loose usage.
+4. MATCHER IMPLICATION: no author-scoped "soap"-for-cream rule is needed.
+   Posters are format-accurate except for one author and TTS-label artifacts.
+   The routing noise comes from the CATALOG's folded cream aliases on soap
+   entries, not poster behavior. Fix is catalog-side (split the folded
+   entries), not matcher-side.
+5. 244 CLASS B REINTERPRETATION [catalog]: the DRH block of 244's corrected
+   ~286 (DRH 45 alias-matched literal-'cream' strings; 70 scent-level
+   cream-worded rows across the five folded-alias scents Almond 7 /
+   Arlington 26 / Marlborough 6 / Sandalwood 9 / Windsor 22) is NOT poster
+   mis-attribution — DRH sells a cream in every one of those scents (trial
+   pack lists all 9). Validator action changes: cream siblings owed, not
+   "fold as loose-usage aliases". The 244 routing fact stands; the
+   interpretation for DRH is corrected. Same question now open for the other
+   244 Class B makers (new lead 321).
+6. CATALOG GAPS OWED [catalog]: GFT Limes soap; GFT Sandalwood soap; GFT
+   Coconut soap; GFT Violet cream; GFT Almond (cream 7 rows + soap 1 "Hard
+   Puck" row); DRH Eucalyptus cream (14 rows, 13 cream, 8 authors); DRH
+   cream siblings for Almond/Arlington/Marlborough/Sandalwood/Windsor (split
+   the folded entries); GFT "GFT"-scent cream (2 rows, 1 author — thin,
+   lead-level, verify TTS collection + retailer listing first).
+7. Catalog inconsistency noted: the same parallel-format pattern is
+   represented two ways — separate entries (DRH Lavender, GFT Eucris, GFT
+   Rose) vs cream aliases folded onto the soap entry (DRH Arlington,
+   Marlborough, Sandalwood, Windsor, Twenty Nine, Almond). Validators to
+   pick one representation; the split direction is the one the evidence
+   supports.

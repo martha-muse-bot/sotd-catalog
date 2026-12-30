@@ -1,0 +1,173 @@
+# Evidence note — Run 2026-12-23 ~20:06 EST — (1069) WWBW knot-menu vs dataset census; (1071) FredBikes9876's PBJ "SHD Badger"
+
+## Thread pulled
+Backlog (1069) — which of the 11 maker-guide knots appear in dataset strings as WWBW knots;
+(1071) — FredBikes9876's "SHD Badger" on his PBJ: Sweet Spot Xtra Dense under Maggard's SHD
+label, or a Maggard SHD set in the handle? Both spun off the 18:06 run, which found Derek
+Wheeler's own site (wildwestbrushworks.com) and his Field Guide to Knots menu.
+
+## Sources used
+- Maker knot menu, ESTABLISHED 18:06 run (Field Guide to Knots, wildwestbrushworks.com,
+  read live 2026-12-23): Badger — Sweet Spot Xtra Dense, Silvertip, 2-Band Badger Bulb.
+  Synthetic — Adobe, Boss, Bullseye, Cashmere, Panda, Plissoft, Timberwolf, Tuxedo.
+- Full-corpus census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20) via
+  c1069_wwbw_knots.py/.txt + c1069_followup.py/.txt (this dir).
+- Standing watches via c1069_watchdiff.py/.txt (OLD = c1067 18:06 feeds; N paths verified by
+  hand before running — the first sed pass DID break OLD to the new dir and failed with
+  FileNotFoundError; fixed lines 7–8 by hand and re-ran clean).
+- WWBW own-site recheck: wildwestbrushworks.com/products.json (636,517 bytes — byte-identical
+  size to the 18:06 read).
+
+## Findings
+
+### Census base
+- WWBW brush-field rows: 3,214 (2016–2026 corpus). Sizes named: 26mm 1,338 / 24mm 753 /
+  28mm 57 / 30mm 41 (24mm = Etsy era, 26mm = new-store era; store sells "a 26mm knot of
+  your choice").
+- 922 rows carry NO knot token at all (handle-only strings, DG-knot strings, Fanchurian/
+  SynBad/2BED third-party knots, bare colourway names).
+
+### Menu-knot coverage (brush-field rows / authors / years)
+- Sweet Spot: 115 / 6 (RedMosquitoMM 47, sahenders 34, gcgallant 27, wallygator88 3,
+  nickasimpson 3, Aresmsu 1), 2021–2026. CLEANEST menu knot: corpus-wide "sweet spot"
+  brush rows = exactly these 115 — zero non-WWBW rows, zero third-party contamination.
+  WWBW-only knot.
+- Silvertip: 89 / 7, 2018–2026; 82 bare (WWBW's own Silvertip reading); 9 rows name
+  "Elite" — all NoPantsJake, Dec 2018–Mar 2019 ("w/ Elite 26mm Silvertip" 6x, 24mm 1x,
+  bare "w/Elite 26mm" 1x, "Elite Manchurian 26mm" 1x) — third-party knot source, unpinned
+  (new lead 1074).
+- 2-Band: 120 / 16, 2018–2025. Splits: 20 name a third-party maker; of the 100 bare,
+  32 carry the SHD tag ("26mm SHD 2-Band Badger" 25x, "SHD Two Band Badger" 9x, "SHD
+  2BandBadger" 6x — Maggard reading) and 68 carry no SHD ("26 mm 2-Band Badger Fan
+  Parfait" 25x, "Nebula 2 Band Badger" 8x — WWBW's own 2-Band Badger Bulb candidates,
+  lead-grade).
+- Adobe: 6 / 1 (StopTheHumans, 2019, all "w/ Adobe knot"). Corpus-wide "adobe" brush
+  rows = exactly these 6 — WWBW-only.
+- Boss: 100 / 9, 2017–2026. 25 explicitly Turn N Shave Boss ("Stormy River Turn N Shave
+  Boss Knot 26mm" 14x, "Stormy River - TurnNShave Boss Synthetic - 26mm" 11x, 2 authors);
+  72 bare ("26 mm Boss" 27x, "Blue & Black 26mm BOSS Knot" 12x) — AMBIGUOUS shared name
+  (WWBW's own Boss vs TNS Boss loose knots); never assign on the bare string.
+- Bullseye: ZERO WWBW rows. Corpus-wide "bullseye" brush rows = 213, ALL "Bullseye
+  Brushworks" the maker brand (115x "26mm Synbad", 47x bare, 26x "Odin's Beard Bulb").
+  NAME COLLISION: "Bullseye" in dataset strings = the maker, never Derek's Bullseye
+  synthetic — unless a WWBW-handle + Bullseye-knot string ever appears.
+- Cashmere: 122 / 14, 2018–2026. 19 explicitly AP Shave Co Cashmere Fan; 90 bare
+  ("Blue Space 26mm Cashmere" 55x, gcgallant) — shared name (AP Shave Co Cashmere is a
+  known knot); ambiguous on the bare string.
+- Panda: 4 / 1 (StopTheHumans, 2019, "w/ Panda Knot" 2x + 26mm 1x + "w/ Panda knot" 1x)
+  — WWBW's Panda synthetic, single-author. Corpus-wide "panda" = 117 rows, dominated by
+  Yaqi Panda brush (71x "Yaqi Panda 24mm Two Band Badger") — collision warning: bare
+  "Panda" is Yaqi's brush unless WWBW-qualified.
+- Plissoft: 22 / 2 (w3strnwrld 21, ilovetofaceswap 1), 2019–2022 ("26 mm Plissoft -
+  *Gila" 8x).
+- Timberwolf: 387 / 12, 2018–2025; 386 bare ("Monsoon 24mm Timberwolf" 119x EldrormR,
+  "Shock 26mm Timberwolf" 57x, "Samurai 26mm Timberwolf" 46x). Shared knot name
+  (Maggard/AP Shave Co/TNS Timberwolf all exist) but ZERO WWBW rows name a third-party
+  maker — menu reading = WWBW's own Timberwolf; never fold into another maker's
+  Timberwolf entry on the string alone.
+- Tuxedo: 274 / 20, 2017–2022. 85 explicitly AP Shave Co Tuxedo ("Blue and Purple"
+  handle w/ APShaveCo 24 mm Tuxedo knot, 45x + 28x + 12x); 188 bare ("Gila with 26mm
+  Tuxedo knot" 43x cryptos9099, "Enceladus 26mm Tuxedo" 18x) — shared name, ambiguous
+  on the bare string.
+
+### The structural finding: third-party knots dominate WWBW rows
+- Named third-party knot makers inside WWBW brush strings: Maggard 373 rows / 15 authors;
+  Oumo/Fanchurian 348 / 13; AP Shave Co 245 / 9 (SynBad 34x, 2BED 26x, Tuxedo, Cashmere);
+  Declaration/DG knots 131 / 17 (B3 42x, B11 7x, B6 5x, B09A 5x); Turn N Shave 30 / 2;
+  "black mag" 81 / 1 author (EavestheGiant — new lead 1073); Elite 9 / 1 (NoPantsJake).
+- Derek sells handles with knot choice (Etsy era and new store alike); the handle/colourway
+  is the constant, the knot varies. CATALOG RULE: WWBW brush entries are handle+colourway
+  entries with a knot attribute; a knot token on a WWBW string names the knot IN the
+  handle, never a WWBW knot unless the token is one of Derek's menu names AND no
+  third-party maker is named.
+
+### SHD on WWBW strings
+- SHD: 639 WWBW rows / 25 authors, 2019–2026. SHD is Maggard's label corpus-wide (9,370
+  SHD brush rows, dominated by Maggard SHD strings: "Maggard Razors 24mm SHD two-band
+  badger" 405x etc.). The dominant WWBW pattern names Maggard explicitly ("+ Maggard
+  24mm SHD" 72x, "w/ 26mm Maggard SHD Badger" 66x, "w/ Maggard SHD 24mm fan knot" 31x).
+- Bare-SHD WWBW rows (2019–2021, e.g. "Wild West 24mm SHD" 59x, "Wild West 26mm SHD
+  badger" 41x) stay on the Maggard default pending evidence — new lead (1075).
+- EXCEPTION: FredBikes9876's PBJ — see (1071) below.
+
+### (1071) RESOLVED as lead-grade, NOT established — FredBikes9876's PBJ "SHD Badger"
+- His 39 PBJ rows (2026-09-10 → 2026-11-25) all read "Wild West Brushworks PBJ SHD
+  Badger". His Sep 18 note: "the SHD badger knot is a touch too scritchy for me" (and
+  "probably has a way to go before it is fully broken in").
+- LEANING Sweet Spot Xtra Dense: (a) purchase channel — first row 2026-09-10, one day
+  after the pbj-1 listing (2026-09-09); the new store sells handles with knot choice
+  from Derek's menu only; (b) Fred names Maggard NOWHERE for any knot in 764 rows —
+  his only Maggard mention anywhere is a 2025 retailer reference for a soap ("per BaM
+  via Maggards"), and his only SHD rows in his whole history are the PBJ; (c) corpus
+  pattern: Maggard-SHD-in-WWBW-handle rows name Maggard explicitly (373 rows) — Fred's
+  string does not; (d) "Xtra Dense" ≈ "Super High Density" semantically, and Fred is a
+  precise knot-namer elsewhere (Fanchurian v30, G5C, Oumo ST2, Zenith B37).
+- COUNTER: no Fred statement naming Sweet Spot; no photo; his "scritchy" note sits
+  against the guide's "gel-like tips" (a new dense badger pre-break-in is the
+  reconciliation, not proof).
+- CATALOG: keep his 39 rows on the PBJ colourway entry; knot attribute = WWBW Sweet
+  Spot, LEAD-GRADE; do NOT fold into any Maggard SHD entry. Reopen on Fred's own
+  confirmation or a knot photo.
+
+### Notes-field check: NEGATIVE
+- 44 WWBW rows have a knot word in notes but no knot token in the brush string — all
+  false positives (generic idiom "sweet spot", "synthetic" as a category, or knots
+  already named in the brush string, e.g. ChangoBat's 2BED/SynBad notes, Aresmsu's TNS
+  ghost-knot note). No hidden knot data in notes.
+
+### Side pins
+- "#STUBBY" is a June-2022 challenge tag, not a variant name: the two WWBW Sweet Spot
+  #STUBBY rows are sahenders' Matador (2022-06-02) and RedMosquitoMM's "Ag" (2022-06-13),
+  whose note says his Ag brush "feels different... it's a short loft". Record: a
+  short-loft Sweet Spot set exists (RedMosquitoMM's Ag) — loft is a set-depth attribute,
+  never a variant entry.
+- "Faux Horse" on WWBW handles: 5 rows, jpq3366, Dec 2018–Feb 2019 ("Ahoy"/"Aweigh"
+  24mm Faux Horse) — lead-grade Maggard's Faux Horse Hair synthetic (the same-era
+  absolut247 row names "Maggard's Faux Horse Hair synthetic" explicitly, though on a
+  Raven Brush Works / Wild West Shaving Co handle — a DIFFERENT maker; never fold that
+  row into WWBW).
+- "Elite" knot source unpinned (1074); "black mag" knot identity unpinned (1073).
+
+### (1027)/(1019) rechecks
+- No new dataset pull (242,991 rows, max 2026-12-20) — B17 Magic Hour still 1 row;
+  B19 still zero. Dec 21 still missing per the Dec 22 keeper ruling (wait for
+  tomorrow's keeper run).
+
+### Watches [catalog]
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99, Seville splash
+  out / balm in $21.99, Ubrique avail $24.99, Lavanille sample avail $3.99, Dorco Prime
+  Platinum $1.49 still out).
+- (756) Stirling NO CHANGE — CORRECTION: any-avail is 821, not 820. The deduped st_all
+  count is 821 at both 18:06 and 20:06 (850 unique products, zero dupes); the 16:06 /
+  18:06 log texts carried 820, off by one on both ends of the 16:06 Apple Waffle flip
+  (before 820, after 821 — the texts said 819→820). Zero flips 18:06→20:06. Goron Spice
+  bath out, Rejuvenation bath out, Eggnog splash sample in / full-size out, soap jar in,
+  SB-129 EdT live.
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true; Confluence
+  $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical (31,841 bytes, sha
+  f4a7e7b5ec70). (846) Scent Descriptions visible text NO CHANGE (45,281 chars).
+  (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in / AS out).
+  (1006) Stone Field NO EXPANSION (376, 6 Touque SKUs). Touque maker site NO CHANGE
+  (12 products, all in). (905) AVSC NO CHANGE (39 products, 34 any-avail; OUT: 3 Frontier
+  deodorants + 2 XL soap bars).
+- NEW WATCH — WWBW own site, first read: 118 products, 3 available (Bronze Spring $80,
+  Gokopelli $65, Orange Damascus $70); products.json 636,517 bytes, same size as 18:06.
+
+## New narrow leads
+- (1073) "black mag" knot identity — 81 rows, 1 author (EavestheGiant, 2018–2019,
+  "Dreamsicle 24mm black mag" 56x / "Creamsicle 26mm Black Mag" 18x). Maggard Black Mag?
+  A Derek-era knot name? (his notes/photo route).
+- (1074) "Elite" silvertip/Manchurian knot source — 9 rows, 1 author (NoPantsJake,
+  Dec 2018–Mar 2019). Which vendor is "Elite"?
+- (1075) Bare-SHD 2019–2021 WWBW rows ("Wild West 24mm SHD" 59x, "Wild West 26mm SHD
+  badger" 41x) — Maggard default vs Derek's own dense-knot era offering. The 2026 PBJ
+  case is settled lead-grade Sweet Spot; the older bare rows stay on the Maggard default
+  pending a listing/note.
+- (1076) WWBW "Faux Horse" — confirm Maggard's Faux Horse Hair synthetic as the knot in
+  jpq3366's Ahoy/Aweigh (5 rows, 1 author, Dec 2018–Feb 2019); second author or a
+  listing would firm it.
+
+## Backlog changes
+- 2 resolved: (1069), (1071). 4 new narrow leads: (1073), (1074), (1075), (1076).
+  (1070) store colourway census and (1072) title/handle mismatch audit stay open.

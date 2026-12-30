@@ -1,0 +1,206 @@
+# (c4-narrow-249) TOBS Sandalwood split follow-through + evidence-format audit of the other TOBS entries
+Learner run 2026-11-20 ~03:06 CST. Follows the 01:06 run's (c4-narrow-247) finding.
+
+## Question
+247 found verified `soap/taylor-of-old-bond-street-sandalwood` is format-mixed (evidence =
+Naked Armor wooden-bowl SHAVING SOAP page; aliases = cream + soap + stick) and called for a
+split, plus "puck entries OWED" for Avocado (3 rows), Grapefruit (3), Peppermint (2), and
+singletons for Almond/Lavender/St James/Mr Taylor's. 249 asks: audit the other TOBS entries'
+evidence for format-mixing, and follow the Sandalwood split through.
+
+## Method
+1. Dumped all 22 verified TOBS soap entries from live catalog.db (evidence + aliases) —
+   knowledge/work/c249_tobs_audit.txt.
+2. Re-used the 247 census (knowledge/work/c246_census.json §247: 35 distinct TOBS
+   soap/puck/refill strings, 67 rows) and re-read the NOTES field of every genuine
+   soap-string row — the notes disambiguate what the poster actually used.
+3. Retailer sweep (Ulta full brand page, Target brand page, Bib & Tucker 78-product
+   collection, Naked Armor, YourShaving, The English Shaving Company, Cuchilleria Moreno):
+   which TOBS scents exist as hard shaving soap (wooden bowl / refill) at all?
+4. B&B threads: Sandalwood shaving stick review (438920, ~2014-15); TOBS scents
+   comprehensive review (451859, all creams).
+
+## Findings
+
+### A. The maker sells exactly ONE hard shaving soap: Sandalwood (ESTABLISHED)
+- Ulta's full TOBS brand page: the ONLY "Shave Soap" products are "Sandalwood Traditional
+  Shave Soap Refill" ($24.99) and "Sandalwood Traditional Shave Soap in Acadia Wooden Bowl"
+  ($62.99). Every other scent appears only as "Traditional Wet Shaving Cream Bowl".
+- Target brand page (18 products): same — only "Sandalwood Shave Soap Refill" ($19.99);
+  all other scents are cream bowls/tubes. Bib & Tucker (78 products): only "Sandalwood
+  Shave Soap Refill" ($24.99) + "Sandalwood Shave Soap in Wooden..." ($62.99).
+- Naked Armor: "Taylor of Old Bond Street Sandalwood Wooden Shaving Bowl 3 oz" (acacia bowl,
+  refillable; INCI potassium palmate/stearate — a hard soap).
+- YourShaving lists Almond / Peppermint / Cedarwood / Grapefruit / St James / Royal Forest
+  etc. ALL as "shaving cream 150g". The English Shaving Company: same pattern.
+- Caveat: the primandprep review claims TOBS makes shaving soaps in "a number of different
+  scents including Avocado and Grapefruit" — contradicted by every retailer listing checked;
+  NOT followed. The manandshaving.nl retailer copy ("shaving soaps are supplied in a
+  beautiful luxury wooden bowl") is generic brand copy, not a per-scent claim.
+- Consequence: NO TOBS scent besides Sandalwood has a hard-soap product. Any poster
+  "- Soap" string for another scent is loose usage of the cream (or of a cream sample).
+
+### B. The notes field settles the non-Sandalwood strings (ESTABLISHED)
+Every non-Sandalwood "- Soap" string traces to a cream or cream sample, in the poster's own words:
+- blipsnchitz7 Eton 2024-06-12 ('TOBS - Eton College - Soap'): "This is the last sample of
+  TOBS I have and I cannot wait to get rid of it. Not a fan of the TOBS my skin feels dried
+  out after but it is indeed a cream." — explicit: CREAM.
+- blipsnchitz7 Grapefruit x3 (2023-07-22 / 09-03 / 09-04): "getting rid of all my TOBS
+  samples" / "Thought I could finish this sample today" — cream samples.
+- blipsnchitz7 Almond 2023-07-19 ('TOBS - Almond Shaving Cream - Soap'): hybrid string
+  carrying BOTH words; sample-era post; no hard soap exists. Loose.
+- gorgbob Peppermint x2 (2022-10-10 / 11-07): "Liking menthol shaving creams" / "Finished
+  the sample... toothpaste texture" — cream sample. gorgbob Avocado x3 (same author, same
+  Oct-Dec 2022 window, same "- Soap" suffix pattern): loose by the same pattern.
+- dpunkadellic Lavender 2023-07-27 ('Taylor Of Old Bond Street - Lavender - Soap'): "This
+  sample has turned more into a thick paste now and I was able to rub it into my face" —
+  a dried-out CREAM sample. Loose, poster-explained. (Same author as the genuine Sandalwood
+  soap strings — he uses "- Soap" for both; the notes, not the suffix, decide.)
+- igord Organic 2024-07-25 ('Taylor of Old Bond Street - Unscented, Organic - Soap'): the
+  post's photo is the SAME imgur (SC799Yc) as the entry's photo evidence — tub reads
+  "ORGANIC SHAVING CREAM PRESERVATIVE AND FRAGRANCE FREE". Photo-confirmed cream.
+- lamp2244 St James 2024-05-03 (1 row, no format word in notes) + guy___________ St James
+  x2 (2023-01-07/08) + Mr Taylor's x1 (2023-04-23): no format words, no retail existence
+  for either scent as hard soap — loose usage, same "- Soap" suffix pattern.
+- mpark6288 'Taylor Of Old Bond Street - Eton - Puck' (2025-11-08, 1 row): the ONLY string
+  using "Puck" instead of the "- Soap" suffix; notes say nothing about the product
+  ("Continuing to break in my boar brush..."). No Eton shaving soap exists at any retailer
+  (Eton = cream bowl + bath soap only). One row, one author, no corroboration: NOT evidence
+  for an Eton puck entry. Treat as loose usage; the existing
+  `unverified/soap/taylor-of-old-bond-street-eton-puck` cluster should fold to the cream
+  entry as a loose-usage alias, never promote on this row.
+- gotham77 composites (10 rows: 'TOBS <scent> Shaving Cream w/Williams Mug Shaving Soap'
+  etc.): P-25 composites; the soap word belongs to Williams Mug Shaving Soap. Already
+  excluded in 247; re-confirmed here.
+
+### C. CORRECTION to the 247 "puck entries OWED" call [catalog]
+247's puck-owed call for Avocado (3), Grapefruit (3) and Peppermint (2) is RETRACTED: all
+eight rows are cream-sample loose usage per §B, and no such product exists per §A. No puck
+entries are owed for Avocado, Grapefruit, Peppermint, Almond, Lavender, St James, Mr
+Taylor's, Coconut, Jermyn Street, Cedarwood, Tobacco Leaf, or Eton College. The 247
+Sandalwood split call STANDS and is strengthened (see §D). Validators: do NOT create puck
+entries on the 247 call; the alias strings stay on the cream entries as loose-usage routing
+aliases (same treatment as Moon Soaps Amaretto/Tobacco Flower in 246).
+
+### D. Sandalwood is a THREE-format product, not two (ESTABLISHED) [catalog]
+The 247 split ("soap bowl/refill puck/stick vs cream tub") is confirmed and the stick is
+now maker-evidenced:
+- Maker newsletter (Mailchimp campaign archive, TOBS own list): "New Sandalwood Range
+  Launches! ... The same great fragrance as our classic aftershave has now been expanded
+  into Shaving Cream, Shaving Soap, Shaving Sticks, Bath Soap and coming in a few weeks
+  will be the Aftershave Milk." — all three shaving formats launched together as one range.
+  (Archive page carries no visible date in the text fetch; the B&B stick review thread
+  438920 dates to ~Dec 2014, bracketing the range launch to ~2014-2015.)
+- B&B 438920 (firsthand review): "Taylor's of Old Bond St. Sandalwood Shaving Stick" —
+  2.5 oz roll-up tube "similar to deodorant", ~$13-14, "mild hard/soft cream form".
+- Current status: still listed on Amazon (Scout Health cites Amazon price Nov 18, 2026,
+  $27.95, "LimitedAvailability"; top5best shave-stick list carries "Taylor Luxury
+  Sandalwood Shaving Stick 75ml"); NOT in Ulta/Target/Bib & Tucker's current TOBS ranges.
+  Status = still listed, thinly distributed; discontinuation NOT established.
+- Dataset stick strings: 5 rows, 2 authors — gotham77 'Taylor of Old Bond Street
+  Sandalwood Shave Soap Stick' x2 (2021-07-22/23) + 'TOBS Sandalwood Shave Soap Stick' x2
+  (2021-10-11; + 'TOBS Sandalwood Soap Stick' 2021-10-08) and simplepleashures x1
+  (2022-02-13). Consistent with a real, still-owned stick.
+- Dataset soap strings (~31 genuine rows): multi-author, multi-year — dpunkadellic
+  2021-06-18/20 ("Bought the soap because I figured it'd last longer than [the cream]"
+  — explicit purchase of the SOAP after sampling the cream), wohnjilliams 2023,
+  LazyAssassin_ 2023, shadowman-12 2019 ('shaving soap'), kaesees 2020 ('hard soap'),
+  lboothby 2020 ('hard soap'), rocksalt131 2022 ('Sandlewood' typo), Crub22 2024
+  ('Soap Sample'), and Gerry7070's 2025 kill-run: 13 posts Oct 2 – Dec 31, 2025 working
+  through one Sandalwood soap ("Still trying to kill TOBS", "Killing TOBS At Last !! ...
+  That's my 11th kill this year") — a hard-soap usage signature (a cream tub does not take
+  three months to kill).
+- VALIDATOR CALL (replaces the 247 two-way split): split verified
+  `soap/taylor-of-old-bond-street-sandalwood` into THREE entries — (1) Sandalwood Shaving
+  Cream (tub; evidence = cream listings), (2) Sandalwood Shaving Soap (wooden bowl +
+  refill puck; evidence = Naked Armor bowl page + Ulta refill), (3) Sandalwood Shaving
+  Stick (2.5 oz; evidence = B&B 438920 firsthand review + Amazon listing). The entry's
+  current aliases sort cleanly: cream forms vs 'soap'/'hard soap' forms vs 'stick' forms.
+
+### E. Evidence-format audit of the other TOBS entries (the 249 ask)
+All 22 verified TOBS soap entries audited (evidence + aliases, c249_tobs_audit.txt):
+- CREAM, evidence clean, no literal-'soap' aliases (10): Almond (Maggard Almond Shave
+  Cream 150g), Cedarwood (Bib & Tucker Cedarwood Shaving Cream Bowl), Coconut (Beard &
+  Blade Coconut Shaving Cream 150g), Jermyn Street (Cuchilleria Moreno Jermyn Street
+  Shaving Cream 150g), Lavender (vshod Lavender Shaving Cream 150g + Ulta Lavender
+  Traditional Wet Shaving Cream Bowl), Tobacco Leaf (Ulta Tobacco Leaf Traditional Wet
+  Shaving Cream Bowl), Natural (English Shaving Company Natural Shaving Cream 150g),
+  Mr Taylor's (V Shod Mr Taylors Shaving Cream 150g), Lime Zest (English Shaving Company
+  Lime Zest Shaving Cream Tub 150g), Eton College Shaving Cream (Beard & Blade Eton
+  College Shaving Cream 150g).
+- CREAM, evidence = SOTD posts + tub photo, no literal-'soap' aliases (6): Grapefruit
+  (photo tub reads 'Grapefruit — Shaving Cream'; SOTD posts all say cream), Avocado
+  (photo), Peppermint (photo tub reads 'PEPPERMINT SHAVING CREAM'), Royal Forest (photos),
+  Lemon and Lime (photo + review), Oud (photo), Rose (photo).
+  NOTE: the 249 lead said "Grapefruit evidence is cream SOTD posts" — confirmed, and the
+  photo tub clinches it; the 3 blipsnchitz7 'Grapefruit - Soap' rows are cream samples
+  (§B), not a format-mix in the entry.
+- CREAM entries carrying ONE literal-'soap' alias each — all loose usage, keep as routing
+  aliases, no split (3): St James ('Taylor Of Old Bond Street - St. James - Soap',
+  lamp2244 2024-05-03, merged 2026-10-23 as a form-variant twin — re-classified here as
+  loose usage of the cream), Peppermint ('TOBS - Peppermint - Soap', gorgbob x2, cream
+  sample per §B), Organic ('Taylor of Old Bond Street - Unscented, Organic - Soap',
+  igord 2024-07-25, photo-confirmed cream tub per §B).
+- Oddity (not format-mixed, flag for validators): `soap/taylor-of-old-bond-street-eton-college-aftershave`
+  sits in the soap category with set-cross-validation evidence only (sibling aftershave
+  entry) and one alias ('Taylor of Old Bond St | Eton College'). It is an aftershave
+  entry mis-filed in the soap category — same cross-category pattern as 244's balm
+  entries. Recommend re-filing to the aftershave category, not a format decision.
+- Sandalwood: see §D (three-way split owed).
+
+### F. BONUS FIND — TOBS "Spicy Sandalwood" is a real, current, distinct scent with SOTD presence and NO catalog entry [catalog]
+- Current retail: Target ("Spicy Sandalwood Shaving Cream Bowl, 5.3 oz Plastic Bowl",
+  $23.99, flagged "New at target"); YourShaving ("TAYLOR OF OLD BOND STREET Spicy
+  Sandalwood shaving cream 150g", €19.94); The English Shaving Company ("Spicy Sandalwood
+  Shaving Cream Tub 150g", £13.46, in stock, "A new addition"); Cuchilleria Moreno
+  (150g, in stock); Mootes.ch (CHF 21.00).
+- Distinct scent, not a Sandalwood rename: fougere — top pink pepper / geranium /
+  lavender / rosemary / amber; heart carnation / fern / orange blossom; base patchouli /
+  vetiver / powdery musk / rockrose / sandalwood. Cuchilleria Moreno: "Spicy Sandalwood
+  is a distinct variation of classic Sandalwood, with pink pepper as one of its defining
+  characteristics." Classic Sandalwood's notes are different (eucalyptus, camphor, clove,
+  bergamot, neroli, ylang ylang, patchouli, rosemary — per the maker launch newsletter).
+- Dataset: exactly ONE genuine string — throwa-waaaay 2026-10-27, 'Taylor of Old Bond
+  Street - Spicy Sandalwood' (soap field). (The only other hit is a 2021 Chatillon Lux
+  fragrance note mentioning sandalwood.) First dataset use Oct 27, 2026 + "new addition"
+  retailer copy = 2026 launch, date unpinned.
+- VALIDATOR CALL: entry owed — `soap/taylor-of-old-bond-street-spicy-sandalwood`
+  (Shaving Cream). Launch-date pin is a new narrow lead (c4-narrow-254).
+
+## Validator calls summary [catalog]
+1. SPLIT verified `soap/taylor-of-old-bond-street-sandalwood` THREE ways (cream tub /
+   hard soap bowl+refill / shaving stick) — supersedes the 247 two-way split call.
+2. DO NOT create puck entries for Avocado / Grapefruit / Peppermint / Almond / Lavender /
+   St James / Mr Taylor's / Eton (247 call RETRACTED for those scents); their "- Soap"
+   strings stay as loose-usage routing aliases on the cream entries.
+3. FOLD `unverified/soap/taylor-of-old-bond-street-eton-puck` into the Eton College cream
+   entry as a loose-usage alias (single mpark6288 row, no product exists); never promote.
+4. CREATE `soap/taylor-of-old-bond-street-spicy-sandalwood` (new 2026 scent; first dataset
+   use 2026-10-27; evidence = English Shaving Company / YourShaving / Target listings).
+5. RE-FILE `soap/taylor-of-old-bond-street-eton-college-aftershave` to the aftershave
+   category (mis-filed; set-cross-validation evidence only).
+
+## New narrow leads spun off
+- (c4-narrow-254) TOBS Spicy Sandalwood launch date — pin it (maker announcement? first
+  retailer listing?); check whether aftershave/fragrance formats exist for the scent too.
+- (c4-narrow-255) TOBS Sandalwood shaving stick — current status: still listed on Amazon
+  (Nov 18, 2026) but absent from Ulta/Target/Bib & Tucker; pin whether it is discontinued
+  or just thinly distributed, and whether any other scent ever had a stick.
+- (c4-narrow-256) The "- Soap" suffix as an author-scoped loose-usage pattern — the same
+  four authors (gorgbob, blipsnchitz7, dpunkadellic, guy___________) apply "- Soap" to
+  creams across scents; check whether the pattern appears for OTHER cream-only makers
+  (e.g. DRH, Trumper) and whether the matcher needs an author-scoped rule for it.
+
+## Method notes
+- The notes field is the disambiguator the census cannot see: a "- Soap" string is
+  loose usage when the poster's own note says "sample", "cream", or "toothpaste texture",
+  and genuine when the note narrates buying/using the soap ("Bought the soap because
+  it'd last longer", a 3-month kill-run). Always read the notes before calling a
+  puck entry owed.
+- A "- Soap" suffix shared by several authors across several scents is a community
+  convention, not product evidence — the same authors apply it to scents where no hard
+  soap exists. The maker catalog (which scents exist in which format) is the decisive
+  check, and for TOBS it is unambiguous: Sandalwood only.
+- A review site's loose claim ("shaving soaps in a number of scents including Avocado
+  and Grapefruit") loses to every retailer's per-scent listing. Retailer listings are
+  per-SKU evidence; review prose is not.

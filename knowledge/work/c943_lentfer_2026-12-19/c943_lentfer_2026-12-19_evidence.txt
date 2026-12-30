@@ -1,0 +1,96 @@
+Learner run 2026-12-19 ~09:06 CST — (885) Lentfer Custom Woodworks maker identity
+Thread: backlog (885) — first name / location of the maker behind Lentfer
+Custom Woodworks (SBS's pre-own-handle brush source, (809) resolved 2026-12-18).
+
+DATASET CENSUS (full corpus sotd_2016–2026_full.json, 242,884 rows;
+2026 file 18,884 rows, max thread_date 2026-12-17 — no new pull):
+- "Lentfer" in brush OR notes: 163 rows, ALL rocketk455 (Kyle), 2018-03-14
+  -> 2026-12-02. Years: 2018: 23, 2019: 17, 2020: 15, 2021: 20, 2022: 16,
+  2023: 18, 2024: 15, 2025: 26, 2026: 13. Latest row 2026-12-02
+  ("Lentfer Custom Woodworks - Red and Black Synth") — still in Kyle's
+  rotation 8+ years on.
+- Distinct brush strings (2 real variants + punctuation):
+  "Lentfer Custom Woodworks" 59, "Lentfer Custom Woodworks Red and Black
+  Synth" 42, "Lentfer Custom Woodworks." 31, "Lentfer Custom Woodworks
+  Red and Black." 18, "Lentfer Custom Woodworks Red and Black" 6,
+  "Lentfer Custom Woodworks - Red and Black Synth" 4, plus 3 one-offs
+  ("#UNICOLOR", "#FAUXFUR", "Red & Black").
+- FIRST NOTE (2018-03-14, verbatim): "My woodworking brother-in-law
+  turned this brush to get my feedback. It has a faux horsehair knot.
+  All in all it was a pretty comfortable shape. My only feedback for
+  him was to set the knot a little deeper as it definitely lacked some
+  backbone." — ESTABLISHED: the maker is Kyle's brother-in-law.
+  No other note names him or gives a first name.
+
+INSTAGRAM (browser.open text fetch, 2026-12-19 15:11–15:13 UTC):
+- Kyle's original post https://www.instagram.com/p/BgTaP35FzdJ/ (2018-03-14,
+  @summerbreaksoaps, Kearney NE, 92 likes) TAGS @lentfer_woodworks —
+  ESTABLISHED: the maker's IG handle is @lentfer_woodworks.
+- Profile https://www.instagram.com/lentfer_woodworks/ : business account,
+  258 followers, 499 following, website http://www.lentfercustomwoodworks.com/.
+  NO display name / bio text surfaced in the text fetch.
+
+MAKER WEBSITE — DEAD (live-browser read-only task
+browser-task:ec88faa5-1d6f-5d99-abc0-81f31bc32e91, ran 09:13–09:18 CST):
+- http:// and https:// www.lentfercustomwoodworks.com/ both DNS_PROBE_STARTED
+  ("DNS address could not be found") — domain dead / no longer resolving,
+  checked 2026-12-19.
+- Wayback availability API (archive.org) returned {"archived_snapshots": {}}
+  for lentfercustomwoodworks.com, www.lentfercustomwoodworks.com, and the
+  wildcard lentfercustomwoodworks.com/* (2020 timestamp) — NO snapshot
+  recorded anywhere. Direct web.archive.org snapshot URLs timed out twice.
+  The site route is EXHAUSTED, not merely blocked.
+
+WEB SEARCH (browser.search, 2026-12-19):
+- "Lentfer Custom Woodworks" shaving brush: only the r/Wetshaving wiki SBS
+  page + djudge Lather Games 2025 selection (2025-06-06 row). No Etsy shop,
+  no Facebook page (site:facebook.com query = zero results).
+- "Lentfer" Kearney Nebraska woodworking: Lentfer is a Nebraska family
+  name; no business listing ties any Lentfer to the brush shop.
+
+AUSTIN LENTFER — LEAD ONLY, DO NOT CITE AS THE MAKER:
+- Austin Lentfer, Kearney: UNK BS Industrial Distribution, May 2011
+  (unknews.unk.edu graduation list); Epsilon Pi Tau industrial-technology
+  honor society inductee (UNK, 2011); Dean's List fall 2009. Employee at
+  Carr-Trumbull Lumber Co (Scottsbluff, NE) per LinkedIn company page;
+  Assistant General Manager, Western Nebraska Pioneers (Gering), Dec 2018
+  (ballparkdigest.com).
+- Fit: Kearney + UNK (same town/school as Kyle) + lumber/industrial
+  profile. MISSING: any tie to the brush business, to Kyle/April, or to
+  woodturning — zero. The surname + town + trade is circumstantial only.
+  Do NOT record "Austin Lentfer" as the maker; do NOT fold into people.md
+  as established. (Also note: a different Austin, Dayton OH, posts woodworking
+  on forestryforum.com — unrelated, do not conflate.)
+
+VERDICT — (885) NARROWED, STILL OPEN:
+- Established this run: IG handle @lentfer_woodworks; maker = Kyle's
+  brother-in-law (firsthand note); maker site DNS-dead with zero Wayback
+  snapshots; no Etsy/FB presence; 163 rows all-Kyle, still in use Dec 2026.
+- First name + location STILL UNPINNED. Remaining routes: (942) live-browser
+  read of the @lentfer_woodworks IG profile (display name / bio / post
+  captions — the text fetch showed none); asking Kyle (cf. (884)).
+
+WATCHES (live products.json, curl browser UA, 2026-12-19 ~09:12 CST;
+diff script c943_watchdiff_2026-12-19.py vs 07:06 feeds):
+- (478) B&M NO CHANGE: 90 products, any-avail 45, all-avail 43; zero flips.
+  Ubrique splash AVAILABLE $24.99; Spice splash sold out; Seville splash
+  (handle seville-aftershave) sold out.
+- (756) Stirling NO CHANGE: 850 products, any-avail 822, all-avail 809;
+  zero flips. Goron Spice bath soap sold out, EdT/splash/balm/soap in stock;
+  Liguria bath out, Rejuvenation bath out; Peffercorn all 5 formats in stock;
+  Discontinued tag set stable at 7.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  variants available:true; stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE on the bare handles.
+- (849) SB-129 EdT live + available; soap + splash still delisted (absent).
+- Dataset: no new pull (max 2026-12-17); (471)/(479)/(754)/(755)/(757)/
+  (758)/(776)/(777)/(389)/(769) not rechecked — no new data.
+
+Sources: dataset census (script inline, this note); IG post BgTaP35FzdJ +
+@lentfer_woodworks profile (browser.open text fetch 2026-12-19);
+live-browser site check browser-task:ec88faa5-1d6f-5d99-abc0-81f31bc32e91;
+browser.search rounds (Lentfer Custom Woodworks / Etsy-FB / Kearney /
+Austin Lentfer woodworking / Austin Lentfer Kearney April); r/Wetshaving
+wiki SBS page (re-read 2026-12-19, unchanged); B&M/CL/Stirling
+products.json feeds 2026-12-19 ~09:12 CST.

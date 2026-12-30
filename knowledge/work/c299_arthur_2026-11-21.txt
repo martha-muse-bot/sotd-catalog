@@ -1,0 +1,98 @@
+# (c4-narrow-299) Arthur's Bane / Arthur's Choice — RESOLVED 2026-11-21 ~17:06 CST
+
+## Question
+Who/what is "Arthur" in The Black Stuff's Arthur's Bane / Arthur's Choice scents?
+Lead at open: a nod to Guinness founder Arthur Guinness.
+
+## Verdict: CONFIRMED — Arthur = Arthur Guinness; the scents revive Guinness's Arthur's Day
+
+Maker-side evidence (theblackstuff.com/products.json, live read 2026-11-21 ~17:15 CST,
+HTTP 200, 206 products; cross-checked against the 15:06-run snapshot — no real changes,
+only a Shopify bulk touch, updated_at 21:07:47Z -> 23:09:27Z):
+
+- "Arthurs Choice - Limited Edition" body bar (handle arthurs-choice-limited-edition,
+  created 2022-09-29, published 2025-09-05, $9, available:true) carries the maker's
+  own story verbatim: "Here in Ireland, Arthur's Day was a day in September ' where we
+  all went out and made merry. Unfortunately, we went overboard (obvs!) and it got
+  canceled so I've decided to bring it back in the form of this soap! It's my second
+  soap where the entire liquid content is big G (that famous black Irish stout), the
+  first being 'Black Stout'."
+- "Arthur's Bane - Limited Edition" body bar (handle arthurs-bane-limited-edition,
+  created 2025-08-21, published 2026-01-02, $9, available:true): "Welcome to the
+  ELEVENTH limited edition from The Black Stuff. This is supposed to be the direct
+  opposite of Arthurs Choice. A calming and soothing chamomile and lavender scent,
+  with a touch of star anise which adds some sophistication to the top note."
+  (Arthur's Choice was the FOURTH limited edition bar.)
+
+External corroboration (Wikipedia, "Arthur's Day", search 2026-11-21):
+- Arthur's Day was an annual series of music events organised by Diageo in 2009 to
+  promote the 250th anniversary of Guinness; "named after the founder of Guinness
+  brewing, Arthur Guinness". Held late September (24 Sep 2009; 23 Sep 2010; 22 Sep
+  2011; 27 Sep 2012; 26 Sep 2013); "The last Arthur's Day was held in 2013 with
+  Guinness cancelling the event in 2014" (replaced by the Guinness Amplify programme).
+- The maker's "we went overboard ... got canceled" matches the documented reason:
+  Arthur's Day was cancelled after criticism that it fuelled binge drinking.
+- "big G (that famous black Irish stout)" = Guinness stout; the "liquid content is
+  big G" line means the soap is made with Guinness as its liquid — same device as
+  Black Stout, the maker's first stout-liquid soap.
+
+## The two scents (maker-attested notes)
+- Arthur's Choice: WOODY, SMOKEY & BOOZY. Smoked essential oils: bottom Cedarwood +
+  Juniper Tar (Cade), middle Cypress + Nutmeg, top Spearmint. (Deodorant copy repeats
+  the same note list.)
+- Arthur's Bane: the "direct opposite" — calming/soothing chamomile + lavender, star
+  anise top note.
+
+## The Arthur family on the store (18 products, all LE-tagged, 'arthur' tag)
+Created 2026-07-28, published 2026-08-28 (EDPs published 2026-10-08):
+- Shaving Soap - Arthur's Bane / Arthur's Choice ($24, 155g glass tub) — BOTH sold out
+- Aftershave Recovery Splash - Arthur's Bane / Arthur's Choice ($23, 100ml) — BOTH sold out
+- EDP Arthur's Bane / Arthur's Choice ($13) — BOTH sold out
+- Beard Oil / Beard Butter, both scents ($17/$20) — all sold out
+- Arthur's Bane Reed Diffuser ($45) — sold out
+- Arthur's Lot ($135 bundle) + Arthur's EDP Bundle ($35) — sold out
+- Body bars ($9): Arthur's Bane LE + Arthurs Choice LE — BOTH available:true
+- Natural Deodorants ($14): both scents — BOTH available:true
+- Arthur's Cacks - Limited Edition ($9 body bar, created 2026-08-14, published
+  2026-10-22, tags frankensoaps + Limited Edition, available:true): "A unique blend
+  of Arthurs Bane and Relax The Cacks." — a FrankenSoap fusion, BODY BAR, never a
+  shaving entry. (Confirms "Relax The Cacks" as a separate scent; "Cacks" here is
+  the TBS "craic"-adjacent house word — handle is arthurs-craic-limited-edition,
+  i.e. "Arthur's Craic" punning on Bane/Choice + craic.)
+
+Tag quirk recorded: every Arthur product carries the 'sold_out' TAG, but the body-bar
+and deodorant variants read available:true — tags are stale; variant availability is
+the truth. Same pattern as Dublin Rose (15:06 run).
+
+## Dataset footprint
+Full-corpus census (sotd_2016-2026_full.json only; 241,528 rows, max thread_date
+2026-11-20 — unchanged): 43 rows contain "arthur" anywhere; ZERO genuine TBS
+Arthur's Bane/Choice strings. The 43 are Gentleman's Nod Sir Arthur (soap 5 +
+aftershave 4 + variants), Arthur Conan Doyle / Sherlock notes, songs, jokes, and one
+false positive (SamIAmShepard 2025-06-07 note: Seaforth Leather "is Arthur
+Fonzerelli" — a Fonzie joke, not TBS). Census script/output: c299_arthur_census2.py
+(output in this file's sibling c299_arthur_census2.txt; the first census attempt
+double-counted raw+matched files — 92 rows — and is superseded).
+- Catalog check (catalog/catalog_merged shards, live 2026-11-21): NO Arthur entries
+  of any status. The Arthur shaving pair (2 soaps + 2 splashes + 2 EDPs) sits inside
+  the 15:06 run's owed set (16 soaps + 17 splashes + 14 EDPs, maker-evidence-only);
+  zero dataset strings, so no attestation — validators bulk-create on maker evidence.
+
+## Catalog guidance [catalog]
+- Arthur's Bane and Arthur's Choice are TWO DISTINCT scents (opposites by design),
+  never fold one into the other; Bane = chamomile/lavender/star anise, Choice =
+  smoked cedarwood/cade/cypress/nutmeg/spearmint.
+- Arthur = Arthur Guinness (Guinness founder); the scents' theme is Arthur's Day
+  (2009-2013, cancelled 2014) + Guinness stout as soap liquid. Never cite any other
+  Arthur.
+- "Arthur's Cacks" = FrankenSoap body-bar fusion (Bane + Relax The Cacks), never a
+  shaving entry; "Arthur's Lot" / "Arthur's EDP Bundle" are bundles, never products.
+- Shaving formats are LE + sold out; body bars/deodorants still available — the
+  'sold_out' tag lies for the latter; read variant availability.
+
+## Sources
+- theblackstuff.com/products.json (live 2026-11-21 ~17:15 CST; saved
+  work/c299_tbs_products_live_2026-11-21.json; Arthur extraction
+  work/c299_arthur_products.txt from the 15:06-run snapshot)
+- Wikipedia "Arthur's Day" (search 2026-11-21) + "Arthur Guinness"
+- Dataset census work/c299_arthur_census2.txt; catalog shards live read 2026-11-21

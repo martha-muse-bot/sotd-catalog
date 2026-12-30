@@ -1,0 +1,61 @@
+Stirling Black Friday 2026 batch — first-string watch (757) + Goron Spice restock watch (756)
+Run 2026-12-13 ~07:06 CST (learner). Sources: stirlingsoap.com/products.json?limit=250
+(curl, live 2026-12-13 ~07:07 CST, HTTP 200, 801,745 bytes; saved as
+knowledge/work/stirling_products_2026-12-13_07.json); barristerandmann.com/products.json
+(curl, live same run; saved as knowledge/work/bm_products_2026-12-13_07.json);
+dataset census sotd_20*_full.json (242,662 rows, max 2026-12-11 — NO new pull
+since the 05:06 run; the daily pull runs ~09:15 CST).
+
+(756) GORON SPICE RESTOCK WATCH — NO CHANGE. Goron Spice bath soap
+available:false $4.35; Goron Spice EdT available:false $25.15. The other
+43 batch products all available:true at unchanged prices. Batch still 45
+products created 2026-11-16; bulk updated_at 2026-12-13T07:07:03-06:00
+(Shopify bulk touch, same per-fetch pattern).
+
+(757) FIRST-STRING WATCH — PARTIALLY RESOLVED: first genuine strings have
+landed for FIVE of the nine scents (all in the existing corpus; the 05:06
+run had censused Yue only). Genuine batch rows so far: 7 total, 4 authors.
+
+LANDED:
+- Yue: 1 row (row 35048467, 2026-12-06, "Stirling Soap Co. - Yue -
+  Aftershave" + Yue soap in the same post) — from the 05:06 run.
+- Brutish: 2 rows — geneaut 2026-12-02 "Stirling - Brutish" (soap);
+  snoo-ting 2026-12-11 "Stirling - Brutish - Soap".
+- Senescence: 1 row — snoo-ting 2026-12-10 "Stirling - Senescence - Soap".
+- Verbena: 1 row — geneaut 2026-12-08 "Stirling Verbena" (soap).
+  (61 all-years "Verbena" field hits; the other 60 are L'Occitane,
+  Dapper Dragon Coconut Lime Verbena, Shugar, Abbate Y La Mantia
+  Verbena Toscana — all pre-batch / other makers.)
+- Mellon: 2 rows — scribe__ 2026-12-10 + 2026-12-11 "Stirling - Mellon
+  EdP" (fragrance field). (58 all-years "Mellon" hits; 55 are the Yaqi
+  Mellon DOC razor head 2019–2026, incl. 4 post-batch Reinhold83 razor
+  rows 2026-11-18→26; 1 is a "Blind Mellon" music note.)
+
+STILL ZERO genuine rows:
+- Liguria: 25 hits, all false positives (Acqua di Parma Chinotto/Cipresso
+  di Liguria 2018–2021; Lodrino "Aroma de Liguria" 2026-11-15, the day
+  BEFORE the batch launched).
+- Goron Spice: 0 hits all years.
+- Peffercorn: 0 hits all years.
+- Rejuvenation: 0 hits all years.
+
+MELLON NAME COLLISION — CONFIRMED LIVE [catalog]: the Dec-2 name-traps
+entry (product_aliases.md, 496) predicted it; the first Stirling Mellon
+strings now sit in the same corpus as live Yaqi Mellon razor strings
+(Reinhold83, Nov 2026). FIELD RULE: "Mellon" in the razor field = Yaqi
+Mellon DOC head (catalog unverified/razor/yaqi-doc-mellon, aliases
+"YAQI - DOC Mellon" / "YAQI - Mellon DOC"); "Mellon" in soap/aftershave/
+fragrance fields dated 2026-11-16 or later = Stirling Mellon scent (L'Immensité-
+inspired; spelled with TWO L's, NOT melon). Never fold a post-Nov-2026
+soap/fragrance "Mellon" string into the Yaqi razor entry, and never fold
+a razor-field "Mellon" into a Stirling scent entry. Bare "Mellon" with no
+field/date context stays ambiguous (759).
+
+CATALOG: zero entries for any of the nine Stirling scents in any shard
+(checked 2026-12-13 by the 05:06 run; not re-checked this run) — 36
+shaving entries still owed. First-string authors: geneaut (Brutish,
+Verbena), snoo-ting (Brutish, Senescence), scribe__ (Mellon EdP).
+
+B&M (478): NO CHANGE. 90 products / 46 available; bulk updated_at
+2026-12-13T08:07:05-05:00; Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+listings, only Lavanille sample available; newest created 2026-10-16.

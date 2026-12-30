@@ -1,0 +1,165 @@
+Run 2026-12-17 ~09:06 CST — (860) mid-line-life handle-migration sweep; (859) Sep-25 retry; standing watches
+====================================================================================
+
+THREAD: backlog lead (860) — sweep for Stirling handle migrations mid-line-life
+(the Port-au-Prince EdT 50ml -> bare migration found in the 07:06 run was a
+new trap class: a handle change is not a delist and not a rename batch).
+Folding in (859) Sep-25 capture retry + standing watches (478) B&M, (756)
+Stirling, (e) CL, (840), (844), (846), (849), (858).
+
+SOURCES
+- 21 saved Wayback sitemap captures (Feb 2023 - Mar 2026): c841_* (16) +
+  c855_* (5). Sep-25 capture STILL MISSING (see (859)).
+- Live B&M / CL / Stirling products.json, 2026-12-17 ~09:06 CST:
+  bm_products_2026-12-17_09.json (90), cl_products_2026-12-17_09.json (12),
+  st1-4_products_2026-12-17_09.json (844).
+- Live Scent Descriptions page fetch c860_scent_descriptions_2026-12-17.html
+  (614,630 B).
+- Script knowledge/work/c860_migration_sweep.py (+ output
+  c860_sweep_output_2026-12-17.txt) and result
+  c860_migrations_2026-12-17.json. Watchdiff: inline direct diff (the saved
+  c860_watchdiff_2026-12-17.py is CORRUPT - see method note 3; do not reuse).
+
+METHOD
+Pair handles with the SAME core stem and SAME format token, differing only
+by a size suffix (-2oz/-3oz/-1oz/-50ml/-100ml/-200ml/-1-2oz/-1) or a
+container suffix (-tin/-jar), where the OLD handle's last sitemap presence
+PRECEDES the NEW handle's first presence (overlap <= 1 capture tolerated),
+and the new handle's live created_at (when live) predates the old handle's
+last sighting (same Shopify product record = handle change; created_at AFTER
+the old handle's last sighting = a NEW product record = re-list, not a
+migration). Hyphen-spelling migrations (deton-8 -> deton8, d-503 -> d503)
+are a separate dehyphenated pass. Sitemap ABSENCE is weak (852) - brackets
+are first-observed-absence / first-observed-presence only. Zero-co-presence
+check: for CONFIRMED pairs, old and new handles NEVER appear in the same
+capture (splash 0/42, EdT 0/33, balm 1/65 - one same-capture handover,
+carmichael -1-2oz -> -2oz, Nov 2024), which is the positive evidence these
+are handle changes of one product, not parallel listings.
+
+RESULTS - (860) RESOLVED [catalog]
+- 224 candidate pairs; 159 CONFIRMED (same record, created_at proves it),
+  46 LIKELY (B dead, gap <= 1y), 14 WEAK (B dead, gap > 1y - undecidable),
+  5 SUSPECT-RELIST (B live, created_at AFTER A last seen = new record).
+  Distinct migration EVENTS (core+format): 127 CONFIRMED, 179 overall.
+  Pairwise output includes transitive pairs (100ml -> bare hyphenated ->
+  deton8) and one reverse artifact (deton8-solid-cologne-jar ->
+  deton-8-solid-cologne-jar); count EVENTS, not pairs.
+- THREE store-wide de-suffixing waves (CONFIRMED brackets):
+  (a) Fall 2023 splash wave: 100ml-aftershave-splash -> bare splash,
+      42 CONFIRMED pairs, bracket (2023-08-10, 2023-10-17] (33 of them).
+      Bare handles carry created_at 2018-01-05 (the canonical splash
+      creation date) - the 100ml handles were the 2023-era listing form.
+  (b) Q1 2024 WHA wave: *-witch-hazel-aloe-200ml -> bare, 17 CONFIRMED,
+      bracket (2024-02-04, 2024-03-30] (16 of them).
+  (c) Q2 2025 wave: 50ml-eau-de-toilette -> bare EdT (33 CONFIRMED) AND
+      suffixed beard balms (-2oz/-1-2oz -> bare, 65 CONFIRMED pairs,
+      ~33 scents, two dead handles per scent), bracket (2025-04-06,
+      2025-07-04] (67 CONFIRMED pairs). This wave is where the
+      Port-au-Prince EdT migration sits (LIKELY - its bare handle is dead).
+- EdT migrations (34 pairs, 33 CONFIRMED) - full list in
+  c860_migrations_2026-12-17.json. Includes SB-129 EdT: created 2022-11-22,
+  published 2026-02-20 - the Feb 2026 "re-list" was a handle migration of
+  the SAME product record (refines (836): not a new product).
+- D-503 EdT SPELLING migration (spelling pass) [catalog]: d-503-50ml-eau-de-
+  toilette -> d503-eau-de-toilette, bracket (2024-11-08, 2025-07-04].
+  Presence row: d503-eau-de-toilette present 2025-07-04 through 2026-01-23,
+  absent 2026-03-02. CORRECTION to (837): the EdT was NOT last-live Oct
+  2024 - that was a handle-guess artifact (the (837) crawl checked the dead
+  50ml handle). EdT delist bracket is (2026-01-23, 2026-03-02]. The (837)
+  full-line bracket (2026-04-29, 2026-12-16] stands (beard balm died later;
+  staged wind-down). New lead (865): re-derive the whole (837) D-503
+  per-format table from sitemap handles - other rows may carry the same
+  handle-guess error.
+- SB-129 splash: WEAK, not a migration call - sb-129-aftershave-splash-2oz
+  last seen 2023-08-10, bare handle first seen 2026-03-02 (gap 935 days),
+  B now dead. The EdT counterexample (same record after a 2y gap) means a
+  long gap does NOT prove a new record either - UNDECIDABLE from sitemap
+  alone. (849) second-delist bracket (2026-03-02, 2026-12-16] stands.
+- SUSPECT-RELIST (5 pairs, 3 scents) - new records, NOT migrations:
+  bonafide splash + soap (bare created 2024-09-30, published 2026-10-01;
+  suffixed handles last seen 2023-08-10), oud-sigma splash (bare created
+  2024-08-30, published 2026-09-04), cool-blue splash + soap (bare created
+  2026-06-04, published same day; suffixed handles last seen 2025-08-18 /
+  2025-10-22). New leads (861)/(862): Cool Blue looks like a June 2026
+  re-launch; Bonafide/Oud Sigma mixed patterns (EdT migrated cleanly,
+  splash/soap are new records) need a per-format call.
+- Deton-8 chain CONFIRMED as two links, not one rename: 100ml splash ->
+  bare hyphenated splash (by Aug 2023; 100ml handle only in the Feb 2023
+  capture) -> deton8 splash (Aug 6, 2026 rename batch). The EdT took a
+  different path: deton-8-50ml-eau-de-toilette -> deton8-eau-de-toilette,
+  first seen 2025-10-22, published 2025-08-25 (Aug 2025 wave, NOT the Aug
+  2026 batch). Live deton8 handles all carry old created_at (2019-2023)
+  + published_at 2026-08-06, except EdT (2025-08-25) and solid-cologne-jar
+  (created 2026-01-16, published 2026-03-08 - new product, per (850)).
+- WEAK pairs (14): arance-mandarini splash-2oz, banana-taffy bath-soap-1,
+  ben-franklin WHA-200ml -> WHA-1oz, coconut-lime / dunshire / glacial-
+  wintergreen / hipster / island-man / lime / saguaro-blossom / scarn /
+  sweet-stuff 100ml splashes, outdoor-man splash-2oz + soap-3oz, sb-129
+  splash-2oz, scarn 100ml splash. New lead (863): resolve via Wayback
+  product-page first-capture dates (CDX prefix on /products/<bare-handle>).
+- Other single: ethiopia-coffee-sample -> ethiopia-coffee (2024-04-01,
+  2025-12-06], CONFIRMED (created 2023-10-03, published 2025-04-14) -
+  a sample listing folded into the full product.
+- (854) corroborations: stirling-green-shave-soap-1 -> bare (LIKELY, B
+  dead) confirms the (854) "migration artifact" call; scarn balm -2oz/
+  -1-2oz -> bare (LIKELY, B dead) confirms Scarn's bare balm is also dead.
+
+(859) Sep-25 capture retry - FAILED AGAIN, text-sandbox routes exhausted
+- 5 attempts, corrected exact-URL method (www + from/to params, same as the
+  5 successes): 4x HTTP 404 "NOT FOUND", 1x RemoteDisconnected. RESULT
+  FAILED (process exit 0, 334s). The availability API still claims it
+  available; playback 404s on id_ and plain forms. Split-brain CONFIRMED
+  twice (07:06 + this run). Stays open ONLY as a live-browser Wayback
+  playback read; no further text-sandbox retries. The Aug 18 -> Oct 22 gap
+  (9 weeks) stands as the widest remaining gap for the (2025-08-18,
+  2025-10-22] brackets.
+
+WATCHES (07:06 -> 09:06, Dec 17, 2026) [catalog]
+- (478) B&M NO CHANGE (90 products, 47 any-avail, zero flips; Ubrique
+  splash AVAILABLE; Spice splash sold out).
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles,
+  all available:true; stall ~8 weeks).
+- (756) Stirling TWO sell-outs: barbershop-bath-soap + unscented-body-
+  butter True->False; 844 products, any-avail 801 -> 799. Goron Spice
+  soap/splash/balm/EdT IN STOCK, bath soap sold out; Liguria + Peffercorn
+  all 5 formats IN STOCK.
+- (840) Northumbria/Lampasas still absent - no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued
+  Products" tag set stable at 7 (Fresher/Campania/Ozark Mountain/Arkadia
+  solid-cologne tins, Eggnog splash + soap, Dunshire EdT).
+- (846) Scent Descriptions page NO CHANGE - live fetch 614,630 B, byte-
+  identical size to the 07:06 fetch; still "Last Updated: 11/14/2025";
+  D-503 present; BF2026 nine / I, Rich Moose / Arlen absent. NOTE: my
+  text extraction used a different normalizer than the 07:06 run's, so
+  the .txt diff is NOT comparable - the no-change call rests on byte
+  size + stamp + probes, not a text diff.
+- (849) SB-129: EdT live + available; soap + splash still delisted.
+- (858) Fresher solid cologne present + available, tagged '2026
+  Discontinued Products', published 2026-10-23 - still open.
+
+DATASET: no new pull (2026 file 18,824 rows, max 2026-12-15). (776)/(777)/
+(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked - no new data.
+
+METHOD NOTES (for future runs)
+1. EdT format-token bug (first pass): listing "-50ml-eau-de-toilette" in
+   FORMATS ahead of "-eau-de-toilette" made the format token differ between
+   the suffixed and bare EdT handles, hiding all 34 EdT migrations (the
+   first run found ZERO). Rule: NEVER embed a size token in a format entry;
+   strip sizes before/after format matching, or the format token must be
+   identical across the pair. Fixed in c860_migration_sweep.py.
+2. Sitemap-presence asymmetry, restated: a handle's FIRST sitemap sighting
+   is a lower bound on its existence (created_at can predate it by years);
+   use live created_at as the migration test, not first-seen.
+3. WATCHDIFF DOUBLE-SED TRAP: c860_watchdiff_2026-12-17.py was built by
+   sed-replacing _05-> _07 then _07-> _09 in one chain - the second pass
+   rewrote the first pass's output, so old and new both loaded the 09:06
+   feeds (vacuous 799->799 diff, zero flips reported). The real diff
+   (801->799, two sell-outs) was recovered by a direct inline diff. NEVER
+   chain date substitutions on the same stem; regenerate from the pristine
+   source with explicit old/new, or use a placeholder. The saved script is
+   corrupt - do not reuse it.
+4. Pairwise migration output includes transitive pairs and one reverse
+   artifact; count distinct (core, format) EVENTS, not pairs.
+5. A long sitemap gap does NOT prove a new product record: SB-129 EdT
+   kept created_at 2022-11-22 across a 2+ year unpublish gap. Gap length
+   alone cannot separate migration from re-list for dead handles.

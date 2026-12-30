@@ -1,0 +1,96 @@
+== bm_products.json: OLD (98, 58) (total/avail)  NEW (98, 58) ==
+  distinct updated_at values: 1; sample: 2026-12-28T00:10:46-05:00
+== cl_products.json: OLD (12, 12) (total/avail)  NEW (12, 12) ==
+  distinct updated_at values: 1; sample: 2026-12-27T23:10:48-06:00
+== wwbw_products.json: OLD (118, 2) (total/avail)  NEW (118, 2) ==
+  distinct updated_at values: 1; sample: 2026-12-27T22:10:49-07:00
+st_p1.json: OLD/NEW load failed: [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1181_tfs_511_2026-12-27/watches/st_p1.json'
+== B&M available-but-zero-stock: 56 ==
+  sunny-lane-aftershave-splash | Sunny Lane Aftershave Splash | qty None
+  sunny-lane-shaving-soap | Sunny Lane Shaving Soap | qty None
+  ubrique-shaving-soap | Ubrique Shaving Soap | qty None
+  barristers-reserve-lavender-aftershave-splash | Lavender Aftershave Splash | qty None
+  42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil | 42 Shaving Soap (Limited Edition) | qty None
+  first-snow-shaving-soap | First Snow Shaving Soap | qty None
+  leviathan-eau-de-toilette-30-ml | Leviathan Eau de Toilette, 50 ml | qty None
+  leviathan-aftershave-balm-seasonal | Leviathan Aftershave Balm | qty None
+  dorco-stainless-barber-blades-100-ct | Dorco Stainless Barber Blades, 100 ct | qty None
+  barrister-mann-t-shirt | Barrister and Mann: The T-Shirt | qty None
+  henson-safety-razor-stand | Henson Safety Razor Stand | qty None
+  synthetic-shaving-brush | Synthetic Shaving Brush | qty None
+  5-for-35-soap-bundle | 5 for $35 Soap Bundle | qty None
+  fougere-gothique-aftershave-balm | Fougère Gothique Aftershave Balm | qty None
+  muire-wood-aftershave-balm | Mûir(e) Wood Aftershave Balm | qty None
+  waves-aftershave-balm | Waves Aftershave Balm | qty None
+  spice-aftershave-balm | Spice Aftershave Balm | qty None
+  lavanille-aftershave-balm | Lavanille Aftershave Balm | qty None
+  le-grand-chypre-aftershave-balm | Le Grand Chypre Aftershave Balm | qty None
+  bay-rum-aftershave-balm | Bay Rum Aftershave Balm | qty None
+  cheshire-aftershave-balm | Cheshire Aftershave Balm | qty None
+  unscented-aftershave-balm | Unscented Aftershave Balm | qty None
+  seville-aftershave-balm | Seville Aftershave Balm | qty None
+  hand-body-soap-aleppo-soap | Relic Soaps: Aleppo Soap | qty None
+  hand-body-soap-lavanille | Hand & Body Soap: Lavanille | qty None
+  hand-body-soap-barristers-reserve-spice | Hand & Body Soap: Spice | qty None
+  hand-body-soap-barristers-reserve-waves | Hand & Body Soap: Waves | qty None
+  hand-body-soap-barristers-reserve-lavender | Hand & Body Soap: Lavender | qty None
+  hand-body-soap-bay-rum | Hand & Body Soap: Bay Rum | qty None
+  savedby-package-protection | SavedBy 100% Satisfaction Guarantee | qty None
+  shaving-soap-sample-lavanille | Shaving Soap Sample: Lavanille | qty None
+  muire-wood-eau-de-toilette-50-ml | Mûir(e) Wood Eau de Toilette, 50 ml | qty None
+  spice-eau-de-toilette-50-ml | Spice Eau de Toilette, 50 ml | qty None
+  seville-eau-de-toilette-50-ml | Seville Eau de Toilette, 50 ml | qty None
+  fougere-gothique-eau-de-parfum | Fougère Gothique Eau de Parfum | qty None
+  sessions-series-aftershave-splash-waits | Sessions Series Aftershave Splash: Waits | qty None
+  sessions-series-aftershave-splash-two-walters | Sessions Series Aftershave Splash: Two Walters | qty None
+  sessions-series-aftershave-splash-king | Sessions Series Aftershave Splash: King | qty None
+  fougere-gothique-aftershave-splash | Fougère Gothique Aftershave Splash | qty None
+  ubrique-aftershave-splash | Ubrique Aftershave Splash | qty None
+  first-snow-aftershave-splash | First Snow Aftershave Splash | qty None
+  muire-wood-aftershave-splash | Mûir(e) Wood Aftershave Splash | qty None
+  barristers-reserve-waves-aftershave-splash | Waves Aftershave Splash | qty None
+  cheshire-aftershave | Cheshire Aftershave Splash | qty None
+  bay-rum-aftershave | Bay Rum Aftershave Splash | qty None
+  le-grand-chypre-limited-edition-alcohol-aftershave-splash | Le Grand Chypre Aftershave Splash | qty None
+  leviathan-alcohol-aftershave-splash | Leviathan Aftershave Splash | qty None
+  lavanille-aftershave | Lavanille Aftershave Splash | qty None
+  fougere-gothique-shaving-soap | Fougère Gothique Shaving Soap | qty None
+  barristers-reserve-waves-shaving-soap | Waves Shaving Soap | qty None
+  cheshire-shaving-soap | Cheshire Shaving Soap | qty None
+  barristers-reserve-spice-shaving-soap | Spice Shaving Soap | qty None
+  leviathan-shaving-soap-fragrance-oil | Leviathan Shaving Soap | qty None
+  seville-shaving-soap | Seville Shaving Soap | qty None
+  bay-rum-shaving-soap-essential-oil-fragrance-oil | Bay Rum Shaving Soap | qty None
+  barrister-mann-gift-voucher | Barrister and Mann Gift Card | qty None
+  PIN seville-aftershave: avail=False price=24.99 qty=None
+  PIN spice-aftershave: NOT IN FEED
+  PIN ubrique-aftershave: NOT IN FEED
+  PIN seville-aftershave-balm: avail=True price=21.99 qty=None
+  PIN dorco-prime-platinum-10: NOT IN FEED
+== CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued'] ==
+== CL total products: 12 ==
+== WWBW available: [('Bronze Spring', '80.00'), ('Gokopelli', '65.00')] ==
+== Stirling p1 oil handles (23): ==
+  rejuvenation-eau-de-toilette-cologne | Rejuvenation - Eau de Toilette (Cologne)
+  senescence-eau-de-toilette-cologne | Senescence - Eau de Toilette (Cologne)
+  brutish-eau-de-toilette-cologne | Brutish - Eau de Toilette (Cologne)
+  goron-spice-eau-de-toilette-cologne | Goron Spice - Eau de Toilette (Cologne)
+  mellon-eau-de-toilette-cologne | Mellon - Eau de Toilette (Cologne)
+  yue-eau-de-toilette-cologne | Yue - Eau de Toilette (Cologne)
+  verbena-eau-de-toilette-cologne | Verbena - Eau de Toilette (Cologne)
+  peffercorn-eau-de-toilette-cologne | Peffercorn - Eau de Toilette (Cologne)
+  liguria-eau-de-toilette-cologne | Liguria - Eau de Toilette (Cologne)
+  christmas-eve-beard-pre-shave-oil | Christmas Eve - Beard & Pre-Shave Oil
+  arlen-eau-de-toilette-cologne | Arlen - Eau de Toilette (Cologne)
+  triumph-eau-de-toilette | Triumph - Eau de Toilette (Cologne)
+  british-leather-beard-pre-shave-oil | British Leather - Beard & Pre-Shave Oil
+  bonafide-beard-pre-shave-oil | Bonafide - Beard & Pre-Shave Oil
+  gatlinburg-eau-de-toilette | Gatlinburg - Eau de Toilette (Cologne)
+  carmichael-beard-pre-shave-oil | Carmichael - Beard & Pre-Shave Oil
+  alighieri-beard-pre-shave-oil | Alighieri - Beard & Pre-Shave Oil
+  oud-sigma-beard-pre-shave-oil | Oud Sigma - Beard & Pre-Shave Oil
+  autumn-glory-beard-pre-shave-oil | Autumn Glory - Beard & Pre-Shave Oil
+  sandalwood-beard-pre-shave-oil | Sandalwood - Beard & Pre-Shave Oil
+  stirling-black-beard-pre-shave-oil | Stirling Black - Beard & Pre-Shave Oil
+  oro-valley-beard-pre-shave-oil | Oro Valley - Beard & Pre-Shave Oil
+  deton8-beard-pre-shave-oil | Deton-8 - Beard & Pre-Shave Oil

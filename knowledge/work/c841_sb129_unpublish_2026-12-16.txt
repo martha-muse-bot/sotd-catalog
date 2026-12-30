@@ -1,0 +1,179 @@
+Learner evidence note — (841) SB-129 EdT exact unpublish date
+Run 2026-12-16 ~23:06 CST (2h cadence run; watches + one thread)
+===============================================================
+
+THREAD: (841) — pin the SB-129 EdT unpublish date. The 17:06 run (836)
+established the Feb 2026 unpublish->re-publish cycle (live handle
+sb-129-eau-de-toilette, created 2022-11-22, published 2026-02-20; old
+handle sb-129-50ml-eau-de-toilette, one Wayback capture ever,
+2023-09-23) with the unpublish bracketed (2023-09-23, 2026-02-20].
+This run closes it with a NEW ROUTE: Wayback captures of Stirling's
+Shopify product sitemap (sitemap_products_1.xml), read for handle
+presence/absence per capture date.
+
+METHOD (new, [catalog] — sitemap presence as a publish signal)
+- Shopify's sitemap index (sitemap.xml) lists exactly ONE product
+  sitemap, sitemap_products_1.xml?from=11443774150&to=<max-id> — no
+  _2 file exists (CDX prefix query: 37 captures, all _1; direct CDX
+  for _2 returns empty). The _1 file IS the full product list.
+- Each capture's <lastmod> is uniform (the crawl timestamp), so
+  lastmod carries no per-product signal; PRESENCE/ABSENCE of a
+  handle is the signal.
+- All files end with a proper </urlset> (verified) — no truncation.
+- Wayback flakiness handled: 429 pages are 1,867-byte HTML ("Too Many
+  Requests") — NEVER read as a sitemap; 302s need -L (redirects to the
+  nearest capture of the same URL); CDX [] proves nothing (re-query).
+  Fetches spaced 25-30s apart; two 429s + one 302 + one HTTP 000 hit
+  this run, all retried or logged as untested.
+- CONTROL (method validation): D-503 shave soap is present in the
+  Feb 3, 2023 sitemap, ABSENT Mar 19 / Jun 28 / Aug 10, 2023, and
+  present again Dec 12, 2023 (its page re-captured Sep 27, 2023) —
+  exactly the Fall/Winter seasonal pattern (845). A seasonal line
+  vanishes for a season and RETURNS; SB-129 vanished and did NOT
+  return for two full years, then came back with new handles + a
+  published_at reset. That distinction is what makes sitemap absence
+  a publish signal here rather than a seasonal artifact.
+
+RESULTS — SB-129 sitemap presence table (handle grep per capture)
+- 2023-02-03 (291,832 B; redirected to the 21:42:41 capture, same URL):
+  NO sb-129 of any kind. D-503 shave soap PRESENT.
+- 2023-03-19 (299,553 B, 669 locs): NO sb-129. (Mar vs Dec diff:
+  346 added / 188 removed — dominated by the 2023 handle migration,
+  e.g. *-100ml-aftershave-splash -> *-aftershave-splash, plus
+  seasonal rotation. A handle's absence in Mar must be checked
+  against its renamed form, not read as a delist on its own.)
+- 2023-06-28 (334,471 B, 745 locs): NO sb-129.
+- 2023-08-10 (320,841 B, 714 locs): sb-129-aftershave-splash-2oz +
+  sb-129-50ml-eau-de-toilette. (Splash + EdT listed; soap NOT listed.)
+- 2023-10-17 (333,481 B): sb-129-50ml-eau-de-toilette ONLY.
+- 2023-11-10 (342,224 B): sb-129-50ml-eau-de-toilette ONLY.
+- 2023-12-12 (370,689 B, 827 locs): sb-129-50ml-eau-de-toilette ONLY.
+  D-503 full line present (14 handles) + barbershop present.
+- 2024-01-07 (370,679 B, 827 locs): NO sb-129. D-503 + barbershop
+  present — file is a complete sitemap, so the absence is real.
+- 2024-02-04 / 2024-03-30 / 2024-04-01 / 2024-07-13 / 2025-07-04 /
+  2025-12-06 / 2026-01-23: NO sb-129 (all genuine files, 239-375 KB).
+  (2025-02-17 capture: 429 page only, untested — immaterial, Jul 2025
+  + Dec 2025 already bracket the absence.)
+- 2026-03-02 (384,280 B, 859 locs): ELEVEN sb-129 handles, all
+  de-suffixed: bath-soap, eau-de-toilette (NEW handle), candle,
+  wax-melt, aftershave-splash, body-butter, body-lotion,
+  conditioner-bar, post-shave-balm, shampoo-bar, shave-soap.
+  Old handles (sb-129-50ml-eau-de-toilette, -shave-soap-3oz,
+  -aftershave-splash-2oz) all absent.
+
+(841) RESOLVED [catalog] — EdT unpublish bracket (2023-12-12, 2024-01-07]
+  (26 days). Present in the Dec 12, 2023 sitemap, absent in the Jan 7,
+  2024 sitemap, absent in every sitemap through Jan 23, 2026, back
+  Mar 2, 2026 under the new handle. The 17:06 bracket
+  (2023-09-23, 2026-02-20] is SUPERSEDED.
+
+BONUS — the SB-129 line died in STAGES through 2023, not in one event
+  [catalog]:
+- Soap: published at launch (sb-129-shave-soap-3oz page captured
+  2022-11-26, the only capture ever) but ABSENT from every sitemap
+  checked from Feb 3, 2023 on. First-death bracket (2022-11-26,
+  2023-02-03]. (The Jan 3, 2023 sitemap capture is UNRETRIEVABLE
+  from this sandbox — the CDX timestamp redirects to a Dec 4, 2022
+  404 stub; route untested, not negative. New lead (847).)
+  Dataset soap use Jan–Jul 2023 (USS-SpongeBob, regular) is
+  launch-stock use, not live-listing use.
+- Splash: ABSENT Feb–Jun 2023 sitemaps, PRESENT Aug 10, 2023
+  (sb-129-aftershave-splash-2oz), ABSENT Oct 17, 2023 onward.
+  First-death bracket (2023-08-10, 2023-10-17]. (The 13:06 "splash
+  delist unpinnable from Wayback" referred to the SECOND (2026)
+  delist of the re-listed splash, which still has no Wayback capture
+  — new lead (849).)
+- EdT: the LAST SB-129 product standing (only sb-129 handle in the
+  Oct/Nov/Dec 2023 sitemaps), unpublished (2023-12-12, 2024-01-07].
+- Whole line: dead Jan 2024 – Jan 2026; resurrected Feb 2026 (EdT
+  published_at 2026-02-20; all 11 products in the Mar 2, 2026
+  sitemap under de-suffixed handles); delisted AGAIN after Mar 13,
+  2026 (soap bracket (2026-03-13, 2026-12-16] from the 13:06/17:06
+  runs stands — it is the SECOND death). Only the EdT survives in
+  the live store as of 2026-12-16 23:06 (verified in the 23:06 feed:
+  exactly one sb-129 product, sb-129-eau-de-toilette, created
+  2022-11-22, published 2026-02-20, available:true).
+
+DATASET CORROBORATION
+- Full-corpus SB-129 census (this run): exactly ONE fragrance-field
+  row ever — hugbckt, 2026-02-28, "Stirling Soap Co. - SB-129" —
+  8 days after the Feb 20, 2026 re-publish. No pre-2026 EdT use.
+- Soap/aftershave rows: 2023 (USS-SpongeBob Jan–Jul, HitHardTactics,
+  HuginMuninGlaux), 2024-03-21 + 2024-06-02 (USS-SpongeBob only,
+  destash), 2026-06 onward (seanpjohns/pi-rho, post-relist). The
+  2024 rows are a single-author destash tail, consistent with the
+  line being off the store.
+- No availability-narration notes anywhere (sold out/restock/
+  discontinued/relist): zero hits.
+
+CATALOG GUIDANCE [catalog]
+- The (836) "same product, re-listed, never a new entry" ruling
+  stands and now covers the whole line: every 2026 SB-129 handle is
+  the Nov-2022 product re-listed under a de-suffixed handle.
+- Two deaths, not one: any "SB-129 delist" date must say WHICH
+  death (2023 first death vs 2026 second death). The 13:06/17:06
+  (2026-03-13, 2026-12-16] soap bracket is the second death only.
+- Never cite the Mar–Aug 2023 sitemap absence of a Fall/Winter
+  scent as a delist — D-503 shows the seasonal shape (absent
+  Mar–Aug, back Sep). SB-129's two-year absence is the
+  unpublish signature. New lead (848): run the same sitemap
+  presence check for other Fall/Winter scents to firm the
+  seasonal-vs-delist method.
+
+CDX (old-handle, all-status + prefix — this run, supersedes the
+  17:06 filtered query for the EdT):
+- sb-129-50ml-eau-de-toilette page, all statuses: exactly 1 capture
+  ever (2023-09-23, 200). Prefix query: same 1. No 404 captures —
+  the 404-capture route for pinning the unpublish is empty.
+- sb-129-eau-de-toilette page, all statuses + prefix: 0 captures.
+- sb-129* prefix, all statuses: 7 captures (old EdT 2023-09-23;
+  shave-soap-3oz 2022-11-26; Mar 13, 2026 cluster x5).
+- Old-handle .json, all statuses: 0 captures.
+- Sitemap CDX: index 37 captures (2022-06-24 → 2026-03-02);
+  sitemap_products prefix 37 captures (all _1.xml, from=
+  11443774150, to= growing 7.47e12 → 9.32e12); sitemap_products_2.xml:
+  none.
+
+WATCHES (this run, 23:06 feeds vs 21:06)
+- (478) B&M: NO CHANGE — 90 products, any-avail 47, zero flips.
+  Ubrique splash AVAILABLE $24.99; Spice splash sold out; Spice balm
+  $21.99 + EdT $49.99 available; Reserve Spice shaving soap sold out.
+  CORRECTION: the watchdiff script's B&M handles were wrong
+  (barrister-and-mann-ubrique-aftershave-splash /
+  barrister-and-mann-spice-aftershave-splash — no such handles);
+  real handles are ubrique-aftershave-splash and
+  barristers-reserve-spice-aftershave-splash. Script fixed this run
+  (c847_watchdiff_2026-12-16.py); the union diff itself was never
+  affected.
+- (756) Stirling: NO CHANGE — 844 products, any-avail 805, zero
+  flips. Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold
+  out; Liguria + Peffercorn all 5 formats IN STOCK.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all available:true, $70/2 oz; stall ~8 weeks.
+- (840) Northumbria/Lampasas: still absent from the live store —
+  no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued
+  Products" tag set stable at 7.
+- (842) tag set: The Fresher / Campania / Ozark Mountain solid
+  colognes, Eggnog splash + shave soap, Dunshire EdT, Arkadia solid
+  cologne.
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15).
+  (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not
+  rechecked — no new data for them.
+
+FILES
+- This note: knowledge/work/c841_sb129_unpublish_2026-12-16.txt
+- CDX: knowledge/work/c841_cdx_query.py +
+  c841_sb129_unpublish_cdx_2026-12-16.json; sitemap CDX
+  knowledge/work/c841_sitemap_cdx_2026-12-16.json +
+  c841_sitemap_products_urls.json
+- Sitemaps: knowledge/work/c841_sitemap_2023-02-03.xml,
+  2023-03-19, 2023-06-28, 2023-08-10, 2023-10-17, 2023-11-10,
+  2023-12-12, 2024-01-07, 2024-02-04, 2024-03-30, 2024-04-01,
+  2024-07-13, 2025-07-04, 2025-12-06, 2026-01-23, 2026-03-02
+  (+ 2025-02-17 = 429 page; 2023-01-03 = 404 stub; both untested)
+- Watchdiff: knowledge/work/c847_watchdiff_2026-12-16.py (B&M
+  handles corrected)
+- Raw feeds: knowledge/work/bm|cl|st1-4_products_2026-12-16_23.json

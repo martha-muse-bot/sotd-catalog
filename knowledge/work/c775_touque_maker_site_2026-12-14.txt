@@ -1,0 +1,123 @@
+Evidence note — (775) Touque and Toucan maker-owned channel
+Learner run 2026-12-14 ~23:06 CST
+================================================
+
+THREAD: backlog lead (775) — maker-owned channel watch for Touque and
+Toucan, spun off the 2026-12-14 ~21:06 run, which found the brand only
+via retailer Stone Field Shaving Company and recorded "no maker-owned
+site/IG surfaced in search".
+
+FINDING: the maker-owned site EXISTS and is live — touqueandtoucan.com
+(WordPress + WooCommerce). The 21:06 "no channel found" verdict is
+SUPERSEDED; the Dec 4 / Dec 14 searches missed it because search
+indexes only surface the Stone Field listings for the brand name.
+
+KEY EVIDENCE (all live reads 2026-12-14 ~23:07 CST, i.e. 2026-12-15
+05:07 UTC):
+- https://touqueandtoucan.com/ — homepage (118,765 bytes, saved as
+  touqueandtoucan_home_2026-12-14.html). Title "Touque & Toucan";
+  first-person "The Story Behind Touque & Toucan" copy identical in
+  substance to Stone Field's About text (Juliano, Brazil -> Canada,
+  raw Amazon botanicals + traditional animal fats, handmade in
+  Quebec, one batch at a time). Nav: Home / Cart / Checkout; "Free
+  Shipping in Canada over $80 and US over $150. All prices are in
+  CAD" — maker-direct ships to the US (contrast Stone Field splashes,
+  Canada-only for alcohol).
+- Social links on the homepage footer:
+  Instagram https://www.instagram.com/touqueandtoucan
+  Facebook  https://www.facebook.com/profile.php?id=61582224730111
+- https://touqueandtoucan.com/wp-json/wc/store/v1/products?per_page=100
+  (saved touqueandtoucan_wc_products_2026-12-14.json): 12 products,
+  ALL in stock, soap $30.00 CAD, splash $26.00 CAD.
+- https://touqueandtoucan.com/wp-json/wp/v2/product?per_page=100
+  (saved touqueandtoucan_wp_products_2026-12-14.json): 12 products
+  with creation dates — soaps 2026-06-30 (Brûlé 03:15, Taiga 19:47,
+  Limoeiro 20:06, Meridian 20:26, Plume Noire 20:29) and 2026-07-02
+  (Caprificus 15:27); splashes 2026-08-05 (Brûlé 22:07) through
+  2026-08-11 (Caprificus 03:56). Logo uploaded 2026/09
+  (wp-content/uploads/2026/09/logo.svg). Site build ~Jun–Sep 2026.
+- touqueandtoucan.ca 301-redirects to touqueandtoucan.com
+  (Cloudflare; saved headers in this note's curl output) — .com is
+  canonical. touque-and-toucan.com is uncheckable from this sandbox
+  (DNS sinkhole range; curl 000) — NOT evidence of anything.
+
+FULL MAKER RANGE — SIX scents (not three). This SUPERSEDES the
+21:06 run's "3 scents x soap + splash" claim, which reflected only
+Stone Field's 2026-10-29 listing (3 scents). The maker site carries
+three further scents Stone Field does not list:
+
+  Caprificus — Fig Leaf, Galbanum, Coconut Water, Fig, Musk, Cedar
+  Meridian — Bergamot, Grapefruit, Rum, Oak, Clove, Labdanum,
+             Patchouli, Tobacco, Amber, Leather, Moss
+  Brûlé — Burnt Maple, Orange, Toasted Clove, Amyris, Tobacco,
+          Cedarwood, Smokey Oud, Vetiver
+  Taiga — Citrus Peel, Eucalyptus, Crisp Apple, Juniper, Fir,
+          Spruce, Cinnamon, Pine Resin, Musk
+  Plume Noire — Grapefruit, Betel Pepper, English Lavender, Ink,
+                Silver Birch, Cardamom
+  Limoeiro — Calamansi, Bitter Orange, Cardamom, Coriander,
+             Mate Absolute, Green Tea, Cedarwood, Lemon, Musk
+
+All six scent-note lists are maker-attested (WP REST product
+content, same text family as Stone Field's). Soap base (maker copy):
+tallow + lard + duck fat, Cupuaçu & Murumuru butters, goat milk +
+lanolin. Splash base: witch hazel + perfumer's alcohol, aloe,
+niacinamide, glycerin (full INCI on the Caprificus splash page,
+already captured via search snippet).
+
+CATALOG CONSEQUENCE: entries owed rise from 6 to 12 (6 soaps +
+6 splashes), all on maker primary evidence now, not retailer-only.
+Dataset weight unchanged: still exactly 1 genuine row
+(Kelvinator_61, 2026-12-03, Caprificus) — no new pull this run.
+
+STOCK, maker site 2026-12-14: all 12 in stock (contrast Stone
+Field: Brûlé soap + Caprificus splash sold out). Stone Field
+re-fetch this run (stonefield_products_2026-12-14_23.json, p.1
+250 products): same 6 Touque listings, same stock pattern as
+21:06 (Caprificus + Meridian soaps avail, Brûlé soap out;
+Meridian + Brûlé splashes avail, Caprificus splash out).
+
+NEW LEAD: (777) first-string dataset watch for the three
+maker-only scents (Taiga, Plume Noire, Limoeiro) — zero dataset
+strings expected yet; watch on future pulls. (776) second-author
+watch for Meridian/Brûlé still open.
+
+(769) TryThatSoap recheck: trythatsoap.com now resolves to
+198.18.217.174 / .175 (sandbox DNS sinkhole; IPs keep shifting);
+curl https/http both 000. Still uncheckable — DNS failure, not a
+negative. Live-browser route only.
+
+WATCHES (live 2026-12-14 ~23:08 CST):
+- (478) B&M: NO CHANGE — 90 products, 47 any-avail / 44 all-avail,
+  ZERO real availability changes vs 21:06 (id-level diff; bulk
+  updated_at 2026-12-15T00:09:28-05:00, recurring Shopify bulk
+  touch). Ubrique splash AVAILABLE $24.99; 28 soap listings, only
+  Lavanille sample available.
+- (756) Stirling: ONE real flip — Carmichael Bath Soap True→False
+  (sold out); any-avail 224→223, all-avail 219→218. Goron Spice
+  bath soap + EdT STILL sold out; soap/splash/balm available.
+  METHOD NOTE: the first diff script this run printed five extra
+  "all True→False" flips for Stirling (Hot Apple Cider shave soap,
+  Light-ish Red beard balm, Oud Sigma shave soap, Cool Blue beard
+  balm, Ski Lodge shave soap) — variant-level re-verification shows
+  all five have IDENTICAL variant availability in both feeds; the
+  first script's printed all-values were erroneous. Only Carmichael
+  changed. Do not cite the five as flips; the clean id-level diff
+  (availability-only) is the verdict basis.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true, $70/2 oz; stall ~8 weeks.
+
+DATASET: no new pull (18,734 rows, max 2026-12-13; Dec 14 pull due
+2026-12-15 09:15 CST). (471)/(479)/(754)/(755)/(757)/(758)/(389)
+not rechecked — no new data; notes-mining slice already covered
+by the 15:06 run — no re-run.
+
+RAW FILES: knowledge/work/touqueandtoucan_home_2026-12-14.html,
+touqueandtoucan_wc_products_2026-12-14.json,
+touqueandtoucan_wp_products_2026-12-14.json,
+touqueandtoucan_soaps_cat_2026-12-14.html,
+stonefield_products_2026-12-14_23.json,
+barristerandmann_products_2026-12-14_23.json,
+stirlingsoap_products_2026-12-14_23.json,
+chatillonlux_products_2026-12-14_23.json.

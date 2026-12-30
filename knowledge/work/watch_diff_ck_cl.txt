@@ -1,0 +1,19 @@
+B&M: 86 -> 86 products, avail 44 -> 44
+   FLIP: ('cheshire-shaving-soap', 'AVAIL False->True', True)
+   FLIP: ('shaving-soap-sample-cheshire', 'AVAIL True->False', False)
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 66 products, avail 55 -> 55
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 67 -> 67 products, avail 64 -> 64
+NA: 1302 -> 1302 products, avail 650 -> 647
+   FLIP: ('edwin-jagger-3one6-dessknbl-stainless-steel-knurled-safety-razor-1715006950899', 'AVAIL True->False', False)
+   FLIP: ('edwin-jagger-aloe-vera-aftershave-lotion-34-fluid-ounces-1715006950898', 'AVAIL True->False', False)
+   FLIP: ('edwin-jagger-de89lbl-chrome-lined-double-edge-safety-razor-1715006950899', 'AVAIL True->False', False)
+Maggard: 3165 -> 3159 products, avail 2534 -> 2534
+   FLIP: ('leaf-aluminum-travel-case-for-the-twig-single-edge-safety-razor', 'DELISTED', False)
+   FLIP: ('leaf-dermaplaner-tool-protective-silicone-cover-white', 'DELISTED', False)
+   FLIP: ('leaf-thorn-single-edge-fixed-head-razor-with-starter-blades-black', 'DELISTED', False)
+   FLIP: ('leaf-thorn-single-edge-fixed-head-razor-with-starter-blades-polished-chrome', 'DELISTED', False)
+   FLIP: ('leaf-two-multi-blade-pivoting-head-safety-razor-chrome', 'DELISTED', False)
+   FLIP: ('leaf-two-multi-blade-pivoting-head-safety-razor-prism', 'DELISTED', False)
+HoM seaforth hits: []

@@ -1,0 +1,192 @@
+# (854) Mar-2024 "added" lines — death brackets; (853) Stirling Black EdT + solid cologne
+## Run 2026-12-17 ~05:06 CST
+
+## Thread
+Backlog (854): the 12 lines in the Mar 30, 2024 sitemap "added" set that are not
+live Dec 2026 — Coconut Lime, Iced Pineapple, Glastonbury, Island Man, Satsuma,
+Scarn, Stirling Green, The Fresher, Varen, Port-au-Prince, Lime,
+Gin-Tonic-on-the-Rocks — death brackets from the Apr 2024–Mar 2026 sitemap
+captures. Plus (853): Stirling Black EdT + solid cologne delist bracket.
+
+## Sources
+- 16 saved Wayback sitemap captures (Feb 2023 – Mar 2026), same set as the
+  (841)/(848)/(852) runs: knowledge/work/c841_sitemap_*.xml
+- Live feeds 2026-12-17 ~05:06 CST: bm|cl|st1-4_products_2026-12-17_05.json
+  (Stirling 844 products, any-avail 801; B&M 90/47; CL 12/12)
+- Dec 16 23:06 feeds (st*_2026-12-16_23.json) for the (853) re-check
+- Stirling Scent Descriptions page, live fetch 2026-12-17 ~05:17 CST
+  (knowledge/work/c846_scent_descriptions_2026-12-17.html — NOTE: this fetch
+  OVERWROTE the 03:06 file of the same name; size 614,574 chars, same as the
+  03:06 fetch; "Last Updated: 11/14/2025" unchanged; D-503 still present x2)
+- Matrix script knowledge/work/c854_matrix.py; result
+  knowledge/work/c854_matrix_2026-12-17.json (+ .txt); watchdiff
+  knowledge/work/c854_watchdiff_2026-12-17.py; fetch script (failed)
+  knowledge/work/c854_fetch_sitemaps.py; CDX knowledge/work/c854_sitemap_prefix_cdx.json
+  (not saved — CDX closed the connection; see Wayback note)
+- Scent Descriptions cleaned text knowledge/work/c854_scent_desc_text.txt
+
+## Wayback outage this run
+web.archive.org UNREACHABLE from the text sandbox this run: curl to a KNOWN-GOOD
+capture (20240330113354, fetched successfully Dec 16) returns 000/empty reply
+(exit 52); CDX prefix query closed the connection mid-response (RemoteDisconnected);
+exact-URL CDX queries for the sitemap returned 0 rows (flapping). The six
+grid-filling captures (2024-11-08, 2025-03-19, 2025-04-06, 2025-08-18,
+2025-09-25, 2025-10-22 — timestamps from c841_sitemap_cdx_2026-12-16.json)
+could NOT be fetched. The matrix below therefore uses the 16 saved captures
+only; the Jul 2024 → Jul 2025 gap stays 12 months wide. Retry as new lead (855)
+when Wayback is reachable again — it would narrow the (2024-07-13, 2025-07-04]
+and (2025-07-04, 2025-12-06] brackets.
+
+## Method (applies the (852) revised rule)
+- Presence matrix over exact product-URL handles, 16 captures + LIVE.
+- Brackets are FIRST-OBSERVED-ABSENCE brackets: (last presence, first observed
+  absence]. Sitemap presence is strong; absence is weak (capture incompleteness
+  proven: Mar 2026 sitemap omits 158 live handles).
+- Per-PRODUCT, never per-scent; handle migrations tracked separately
+  (beard-balm -2oz/-1-2oz → bare; -1 dup → bare; solid-cologne tin → jar).
+- Maker taxonomy: Scent Descriptions page sections (page last updated
+  11/14/2025, so "current" = current as of Nov 2025): Standard 219–489,
+  Spring/Summer 490–570, Fall/Winter 571–709, Discontinued 710+. Entries in the
+  Discontinued section carry their ORIGINAL line tag ("Seasonal-Summer" etc.) —
+  the tag is not current status; section placement is. Section caveat:
+  "These scents have been discontinued. Some of them may return in the future
+  but it's not a guarantee."
+
+## (853) CORRECTED — Stirling Black EdT is LIVE; only the solid cologne (tin) died
+- stirling-black-eau-de-toilette: present in the Mar 2026 sitemap AND in the
+  Dec 16 23:06 feed AND the Dec 17 05:06 live feed (created 2022-11-22,
+  published_at 2025-01-20, available:true). The (850)/(852) claim "EdT + solid
+  cologne NOT in the live store" is WRONG for the EdT — almost certainly a
+  handle-guess error (the '-cologne' suffixed form, cf. the (840) bare-handle
+  error class: 'stirling-black-eau-de-toilette-cologne' does not exist).
+  The EdT half of (853) is RETIRED.
+- stirling-black-solid-cologne (tin): present 2025-07-04 → 2026-03-02, absent
+  live. First-observed-absence bracket (2026-03-02, 2026-12-16] STANDS.
+  The jar (stirling-black-solid-cologne-jar, created 2026-01-16, published
+  2026-01-16) is live — tin→jar format migration, same Jan 16, 2026 jar batch
+  as scarn / stirling-green / the-fresher / island-man.
+- Rest of the Stirling Black line is live (13 handles incl. shave soap,
+  published 2026-08-06 batch). Note stirling-black-shave-soap was absent from
+  the Mar 2026 sitemap but live now — capture incompleteness, not a delist.
+
+## (854) VERDICT — the "12 dead lines" premise is WRONG at line level
+Only 3 of the 12 lines are maker-confirmed discontinued. The other 9 are still
+listed as current seasonals on the maker's page (Nov 2025) and survive in
+fragrance formats; what died (or is unproven) is specific SHAVING formats.
+Per-format first-observed-absence brackets stand; line-level death is NOT
+established for the 9.
+
+### Maker-confirmed discontinued (Scent Descriptions Discontinued section; zero live handles each)
+- **Satsuma**: bath soap, beard-balm -1-2oz, beard-balm -2oz, body butter,
+  body lotion, conditioner bar, shampoo bar, shave soap — last presence
+  2024-07-13, first observed absence 2025-07-04. Beard-pre-shave-oil survived
+  longer: present 2026-01-23 + 2026-03-02, absent live → (2026-03-02, 2026-12-17].
+  Bare 'satsuma-beard-balm' NEVER existed in any capture (no migration).
+  Whole line dead by Dec 2026.
+- **Port-au-Prince**: bath soap (2024-04-01, 2024-07-13]; shave soap
+  (2024-07-13, 2025-07-04]. Whole line dead by Dec 2026.
+- **Gin-Tonic-on-the-Rocks** ("Gin & Tonic on the Rocks" on the page):
+  bath soap, conditioner bar, shampoo bar, shave soap — all last presence
+  2024-07-13, first observed absence 2025-07-04. Whole line dead by Dec 2026.
+
+### Current seasonals (maker page, Nov 2025) — shaving formats absent Dec 2026
+Format brackets are first-observed-absence; format DEATH is not established
+(seasonal rotation + the Autumn Glory one-season-skip precedent (851)).
+Differential evidence (line re-published in 2026 WITHOUT its shaving formats)
+makes a format drop LEAD-grade for Island Man, The Fresher, Stirling Green only.
+- **Coconut Lime (Spring/Summer)**: bath/body-lotion/body-butter/conditioner/
+  shampoo/shave-soap last presence 2025-07-04, first observed absence
+  2025-12-06. Pre-shave oil last presence 2026-03-02, absent live →
+  (2026-03-02, 2026-12-17]. Zero live handles. No 2026 re-publish activity in
+  any format. Watch Summer 2027.
+- **Iced Pineapple (Spring/Summer)**: same shape as Coconut Lime — 6 formats
+  (2025-07-04, 2025-12-06]; pre-shave oil (2026-03-02, 2026-12-17]. Zero live
+  handles. No 2026 activity. Watch Summer 2027.
+- **Glastonbury (Spring/Summer)**: bath soap + shave soap (2026-03-02,
+  2026-12-17]. EdT live (created 2018-10-18, published 2025-08-25). No 2026
+  Glastonbury activity. Watch Summer 2027.
+- **Island Man (Spring/Summer)**: bath/body/shampoo/shave soap + conditioner
+  (2025-07-04, 2025-12-06]; pre-shave oil (2026-03-02, 2026-12-17].
+  Beard-balm -1-2oz/-2oz handles are MIGRATION, not death: bare
+  'island-man-beard-balm' (created 2024-03-13) live, published 2026-03-20.
+  EdT + solid-cologne-jar live (published 2026-03-20 batch — the line WAS
+  re-published Mar 20, 2026 in fragrance formats only). Shaving-format drop
+  is LEAD-grade.
+- **Varen (Spring/Summer)**: bath soap + shave soap (2026-03-02, 2026-12-17].
+  EdT live (published 2025-08-25). No 2026 activity. Watch Summer 2027.
+- **Lime (Spring/Summer)**: bath soap, post-shave balm, shave soap,
+  beard-pre-shave-oil — all (2026-03-02, 2026-12-17]. Historical shape is
+  seasonal (present Mar–Jul, absent winters: e.g. shave soap absent
+  2023-12-12 → 2024-02-04, present Mar 2024–Jul 2025, absent Dec 2025–Jan 2026,
+  present Mar 2026). Witch-hazel-aloe live (created 2024-06-27). Next test
+  Summer 2027 — do NOT call dead before then.
+- **Scarn (Fall/Winter)**: bath/conditioner/shampoo/shave soap/post-shave balm
+  (2026-03-02, 2026-12-17]; pre-shave oil (2025-07-04, 2025-12-06].
+  Beard balm: -1-2oz/-2oz handles died (2024-07-13, 2025-07-04] as migration to
+  the bare handle — but the bare 'scarn-beard-balm' is ALSO dead: last presence
+  2026-03-02, absent live → balm bracket (2026-03-02, 2026-12-17]. EdT +
+  solid-cologne-jar live. No Scarn in the Fall 2026 re-publish batches
+  (Sep 4: Autumn Glory/Alighieri/Oud Sigma/Pumpkin Spice/Burgundy). One-season
+  skip so far; watch Fall 2027.
+- **Stirling Green (Fall/Winter)**: bath soap (2026-03-02, 2026-12-17];
+  shave soap: the -1 handle died (2025-07-04, 2025-12-06] as migration — the
+  BARE 'stirling-green-shave-soap' appeared ONLY in the Mar 2, 2026 sitemap,
+  so the product bracket is (2026-03-02, 2026-12-17]. Pre-shave oil
+  (2026-01-23, 2026-03-02]; conditioner bar (2026-03-02, 2026-12-17];
+  solid cologne (tin) (2025-07-04, 2025-12-06]. Beard-balm -1-2oz/-2oz =
+  migration: bare 'stirling-green-beard-balm' (created 2024-02-02) live,
+  published 2026-12-04. EdT live (published 2026-02-02, a 1-product batch) +
+  solid-cologne-jar live. The line was touched Feb 2 AND Dec 4, 2026 without
+  shaving formats → shaving-format drop is LEAD-grade.
+- **The Fresher (Fall/Winter)**: bath/conditioner/shampoo/shave soap
+  (2025-07-04, 2025-12-06]; pre-shave oil (2026-03-02, 2026-12-17].
+  Beard-balm -1-2oz/-2oz = migration: bare 'the-fresher-beard-balm' live,
+  published 2026-09-17. Solid cologne (tin) live but TAGGED '2026 Discontinued
+  Products' (published 2026-10-23) — end-of-line, selling through; solid-cologne-jar
+  live (published 2026-09-17); EdT-cologne live (published 2025-08-25). Line
+  re-published Sep–Oct 2026 without shaving formats → shaving-format drop is
+  LEAD-grade; tin delist watch (same shape as (844) Eggnog).
+
+## 2026 published_at batch calendar (live products only; additions this run)
+2026-03-20 (5: Island Man 3 + Arance Mandarini + Praia), 2026-12-04 (1:
+stirling-green-beard-balm), 2026-10-23 (1: the-fresher-solid-cologne),
+2026-09-17 (11: incl. the-fresher beard balm + solid-cologne-jar).
+Jul 8, 2026 batch (59 products) contains NO shave soaps at all (balms + a few
+others) — it was not a summer shaving-format re-publish; do not cite it as
+evidence the S/S shaving formats were skipped.
+
+## Watches this run (live feeds 03:06 → 05:06 CST, Dec 17)
+- (478) B&M NO CHANGE: 90 products, 47 any-avail, zero flips; Ubrique splash
+  AVAILABLE $24.99; Spice splash sold out.
+- (756) Stirling NO CHANGE: 844 products, 801 any-avail, zero flips; Goron
+  Spice soap/splash/balm/EdT IN STOCK, bath soap sold out; Liguria + Peffercorn
+  all 5 formats IN STOCK.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all
+  available:true; stall ~8 weeks.
+- (840) Northumbria/Lampasas still absent — no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued Products"
+  tag set stable at 7.
+- (846) Scent Descriptions page NO CHANGE (see above; fetch overwrote the
+  03:06 file — same size 614,574 chars, same "Last Updated: 11/14/2025").
+- (849) SB-129: EdT live + available; soap + splash still delisted.
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15).
+  (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked.
+
+## New leads
+- (855) Wayback grid-fill retry: fetch the 6 missing sitemap captures
+  (2024-11-08, 2025-03-19, 2025-04-06, 2025-08-18, 2025-09-25, 2025-10-22)
+  when web.archive.org is reachable again; narrows the (2024-07-13,
+  2025-07-04] and (2025-07-04, 2025-12-06] brackets. Fetch script saved:
+  knowledge/work/c854_fetch_sitemaps.py (timestamps from
+  c841_sitemap_cdx_2026-12-16.json).
+- (856) Summer/Fall 2027 return watch: do the shaving formats of Coconut Lime,
+  Iced Pineapple, Glastonbury, Varen, Lime (Summer 2027) and Scarn (Fall 2027)
+  return in the next season's batch? A return = seasonal skip; no return =
+  format death.
+- (857) Island Man / The Fresher / Stirling Green shaving-format drop
+  (LEAD-grade): confirm via the next season's batch or a maker statement;
+  do not record the formats as discontinued until then.
+- (858) The Fresher solid cologne (tin) delist watch: tagged '2026
+  Discontinued Products' 2026-10-23, still available — watch sell-through to
+  delist (same shape as (844) Eggnog).

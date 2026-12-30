@@ -1,0 +1,179 @@
+total rows 242991 brush-field rows 220963
+
+### black fiber (brush field): 45 brush-field rows
+authors: {'sunderka1987': 1, 'FranklinSoapworks': 1, '1Raizen': 4, 'pds_king21': 2, 'wyze0ne': 2, 'MalthusTheShaver': 9, 'MrSabuhudo': 2, 'wonkynerddude': 18, 'EH52': 2, 'BeerEater1': 1, 'brokenjaw622': 3}
+years: {'016_': 2, '017_': 6, '018_': 1, '019_': 7, '020_': 4, '021_': 4, '022_': 2, '023_': 1, '024_': 1, '025_': 3, '026_': 14}
+    17  Mühle 21 K 3 black fiber synthetic 21 mm
+     3  Muhle Black Fiber
+     3  Bristle Brush Werks 26mm Black Fiber Synthetic
+     2  Muhle black fiber
+     2  Maggard 22mm black fiber synthetic / Vie Long barber handle
+     2  Nom Black Fiber
+     2  Muhle Black Fiber Synthetic
+     1  Maggard's  22mm black fiber synthetic
+     1  Restored rubberset w/ Maggards black fiber synthetic 22mm
+     1  restored rubberset with MR 22mm black fiber synthetic
+     1  21mm Muhle Rytmo black fiber synth in black ash wood handle
+     1  Paragon Shaving 25mm black fiber synth in wood handle | I have this same handle with a two band badger, and think the black synth knot used here is a much better shaver. Handle is wonderful, water resistant, attractive, and with excellent fit and finish.
+     1  Paragon black fiber synth 25mm | Excellent wood handle, fine Rytmo clone. Love the ergo shape!
+     1  Mühle black fiber synthetic
+     1  WCS Tall Synth BOSS II 26mm | Maybe the best cheap synth. Looks and feels like a more expensive brush, and the large, dense black fiber knot holds warmth like a badger.
+     1  Paragon 25mm black fiber synth in eponymous handle | The South American wood used in the Paragon makes for a very water resistant handle and one that has aged well over time. This is a very ergonomic and attractive handle, and the mid sized synth knot performs very well.
+     1  C&R Victorian aluminium handle w 24mm GameChanger synth | A Catie's exclusive, this is a very nice Victorian style metal handle with a perfectly adequate black fiber synth. The fiber works much like any other modern fiber does, but is here densely grouped into a skinny bulb. The skinny shape duplicates the classic 19th Cent shaving brush feel probably more accurately than an actual badger would, and the knot has gone through years of regular use and still looks new. Though unthrilling, the modern synth fiber knots are effective, easy to use, and seem to have really long lifespans.
+     1  WCS Tall synth 26mm BOSS II knot | The blue handled and black fiber Tall is an impressive value. Less that $20, the BOSS II knot is dense and therefore offers some warmth retention at its core, in addition to the usual mid range backbone and above average softness that we've come to expect from synths. The inexpensive synth shows that a lot can be done to improve performance and change feel of a knot just by adding density. Forget owning 17 different fiber types; look for varying lofts and density.
+     1  Paragon BLS1 (The Paragon) brush with 25mm black fiber synth knot | Lots of beautiful South American wood in the ergonomic and interesting looking handle. The knot is pretty generic, but works well enough. The wood patterns and coloration of handle and brush are pretty autumnal.
+     1  Muehle Rytmo Black Fiber synthetic with steamed ash handle. This is such a pretty brush
+     1  West Coast Shaving Two Tone Tall 26mm black fiber synth fan | Perfect travel brush, assuming you want something full size. Ample backbone, easy loading and reliable delivery, dries quickly, fiber is resilient and does not shed, bend, or deform.
+
+### black mag (brush field): 116 brush-field rows
+authors: {'Nex_renegade': 2, 'ET_Torment': 13, 'EavestheGiant': 83, 'wonkynonce': 3, 'brokenjaw622': 15}
+years: {'017_': 7, '018_': 71, '019_': 18, '020_': 5, '024_': 1, '025_': 8, '026_': 6}
+    56  Wild West Dreamsicle 24mm black mag
+    18  Wildwest Creamsicle 26mm Black Mag
+    15  Dogwood Handcrafts Pink And Black Maggard 26mm SHD Fan
+     4  Wild West Dreamsicle 24mm Black mag
+     3  Dogwood Lavaflow w/ 30mm Black Mag
+     2  Dogwood Lavaflow w/ 30mm BlackMag synth
+     2  Dogwood Lavaflow w/ 28mm Black Mag synth
+     2  Wild West dreamsicle 24 mm black mag
+     2  Standard Black Maggard Synthetic
+     1  Custom Brass Black Mag
+     1  Black Mag Synthetic
+     1  Dogwood Lava Flow w/ 30mm Black Mag
+     1  Dogwood Lavaflow w/ 30mm Black Mag synth
+     1  Dogwood Lava Flow w/ 30mm BlackMag
+     1  Grizzly Bay 26mm Black mag
+     1  30mm black Maggard synth in a Dogwood LavaFlow handle
+     1  Dogwood Lavaflow w/ 30mm black Maggard synth
+     1  Grizzly Bay Black Mag
+     1  Black Maggard Synthetic
+     1  Dogwood LavaFlow w/ 28mm BlackMag synth
+     1  Wildwest Brushworks Creamsicle - 24mm black mag
+
+### maggard+black proximity (brush field): 1414 brush-field rows
+authors: {'Khalypso': 26, 'XanderTrout': 1, 'airbornesimian': 34, 'assistantpigkeeper': 18, 'jdubba': 15, '1Raizen': 17, 'repete66219': 1, 'dailyherold': 2, 'FranklinSoapworks': 1, 'ldiotechnical': 9, 'pds_king21': 1, 'Made-upDreams': 4, 'Hyvasuomi79': 69, 'BDR_MPB': 57, 'f1gnuts': 7, 'chompers66': 3, 'Str8AWay': 1, 'octtight': 11, 'TrueKingOfTheNerds': 4, 'starvinghippo': 2, 'mjanth': 8, 'lowdown33': 1, 'NoLogonServAvailable': 1, 'fuckchalzone': 1, 'wyze0ne': 114, 'rmic_': 2, 'ET_Torment': 2, 'gardng01': 1, '35048467': 39, 'the_methven_sound': 1, 'imbored2deth': 45, 'Aresmsu': 10, 'Civilized_Pirate': 1, 'nomad_o': 4, 'wonkynonce': 3, 'chronnoisseur42O': 2, 'fyzbyt': 4, 'Yffre_Earthbones': 1, 'intertextonics': 59, 'glink48': 1, '_walden_': 16, 'PhilosphicalZombie': 20, '_Always_Dreaming_': 1, 'namziah': 7, 'nonsenseofsight': 65, 'katystarstuff': 1, 'Crisp_Mango': 556, 'Madflava81': 16, 'The_Binary_Insult': 1, 'kjew1': 1, 'PB_JNoCrust': 2, 'greatblackowl': 1, '__Radiant__': 8, 'worbx': 1, 'MrNemo636': 10, 'Ramjet615': 1, 'Dry_Fly3965': 11, 'hugbckt': 3, 'ginopono': 4, 'souleater7173': 4, 'Tetriside': 4, 'Immortally-Insane': 18, 'ovrundr': 2, 'bmac92': 5, 'TheBunnynator1001': 2, 'seanpjohns': 40, 'brokenjaw622': 15, 'AdventureAhead': 1, 'conjuredbar': 9, 'DeanGillBerry': 6}
+years: {'016_': 79, '017_': 166, '018_': 54, '019_': 94, '020_': 107, '021_': 204, '022_': 182, '023_': 149, '024_': 246, '025_': 67, '026_': 66}
+   369  Dogwood Good Gully Maggard Black and White Synthetic 26mm
+   164  Dogwood Handcrafts &quot;Good Gully&quot; with 26 mm Maggard Black and White synthetic
+    64  Dogwood Handcrafts Nemeta "Gully" 26mm Maggard Black & White
+    56  Maggard Black &amp; White Synthetic
+    49  Maggard Razors 22mm Black
+    40  Maggard 24 mm black and white
+    39  Maggard Razors - 24mm Black Handle Synthetic
+    38  WCS handle/Maggard black knot frankenbrush
+    29  Grizzly Bay *"BlackSmith"* / 26mm Maggard SHD
+    26  Black Peacock v2 24mm Maggards synthetic
+    23  Maggard 24 mm black/white
+    23  Grizzly Bay *"BlackSmith"* / 26mm Maggard SHD fan
+    21  *Maggard Razors 22mm black synthetic in bronze handle. $11.95
+    21  Ever-Ready Shaving Brush, Reknotted w/ Maggard Razors 20mm Black and White Synthetic Shaving Brush Knot
+    18  Ever-Ready Shaving Brush, Reknotted w/ Maggard Razors Shaving Brush Knot 20mm Black and White Synthetic
+    17  Vie Long barber handle / Maggard 22mm black synthetic
+    16  Maggard Black Resin Synthetic - 22mm
+    15  Alpha T-400 w/Maggard Black & White Synthetic 24mm
+    15  Dogwood Handcrafts Pink And Black Maggard 26mm SHD Fan
+    14  Grizzly Bay *"BlackSmith"* / 26mm Maggard Razors SHD fan
+    11  Maggard 24MM Black and White Synthetic
+    10  Dogwood Handcrafts "Good Gully" with 26mm Maggard Black and White Synthetic
+     9  Maggard Razors 22mm Black Handle Synthetic
+     9  Dogwood Handcrafts "Good Gully" with 26 mm Maggard Black and White synthetic
+     9  Maggard Razors 22mm Black Handle Black and White Synthetic Shaving Brush
+     8  [Maggard Black Resin Synthetic Shaving Brush, 22mm](https://maggardrazors.com/products/maggard-razors-black-resin-handle-black-and-white-synthetic-shaving-brush-22mm?variant=39474226954418)
+     7  Maggard 22mm black synth
+     7  *Maggard 22mm black synthetic in "bronze" handle.
+     7  Grizzly Bay *&quot;BlackSmith&quot;* / 26mm Maggard SHD fan
+     7  Summer Break Soaps [Mountain Laurel](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)
+     7  Grizzly Bay White - Maggard Razors Black and White Synthetic - 28mm
+     6  Maggard Razors 22mm Black & White Synthetic
+     6  Summer Break Soaps [Mountain Laurel (PIF)](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)
+     6  Maggard 24MM Black Resin
+     5  Maggards black synth
+     5  Grizzly Bay *"BlackSmith"* / 26mm Maggard Razors SHD fan badger
+     4  Maggard — *Marble, 22mm Black Synthetic
+     4  Maggard 24mm Black & White
+     4  Maggard Razors 24mm Black Handle
+     4  Maggard Razors 22mm Black Handle Black and White Synthetic
+     4  Summer Break Soaps [Mountain Laurel SBS/ London Razor (PIF)](https://i.imgur.com/Zk63C7Z.jpg) handle with [synthetic 26mm Maggard B&W knot](https://www.maggardrazors.com/product/maggard-razors-26mm-black-white-synthetic-shaving-brush-knot-only/)
+     4  Maggard 24mm Black & White synth
+     4  Maggard Razors - Black Resin Handle Synthetic Shaving Brush
+     4  Maggard -  Black and White Synthetic Knot Homemade handle
+     3  Maggard 22mm Black Synth
+     3  Maggard Razors 24mm Black & White Synthetic Shaving Brush, Black Handle
+     3  Envy Shave aluminum chalice / Maggard 26mm black and white synthetic
+     3  WCS handle/Maggard black knot hybrid
+     3  Maggard Razors Black Resin Handle Synthetic Shaving Brush, 24mm
+     3  Maggard Razors - Black Resin Handle Tuxedo
+     3  Maggard 22mm Black & White Synthetic
+     2  Maggard 22m black synth
+     2  *Maggard Razors 22mm black synthetic in "Bronze" handle.
+     2  Maggard's Razors &mdash; 22 mm Black Synthetic
+     2  Maggard's 22mm black synth
+     2  Maggard 22mm Black synth
+     2  Maggard Razors 22mm Black Synthetic
+     2  Maggard's Black synth
+     2  Maggard's black synth
+     2  Maggards Black synth
+
+### brown synthetic / faux horse (brush field): 643 brush-field rows
+authors: {'drivenlegend': 1, 'airbornesimian': 2, 'Aken42': 17, 'RuggerRigger': 76, 'Hyvasuomi79': 1, 'absolut247': 4, 'wyze0ne': 84, 'thecarbohydratedone': 1, 'NoPantsJake': 17, 'SteveMed71': 1, 'jpq3366': 5, 'mammothben': 1, 'StraightShaverSix': 57, 'inTikiwetrust': 1, 'Aresmsu': 1, 'Ramjet615': 1, 'namziah': 22, 'verdadkc': 4, 'Lloyd--Christmas': 30, 'matty21wtx': 3, 'VisceralWatch': 7, 'relided': 2, 'cocobolo_sunrise': 6, 'Sandman0': 16, 'Leccinum-scabrum': 7, 'kind_simian': 64, 'sahenders': 27, 'GroundbreakingRole45': 15, 'RedMosquitoMM': 15, 'esa1975': 1, 'Teufelskraft': 11, 'Environmental-Gap380': 13, 'Madflava81': 2, 'USS-SpongeBob': 1, 'FMKJuli': 2, 'sapat1': 1, 'tsrblke': 52, 'ChrisDaBombz': 2, 'Priusaurus': 5, 'Enndeegee': 2, 'anchovie868': 1, 'socialkittielynx': 43, 'WriterWithin': 3, 'anchovie7468': 16}
+years: {'017_': 17, '018_': 34, '019_': 92, '020_': 86, '021_': 57, '022_': 139, '023_': 53, '024_': 109, '025_': 43, '026_': 13}
+    56  Dogwood Handcrafts resin w/ faux horse
+    43  Chisel & Hound *"Chocolate Drop"* / 26mm Maggard Razors faux horse
+    42  Yaqi Purple Haze - 24mm mew brown synthetic
+    40  AP Shave Co. 22mm Faux Horse w/ Ruby Ripple Handle
+    38  Yaqi - Mew Brown Synthetic, Purple Haze.
+    27  AP Shave Co. 22 mm Faux Horsehair
+    22  AP Shave Co Faux Horse
+    22  AP Shave Co. *Ruby Ripple* 22mm Faux Horse Knot
+    17  Chisel & Hound *"Chocolate Drop"* / 26mm Maggard Razors Faux Horse
+    16  Noble Otter x Dogwood Handcrafts Two Makes Three Maggard Razors Brown Synthetic 26mm
+    16  [EB Latheworks - 26mm Maggard’s Brown Synthetic](https://i.imgur.com/Ep14Cqm.jpg)
+    16  Yaqi Deep Stones - 24mm brown synthetic
+    11  Resin Dogwood Handcrafts w/ faux horse synth
+     8  AP Shave Co Faux Horse 22 mm
+     7  Ever Ready F40 / 24mm faux horse
+     7  Ever-Ready 300P (Maggard Brown Synthetic 24mm)
+     7  Elite Razor 26mm TurnNShave faux horsehair
+     7  Farvour Turn Craft “Worm” 26mm Brown Synthetic
+     7  Farvour Turn Craft “Worm” 26mm Maggards Razors Brown Synthetic
+     7  AP Shave Co - Ruby Ripple w/Faux Horse Synthetic
+     6  Ever Ready F40 / AP Shave Co. 24mm faux horse
+     6  Noble Otter x Dogwood Handcrafts Two Makes Three - Maggard Razors Brown Synthetic - 26mm
+     6  Maggard 24mm Brown Synthetic
+     5  APShaveco Faux Horsehair 22mm
+     5  APSC Faux Horse 22mm
+     5  Dogwood Handcrafts - resin - 19mm Faux Horse synth
+     5  Turn-N-Shave 26 mm faux horsehair
+     4  Dogwood Handcrafts custom w/ faux horse
+     4  APShaveco Faux Horse Hair
+     4  AP Shave CO Faux Horse 22 mm
+     4  AP Shave Faux Horse
+     4  Yaqi Rainbow 26 mm synthetic (Faux Horse Hair)
+     4  AP Shave Co. *Elegant Emerald* 22 mm Faux Horse
+     3  Apshaveco Faux Horse Hair
+     3  APShave Co 22m Faux Horse
+     3  APShave Co Faux Horsehair 22mm
+     3  Yaqui faux horse
+     3  AP Shave Co faux horse
+     3  Maggard 26mm Faux Horse
+     3  AP Shave Co. Blue Lagoon 22mm faux horse synthetic
+     3  Yaqi Purple Haze - 24mm new brown synthetic
+     3  AP Shave Co. Elegant Emerald 22 mm Faux Horse
+     3  AP Shave Co 22mm Faux Horse in Ruby Ripple
+     3  AP Shave Faux Horse w/ Elegant Emerald Handle
+     3  A P ShaveCo FAUX Horse Synthetic
+     2  AP shave faux horse hair
+     2  APShaveCo faux horse hair
+     2  AP ShaveCo Faux Horse Hair
+     2  APShave Co 22mm Faux Horsehair
+     2  APShave Co 24mm Faux Horsehair
+     2  APSC Faux Horse 22 mm
+     2  Viking 26mm Faux Horse
+     2  AP Shave Co Blue Lagoon 22mm faux horse synthetic
+     2  Yaqi Rainbow 26 mm - Synthetic Faux Horse Hair
+     2  AP Shave Co. Elegant Emerald w/ 22 mm Faux Horse
+     2  Yaqi Purple Haze- 24mm mew brown synthetic
+     2  AP Shave Co 22 mm Faux Horsehair
+     2  Chisel & Hound *"Root Beer Float"* / 26mm Maggard Faux Horse
+     2  Yaqi Moka Express 24mm Mew Brown Synthetic #FAUXFUR
+     2  Mew Brown Synthetic, Purple Haze.

@@ -1,0 +1,186 @@
+# (1258) — CDX batch (1226)/(1230)/(1232) BLOCKED; (1227) Babel Nebula attestation RESOLVED;
+# Urkunet Assassin line (1256)/(1257)/(573) RESOLVED — evidence note, learner run 2026-12-29 ~13:06 CST
+
+## Questions
+- (1226) Leviathan EdT 30→50 ml flip-date bracket (Mar 2025–Dec 2026) — any Wayback captures after 2025-03-22?
+- (1230) Retired Oumo Sparrow HANDLE listing — CDX check when IA recovers.
+- (1232) Oumo "Passion" Warhammer 2022 listing — CDX/Wayback check when IA recovers.
+- (1227) Babel Nebula cluster attestation (2 uses) vs raw census (20 rows) — which is right?
+- (1257) Urkunet Assassin absent from the Oumo feed — delisted vs separate channel?
+- (1256) Roadmap "SE Newcomer" razor — did it ship? (Summer 2026 target)
+- (573) Standard-production Assassin launch watch (from the 2026-12-05 run).
+- (1092) Lather Games 2026 winner — still unpinned?
+- Standing watches: (478) B&M, (e) CL, WWBW, (756) Stirling, (1155) B&M .js, (1223) prices, (1234) Oumo feed.
+
+## Verdicts
+- (1226)/(1230)/(1232) STILL BLOCKED — CDX down this run: all 3 queries × 4 attempts =
+  RemoteDisconnected (IA flapping; same failure class as the 05:06/07:06/09:06/11:06 runs'
+  HTTP 000s). No new captures read; brackets unchanged. Re-probe next run.
+- (1227) RESOLVED — the attestation UNDERCOUNTS: true footprint is 20 brush-field rows,
+  all ischiapp, all the identical string "Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm,
+  93g", 18 in 2023 (Feb 14 – Nov 17) + 2 in 2024 (Jan 6 + Jan 11 — exactly the attestation's
+  two examples). The attestation (uses 2, years [2024]) captured only the 2024 slice.
+  Plus 2 notes-only mentions (2023-06-07 blog-post multi-brush list; 2023-12-05 "Oumo Brush"
+  brush field). Total posts mentioning the brush: 22, all ischiapp. Single-author, so no
+  handle entry under the multi-author rule; the knot side is the S-1 (entry owed per (1212)).
+  Validators: treat the Babel Nebula cluster attestation as stale; cite 20 rows / 1 author /
+  2023–2024. Census script + rows: c1258_babel_nebula_census.py/.txt/.json in this dir.
+- (1257) RESOLVED — SEPARATE CHANNEL, not delisted: Urkunet sells from its OWN storefront
+  urkunetrazor.com (19 products, live feed read 2026-12-29 ~13:06 CST via urllib;
+  curl got an empty reply — transport-sensitive, use urllib). The Oumo brush feed never
+  carried razors; the absence was structural. Feed: urkunet_products.json in this dir.
+- (573) RESOLVED — standard-production Assassin SHIPPED: listing 'Assassin' created
+  2026-11-17, $109–$215, all 6 variants available. 316L stainless, 103g (±0.7g), +0.1mm
+  exposure, ONE base plate with TWO gaps (1.7 + 2.2; "the 1.2 gap is no longer offered"),
+  finishes As-Machined / Matte / Mirror Polish. Body copy: "the final retail release of
+  the Assassin series; no further designs will follow" + "316L is the only material offered
+  at launch; additional materials will follow." Full parts compatibility with Debut + Master.
+- (1256) NARROWED, still open — the SE Newcomer / second SE razor has NOT shipped as of
+  Dec 29, 2026: zero Strix/AC/Night-Owl products in the 19-product Urkunet feed; no product
+  page or launch news anywhere in search; last maker word is the June 15, 2026 teaser
+  ("AC Razor – Strix (Night Owl) has entered prototype testing and iteration phase").
+  The Summer 2026 debut target was missed. Lead-grade link: Strix IS the SE Newcomer
+  (same "prototype testing" phrasing + timing as the Roadmap's "other SE razor"), but that
+  identity is NOT established — it rests on one teaser sentence. "AC" expansion unpinned.
+- (1092) STILL UNPINNED — podcast still Episode 4 (Oct 27, 2026); search returns no winner
+  announcement. Watch continues.
+
+## Urkunet Assassin — full maker-side picture (feed + blog, Dec 29, 2026)
+- Line: Urkunet = Oumo's razor arm (same "Carry Says" blog, signed Carry, on both sites;
+  the Jul 9, 2026 delayed-launch note speaks for "the entire OUMO craftsman team").
+- Timeline (maker blog, Carry Says):
+  - 2025-09-01 "Finalized Razor Handles and Upcoming Global Testing": THREE razor handle
+    designs finalized, prototypes ready; "Assassin" codename revealed; 304 stainless SOLID
+    handle, total weight under 80g; global testing launching October 2025 across North
+    America, Europe, Greater China; three razors for pass-around testing; tester-feedback
+    section planned on the site.
+  - 2025-10-18: Assassin "in its critical global stocking and testing phase."
+  - 2026-01-12 Roadmap: "The Urkunet razor has been available for over two months" (on sale
+    since ~Oct/Nov 2025); next-gen Assassin in iteration; "our other SE razor has entered
+    the engineering prototype and testing phase... scheduled for a Summer 2026 debut."
+  - 2026-06-15 "Assassin Master Edition – Revolutionary Evolution": Master Edition announced,
+    gaps refined 1.5–2.0–2.5 → 1.2–1.7–2.2mm; titanium ~56g / bronze ~111g; ~97.5mm;
+    launch late June 2026. Teaser: AC Razor – Strix (Night Owl) in prototype testing.
+  - 2026-07-09 "A Note on the Delayed Launch of the Assassin Master": delayed by finishing /
+    polishing difficulty (1.5mm diameter, no conventional polishing bit rigid enough);
+    bespoke leather travel case (3 base plates + 1 pack of blades); 7–15 more days.
+  - 2026-09-02: Master Edition listings created (Ti $257, Bronze $227); released late Sep 2026
+    as 200 sets (100 Ti + 100 bronze, serialized; Ti sold out in 10h, bronze in 72h; never to
+    be reissued — per the Dec 5 run's Nov 16 blog read).
+  - 2026-11-17: standard 'Assassin' listing created ($109) — the final retail release.
+  - 2026-12-23: à-la-carte parts drop — standard 316L parts (handle/base plate/top cap $39,
+    stand $45) + Master Ti/bronze parts ($79–$109); all 19 products bulk-touched
+    2026-12-29T11:17:08-08:00 (Shopify bulk touch, not edits).
+- Editions (gaps discriminate; P-17: gap/material/finish are attributes, never entries):
+  - Debut Edition (304SS, created 2025-09-16, $129–$189): three base plates 1.5 / 2.0 / 2.5mm;
+    THREE handle designs named Fuxi / Xuanyuan / Kunwu (these ARE the "three razor handle
+    designs" from the Sep 1, 2025 post — handle STYLE names, not three razor models; the
+    "other two under wraps" were the other two handle designs). Finishes Machined / Satin /
+    Polished. 2.0mm variants ALL sold out; 1.5 + 2.5 available. Body: wide top cap, +0.1mm
+    exposure, increased clamping area; Mild 1.5 / Efficient 2.0 / Aggressive 2.5.
+  - Master Edition (created 2026-09-02; Ti $257–$584, Bronze $227+; ALL variants sold out):
+    gaps 1.2 / 1.7 / 2.2mm, single or multi-plate bundles, Matte / Polished, with/without
+    stand; Ti 54–55g; hardwood box; made-to-order (2–65 business days; Polished 2/day,
+    Matte 3–4/day); "Limited to 100 sets worldwide" per material.
+  - Standard 'Assassin' (316L, created 2026-11-17, $109–$215, all available): one plate,
+    gaps 1.7 + 2.2 only; 103g; balance point at middle of knurled grip; "final retail
+    release... no further designs will follow."
+- CORRECTION to this run's own early reading: the Sep 2025 "three razor handle designs" are
+  NOT three razor models — they are the Fuxi/Xuanyuan/Kunwu handle designs of the one
+  Assassin. Do not cite a three-model razor pipeline.
+- Dataset adoption (full corpus 242,991 rows, max 2026-12-20):
+  - razor-field "urkunet": 120 rows, ALL 2026, 6 authors — Gerry7070 67, arcaderehab 45,
+    snoo-ting 3, InfernalInternal 2, brokenjaw622 2, JoboozeRum 1. First Mar 1, 2026
+    (InfernalInternal, "on loan from u/J33pguy13").
+  - razor-field "assassin": 129 rows — the extra 9 are wallygator88's "Oumo Uruknet Assassin
+    2.0/2.5" (Mar 24–28, 2026) — "Uruknet" misspelling (transposed k/n) + "Oumo" prefix.
+  - Plates in strings: 1.5 (Gerry7070, May 2026), 2.0, 2.5 — all Debut gaps. ZERO Master-gap
+    strings (1.2/1.7/2.2) and ZERO standard-Assassin strings so far (dataset max Dec 20;
+    the standard launched Nov 17 — first attestation watch is (1261)).
+  - B&B firsthand (search): original Assassin owners (2.0/2.5 plates); Master Edition went
+    live one morning ~11:00 ET, orders from 11:10; Matte Bronze 1.2mm; premium wood case;
+    fit & finish "in Wolfman, Karve and H&S territory."
+- Catalog state: NO verified Urkunet entry. Four unverified clusters:
+  unverified/razor/urkunet-assassin (attested, 57 uses / 4 authors — STALE vs the 120-row
+  raw census), unverified/razor/urkunet-assassin-1-5mm-base-plate (corroborated, 55 uses,
+  Gerry7070 only), unverified/razor/urkunet-assassin-2-0-on-loan-from-u-j33pguy13
+  (corroborated, 2 uses), unverified/razor/urkunet-assassin-the-urkunet-assassin-is-a-great-
+  razor-efficient-and-comfortable (unverified, 1 use, arcaderehab prose string).
+  Plus unverified/razor/jj-shorty (1 use, LazyAssassin_ 2024 — false positive on "Assassin"
+  substring; never fold). Validators: ONE verified razor/urkunet-assassin entry is owed
+  (maker evidence = urkunetrazor.com feed + Carry Says blog); fold the 1.5mm-plate cluster
+  in as a plate attribute per P-17 (never a separate entry); fold the loan string as an
+  alias; the prose cluster folds as a note-bearing alias, not a product. Gap strings
+  discriminate editions ONLY as: 1.5/2.0/2.5 = Debut; 1.2 = Master only; 1.7/2.2 = Master
+  OR standard (material/price disambiguates, never gap alone).
+
+## (1227) Babel Nebula — census detail
+- Script: c1258_babel_nebula_census.py; output c1258_babel_nebula_census.txt; rows
+  c1258_babel_nebula_rows.json.
+- Brush-field "babel": 20 rows, all ischiapp, one string, 2023-02-14 → 2024-01-11.
+  2023: 18 rows (Feb 14, Feb 16, Mar 12, Mar 19, Mar 26, ... Nov 17); 2024: 2 rows
+  (Jan 6 thread 18zu2e8, Jan 11 thread 193vlfi — the attestation's two examples).
+- Notes-only "Babel Nebula": 2 rows — 2023-06-07 (1434yyc, brush field None; blog-post
+  multi-brush list) and 2023-12-05 (18b69z9, brush field "Oumo Brush").
+- Other "babel" hits are false positives (Tower of Babel game notes, 2019 kaesees;
+  "tower of Babel" prose, MudAccording/tsrblke 2024).
+- Catalog entry: unverified/brush/oumo-brush-babel-nebula-sparrow-s1-27x50x115mm-93g,
+  attestation uses 2 / 1 author / years [2024]. The 18 2023 rows are missing from it —
+  mechanism unpinned (unverified-tier builder sampled per-year? built from a partial
+  snapshot?); the fact stands regardless: attestation is stale, true count is 20.
+
+## Standing watches (live feeds, 2026-12-29 ~13:06 CST; baseline c1252 ~11:06)
+- (478) B&M: 98 products, ZERO flips, 55 available (first-variant); shared updated_at
+  2026-12-29T14:13:28-05:00. (1223) ZERO store-wide price changes; Leviathan EdT holds
+  $59.99 (other eight EdTs $49.99, all 18 splashes $24.99) — still a single-product rise,
+  ~35h on.
+- (1155) B&M .js re-sweep: 16 targets, 0 fails. Movement vs 11:06 (c1252), all deeper
+  negative (orders landing on zero stock): Seville −65→−71 (−6, the largest move of the
+  day), First Snow −27→−29, Fougère Gothique −38→−40, Spice −26→−28, Waves −15→−17,
+  Cheshire −20→−21, Leviathan soap −22→−23, Sunny Lane soap −10→−11, Ubrique soap
+  −15→−16; package-protection T3 −1174→−1177, T4 −823→−824. Unchanged: Sunny Lane splash
+  −2, Lavender splash 0, 42 LE deny −12, Leviathan EdT −3, Leviathan balm −6, Bay Rum
+  soap −17. NO qty>0 anywhere. (1220) rush still trickling. (1224) orderable-zero-stock
+  count NOT recounted this run (16-target sweep only — do not cite 14 as current).
+- (e) CL: 12 products, same four TBD titles, all available:true, $70/2 oz. No change.
+- WWBW: 118 products, 2 available (Bronze Spring $80, Gokopelli $65). No change.
+- (756) Stirling: 850 products, ONE flip — Executive Man EdT True→False ($29.95, sold out).
+  (1215) records its first new sellout since the Dec 18 restock wave. Goron Spice
+  soap/splash/balm/EdT in stock, bath soap sold out (unchanged).
+- (1234) Oumo feed: 591 → 591, zero churn, zero flips. (1231)/(1240)/(1243)/(1250)/(1253):
+  no new dataset pull — Epoch/Elixir/Zhuque/Kirin-2/Golden Tip/Origin/Cerberus still zero
+  strings. (1238) Ding — no new pull, cannot check yet.
+- (1092) LG 2026 winner: still unpinned (podcast Episode 4, Oct 27, 2026).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, 24 still missing per the
+Dec 22 keeper ruling. Notes-mining slice already covered by prior runs — no re-run.
+
+## Method notes
+- The c1258 resweep script's CHANGED/SAME marks compare against c1244 (07:06), NOT c1252
+  (11:06) — the sed-copy left the OLD path pointing at c1244. Deltas in this note were
+  computed by direct JSON diff c1252↔c1258; the script's marks are stale-baseline and
+  must not be cited. Fix the OLD path next run.
+- CDX from this sandbox is currently RemoteDisconnected on every attempt (12/12 this run);
+  earlier runs saw the same flapping (HTTP 000). A failed CDX run proves nothing about the
+  underlying captures — re-probe, do not record negatives.
+- urkunetrazor.com/products.json: curl gets an empty reply (exit 52) but urllib with the
+  same Firefox UA succeeds (151,171 bytes) — transport-sensitive host; use urllib first.
+- The c1258 price script needed its OLD path fixed by hand: the sed 's/c1252/c1258/g'
+  rewrote the baseline path too (c1258_coin_number...). Copy scripts with targeted path
+  edits, not global sed, and verify NEW/OLD before running.
+- Oumo sitemap_products/pages/collections/articles 404s and update_log_atom 404 are
+  PRE-EXISTING (0-byte files in c1252 too), not a new outage.
+
+## New narrow leads
+- (1259) Strix launch watch — first product page / store listing / dataset string for the
+  AC Razor – Strix (Night Owl); recheck urkunetrazor.com feed + blog quarterly.
+- (1260) "AC" in "AC Razor – Strix" — expansion unpinned (maker-side acronym? "Assassin
+  Class"? do not guess).
+- (1261) Standard Assassin first SOTD attestation watch — launched Nov 17, 2026; check the
+  next dataset pull for 1.7/2.2-only "Assassin" strings (no plate-count qualifier) vs
+  Master 1.2 strings; material/price in notes disambiguates.
+- (1262) The two other Sep-2025 handle designs are Fuxi/Xuanyuan/Kunwu — RESOLVED in this
+  run (see correction above); no separate lead. Struck.
+- (1263) Urkunet parts-drop watch — Dec 23, 2026 à-la-carte parts (316L + Master Ti/bronze);
+  watch whether a 316L stand/top-cap-only SKU or a Strix parts listing appears.

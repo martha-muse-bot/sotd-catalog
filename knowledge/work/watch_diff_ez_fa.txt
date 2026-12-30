@@ -1,0 +1,27 @@
+Watch diff — ez (2026-11-26 ~07:06) -> fa (2026-11-26 ~09:06)
+All stores ez -> fa (both full sets, 2026-11-26).
+
+== B&M (ez->fa) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (ez->fa) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (ez->fa) ==  old 72/64 avail  ->  new 72/64 avail
+  NO CHANGE
+
+== Battle Brothers (ez->fa) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (ez->fa) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (ez->fa) ==  old 218/165 avail  ->  new 218/164 avail
+  AVAIL FLIPS: limited-edition-beard-oil-irish-scrub True->False
+
+== Naked Armor (ez->fa) ==  old 1302/629 avail  ->  new 1302/629 avail
+  NO CHANGE
+
+== Maggard (ez->fa) ==  old 3132/2478 avail  ->  new 3132/2478 avail
+  NO CHANGE
+

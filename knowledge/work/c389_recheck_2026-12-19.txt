@@ -1,0 +1,54 @@
+Evidence note — (c4-narrow-389) Stirling balm/oil price-change timing, CDX recheck
+Run 2026-12-19 ~05:06 CST (learner run)
+
+QUESTION: pin the Stirling balm/oil price-change timing with a Wayback
+snapshot between Jul 8 and Dec 2026 (bracket 2025-06-20 -> 2026-12-19;
+Jul 8, 2026 bulk re-publish is the working attribution). Last check
+2026-12-18 ~13:06 was INCONCLUSIVE — all 12 CDX calls 000'd, IA
+unreachable from the sandbox, so the window could not be confirmed empty.
+
+METHOD: Wayback CDX exact-handle queries (http form, curl --retry 2),
+window 2026-07-08 -> 2026-12-19, script
+knowledge/work/c389_recheck_2026-12-19.py; raw JSON in
+knowledge/work/c389_recheck_2026-12-19/ (6 files).
+- stirlingsoap.com/products/executive-man-beard-pre-shave-oil -> window []
+- stirlingsoap.com/products/executive-man-post-shave-balm -> window []
+- stirlingsoap.com/products/sandalwood-beard-pre-shave-oil -> window []
+- stirlingsoap.com/products/sandalwood-post-shave-balm -> window []
+All-time controls (proves CDX is working, not just empty):
+- Executive Man oil: 16 captures, latest 20250726182658 (unchanged)
+- Executive Man balm: 14 captures, latest 20250620131016 (unchanged)
+
+VERDICT: RECHECKED — STILL OPEN. IA is reachable again and the window
+Jul 8 -> Dec 19, 2026 is genuinely empty for all four handles (this is a
+confirmed-empty result, unlike Dec 18's inconclusive 000s). No Wayback
+snapshot exists in the window to pin the price-change timing. Bracket
+stands (2025-06-20 -> 2026-12-19); Jul 8 bulk re-publish remains the
+working attribution. Captures can still land late — re-check periodically.
+
+WATCHES (03:06 -> 05:06 feeds, script knowledge/work/c941_watchdiff_2026-12-19.py,
+raw feeds knowledge/work/c941_watches_2026-12-19/, all HTTP 200):
+- (478) B&M: 90 products, any-avail 45->45, zero flips; Ubrique splash
+  AVAILABLE $24.99; Spice splash sold out. All 90 share one updated_at
+  2026-12-19T06:08:01-05:00 — recurring Shopify bulk touch, not edits.
+- (e) CL: 12 products, same four TBD titles, all available:true; stall
+  ~8+ weeks. All 12 share one updated_at 2026-12-19T05:08:02-06:00.
+- (756) Stirling: 850 products, any-avail 823->822, ONE routine flip:
+  Flexfit 110 Snapback Hat - Navy/White True->False (a hat, not a
+  catalog event). Goron Spice bath still sold out; Liguria bath still
+  out; Rejuvenation bath still out; Peffercorn all 5 formats in stock.
+  2026 Discontinued Products tag set stable at 7.
+- (844) Eggnog: CORRECTION to this run's diff script — the Eggnog
+  handles are BARE (eggnog-aftershave-splash, eggnog-shave-soap), not
+  the -2oz/-3oz suffixed handles the script checked (those are ABSENT
+  and were never the live handles). Both bare handles still listed and
+  available (splash 1/4 variants avail, soap 1/3 avail), unchanged
+  03:06 -> 05:06; still tagged 2026 Discontinued Products. Future
+  diff scripts must use the bare handles.
+- (849) SB-129: EdT live + available; soap + splash still delisted
+  (second delist stands).
+
+DATASET: no new pull — sotd_2026_full.json still 18,884 rows, max
+2026-12-17 (same as the Dec 18 ~13:06 census). TFS first-use watches
+(471)/(479) therefore stand on the Dec 18 census: still ZERO genuine
+TFS 80th/75th aftershave rows corpus-wide; no recheck run.

@@ -1,0 +1,117 @@
+# Evidence note — (c4-narrow-384) Stirling 2026-07 beard-oil spike + (c4-narrow-383) Chicago Grooming rename
+Run 2026-11-24 ~15:06 CST. Sources: Stirling live catalog suffix ec
+(knowledge/work/stirling_products_2026-11-24ec_p1..p4.json, 823 products, fetched
+2026-11-24 ~11:10 CST); Maggard watch snapshots eb/ec/ed/ef
+(~/workspace/goals/sotd-canonical-product-catalog/hidden_files/watch-snapshots/).
+
+## (384) Stirling 2026-07 beard-oil spike — RESOLVED
+2026-07 created: exactly 5 products, all created 2026-07-08, all
+"Beard & Pre-Shave Oil", all available:true in the ec census:
+- cool-blue-beard-pre-shave-oil (Cool Blue)
+- duke-beard-pre-shave-oil (Duke)
+- i-rich-moose-beard-pre-shave-oil (I, Rich Moose)
+- friends-to-the-end-beard-pre-shave-oil (Friends to the End)
+- stirling-clubman-beard-pre-shave-oil (Stirling Clubman)
+
+All five are PRE-EXISTING scents (not new launches):
+- Cool Blue: EdT/bath soap/balm 2024-11-27; shave soap + splash 2026-06-04
+  (beard oil 5 weeks after the shave debut)
+- Duke: bath soap 2019-06-25; splash/EdT/shave soap/shampoo/balm 2020-06-11/12
+- I, Rich Moose: full format set 2025-03-28
+- Friends to the End: full-format launch 2023-11-10 (see (382))
+- Stirling Clubman: full format set 2025-02-28
+
+Staged rollout confirmed: THE SAME FIVE scents got beard BALMS on
+2026-09-17 (~10 weeks later), alongside British Leather, Outdoor Man,
+Stirling Spice (8 balms that day; see (382) bonus). British Leather oil
+followed 2026-09-30 (after its balm); Arlen balm 2026-10-31 with no oil yet.
+Pattern = same as the Nov 2023 beard wave (oils Nov 7–8 + balms Nov 8) and
+the Sep 2026 balm wave: existing shave scents extended into the beard line,
+oils first, balms second.
+
+Beard-oil line census (39 oils total): founding wave 2017-08-13 (11 oils);
+2018-01-17 (4); 2019-02-05 (2); 2019-04-26 (4); 2020-09-04 (1);
+2020-11-01 (1); 2023-04-27 (1); 2023-11-07/08 (4); 2024-03-14 (1);
+2024-06-05 (1); 2024-08-30 (2); 2024-09-30 (1); 2026-07-08 (5);
+2026-09-30 (1). Gap Oct 2024 → Jul 2026 with no new oils.
+Beard-balm line census (45 balms): founding wave 2019-11-19 (12);
+2020-09-04 (6); sample pack 2021-06-23; 2023-11-01/08/10 (8);
+2024-03-13/14 (4); 2024-06-05 (2); 2024-08-30 (2); 2024-09-30 (1);
+2026-09-17 (8); 2026-10-31 (1, Arlen).
+
+Caveat: created_at = Shopify creation date; the one-day clustering reads as
+a deliberate wave, corroborated by the Sep 17 balm wave for the same five
+scents. No dataset check this run (beard products are out of the SOTD
+shaving fields; catalog guidance only).
+
+## (383) Chicago Grooming Co. Skin Food → Splash — RESOLVED (rename established; maker-side attribution residual)
+Maggard snapshots:
+- eb + ec (through ~11:10 today): 24 CG products — 11 Skin Food scents
+  (40, Armonia, Caoba, Classic Clean, El Caballero, Irving Park, Montrose
+  Beach, Shiloh, Smoke on the Water, Unscented, Windy City Barbershop)
+  + 1 Splash (No. 11 only) + Golden Balm.
+- ed + ef (13:06 → 15:06 today): 24 CG products — 7 Skin Food scents
+  (40, Armonia, Caoba, El Caballero, Shiloh, Smoke on the Water, Unscented)
+  + 5 Splash (Classic Clean, Irving Park, Montrose Beach, No. 11, Windy
+  City Barbershop) + Golden Balm.
+- The flip happened between the ec and ed fetches (~11:10 → ~13:06 today):
+  Classic Clean, Irving Park, Montrose Beach, Windy City Barbershop went
+  from "Artisan Aftershave Skin Food, 100ml" to "Artisan Aftershave
+  Splash, 100ml". Total CG count steady at 24 — a pure retitle of 4
+  listings, no products added or removed.
+- All 9 aftershave handles (4 old SF + 4 new Splash + No. 11 Splash)
+  share created_at 2026-02-26 (same Shopify creation batch); the old SF
+  handles were published 2026-03-24 (Irving Park, Montrose Beach, Windy
+  City) / 2026-04-23 (Classic Clean).
+- Catalog guidance: the four scents are ONE aftershave product each, not
+  two — never create duplicate splash entries alongside the Skin Food
+  entries; "Skin Food" vs "Splash" is a listing-title era, not a product
+  split. Whether the rename is maker-side (Chicago Grooming retitled the
+  line) or Maggard-side is UNPINNED: chicagogrooming.com/products.json
+  unreachable from this sandbox (curl HTTP 000, 30 s timeout; browser.open
+  DNS/connection failure 2026-11-24 ~15:35 CST) — live-browser job.
+  Residual narrow lead (c4-narrow-385): maker-side check of the four
+  scents' titles on chicagogrooming.com.
+
+## Watches ed→ef (this run)
+- B&M 86/42 NO CHANGE (bulk updated_at 2026-11-24T16:08:21-05:00 — Shopify
+  bulk touch, not an event).
+- CL 12, same four TBD titles, all avail $70/2 oz (Confluence $75/60 mL,
+  La Petite Prairie $75).
+- BlackShip 60/51 NO CHANGE; Final-title item still available:true.
+- BattleBros 11/10, Non US $16.20 avail, zero BattleSisters.
+- HoM 70/66, Tusk 19 ALL avail, Indigo $6.00, zero Seaforth.
+- NA 1302, avail 634→632 — TWO sell-outs: Thiers-Issard Luxury Singing
+  6/8 black cow horn straight razor; Thiers-Issard Oak Box Two Razors.
+- Maggard 3151, avail 2492→2501 (+9 net) — 11 restocks, ALL Maggard
+  house-brand (Lilac WH aftershave; Limes & Bergamot bath soap, shave
+  soap, WH aftershave; London Barbershop aftershave, bath soap, WH
+  aftershave; Mango Sage Tea bath soap; Orange Menthol shave soap;
+  Sweet Orange bath soap; Tobacco & Leather aftershave) + 2 sell-outs
+  (Chiseled Face Black Rose EdP 50ml; Noble Otter Firefighter splash).
+  Reads as a house-brand restock wave.
+- Rechecks: (220) FG + LGC HB still sold out (one-week test due Nov 25
+  ~23:06 — not met). (235) Lavanille soap/splash avail; EdT/balm/HB out.
+  (239) FG splash avail; FMM HB out (handle search "full-measure" —
+  no "mysterieuse" handles exist in B&M ec/ef). (259) LAV HB False.
+  (303) HoM Sonder soap avail (published 2026-11-21), splash/balm absent.
+  (274) 46C still absent from Maggard. (260) TTS cert STILL BROKEN (000,
+  exit 52, retested this run).
+  (181) Seaforth zero in HoM ef; (152) deo/lip zero in B&M ef.
+  (359) Black Ship endgame — NO CHANGE. (374) AH re-launch — dataset
+  unchanged, zero AH uses through 2026-11-23. (304) TBS + (229) Relic
+  NOT rechecked this run (done 11:06 run; TBS mystery-gift verdict due
+  after Nov 28).
+- DATASET: 241,660 rows (sotd_*_full.json only), max thread_date
+  2026-11-23, per-file counts reproduce the 11:06 run. Notes-mining
+  slice ≥ 2026-11-23: 50 rows, 0 pattern hits. Next slice ≥ 2026-11-23.
+
+## Method notes
+- The double-sed trap struck AGAIN this run: deriving watch_diff_ed_ef.py
+  by sed-ing ec→ed then ed→ef in sequence replaced the just-written ed
+  too, producing a self-diff (caught by the grep before running). The
+  script was regenerated by explicit per-argument replacement in Python.
+  Rule restated: never derive a diff script by chained seds — write old/new
+  filenames explicitly, and let the script's own assert (po != pn) catch it.
+- A Shopify created_at batch shared across renamed handles (here all
+  2026-02-26) plus a steady total count = retitle, not new products.

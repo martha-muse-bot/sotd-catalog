@@ -1,0 +1,27 @@
+total SBS brush rows: 3975
+Mitchell: 0 rows / 0 authors
+Oxford: 0 rows / 0 authors
+Shickley: 0 rows / 0 authors
+Tobias: 0 rows / 0 authors
+Belden: 0 rows / 0 authors
+Bellevue: 0 rows / 0 authors
+Elyria: 64 rows / 1 authors / ['snoo-ting'] / 2024-12-03..2026-12-12
+    2024-12-03 snoo-ting: SBS Elyria - TNS v9 28mm badger
+    2024-12-10 snoo-ting: SBS Elyria - TNS v9 28mm badger
+    2024-12-12 snoo-ting: SBS Elyria - TNS v9 28mm badger
+    2024-12-15 snoo-ting: SBS Elyria - TNS v9 28mm badger
+Gresham: 1 rows / 1 authors / ['souleater7173'] / 2025-06-14..2025-06-14
+    2025-06-14 souleater7173: Summer Break Soaps Gresham w/ 28mm Maggard Mixed Badger/Boar $MISTURA
+Nemaha: 29 rows / 1 authors / ['2SaintsDude'] / 2024-11-26..2026-04-08
+    2024-11-26 2SaintsDude: Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)
+    2025-06-02 2SaintsDude: Summer Break Soaps - Nemaha 28mm SDH
+    2025-06-27 2SaintsDude: Summer Break Soaps - Nemaha Custom Resin Handle
+    2025-09-12 2SaintsDude: Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)
+Ord: 104 rows / 1 authors / ['BossHoggins10'] / 2024-10-12..2026-07-11
+    2024-10-12 BossHoggins10: Summer Break Soaps Ord w/ TnS Quartermoon
+    2024-10-13 BossHoggins10: Summer Break Soaps Ord w/ TnS Quartermoon
+    2024-10-15 BossHoggins10: Summer Break Soaps Ord w/ TnS Quartermoon
+    2024-10-16 BossHoggins10: Summer Break Soaps Ord w/ v15 Fanchurian
+Royal: 0 rows / 0 authors
+Solich: 0 rows / 0 authors
+Union: 0 rows / 0 authors

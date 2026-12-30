@@ -1,0 +1,51 @@
+cdx_seine-reserve_prefix.json: OK 5 rows
+   20251213051310 https://www.stirlingsoap.com/products/seine-reserve-aftershave-splash-2oz
+   20251213051313 https://www.stirlingsoap.com/products/seine-reserve-aftershave-splash-2oz.json?_=1765602793203
+   20251213050851 https://www.stirlingsoap.com/products/seine-reserve-eau-de-toilette-cologne
+   20251213050854 https://www.stirlingsoap.com/products/seine-reserve-eau-de-toilette-cologne.json?_=1765602534422
+   20251213051016 https://www.stirlingsoap.com/products/seine-reserve-eau-de-toilette-cologne.json?_=1765602561943
+cdx_praia_prefix.json: OK 7 rows
+   20250813200904 https://www.stirlingsoap.com/products/praia-aftershave-splash
+   20250813201254 https://www.stirlingsoap.com/products/praia-bath-soap
+   20260429234247 https://www.stirlingsoap.com/products/praia-candle
+   20250813190718 https://www.stirlingsoap.com/products/praia-eau-de-toilette-cologne
+   20250813201918 https://www.stirlingsoap.com/products/praia-post-shave-balm
+   20250813191350 https://www.stirlingsoap.com/products/praia-shave-soap
+   20260429234243 https://www.stirlingsoap.com/products/praia-wax-melt
+cdx_cypress_prefix.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_cypress_prefix.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_cypress_prefix.json attempt 3 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_cypress_prefix.json FAILED all attempts
+cdx_outdoor-man_prefix.json: OK 10 rows
+   20240721111207 https://www.stirlingsoap.com/products/outdoor-man-50ml-eau-de-toilette-cologne
+   20250905193355 https://www.stirlingsoap.com/products/outdoor-man-aftershave-splash
+   20240721094435 https://www.stirlingsoap.com/products/outdoor-man-aftershave-splash-2oz
+   20240721095611 https://www.stirlingsoap.com/products/outdoor-man-bath-soap
+   20260625143845 https://www.stirlingsoap.com/products/outdoor-man-conditioner-bar
+   20250905195420 https://www.stirlingsoap.com/products/outdoor-man-eau-de-toilette-cologne
+   20240721102208 https://www.stirlingsoap.com/products/outdoor-man-post-shave-balm
+   20260625143845 https://www.stirlingsoap.com/products/outdoor-man-shampoo-bar
+   20250905184619 https://www.stirlingsoap.com/products/outdoor-man-shave-soap
+   20240721092326 https://www.stirlingsoap.com/products/outdoor-man-shave-soap-3oz
+cdx_scarn_prefix.json: OK 18 rows
+   20220521213103 https://www.stirlingsoap.com/products/scarn-100ml-aftershave-splash
+   20210411150258 https://www.stirlingsoap.com/products/scarn-50ml-eau-de-toilette
+   20220521225222 https://www.stirlingsoap.com/products/scarn-5ml-eau-de-toilette
+   20240417195713 https://www.stirlingsoap.com/products/scarn-aftershave-splash
+   20210411152507 https://www.stirlingsoap.com/products/scarn-aftershave-splash-2oz
+   20210411144906 https://www.stirlingsoap.com/products/scarn-bath-soap
+   20250420140559 https://www.stirlingsoap.com/products/scarn-beard-balm
+   20240417180747 https://www.stirlingsoap.com/products/scarn-beard-balm-1-2oz
+   20240420232831 https://www.stirlingsoap.com/products/scarn-beard-balm-2oz
+   20240420235146 https://www.stirlingsoap.com/products/scarn-beard-pre-shave-oil
+   20250328125118 https://www.stirlingsoap.com/products/scarn-body-lotion
+   20240420235410 https://www.stirlingsoap.com/products/scarn-conditioner-bar
+   20250420124022 https://www.stirlingsoap.com/products/scarn-eau-de-toilette
+   20220521211238 https://www.stirlingsoap.com/products/scarn-post-shave-balm
+   20220521210755 https://www.stirlingsoap.com/products/scarn-shampoo-bar
+   20220521214935 https://www.stirlingsoap.com/products/scarn-shave-soap
+   20210118135458 https://www.stirlingsoap.com/products/scarn-shave-soap-3oz
+   20240417192007 https://www.stirlingsoap.com/products/scarn-solid-cologne
+cdx_products_prefix_2026.json: OK 314 rows
+  store-wide 2026 distinct URLs captured: 314
+  earliest: 20260125024100 latest: 20261210070823

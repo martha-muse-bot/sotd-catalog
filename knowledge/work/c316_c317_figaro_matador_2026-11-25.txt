@@ -1,0 +1,132 @@
+EVIDENCE NOTE — (c4-narrow-316) Figaro second source + (c4-narrow-317) Matador second source
+Learner run 2026-11-25 ~17:06 CST. Thread: TFS-made house brands.
+Dataset census: sotd_* only, 242,124 rows, max thread_date 2026-11-24 (unchanged).
+Census script output saved: knowledge/work/c316_c317_figaro_matador_census.txt.
+
+== (316) FIGARO — RESOLVED: TFS-made, ESTABLISHED (multiple independent sources) ==
+
+Second source found (the ask): B&B 483637, Mirx, Mar 2016 (last edited Mar 2, 2016),
+firsthand purchase, verbatim:
+  "Last month I have bought two soaps/creams from Tcheon Fung Sing – Figaro
+   Monsieur "Gold" (made for mimil76) and Tcheon Fung Sing Blue Jar."
+  "Soaps made by TFS are distributed in different channels. Figaro is distributed
+   by milmil76 and there were no underweight issues. ... All Tcheon Fung Sing
+   (Figaro, RazoRock and TFS) jars come closed with lids"
+Third source: B&B 410011 #17 (TFS thread, published 2014-06-26):
+  "I have very many Tcheon Fung Sings officially branded products as well as
+   products branded other wise such as Barbiere Di Figaro, Matador, and Razorock."
+Fourth source: B&B 365899: "Tcheon Fung Sing (TFS) and their Barbiere de Figaro
+(BDF) line (the latter available only at Bullgoose)".
+Dataset corroboration (firsthand strings):
+  - Teufelskraft 2020-09-29: 'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)'
+  - 76vibrochamp 2019-11-24: 'Figaro Red (TFS Barbe Rosse; same as Razorock Classic)'
+  - purplegiraffe_ 2016: 'TFS Figaro' / 'Tcheon Fung Sing Figaro' (×4 notes-template rows)
+Figaro soap-field footprint (excl. B&M Figarose): 17 rows, 2016–2021:
+  'Figaro' ×3, 'TFS Figaro' ×4, 'Figaro P.160'/'P160'/'P160 Tipo Duro' ×4,
+  'Figaro Crema de Barba' ×1, 'Figaro Red (TFS Barbe Rosse; same as Razorock Classic)' ×1,
+  'Figaro Red' ×1, 'Figaro Monsieur Gold' ×1, 'Figaro Monsieur "Fruits" ( made by TFS)' ×1.
+Figaro Monsieur AFTERSHAVE line (same brand, milmil76-distributed, current):
+  Bluice ×~15 rows, Tobacco Woods ×~12 rows, Gold ×2, Face Cream/ASB ×11 (Greyzer 2021);
+  latest use Gerry7070 2026-11-07 ('Monsieur Figaro Bluice aftershave') — line alive in 2026.
+Catalog: unverified/soap/tfs-figaro exists; unverified aftershave clusters exist for
+  Bluice / Gold / Monsieur / Tobacco Woods (7 clusters); verified soap/p-160-tipo-morbido
+  is the P.160 brand.
+
+TWO-FIGARO DISTINCTION (record, do not collapse):
+  (a) Vintage Figaro P.160 — Italian grocery-store almond soft soap, kilo brick,
+      discontinued ~2009/2010 ("originally only known in Italy, it came about to the
+      English shaving forums around 2008 or so... By the fall of 2009 or 2010 though
+      the company had stopped all production" — NoLogonServAvailable, dataset
+      2018-06-28 note). NO evidence P.160 was TFS-made; do not back-apply the
+      TFS attribution to P.160. RazoRock Classic descends from it ("literally Figaro
+      in a different tub", B&B 412939; "RR Classic = Fitness for Men / Figaro",
+      B&B 383523; "pre-RazoRock Classic (Fitness for Man, Figaro) soaps", B&B 323317).
+  (b) Modern Figaro Monsieur line — TFS-made, distributed by milmil76 (established
+      this run). Soaps: Gold, Fruits, Red (Barbe Rosse); aftershaves: Bluice,
+      Tobacco Woods, Gold; Face Cream/ASB.
+  Open: whether (a) and (b) share a company/brand lineage at all, or only the name
+  (new lead (405) below); "Fitness for Men" identity (new lead (406) below).
+
+Barbiere di Figaro (BdF) — separate from Figaro Monsieur:
+  BdF = a Netherlands RETAILER (barbieredifigaro.nl) that commissioned its own
+  TFS-made scents: Mistero, Classico, Esclusivo, Raffinato, Italian Fern
+  ("the BdF soaps are the same as the TFS soft soaps with different scents",
+  B&B 346381; Eric of BdF posting in B&B 410011 #18; Bullgoose was the US vendor
+  for BdF, 2013-era; Daily Lather lists "Barbiere di Figaro (Netherlands)"
+  under Artisans). Dataset footprint: ZERO Mistero / Esclusivo / Raffinato
+  field rows; 'bdf' 8 rows all false positives (reddit URL 'mbdf6b');
+  'classico' 171 rows all Semogue/Fatip/A&E noise. No BdF entries owed on
+  current evidence.
+
+== (317) MATADOR — RESOLVED: TFS-made, ESTABLISHED (three independent B&B sources) ==
+
+Second source found (the ask): B&B 410011 #17 (2014-06-26), verbatim:
+  "I have very many Tcheon Fung Sings officially branded products as well as
+   products branded other wise such as Barbiere Di Figaro, Matador, and Razorock.
+   I will list the soaps I have tried and have: Matador - (Neroli) Bergamotto"
+Third source: B&B 415472 ("Valobra? Cella? Something that smells like P.160"):
+  "three other similar italian almond-scented soaps, one is matador (made by tfs),
+   another is antica barbiera colla, and a third is boellis panama."
+Original single source (re-read verbatim this run): B&B 412569 p.2, #27/#40
+  (thread published 2014-07-14): "Matador is just Tcheon Fung Sing."
+  #40 adds: "They didn't know at TFS though...." — CAVEAT: community consensus
+  is now 3 independent posters, but TFS itself has never confirmed the
+  attribution (one poster reports TFS staff did not recognize Matador). Record
+  as established-on-community-evidence, maker-unconfirmed.
+Scent: only Bergamotto (Neroli) attested (B&B 410011 #17). No other Matador
+  scent attested anywhere this run.
+Dataset footprint: ZERO genuine Matador soap strings, all years. The only
+  'matador' product strings are the SWEDISH RAZOR: djundjila 2021-07-01
+  'Matador Razette' head; B&B 2022–2023 'Matador Deluxe' razor. AMBIGUITY
+  WARNING [catalog]: "Matador" the TFS soap ≠ "Matador" the Swedish razor
+  (Deluxe / Razette) — never fold razor strings into a soap entry or vice versa.
+  Also 'MidnightMatador' is a username; 'AMC Matador' is a car joke.
+No Matador catalog entry exists (soap or otherwise); none owed on zero strings,
+  but if a Matador soap string ever appears, manufacturer attribute = TFS.
+
+== BONUS (from the BdF census) — (319) Mastro Miche line map, partial ==
+  'mastro mich' field rows: 51. Zihuatanejo ×17, Rumizia ×14, 'TFS Mastro Miche' ×2,
+  'mastro miche artiglio' ×2, "Mastro Miche' – Moonlight Serenade" ×2,
+  'Mastro Miche – Peach and Ice' ×2, '[Tcheon Fung Sing Mastro Miche]
+  (italianbarber.com/...) | 15/3' ×1, 'Mastro Miche' ×1. TESC lists 'Annuendo'
+  Mastro Miche. The '15/3' fragment is the (319) price fragment. Full line map
+  still owed — (319) stays open.
+
+== NEW NARROW LEADS ==
+  (c4-narrow-405) Figaro (a) vs (b): do vintage P.160 and modern Monsieur share a
+    company/brand lineage, or only the name? (P.160 maker unpinned.)
+  (c4-narrow-406) "Fitness for Men" — the pre-RazoRock Classic brand (B&B 323317 /
+    383523): Italian brand, Figaro's maker, or a TFS line?
+  (c4-narrow-407) "Figaro (Hungarian) shaving cream" (duki92, dataset 2022-02-04) —
+    separate Hungarian brand or the same Figaro? Zero other rows.
+  (c4-narrow-408) MilMil76 "Figaro AS Gel EDT Lotion" (ischiapp 2023-12-02 → 2024-01-19,
+    ×5 rows) — milmil76 Figaro aftershave line map (gel/EDT?).
+  (c4-narrow-409) Barbiere di Figaro current status — is barbieredifigaro.nl still
+    live / still selling BdF scents? (2013-era Bullgoose channel is dead; no dataset
+    footprint since.)
+
+== (389) CDX RECHECK (this run) ==
+  Controls pass: balm 14 captures (latest 2025-06-20), oil 17 (latest 2025-07-26).
+  Window Jul 8 → Nov 25, 2026: [] for both (HTTP 200). Bracket stands.
+  METHOD CORRECTION: the 03:06 run's "from/to params do NOT filter" does NOT
+  reproduce with this construction (output=json + filter=statuscode:200 +
+  percent-encoded url): a control window 2025-01-01..2025-07-30 on the oil
+  handle returns exactly its 3 in-range captures (2025-02-08, 2025-07-18,
+  2025-07-26) — from/to DOES filter here. The empty target window is therefore
+  a real empty, not a parameter artifact. (The 03:06 run may have used different
+  params; its conclusion — empty window — agrees either way.) CDX default output
+  is 7 columns (urlkey,timestamp,original,mimetype,statuscode,digest,length);
+  the 3-column form needs fl= — counts reproduce either way. Saved:
+  knowledge/work/c389_recheck_2026-11-25_es.json.
+
+== METHOD NOTES ==
+  (1) 'figaro' dataset census must exclude 'figarose' (B&M) or the count is
+      swamped (~280 false rows). Same for 'matador' vs usernames/razors — field-scope
+      the census, never whole-row substring.
+  (2) CDX default output is 7 columns (urlkey,timestamp,original,mimetype,
+      statuscode,digest,length); the 3-column [timestamp,original,statuscode] form
+      needs fl= — the (389) counts (14/17) reproduce either way.
+  (3) The fetch-script suffix generator tripped twice: the 'housepfmammoth' assert
+      failed because the WARNING COMMENT itself contains that string — assert on the
+      URL line, not the whole file. And a rechecks-script insertion closed an f-string
+      early (print(f"== counts ==" + remainder) — always re-check the seam.

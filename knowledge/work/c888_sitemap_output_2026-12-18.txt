@@ -1,0 +1,55 @@
+captures: ['2023-01-03', '2023-02-03', '2023-03-19', '2023-06-28', '2023-08-10', '2023-10-17', '2023-11-10', '2023-12-12', '2024-01-07', '2024-02-04', '2024-03-30', '2024-04-01', '2024-07-13', '2024-11-08', '2025-02-17', '2025-03-19', '2025-04-06', '2025-07-04', '2025-08-18', '2025-10-22', '2025-12-06', '2026-01-23', '2026-03-02']
+campania -aftershave-splash: new_created=2021-04-27
+   OLD campania-100ml-aftershave-splash: first=2023-02-03 last=2023-08-10 n=4
+   NEW campania-aftershave-splash: first=2023-10-17 last=2026-03-02 n=14
+campania -beard-balm: new_created=2023-11-08
+   OLD campania-beard-balm-1-2oz: first=2024-02-04 last=2025-04-06 n=7
+   NEW campania-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+campania -beard-balm: new_created=2023-11-08
+   OLD campania-beard-balm-2oz: first=2024-02-04 last=2025-04-06 n=7
+   NEW campania-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+campania -eau-de-toilette: new_created=2021-04-28
+   OLD campania-50ml-eau-de-toilette: first=2023-02-03 last=2025-04-06 n=12
+   NEW campania-eau-de-toilette: first=2025-07-04 last=2026-03-02 n=6
+candy-cane -aftershave-splash: new_created=2021-10-31
+   OLD candy-cane-100ml-aftershave-splash: first=2023-02-03 last=2023-02-03 n=1
+   NEW candy-cane-aftershave-splash: first=2023-11-10 last=2026-03-02 n=9
+christmas-eve -beard-balm: new_created=2023-11-01
+   OLD christmas-eve-beard-balm-1-2oz: first=2023-11-10 last=2024-11-08 n=4
+   NEW christmas-eve-beard-balm: first=2025-12-06 last=2026-03-02 n=3
+christmas-eve -beard-balm: new_created=2023-11-01
+   OLD christmas-eve-beard-balm-2oz: first=2023-11-10 last=2024-11-08 n=4
+   NEW christmas-eve-beard-balm: first=2025-12-06 last=2026-03-02 n=3
+deep-blue-sea -beard-balm: new_created=2020-09-04
+   OLD deep-blue-sea-beard-balm-1-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW deep-blue-sea-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+deep-blue-sea -beard-balm: new_created=2020-09-04
+   OLD deep-blue-sea-beard-balm-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW deep-blue-sea-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+evergreen-forest -aftershave-splash: new_created=2021-12-08
+   OLD evergreen-forest-100ml-aftershave-splash: first=2023-02-03 last=2023-02-03 n=1
+   NEW evergreen-forest-aftershave-splash: first=2023-10-17 last=2026-03-02 n=9
+margaritas-in-the-arctic -beard-balm: new_created=2020-09-04
+   OLD margaritas-in-the-arctic-beard-balm-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW margaritas-in-the-arctic-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+margaritas-in-the-arctic -beard-balm: new_created=2020-09-04
+   OLD margaritas-in-the-arctic-beard-balm-1-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW margaritas-in-the-arctic-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+oro-valley -beard-balm: new_created=2023-11-08
+   OLD oro-valley-beard-balm-1-2oz: first=2023-12-12 last=2025-04-06 n=5
+   NEW oro-valley-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+oro-valley -beard-balm: new_created=2023-11-08
+   OLD oro-valley-beard-balm-2oz: first=2023-12-12 last=2025-04-06 n=5
+   NEW oro-valley-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+sandalwood -beard-balm: new_created=2023-11-08
+   OLD sandalwood-beard-balm-2oz: first=2023-12-12 last=2025-04-06 n=9
+   NEW sandalwood-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+sandalwood -beard-balm: new_created=2023-11-08
+   OLD sandalwood-beard-balm-1-2oz: first=2023-12-12 last=2025-04-06 n=9
+   NEW sandalwood-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+sandpiper -beard-balm: new_created=2020-09-04
+   OLD sandpiper-beard-balm-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW sandpiper-beard-balm: first=2025-07-04 last=2026-03-02 n=6
+sandpiper -beard-balm: new_created=2020-09-04
+   OLD sandpiper-beard-balm-1-2oz: first=2023-02-03 last=2025-04-06 n=15
+   NEW sandpiper-beard-balm: first=2025-07-04 last=2026-03-02 n=6

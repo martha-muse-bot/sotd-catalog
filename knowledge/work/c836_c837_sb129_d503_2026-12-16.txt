@@ -1,0 +1,105 @@
+# Evidence note — (836) SB-129 Feb–Mar 2026 re-list event; (837) D-503 per-product delist dates
+Run 2026-12-16 ~17:06 CST. Sources: Wayback CDX (52 exact/prefix queries, page +
+.json endpoints, filter=statuscode:200; script knowledge/work/c836_c837_cdx_query2.py,
+results knowledge/work/c836_c837_cdx_2026-12-16.json; 3 queries errored on first
+pass — 5ml-EdT .json 504, beard-balm-2oz .json 503, sb-129-eau-de-toilette .json
+remote-closed — retried once by hand: beard-balm-2oz .json = [] genuinely zero,
+sb-129-eau-de-toilette .json = [] genuinely zero, 5ml-EdT .json = IA "Temporarily
+Offline" page, route untested not negative); Wayback snapshot reads (D-503 wax melt
+2025-10-15 id_ raw, c837_d503_waxmelt_20251015.html; D-503 beard balm 2026-04-29
+id_ raw, gzip — gunzip before reading, c837_d503_beardbalm_20260429.html +
+_unz.html); live stirlingsoap.com/products.json p1–4 + barristerandmann.com +
+chatillonlux.com products.json (2026-12-16 ~17:08 CST, curl + browser UA, all HTTP
+200, diffed vs 2026-12-16 15:06 feeds); web search (SB-129 re-list — noise only).
+
+## (837) D-503 per-product last-live evidence — RESOLVED (table)
+Full-line delist bracket (2026-04-29, 2026-12-16] STANDS (beard balm is the latest
+live evidence; zero D-503 handles in the live store 2026-12-16, 844 products).
+Per-product last 200-capture (page / .json endpoint; .json 200 = product existed):
+- shave soap: page 2024-10-14; .json 2025-01-06 → last live ≥2025-01-06
+- post-shave balm: page 2024-10-14; .json 2025-01-06 → last live ≥2025-01-06
+- shampoo bar: page 2024-10-15; .json 2026-01-25 → last live ≥2026-01-25
+- wax melt: page 2025-10-15 (2 captures: 2024-10-14, 2025-10-15); .json 0 →
+  SNAPSHOT READ: IN STOCK 2025-10-15 (product JSON "available":true ×3, 0 false;
+  the single "Sold Out" hit is the theme's i18n string, not a status). The line
+  was alive and selling in Oct 2025 — the Oct 2024 cluster was a crawl sweep.
+- beard balm (current handle): page 2025-10-15 AND 2026-04-29; .json 0 →
+  SNAPSHOT READ 2026-04-29: Full-Size IN STOCK ($12.55, "available":true),
+  Sample SOLD OUT; product-level "available":true; tags include
+  "2026 Discontinued Products" — the discontinuation was already declared/tagged
+  by Apr 29, 2026 while full-size stock remained. Sample image updated
+  2025-04-15.
+- splash (2023 handle): page 2024-10-15; .json 0 → last crawled 2024-10-15
+- 50ml EdT: page 2024-10-14; .json 0 → last crawled 2024-10-14
+- 5ml EdT: page 2024-10-15; .json ERR (IA offline on retry — untested, not
+  negative) → last crawled 2024-10-15
+- bath soap: page 2024-10-15; .json 0 → last crawled 2024-10-15
+- solid cologne: page 2024-10-15; .json 0 → last crawled 2024-10-15
+- candle: page 2024-10-14 (single capture); .json 0
+- conditioner bar: page 2024-10-15 (single capture); .json 0
+- Superseded handles (last captures = handle retirement, not product delist):
+  splash-100ml 2023-02-01; beard-balm-2oz 2023-11-30 (.json [] genuinely zero);
+  beard-balm-1-2oz 2023-12-09; beard pre-shave oil 2023-11-30; bundle
+  (shave-soap-aftershave-splash) 2019-12-09 only.
+Catalog guidance: the line was NOT delisted in one Oct-2024 event — staggered
+last-live dates (Jan 2025 soap/balm, Oct 2025 wax melt in stock, Jan 2026 shampoo,
+Apr 2026 beard balm in stock + discontinued tag) show a 2026 wind-down; for
+splash/EdT/bath/cologne/candle/conditioner the last evidence is the Oct 2024 crawl
+sweep (sparse-crawl caveat — last capture is not a delist date for those).
+Maker-evidence route: Wayback ≤2026-04-29 + retailers (New England Shaving).
+Method note: the "2026 Discontinued Products" tag is readable from a snapshot's
+product JSON and is a delist signal — check it on future delist work (new lead
+(842)). Snapshot-read trap: the beard-balm capture is gzip bytes — gunzip before
+reading (same trap as the 2023 TOBS stick capture).
+
+## (836) SB-129 Feb–Mar 2026 re-list event — RESOLVED (maker-data level)
+- Live EdT handle is sb-129-eau-de-toilette (created 2022-11-22, published
+  2026-02-20T11:28:18-06:00, $27.95, in stock). Old handle
+  sb-129-50ml-eau-de-toilette: single Wayback capture 2023-09-23; .json 0.
+  New handle: ZERO Wayback captures ever (page 0, .json [] genuinely zero).
+- The published_at reset on a Nov-2022 product (2022-11-22 created →
+  2026-02-20 published) PLUS the handle change is maker-data-level evidence of
+  a Feb 2026 unpublish→re-publish cycle: a plain edit does not touch
+  published_at. The 13:06 "possible re-list, lead not a finding" is SUPERSEDED:
+  re-list event ESTABLISHED at maker-data level. Unpublish date bracketed
+  (2023-09-23, 2026-02-20] — exact date unpinned (residual lead (841); remaining
+  routes: a Stirling vendor-thread post or B&B announcement, NOT Wayback — the
+  new handle was never crawled and the old handle not crawled after Sep 2023).
+- March 13, 2026 crawl cluster CONFIRMED as one sweep: soap, body butter, body
+  lotion, conditioner bar, shampoo bar all single captures within 26 minutes
+  (00:12–00:38) — all live then; not evidence of a re-list by itself. Soap
+  delist bracket (2026-03-13, 2026-12-16] STANDS. Splash: zero Wayback captures
+  ever (page + .json) — delist unpinnable from Wayback. Web search for a maker
+  announcement of the re-list: noise only (generic SpongeBob perfume content).
+- Catalog guidance: the EdT is the same Nov-2022 product re-listed under a new
+  handle — never treat the handle change as a new product; the 2026-02-20
+  published_at is a re-list date, not a launch date (launch ~Nov 2022 stands).
+
+## Watches (2026-12-16 ~17:08 CST, diffed vs 2026-12-16 15:06 feeds)
+- (478) B&M: NO CHANGE — 90 products, 47 any-avail, zero flips; Spice splash
+  (barristers-reserve-spice-aftershave-splash) still sold out $24.99; Ubrique
+  splash AVAILABLE $24.99; Spice balm $21.99 + EdT $49.99 available; Reserve
+  Spice shaving soap sold out; 28 shaving-soap listings, only Lavanille sample
+  available (re-verified this run).
+- (756) Stirling: SEVEN sold-out products DELISTED between 15:06 and 17:06 —
+  The Fresher / Coconut Lime / Iced Pineapple beard pre-shave oils, Northumbria
+  EdT + Northumbria splash 2oz, Lampasas splash 2oz, Eggnog body butter (all
+  avail:false in the 15:06 feed — a sold-out cleanup, not a live-stock event).
+  Northumbria/Lampasas were created 2025-11-21 (BF2025 scents) — delisted ~7
+  weeks after creation while sold out; restock watch is lead (840), low
+  priority. Total 851→844, any-avail 802→806. SIX availability flips: 5
+  restocks (Alighieri bath soap, Almost Heaven body butter, Baker Street bath
+  soap, Bay Rum bath soap, Sharp Dressed Man bath soap) + 1 sell-out
+  (Executive Man shampoo bar). Goron Spice soap/splash/balm/EdT IN STOCK, bath
+  soap sold out. Liguria + Peffercorn all 5 formats IN STOCK (handles carry
+  -3oz/-2oz suffixes: liguria-shave-soap-3oz etc. — the bare handles do not
+  exist; do not cite a bare-handle absence as a delist).
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz; stall ~8 weeks.
+- Dataset: no new pull (242,824 rows, max 2026-12-15). (776)/(777)/(754)/(755)/
+  (757)/(758)/(471)/(479)/(389)/(769) not rechecked — no new data for them.
+- Method note: per-page Stirling diffs show phantom gone/added churn — page
+  boundaries shift when products are created/deleted. Always diff the UNION of
+  handles across p1–p4, never page-by-page (the 7 genuine delists here were
+  exactly the union-level gone set; all page-level "added" items were reshuffles).

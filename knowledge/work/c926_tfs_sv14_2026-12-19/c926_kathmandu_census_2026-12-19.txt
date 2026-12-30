@@ -1,0 +1,15 @@
+total rows: 242884
+any-field Kathmandu rows: 10
+by field: {'soap': 9, 'aftershave': 1}
+by year: {'2021': 1, '2022': 3, '2023': 2, '2024': 1, '2025': 1, '2026': 2}
+authors: [('hugbckt', 7), ('Dry_Fly3965', 1), ('tsrblke', 1), ('ginopono', 1)]
+2021-10-26 hugbckt soap='[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_type=soap)'
+2022-02-17 hugbckt soap='[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_type=soap)'
+2022-06-03 hugbckt soap='[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_type=soap)'
+2022-11-30 hugbckt soap='[Tcheon Fung Sing - Kathmandu - Soap](https://trythatsoap.com/collection/2595/?product_type=soap)'
+2023-07-01 Dry_Fly3965 soap='Tcheon Fung Sing Kathmandu.' | aftershave='Tcheon Fung Sing Kathmandu Aftershave Splash.'
+2023-12-20 hugbckt soap='Tcheon Fung Sing – Kathmandu'
+2024-03-16 hugbckt soap='Tcheon Fung Sing – Kathmandu'
+2025-06-25 tsrblke soap='Tcheon Fung Sing - Kathmandu - Soap'
+2026-10-05 hugbckt soap='Tcheon Fung Sing - Kathmandu'
+2026-10-16 ginopono 

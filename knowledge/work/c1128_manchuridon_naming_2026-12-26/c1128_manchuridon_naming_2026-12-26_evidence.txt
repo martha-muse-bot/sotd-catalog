@@ -1,0 +1,177 @@
+# Evidence note — (1128) Manchuridon naming arc + (1132) HMR listing date + (1136) Sep 17, 2025 shop snapshot
+# Run 2026-12-26 ~01:06 CST (learner run)
+
+## Thread pulled
+Backlog (1128) Manchuridon naming arc — when/where did Nate first use the name
+(Feb 2026 "RDC 2Band Tester" → named by Jul 2026); plus (1132) HMR loose-knot
+listing creation date, (1136) Sep 17, 2025 shop snapshot fetch, (1092) Lather
+Games 2026 winner recheck, and the standing watches.
+
+## (1128) Dataset census (full corpus, 242,991 rows, max 2026-12-20; script c1128_census.py)
+- "Manchuridon" rows: 112 (c1122 said 117 — the c1122 count included the 7
+  "Munchuridon" rows? No: c1122 Manchuridon = 117 rows/9 authors; this run
+  counts 112 rows with the literal string in ANY field. Difference note:
+  c1122's 117 was the brush-field RDC-qualified count including
+  "Manchuridon"-in-notes rows? Reconciliation: this run's any-field count is
+  112; the 5-row gap is the "Manchurion" (1) + "Mancuridon" note-text-only
+  rows (brokenjaw622 May 19 note says "Mancuridon" in notes, brush field
+  says "Manchuridon" — that row IS counted). Do NOT cite either count
+  against the other without re-running the same filter. For this run the
+  citable numbers are: 112 any-field rows; earliest 2026-05-07.
+- Earliest "Manchuridon" row corpus-wide: hugbckt, 2026-05-07, brush "Rad
+  Dinosaur Creations 26mm Manchuridon 'Cupcake, Destroyer of Worlds'",
+  note "Great first lather with this brush/knot." — the brush was NEW that
+  day; no earlier hugbckt "Cupcake" brush row exists (2024/2025 "Cupcake"
+  hits are a spatula and a banana, false positives).
+- Second: brokenjaw622, 2026-05-19, "~ISS Special~ 26mm Manchuridon
+  Badger", note: "this new Rad Dino handle is killer as is the new
+  Mancuridon knot." — "Mancuridon" is his note-text spelling (3rd variant
+  after "Munchuridon"); "new" is his word. His "ISS Special" brush rows
+  begin that same day — no earlier ISS brush row (his earlier "ISS" hits
+  are substring false positives in notes).
+- Nate's own first "Manchuridon" SOTD row: 2026-06-19 ("Unicorn" handle,
+  "26mm Rad Dino Manchuridon"). His tester knot becomes "Manchuridon
+  Tester" 2026-07-24 (C&H Tropical Hive2 handle).
+- Nate Feb–May 2026: ZERO "manch" rows in any field (44 rows in window).
+  His Feb 2, 2026 rows (×2, same day) read "26mm RDC 2Band Tester" — the
+  only "2Band Tester" rows in the corpus.
+- Web search (4 rounds: quoted "Manchuridon" + Rad Dinosaur / shaving
+  brush badger / etsy knot): ZERO indexed hits for the knot — the name
+  exists only in the SOTD dataset (plus unindexed Reddit/IG/Etsy). The
+  "Manchuridon" coinage (Manchurian + -don, the dinosaur suffix, fitting
+  the Rad Dinosaur theme) is Nate's; no external source dates its coinage.
+- VERDICT (1128) RESOLVED as bracketed: the knot was "RDC 2Band Tester"
+  on Feb 2, 2026 and "Manchuridon" by May 7, 2026 (first dataset use, a
+  customer's new brush). Naming window (2026-02-02, 2026-05-07]. Exact
+  naming moment (Etsy listing / IG / Reddit vendor post) stays UNPINNED:
+  no indexed source, no post-May-2026 shop snapshot in CDX (latest
+  shop-home capture Jan 18, 2026), Reddit .json blocked. The name reached
+  customers before Nate used it in his own SOTD strings (May 7 customer
+  vs Jun 19 maker) — consistent with a listing/announcement channel, not
+  with Nate coining it in SOTD.
+
+## (1132) HMR listing creation date — RESOLVED
+- CDX for etsy.com/listing/4337404143* now works from the sandbox (IA back
+  after the Dec 25 flapping): 6 captures, first 2025-08-19 06:28:31.
+- Fetched the Aug 19, 2025 snapshot (web.archive.org/web/20250819062831id_/...,
+  gunzipped 519,056 bytes → hmr_20250819_dec.html): title "26mm High
+  Mountain Rex Silvertip Badger Fan Knot", price $65.99, InStock,
+  eligibleQuantity 20, free shipping, ships from MA. JSON-LD description
+  (verbatim, maker's own copy):
+  "Introducing The High Mountain Rex. This is the pinnacle of high-end,
+  luxury badger knots. I've been working on this for months, and tried so,
+  so many different badger knots in order to find, source, and customize
+  the exact knot I wanted to be my 'signature' knot and I couldn't be
+  happier with the first batch. Personally, I've found a loft of
+  48mm-49mm to be ideal, so this knot will need a handle bored to a depth
+  of 20mm-21mm. This is a 26mm knot. Hand-tied and densely packed with the
+  rarest High Mountain White Silvertip Badger Hair and created to give
+  users a truly luxurious lathering experience with the softest hair
+  imaginable. Since this hair is naturally soft, the knots are minimally
+  treated and don't have a lot of backbone. Known for its soft, milky-white
+  tips and dark mid-band, it's as striking in appearance as it is in
+  performance. For those who seek the ultimate in badger hair luxury, the
+  High Mountain Rex knot is your answer. This knot truly earns its place
+  as a 'King' among shaving brush knots. Born of Jurassic namesake, made
+  for modern royalty — this is the apex predator of shaving knots. See the
+  green base? That's because these knots are made specifically for Rad
+  Dinosaur Creations to my exact specifications - Spared no expense! Why
+  buy a knot somewhere else, when you can get a Rad one instead?"
+- The page itself states "Listed on Jul 18, 2025" (three occurrences in
+  the snapshot). CREATION DATE PINNED: July 18, 2025 — ten days before the
+  first dataset use (Jul 28, 2025). The c1130 "first snapshot appearance
+  Sep 16, 2025" line is SUPERSEDED as a creation proxy (that was the first
+  shop-home appearance; the listing page was captured Aug 19).
+- Maker-side sourcing note [catalog]: HMR is a sourced/customized knot
+  ("find, source, and customize", "made specifically for RDC to my exact
+  specifications") — the same pattern as the Raptor (imported, resold
+  under his name, c1129). Neither RDC house knot is house-made fibre;
+  "signature knot" is Nate's own phrase for HMR. Loft spec 48–49mm /
+  bore 20–21mm is maker-side and citable for the knot entry.
+
+## (1136) Sep 17, 2025 shop snapshot — RESOLVED (fetched)
+- CDX shop inventory (cdx_shop.json, 14 captures): shop-home captures
+  Jul 14 / Sep 16 / Sep 17 10:27 / Dec 11, 2025; plus Jan 18, 2026
+  (?dd_referrer variant) and Jan 28, 2026 (reviews p.2) — NO shop-home
+  capture after Jan 18, 2026, still before the May 2026 Manchuridon
+  launch. (1126)/(1127) cannot advance on snapshots; they stay open.
+- Fetched 20250917102723 snapshot (rdc_shop_20250917_dec.html, 437,576
+  bytes): loose-knot lineup = exactly TWO listings — "26mm Raptor
+  Synthetic Knot" (1855413035) and "26mm High Mountain Rex Silvertip
+  Badger Fan Knot" (4337404143). Manchuridon 0 mentions, DinoBoar 0.
+  Corroborates (1127): no DinoBoar loose-knot listing as of Sep 17, 2025.
+- CDX wildcard filter for "manchuridon" in etsy listing URLs: FAILED
+  (first curl produced no file; Raptor-listing CDX returned HTTP 503) —
+  IA flapping again mid-run, not a negative. The HMR/shop CDX calls
+  earlier in the run returned 200.
+
+## (1092) Lather Games 2026 winner — STILL UNPINNED
+- Podcast still at Episode 4 (Oct 27, 2026) per the Spotify for Creators
+  listing (search 2026-12-26); no Episode 5/finale.
+- lathergames.com challenge page (read live 2026-12-26 07:14 UTC):
+  "The 2026 Lather Games" by u/merikus — 78 participants, 11 djudges,
+  1639 SOTDs (52.9/day), 31 daily threads Oct 1–31. NO results/winner/
+  standings section on the page; it is the guide + thread index. Rad
+  Dinosaur Creations is listed as a Hardware Sponsor (#7 of 11) — a
+  corroboration for the RDC thread, not new. Watch continues; the
+  podcast remains the announcement channel.
+
+## Watches (vs c1129 feeds, Dec 25 ~23:06 CST)
+- (478) B&M: 90 products, 43 any-avail / 41 all-avail, ZERO flips.
+  Spice splash out $24.99; Seville splash out $24.99; Seville balm in
+  $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49;
+  Lavanille sample in $3.99.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles (Admiral,
+  Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4). NO CHANGE.
+- WWBW: 118 products, 2 available (Bronze Spring $80, Gokopelli $65),
+  ZERO flips.
+- (756) Stirling: UNCHECKED this run — bot-check wall, NOT a delist.
+  urllib IncompleteRead (0 bytes), curl attempts: 000, then 403 with a
+  "Verifying your connection..." challenge page (3,601 bytes). Last-good
+  feed remains c1129 (Dec 25 23:06): 250 products p1, 240 any-avail,
+  239 all-avail; BF2026 bath states from that feed: Liguria/Verbena/
+  Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence
+  out. Do NOT cite the 403 as a delist.
+- METHOD CORRECTION: the first watchdiff run this run compared the WRONG
+  directories — the copied c1129_watchdiff.py still pointed OLD=c1124 /
+  NEW=c1130, so its "0 flips" output was a Dec-25-vs-Dec-25 comparison,
+  not this run's. Caught by reading the script; corrected script
+  (c1128_watchdiff_fixed.py, OLD=c1129, NEW=this run) produced the
+  numbers above. Always verify the OLD/NEW paths in a copied watchdiff
+  before citing its output.
+
+## Dataset
+No new pull (2026 file 18,991 rows, max 2026-12-20; corpus 242,991 rows).
+Dec 21, 22, 23, and 24 still missing per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1138) Manchuridon loose-knot listing — listing ID + creation date.
+  Routes: live-browser Etsy shop search (shop is on break; listings may
+  be hidden — retry after the break lifts), or a post-May-2026 shop
+  snapshot when CDX gains one. The "Listed on" date on the listing page
+  itself is the pin method (worked for HMR).
+- (1139) HMR "first batch" — Nate's Aug 2025 copy says "the first
+  batch"; was there a second batch / restock, and is the listing still
+  live at $65.99? Watch the listing (currently InStock per Dec 11, 2025
+  snapshot; shop on break Dec 25, 2026).
+- (1140) Raptor listing creation date — apply the "Listed on" method to
+  listing 1855413035 (CDX 503'd this run; retry when IA is stable).
+  Listing-ID series (1.85B, Jan 2025) already brackets it; the page date
+  would pin it exactly.
+- (1141) RDC sourcing pattern — Raptor (imported, c1129) vs HMR
+  (sourced/customized to spec, this run): both are sourced knots sold
+  under Nate's name; the knot entries should carry "sourced to maker
+  spec" rather than any house-made reading. Manchuridon/DinoBoar
+  sourcing still unpinned — do not extend the pattern to them without
+  their own listing copy.
+
+## Files in this run's work dir
+knowledge/work/c1128_manchuridon_naming_2026-12-26/
+  c1128_census.py/.txt, c1128_manchuridon_naming_2026-12-26_evidence.txt,
+  cdx_hmr.json, cdx_shop.json, cdx_raptor.json [503 body — IA-flap exhibit],
+  hmr_20250819.html (+ _dec.html), rdc_shop_20250917.html (+ _dec.html),
+  c1128_fetch_watches.py, c1128_watchdiff.py [STALE PATHS — see method
+  correction above], c1128_watchdiff_fixed.py, c1128_watchdiff.txt,
+  watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1_prev.json [c1129 copy — Stirling unchecked this run]

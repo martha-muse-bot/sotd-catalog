@@ -1,0 +1,142 @@
+# (805) SBS handle derivations — Elk / Devaney / Rimington RESOLVED — 2026-12-15 ~19:06 CST
+
+## Thread
+Backlog (805), from the 17:06 (796) SBS handle-line run: pin the
+derivations of the three non-town SBS handle names "Elk",
+"Devaney", "Rimington" (all single-author, no entries owed — the
+value is the derivation pin for the catalog's SBS handle record).
+
+## Verdicts [catalog]
+
+### 1. "Elk" — PREMISE CORRECTED: there is no bare "Elk" handle
+Full-corpus brush-field census (sotd_2016–2026_full.json, 242,784
+rows, max 2026-12-14): ZERO bare-"Elk" SBS brush strings. The
+actual strings, all Ramjet615, 29 rows total:
+- 'Summer Break Soaps Elk Horn 28mm Boar' ×17
+- 'Summer Break Soaps Elk horn' ×7
+- 'Summer Break Soaps  Elkhorn' ×3
+- 'Summer Break Soaps "Elkhorn" / 28mm Maggard Boar' ×1
+- 'Summer Break Soaps &quot;Elkhorn&quot; / 28mm Maggard Boar' ×1
+One handle, spelled two ways by the same author, same 28mm Maggard
+Boar knot throughout. Zero SBS soap-field strings contain 'elk' —
+there is no SBS "Elk Horn" soap scent, so the brush strings are a
+HANDLE name, not a misfiled scent (the scent-talk in Ramjet615's
+notes belongs to the day's soap field, not the brush).
+**Derivation = Elkhorn, Nebraska** (former city, Douglas County —
+founded 1865, independent municipality until Omaha's annexation,
+ceased as a separate municipality Mar 1, 2007; Wikipedia +
+Nebraska Supreme Court, City of Elkhorn v. City of Omaha, 725
+N.W.2d 792 (2007)). Fits the established Nebraska-place pattern;
+the one-word spelling appears in the author's own strings.
+**Alternative noted, not followed:** Elk Horn, Iowa (Shelby Co.,
+two-word spelling matches 24/29 rows) — a real town, but outside
+the Nebraska pattern; keep as the alternate reading if a second
+owner ever spells it two-word-only. **The 17:06 "Elk Creek" lead
+is RETIRED:** Elk Creek, Nebraska IS a real village (Johnson Co.,
+pop. 67, 2020 census — verified this run), but no dataset string
+reads "Elk" or "Elk Creek", so it cannot be the derivation.
+**Catalog:** one handle, 29 rows / 1 author (Ramjet615,
+2022-11-06 → 2023-06-21) — single-owner trap, no entry. Fold rule:
+"Elk Horn" ≡ "Elkhorn" for this author (same handle).
+
+### 2. "Devaney" — Nebraska football legend (LEAD, strong)
+- Dataset: 2 rows, BVsaPike only, 2020-09-01 → 2024-06-03,
+  'Summer Break Soaps Devaney 26mm SHD' / '"Devaney" 26mm w/
+  Maggard SHD'. No derivation in either note.
+- **Bob Devaney** (huskers.com + College Football Hall of Fame):
+  Nebraska head coach 1962–72, 101–20–2, two national titles
+  (1970, 1971), eight Big Eight titles, Hall of Fame coach,
+  athletic director 1967–93.
+- No Nebraska municipality is named Devaney (not in the 528-
+  municipality list the 17:06 run verified against); "Devaney" is
+  a surname, not a place. The maker's naming system is Nebraska
+  geography + Nebraska culture, and Devaney is the single most
+  famous Nebraska football name of the pre-Osborne era.
+- Confidence: LEAD (strong inference, two converging facts), NOT
+  established — no maker statement ties the handle to the coach.
+  Route to established: a maker drop post / IG caption naming
+  the handle's namesake. No entry owed (single-author trap).
+
+### 3. "Rimington" — Nebraska football legend (LEAD, strong)
+- Dataset: 11 rows, Ramjet615 only, 2021-02-20 → 2022-02-14,
+  28mm DG B11 throughout (9 distinct spellings, all "Rimington"
+  + B11). First note (2021-02-20): "This brush was delivered
+  early today, so I had to use it" — no derivation stated.
+- **Dave Rimington** (huskers.com + rimingtontrophy.com +
+  National Football Foundation): Nebraska center 1979–82,
+  consensus first-team All-American 1981 + 1982, the ONLY two-time
+  winner of the Outland Trophy, namesake of the Rimington Trophy
+  (awarded annually since 2000 to the nation's top collegiate
+  center), Omaha native, interim Nebraska AD 2017.
+- No Nebraska municipality is named Rimington (Rimington is a
+  village in Lancashire, England — not a Nebraska place). Same
+  inference structure as Devaney: LEAD (strong), not established
+  without a maker statement. No entry owed (single-author trap).
+- Note the pairing: Ramjet615 owns BOTH the Rimington and the
+  Elkhorn handles — a Nebraska-themed buyer, which strengthens
+  the football-legend reading for his set.
+
+## BONUS FIND — the (796) census missed a handle: Berwyn [catalog]
+While checking the djudge mirror for maker attestation, a search
+hit showed SBS "Berwyn" handles NOT in the 17:06 census's 75-name
+list. Dataset verification (full corpus, brush field):
+- 'Summer Break Soaps &quot;Berwyn&quot; with Cashmere knot' ×3
+  (Tonality, first 2022-01-05)
+- 'Summer Break Soaps - Berwyn Handle - 26mm APShave Co Gelousy
+  Badger' ×2 (Priusaurus, first 2024-06-12)
+- 'Summer Break Soaps – Berwyn – 26mm Synthetic Cashmere Knot' ×1
+  (Priusaurus, first 2023-07-02)
+**6 rows / 2 authors (Tonality, Priusaurus), 2022–2024.**
+**Berwyn, Nebraska** is a village in Custer County, pop. 75 (2020
+census) — verified this run (Wikipedia + Nebraska Association of
+County Officials county list). Fits the town pattern exactly.
+**Catalog consequence:** the 75-name list becomes **76 names**,
+and Berwyn joins the H1 multi-author handle-entry candidates
+(thin — 6 rows / 2 authors, comparable to Elsie 2/2; the two
+authors carry different knots — Cashmere vs Gelousy — so it may
+be two Berwyn handles of one drop name, or a re-knot; validator
+call). The census miss is a METHOD WARNING: the (796) parse
+undercounted `&quot;`-quoted names (already noted for
+Kindergarden/Ogallala) and now missed a fully-quoted/dashed name
+entirely — the name list is a lower bound, not a census. New lead
+(807): completeness re-check of the SBS name extraction against
+an independent pass (e.g. catalog-cluster cross-check for every
+SBS brush cluster, as caught Ogallala + Berwyn).
+
+## Watches (live products.json, 2026-12-15 ~19:15 CST)
+- **(478) B&M NO CHANGE** — 90 products, 47 any-avail / 44
+  all-avail, zero flips vs 17:06 by id-level diff; Ubrique splash
+  AVAILABLE $24.99; 28 shaving-soap listings, only Lavanille
+  sample available; bulk updated_at 2026-12-15T20:23:23-05:00
+  (recurring Shopify bulk touch).
+- **(756) Stirling NO CHANGE** — 851 products, 804/784, zero
+  flips; Goron Spice EdT still IN STOCK $25.15, bath soap still
+  sold out; shave soap/splash/balm available.
+- **(e) CL Parfums wind-down NO CHANGE** — 12 products, same four
+  TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true, $70/2 oz; stall ~8 weeks.
+- (769) TryThatSoap NOT rechecked (checked 15:06, still
+  sinkholed); (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/
+  (389) not rechecked — no new data (dataset max still
+  2026-12-14).
+
+## Sources
+- Dataset census sotd_2016–2026_full.json (242,784 rows, max
+  2026-12-14); brush-field string tables in this note.
+- Wikipedia: Elkhorn, Nebraska; Elk Creek, Nebraska; Berwyn,
+  Nebraska; Bob Devaney; Dave Rimington (read 2026-12-15).
+- huskers.com (Bob Devaney bio; Rimington interim-AD release);
+  rimingtontrophy.com/about; footballfoundation.org (Rimington
+  HOF); Nebraska Supreme Court, City of Elkhorn v. City of Omaha
+  (Justia, 725 N.W.2d 792 (2007)).
+- barristerandmann.com / stirlingsoap.com (p1–p4) /
+  chatillonlux.com products.json (live 2026-12-15 ~19:15 CST).
+
+## New narrow leads
+- (807) SBS name-extraction completeness re-check — the (796)
+  census missed Berwyn (6 rows / 2 authors) outright; re-derive
+  the name list by an independent pass (catalog-cluster
+  cross-check for every SBS brush cluster) and reconcile.
+- (808) Maker-attestation route for the Devaney/Rimington
+  football-legend readings — SBS drop posts / IG captions
+  (maker socials; Wayback CDX retry when IA is back, cf. (802)).

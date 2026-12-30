@@ -1,0 +1,108 @@
+# Run 2026-12-24 ~16:06 EST — (1094) Turn N Shave "Broom Handle Boar" retail check
+
+Thread pulled: backlog (1094) — Turn N Shave "Broom Handle Boar" retail check
+(possible brush entry; distinct from B&M x C&H "Broomstick"). Spun off the
+14:06 (1091) run, which had labelled it "retail" on the single dataset row
++ portal sponsor detection.
+
+## Census (full corpus, sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20)
+
+- "broom" anywhere: 123 rows. Corpus dominated by the B&M x C&H
+  Broomstick / Witch's Broom collab (Oct 2024 → 2026, many authors).
+- "Turn n Shave Broom Handle Boar": EXACTLY ONE row —
+  Impressive_Donut114, 2026-10-31, thread 1xk2iar (LG '26 Day 31:
+  Halloween), brush field verbatim "Turn n Shave Broom Handle Boar".
+  Full note is a limerick, read verbatim: "With a broom handle boar, /
+  From the Turn N Shave store, / I sweep up the stubble real clean!"
+- Author context: the SAME author is the corpus's heaviest B&M x C&H
+  broom user — "Barrister & Hound Broomhandle Boar" x18 (Aug 2025),
+  "Chisel & Hound Broom Handle Boar" (2024-10-11/28, 2024-12-05,
+  2025-08-10…), and "Chisel & Hound - Broom Handle" on 2026-10-24,
+  ONE WEEK before the TNS row. His 47 rows Oct 1–Nov 15 2026 contain
+  NO other TNS-broom mention and no note about buying/receiving a TNS
+  broom brush.
+- Turn N Shave footprint overall: 1,570 rows mentioning TNS; top brush
+  strings Chess (225), AP Gelousy (152), Quartermoon/Shoat/Tip knots.
+
+## Portal check (lathergames.com/post/254/18, Oct 31 thread, read live)
+
+- Impressive_Donut114 post #40 (2026-10-31 18:43:45-07:00): Detected
+  Items list "Brush: Turn n Shave Broom Handle Boar"; Sponsor Uses list
+  "TurnNShave (Hardware Sponsor Use)" alongside B&M (software) and
+  Blackland (hardware).
+- This CONFIRMS TurnNShave is an LG 2026 hardware sponsor — but the
+  portal's sponsor detection is derived from the brush-field string
+  itself (brand-name match against the sponsor table). It is NOT
+  independent evidence that a "Broom Handle Boar" product exists.
+  The (1091) run's "retail" label rested on this + the single row;
+  that label is DOWNGRADED to lead by this run.
+
+## Web / retail checks
+
+- Search rounds (3): "Turn N Shave 'Broom Handle' boar brush";
+  TurnNShave broom Etsy Halloween; "Turn N Shave" broom reddit;
+  site:etsy.com TurnNShave broom — NO broom listing anywhere. Etsy
+  results return only the Chess brush listing (533067902, $10) and a
+  "Knots" listing from shop TurnNShave.
+- B&B: TNS is Etsy-only ("Is he on Etsy only? … Etsy only", thread
+  653827); maker Milton, Chicago IL (Etsy listing); knots Tip /
+  Quartermoon / Boss / Timberwolf / SilverSynth / Tuxedo, Shoat boar.
+- turnnshave.com (browser.open 2026-12-24): Squarespace "Coming Soon"
+  parking page — "We're under construction. Please check back for an
+  update soon." Maker-site route DEAD; products.json returns the same
+  parking page (curl 200, 3,008 bytes, Squarespace HTML — not a
+  Shopify feed). Do NOT cite turnnshave.com as a live store.
+- Wayback CDX for etsy.com/shop/TurnNShave* (from=2026): UNREACHABLE
+  this run — curl 000 on two attempts (30s, 60s timeouts). Route NOT
+  exhausted; retry later or via live browser.
+
+## Catalog check (catalog_merged/brush.json, 8,756 entries)
+
+- NO turn-n-shave-broom entry exists. B&M x C&H broom entries exist:
+  verified `brush/chisel-hound-witch-s-broom`; corroborated
+  `b-m-season-of-the-witch-the-broomstick-brush-synthetic`,
+  `barrister-and-hound-broom-handle`, `barrister-hound-broomhandle-boar`,
+  plus corroborated/unverified C&H broom variants.
+
+## Verdict [catalog]
+
+- (1094) RESOLVED as UNVERIFIED — retail NOT confirmed, NO entry owed
+  yet. The string is a single-row, single-author, rhyme-pressured
+  attestation ("boar"/"store" rhyme in a Halloween limerick) from an
+  author who demonstrably owns the C&H broom brush and used it a week
+  earlier. It is consistent with a real TNS seasonal broom-handle
+  brush (TNS does custom/seasonal pours; Shoat boar is his knot; he is
+  an LG hardware sponsor) but no listing, maker post, photo, or second
+  author corroborates it.
+- Trap refinement: "Broom Handle" is now a THREE-way namespace —
+  (1) B&M x C&H Broomstick / Witch's Broom LE collab (retail, entries
+  exist, incl. the "Barrister and Hound" B&M-side naming, 18 rows by
+  the same author); (2) TNS "Broom Handle Boar" (single row, unverified
+  retail — lead (1100)); (3) bare descriptive "broom" uses (boar
+  brushes "like a broom", notes field). Never fold (2) into (1) on the
+  string alone; never fold (3) into either.
+- New narrow lead (1100): TNS Broom Handle Boar retail proof — an Etsy
+  sold listing / shop sold-history hit, a maker social post, or a
+  second author's row. Routes: Wayback CDX on the Etsy shop (retry —
+  IA unreachable this run), live-browser Etsy shop read, LG 2026
+  prize/sponsor lists.
+
+## Watches — ALL NO CHANGE vs 14:06 (c1091) feeds
+
+- (478) B&M 90/43/41, zero flips (Seville balm in $21.99; Ubrique
+  splash in $24.99; Dorco Prime Platinum still out $1.49).
+- (e) CL 12 products, same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240/239, zero flips.
+- Method note: urllib with full browser headers fetched bm/cl/wwbw
+  first try; Stirling urllib IncompleteRead'd (known) — curl
+  --compressed with the same header set worked first try (200,
+  51,800 bytes).
+
+## Files
+
+- c1099_broom_census.py/.txt (full-corpus broom census + TNS census)
+- c1099_fetch_watches.py, c1099_watchdiff.py/.txt, watches/
+  (bm|cl|wwbw|st_p1 .json)
+- tns_products.json (turnnshave.com Squarespace parking page)

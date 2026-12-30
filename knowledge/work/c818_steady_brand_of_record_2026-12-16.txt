@@ -1,0 +1,124 @@
+# Evidence note — (818) RESOLVED: Steady scent line brand of record = Summer Break Soaps alone; (821) RESOLVED: Boyd = Boyd County
+Run 2026-12-16 ~05:06 CST (learner). Thread: backlog (818) + (821) bonus; standing watches (478) B&M, (756) Stirling, (e) CL Parfums.
+
+## (818) Steady line brand of record — RESOLVED: SBS alone, NOT a joint RDC×SBS product [catalog]
+
+Question (from the 2026-12-16 ~01:06 run): the twelve virtue handles are titled
+"Rad Dinosaur Creations x Summer Break Soaps - <Virtue>" — does the P-16 Reading B
+joint pattern extend to the Steady scent line (soap / aftershave / bath soap / EdP),
+or is the scent line SBS-only?
+
+### Maker-side evidence (live summerbreaksoaps.com/products.json?limit=250, 2026-12-16 ~05:06 CST; saved as sbs_products_live_2026-12-16_05.json; bodies extracted to c818_steady_bodies_2026-12-16.txt)
+- Four Steady scent products, all vendor "Summer Break Soaps", all created 2025-08-02,
+  published 2025-08-16 (event Sep 12, 2025; collab handles created 2025-09-06):
+  - Steady Shaving Soap — $20.00, available:true; handle trouble-maker-shaving-soap-copy
+    (duplicated from the Trouble Maker listing — never cite the handle as the product name)
+  - Steady Aftershave — $20.00, available:true; handle steady-aftershave
+  - Steady Bath Soap — $6.50, available:false; handle steady-bath-soap
+  - Steady Eau de Parfum — $40.00, 50 mL, available:false; handle steady-eau-de-parfum
+- All four descriptions are IDENTICAL shared copy in Kyle's first-person voice
+  ("Steady isn't just a word; it's the anchor of my life and career... permanently
+  etched onto my right forearm... The opportunity to create a soap for r/wetshaving's
+  Shave Against Suicide immediately brought 'Steady' to mind"), with scent notes
+  peach (lead) + cedar + black pepper, expanding to apricot, amber, neroli.
+- "Rad Dinosaur" / "dinosaur" / "RDC" mentions in the four scent-product descriptions:
+  ZERO in all four (counted on the raw body_html).
+- Shaving-soap base (maker ingredient list): stearic acid, beef tallow, glycerin,
+  coconut milk, aloe vera liquid, water, potassium hydroxide, shea butter, grapeseed
+  oil, coconut oil, sunflower oil, kokum butter, yogurt powder, castor oil, sodium
+  hydroxide, fragrance/essential oil, lanolin, jojoba oil, tocopheryl acetate,
+  bentonite clay. Copy calls it "our new aftershave formula" for the paired splash.
+- CONTRAST — the collab brush listing (e.g. "Rad Dinosaur Creations x Summer Break
+  Soaps - Connection", created 2025-09-06): "This resin handle was poured by Kyle
+  of Summer Break soaps and turned by Nate of Rad Dinosaur Creations. It contains
+  a Rad Dinosaur 26mm High Mountain Rex Sivertip knot and a special coin designed
+  for the collaboration. These handles are part of the Steady release in
+  collaboration with r/wetshaving's 4th Annual Shave Against Suicide."
+
+### Dataset evidence (full corpus, sotd_2016–2026_full.json, 242,784 rows, max 2026-12-14)
+- Soap field "steady": 252 rows, 51 distinct strings — EVERY one credits Summer Break
+  Soaps (dominant "Summer Break Soaps - Steady" 109x; "Summer Break Soaps Co. - Steady
+  - Puck" 15x; "SBS Steady" 5x; "SBS - Steady" 3x). ZERO RDC attributions.
+- Aftershave field: 166 rows, 52 distinct strings — all SBS ("Summer Break Soaps -
+  Steady" 26x; "Summer Break Soap Steady" 13x; "Summer Break Soaps Co. - Steady -
+  Aftershave" 12x). ZERO RDC attributions.
+- Fragrance field: 102 rows, 19 distinct strings — all SBS ("Summer Break Soaps -
+  Steady" 51x; EdP forms 9x+8x+4x). ZERO RDC attributions.
+- First dataset rows Jul 28, 2025 (rocketk455, all three fields); tester strings
+  "Summer Break Soaps *Steady* tester B" (wyze0ne 2025-07-23) and "*Steady Tester -
+  Option B* EdP" (2025-08-23) + tester "A" (2025-09-12) predate the launch.
+- Notes-field "steady" hits (337) are overwhelmingly the common English word
+  ("steady pace", "steady downpour", "steady hand") — not product evidence; the
+  field-level census above is the citable one.
+- Census script + output: z_sbs_818_steady_census_2026-12-16.py/.txt.
+
+### Verdict (ESTABLISHED)
+- Brand of record for the Steady SCENT line (soap, aftershave, bath soap, EdP) =
+  Summer Break Soaps ALONE. The P-16 Reading B joint pattern does NOT apply here:
+  the joint branding lives ONLY on the twelve virtue brush handles (title +
+  pour/turn split + RDC knot), while the scent products are SBS-retail-presented,
+  SBS-vendored, Kyle-voiced, with no RDC mention anywhere in maker copy and no
+  poster ever crediting RDC for the scent.
+- Catalog guidance: create/keep the four Steady scent entries under SBS (the
+  catalog already has verified SBS soap + aftershave entries per the 2026-12-15
+  ~15:06 run — (798) scent-entries-owed list covers Steady); NEVER fold a Steady
+  scent string into an RDC entry; NEVER create a joint "RDC×SBS Steady" scent
+  entry. The brushes stay the joint product (handle entries per the collab rule).
+- The (818) "do not fold without a ruling" hold is RELEASED for the scent line.
+
+### Traps / side findings [catalog]
+- "EdT" vs "EdP": the maker sells ONLY an Eau de Parfum (50 mL, $40). Posters
+  write "EdT" in 6 fragrance rows ("Summer Break Soaps - Steady - EdT" 6x,
+  "Summer Break - Steady EDT" 1x) — fold EdT spellings into the EdP entry;
+  there is NO Steady EdT product. (Same EdP/EdT looseness seen elsewhere; do not
+  create a second fragrance entry.)
+- "Summer Break Soaps Co." styling: 15 soap + 12 aftershave + 7 fragrance rows
+  use "Summer Break Soaps Co." — poster styling; whether it mirrors a legal-name
+  styling on the maker site is unpinned (new lead (826)).
+- Tester A/B: wyze0ne tested "Steady tester B" (Jul 23, 2025) and "Steady Tester -
+  Option B EdP" (Aug 23) and tester "A" (Sep 12, launch day). Which option won /
+  what differed is unpinned (new lead (824)).
+- Bath soap + EdP sell-out dates unpinned (both sold out by Dec 2026; created Aug 2,
+  2025) — restock watch (new lead (825)).
+
+## (821) Boyd = Boyd County — RESOLVED [catalog]
+- Boyd County, Nebraska is real: county seat Butte, organized Aug 1, 1891, named for
+  James E. Boyd, eighth governor of Nebraska (Wikipedia "Boyd County, Nebraska" +
+  "List of counties in Nebraska", read 2026-12-16 via search).
+- The SBS "Boyd" handle (first own-handle batch, 2020-11-12 Wayback snapshot, $45,
+  sold out) therefore joins Banner (= Banner County) as a COUNTY-derived name, not
+  a municipality — the second county name in the SBS handle line. No dataset rows
+  for SBS Boyd (Wayback-only name); no entry owed.
+- SBS derivation tally update: town/municipality names remain the rule; county
+  names now two (Banner, Boyd); football legends three (Devaney, Rimington, Solich
+  — leads, (808) still open); first-name handles six (Archie, Ezra, Will, Johnny,
+  Tommy, Lucas — (811) still open).
+
+## Watches (live reads 2026-12-16 ~05:06–05:10 CST, diffed vs 2026-12-16 ~03:06 feeds)
+- (478) B&M — NO CHANGE: 90 products, 47 available, zero flips (saved
+  bm_products_2026-12-16_05.json). Ubrique Aftershave Splash AVAILABLE $24.99;
+  Spice Aftershave Splash still sold out; Spice Aftershave Balm available $21.99.
+  Bulk updated_at 2026-12-16T06:08:55-05:00.
+- (756) Stirling — NO CHANGE: 851 products, 803 available, zero flips (saved
+  stirling_products_p1–p4_2026-12-16_05.json). Goron Spice shave soap + splash +
+  balm + EdT ALL IN STOCK ($10.15/$10.15/$8.95/$25.15); bath soap still sold out.
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four "To Be Discontinued"
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (saved cl_products_2026-12-16_05.json). Stall ~8 weeks.
+- Dataset: NO NEW PULL (242,784 rows, max 2026-12-14 — same as Dec 15 runs).
+  (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked — no new data.
+- (820) unread 2024-12-12/28 SBS snapshots: NOT read this run (low priority, still open).
+
+## Backlog changes
+- (818) RESOLVED; (821) RESOLVED.
+- New leads: (824) Steady tester A/B — which option won, what differed;
+  (825) Steady bath soap + EdP sell-out dates + restock watch;
+  (826) "Summer Break Soaps Co." styling — maker-site legal-name check.
+- (808), (809), (810), (811), (817), (820), (822), (823) still open; (797) unchanged
+  (six zero-row virtues; Authenticity attested 2026-10-01).
+
+## Reporting
+Routine learning — no report. A brand-of-record pin for validators (SBS-only scent
+line, with fold rules and two traps) plus two small derivation resolutions and three
+no-change watches is catalog guidance, not a lineage/merge emergency, brand closure,
+or named-mystery solution beyond the already-flagged (818) thread.

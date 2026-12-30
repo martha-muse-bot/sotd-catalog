@@ -1,0 +1,38 @@
+corpus: 241528 max date: 2026-11-20
+rows >= 2026-11-20: 31
+2026-11-20 sandstorm99 | Barrister and Mann Seville | None
+2026-11-20 35048467 | London Razors/Summer Break Soaps - Mountain Laurel - Soap | London Razors/Summer Break Soaps - Mountain Laurel - Eau de 
+2026-11-20 loudmusicboy | Barrister and Mann - Fougère Gothique | None
+2026-11-20 partyman97_3 | [Henri et Victoria - La Poire Francaise](<https://wetshavingdatabase.com/softwar | None
+2026-11-20 Engineered_Shave | B+M –  Fougère Angelique | None
+2026-11-20 Glass_Procedure7497 | Catie's Bubbles Tonsorium | None
+2026-11-20 FireDragonMonkey | Henri et Victoria - Absinthe - Puck | None
+2026-11-20 AdWorried2804 | Stirling Soap Co. - Alighieri - Shaving Soap (Dior Fahrenheit dupe) | OriginLab - Inspired by Fahrenheit - EdP (Dior Fahrenheit du
+2026-11-20 glink48 | Southern Witchcrafts - Druantia | Duke Cannon - Prescott
+2026-11-20 pi-rho | [Chicago Grooming Co. - Armonía](<https://wetshavingdatabase.com/software/chicag | Mäurer & Wirtz - Tabac Man - EdT
+2026-11-20 scribe__ | Stirling - Ozark Mountain Soap | Barrister and Mann - Fougère Angelique EdT
+2026-11-20 rocketk455 | Catie's Bubbles - Azure | Chatillon Lux - 88 Chestnut Street
+2026-11-20 Just_Bit2698 | Declaration Grooming  Cerberus  Croap | None
+2026-11-20 Old_Hiker | Stirling Soap Co. - Maggard Meet 2025 | None
+2026-11-20 B_S80 | Mikes Natural Soap - Rose Patchouli Cedarwood | BaM - Rhapsody EdT
+2026-11-20 arcaderehab | Saponificio Varesino - Desert Vetiver - Puck | None
+2026-11-20 seanpjohns | Wholly Kaw - King of Oud - Artisan Tallow Shaving Soap | None
+2026-11-20 VisceralWatch | None | None
+2026-11-20 igord | The Cajun Blade APEX | None
+2026-11-20 nofun | Saponificio Varesino 80th | None
+2026-11-20 Breadheater9876 | Talent Soap Factory - Switchback | None
+2026-11-20 sahenders | Imaginary Authors - Telegrama | Imaginary Authors - Telegrama
+2026-11-20 snoo-ting | Catie's Bubbles - DFTR - Soap | None
+2026-11-20 FredBikes9876 | Barrister And Mann - Lavender - Croap | Chanel - Blue De Chanel Parfum
+2026-11-20 gcgallant | Barbaric Enterprises - Mahogony Teakwood - Soap | Barbaric Enterprises - Mahogony Teakwood - Eau de Parfum
+2026-11-20 Raz0r- | CF Gemütlichkeit | None
+2026-11-20 oswald_heist | Stirling - Varen | Seaforth - Heather
+2026-11-20 Gerry7070 | Le Père Lucien - Cologne Fougère. | None
+2026-11-20 Kelvinator_61 | Macduff's Old Stratcona shave soap | None
+2026-11-20 Tetriside | Southern Witchcrafts - Alchemist | None
+2026-11-20 brokenjaw622 | Catie’s Bubbles  - Cape Cod Cranberry - Cream | Catie’s Bubbles  - LegenBerry
+
+(228) field-level relic/norse-viking rows: 1
+2020-06-02 chrismcshaves | Barrister and Mann Promises alum block and witch hazel | Barrister and Mann Promises aftershave splash None-they give my wife migraines Vanderhagen Pure Badger aka My First | This crappy Vanderhagen b
+
+ROTY 2022 rows in new slice: 0

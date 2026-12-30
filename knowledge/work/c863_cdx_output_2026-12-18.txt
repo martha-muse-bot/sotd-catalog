@@ -1,0 +1,18 @@
+arance-mandarini-aftershave-splash: 3 captures, first 20250420134248, last 20240721110804
+banana-taffy-bath-soap: FAILED {'error': '<html><head><meta charset="UTF-8"><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margi'}
+ben-franklin-witch-hazel-aloe-1oz: 1 captures, first 20250121235730, last 20250121235730
+coconut-lime-aftershave-splash: FAILED {'error': ''}
+dunshire-aftershave-splash: 1 captures, first 20250718104316, last 20250718104316
+glacial-wintergreen-aftershave-splash: 1 captures, first 20250710104549, last 20250710104549
+hipster-aftershave-splash: 2 captures, first 20250328124841, last 20250717094906
+island-man-aftershave-splash: 4 captures, first 20240417195258, last 20250717102119
+lime-aftershave-splash: 4 captures, first 20240417192625, last 20250812154458
+outdoor-man-aftershave-splash: FAILED {'error': '<html><head><meta charset="UTF-8"><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margi'}
+outdoor-man-shave-soap: 3 captures, first 20250905184619, last 20240721092326
+saguaro-blossom-aftershave-splash: 5 captures, first 20240612195258, last 20250813202143
+sb-129-aftershave-splash: FAILED {'error': ''}
+scarn-aftershave-splash: FAILED {'error': ''}
+bonafide-aftershave-splash-2oz: FAILED {'error': '[]'}
+bonafide-shave-soap-3oz: FAILED {'error': ''}
+oud-sigma-aftershave-splash-2oz: FAILED {'error': '<html><head><meta charset="UTF-8"><title>Internet Archive: Temporarily Offline</title><style>p{font-size:24px;}img{margi'}
+saved c863_cdx_2026-12-18.json

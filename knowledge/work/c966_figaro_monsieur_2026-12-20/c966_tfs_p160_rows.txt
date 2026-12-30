@@ -1,0 +1,19 @@
+=== TFS Figaro + P160 + bare Figaro rows ===
+2016-05-25 purplegiraffe_ [soap] 'TFS Figaro'
+2016-06-14 purplegiraffe_ [soap] 'TFS figaro'
+2016-06-20 macG70 [soap] 'Figaro'
+2016-07-07 purplegiraffe_ [soap] 'TFS figaro'
+2016-09-03 purplegiraffe_ [soap] 'TFS Figaro'
+2017-03-03 hawns [soap] 'Figaro P160 Tipo Duro'
+2017-05-05 macG70 [soap] 'Figaro'
+2017-06-19 macG70 [soap] 'Figaro Crema de Barba'
+2017-07-26 macG70 [soap] 'Figaro'
+2018-05-12 Hyvasuomi79 [soap] 'Figaro P160'
+2018-06-28 Hyvasuomi79 [soap] 'Figaro P.160'
+2018-06-28 NoLogonServAvailable [soap] 'Figaro P.160'
+2019-11-24 76vibrochamp [soap] 'Figaro Red (TFS Barbe Rosse; same as Razorock Classic)'
+2021-03-15 _pxe [soap] 'Figaro Red'
+
+=== Figaro Monsieur soap rows ===
+2020-01-30 jvela91 'Figaro Monsieur Gold'
+2020-09-29 Teufelskraft 'Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)'

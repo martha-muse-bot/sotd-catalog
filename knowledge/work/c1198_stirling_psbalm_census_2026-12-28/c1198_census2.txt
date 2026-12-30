@@ -1,0 +1,1344 @@
+rows: 242991
+{
+ "Arkadia": {
+  "rows": 161,
+  "amb_rows": 0,
+  "authors": 8,
+  "top_authors": [
+   [
+    "Crisp_Mango",
+    137
+   ],
+   [
+    "Impressive_Donut114",
+    10
+   ],
+   [
+    "WiReY_GuY",
+    5
+   ]
+  ],
+  "first": "2019-04-12",
+  "last": "2026-06-03"
+ },
+ "Autumn Glory": {
+  "rows": 124,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "RedMosquitoMM",
+    112
+   ],
+   [
+    "DKowalsky2",
+    5
+   ],
+   [
+    "matty21wtx",
+    5
+   ]
+  ],
+  "first": "2017-11-12",
+  "last": "2026-12-16"
+ },
+ "Baker Street": {
+  "rows": 76,
+  "amb_rows": 12,
+  "authors": 19,
+  "top_authors": [
+   [
+    "Zimora",
+    24
+   ],
+   [
+    "SufficientKnee",
+    18
+   ],
+   [
+    "BDR_MPB",
+    8
+   ]
+  ],
+  "first": "2017-01-26",
+  "last": "2026-11-14"
+ },
+ "Barbershop": {
+  "rows": 262,
+  "amb_rows": 34,
+  "authors": 41,
+  "top_authors": [
+   [
+    "glink48",
+    70
+   ],
+   [
+    "prankpaddy",
+    49
+   ],
+   [
+    "jrhunter25",
+    31
+   ]
+  ],
+  "first": "2016-05-03",
+  "last": "2025-03-30"
+ },
+ "Bay Rum": {
+  "rows": 15,
+  "amb_rows": 1,
+  "authors": 8,
+  "top_authors": [
+   [
+    "Matuhg",
+    5
+   ],
+   [
+    "xyzd95",
+    3
+   ],
+   [
+    "loudmusicboy",
+    3
+   ]
+  ],
+  "first": "2016-06-20",
+  "last": "2021-12-10"
+ },
+ "Bergamot Lavender": {
+  "rows": 37,
+  "amb_rows": 0,
+  "authors": 6,
+  "top_authors": [
+   [
+    "tsrblke",
+    18
+   ],
+   [
+    "jwthaparc",
+    9
+   ],
+   [
+    "B_S80",
+    4
+   ]
+  ],
+  "first": "2018-11-15",
+  "last": "2026-10-03"
+ },
+ "Bonafide": {
+  "rows": 18,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "seanpjohns",
+    18
+   ]
+  ],
+  "first": "2026-02-26",
+  "last": "2026-12-07"
+ },
+ "British Leather": {
+  "rows": 36,
+  "amb_rows": 1,
+  "authors": 4,
+  "top_authors": [
+   [
+    "AdWorried2804",
+    24
+   ],
+   [
+    "jrhunter25",
+    8
+   ],
+   [
+    "B_S80",
+    4
+   ]
+  ],
+  "first": "2020-12-28",
+  "last": "2026-06-02"
+ },
+ "Campania": {
+  "rows": 8,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "B_S80",
+    4
+   ],
+   [
+    "gosutoneko",
+    3
+   ],
+   [
+    "partyman97_3",
+    1
+   ]
+  ],
+  "first": "2022-12-02",
+  "last": "2026-05-31"
+ },
+ "Christmas Eve": {
+  "rows": 65,
+  "amb_rows": 7,
+  "authors": 13,
+  "top_authors": [
+   [
+    "miRNA183",
+    19
+   ],
+   [
+    "LarskiTheSage",
+    14
+   ],
+   [
+    "BossHoggins10",
+    14
+   ]
+  ],
+  "first": "2018-01-30",
+  "last": "2026-06-27"
+ },
+ "Coniferous": {
+  "rows": 33,
+  "amb_rows": 2,
+  "authors": 7,
+  "top_authors": [
+   [
+    "gosutoneko",
+    14
+   ],
+   [
+    "vicissidude_",
+    12
+   ],
+   [
+    "PhilosphicalZombie",
+    4
+   ]
+  ],
+  "first": "2016-09-09",
+  "last": "2025-11-22"
+ },
+ "Cool Blue": {
+  "rows": 2,
+  "amb_rows": 1,
+  "authors": 2,
+  "top_authors": [
+   [
+    "pilgrim32",
+    2
+   ],
+   [
+    "expoqeteer",
+    1
+   ]
+  ],
+  "first": "2025-07-18",
+  "last": "2026-10-28"
+ },
+ "Deep Blue Sea": {
+  "rows": 93,
+  "amb_rows": 4,
+  "authors": 16,
+  "top_authors": [
+   [
+    "seanpjohns",
+    43
+   ],
+   [
+    "J33pGuy13",
+    15
+   ],
+   [
+    "goodscotty",
+    9
+   ]
+  ],
+  "first": "2020-03-13",
+  "last": "2026-10-16"
+ },
+ "Electric Sheep": {
+  "rows": 50,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "wallygator88",
+    42
+   ],
+   [
+    "[deleted]",
+    4
+   ],
+   [
+    "MadShaver",
+    2
+   ]
+  ],
+  "first": "2020-02-07",
+  "last": "2025-11-15"
+ },
+ "Eucalyptus Mint": {
+  "rows": 75,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "jwoods23",
+    72
+   ],
+   [
+    "Dvd0wns",
+    1
+   ],
+   [
+    "greggothehobbydude",
+    1
+   ]
+  ],
+  "first": "2020-12-28",
+  "last": "2022-06-13"
+ },
+ "Evergreen Forest": {
+  "rows": 2,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "AdWorried2804",
+    2
+   ]
+  ],
+  "first": "2026-01-15",
+  "last": "2026-01-21"
+ },
+ "Executive Man": {
+  "rows": 545,
+  "amb_rows": 20,
+  "authors": 76,
+  "top_authors": [
+   [
+    "sgrdddy",
+    55
+   ],
+   [
+    "glink48",
+    54
+   ],
+   [
+    "pi-rho",
+    45
+   ]
+  ],
+  "first": "2016-07-03",
+  "last": "2025-11-10"
+ },
+ "Friends to the End": {
+  "rows": 65,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "seanpjohns",
+    53
+   ],
+   [
+    "_walden_",
+    7
+   ],
+   [
+    "AdWorried2804",
+    5
+   ]
+  ],
+  "first": "2024-04-12",
+  "last": "2026-12-16"
+ },
+ "Gatlinburg": {
+  "rows": 64,
+  "amb_rows": 1,
+  "authors": 9,
+  "top_authors": [
+   [
+    "merikus",
+    32
+   ],
+   [
+    "tsrblke",
+    21
+   ],
+   [
+    "pilgrim32",
+    4
+   ]
+  ],
+  "first": "2016-11-06",
+  "last": "2025-11-04"
+ },
+ "Glacial Lemon Chill": {
+  "rows": 200,
+  "amb_rows": 1,
+  "authors": 9,
+  "top_authors": [
+   [
+    "RedMosquitoMM",
+    150
+   ],
+   [
+    "JohnB413",
+    38
+   ],
+   [
+    "xyzd95",
+    6
+   ]
+  ],
+  "first": "2016-06-02",
+  "last": "2026-08-27"
+ },
+ "Glacial Strawberry Lemonade": {
+  "rows": 12,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "CHR-Enthusiast",
+    12
+   ]
+  ],
+  "first": "2022-05-18",
+  "last": "2022-11-06"
+ },
+ "Glacial Unscented": {
+  "rows": 993,
+  "amb_rows": 0,
+  "authors": 26,
+  "top_authors": [
+   [
+    "snoo-ting",
+    279
+   ],
+   [
+    "pi-rho",
+    210
+   ],
+   [
+    "loudmusicboy",
+    187
+   ]
+  ],
+  "first": "2017-05-01",
+  "last": "2026-12-20"
+ },
+ "Haverford": {
+  "rows": 234,
+  "amb_rows": 13,
+  "authors": 31,
+  "top_authors": [
+   [
+    "FW_Aaron",
+    51
+   ],
+   [
+    "swagadillo2113",
+    44
+   ],
+   [
+    "pi-rho",
+    38
+   ]
+  ],
+  "first": "2019-10-29",
+  "last": "2026-12-10"
+ },
+ "I, Rich Moose": {
+  "rows": 145,
+  "amb_rows": 0,
+  "authors": 7,
+  "top_authors": [
+   [
+    "pi-rho",
+    51
+   ],
+   [
+    "tsrblke",
+    35
+   ],
+   [
+    "josiguuh",
+    27
+   ]
+  ],
+  "first": "2025-07-02",
+  "last": "2026-12-03"
+ },
+ "Margaritas in the Arctic": {
+  "rows": 85,
+  "amb_rows": 19,
+  "authors": 20,
+  "top_authors": [
+   [
+    "gorgbob",
+    23
+   ],
+   [
+    "BossHoggins10",
+    20
+   ],
+   [
+    "jrhunter25",
+    18
+   ]
+  ],
+  "first": "2016-09-22",
+  "last": "2026-10-28"
+ },
+ "Mountain Man": {
+  "rows": 83,
+  "amb_rows": 16,
+  "authors": 21,
+  "top_authors": [
+   [
+    "coco_for_cocoapuffs",
+    41
+   ],
+   [
+    "DKowalsky2",
+    10
+   ],
+   [
+    "readicculus5",
+    8
+   ]
+  ],
+  "first": "2017-03-31",
+  "last": "2025-10-15"
+ },
+ "Orange Chill": {
+  "rows": 43,
+  "amb_rows": 2,
+  "authors": 12,
+  "top_authors": [
+   [
+    "JohnB413",
+    11
+   ],
+   [
+    "wilalva11",
+    9
+   ],
+   [
+    "socialkittielynx",
+    6
+   ]
+  ],
+  "first": "2016-12-08",
+  "last": "2025-06-13"
+ },
+ "Oro Valley": {
+  "rows": 76,
+  "amb_rows": 0,
+  "authors": 2,
+  "top_authors": [
+   [
+    "Crossan1983",
+    75
+   ],
+   [
+    "USCryptocyber",
+    1
+   ]
+  ],
+  "first": "2023-09-02",
+  "last": "2025-07-31"
+ },
+ "Oud Sigma": {
+  "rows": 2,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "Old_Hiker",
+    2
+   ]
+  ],
+  "first": "2025-09-14",
+  "last": "2025-11-10"
+ },
+ "Ozark Mountain": {
+  "rows": 96,
+  "amb_rows": 1,
+  "authors": 14,
+  "top_authors": [
+   [
+    "masonsjax",
+    58
+   ],
+   [
+    "cocobolo_sunrise",
+    18
+   ],
+   [
+    "darkfox45",
+    5
+   ]
+  ],
+  "first": "2016-05-14",
+  "last": "2022-05-25"
+ },
+ "Piacenza": {
+  "rows": 21,
+  "amb_rows": 2,
+  "authors": 8,
+  "top_authors": [
+   [
+    "greatblackowl",
+    7
+   ],
+   [
+    "gosutoneko",
+    7
+   ],
+   [
+    "m-p122",
+    3
+   ]
+  ],
+  "first": "2017-04-08",
+  "last": "2022-08-12"
+ },
+ "Pumpkin Spice": {
+  "rows": 1,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "BlackCat137",
+    1
+   ]
+  ],
+  "first": "2022-05-28",
+  "last": "2022-05-28"
+ },
+ "Ramblin' Man": {
+  "rows": 7,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "HitHardTactics",
+    3
+   ],
+   [
+    "bacconchop",
+    3
+   ],
+   [
+    "Dry_Fly3965",
+    1
+   ]
+  ],
+  "first": "2022-11-28",
+  "last": "2024-06-18"
+ },
+ "Sandalwood": {
+  "rows": 43,
+  "amb_rows": 1,
+  "authors": 11,
+  "top_authors": [
+   [
+    "gosutoneko",
+    17
+   ],
+   [
+    "Dvd0wns",
+    10
+   ],
+   [
+    "swagadillo2113",
+    7
+   ]
+  ],
+  "first": "2016-05-26",
+  "last": "2023-12-02"
+ },
+ "Sandpiper": {
+  "rows": 28,
+  "amb_rows": 0,
+  "authors": 8,
+  "top_authors": [
+   [
+    "gosutoneko",
+    17
+   ],
+   [
+    "spazztik88",
+    3
+   ],
+   [
+    "shredsofmetal",
+    2
+   ]
+  ],
+  "first": "2016-11-11",
+  "last": "2023-03-09"
+ },
+ "Scots Pine": {
+  "rows": 1,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "MrTangerinesky",
+    1
+   ]
+  ],
+  "first": "2022-06-29",
+  "last": "2022-06-29"
+ },
+ "Sharp Dressed Man": {
+  "rows": 386,
+  "amb_rows": 9,
+  "authors": 36,
+  "top_authors": [
+   [
+    "glink48",
+    94
+   ],
+   [
+    "wonkynonce",
+    72
+   ],
+   [
+    "sgrdddy",
+    49
+   ]
+  ],
+  "first": "2016-06-05",
+  "last": "2026-05-29"
+ },
+ "Stirling Black": {
+  "rows": 4,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "xyzd95",
+    4
+   ]
+  ],
+  "first": "2021-02-15",
+  "last": "2021-06-14"
+ },
+ "Stirling Clubman": {
+  "rows": 5,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "CAMEL_HUMPer",
+    3
+   ],
+   [
+    "Matuhg",
+    1
+   ],
+   [
+    "Confident_Media_4304",
+    1
+   ]
+  ],
+  "first": "2016-12-20",
+  "last": "2026-05-24"
+ },
+ "Stirling Gentleman": {
+  "rows": 35,
+  "amb_rows": 1,
+  "authors": 6,
+  "top_authors": [
+   [
+    "seanpjohns",
+    28
+   ],
+   [
+    "sahenders",
+    4
+   ],
+   [
+    "G4m8i7",
+    1
+   ]
+  ],
+  "first": "2017-01-03",
+  "last": "2023-03-29"
+ },
+ "Stirling Spice": {
+  "rows": 51,
+  "amb_rows": 5,
+  "authors": 15,
+  "top_authors": [
+   [
+    "Crossan1983",
+    16
+   ],
+   [
+    "verdadkc",
+    12
+   ],
+   [
+    "K1986",
+    7
+   ]
+  ],
+  "first": "2016-09-28",
+  "last": "2025-10-12"
+ },
+ "Unscented": {
+  "rows": 4553,
+  "amb_rows": 24,
+  "authors": 166,
+  "top_authors": [
+   [
+    "OnionMiasma",
+    363
+   ],
+   [
+    "Gaidin23",
+    314
+   ],
+   [
+    "jwoods23",
+    283
+   ]
+  ],
+  "first": "2016-05-12",
+  "last": "2026-12-19"
+ },
+ "Unscented with Menthol": {
+  "rows": 709,
+  "amb_rows": 0,
+  "authors": 21,
+  "top_authors": [
+   [
+    "USS-SpongeBob",
+    378
+   ],
+   [
+    "intertextonics",
+    106
+   ],
+   [
+    "SkyWarrior21",
+    57
+   ]
+  ],
+  "first": "2016-09-13",
+  "last": "2026-12-01"
+ },
+ "Vanilla Sandalwood": {
+  "rows": 38,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "Emmenias",
+    16
+   ],
+   [
+    "londonexpat",
+    15
+   ],
+   [
+    "AdWorried2804",
+    6
+   ]
+  ],
+  "first": "2020-10-06",
+  "last": "2026-10-17"
+ },
+ "D-503": {
+  "rows": 13,
+  "amb_rows": 1,
+  "authors": 2,
+  "top_authors": [
+   [
+    "AdWorried2804",
+    13
+   ],
+   [
+    "Aresmsu",
+    1
+   ]
+  ],
+  "first": "2020-01-18",
+  "last": "2026-10-25"
+ },
+ "Stirling Noir": {
+  "rows": 4,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "whadupmfkr",
+    1
+   ],
+   [
+    "sgrdddy",
+    1
+   ],
+   [
+    "King_Kizou",
+    1
+   ]
+  ],
+  "first": "2017-03-02",
+  "last": "2020-02-27"
+ },
+ "Coconut Lime": {
+  "rows": 20,
+  "amb_rows": 3,
+  "authors": 7,
+  "top_authors": [
+   [
+    "wohnjilliams",
+    9
+   ],
+   [
+    "Johnnedefrakroen",
+    3
+   ],
+   [
+    "Aresmsu",
+    3
+   ]
+  ],
+  "first": "2018-04-21",
+  "last": "2023-06-20"
+ },
+ "Satsuma": {
+  "rows": 3,
+  "amb_rows": 0,
+  "authors": 2,
+  "top_authors": [
+   [
+    "socialkittielynx",
+    2
+   ],
+   [
+    "RustyMcwarning",
+    1
+   ]
+  ],
+  "first": "2018-05-23",
+  "last": "2025-03-20"
+ },
+ "Varen": {
+  "rows": 145,
+  "amb_rows": 3,
+  "authors": 12,
+  "top_authors": [
+   [
+    "_walden_",
+    98
+   ],
+   [
+    "wallygator88",
+    13
+   ],
+   [
+    "AdWorried2804",
+    11
+   ]
+  ],
+  "first": "2019-09-10",
+  "last": "2026-11-24"
+ },
+ "Gin and Tonic": {
+  "rows": 31,
+  "amb_rows": 1,
+  "authors": 5,
+  "top_authors": [
+   [
+    "Semaj3000",
+    23
+   ],
+   [
+    "xyzd95",
+    4
+   ],
+   [
+    "BigHairyNordic",
+    3
+   ]
+  ],
+  "first": "2016-09-16",
+  "last": "2022-08-16"
+ },
+ "South Padre": {
+  "rows": 36,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "verdadkc",
+    25
+   ],
+   [
+    "Priusaurus",
+    10
+   ],
+   [
+    "sahenders",
+    1
+   ]
+  ],
+  "first": "2021-05-18",
+  "last": "2026-08-22"
+ },
+ "Lime": {
+  "rows": 17,
+  "amb_rows": 14,
+  "authors": 9,
+  "top_authors": [
+   [
+    "loudmusicboy",
+    8
+   ],
+   [
+    "MadDingersYo",
+    6
+   ],
+   [
+    "xyzd95",
+    5
+   ]
+  ],
+  "first": "2017-10-11",
+  "last": "2022-06-18"
+ },
+ "Stirling Blu": {
+  "rows": 91,
+  "amb_rows": 20,
+  "authors": 6,
+  "top_authors": [
+   [
+    "AdWorried2804",
+    79
+   ],
+   [
+    "DKowalsky2",
+    16
+   ],
+   [
+    "night28",
+    8
+   ]
+  ],
+  "first": "2018-08-01",
+  "last": "2026-05-15"
+ },
+ "Tea Tree": {
+  "rows": 129,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "RedMosquitoMM",
+    103
+   ],
+   [
+    "Matuhg",
+    22
+   ],
+   [
+    "happyheehee",
+    4
+   ]
+  ],
+  "first": "2018-01-29",
+  "last": "2022-01-31"
+ },
+ "Stirling Green": {
+  "rows": 12,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "AdWorried2804",
+    12
+   ]
+  ],
+  "first": "2023-10-14",
+  "last": "2026-10-22"
+ },
+ "Island Man": {
+  "rows": 134,
+  "amb_rows": 1,
+  "authors": 16,
+  "top_authors": [
+   [
+    "dpunkadellic",
+    45
+   ],
+   [
+    "gorgbob",
+    29
+   ],
+   [
+    "n1cho7as",
+    17
+   ]
+  ],
+  "first": "2016-05-24",
+  "last": "2024-06-13"
+ },
+ "Iced Pineapple": {
+  "rows": 57,
+  "amb_rows": 1,
+  "authors": 7,
+  "top_authors": [
+   [
+    "n1cho7as",
+    38
+   ],
+   [
+    "explosivereddit",
+    9
+   ],
+   [
+    "SkyWarrior21",
+    6
+   ]
+  ],
+  "first": "2017-07-05",
+  "last": "2023-05-26"
+ },
+ "Port-au-Prince": {
+  "rows": 41,
+  "amb_rows": 0,
+  "authors": 4,
+  "top_authors": [
+   [
+    "RuggerRigger",
+    37
+   ],
+   [
+    "wallygator88",
+    2
+   ],
+   [
+    "BloodyNobody",
+    1
+   ]
+  ],
+  "first": "2017-12-01",
+  "last": "2022-02-06"
+ },
+ "Hipster": {
+  "rows": 42,
+  "amb_rows": 7,
+  "authors": 5,
+  "top_authors": [
+   [
+    "glink48",
+    33
+   ],
+   [
+    "SasquatchAteMyFamily",
+    9
+   ],
+   [
+    "Ntac173",
+    4
+   ]
+  ],
+  "first": "2019-06-12",
+  "last": "2026-10-02"
+ },
+ "Cypress": {
+  "rows": 26,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "wallygator88",
+    26
+   ]
+  ],
+  "first": "2025-10-25",
+  "last": "2026-04-26"
+ },
+ "Ben Franklin": {
+  "rows": 26,
+  "amb_rows": 1,
+  "authors": 4,
+  "top_authors": [
+   [
+    "RedMosquitoMM",
+    24
+   ],
+   [
+    "grindermonk",
+    1
+   ],
+   [
+    "wallygator88",
+    1
+   ]
+  ],
+  "first": "2020-10-02",
+  "last": "2026-09-24"
+ },
+ "Scarn": {
+  "rows": 13,
+  "amb_rows": 0,
+  "authors": 2,
+  "top_authors": [
+   [
+    "FredBikes9876",
+    12
+   ],
+   [
+    "National-Accident112",
+    1
+   ]
+  ],
+  "first": "2024-09-24",
+  "last": "2026-01-13"
+ },
+ "Mita": {
+  "rows": 17,
+  "amb_rows": 2,
+  "authors": 11,
+  "top_authors": [
+   [
+    "olBillyBaroo",
+    6
+   ],
+   [
+    "JohnB413",
+    2
+   ],
+   [
+    "HottyToddyMed",
+    2
+   ]
+  ],
+  "first": "2016-05-15",
+  "last": "2022-06-23"
+ },
+ "Boat Drinks": {
+  "rows": 18,
+  "amb_rows": 1,
+  "authors": 5,
+  "top_authors": [
+   [
+    "djundjila",
+    8
+   ],
+   [
+    "londonexpat",
+    8
+   ],
+   [
+    "whiskydiq",
+    1
+   ]
+  ],
+  "first": "2021-07-15",
+  "last": "2026-05-09"
+ },
+ "Nag Champa": {
+  "rows": 6,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "gosutoneko",
+    6
+   ]
+  ],
+  "first": "2022-11-27",
+  "last": "2022-12-01"
+ },
+ "Seine Reserve": {
+  "rows": 7,
+  "amb_rows": 0,
+  "authors": 1,
+  "top_authors": [
+   [
+    "BossHoggins10",
+    7
+   ]
+  ],
+  "first": "2025-12-05",
+  "last": "2026-06-30"
+ },
+ "Weekend in Malibu": {
+  "rows": 10,
+  "amb_rows": 0,
+  "authors": 3,
+  "top_authors": [
+   [
+    "Ghaelmash",
+    5
+   ],
+   [
+    "J33pGuy13",
+    4
+   ],
+   [
+    "Ramjet615",
+    1
+   ]
+  ],
+  "first": "2020-07-07",
+  "last": "2025-11-30"
+ }
+}
+UNMATCHED stirling+balm segments (top 40):
+  32x  stirling balm
+  10x  beard: stirling soap co. - stirling gentleman - beard balm
+  9x  stirling - varan - balm
+  8x  stirling post shave balm
+  8x  stirling – post shave balm – stirling gentleman
+  7x  stirling soap co . - british leather - balm
+  6x  thayers unscented, zingariman balm, [stirling port au prince](https://trythatsoap.com/collection/710/?product_type=after
+  4x  stirling soap pharaoh's dreamsicle balm
+  4x  stirling soap co - benjamin franklin balm
+  4x  stirling soap co. - ramblin man - splash &amp; balm
+  4x  stirling frost drops added to balm.
+  4x  stirling - outdoor man - balm
+  3x  stirling glacial spearmint balm
+  3x  extra lather, [stirling baker st balm](https://trythatsoap.com/collection/543/?product_type=balm)
+  3x  stirling std aftershave + balm
+  3x  stirling (balm)
+  3x  stirling *haverford* balm
+  3x  stirling *unscented* balm
+  3x  stirling as splash + the stray whisker after balm
+  3x  beard: stirling soap co. - barbershop - beard balm
+  3x  beard: stirling soap co. - sandpiper - beard balm
+  3x  [stirling soap co. - dunshire - balm](https://trythatsoap.com/collection/535/?product_type=balm)
+  3x  stirling soap co. - [satsuma](https://imgur.com/wio0xmm) (balm)
+  3x  stirling - shave balm, unscented
+  3x  stirling - aftershave balm, unscented
+  3x  stirling soap co. - creamy coconut as balm (4)
+  3x  stirling soap co. - praia balm
+  2x  balm**: stirling ozark mountain
+  2x  razorock - tuscan oud / stirling balm
+  2x  barrister's reserve - classic / stirling balm
+  2x  post**: alum, nivea sensitive post shave balm, stirling executive man aftersplash
+  2x  nivea sensitive balm / stirling christmas eve
+  2x  aftershave**: stirling wintergreen splash / tea tree balm
+  2x  extra lather, [cl unscented balm](https://chatillonlux.com/collections/post-shave-salve/products/unscented-post-shave-sa
+  2x  stirling orange chill; lucky tiger balm
+  2x  stirling soaps co. - unscented - balm
+  2x  chatillon lux lfdl & stirling menthol balm
+  2x  b&m leviathan and stirling menthol balm
+  2x  styptic pencil/sharp dressed man as balm by stirling soap co
+  2x  adagio splash, stirling balm
+bare 'Stirling [post-shave] balm' (no scent) segments: 81

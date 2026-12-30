@@ -1,0 +1,61 @@
+== (359) Black Ship endgame ==
+  products: 63 avail: 54 latest created: 2026-11-24T23:25:45-05:00
+== (e) CL Parfums wind-down ==
+  Envoi Eau de Toilette - To Be Discontinued | avail True | min variant $4.00
+  Can't Stand the Rain Eau de Toilette - To Be Discontinued | avail True | min variant $4.00
+  Sunrise on LaSalle Eau de Toilette - To Be Discontinued | avail True | min variant $4.00
+  Admiral Eau de Toilette - To Be Discontinued | avail True | min variant $4.00
+  CL total: 12
+== Battle Brothers watches ==
+  double-edge-razor-blades | Double Edge Razor Blades - Non US | avail True | $16.20
+  BB total: 11 BattleSisters mentions: 0
+== (235)/(239)/(259) B&M ==
+  hand-body-soap-lavanille: avail False
+  hand-body-soap-fougere-gothique: avail False
+  hand-body-soap-the-full-measure-of-man: avail False
+  hand-body-soap-le-grand-chypre: avail False
+  BM fougere-gothique-aftershave-splash | Fougère Gothique Aftershave Splash | avail True
+  BM lavanille-tallow-shaving-soap-essential-oil-fragrance-oil | Lavanille Shaving Soap | avail True
+  BM lavanille-aftershave | Lavanille Aftershave Splash | avail True
+  BM shaving-soap-sample-lavanille | Shaving Soap Sample: Lavanille | avail True
+  BM shaving-soap-sample-fougere-gothique | Shaving Soap Sample: Fougère Gothique | avail False
+  BM lavanille-eau-de-toilette-50-ml | Lavanille Eau de Toilette, 50 ml | avail False
+  BM hand-body-soap-lavanille | Hand & Body Soap: Lavanille | avail False
+  BM hand-body-soap-fougere-gothique | Hand & Body Soap: Fougère Gothique | avail False
+  BM lavanille-aftershave-balm | Lavanille Aftershave Balm | avail False
+  BM fougere-gothique-aftershave-balm | Fougère Gothique Aftershave Balm | avail False
+  BM fougere-gothique-shaving-soap | Fougère Gothique Shaving Soap | avail False
+  BM fougere-gothique-eau-de-parfum | Fougère Gothique Eau de Parfum | avail False
+== (303) HoM Sonder ==
+  sonder-soap | Sonder shaving soap (2025) | avail True
+  sonder-edp | Sonder eau de parfum (2025) | avail True
+  HoM total: 70 avail: 66
+== (274) Merkur 46C in Maggard ==
+  46C handles: []
+  Merkur handles total: 23
+== (181) Seaforth in HoM == 0
+== (152) deo/lip in B&M == []
+== NA Figarose / Samhain ==
+  NA barrister-and-mann-samhain-aftershave-splash | Barrister and Mann Samhain Aftershave Splash | avail False | $14.00
+  NA barrister-and-mann-figarose-aftershave-splash | Barrister and Mann Figarose Aftershave Splash | avail True | $27.00
+  NA barrister-and-mann-figarose-shaving-soap-omnibus-base | Barrister and Mann Figarose Shaving Soap (Omnibus Base) | avail False | $27.00
+== (379) TBS mystery gift ==
+  black-friday-mystery-gift | Black Friday Mystery Free Gift | avail True | published 2026-11-24T13:48:52+00:00
+== (396) Maggard MR14 Black Friday kit ==
+  black-friday-maggard-razors-special-de-shaving-kit | [SPECIAL] Maggard Razors MR14 DE Shaving Kit | avail True | published 2026-11-25T08:33:31-05:00
+  maggard-razors-de-safety-razor-mr14-gray-aluminum-handle | Maggard Razors DE Safety Razor MR14 Gray Aluminum Handle | avail True | published 2026-05-20T15:40:00-04:00
+  maggard-razors-de-safety-razor-mr14-aluminum-gray-handle-only | Maggard Razors DE Safety Razor MR14 Aluminum Gray, Handle Only | avail True | published 2021-03-16T14:39:13-04:00
+== (397) Stirling Scots Pine splash at Maggard ==
+  stirling-soap-co-scots-pine-aftershave-balm-4oz | Stirling Soap Co. Scots Pine Aftershave Balm, 4oz | avail True
+  stirling-soap-co-scots-pine-aftershave-splash-100ml | Stirling Soap Co. Scots Pine Aftershave Splash, 100ml | avail False
+  stirling-soap-co-scots-pine-sheep-shaving-soap-5-8oz | Stirling Soap Co. Scots Pine Sheep Shaving Soap, 5.8oz | avail True
+== (220) FG/LGC/Muire Wood HB ==
+  B&M hand-body-soap-fougere-gothique: avail False
+  B&M hand-body-soap-le-grand-chypre: avail False
+  Muire Wood HB in HoM: []
+== (398) Chiseled Face in Maggard (exit watch) == 0
+== (399) Shear Revival Scott Street in Maggard (exit watch) == []
+== (404) CF beard balm stick in Maggard == []
+== (402)/(403) Gemutlichkeit entries: validator jobs, no store check ==
+== counts == B&M 86/42 CL 12 BS 63/54 BB 11 HoM 70/66 TBS 218/165 NA 1302/632 Maggard 3132/2482
+== B&M bulk updated_at == ['2026-11-25T20:07:40-05:00']

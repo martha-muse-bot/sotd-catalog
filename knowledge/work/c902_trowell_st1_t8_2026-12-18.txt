@@ -1,0 +1,78 @@
+# Evidence note — Trowell ST1 format pin attempt (877) + T8 $219 variant (879) + ST1 first-string watch (878)
+# Run 2026-12-18 ~09:06 CST. Files: c902_logicalcarry_products_2026-12-18_09.json (maker store feed),
+# c902_st1_hero_image.jpg (ST1 Kickstarter hero image, via the shopexspress blogspot mirror).
+
+## (879) T8 $219 variant — RESOLVED: variant price, NOT a package
+Maker store logicalcarry.com/products.json, live 2026-12-18 ~09:06 CST (HTTP 200, 49 products).
+T8 listing (handle t8-titanium-adjustable-safety-razor, created 2026-06-05, updated 2026-12-18T08:08-07:00):
+- 30 variants total. 28 priced $169.00. Exactly TWO priced $219.00, both available:true:
+  * High Polished / Closed & Open Comb / Blue — SKU T8-HP-CO-BL
+  * Beadblast Gray / Closed & Open Comb / Blue — SKU T8-BG-CO-BL
+- The $219 attaches to the (Closed & Open Comb plate) x (Blue insert) combination in BOTH finishes.
+  Rose Red CO variants are $169, so the premium is Blue-specific, not stretch-goal-specific
+  (Blue + Rose Red were both unlocked as insert colors by the $100k stretch goal).
+- Body copy "What's Included: T8 x1, Storage Case / Stand (depending on selected package), User Guide"
+  uses the word "package" but no variant is a bundle — the $219 is a per-variant price.
+  The reason for the Blue premium is UNPINNED (no maker copy explains it; possibly a Blue-CO
+  bundle with the case, or a pricing quirk). Do NOT cite $219 as a package/bundle price.
+- T8 accessories listing (created 2026-08-25): base plates Dual Closed / Dual Open / Open & Closed
+  all $39 and ALL SOLD OUT; Aluminum Case & Stand $51 sold out; Titanium Base Stands $29 available
+  (Beadblast Gray + CNC Satin). Case/stand copy: ventilated, drain holes, silicone strips.
+- T8 body copy also re-confirms: Grade 5 Ti throughout, standard DE blades, exposure -0.05/+0.25 mm,
+  90/76/43/25/14 mm, 56.3 g, finishes High-Polished Silver / Bead-Blasted Gray, inserts Gray/Purple/Blue/Rose Red.
+
+## (877) ST1 blade format — NARROWED, still UNPINNED (text routes exhausted)
+Campaign URL pinned (new — the Dec 17 run had only the tagline fetch):
+  https://www.kickstarter.com/projects/trowellhk/st1-titanium-travel-razor-with-single-blade-and-portable-case
+- crowdfund.news ST1 page, live read 2026-12-18 ~09:09 CST: $28,200 raised of $5,110 (552%),
+  147 backers, Live New & Noteworthy, Nov 24 – Dec 24, 2026. DOWN from 148 backers / $28,500 on
+  Dec 17 — one backer cancelled (high $28,500). Milestones: Dec 7 passed $25,000 / 5x goal.
+- Kickstarter campaign page via browser.open: tagline ONLY (6 lines) — JS-shell, same as Dec 17.
+  curl with browser UA: HTTP 403 (1947 B). Wayback CDX for kickstarter.com/projects/trowellhk/st1-*:
+  EMPTY (no captures). Search index: no ST1 campaign body text anywhere (3 rounds of queries).
+  crowdfund.news: tagline only. shopexspress.blogspot.com mirror (published 2026-11-24): full AI-style
+  rewrite, "Blade System: Single Blade", NEVER names DE / half-DE / single-edge / AC / GEM / injector.
+- Hero image (c902_st1_hero_image.jpg, 848x1264): "Titanium Travel Razor with Single Blade & Portable
+  Case". Pricing: Launch Day Special $149 (MSRP $199); 2X Pack $238 (MSRP $398); 3X Pack $359 (MSRP $597).
+  Head inspection (cropped/enlarged): full-width head (~3x handle width), scalloped closed-comb edge,
+  blade edge visible along the full width; in-use shot shows a wide head spanning a broad cheek swath.
+  CONSISTENT WITH DE proportions (cf. T8 head 43 mm), NOT a pin — a GEM head is also wide; the copy
+  never names the format. The handle carries blue inserts, same design language as the T8 Blue option.
+- "Single blade" in the campaign is marketing contrast vs multi-blade cartridges until proven otherwise;
+  it does NOT establish a single-edge format, and it does NOT establish DE either.
+- Remaining routes (live-browser only, per charter): (a) live-browser read of the KS campaign body
+  (specs/FAQ/rewards), (b) logicalcarry retail listing after the Dec 24 close (ST1 absent from the
+  store today — 49 products, no ST1), (c) first owner post. New lead (902).
+- Name decode ST1 = Single-blade Titanium 1 stays a LEAD (T8 pattern: T=Titanium + 8 settings).
+
+## (878) ST1 first-string watch — still ZERO
+Full-corpus census 2026-12-18 (sotd_2016–2026_full.json, 242,870 rows, max 2026-12-16 — no new pull):
+- Zero genuine ST1 razor strings. Trowell rows in 2026: 12, ALL T8 (rocketk455 x11, Current_Leader_4502 x1),
+  first 2026-08-11, latest 2026-12-14. No new T8 rows since the Dec 17 run.
+- Census traps (method note): (1) bare "st1" regex hits in pre-2026 files are the nested "other" field's
+  Post1/Post2 KEYS, not strings (16 in 2016, 34 in 2017, etc. — all artifacts). (2) The REAL bare-"ST1"
+  referent is the Oumo brush knot "Super Fiber ST1 Silvertip" (ischiapp, 2023-10-22+ rows, e.g. "Oumo
+  Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm"). Future ST1 razor strings will carry
+  "Trowell" context; never fold bare "ST1" knot strings to the razor. New lead (903): Oumo ST1 knot —
+  catalog knot-entry check (knot.json has no Oumo ST1 entry as of this run — unchecked, verify).
+
+## Standing watches (live feeds, 2026-12-18 ~09:06 CST) — ALL NO CHANGE
+- (478) B&M: 90 products, 46 any-avail, zero flips. Spice splash (barristers-reserve-spice-aftershave-splash)
+  still sold out; Ubrique splash AVAILABLE $24.99.
+- (756) Stirling: 850 products, 821 any-avail, zero flips. Goron Spice + Rejuvenation bath soaps still sold
+  out ($4.35); shave soaps ($10.15), splashes ($10.15), balms ($8.95), EdTs ($25.15) all IN STOCK.
+  Handle note: shave-soap handles are "-shave-soap-3oz", NOT "-shaving-soap" (a "-shaving-soap" lookup
+  returns ABSENT — do not read that as delisted).
+- (e) CL Parfums wind-down: 12 products, same four "To Be Discontinued" titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz. Stall ~8+ weeks.
+- (846) Scent Descriptions page NOT re-fetched this run (checked 3x on Dec 18 already, byte-identical).
+- Dataset: no new pull (2026 file 18,870 rows, max 2026-12-16).
+
+## Sources
+- logicalcarry.com/products.json (live 2026-12-18 ~09:06 CST)
+- crowdfund.news/crowdfunding-project/st1-titanium-safety-razor-with-single-blade-portable-case/ (live)
+- kickstarter.com/projects/trowellhk/st1-titanium-travel-razor-with-single-blade-and-portable-case (tagline-only)
+- shopexspress.blogspot.com/2026/11/st1-titanium-safety-razor-with-single.html (mirror, read in full)
+- kickstarter.com T8 creator bio (TROWELL = Hong Kong design-driven brand; T8 "our first project")
+- Dataset census: full corpus sotd_2016–2026_full.json (242,870 rows)
+- Raw feeds: bm|cl|st1-4_products_2026-12-18_09.json

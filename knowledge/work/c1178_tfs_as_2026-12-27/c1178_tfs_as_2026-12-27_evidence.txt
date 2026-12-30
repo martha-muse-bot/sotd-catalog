@@ -1,0 +1,163 @@
+# Run 2026-12-27 ~17:06 CST — (1178) Forti Sensazioni AS CREATE; (1180) 75th AS price PINNED; (1177)/(1179) advanced with EANs; watches
+
+## Thread
+Backlog (1178) — Forti Sensazioni AS, entry owed on retail evidence (15:06 run);
+(1177) TFS 5.11, (1179) Barbose Pomeriggio/Sera — same-page rechecks;
+(1180) 75th AS price €15.25 vs €15.90 in (480); standing watches (1155)/(478)/(e)/(756)/(1092);
+(1165) La Barbería TFS stock watch; (919)/(925) 5.11 / 75th-AS stock watches.
+
+## Sources
+- Full-corpus dataset census (sotd_*_full.json, 242,991 rows, max 2026-12-20): c1178_census.py/.txt
+- Live catalog.db (catalog/catalog.db, 38,938 entries): TFS cluster read
+- La Barbería TFS brand page, live browser.open read (crawled 2026-12-27 23:08 UTC)
+- La Barbería product pages, live browser.open reads (crawled 23:09–23:13 UTC):
+  FSZ AS, 5.11 soap, 5.11 AS, Sera cream, Sera AS, Pomeriggio cream, Pomeriggio AS,
+  Mattino AS, 75th soap
+- BU TFS catalogue, live browser.open read (crawled 2026-12-27 23:09 UTC) — 40 items
+- Web search x4 (5.11 soap; FSZ AS; 75th AS price; "5.11" meaning; LG 2026 winner)
+- Maker store feeds via urllib+Firefox UA+Referer (B&M / CL / WWBW products.json;
+  Stirling bot-walled both transports); per-product .js re-sweep of all 16 B&M
+  zero-stock-continue targets (curl -sSL)
+
+## Dataset census (242,991 rows)
+- "forti sensazioni": exactly 1 row, soap field only (_curunir, 2023-11-26) — the (1176)
+  soap row. ZERO aftershave rows.
+- "5.11": 0 rows corpus-wide.
+- "pomeriggio": 0 rows. "sera": 0 rows.
+- "75th": 1 row (Maffaxxx 2021-10-29 soap; the second 75th row "TSF 75" has no "75th"/"75°" token).
+- TFS aftershave field: 30 rows — Marte AS (7, Environmental-Gap380), Witch Hazel (many,
+  Teufelskraft/djundjila), Kathmandu AS (1, Dry_Fly3965), Assoluto 72 Primavere AS (2),
+  Mastro Miche (1). No FSZ / 5.11 / Barbose AS rows anywhere.
+
+## Catalog (catalog.db)
+- NO Forti Sensazioni AS entry; NO 5.11 / Pomeriggio / Sera entries of any format;
+  NO 75th AS entry; NO Saturno entries at all.
+- TFS AS entries present: Witch Hazel, Nasa Marte, (Kathmandu AS NOT present — (1162)
+  CREATE still awaits validators, same as the (1176) three soaps).
+
+## (1178) RESOLVED — CREATE Forti Sensazioni AS [catalog]
+Validators create `aftershave/tcheon-fung-sing-torino-forti-sensazioni` (verified) now.
+Evidence (all live today):
+- La Barbería product page: "TFS Torino Forti Sensazioni Aftershave 100 ml – Fresh
+  Floral & Woody", ref TFS-FSZ, €15.50, IN STOCK; URL slug carries EAN 8004214002487
+  (check-digit-valid; soap is 8004214002470 — sequential pair).
+- BU wholesale catalogue lists "T.F.S aftershave Torino Forti Sensazioni 100ml"
+  (in-stock section) — second retail source.
+- Notes (retailer copy, both pages agree): galbanum/bergamot/jasmine →
+  ozonic accord + orchid → woods/amber; alcohol-based splash, menthol, 100 ml,
+  Made in Italy. Matches the (1176) soap's pyramid exactly.
+- Zero dataset rows — the CREATE rests on the (1163) Marte precedent (zero-row verified
+  entry on a live retailer listing), as the 15:06 run framed it. The distinction from
+  the watch-only 5.11/Pomeriggio/Sera lines: FSZ is an attested scent line (the soap
+  has a genuine 2023 row); the others have zero SOTD footprint anywhere.
+- Guards: never fold brand-expansion mentions ("TFS = Torino Forti Sensazioni") into
+  the AS entry (same guard as the (1176) soap); never fold the AS into the soap entry.
+- Residual: the AS page shows "Rating: 5/5 (1 reviews)" — one owner review exists,
+  content unread (new lead 1183).
+
+## (1180) RESOLVED — 75th AS price PINNED [catalog]
+€15.25 is correct; the (480) €15.90 was a misread. Nine independent search-crawl
+reads (1–6 days old) all show ref 01923 at €15.25; the 15:06 run read €15.25 live.
+75th AS still out of stock; it is ABSENT from today's 19-item La Barbería TFS brand
+listing (the 75th soap is present, in stock €15.90, ref 01916, EAN 8004214001916) —
+(925) sold-out-vs-delisted still unpinned, leaning delisted-from-listing.
+
+## (1177) ADVANCED — TFS 5.11 fully evidenced, still watch-only
+- Soap: La Barbería "TFS 5.11 Shaving Soap, 150 ml", ref J-TFS-5.11, €15.90,
+  OUT OF STOCK today (category page + product page agree; search crawls 2–5 days old
+  flip in/out — small quantities churning); URL slug EAN 8004214002715 (valid).
+  BU lists "TFS 5/11 shaving soap 150 ml" (in-stock section) — second source.
+- AS: La Barbería "TFS 5.11 Aftershave Lotion, 100 ml", ref L-TFS-5.11, €19.90,
+  IN STOCK; URL slug EAN 8004214002722 (valid). BU lists "TFS 5/11 aftershave 100 ml".
+- Pyramid (both pages, identical): top sweet orange/anise/peach/apple/banana/balsamic;
+  heart jasmine/peach/mint/bergamot/caramel/anise/green/cut grass/violet/rose;
+  base cinnamon/amber/cedarwood/musk/saffron/vanilla/patchouli. Soap formula:
+  walnut butter + coconut/castor/rice bran oils + calamine, vegetable-based.
+  AS: alcohol + menthol splash, 100 ml.
+- Price-tier note: 5.11 AS is €19.90 — the premium tier shared with the 80th AS
+  (€19.90), vs the standard TFS AS €15.50 (FSZ, Kathmandu, Mattino, Sera, Pomeriggio).
+- "5.11" meaning UNPINNED (new lead 1181): search returns only retail copy; no source
+  explains the name (date? formula code?). BU writes "5/11" (slash), La Barbería
+  "5.11" (dot) — fold rule: the two punctuations are the same product.
+- Product IDs 1785 (soap) / 1786 (AS) are consecutive new listings at La Barbería.
+- Still watch-only: zero dataset rows, whole line retail-only; entry call if rows appear.
+
+## (1179) ADVANCED — Barbose Pomeriggio/Sera fully evidenced, still watch-only
+All four live at La Barbería (in stock, €15.90 each) AND in BU's 40 — two retailers.
+EANs (URL slugs, all check-digit-valid):
+- Pomeriggio cream 8004214000759; Pomeriggio AS 8004214001879
+- Sera cream 8004214000674; Sera AS 8004214001886
+Pyramids: Pomeriggio = green opening → jasmine/heliotrope/lilac/rose/violet/geranium/
+lily/ylang-ylang → woods/amber/musk/vanilla/tonka/patchouli (most floral Barbosè);
+Sera = apple/peach/orange/anise/herbal → violet/rose/lily/jasmine/pine/thuja/artemisia
+→ musk/woods/patchouli/tonka (deepest, most aromatic). Both creams: dense cream/soft
+soap, vegetable-based (coconut/castor + mango/shea/argan). Both ASs: alcohol + menthol
+splashes, 100 ml. Retailer-sloppiness note: the Pomeriggio cream page's lead image and
+opening paragraph are copy-pasted Mattino copy (same as the 15:06 run's note) — cite
+the listings, not the prose.
+- Still watch-only: zero dataset rows for "pomeriggio"/"sera" corpus-wide; the Marte
+  precedent covers a retail-only CREATE, validators decide.
+- The three Barbose AS siblings (Mattino/Sera/Pomeriggio) are a separate validator
+  question (new lead 1184): Mattino AS EAN 8004214001893, €15.50, in stock (read live
+  this run); all three ASs retail-live with EANs pinned; zero rows each. Note the EAN
+  cluster: Pomeriggio AS 1879 / Sera AS 1886 / Mattino AS 1893 (step 7) — registered
+  as a matched set.
+
+## (1165) La Barbería TFS stock watch ADVANCED
+- 80th soap still IN STOCK €15.90 (TFS-80-SS); 80th AS in stock €19.90.
+- Kathmandu AS still in stock €15.50 — (1162) retail evidence still live.
+- Forti Sensazioni soap + AS both in stock.
+- Calypso soap + AS in stock; Stupefacente soap + AS in stock; Domino P-671 AS in stock;
+  Yolo cream + AS in stock.
+- NEW at La Barbería: two Yolo kits ("- New") — Yolo Complete Shaving Kit (TGS
+  Cliffhanger razor + Vortex 24 mm synthetic brush + 150 ml cream + 100 ml AS +
+  Astra blades) and Yolo Shaving Kit (cream + AS + synthetic brush). Retailer bundles,
+  not new TFS products — no entry owed unless validators treat kits as products
+  (new lead 1182).
+- BU catalogue still 40 items; BU out-of-stock section now includes: Forti Sensazioni
+  soap (La Barbería has it in stock — channel split), 75th AS, Saturno AS, Vecchia
+  Torino AS, witch hazel 250 ml, Soap Opera AS. Saturno AS at BU corroborates the
+  (484) harvest item; Saturno soap is (1174).
+
+## (919)/(925) stock watches
+- (919) 5.11: soap still out of stock (qty 0 on Dec 18; out today), AS in stock
+  (qty 1 on Dec 18; in stock today). Watch continues.
+- (925) 75th AS: still out of stock; absent from today's brand listing (see (1180)).
+  Watch continues; sold-out-vs-delisted still unpinned.
+
+## (1155) RECHECKED, still open
+B&M .js re-sweep, 16 targets, 0 fails, none qty>0. Changes vs 15:06: Cheshire −2 → −3,
+Fougère Gothique −6 → −8, Sunny Lane soap −3 → −4, package protection Tier 3
+−1152 → −1153. Orders keep landing against zero stock — live backorder flow.
+Note: the resweep script's baseline path was wrong (c1176_bm_js_resweep.json does not
+exist; the 15:06 file is c1161_bm_js_resweep.json in the c1176 dir) — diff done
+manually and appended to c1178_bm_js_resweep.txt; fix the path next run.
+
+## (1092) LG 2026 winner STILL UNPINNED
+Search this run: podcast still at Episode 4 (Oct 27, 2026); no Episode 5/finale,
+no results thread. (1175) RG Kathmandu AS NOT rechecked this run (attempted 15:06,
+2 h ago — low value).
+
+## Watches
+- (478) B&M 98/58/56, ZERO flips vs 15:06 (Spice splash out $24.99; Seville splash out
+  $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10)
+  out $1.49; Lavanille sample in $3.99); shared updated_at 2026-12-27T18:11:27-05:00.
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (128,591 bytes) + curl empty reply,
+  Cloudflare challenge wall, not a delist; last-good feed c1137 (250/240/238).
+
+## EAN table (all check-digit-validated this run)
+- Forti Sensazioni soap 8004214002470; AS 8004214002487
+- 5.11 soap 8004214002715; AS 8004214002722
+- Barbose Mattino soap 8004214000773; AS 8004214001893
+- Barbose Pomeriggio cream 8004214000759; AS 8004214001879
+- Barbose Sera cream 8004214000674; AS 8004214001886
+- 75th soap 8004214001916; AS 8004214001923
+
+## New narrow leads
+- (1181) "5.11" name meaning (date? formula code?) — no source explains it.
+- (1182) Yolo kits newly listed at La Barbería — bundles; entry treatment for kits?
+- (1183) Forti Sensazioni AS page's single 5/5 review — owner voice, content unread.
+- (1184) Barbose AS siblings (Mattino/Sera/Pomeriggio) — retail-live, EANs pinned,
+  zero rows; validator call on the (1178) precedent.

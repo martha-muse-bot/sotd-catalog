@@ -1,0 +1,120 @@
+== B&M (478): old 90 new 90 ==
+  added: []
+  removed: []
+  flips (handle, old_avail, new_avail): []
+== CL (e) [self-diff sanity]: old 12 new 12 ==
+  added: []
+  removed: []
+  flips (handle, old_avail, new_avail): []
+  CL 01:06 count: 12 03:06 count: 12
+== Stirling (756): old 850 new 850 ==
+  flips: []
+  added: []
+  removed: []
+  any-avail old: 821 new: 821
+
+== (862) Bonafide / Oud Sigma live records ==
+-- bonafide --
+  bonafide-aftershave-splash: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Denatured Alcohol, Witch Hazel, Fragrance Oil, Aloe, Glycerin, Hydrovance. 
+  bonafide-bath-soap: created 2022-11-22 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Beef Tallow, RSPO (Sustainable) Palm Oil, Coconut Oil, Distilled Water, Oli
+  bonafide-beard-balm: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Product Description: A premium blend of o
+  bonafide-beard-pre-shave-oil: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Product Description: A dual purpose softener and conditioner. A blend of oils, silk prot
+  bonafide-body-lotion: created 2025-10-15 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Water (Distilled), Cetearyl 
+  bonafide-candle: created 2023-06-29 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Candle Information: Our candles are made to fill any room with your favorite Stirling sc
+  bonafide-conditioner-bar: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Direction for Use: Brush conditioner bar through wet hair after shampooing, them massage
+  bonafide-eau-de-toilette: created 2022-11-22 published 2025-10-15 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Denatured Alcohol, Fragrance **NOTE: This item is not eligible for internat
+  bonafide-post-shave-balm: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Aqua (Distilled Water), Hamamelis Virginiana (Witch Hazel), Aloe Barbadensi
+  bonafide-shampoo-bar: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Direction for Use: Brush shampoo bar through wet hair, then massage through scalp and ha
+  bonafide-shave-soap: created 2024-09-30 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Ingredients: Beef Tallow, Stearic Acid, D
+  bonafide-solid-cologne-jar: created 2026-01-16 published 2026-01-16 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Product Description: When you just need your favorite cologne on hand throughout the day
+  bonafide-wax-melt: created 2023-06-29 published 2026-10-01 avail True tags ['All October 1st Release Products', 'amber', 'bonafide', 'cardamom', 'carrot seeds', 'cedar', 'earthy', 'floral', 'fragrance', 'geranium', 'iris', "l'homme", 'mate', 'men', 'neroli', 'patchouli', 'pepper', 'powdery', 'prada', 'sandalwood', 'spicy', 'stirling', 'violet', 'warm', 'woodsy']
+     body: Scent Description: If you're a suitor, this is the scent for you! If you're a suitor, this is the scent for you! Said to be the most office-friendly scent with base notes of amber, cedar, patchouli, and sandalwood, middle notes of iris, violet, geranium, and mate, and top notes of neroli, black pepper, cardamom, and carrot seeds. Inspired by Prada L'Homme. Wax Melt Information: Our wax melts are m
+-- oud-sigma --
+  oud-sigma-aftershave-splash: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Ingredients: Denatured Alcohol, Witch Hazel, Fragrance Oil, Aloe, Glycerin, Hydrovance. Directions for Use: Shake a small amount into your hand. Rub hands together and apply directly to
+  oud-sigma-bath-soap: created 2022-11-22 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Ingredients: Beef Tallow, RSPO (Sustainable) Palm Oil, Coconut Oil, Distilled Water, Olive Oil, Castor Oil, Sodium Hydroxide, Fragrance Oil, Sodium Lactate Bar Size: 5.5oz Storage: Plea
+  oud-sigma-beard-balm: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Product Description: A premium blend of oils, silk protein, and panthenol to help condition and nourish your beard when you want to make it look great. Also, don't use your finger! Each
+  oud-sigma-beard-pre-shave-oil: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Product Description: A dual purpose softener and conditioner. A blend of premium oils, to help condition and nourish your beard when you want to keep it and make it look great, and also
+  oud-sigma-candle: created 2023-06-29 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Candle Information: Our candles are made to fill any room with your favorite Stirling scents. We hot-pour all candles into 13oz glass jars. They have a wood wick and a wood cap. They ty
+  oud-sigma-conditioner-bar: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Direction for Use: Brush conditioner bar through wet hair after shampooing, them massage from hair shaft to the ends. Rinse thoroughly. Ingredients: BTMS-50 Emulsifier (Behentrimonium M
+  oud-sigma-eau-de-toilette: created 2022-11-22 published 2025-05-30 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Ingredients: Denatured Alcohol, Fragrance **NOTE: This item is not eligible for international shipment due to federal regulations. Any international orders containing this item will be 
+  oud-sigma-post-shave-balm: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Ingredients: Aqua (Distilled Water), Hamamelis Virginiana (Witch Hazel), Aloe Barbadensis (Aloe) Leaf Juice, Cetearyl Alcohol, Cetyl Stearyl Alcohol &amp; Polysorbate 60 (Emulsifying Wa
+  oud-sigma-shampoo-bar: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Direction for Use: Brush shampoo bar through wet hair, then massage through scalp and hair shaft, or lather shampoo bar in hands then massage through hair as usual. Rinse thoroughly. In
+  oud-sigma-shave-soap: created 2024-08-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Ingredients: Beef Tallow, Stearic Acid, Distilled Water, Castor Oil, Potassium Hydroxide, Vegetable Glycerin, Fragrance Oil, Almond Oil, Shea Butter, Coconut Milk, Lanolin, Sodium Hydro
+  oud-sigma-solid-cologne-jar: created 2026-01-16 published 2026-01-16 avail True tags ['agarwood', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Product Description: When you just need your favorite cologne on hand throughout the day, this tin is where it's at! It's a non-greasy formula made with natural ingredients that we test
+  oud-sigma-wax-melt: created 2023-06-30 published 2026-09-04 avail True tags ['agarwood', 'All Fall Release Products', 'cinnamon', 'fragrance', 'guaiac wood', 'men', 'oud', 'oud sigma', 'pepper', 'polo', 'polo supreme oud', 'spicy', 'stirling', 'supreme oud', 'vetiver', 'woodsy']
+     body: Scent Description: You don't need a second brain to understand the appeal of this woody and spicy scent. Based on Polo Supreme Oud, this is a blend of Oud (Agarwood), Guaiac Wood, Vetiver, Cinnamon and Pink Pepper. Wax Melt Information: Our wax melts are made for any wax melt burner. There are 6 melts per container. Fill any room in your home with our unique scents! Size: 2.4oz Wax Melt Safety: Ke
+
+== (865) D-503 handle presence per capture ==
+  d-503-50ml-eau-de-toilette: first 2023-10-17 last 2024-11-08 n=5 lastmod@first=2023-10-17 lastmod@last=2024-11-07
+     present: 2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08
+  d-503-5ml-eau-de-toilette: first 2023-02-03 last 2024-11-08 n=6 lastmod@first=2023-02-03 lastmod@last=2024-11-07
+     present: 2023-02-03,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08
+  d-503-aftershave-splash: first 2023-10-17 last 2026-03-02 n=9 lastmod@first=2023-10-17 lastmod@last=2026-03-02
+     present: 2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-aftershave-splash-100ml: first 2023-02-03 last 2023-06-28 n=3 lastmod@first=2023-01-26 lastmod@last=2023-06-20
+     present: 2023-02-03,2023-03-19,2023-06-28
+  d-503-bath-soap: first 2023-02-03 last 2025-12-06 n=7 lastmod@first=2023-01-27 lastmod@last=2025-12-06
+     present: 2023-02-03,2023-10-17,2023-11-10,2023-12-12,2024-11-08,2025-10-22,2025-12-06
+  d-503-beard-balm: first 2025-10-22 last 2026-03-02 n=4 lastmod@first=2025-10-22 lastmod@last=2026-03-02
+     present: 2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-beard-balm-1-2oz: first 2023-12-12 last 2024-11-08 n=3 lastmod@first=2023-12-12 lastmod@last=2024-11-07
+     present: 2023-12-12,2024-01-07,2024-11-08
+  d-503-beard-balm-2oz: first 2023-12-12 last 2024-11-08 n=3 lastmod@first=2023-12-12 lastmod@last=2024-11-07
+     present: 2023-12-12,2024-01-07,2024-11-08
+  d-503-beard-pre-shave-oil: first 2023-12-12 last 2025-12-06 n=5 lastmod@first=2023-12-12 lastmod@last=2025-12-06
+     present: 2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06
+  d-503-candle: first 2023-12-12 last 2026-03-02 n=7 lastmod@first=2023-12-12 lastmod@last=2026-03-02
+     present: 2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-conditioner-bar: first 2023-12-12 last 2026-03-02 n=7 lastmod@first=2023-12-12 lastmod@last=2026-03-02
+     present: 2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-post-shave-balm: first 2023-02-03 last 2026-03-02 n=12 lastmod@first=2023-02-01 lastmod@last=2026-03-02
+     present: 2023-02-03,2023-03-19,2023-06-28,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-shampoo-bar: first 2023-02-03 last 2026-03-02 n=10 lastmod@first=2023-01-30 lastmod@last=2026-03-02
+     present: 2023-02-03,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-shave-soap: first 2023-02-03 last 2026-03-02 n=10 lastmod@first=2023-02-03 lastmod@last=2026-03-02
+     present: 2023-02-03,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-solid-cologne: first 2023-02-03 last 2026-03-02 n=11 lastmod@first=2023-01-26 lastmod@last=2026-03-02
+     present: 2023-02-03,2023-10-17,2023-11-10,2023-12-12,2024-01-07,2024-11-08,2025-08-18,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d-503-wax-melt: first 2023-12-12 last 2026-03-02 n=7 lastmod@first=2023-12-12 lastmod@last=2026-03-02
+     present: 2023-12-12,2024-01-07,2024-11-08,2025-10-22,2025-12-06,2026-01-23,2026-03-02
+  d503-eau-de-toilette: first 2025-07-04 last 2026-01-23 n=5 lastmod@first=2025-07-04 lastmod@last=2026-01-23
+     present: 2025-07-04,2025-08-18,2025-10-22,2025-12-06,2026-01-23
+
+== (863) WEAK bare-handle first-appearance lastmod ==
+  arance-mandarini-aftershave-splash: first seen ('2025-07-04', '2025-07-04')
+  banana-taffy-bath-soap: first seen ('2024-07-13', '2024-07-13')
+  ben-franklin-witch-hazel-aloe-1oz: first seen ('2025-03-19', '2025-03-18')
+  coconut-lime-aftershave-splash: first seen ('2025-03-19', '2025-03-18')
+  dunshire-aftershave-splash: first seen ('2025-07-04', '2025-07-04')
+  glacial-wintergreen-aftershave-splash: first seen ('2025-07-04', '2025-07-04')
+  hipster-aftershave-splash: first seen ('2025-03-19', '2025-03-18')
+  island-man-aftershave-splash: first seen ('2025-03-19', '2025-03-18')
+  lime-aftershave-splash: first seen ('2025-03-19', '2025-03-18')
+  outdoor-man-aftershave-splash: first seen ('2025-08-18', '2025-08-18')
+  outdoor-man-shave-soap: first seen ('2025-08-18', '2025-08-18')
+  saguaro-blossom-aftershave-splash: first seen ('2024-11-08', '2024-11-07')
+  sb-129-aftershave-splash: first seen ('2026-03-02', '2026-03-02')
+  scarn-aftershave-splash: first seen ('2025-03-19', '2025-03-18')

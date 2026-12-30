@@ -1,0 +1,91 @@
+rows: 242124 max thread_date: 2026-11-24
+
+== FIGARO soap-field distinct strings ==
+3 | Figaro
+2 | TFS Figaro
+2 | TFS figaro
+2 | Figaro P.160
+1 | Figaro P160 Tipo Duro
+1 | Figaro Crema de Barba
+1 | Figaro P160
+1 | Figaro Red (TFS Barbe Rosse; same as Razorock Classic)
+1 | Figaro Monsieur Gold
+1 | Figaro Monsieur "Fruits" ( made by Tcheon Fung Sing)
+1 | Figaro Red
+1 | Barrister & Mann Figarosa
+
+== FIGARO aftershave-field distinct strings ==
+11 | Figaro Face Cream/ASB
+6 | CeraVe- Moisturising lotion. | Figaro Monsieur - Bluice ASL.
+5 | Figaro Monsieur splash
+5 | CeraVe- Moisturising lotion. | Figaro Monsieur - Tobacco woods ASL.
+2 | Figaro Monsieur - *Tobacco Woods* - Aftershave
+2 | Figaro - Bluice - Aftershave
+2 | Figaro Monsieur - Tobacco Woods Aftershave.
+1 | Alum Stick | Figaro Monsieur Gold (Barbershop)
+1 | Figaro Face Care ASB
+1 | Figaro - Bluice after shave | I found this to nicely compliment the soap - adding a freshness kick afterwards. The notes of toned down neroli are dominating at first moment - then not even a minute after it becomes a mix of neroli, Grapefruit and slight note of cedarwood (I&#39;m assuming it&#39;s that due to description - although does smell a fair bit different compared to cedarwood in soaps that I know - e.g. TOBS mr taylor, or TOBS Cedarwood). Lasts for good 40 minutes, but at that point I get a bit of soapyness, plus a scent that&#39;s partially familiar to me - I believe it is Canforous Amber (I&#39;m assuming it&#39;s amber with Camphor mix? I&#39;m familiar with camphor oil scent.)
+1 | Figaro bluice
+1 | Figaro Monsieur - aftershave splash | Natura Siberica - Yak and Yeti Icy Aftershave Gel
+1 | Figaro - Bluice aftershave
+1 | Figaro Monsieur - Tobacco Woods aftershave splash | Isana Men - Ultra Sensitive ASB
+1 | Tcheon Fung Sing - Witch Hazel | Figaro Monsieur - Tobacco & Woods aftershave splash
+1 | Figaro Monsieur - Tobacco & Woods aftershave splash | Stirling Soap Co. - Barbershop ASB
+1 | Figaro Monsieur -  Bluice splash | Osma - alum block
+1 | Figaro - Monsieur - Aftershave
+1 | Figaro Dopabara Bluice | Myrsol Emulsion
+1 | Figaro gold ASL.
+1 | Figaro bluice .
+1 | Figaro - Tobacco Woods
+1 | Figaro Monsieur - Bluice/ Blue ASL.
+1 | Figaro Monsieur - Bluice /Blue ASL.
+1 | CeraVe - Moisturising Lotion. | Figaro Monsieur - Tobacco Woods Aftershave.
+1 | Figaro Monsieur - Bluice ASL.
+
+== MATADOR soap-field distinct strings ==
+1 | Storybook Soapworks Shaken RWS SE | Scent notes above. Performance here is kind of in an odd tier; better than Noble Otter, Glissant, and Catie's, not quite as good as B&M Excelsior, Reserve, Eufros tallow, or WK DM / Bufala. I'd rank SS with some more unusual brands like WK vegan, Mike's Natural, or GD tallow. So let's call  this a Lotus Esprit Turbo rather than an Aston Martin. At least it's not an AMC Matador!
+
+== MATADOR aftershave-field distinct strings ==
+
+== FIGARO in notes (non-Figarose) == 36
+2016-06-20 macG70 | Backward with Time – Almonday** 1935** The Great Depression was in full swing.  The Boulder (Hoover) Dam was completed.  President Roosevelt signed the US Social Security Act on October 22nd providing unemployment compensation and pensions for the elderly.  Germany created the Luftwaffe and announce
+2016-10-05 purplegiraffe_ | Tcheon Fung Sing Figaro Gillette NEW LC GSB Semogue 620 Brut Original Aftershave Spectacular shave! Luxurious lather from Figaro. The Brut aftershave and the mentholated soap goes hand in hand.
+2016-10-21 purplegiraffe_ | Tcheon Fung Sing Figaro Gillette pre war tech GSB Semogue 620 Pinaud Clubman Have to watch last nights supernatural episode. I know! the show has pretty much gone to shit over the years, but I still watch it for old times sake. Supernatural was the second TV series I started watching seriously. The 
+2016-10-28 purplegiraffe_ | TFS Figaro Gillette NEW LC GSB Semogue 620 Brut Aftershave lotion Feels good. There was a slight dip in temperature yesterday and today it has risen again. Shame, badly in need of some cold weather.
+2017-06-19 macG70 | 2017 Lather Games - Almonday** - - - - After:** Homemade Almond AS Splash Figaro.  I found this soap in Italy in a co-op for less than €1.50.  It performs surprisingly well and has a great almond scent.  The best bang for the buck I have. Love the ER 1914 and hope to get a few shaves out of the Pal 
+2017-07-26 macG70 | - - - - After:**  Homemade AS Splash - Almond Is it Friday yet?  No.  I didn't think so.  The Figaro is the best bargain soap I have.  It was like 1.35 euro when I picked it up a couple years ago.  It is very similar to Cella.  Happy Wednesday!
+2018-06-28 NoLogonServAvailable | June 28, 2018 -** **Forgotten Thursday** * * * * 29/32 Figaro P.160 originally only known in Italy, it came about to the English shaving forums around 2008 or so with high regards. By the fall of 2009 or 2010 though the company had stopped all production. As customary every year they let employees t
+2019-10-18 76vibrochamp | * * * * * I'm a sucker for almond-scented Italian soft soaps, especially the ones that don't turn my face bright red (looking at you, Razorock P160). I remember this soap used to come in a kilo brick, but now it seems you can only find the 150g packages. The soap is nowhere near as hard as Cella or 
+2019-11-24 76vibrochamp | * * * * Figaro is, like Proraso, one of those Italian grocery-store brands that is typically sold for very cheap, and marked up to ridiculous extents in the US. They've been around awhile; their "professional" product, Figaro P.160, used to be one of those "try before you die" soaps back in the earl
+2020-04-07 ischiapp | SOTD 20200407 Focus by IschiaPP @ Forio [https://i.imgur.com/ucCm7lp.jpg](https://i.imgur.com/ucCm7lp.jpg) Razor1: Frankenrazor "PP1489" (Edwin Jagger "DE89" / Maggard Razors "MR14" Aluminium Handle) vs Razor2: Cumbo Srl "Focus Tritok R51 Flat", Aluminium 6082 Anticordal, 25x45x95mm, 40g After: MilM
+2020-09-29 Teufelskraft | 29th September 2020 - Dave's cold water catastrophe - - - - - Post-Shave (face): Alum Block, cold water, Mawa tüff herb ASL Post-Shave (head): Malizia Uomo Vetyver balm, antiseptic wound&burn ointment After a good shave with cold water on my head yesterday, I wanted to try it out on my face today. W
+2021-02-08 Greyzer | Second shave with this new (to me) Injector and I have to say, I'm not a big fan (yet). I've read this razor is really mild, and I like my Feather AS-D2, but I'm having a hard time getting all the stubble. I'll give it a few more tries to see if it's my technique, as this is my first Injector, but I
+2021-02-15 Greyzer | I think I'm becoming an Injector fan. Another fine shave with the Parker adjustable. The Figaro Face Cream/ASB is really nice in the current cold weather too.
+2021-05-17 Greyzer | Prep**: Warm shower/Aleppo soap bar Brush**: Mühle STF v2 Razor**: Gillette British Ball End Tech Blade**: Astra SP (3) Lather**: Mystery Shave Stick Post Shave**: Figaro Face Cream/ASB Scent**: Paco Rabanne pour Homme Nice comfortable shave again with my antique shave stick. The container it came i
+2021-05-21 Greyzer | Prep**: Warm shower Brush**: Mühle STF v2 Razor**: British Gillette British Ball End Tech from my Grandfather's shave kit Blade**: Astra SP (5) Lather**: Mystery Shave Stick, also from my Grandfather's shave kit Post Shave**: Figaro Face Cream/ASB Scent**: Paco Rabanne pour Homme Another DFS today w
+2021-05-25 Greyzer | Prep**: Warm shower/Aleppo Soap Bar Brush**: Mühle STF v2 Razor**: Parker Adjustable Injector (5) Blade**: Taconic Shave Injector Blade (2) Lather**: Mystery Shave Stick, from my Grandfather's shave kit Post Shave**: Figaro Face Cream/ASB Scent**: Paco Rabanne pour Homme Perhaps I should have my cof
+2021-05-27 Greyzer | Prep**: Warm shower Brush**: Mühle STF v2 Razor**: Parker Adjustable Injector (5) Blade**: Taconic Shave Injector Blade (3) Lathe**r: Mystery Shave Stick, from my Grandfather's shave kit Post Shave**: Figaro Face Cream/ASB Scent**: Paco Rabanne pour Homme Another excellent shave with this set up. Th
+2021-06-08 merikus | June 8, 2021 - Largo al Sevilleum** *Note: This one is a little different. When I was a kid I wanted to be an opera singer. I sang in choirs for most of my young life, and in high school began classical opera training with an opera singer in my town. I was on the cusp of applying to a famous conserv
+2021-06-15 Scorpio93x | [June 15, 2021 - Vegan Day](https://i.imgur.com/Za4wWJU.jpg)** Shave:** Another nice shave, with few new things in use today.  Firstly - using a new brush to me - Shavemac 26mm 2band silvertip badger bulb. It&#39;s a brush that did arrive in post today, bought second hand (this should do me until I 
+2021-06-27 Teufelskraft | 27. June 2021** - *Lather Games Day 27: Scrumptious Sunday! A Gourmand Headshave.* * * * * * * * * The Shave:** Since it's Scrumptious Sunday, here's one of the few english recipes I tried: [Almond orange cake ](https://kuechenlatein.com/sugar-high-friday-26-sugar-art-almond-and-orange-cake/) Today'
+2021-06-28 Scorpio93x | [June 28, 2021 - Influencer Day](https://i.imgur.com/k77boyV.jpg)** Piro day or Pyro day? Keep on reading to find out... after the break! Shave:** 2 passes for DFS++. Would be BBS if not the problematic neck area. Great shave with yet again new soap (completely new artisan too) to me. Face lathering
+2022-02-04 duki92 | Warm shower Danidom Boar shaving brush Figaro (Hungarian) shaving cream iKon Tek on Muhle R41 handle Red Personna 4x shave Nivea Deep comfort aftershave + cream [a bit of lather pron](https://ibb.co/JjdXKz3)
+2022-03-25 Teufelskraft | Bella Italia SOTN** * * * * * * * The only day off I had this week, so I had time to shave very late today. A sad day on one hand, since grandpa's old vintage GDR razor is now finally defunct and I only can keep it as memorabilia. A good day on the other, cause immediately this sub stepped in with r
+2022-06-17 Scorpio93x | [June 17, 2022 - LatherGames day 17 - Fougère Friday](https://i.imgur.com/tChyf2j.jpg)** Terribly warm day today here - I feel like Sea spice lime or Cryogen would have been perfect for today... but no, we have a fougere day instead! Darn! Oh well! Funny thing is, I found a new use to my well underu
+2023-12-02 ischiapp | [**SOTD 20231202 Grande by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2023/12/sotd-20231202.html) * * * * After: MilMil76 Figaro AS Gel EDT Lotion Full size: 1200x900px Soundtrack:  Pyotr Ilyich Tchaikovsky -  Dance of the Little Swans (Extended)
+2024-01-16 ischiapp | [**SOTD 20240116 Esecuzione by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2024/01/sotd-20240116.html?m=0) * Super Fiber ST1 Silvertip, 26x52x120mm, 106g * * Edwin Jagger DE89 / Maggard Razors MR14 Zamak, Aluminium, 12x41x100mm, 56g (29/27) * After: MilMil76 Figaro AS Gel EDT Lotion
+2024-01-17 ischiapp | [**SOTD 20240117 Esecuzione by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2024/01/sotd-20240117.html?m=0) * Super Fiber ST1 Silvertip, 26x52x120mm, 106g * * * After: MilMil76 Figaro AS Gel EDT Lotion
+2024-01-18 ischiapp | [**SOTD 20240118 Esecuzione by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2024/01/sotd-20240118.html?m=0) * Super Fiber ST1 Silvertip, 26x52x120mm, 106g * * * After: MilMil76 Figaro AS Gel EDT Lotion
+2024-01-19 ischiapp | [**SOTD 20240119 Esecuzione by IschiaPP @ Forio**](https://ischiapp.blogspot.com/2024/01/sotd-20240119.html?m=0) * Super Fiber ST1 Silvertip, 26x52x120mm, 106g * * * After: MilMil76 Figaro AS Gel EDT Lotion
+2024-06-09 MudAccording | [June 9, 2024 - TWO BITS!](https://imgur.com/a/rXlFZZw) photocontest - Money** (inspired by the “two bits” in the title of today’s challenge) FIRST BIT - AN INTERPLAY OF LEGACIES** Today's theme comes from [a song](https://en.wikipedia.org/wiki/Shave_and_a_Haircut) with African American roots. Also,
+2024-06-09 MudAccording | [June 9, 2024 - TWO BITS!](https://imgur.com/a/rXlFZZw) REPOST: u/tsrblke [warned me about this going poof](https://www.reddit.com/r/Wetshaving/comments/1dbmtn9/comment/l7vnxf5/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button) Theme: Money (inspired by the “tw
+2024-12-06 teeraymcfly | [December 6, 2024: 3/12](https://imgur.com/yjFZwN6) [The 12 Days of Shavesmas](https://imgur.com/a/12-days-of-shavesmas-ALYHpcE) 🎁 An advent calendar of new (to me) soap samples. Day 3:** Seville by Barrister and Mann. Figaro's finest. Seville is the first BaM soap I've tired and I'm thoroughly impr
+2025-09-15 Gerry7070 | [Shovelhead SOTD 15.09.25](https://imgur.com/gallery/n6H2KLf) Razor - Ever-Ready Shovelhead 1924. Blade- Gem SS (3). Lather -The Black Stuff Dublin Rose . Brush- Omega boar. Aftershave- Figaro Monsieur Bluice ASL.
+2026-06-11 Gerry7070 | [SOTD , - 11 June 2026](https://flic.kr/p/2sigJMU)** June soap challenge. Previous day total score +174 Nice fresh shave the diminutive Speick stick and ever fresh Monsieur Figaro Bluice aftershave .
+2026-10-06 Gerry7070 | [LG Day 6 , Shave and a Haircut. Barbershop Scents . - 6 October 2026](https://imgur.com/a/yH96QjS)** THEME ; Shave and a haircut I think I have this well covered here the RR American Barber is a deep barbershop scent to me very pleasant( thanks u/OutlawDan86), Figaro blue is bang on the money for m
+2026-11-07 Gerry7070 | [Adopted Acres Soap Co ,Dusty Leigh's Tonsorial Parlor 💈 - 7 November 2026](https://imgur.com/a/EAjaKQV)** Big thank you to u/Impressive_Donut114 for this smudge he sent me for the lather games but I wasn't able to fit in . The soap is a barbershop style soap from what I can find out , the soap uses
+
+== MATADOR in notes == 3
+2021-06-24 BZ-Brewing | June 24, 2021 - iGRUYE!** ROTY** Considering I&#39;ll be at a deserted island I would probably want to have something with a combo of freshness and warmth. Since Embrace was an attempt to reach across the pandemic and give a hug I think it is perfect to always have that comfort if I would be alone. 
+2021-07-01 djundjila | [**Freedom Shave**](https://imgur.com/a/CV5X3FL) Although I'll miss the hustle of the Lather Games, it felt good to just choose a soap and razor today without having to follow a theme and/or surprise challenge. Today I had two firsts, 1) I used my Swedish _Matador Razette_ head with an aluminium Gil
+2022-08-15 RedMosquitoMM | [Aug. 14, 2022](https://i.imgur.com/Bez9eXX.jpg)** **[August 2022 SOTD Photo Album](https://imgur.com/a/WLvZkgV)** `#GEMsOfWisdom` / `#RawHoggin` | Date  | Soap Before (g) | Soap After (g) | Usage (g) | Loading | | 8/1 | 235.5 | 232.5 | 3 | ◊ | | 8/2 | 232.5 | 228.0 | 4.5 | ◊ | | 8/3 | 228.0 | 227.0

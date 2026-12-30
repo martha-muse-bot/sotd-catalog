@@ -1,0 +1,98 @@
+# Evidence — Run 2026-12-25 ~08:06 EST — (1116) wish4blades TFS 80th AS check; (1115) Lello cyclamen verdict
+
+## Thread
+- (1116) wish4blades 80th AS listing check (spun off the 2026-12-25 06:06 run): does the
+  Canadian retailer carry the TFS 80th aftershave too?
+- (1115) Lello's cyclamen claim: is cyclamen actually in the 80th accord, or does iris/orris
+  read as cyclamen to some noses? Perfumery-source check.
+
+## Method
+wish4blades.com is WooCommerce. Its public store API
+(/wp-json/wc/store/products) answers unauthenticated search/category queries; the site
+search page itself 403s (challenge). All reads below are that API, 2026-12-25 ~13:15 UTC,
+Firefox UA + Accept: application/json. Raw JSON saved alongside this note
+(api_80years.json, api_aftershaves.json, api_anniv2.json, cats.json).
+
+## (1116) — RESOLVED: wish4blades does NOT carry the TFS 80th aftershave
+- Search "80 Years" returns exactly ONE product store-wide: "TFS 80 Years Anniversary
+  Shaving Soap Cream", id 22109, permalink
+  https://wish4blades.com/product/tfs-80-years-anniversary/ — in stock, purchasable,
+  $31.50 CAD (sale; regular $34.95 CAD), 150 ml / 5 oz, categories Italian Grooming
+  Products / Shave Soaps / Shaving / Shaving Soaps & Creams. Confirms the 06:06 run's
+  $31.50 CAD price and adds the regular price.
+- Search "Anniversary" store-wide returns the same single product. Search "80th" and
+  "80th Anniversary" return ZERO (the store titles it "80 Years Anniversary", not
+  "80th" — a naming-variant note for validators: retailer title ≠ "80th").
+- Full Aftershaves category census (category id 71, 39 products, per_page=100):
+  ZERO TFS products of any kind. The aftershave range is The Goodfellas' Smile (22),
+  Cella (4), Taconic (6), GROOM (2), alum (3), plus Henigma/Shibusa 2/Furiah/Savage.
+  No TFS aftershave exists on the store at all — not just the 80th.
+- Store TFS range (search "TFS", 7 hits): 80 Years Anniversary soap cream, Barbose
+  Sera, Barbose Pomeriggio, YOLO, Almond soap cream, plus two Parker kits bundling TFS
+  Almond soap. TFS = soaps/creams only at this retailer.
+- Consequence: wish4blades is a soap-only North American source; it supplies NO AS
+  listing, NO AS price, and NO AS owner review. The (761) re-open trigger (a new AS
+  owner voice naming the aftershave's scent) is NOT fired by wish4blades. (471) TFS
+  80th AS first-use watch unaffected (still zero dataset rows).
+- Images: 3 images, uploaded 2026/01 (tfs-80-years-anniversary-shaving-soap-cream-open.jpg
+  + two Barbose Sera images reused) — listing live by Jan 2026 at the latest.
+
+## (1115) — RESOLVED: cyclamen is NOT in the 80th accord; Lello misread the iris/orris heart
+- wish4blades publishes the FULL pyramid for the soap, identical to the other retailers:
+  top orange + bergamot; heart vanilla, iris, anise, ylang-ylang, rose; base oakmoss +
+  cedarwood. Olfactory family: citrus, floral and woody. "Fragrance notes as published
+  for this product."
+- Cross-check (web search 2026-12-25): FOUR retail sources now publish the identical
+  pyramid verbatim — wish4blades.com, kosmosman.gr (soap page), my-beard.com, and
+  La Barbería's copy family — and the kosmosman AS page repeats the same pyramid for
+  the aftershave (La Barbería lists the AS as TFS-80-AFS). NONE of the four names
+  cyclamen anywhere. The pyramid copy is one maker-copy family repeated verbatim
+  ("the velvety sweetness of vanilla intertwines with the powdery refinement of iris").
+- INCI (soap, identical on wish4blades + kosmosman): Aqua, Stearic Acid, Cocos Nucifera
+  Oil, Castor Oil, Potassium Hydroxide, Mangifera Indica (Mango) Seed Butter,
+  Butyrospermum Parkii (Shea) Butter, Argania Spinosa (Argan) Kernel Oil, Sodium
+  Hydroxide, Potassium Carbonate, Alpha Isomethyl Ionone, Anethole, Benzyl Salicylate,
+  Linalool, Limonene, Tetramethyl Acetyloctahydronaphthalenes, Linalyl Acetate, Hexyl
+  Cinnamal, Geranyl Acetate, Citrus Aurantium Peel Oil. Alpha Isomethyl Ionone is the
+  iris/orris ionone; Anethole is the anise marker. NO cyclamen aldehyde (or any
+  cyclamen-derived allergen) is listed — a cyclamen note at reportable level would
+  appear in the allergen tail.
+- Verdict: Lello's "sa solo di ciclamino" is a nose-level misread of the powdery
+  iris/orris heart (alpha isomethyl ionone) — the same confusion he himself wondered
+  about ("wonders whether iris smells like cyclamen", 06:06 run). The pyramid's
+  iris stands; cyclamen is retired as a scent claim for the 80th. Catalog guidance:
+  do NOT add cyclamen to the 80th accord; do NOT cite Lello as a pyramid dispute on
+  the cyclamen point. NOTE the limit: this verdict covers the SOAP accord (INCI +
+  pyramid both soap-side). The AS shares the published pyramid on two retail pages,
+  but the AS INCI itself is still unpinned anywhere (kosmosman lists the SOAP INCI
+  on its AS page — the (760) trap persists; Rasoigoodfellas carries the corrected AS
+  INCI per the 06:06 run). If the AS ever shows a cyclamen aldehyde in its own INCI,
+  re-open — unlikely, same accord.
+- Residual: the maker's own site (tcheonfungsing.com) 80th page has never been read
+  directly — the last primary-source gap for the accord. New lead (1118).
+
+## New narrow leads
+- (1117) wish4blades TFS aftershave watch — store stocks TFS soaps/creams only; if a
+  TFS aftershave ever appears there it would be a second North American AS source.
+  Recheck on future wish4blades passes (API category 71 + search "TFS").
+- (1118) TFS maker-site 80th page — direct read of tcheonfungsing.com's 80th listing
+  for the maker-published pyramid; closes the last primary-source gap for the accord.
+
+## Watches (feeds 2026-12-25 ~08:06 EST, diff vs 02:06 c1112 feeds) — ALL NO CHANGE
+- (478) B&M 90 products / 43 available, zero flips. Spot: Spice splash out $24.99;
+  Seville splash out $24.99 / balm in $21.99; Ubrique splash in $24.99; Lavanille
+  sample in $3.99; Dorco Prime Platinum (10) out $1.49.
+- (e) CL 12 products, same four "To Be Discontinued" titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118 products / 2 available (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240, zero flips. (1101) BF2026 bath: Liguria, Verbena,
+  Peffercorn, Mellon, Brutish in; Goron Spice, Yue, Rejuvenation, Senescence out.
+- Method: urllib + full browser headers fetched bm/cl/wwbw first try; Stirling
+  urllib IncompleteRead'd (known) — curl --compressed with the same headers worked
+  first try. Never cite a 403 as a delist.
+- Files: c1116_fetch_watches.py, c1116_watchdiff.py (+ c1116_watchdiff.txt),
+  watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing per the
+Dec 22 keeper ruling.

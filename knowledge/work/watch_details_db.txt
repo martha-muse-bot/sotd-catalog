@@ -1,0 +1,45 @@
+== B&M ==
+balm census: 10 | avail: ['bay-rum-aftershave-balm', 'cheshire-aftershave-balm', 'seville-aftershave-balm', 'spice-aftershave-balm', 'unscented-aftershave-balm', 'waves-aftershave-balm']
+ sessions: sessions-series-aftershave-splash-kanno SOLD OUT ['24.99']
+ sessions: sessions-series-aftershave-splash-king avail ['24.99']
+ sessions: sessions-series-aftershave-splash-two-walters avail ['24.99']
+ sessions: sessions-series-aftershave-splash-waits avail ['24.99']
+ sessions: sessions-series-shaving-soap-kanno SOLD OUT ['27.49']
+ sessions: sessions-series-shaving-soap-king SOLD OUT ['27.49']
+ sessions: sessions-series-shaving-soap-two-walters SOLD OUT ['27.49']
+ sessions: sessions-series-shaving-soap-waits SOLD OUT ['27.49']
+Hua body-level mentions: 12
+newest created: 2026-10-16T13:13:41-04:00
+bulk updated_at sample: 2026-11-21T22:07:34-05:00
+== CL wind-down ==
+ TBD: Envoi Eau de Toilette - To Be Discontinued avail ['4.00', '70.00']
+ TBD: Can't Stand the Rain Eau de Toilette - To Be Discontinued avail ['4.00', '70.00']
+ TBD: Sunrise on LaSalle Eau de Toilette - To Be Discontinued avail ['4.00', '70.00']
+ TBD: Admiral Eau de Toilette - To Be Discontinued avail ['4.00', '70.00']
+CL total: 12
+== Black Ship ==
+ final-voyage: the-final-shave-station-bundle avail ['22.99', '39.99']
+ final-voyage: final-voyage-collectors-set avail ['99.99']
+latest created: 2026-06-14T16:04:33-04:00
+== Battle Brothers ==
+ watch: double-edge-razor-blades | Double Edge Razor Blades - Non US avail ['16.20']
+total products: 11 | any 'sister' in catalog: False
+== HoM ==
+Tusk variants: 19 | avail: ['Alive', 'Beloved', 'Everett', 'Hygge', 'Indigo', 'Kryptonite v2', 'Mull', 'Rumble', 'Santa Noir', 'Shire 2', 'Snippid', 'Sonder', 'Tobacconist', 'Uitwaaien', 'Voices', 'You & I (Will Die)', 'Z (unscented)']
+ sonder-soap: avail
+ sonder-splash: ABSENT
+ sonder-aftershave-balm-with-pump: ABSENT
+ kryptonite-shaving-soap: avail
+ kryptonite-2-aftershave-splash: avail
+ mull-shaving-soap: SOLD OUT
+ mull-aftershave-splash: SOLD OUT
+ mull-perfume: SOLD OUT
+Snippid brushes: 0 avail: []
+HoM bulk updated_at: 2026-11-21T22:08:41-05:00
+== Naked Armor ==
+ barrister-and-mann-figarose-aftershave-splash: avail ['27.00']
+ barrister-and-mann-figarose-shaving-soap-omnibus-base: SOLD OUT
+ barrister-and-mann-samhain-aftershave-splash: SOLD OUT
+B&M Hand & Body listings: 11
+== Maggard ==
+B&M balm census: 10 | avail: ['barrister-and-mann-bay-rum-aftershave-balm-3-75oz', 'barrister-and-mann-cheshire-aftershave-balm-3-75oz', 'barrister-and-mann-seville-aftershave-balm-3-75oz']

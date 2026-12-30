@@ -1,0 +1,36 @@
+Watch diff — et (2026-11-25 ~19:06) -> eu (2026-11-25 ~21:06)
+All stores et -> eu (both full sets).
+
+== B&M (et->eu) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (et->eu) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (et->eu) ==  old 63/54 avail  ->  new 72/64 avail
+  NEW: beard-brush-oil-duo-the-final-christmas-voyage | Beard Brush & Oil Duo | The Final Christmas Voyage | created 2026-11-25T21:43:55-05:00 | published 2026-11-25T21:47:15-05:00 | avail True | $34.99
+  NEW: beard-brush | Beard Brush | created 2019-12-06T23:47:08-05:00 | published 2026-11-25T21:39:47-05:00 | avail True | $25.00
+  NEW: scallywag-beard-butter | Scallywag Beard butter | created 2022-10-14T17:02:12-04:00 | published 2026-11-25T21:39:11-05:00 | avail True | $24.99
+  NEW: captains-reserve-beard-oil | Captain's Reserve beard oil | created 2017-10-15T13:49:31-04:00 | published 2026-11-25T21:37:57-05:00 | avail True | $18.00
+  NEW: captain-s-reserve-beard-butter | Captain’s Reserve Beard butter | created 2021-10-09T09:24:40-04:00 | published 2026-11-25T21:37:52-05:00 | avail True | $24.99
+  NEW: davy-jones-beard-oil | Davy jones Beard oil | created 2017-10-15T13:48:39-04:00 | published 2026-11-25T21:23:27-05:00 | avail True | $18.00
+  NEW: mens-essentials-captains-arsenal-premium-shaving-gift-set | Captain's Arsenal Premium Wet Shaving Kit | Men's Essentials | created 2026-11-18T19:36:03-05:00 | published 2026-11-25T21:12:36-05:00 | avail True | $64.99
+  NEW: mens-essentials-shaving-kit-final-voyage | Men's Essentials Ceramic Mug Shaving Kit | Final Voyage | created 2026-11-18T19:36:00-05:00 | published 2026-11-25T20:55:29-05:00 | avail True | $39.99
+  NEW: the-buccaneers-shaving-ritual-melamine-bowl-gift-set | The Buccaneer's Shaving Ritual | Melamine Bowl Gift Set | created 2026-11-20T22:26:45-05:00 | published 2026-11-25T20:32:01-05:00 | avail True | $49.99
+  AVAIL FLIPS: black-tide-beard-oil False->True
+
+== Battle Brothers (et->eu) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (et->eu) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (et->eu) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (et->eu) ==  old 1302/632 avail  ->  new 1302/631 avail
+  AVAIL FLIPS: thiers-issard-le-grelot-straight-razor-6-8-kingwood-straight-razor True->False
+
+== Maggard (et->eu) ==  old 3132/2482 avail  ->  new 3132/2482 avail
+  NO CHANGE
+

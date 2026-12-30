@@ -1,0 +1,133 @@
+knot entries: 47
+KNOT knot/ap-shave-co-cashmere | verified | AP Shave Co | Cashmere Synthetic Knot
+KNOT knot/ap-shave-co-g5a | verified | AP Shave Co | G5A SHD Premium Synthetic Knot
+KNOT knot/ap-shave-co-g5b | verified | AP Shave Co | G5B Premium Synthetic Knot
+KNOT knot/ap-shave-co-g5c | verified | AP Shave Co | G5C Premium Synthetic Knot
+KNOT knot/ap-shave-co-gelousy | verified | AP Shave Co | Gelousy SHD Badger Knot
+KNOT knot/ap-shave-co-mig | verified | AP Shave Co | MiG Premium Synthetic Knot
+KNOT knot/ap-shave-co-pure-bliss | verified | AP Shave Co | Pure Bliss SHD Premium Synthetic Knot
+KNOT knot/ap-shave-co-silksmoke | verified | AP Shave Co | SilkSmoke Synthetic Knot
+KNOT knot/ap-shave-co-synbad | verified | AP Shave Co | SynBad Synthetic Knot
+KNOT knot/chisel-and-hound-fanchurian | verified | Chisel & Hound | Fanchurian Badger Knot
+KNOT knot/chisel-and-hound-fanchurian-v1 | verified | Chisel & Hound | Fanchurian v1
+KNOT knot/chisel-and-hound-fanchurian-v10 | verified | Chisel & Hound | Fanchurian v10
+KNOT knot/chisel-and-hound-fanchurian-v11 | verified | Chisel & Hound | Fanchurian v11
+KNOT knot/chisel-and-hound-fanchurian-v12 | verified | Chisel & Hound | Fanchurian v12
+KNOT knot/chisel-and-hound-fanchurian-v13 | verified | Chisel & Hound | Fanchurian v13
+KNOT knot/chisel-and-hound-fanchurian-v14 | verified | Chisel & Hound | Fanchurian v14
+KNOT knot/chisel-and-hound-fanchurian-v15 | verified | Chisel & Hound | Fanchurian v15
+KNOT knot/chisel-and-hound-fanchurian-v16 | verified | Chisel & Hound | Fanchurian v16
+KNOT knot/chisel-and-hound-fanchurian-v17 | verified | Chisel & Hound | Fanchurian v17
+KNOT knot/chisel-and-hound-fanchurian-v18 | verified | Chisel & Hound | Fanchurian v18
+KNOT knot/chisel-and-hound-fanchurian-v19 | verified | Chisel & Hound | Fanchurian v19
+KNOT knot/chisel-and-hound-fanchurian-v2 | verified | Chisel & Hound | Fanchurian v2
+KNOT knot/chisel-and-hound-fanchurian-v20 | verified | Chisel & Hound | Fanchurian v20
+KNOT knot/chisel-and-hound-fanchurian-v21 | verified | Chisel & Hound | Fanchurian v21
+KNOT knot/chisel-and-hound-fanchurian-v22 | verified | Chisel & Hound | Fanchurian v22
+KNOT knot/chisel-and-hound-fanchurian-v23 | verified | Chisel & Hound | Fanchurian v23
+KNOT knot/chisel-and-hound-fanchurian-v24 | verified | Chisel & Hound | Fanchurian v24
+KNOT knot/chisel-and-hound-fanchurian-v25 | verified | Chisel & Hound | Fanchurian v25
+KNOT knot/chisel-and-hound-fanchurian-v26 | verified | Chisel & Hound | Fanchurian v26
+KNOT knot/chisel-and-hound-fanchurian-v27 | verified | Chisel & Hound | Fanchurian v27
+KNOT knot/chisel-and-hound-fanchurian-v28 | verified | Chisel & Hound | Fanchurian v28
+KNOT knot/chisel-and-hound-fanchurian-v29 | verified | Chisel & Hound | Fanchurian v29
+KNOT knot/chisel-and-hound-fanchurian-v3 | verified | Chisel & Hound | Fanchurian v3
+KNOT knot/chisel-and-hound-fanchurian-v30 | verified | Chisel & Hound | Fanchurian v30
+KNOT knot/chisel-and-hound-fanchurian-v31 | verified | Chisel & Hound | Fanchurian v31
+KNOT knot/chisel-and-hound-fanchurian-v5 | verified | Chisel & Hound | Fanchurian v5
+KNOT knot/chisel-and-hound-fanchurian-v6 | verified | Chisel & Hound | Fanchurian v6
+KNOT knot/chisel-and-hound-fanchurian-v7 | verified | Chisel & Hound | Fanchurian v7
+KNOT knot/chisel-and-hound-fanchurian-v8 | verified | Chisel & Hound | Fanchurian v8
+KNOT knot/chisel-and-hound-fanchurian-v9 | verified | Chisel & Hound | Fanchurian v9
+KNOT knot/maggard-razors-black-and-white-synthetic-knot | verified | Maggard Razors | Black and White Synthetic Knot
+KNOT knot/maggard-razors-shd-two-band-badger-knot | verified | Maggard Razors | SHD Two Band Badger Knot
+KNOT knot/maggard-razors-two-band-badger-knot | verified | Maggard Razors | Two Band Badger Knot
+KNOT knot/muhle-silvertip-fibre | verified | Mühle | Silvertip Fibre (STF) Knot
+KNOT knot/ap-shave-co-apluxury | verified | AP Shave Co | APLuxury Mixed Badger/Boar Knot
+KNOT knot/oumo-super-fiber-st-2 | verified | Oumo | Super Fiber ST-2 Synthetic Knot
+KNOT knot/oumo-super-fiber-st-1 | verified | Oumo | Super Fiber ST-1 Synthetic Knot
+brush entries: 8755
+BRUSH HIT unverified/brush/rad-dinosaur-creations-26mm-manchuridon-cupcake-destroyer-of-worlds | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations 26mm Manchuridon "Cupcake, Destroyer of Worlds"', 'Rad Dinosaur Creations - 26mm Manchuridon "Cupcake, Destroyer of Worlds"', 'Rad Dinosaur Creations - "Cupcake, Destroyer of Worlds" 26mm Manchuridon']
+  attestation uses: 6 authors: 1 years: [2026]
+  evidence: [('external-catalog', None), ('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)', 'L0 pre-validation collapse 2026-10-28: folded duplicate cluster unverified/brush/rad-dinosaur-creations-cupcake-destroyer-of-worlds-26mm-manchuridon into this entry']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-canyon-manchuridon | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Canyon - Manchuridon']
+  attestation uses: 1 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-27: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-canyon-manchuridon-badger | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations Canyon /  Manchuridon Badger', 'Rad Dinosaur Creations - Canyon Manchuridon Badger']
+  attestation uses: 2 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-chathogany-manchuridon | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Chathogany/Manchuridon']
+  attestation uses: 1 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-chathogany-manchuridon-badger | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Chathogany - Manchuridon Badger', 'Rad Dinosaur Creations - Chathogany Manchuridon Badger', 'Rad Dinosaur Creations  Chathogany Manchuridon Badger', 'Rad Dinosaur Creations  - Chathogany Manchuridon Badger']
+  attestation uses: 6 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-custom-26mm-manchuridon | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations custom 26mm Manchuridon']
+  attestation uses: 25 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-iss-special-26mm-manchuridon-badger | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger', 'Rad Dinosaur Creations  ~ISS Special~26mm Manchuridon Badger']
+  attestation uses: 9 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-nebuloyalty-munchuridon | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Nebuloyalty Munchuridon']
+  attestation uses: 1 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-27: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-nebuloyalty-munchuridon-badger | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger']
+  attestation uses: 1 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-spalted-bruise-26mm-manchuridon-two-band-badger-knot | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Spalted Bruise - 26mm Manchuridon Two Band Badger Knot']
+  attestation uses: 2 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-trench-line-manchuridon-two-band-26mm-badger | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations "Trench Line" - Manchuridon Two Band 26mm Badger']
+  attestation uses: 7 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-unicorn-26mm-rad-dino-manchuridon | corroborated | Rad Dinosaur Creations | Manchuridon
+  aliases: ['Rad Dinosaur Creations - Unicorn - 26mm Rad Dino Manchuridon']
+  attestation uses: 9 authors: 1 years: [2026]
+  evidence: [('external-catalog', None)]
+  decisions: ['corroborated 2026-10-21: identity resolved by nmrs/sotd-pipeline (correct_matches)']
+  match_notes: 
+BRUSH HIT brush/chisel-hound-5664rc-tropical-hive2 | verified | Chisel & Hound | 5664RC Tropical Hive2
+  aliases: ['Chisel & Hound - Tropical Hive2 5664RC  - 26mm RDC 2Band Tester', 'Chisel & Hound - Tropical Hive2 5664RC  - 26mm Rad Dino Manchuridon Tester']
+  attestation uses: 2 authors: 1 years: [2026]
+  evidence: [('store-product-page', 'https://chiselandhound.com/products/5664')]
+  decisions: ['bulk harvest: Chisel & Hound — promoted from unverified/brush/chisel-hound-tropical-hive2-5664rc-26mm-rdc-2band-tester on 2026-10-20']
+  match_notes: 
+BRUSH HIT unverified/brush/rad-dinosaur-creations-riverbend-walnut-w-manchuridon | unverified | Rad Dinosaur Creations | None
+  aliases: ['Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon']
+  attestation uses: 21 authors: 1 years: [2026]
+  evidence: []
+  decisions: ["rejected_alias 2026-12-10 candidate Q006847 ['Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon'] (21 uses, 1 authors): Rad Dinosaur Creations Riverbend Walnut handle with Manchuridon (RDC house badger knot, established product_aliases.md:4597/hardware_lore.md:6069), not proposed AP Shave Co G5B synthetic knot. Created unverified/brush/rad-dinosaur-creations-riverbend-walnut-w-manchuridon with new queue item Q064827."]
+  match_notes: Candidate-alias cluster Q006847 rejected 2026-12-10: Rad Dinosaur Creations Riverbend Walnut handle with Manchuridon (RDC house badger knot, established product_aliases.md:4597/hardware_lore.md:6069), not proposed AP Shave Co G5B synthetic knot.

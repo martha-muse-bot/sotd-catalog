@@ -1,0 +1,27 @@
+total rows: 242991
+keys sample: ['author', 'comment_id', 'created_utc', 'thread_id', 'thread_title', 'thread_date', 'razor', 'blade', 'blade_uses', 'brush', 'soap', 'preshave', 'aftershave', 'fragrance', 'bowl', 'rating', 'notes', 'other']
+black-mag rows (any field): 150
+authors: [('EavestheGiant', 83), ('brokenjaw622', 15), ('ET_Torment', 13), ('benjammin_t_g', 7), ('loudmusicboy', 4), ('wonkynonce', 3), ('PhilosphicalZombie', 3), ('Nex_renegade', 2), ('djundjila', 2), ('Teufelskraft', 2)]
+fields: Counter({'brush': 116, 'notes': 25, 'soap': 9, 'aftershave': 3, 'razor': 2})
+distinct brush strings: 21
+  56x  'Wild West Dreamsicle 24mm black mag'
+  18x  'Wildwest Creamsicle 26mm Black Mag'
+  15x  'Dogwood Handcrafts Pink And Black Maggard 26mm SHD Fan'
+  4x  'Wild West Dreamsicle 24mm Black mag'
+  3x  'Dogwood Lavaflow w/ 30mm Black Mag'
+  2x  'Dogwood Lavaflow w/ 30mm BlackMag synth'
+  2x  'Dogwood Lavaflow w/ 28mm Black Mag synth'
+  2x  'Wild West dreamsicle 24 mm black mag'
+  2x  'Standard Black Maggard Synthetic'
+  1x  'Custom Brass Black Mag'
+  1x  'Black Mag Synthetic'
+  1x  'Dogwood Lava Flow w/ 30mm Black Mag'
+  1x  'Dogwood Lavaflow w/ 30mm Black Mag synth'
+  1x  'Dogwood Lava Flow w/ 30mm BlackMag'
+  1x  'Grizzly Bay 26mm Black mag'
+  1x  '30mm black Maggard synth in a Dogwood LavaFlow handle'
+  1x  'Dogwood Lavaflow w/ 30mm black Maggard synth'
+  1x  'Grizzly Bay Black Mag'
+  1x  'Black Maggard Synthetic'
+  1x  'Dogwood LavaFlow w/ 28mm BlackMag synth'
+  1x  'Wildwest Brushworks Creamsicle - 24mm black mag'

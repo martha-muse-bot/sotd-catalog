@@ -1,0 +1,97 @@
+# (c4-narrow-251) Moon Soaps cream-string census — plain-text vs TTS-label "soap" forms
+Run 2026-11-22 ~09:06 CST. Scripts: c251_moon_census.py (first pass, flawed
+'substring soap' filter — superseded); c251_verify.py (exact 246 method +
+TTS/plain split). Output: c251_verify_out.txt. Dataset: sotd_2016–2026_full.json,
+241,528 rows, max thread_date 2026-11-20 at census time; RE-VERIFIED mid-run
+on 241,569 rows (max 2026-11-21, +41-row pull landed during the run) — all
+counts unchanged, zero new Moon strings in the 41 new rows.
+
+## Question
+The 246 census counted 46 Amaretto Speciale + 4 Tobacco Flower = 50
+literal-'soap' rows routing to the two verified Moon Soaps cream entries, and
+described them as "TTS-label + community loose usage". (251) asks: how many
+are plain-text poster-typed "soap" forms (not TTS-label forms)?
+
+## Method
+Reproduced c246_audit.py exactly: norm() strips markdown links to their text,
+strips URLs, non-alnum -> space; is_soap_alias() = product_type=soap in the
+alias, or alias ends "- soap", or contains "shaving/shave soap"; exact
+normalized match of poster soap-field strings against the entries' literal-
+'soap' aliases (catalog.db, verified entries
+soap/moon-soaps-amaretto-speciale-shaving-cream-6oz and
+soap/moon-soaps-tobacco-flower-shaving-cream-6oz). TTS = raw string is a
+bracketed markdown link to trythatsoap.com; plain = everything else matching.
+
+## Finding 1 — the 246 "46" is a double-count; the true count is 23 (50 -> 27)
+Re-running the exact 246 code reproduces 46 for Amaretto and 4 for Tobacco
+Flower. The 46 is an artifact of c246_audit.py's alias_to_entry construction:
+both of Amaretto's normalized literal-'soap' keys map to the entry TWICE
+(the TTS alias and the plain alias normalize to the same key
+"moon soaps amaretto speciale soap"; the two "Amaretto - Soap" spellings
+collapse to "moon soaps amaretto soap"), and the counting loop increments
+once per list element. Every Amaretto row was counted twice: 23 x 2 = 46.
+Tobacco Flower's key maps once, so its 4 is correct. CORRECTED totals:
+Amaretto 23, Tobacco Flower 4, combined 27 (not 50). The 246 verdict is
+unaffected (no soap sibling owed); only the count is corrected. Method note
+for future censuses: dedupe alias_to_entry values (set, not list) before
+counting — two raw aliases normalizing to one key must not double-count.
+CORRECTION EXTENDED (same re-run, all 8 targets): Catie's Revolution ALSO
+double-counts — its plain aliases collapse to 'catie s bubbles revolution
+soap' (mapped twice) while its TTS alias normalizes to a DIFFERENT key,
+'catie 39 s bubbles revolution soap' (the HTML entity &#39; survives norm()
+as the digits "39", since [^a-z0-9] keeps digits — a second method note:
+entity-encoded aliases never merge with their plain equivalents under this
+norm). Catie's: 14 -> 10 true (4 plain rows doubled + 6 TTS rows). All other
+246 entries reproduce exactly (Speick 4, Oatcake 14, Nuavia Verde 16, Rossa
+2, Nera 4). CORRECTED 246 reverse-direction total: 104 -> 77.
+
+## Finding 2 — YES, plain poster-typed "soap" strings exist (11 rows, 6 authors)
+Amaretto Speciale (23 rows): TTS 13 / plain 10.
+- TTS (13x): '[Moon Soaps - Amaretto Speciale - Soap](https://trythatsoap.com/collection/2257/?product_type=soap)'
+  Authors: DoctorRotor 2, intertextonics 7, SamIAmShepard 2, Tetriside 2.
+  Years: 2020: 1, 2021: 6, 2022: 6.
+- Plain (10x): 'Moon Soaps - Amaretto Speciale - Soap' 7x; 'Moon Soaps - Amaretto  - Soap' 1x;
+  'Moon Soaps - Amaretto - Soap' 1x; 'Moon Soaps Amaretto Speciale soap' 1x.
+  Authors: intertextonics 2, SamIAmShepard 4, ValhallaRecon 1, snoo-ting 2, plathrop01 1.
+  Years: 2023: 1, 2024: 3, 2025: 3, 2026: 3.
+Tobacco Flower (4 rows): TTS 3 / plain 1.
+- TTS (3x): '[Moon Soaps - Tobacco Flower - Soap](https://trythatsoap.com/collection/2670/?product_type=soap)'
+  (Tetriside 1, intertextonics 2; all 2022).
+- Plain (1x): 'Moon Soaps - Tobacco Flower - Soap' (sahenders, 2023-09-26).
+Combined: 27 rows = 16 TTS + 11 plain. No exact-duplicate (date, author, string)
+groups in either set.
+
+## Finding 3 — clean era split: TTS 2020–2022, plain 2023–2026
+ALL 16 TTS rows are 2020–2022; ALL 11 plain rows are 2023–2026. Posters
+stopped pasting TTS links after 2022 but KEPT calling the creams "soap" in
+their own words. The loose-"soap" usage is poster-driven and current, not a
+dead TTS artifact — the soap aliases stay on the cream entries as routing
+aliases, and the loose usage is documented in the B&B 2019 Amaretto review
+("this particular product is a cream" while calling it a soap throughout).
+
+## Finding 4 — three further plain "soap" strings NOT on the entries
+- '[Moon Soap - Amaretto Speciale](https://www.moonsoaps.com/shave-soap/amaretto)'
+  (pencilneckgeekster, 2020-08-28) — a markdown link to the MAKER's own page.
+  Note: the maker's own URL files the cream under /shave-soap/ — the maker
+  itself labels the line "shaving soap" in its URL structure while the
+  product page calls it a cream. Corroborates the loose-usage reading.
+- 'Moon Soaps - Amaretto Especiale - Soap' (unitedstatesghost, 2023-07-03) —
+  "Especiale" misspelling + soap; the entry carries no "Especiale" alias at
+  all (bare 'Moon Soaps Amaretto Especiale' 1x also unaliased). Validator
+  alias-harvest candidates.
+- 'Moon Soap Amaretto Speciale.' (USCryptocyber, 2023-07-11).
+- FALSE POSITIVE excluded: the long Henry et Victoria - Amande row
+  (SamIAmShepard, 2024-06-01) pastes review prose into the soap field; the
+  "Moon Soaps Amaretto Speciale" mention is inside the prose, not the product
+  string. Never count prose mentions as product strings.
+
+## Catalog consequences
+- (246) verdict STANDS: no soap sibling owed for either scent; soap aliases
+  stay as routing aliases on the cream entries.
+- (246) count CORRECTED: Amaretto 46 -> 23; combined 50 -> 27. The 104-row
+  reverse-direction total in 246 is likewise overstated (Amaretto's
+  double-count + Catie's Revolution 14 -> 10); corrected reverse total = 77.
+  The other six entries' counts are unaffected (their keys map once —
+  spot-checked: Tobacco Flower 4 reproduces exactly).
+- Validator alias-harvest candidates: 'Moon Soaps - Amaretto Especiale - Soap',
+  'Moon Soaps Amaretto Especiale' (misspelling pair, 1 row each).

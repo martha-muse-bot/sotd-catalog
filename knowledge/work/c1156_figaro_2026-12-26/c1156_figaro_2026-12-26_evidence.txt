@@ -1,0 +1,67 @@
+# Evidence note — learner run 2026-12-26 ~21:06 CST (c1156)
+## Thread: backlog (1012) makeup.es shea-butter Figaro foam — is it NextGen? + (1013) Aloe Vera second retailer
+## Plus standing watches (478)/(1155)/(756)/(e)/(1092)/(1137)/(1138)
+
+## 1. (1012) VERDICT: NOT established as NextGen — the Dec 22 "very likely NextGen" hypothesis is DOWNGRADED; the ≤ Mar 2026 first-listing bracket is RETIRED [catalog]
+### 1a. Wayback snapshot of the makeup.es Figaro brand page — Apr 17, 2024 (live-browser read, 2026-12-26 ~21:12 CST)
+URL: https://web.archive.org/web/20240417221554/https://makeup.es/brand/1371677/
+- Exactly 1 Figaro product listed ("1 productos"; filters "Figaro (1)", "Espuma de afeitar (1)", "Afeitado (1)").
+- Product: "Espuma de afeitar con manteca de karité" / "Figaro Shaving Foam Regular Shave", 5 stars, 0 reviews, price rendered "2.8 €0 €" (visible price 2.8 €; the trailing "0 €" unexplained in the archived rendering — report as shown, do not interpret).
+- "COMPRAR" button shown. No ingredient list or product description on the listing page. No link clicked.
+- The shea-butter foam was therefore listed on makeup.es NO LATER THAN Apr 17, 2024 — ~2 years before NextGen's known retail listing (~May 2026, Moreno page date) and ~2 years before the Mar 2026 makeup.es crawl (€2.89) that the Dec 22 run cited.
+- Price drift on the same listing: €2.80 (Apr 2024) → €2.89 (Mar 2026 crawl). Same product, stable listing.
+
+### 1b. "Regular Shave" is a Classic-era name, not a NextGen marker
+- EU Safety Gate, week 30 report 2022 (notified by Lithuania), via recallarchive.com/barcode/8003510005284 (fetched live 2026-12-27 03:10 UTC): "Shaving foam – Figaro 'FIGARO Shaving Foam Regular Shave Classic'", Serious risk / Chemical, No recall from consumers, 29 Jul 2022.
+- So "Regular Shave" + "Classic" was the product's retail name in 2022 — before NextGen existed in any known listing. "Regular Shave" is a LINE name (Regular Shave Classic / presumably Regular Shave + other qualifiers), never a NextGen identifier.
+- Consequence: the makeup.es product name gives NO variant information at all; only its descriptor "con manteca de karité" speaks, and see 1c for why that cannot distinguish either.
+
+### 1c. Why the shea descriptor cannot identify the variant: Classic's INCI is still unknown
+- Moreno's Classic page lists NO INCI (verified live 2026-12-26: full-page fetch, zero "INCI"/"Ingredients" string; zero shea/karité/butyrospermum hits in the HTML).
+- The 2016 GeekHub Argan INCI (firsthand) has Argania Spinosa Kernel Oil, no shea. NextGen INCI (Moreno, re-verified live 2026-12-26 from the page HTML) has Butyrospermum Parkii Butter + Limonene + Citrus Aurantium Peel Oil.
+- Classic may or may not contain shea butter — no source pins it. If Classic contains shea, makeup.es's descriptor is satisfied by Classic and the listing is simply the Classic foam. If it does not, the listing is a pre-NextGen shea foam (or NextGen launched far earlier than the Moreno bracket). All three readings are live; none is established.
+- The Dec 22 run's reasoning ("shea butter is NextGen's signature; no other Figaro foam carries it") is UNSOUND as stated: it assumed Classic lacks shea, which was never sourced. Corrected: shea is NextGen's MARKETED key ingredient; whether it is unique to NextGen among the foam variants is UNPINNED.
+
+### 1d. What DID corroborate this run (second retailer, but for "NEXT" ≠ makeup.es)
+- brandss.com.py (Paraguay retailer, WooCommerce shop; search-index crawls 75–168 days ago, i.e. ~Jul–Oct 2026): "ESPUMA DE AFEITAR MIRATO FIGARO NEXT 400ML ... FIGARO NEXT Es el producto ideal para un afeitado cómodo y eficaz. Enriquecida con manteca de karité, proporciona un afeitado ..." — $6.00, listed alongside ARGÁN and MENTOL variants (no Classic/Sensitive/Aloe Vera there).
+- This independently ties the shea-butter foam to the "NEXT" name in retail — but it does NOT touch the makeup.es product, whose name is "Regular Shave", not "NEXT". It firms the NextGen = shea foam identity at the product level (Moreno "NextGen" + brandss "NEXT" are the same shea foam) while leaving the makeup.es listing unpinned.
+- Note the retailer styling "MIRATO FIGARO" (parent group as brand prefix) — same pattern as makeup's "Mil Mil Figaro Shaving Foam". Do not read "Mirato" as a separate brand.
+
+### 1e. EAN hunt (1015, partial advance)
+- Classic EAN PINNED: 8003510005284 = "FIGARO Shaving Foam Regular Shave Classic" (EU Safety Gate 2022, §1b). First Figaro foam EAN on file.
+- Moreno JSON-LD carries NO gtin/ean/barcode/sku for either product (parsed live 2026-12-26: Product nodes for NextGen and Classic have name/url/description/offers only). NextGen / Argan / Menthol / Sensitive EANs still unpinned.
+- makeup.es product-page INCI/EAN still unreached: makeup.es returns HTTP 202 empty body from this sandbox (bot challenge); Wayback has NO 2026 captures of the brand page (availability API: closest snapshot is the 2024-04-17 one used above; CDX brand query returned genuine `[]` for from=2026); CDX wildcard queries flapped (HTTP 000 / empty reply) all evening. Remaining routes: live-browser click-through on makeup.es, or Makeup sitemap/API (new lead 1158).
+
+### 1f. (1012) disposition
+- RESOLVED as a verdict, NOT as a confirmation: the makeup.es shea-butter foam is NOT established as NextGen; its variant is UNPINNED; the Dec 22 "≤ Mar 2026 first NextGen listing" bracket is RETIRED (the listing predates NextGen's known window by ~2 years and the name ties to Classic-era usage).
+- Catalog consequence: do NOT cite makeup.es as a NextGen listing; do NOT date NextGen's launch from it. NextGen's launch bracket reverts to "listed by ~May 2026" (Moreno page date, lead-grade). The makeup.es listing is evidence of a shea-described "Regular Shave" foam on sale since at least Apr 2024 — a fact in its own right, filed here.
+- Residual routes spun off as new narrow leads: (1156) NextGen EAN hunt; (1157) Classic foam INCI (does Classic contain shea?); (1158) makeup.es product-page URL + INCI/EAN.
+
+## 2. (1013) Aloe Vera foam — RECHECKED, still open (no second retailer)
+- Two search rounds (2026-12-26 ~21:06 CST): no retailer lists a Figaro Aloe Vera foam. Still only wiki-brand (AI-directory grade, "Classic, Aloe Vera, Next Gen and a version for sensitive skin").
+- WorkRigPro's "Figaro Foaming Shaving Cream with Aloe Vera" page is AI content-farm copy (generic variant list, no price/SKU/retailer) — explicitly NOT a retailer attestation; do not cite it as one.
+- hairmaker.gr (Greek retailer) lists Figaro Menthol 400ml only. Vico Food Box lists one generic "Figaro Shaving Foam - 400 ml" (HH001, €2.69, 3-in-1 copy) — variant-indeterminate, same as Dec 22.
+- Stays open.
+
+## 3. Watches (feeds in watches/; diff c1156_watchdiff.py/.txt)
+- (478)/(1155) B&M: 98 products, 58 any-avail, 56 all-avail — ZERO flips vs the 19:06 run. The 15 zero-stock-continue legacy products stay orderable with no stock arrival; no new flips; no store copy explaining the program. Watch handles unchanged (Spice splash out $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99). Shared updated_at moved to 2026-12-26T22:09:05-05:00 — minute-scale bulk touch continues (consistent with the 19:06 cadence correction; never read it as a product edit).
+- (e) CL: 12 products, 12 any-avail — ZERO flips. Same four TBD titles, all variants available:true, $70/2 oz (samples $4/$5); Confluence $75, La Petite Prairie $75.
+- WWBW: 118 products, 2 any-avail (Bronze Spring $80, Gokopelli $65) — ZERO flips. CuAu handles unchanged (cuag created 2026-09-30; cuau-copy/cuau-copy-1 Oct 2; 1776 Oct 14).
+- (756) Stirling: UNCHECKED — Cloudflare "Verifying your connection..." challenge wall on both transports (urllib IncompleteRead at 63,182 bytes; curl 403 + exit 18), same as the 19:06 run. Not a delist; last-good feed c1137 (250/240/238).
+- (1092) LG 2026 winner: STILL UNPINNED — podcast still at Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread in search.
+- (1137)/(1138) RDC CDX: NO ADVANCE — IA flapping all evening (CDX HTTP 000 / empty replies on every query, including the RDC shop and Raptor listing queries; one brand-page query returned a genuine `[]`). Not a negative; retry when IA is stable.
+
+## 4. Dataset state
+- No new pull. 2026 file 18,991 rows, max 2026-12-20 (per c1154). Dec 21, 22, 23, and 24 still missing per the Dec 22 keeper ruling.
+
+## 5. New narrow leads
+- (1156) Figaro NextGen EAN hunt (Moreno JSON-LD has none; try other retailers' product pages / barcode databases; Argan/Menthol/Sensitive EANs too).
+- (1157) Classic foam INCI — does the Classic foam contain Butyrospermum Parkii Butter? Decides whether any "con manteca de karité" descriptor can ever distinguish Classic from NextGen. Routes: can photo (live browser / owner photo), a retailer page that lists Classic INCI, CPNP.
+- (1158) makeup.es Figaro product-page URL + INCI/EAN (the direct (1012) route, still open). Routes: live-browser click-through from the brand page; Makeup sitemap/API.
+
+## 6. Files
+- Evidence note: this file.
+- Fetch: c1156_fetch_watches.py (copied from c1154); watchdiff: c1156_watchdiff.py/.txt.
+- Raw feeds: watches/bm_products.json + cl_products.json + wwbw_products.json (+ st_p1.json = Cloudflare challenge HTML, not a feed).
+- CDX: cdx_makeup_brand.json (genuine `[]` for from=2026); cdx_rdc_shop.json + cdx_raptor.json (empty — IA 000, not negatives); avail_makeup_brand.json (closest snapshot 2024-04-17).
+- Fetches: moreno_nextgen.html + moreno_classic.html (live 2026-12-26, JSON-LD parsed, no GTIN); makeup_figaro_brand.html (0 bytes — HTTP 202 bot challenge).

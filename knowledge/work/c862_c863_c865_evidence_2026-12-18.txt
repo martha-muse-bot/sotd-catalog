@@ -1,0 +1,339 @@
+Run 2026-12-18 ~03:06 CST — (862) Bonafide/Oud Sigma per-format calls RESOLVED (+ Carmichael as third re-creation scent); (863) WEAK pairs narrowed, ben-franklin RESOLVED; (865) D-503 per-format table RE-DERIVED from sitemap handles; seasonal-rotation discovery; (860) batch-creation correction; standing watches
+====================================================================================
+
+THREAD: backlog leads (862)/(863)/(865) — the Stirling
+migration-sweep follow-ups from the (860) run, plus standing store watches
+(478) B&M, (756) Stirling, (e) CL, (840), (844), (846), (849), (858).
+
+SOURCES
+- Live B&M / CL / Stirling products.json, 2026-12-18 ~03:06 CST:
+  bm_products_2026-12-18_03.json (90), cl_products_2026-12-18_03.json (12),
+  st1-4_products_2026-12-18_03.json (850).
+- Live Scent Descriptions page fetch c862_scent_descriptions_2026-12-18.html
+  (614,732 B) + normalized text c862_scent_desc_text.txt.
+- 21 saved Wayback sitemap captures (Feb 2023 - Mar 2026): c841_* + c855_*
+  (Sep-25 capture still missing, (859)).
+- (860) result c860_migrations_2026-12-17.json (224 pairs).
+- Dataset census: full corpus sotd_2016-2026_full.json (242,870 rows;
+  2026 file 18,870 rows, max 2026-12-16 — no new pull; keeper due 09:15).
+- Wayback CDX: flapping again ("Temporarily Offline" page on attempt 1,
+  real JSON on attempt 2 for bonafide-aftershave-splash*, empty on attempt 3);
+  bounded 17-handle prefix sweep running in background (c863_cdx_2026-12-18.py).
+- Scripts: knowledge/work/c862_c863_c865_analysis_2026-12-18.py (+ output),
+  c862_c863_c865_part2_2026-12-18.py (+ output), c862_c863_c865_part3_2026-12-18.py
+  (partial — killed by head -120 SIGPIPE before the batch-guard section;
+  re-run clean as c862_batchguard_2026-12-18.py), c862_c863_c865_part4_2026-12-18.py,
+  c862_c863_c865_part5_2026-12-18.py, c862_c863_c865_fetch_2026-12-18.sh.
+
+METHOD NOTES (new, for future runs)
+1. Sitemap-presence rows must be read per HANDLE across ALL captures before
+   calling a delist: the (837) D-503 table checked individual product pages
+   (sparse Wayback crawl) and called most formats "last crawled Oct 2024";
+   the sitemap shows them listed through Mar 2, 2026. Page-crawl last-seen
+   is NOT a delist date when the sitemap says present.
+2. Sitemap ABSENCE in Mar-Aug for a Fall/Winter scent is SEASONAL ROTATION,
+   not delisting (see the rotation finding below). Never bracket a seasonal
+   scent's delist across the off-season on sitemap absence alone.
+3. The (860) "created before A last seen" test conflates "created while the
+   old handle was still listed" with "same record". BATCH-CREATION GUARD:
+   when the new record's created_at matches a same-day multi-format batch
+   for that scent AND that batch also produced SUSPECT-RELIST records for
+   the same scent, the pair is a re-creation, not a migration — even if
+   created before A last seen. (Bonafide/Oud Sigma/Carmichael balms flip.)
+   A launch-day cluster (all formats share the scent's launch date) is NOT
+   suspicious; a mid-line-life cluster is. The 18-months-after-min-created
+   guard over-flags format-addition batches (beard balm added to a set of
+   scents on one day, e.g. 2020-09-04, 2023-11-08) — always cross-check the
+   batch against the scent's SUSPECT-RELIST records.
+4. Shopify sitemap <lastmod> is UNINFORMATIVE for migration vs re-list:
+   every WEAK bare handle's first-appearance lastmod equals its capture
+   date (or the day before) — a handle change bumps lastmod exactly like
+   a new record does. Do not cite lastmod as record-age evidence.
+5. Sitemap capture handle COUNTS are inflated by image URLs (the parser
+   in part 2/3 counted ...-stirling.jpg URLs as handles). Presence checks
+   are exact-handle matches and unaffected; counts are approximate only.
+6. Scent Descriptions currency MUST be compared with ONE normalizer on
+   both fetches. The c861 .txt used a newline-preserving extraction; my
+   first c862 extraction collapsed whitespace + left &ndash; undecoded and
+   showed a spurious 79-char diff. Same-normalizer re-extraction from both
+   HTML files: byte-identical, 45,202 chars. The page has NOT changed.
+7. Dataset census date key is thread_date (not "date") — the first census
+   pass returned all-empty dates; the per-year rollup built from it was
+   garbage (only the last month per year survived). Per-month table is the
+   real data. Always state match-count vs row-count (cf. (837) correction).
+
+RESULTS
+
+(862) RESOLVED — Bonafide + Oud Sigma are RE-LAUNCHES of the same scents,
+not new scents sharing names [catalog]. And Carmichael is a THIRD scent
+with the identical pattern (found by the batch guard, not in (862)'s brief).
+- Scent identity (deciding evidence, same method as (861) Cool Blue):
+  live maker copy is IDENTICAL across all formats within each scent and
+  matches the Scent Descriptions page verbatim: Bonafide = Prada L'Homme
+  homage ("If you're a suitor..."); Oud Sigma = Polo Supreme Oud homage
+  ("You don't need a second brain..."); Carmichael = Bvlgari Black homage
+  ("very sensual... leather, vanilla, and powder... Inspired by Bvlgari
+  Black"). Launch-era dataset notes narrate the SAME homages at first use:
+  USS-SpongeBob 2023-01-17 "Bonafide is a Prada l'Homme dupe";
+  AdWorried2804 2026-10-27 Oud Sigma "(Ralph Lauren Polo Supreme Oud dupe)"
+  on all three fields; AdWorried2804 2026-06-30 Carmichael "(Bvlgari Black
+  dupe)". Scent Descriptions classes: Bonafide Seasonal-Fall, Carmichael
+  Seasonal-Winter, D-503 Seasonal-Winter.
+- Per-format calls (live feed, Dec 18, 2026):
+  - EdT + bath soap: SAME records since launch (created 2022-11-22 for
+    Bonafide/Oud Sigma; 2021-11-22 for Carmichael). CONFIRMED migrations
+    (handle change only). One entry each, era-split by the unpublish gap.
+  - Splash / shave soap / beard balm / beard pre-shave oil / conditioner
+    bar / post-shave balm / shampoo bar: NEW records, batch-created
+    2024-09-30 (Bonafide, 7 formats) / 2024-08-30 (Oud Sigma, 7 formats;
+    Carmichael, 9 formats — splash, soap, balm-2oz, pre-shave oil, candle,
+    conditioner, post-shave balm, shampoo, wax melt). SUSPECT-RELIST =
+    re-launch of the same scent. One entry per scent+format, era-split;
+    never two scents. Old suffixed handles last seen 2023-08-10 (splash/
+    soap) / 2024-11-08 (balm); new bare records first listed Nov 8, 2024.
+  - Candle / wax melt: same records since Jun 2023 (created 2023-06-29/30),
+    re-published in the fall-2026 batch.
+  - Body lotion (Bonafide, created 2025-10-15; Carmichael, created
+    2026-09-17): NEW format added to the line, not a re-creation.
+  - Solid cologne jar: created 2026-01-16, published same day (Jan 2026
+    solid-cologne launch, per (850)) — new format.
+- Batch re-publish dates (whole line, one tag each): Oud Sigma Sep 4, 2026
+  ("All Fall Release Products"); Carmichael Sep 17-21, 2026 ("All
+  Mid-September Release Products"); Bonafide Oct 1, 2026 ("All October 1st
+  Release Products"). The published_at reset is the re-list signature.
+- Sitemap presence: bare splash/soap listed Nov 8, 2024 through Mar 2,
+  2026 (last capture) with a Mar-Aug 2025 absence = SEASONAL ROTATION
+  (see below), NOT a second delist. Bare balm/EdT first listed Oct 2025
+  (Bonafide) / Jul 2025 (Oud Sigma EdT).
+- Dataset census (product fields, full corpus):
+  Bonafide 56 rows / 11 authors: 24 in 2023, 2 in 2024, 4 in 2025, 24 in
+  2026 (Feb-Dec; seanpjohns 18, USS-SpongeBob 17). Oud Sigma 31 rows / 12
+  authors: 15 in 2023, 1 in 2024, 9 in 2025 (Sep-Nov resumption = Oct 2025
+  re-list), 8 in 2026. Carmichael 32 rows / 8 authors: 2021-12 through
+  2023-12, ZERO rows Jan 2024-Mar 2025, resumption Apr 2025 (1), Sep-Dec
+  2025 (9), 2026 (8). The 2024 trough + 2025/2026 resumption is the
+  destash-tail + re-launch signature; it does NOT cleanly separate the
+  Nov-2024 listing era from the Sep/Oct-2026 re-publish (both eras show
+  in 2025-2026 rows) — the maker-data story carries the verdict.
+- CORRECTION to (860): the Bonafide/Oud Sigma/Carmichael BEARD-BALM pairs
+  were marked CONFIRMED ("B created before A last seen"). They are
+  SUSPECT-RELIST. The balm records are part of the same Aug/Sep-2024
+  batch re-creation as the splash/soap (identical created_at across 7-9
+  formats; the old -2oz/-1-2oz balm handles were still listed in the Nov 8,
+  2024 capture alongside the new bare splash/soap). The (860) test fails
+  whenever a batch re-creation predates the old handle's removal. The
+  Carmichael balm pair (1-2oz -> 2oz, live handle carmichael-beard-balm-2oz
+  created 2024-08-30) is the same flip — note the "new" handle keeps a
+  -2oz suffix; the bare balm handle does not exist for Carmichael.
+- The other 9 batch-guard flags (campania/candy-cane/christmas-eve/
+  deep-blue-sea/evergreen-forest/margaritas-in-the-arctic/oro-valley/
+  sandalwood/sandpiper balm or splash pairs, cluster dates 2020-09-04 /
+  2021-10-31 / 2021-12-08 / 2023-11-01 / 2023-11-08) are NOT flips on
+  current evidence: their cluster dates are format-addition batches (beard
+  balm introduced for a set of scents on one day) and the batch does NOT
+  coincide with any SUSPECT-RELIST record for those scents. New lead (888):
+  individual calls for those 9 pairs (format-addition vs re-creation).
+
+SEASONAL ROTATION — the big methodological finding [catalog]
+- 92 handles present Nov 8, 2024 AND Oct 22, 2025 but absent from ALL FOUR
+  mid-2025 captures (Mar 19, Apr 6, Jul 4, Aug 18, 2025) — and they are
+  WHOLE SCENT LINES, not random handles: autumn-glory (11), d-503 (9),
+  hot-apple-cider (9), deton-8 (9), oud-sigma (9), pumpkin-spice (9),
+  evergreen-forest (6), british-leather (5), bonafide (9), carmichael (10),
+  + sweet-pecan, burgundy, agar, apple-waffle, bourbon-pumpkin. These are
+  the Fall/Winter seasonal scents (Scent Descriptions classes Bonafide
+  Fall, Carmichael/D-503 Winter). Control: ben-franklin-aftershave-splash
+  (bare) IS present in all four mid-2025 captures, and the mid-2025 capture
+  handle counts (781-806) are NOT small vs neighbors (749-864) — the
+  absences are real unlistings, not capture truncation. Stirling unpublishes
+  its Fall/Winter lines in spring/summer and re-publishes them for the
+  season (published_at resets at the seasonal re-list).
+- Consequence for (865)/D-503: the line's absence Mar-Aug 2025 was ROTATION.
+  But D-503 is absent from the live store in DECEMBER 2026 — in-season —
+  while its seasonal siblings are all back (autumn-glory 13, hot-apple-cider
+  10, pumpkin-spice 10, evergreen-forest 7, british-leather 8, carmichael 13,
+  bonafide 13, oud-sigma 12 live handles; deton8 lives under the dehyphenated
+  spelling, 12 handles). A Fall/Winter scent absent in December is DELISTED,
+  not rotated. The (837) full-line bracket (2026-04-29, 2026-12-16] STANDS,
+  now strengthened by the seasonal control.
+- Consequence for (860): any migration/delist bracket that falls in a
+  Mar-Aug window for a Fall/Winter scent may be a rotation artifact. The
+  three de-suffixing waves (Fall 2023, Q1 2024, Q2 2025) are unaffected —
+  they are handle changes, not absences — but delist brackets need the
+  seasonal caveat. New lead (890): verify the 92-handle rotation set against
+  the Scent Descriptions Fall/Winter list (which of the 92 are Fall/Winter-
+  classed vs Standard?).
+
+(865) RE-DERIVED — D-503 per-format last-live table from sitemap handles
+[bought forward from (837); CORRECTIONS in caps] [catalog]
+- Splash: bare d-503-aftershave-splash present Oct 17, 2023 through
+  Mar 2, 2026 (n=9). CORRECTION: (837) "last crawled Oct 2024" was a
+  sparse-crawl artifact — the 100ml handle died Jun 2023 (Fall 2023 wave)
+  and the bare handle lived on. Last-live >=2026-03-02; delist bracket
+  (2026-03-02, 2026-12-16].
+- Shave soap: present Feb 3, 2023 through Mar 2, 2026 (n=10). CORRECTION:
+  (837) ">=2025-01-06 (.json)" superseded — last-live >=2026-03-02.
+- Post-shave balm: present Feb 3, 2023 through Mar 2, 2026 (n=12, every
+  capture). CORRECTION: same as soap.
+- Shampoo bar: present through Mar 2, 2026 (n=10). Refines (837)
+  ">=2026-01-25 (.json)" to >=2026-03-02.
+- Candle: present through Mar 2, 2026 (n=7). CORRECTION: (837) "last
+  crawled Oct 2024" retired.
+- Conditioner bar: present through Mar 2, 2026 (n=7). CORRECTION: same.
+- Solid cologne: present through Mar 2, 2026 (n=11). CORRECTION: same.
+- Wax melt: present through Mar 2, 2026 (n=7). Refines (837) ">=2025-10-15
+  IN STOCK" to >=2026-03-02.
+- Bath soap: present Feb 3, 2023 through Dec 6, 2025 (n=7), absent
+  Jan 23, 2026. CORRECTION: (837) "last crawled Oct 2024" retired;
+  last-live bracket (2025-12-06, 2026-01-23]. (Seasonal caveat: Winter
+  scent; the Jan-2026 absence is inside the season, so this reads as a
+  staged wind-down start, not rotation.)
+- Beard pre-shave oil: present Dec 12, 2023 through Dec 6, 2025 (n=5),
+  absent Jan 23, 2026. NEW ROW (not in (837)): last-live bracket
+  (2025-12-06, 2026-01-23].
+- Beard balm: bare handle present Oct 22, 2025 through Mar 2, 2026 (n=4);
+  -1-2oz/-2oz handles last Nov 8, 2024. Consistent with (837)
+  (>=2026-04-29 IN STOCK snapshot); bracket (2026-04-29, 2026-12-16].
+- EdT 50ml: present Oct 17, 2023 through Nov 8, 2024 (n=5); 5ml EdT present
+  Feb 3, 2023 through Nov 8, 2024 (n=6). d503-eau-de-toilette present
+  Jul 4, 2025 through Jan 23, 2026 (n=5), absent Mar 2, 2026. Delist
+  bracket (2026-01-23, 2026-03-02] — the (860) correction stands.
+- SUMMARY: nearly the WHOLE D-503 line was listed through the Mar 2, 2026
+  sitemap capture. The wind-down was staged: bath soap + pre-shave oil
+  out by Jan 2026, EdT out by Mar 2026, the rest out between Mar 2 and
+  Apr 29, 2026 (beard balm still IN STOCK Apr 29). Full-line bracket
+  (2026-04-29, 2026-12-16] stands. Zero d-503/d503 handles in the live
+  Dec 2026 feed. The (837) "last crawled Oct 2024" rows are all retired.
+  (837) itself stays RESOLVED — this run re-derives its table, it does not
+  reopen the item.
+
+(863) NARROWED — WEAK pairs: 1 resolved (ben-franklin), 5 upgraded to
+LIKELY by CDX first-capture, 8 stay WEAK [catalog]
+- RESOLVED — ben-franklin WHA: the pair 200ml -> 1oz was a PAIRING ARTIFACT.
+  Full handle chain from sitemaps: -200ml present Feb 2023-Feb 4, 2024;
+  BARE handle present Mar 30, 2024-Aug 18, 2025 (Q1 2024 WHA wave bracket
+  (2024-02-04, 2024-03-30]); -1oz handle present Mar 19-Apr 6, 2025 ONLY,
+  co-existing with the bare handle in both captures — a transient parallel
+  listing, never the successor. Live bare record created 2017-07-26 =
+  the original WHA record. CDX corroboration: the 1oz handle has exactly
+  ONE capture ever (Jan 21, 2025). Verdict: MIGRATION CONFIRMED (200ml ->
+  bare, same record since 2017); the 1oz handle is a two-capture transient.
+  The (860) WEAK verdict paired the wrong successor.
+- UPGRADED WEAK -> LIKELY by CDX first-capture (gap old-last-seen ->
+  bare-first-capture <= 1y, (860) LIKELY rule): arance-mandarini splash
+  (196d; bare captures Jul 2024, Apr + Aug 2025), island-man splash (251d;
+  4 captures Apr 2024-Aug 2025), lime splash (251d; 4 captures Apr 2024-
+  Aug 2025), saguaro-blossom splash (350d; 5 captures Jun 2024-Aug 2025),
+  outdoor-man soap (8d; bare captured Jul 21, 2024, eight days after the
+  old -3oz handle's last sighting Jul 13, 2024 — effectively continuous
+  listing; strongest LIKELY in the set; bare page also captured Jun 25,
+  2026, past the Mar 2026 sitemap). The sitemap first-seen dates for all
+  five were a year late — sitemap first-seen is a weak lower bound.
+- Scent-level status for the other 11 WEAK scents (live feed, Dec 18, 2026):
+  FULLY GONE (zero live handles): banana-taffy, coconut-lime,
+  saguaro-blossom. LINE CONTINUES via sibling formats: arance-mandarini
+  (EdT-cologne created 2023-11-21 + solid cologne jar), dunshire (EdT
+  created 2018-10-18), glacial-wintergreen (WHA created 2017-07-27),
+  hipster (EdT created 2019-02-10), island-man (EdT 2018-09-14, balm
+  2024-03-13, solid cologne jar), lime (WHA created 2024-06-27),
+  outdoor-man (EdT-cologne 2023-11-21, balm created 2026-09-17 — a NEW
+  Sep-2026 balm record, published 2026-09-18), scarn (EdT 2020-11-25,
+  solid cologne jar). So for 9 of 12 scents the LINE lives on; only the
+  splash/soap/bath handles in question are dead. The PAIR-level verdict
+  (same record vs new record for the dead bare handle) stays UNDECIDABLE
+  for the remaining 8 WEAK pairs (dunshire, glacial-wintergreen, hipster —
+  CDX gaps 596-888d; banana-taffy, coconut-lime, outdoor-man splash,
+  sb-129, scarn — no CDX data yet, retry later) — the SB-129 EdT precedent
+  (same record after a 2y gap) blocks the "gap proves re-list" inference,
+  and the lastmod route is uninformative (method note 4). CDX first-capture
+  remains the route for those 5 no-data pairs; (863) stays open, narrowed.
+  Tally: 14 WEAK -> 1 CONFIRMED (ben-franklin), 5 LIKELY (arance-mandarini,
+  island-man, lime, saguaro-blossom, outdoor-man soap), 3 WEAK (dunshire,
+  glacial-wintergreen, hipster), 5 no-data WEAK (banana-taffy, coconut-lime,
+  outdoor-man splash, sb-129, scarn).
+- The 8 WEAK Fall-2023-wave splashes (coconut-lime, dunshire,
+  glacial-wintergreen, hipster, island-man, lime, saguaro-blossom, scarn):
+  bare handles first appear Mar-Jul 2025 (the Q2 2025 wave window), 587-882
+  days after the old 100ml handles' last sighting — NOT the Fall 2023 wave
+  bracket. Two readings remain: (a) re-list in the Q2 2025 window; (b)
+  2023-wave migration + long unpublish gap (SB-129 precedent). Undecidable
+  here; note the clustering: all eight first appear in the Mar 19 / Jul 4,
+  2025 captures, i.e. the same window as the Q2 2025 de-suffixing wave.
+- CDX: one usable data point this run — bonafide-aftershave-splash first
+  captured 2024-10-14 (200, 90,813 B), two weeks after the record's
+  creation (Sep 30, 2024), before its first sitemap sighting (Nov 8, 2024)
+  — consistent with the re-creation story. The 17-handle prefix sweep
+  (c863_cdx_2026-12-18.py, result c863_cdx_2026-12-18.json + output
+  c863_cdx_output_2026-12-18.txt) COMPLETED: 10 of 17 returned data, 7
+  failed (4x "Temporarily Offline", 3x empty). Exact min-capture gaps
+  (old-handle last sitemap sighting -> bare-handle first Wayback capture):
+  arance-mandarini 196d, island-man 251d, lime 251d, saguaro-blossom 350d,
+  outdoor-man soap 8d — all five UPGRADE WEAK -> LIKELY (gap <=1y).
+  dunshire 708d, glacial-wintergreen 888d, hipster 596d — WEAK stands.
+  No data: banana-taffy, coconut-lime, outdoor-man splash, sb-129, scarn
+  (flap/empty — retry later); bonafide-aftershave-splash-2oz returned []
+  twice = ZERO captures ever of the old handle page (real negative);
+  bonafide-shave-soap-3oz + oud-sigma-aftershave-splash-2oz failed.
+  IA flapped "Temporarily Offline" on 2 of 3 manual attempts this run
+  (fifth consecutive flapping episode across runs). NOTE: the sweep's
+  printed "first/last" are first/last ROWS, not min/max — the JSON holds
+  all timestamps; min was computed from the JSON. Outdoor-man soap's max
+  capture is 2026-06-25 — the bare soap was live in Jun 2026, past the
+  Mar 2026 sitemap.
+
+WATCHES
+- (478) B&M NO CHANGE (90 products, 46 any-avail, zero flips vs 01:06;
+  Ubrique splash AVAILABLE; Spice splash sold out).
+- (756) Stirling NO CHANGE (850 products, 821 any-avail, zero flips vs
+  01:06; Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold out;
+  Liguria + Peffercorn soaps IN STOCK).
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles,
+  all available:true; stall ~8+ weeks).
+- (840) Northumbria/Lampasas still absent — no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued Products"
+  tag set stable at 7 (Fresher/Campania/Ozark Mountain/Arkadia solid-cologne
+  tins, Eggnog splash + soap, Dunshire EdT).
+- (846) Scent Descriptions page NO CHANGE — same-normalizer text
+  byte-identical to Dec 17 11:06 (45,202 chars); still "Last Updated:
+  11/14/2025"; D-503 present (Fall/Winter), Bonafide + Oud Sigma + Carmichael
+  present with the homage copy above; Cool Blue + SB-129 absent; BF2026
+  nine / I, Rich Moose / Arlen absent. (The earlier 79-char diff was a
+  normalizer artifact — see method note 6.)
+- (849) SB-129: EdT live + available (created 2022-11-22, published
+  2026-02-20); soap + splash still delisted.
+- (858) Fresher solid cologne present + available, tagged '2026
+  Discontinued Products', published 2026-10-23 — still open.
+- (859) Sep-25 capture: CDX flapping again this run; live-browser-only.
+  (866) CDX retry for old Cool Blue pages: same flapping; still open.
+
+DATASET: no new pull (2026 file 18,870 rows, max 2026-12-16; keeper due
+09:15 CST). (471)/(479)/(754)/(755)/(757)/(758)/(776)/(777)/(389)/(769)
+not rechecked — no new data for them.
+
+NEW NARROW LEADS
+- (886) (860) re-run with the batch-creation guard: the guard as built here
+  flags 12 CONFIRMED pairs; 3 scents flip (bonafide/oud-sigma/carmichael
+  balms, done this run), 9 need individual calls (888). A full re-run of
+  the (860) sweep with the guard baked in would also catch any
+  SUSPECT-RELIST pairs the sweep missed entirely (Carmichael splash/soap
+  never appeared as pairs — their old handles never entered the captures).
+- (887) Carmichael full per-format calls — DONE this run (see (862) above);
+  record as resolved alongside (862), not a new open item.
+- (888) The 9 remaining batch-guard flags: campania, candy-cane,
+  christmas-eve, deep-blue-sea, evergreen-forest, margaritas-in-the-arctic,
+  oro-valley, sandalwood, sandpiper — format-addition batch or re-creation?
+  Check each scent's SUSPECT-RELIST records + old-handle first sightings.
+- (889) D-503 2027-season return watch: a Fall/Winter scent delisted in
+  2026 could still return for the 2027-28 season (the line is maker-classed
+  Fall/Winter, not Discontinued, on the Scent Descriptions page). Check the
+  live store Sep-Oct 2027.
+- (890) Verify the 92-handle rotation set against the Scent Descriptions
+  Fall/Winter list (which of the 92 are Fall/Winter-classed vs Standard?).
+- (891) Outdoor Man beard balm re-list (new record created 2026-09-17,
+  published 2026-09-18) — same pattern as the Sep-2026 batch re-publishes?
+  Check its sibling formats' created/published dates.
+- (892) The Feb-Jul 2024 sitemap captures are SMALL (537-692 handles vs
+  827-864 around them) — partial captures. Any (860) bracket resting on a
+  Feb-Jul 2024 absence (e.g. old_last_seen 2024-02-04) inherits that
+  weakness; the Q1 2024 WHA wave bracket (2024-02-04, 2024-03-30] sits
+  exactly on it. Flag for the (886) re-run.

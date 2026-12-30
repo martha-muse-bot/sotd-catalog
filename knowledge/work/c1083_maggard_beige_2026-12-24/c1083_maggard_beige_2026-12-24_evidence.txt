@@ -1,0 +1,205 @@
+# Evidence note — Run 2026-12-24 ~06:06 EST — (1083) Maggard "Beige Synthetic" 24mm-only listing RESOLVED: it is the Cashmere-type knot, a separate SKU [catalog]
+
+## Thread
+Backlog (1083), spun off the 2026-12-24 ~04:06 (1079) run: Maggard's
+"Maggard Razors Shaving Brush Knot 24mm Beige Synthetic" ($11.95, available)
+is the ONLY Beige size on the maker site — separate SKU or color variant of
+the plain knot, and why 24mm-only? The 04:06 side-finding glossed it as
+"the Plisson-color knot (#5: 'Plisson (beige with brown tips)') apparently
+has its own listing now" — that gloss is CORRECTED by this run (see §3).
+
+## Sources
+- Maker listing live 2026-12-24: maggardrazors.com/products/
+  maggard-razors-shaving-brush-knot-24mm-beige-synthetic.js (full .js read):
+  SKU MAG-KNOT-BEIGE-24, $11.95, available:true, published 2021-03-16,
+  created 2021-03-22 (Shopify-migration timestamps), tags "Beige Knot",
+  "hair:Synthetic", "country:China", "Knot Only", "parts:Synthetic Knots";
+  body copy is the generic Maggard synthetic-knot boilerplate
+  ("Knot Size: 24mm" only). Maker photo read visually
+  (Maggard-Razors-24mm-Beige-Synthetic-Shaving-Brush-Knot.jpg, v=1741032426):
+  uniformly pale cream/beige fiber top-to-base, NO brown tips anywhere.
+- Maker comparison listings live 2026-12-24 (.js reads): 24mm Synthetic
+  (SKU MAG-KNOT-24, $9.95), 24mm Timberwolf Grey Synthetic
+  (MAG-KNOT-TIMBER-24, $11.95), 24mm Brown Synthetic (MAG-KNOT-BROWN-24,
+  $11.95), 22mm Black Fiber Synthetic (MAG-KNOT-BLACK-22, $9.95).
+- Full maker sweep (c1079, 2026-12-24 ~04:06, 3,131 products): NO "Plisson"
+  product anywhere in Maggard's catalog (title/handle search); exactly ONE
+  Beige title (the 24mm knot); no Cashmere knot listing; no complete brush
+  uses a Beige knot.
+- B&B 589334 #5 (Nov 2018 — dating correction from the 04:06 run stands),
+  verbatim: "Cashmere/Angel Hair/White (all white or very light beige):
+  very low backbone, extremely soft tips; super plush" vs "Plisson (beige
+  with brown tips): medium backbone, soft tips; just a touch of scrubbiness".
+  #5 treats Cashmere and Plisson as TWO different Maggard knots.
+- Sharpologist "15 Synthetic Shave Brushes" (read live 2026-12-24,
+  sharpologist.com/days-badger-hair-shave-brush-numbered/, published
+  2019-05-17, updated 2026-03-22), Cashmere–Angel section verbatim:
+  "The Cashmere synthetic shave brush knot has plush tips and is a lighter
+  shade of beige... There is little to no backbone on this knot... this
+  brush has the nicest flowthrough of any knot out there." Plisson section:
+  the Plisson knot "first made its appearance in the Plisson Brush... It goes
+  by many names but probably has 'Pliss' in the name."
+- 2016 B&B consensus (threads 503260 "Synthetic Brushes", 494305 "Updated
+  Review of 7 Synthetic Knots", 497482 "Plisson-like synthetic brush"):
+  "Maggard brushes, RazoRock Plissoft brushes, Stirling, and Shave
+  Revolution Evo brushes all use the same exact fibers. These are also the
+  same fibers used in the L'Occitane Plisson"; "The fibers in the plisson,
+  razorock, shave revolution, stirling and maggard are the same."
+  GeekHub 2016 review of the Maggard 24mm black-handle brush: hair
+  "synthetic, 'Plissoft' type". Maggard's own black-handle 22mm complete
+  brush copy: "similar to the famous Plisson synthetic fibers".
+- Full-corpus census (sotd_2016–2026_full.json, 242,991 rows, max
+  2026-12-20) via c1083_census.py/.txt + c1083_followup.py/.txt.
+- Wayback CDX (web.archive.org/cdx): the Beige 24mm Shopify URL has 14
+  captures, earliest 2021-09-25, all status 200; no pre-2021 captures exist
+  under that URL (expected — Shopify-era URL). A domain-wide beige-filter
+  CDX query failed to return (no file written) — route not exhausted, but
+  moot: the name "Beige" is attested in-dataset from 2017, so the single-size
+  scope predates the migration.
+- Catalog check: ~/workspace/sotd/catalog/catalog_merged/knot.json
+  (47 entries) — Maggard entries are B&W, SHD, 2-band only; no Standard,
+  no Black Fiber, no Beige entry.
+
+## Findings (established unless noted)
+1. (1083) RESOLVED — separate SKU: YES [catalog]. MAG-KNOT-BEIGE-24 is
+   its own SKU root, in the same naming pattern as MAG-KNOT-TIMBER-24,
+   MAG-KNOT-BROWN-24 and MAG-KNOT-BLACK-22 — NOT a variant of the plain
+   knot (MAG-KNOT-24, $9.95). Price $11.95 puts it in the color-named tier
+   ($11.95 at 24mm, same as Timberwolf/Brown/B&W) vs the plain Standard
+   at $9.95.
+2. (1083) RESOLVED — Beige = Maggard's CASHMERE-type knot, NOT the
+   Plisson-type [catalog]. Four independent lines converge:
+   (a) The maker's own photo is uniformly pale cream with NO brown tips —
+       it matches #5's Cashmere ("all white or very light beige") and
+       contradicts #5's Plisson ("beige with brown tips"); it also matches
+       Sharpologist's Cashmere ("a lighter shade of beige").
+   (b) ischiapp's sustained "Yaqi SK07 aka Maggard Beige, 24x50x115mm"
+       (first 2019-08-24, through 2023-12-25; 20+ rows, one brush) +
+       independent "Yaqi SK07 Cashmere is a slightly thicker fiber"
+       (Sharp Razor Palace, "A&B Cosmetics" thread) — SK07 is Yaqi's
+       Cashmere knot code, and ischiapp equates that fiber with Maggard
+       Beige. (Note: the "Bat71 'Cashmere'" in ischiapp's lists is a
+       SEPARATE brush in the same multi-brush list, not the SK07 brush.)
+   (c) Huckleberryking 2017-09-04, first in-dataset Beige attestation
+       ("Custom Maggards Beige", note: "grabbed one of the Maggards Beige
+       knots. Really soft.") — "Really soft" fits Cashmere ("extremely
+       soft tips; super plush", "very low backbone") better than Plisson
+       ("medium backbone... just a touch of scrubbiness").
+   (d) #5 (Nov 2018) lists Cashmere and Plisson as different Maggard
+       knots; the Beige listing can only be one of them, and (a)–(c)
+       point to Cashmere.
+   CORRECTION to the 04:06 run's side-finding gloss: the Beige listing is
+   NOT "the Plisson-color knot [with] its own listing now". The
+   Plisson-color knot (beige with brown tips) has NO separate Maggard
+   listing — the Plisson-type/Plissoft fiber IS the plain Standard knot
+   (maker title "Maggard Razors Shaving Brush Knot {size} Synthetic",
+   20–30mm), per the 2016 B&B consensus and Maggard's own
+   "similar to the famous Plisson synthetic fibers" copy.
+3. The 22/26mm "Plisson-type" strings are Standard knots, not Beige
+   [catalog]. airbornesimian 2016–2017 ("22mm Plisson-type synthetic in
+   Crabtree & Evelyn née Edwin Jagger handle" ×6; "26mm Plisson-type
+   synthetic in Granite handle" ×3; "22mm/24mm Maggard Plisson Clone"
+   2017), rp_Neo2000 2017 ("Maggards Plisson", "Maggards 22mm Plisson"),
+   USS-SpongeBob 2019 ("Maggard Plisson-style 24mm Synthetic" ×4),
+   sgrdddy 2019 + 2023 ("Maggard Razors - Plisson-type Synth 22mm",
+   the 2023 rows marked "(3 uses)"/"(4 uses)" = an old brush still in
+   use), bicep123 2021-01-14 ("Maggards Granite 26mm Plisson") — all
+   describe the Plissoft-family fiber by its family name. Sizes 22/26mm
+   exist only on the Standard line; no Beige size but 24mm exists
+   anywhere. Fold ALL "Maggard Plisson-type/style/clone" strings to the
+   owed Standard entry (knot/maggard-razors-synthetic-knot), never to
+   Beige. jdubba's "24mm Plisson, Marble Handle" (2017 ×2) = the complete
+   marble-handle Standard brush.
+4. absolut247's double-naming, reconciled (caution, not a contradiction)
+   [catalog]: the SAME Raven Brush Works Beehive brush is "Maggard
+   Plisson style knot 24mm" (2018-04-15) and "Maggards Beige Synthetic
+   Knot" (2018-04-20). "Plisson style" here is loose family language for
+   a Plisson-family synthetic; the maker color name "Beige" is the precise
+   one. His 2018-04-20 row is the earliest explicit "Beige Synthetic
+   Knot" product-phrase attestation. Do not cite his "Plisson style" row
+   as evidence Beige = Plisson — one author's loose naming, five days
+   apart, against the photo + SK07 evidence.
+5. Why 24mm-only — answered as far as the evidence goes [catalog]: NO
+   other Beige size ever existed in any source checked — full 3,131-product
+   maker sweep (only the 24mm listing); zero non-24mm Beige strings in the
+   full corpus (15 genuine brush-field rows: benjammin_t_g "Maggard 24mm
+   beige synthetic" ×7 + "Maggard beige synthetic" ×2, 2020; ischiapp
+   SK07-aka-Beige ×4 brush-field rows, 2020–2023; Huckleberryking "Custom
+   Maggards Beige" 2017; absolut247 "Maggards Beige Synthetic Knot" 2018;
+   all 24mm or unsized-same-brush); Wayback only ever captured the 24mm
+   URL; the name "Beige" is attested from 2017, so the single-size scope
+   predates the 2021 migration — it is a single-size offering by design,
+   the same pattern as Black Fiber (22mm-only). Do NOT treat unsized
+   "Beige" strings as size-ambiguous; they fold to the 24mm entry.
+   RESIDUAL (low priority): the sourcing-level "why" (fiber supplied in
+   one size?) is unpinned — a maker-side question, no route from here.
+6. WiReY_GuY trap [catalog]: "Maggards Handle with 26mm Cashmere
+   Synthetic Knot" (2021-06-25) is NOT a 26mm Maggard Beige attestation —
+   the HANDLE is Maggard's; the knot is an unnamed-brand "Cashmere
+   Synthetic" (any vendor's cashmere-type knot set in a Maggard handle).
+   Never fold a handle-brand string to a knot entry. The full-corpus
+   "Maggard + Cashmere" brush-field census is exactly 5 rows: ischiapp's
+   4 SK07 rows (the "Bat71 Cashmere" there is a separate brush) + this
+   one WiReY_GuY row.
+7. Catalog [catalog]: a THIRD owed knot entry joins the Standard and Black
+   Fiber ones — `knot/maggard-razors-beige-synthetic-knot` (aliases:
+   "Maggard Beige" / "Beige Synthetic" / "Maggard Beige Synthetic Knot" /
+   "Maggards Beige"). knot.json (47 entries) re-confirmed: no Beige entry
+   exists. Fold rules: "Maggard beige" in any form → Beige 24mm;
+   "Maggard Plisson-type/style/clone" → Standard (any size); "Yaqi SK07
+   aka Maggard Beige" → Beige (cross-vendor fiber equivalence, corroborated
+   by the independent SK07=Cashmere naming — NOT a Maggard alias for SK07,
+   which stays a Yaqi product code); bare "Cashmere" without Maggard →
+   AMBIGUOUS (fiber family across vendors: AP, Yaqi, TNS, Maggard),
+   never auto-fold; "Maggard Cashmere" with a size ≠ 24mm → do not fold
+   (no such product exists; WiReY_GuY's row is handle-only).
+8. Cross-vendor note [catalog]: Yaqi SK07 = Yaqi's Cashmere knot
+   (SRP: "Yaqi SK07 Cashmere is a slightly thicker fiber"; ischiapp's
+   "aka Maggard Beige" makes the fiber equivalence Maggard Beige ≈ Yaqi
+   SK07 Cashmere). Recorded in product_aliases.md as a fiber equivalence,
+   not a product alias.
+
+## (1027)/(1019) rechecks
+No new dataset pull (242,991 rows, max 2026-12-20) — B17 Magic Hour still
+1 row; B19 still zero. Dec 21 and Dec 22 still missing per the Dec 22
+keeper ruling (wait for tomorrow's keeper run).
+
+## Watches (spot check — full pass 2026-12-24 ~04:06, ~2h ago)
+- (478) B&M NO CHANGE (90 total, any-avail 43; live read 2026-12-24
+  ~06:06 EST).
+- (e) CL NO CHANGE (12 products, same four TBD titles — Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle — all variants available:true,
+  $70/2 oz; live read 2026-12-24 ~06:06 EST).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing
+per the Dec 22 keeper ruling.
+
+## Backlog changes
+- (1083) RESOLVED.
+- New narrow leads: (1084) Beige 24mm-only sourcing "why" (maker-side;
+  low priority — no route from text sources); (1085) WiReY_GuY's 26mm
+  Cashmere knot brand — AP/Yaqi/other cashmere-type knot in a Maggard
+  handle (low priority; re-open only on a second string or a photo);
+  (1086) pre-2021 Maggard knot pages — did the old (pre-Shopify) site
+  list Beige in other sizes? (Wayback old-site URL structure unpinned;
+  live-browser job; low priority — dataset + sweep already say 24mm-only).
+- (478)/(479)/(484)/(471)/(389) still open, (769), (754), (755), (757),
+  (758), (776), (777), (781), (782), (783), (785), (789), (792), (795),
+  (797), (798), (799), (806), (808), (811), (817), (820), (822), (823),
+  (828), (829), (830), (835), (838), (839), (843), (844), (846), (849),
+  (855), (856), (858), (859), (863), (864), (866), (868), (871), (872),
+  (873), (874), (878), (881), (882), (883), (884), (885), (886), (889),
+  (890), (891), (892), (893), (894), (895), (896), (897), (898), (900),
+  (901), (902), (903), (904), (917), (919), (923), (925), (929), (930),
+  (932), (933), (935), (936), (937), (938), (940), (941), (942), (943),
+  (946), (948), (949), (951), (952), (956), (959), (961), (962), (963),
+  (964), (965), (966), (967), (971), (973), (975), (978), (979), (980),
+  (981), (983), (984), (985), (987), (988), (989), (990), (991), (992),
+  (993), (994), (995), (997), (998), (999), (1001), (1002), (1003),
+  (1005), (1006), (1007), (1009), (1010), (1012), (1013), (1014), (1015),
+  (1019), (1021), (1023), (1025), (1027), (1029), (1033), (1034), (1035),
+  (1036), (1037), (1044), (1051), (1052), (1054), (1055), (1058), (1059),
+  (1060), (1062), (1065), (1066), (1070), (1072), (1074), (1075), (1076),
+  (1080), (1081), (1082), (1084), (1085), (1086) still open, (761) parked,
+  (778b) still open.

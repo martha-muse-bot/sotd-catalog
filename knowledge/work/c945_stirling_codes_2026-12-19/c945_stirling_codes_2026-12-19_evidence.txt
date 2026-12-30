@@ -1,0 +1,96 @@
+# Run 2026-12-19 ~13:06 CST — (784) Stirling alphanumeric scent codes: full list closed; D-505 = D-503 typo
+
+## Thread
+(784) Stirling alphanumeric scent codes (SB/D series — what the letters mean; full list).
+Opened 2026-12-15; SB-129 solved (SpongeBob episode, maker-confirmed) and D-503's
+referent solved (Zamyatin's protagonist, community-attested, maker intent still lead
+835) in earlier runs. This run completes the LIST.
+
+## Dataset censuses (full corpus, 242,884 rows, max thread_date 2026-12-17; no new pull)
+Script: inline python (no saved census script; method = regex \b[A-Z]{1,3}-\d{2,4}\b over
+Stirling-mentioning strings, then bare-code census over soap/aftershave/fragrance fields).
+
+Stirling-mentioning strings, code-like tokens (distinct rows):
+- D-503: 225 rows / 36 authors, 2019-01-02..2026-10-25 (soap 171, AS 84, fragrance 13,
+  preshave 1, notes 64 matches). Product-field row count 214 / 33 authors — matches the
+  established 214/33.
+- SB-129: 29 rows / 6 authors, 2023-01-05..2026-11-05 — matches established 29/6.
+- D-505: exactly ONE row — Zosomeone, 2019-05-27, soap field "Stirling D-505".
+- Everything else in Stirling strings is NOT a Stirling code: WS-23 (88 rows / 45 authors,
+  cooling agent, see below), PK-47 (Paladin knot), B-20 (Schick Proline), ST-301/STP-301
+  (Dorco blade), FHS-10 (Feather), SR-71 (Holy Black razor), ST-01 / Z-14 (Stirling
+  Stainless razor serials, PhilosphicalZombie), month-year markers (JAN-17, DEC-16,
+  NOV-16, MAY-17...), IMG-xxxx photo filenames, HM-1579 (Hanae Mori fragrance link).
+
+Bare-code census (soap/aftershave/fragrance fields, ALL brands, [A-Z]{1,2}-\d{3}):
+- D-503: 214 rows / 33 authors. SB-129: 29 / 6. D-505: 1 / 1. B-612: 6 rows / 3 authors
+  = Nishane B-612 (niche fragrance), not Stirling. No other code-named scent exists.
+
+## D-505 verdict: TYPO of D-503 (author-scoped misspelling) [catalog]
+Evidence chain (five independent negatives + positive author pattern):
+1. Same author Zosomeone posts "Stirling D-503" 8 days later (2019-06-04, with Montblanc
+   Legend fragrance — the D-503 homage pairing), again 2019-07-24, again 2020-02-11
+   (TTS-linked). The D-505 row is bare (no TTS link), freehand-typed.
+2. Live Stirling store products.json (850 products, fetched 2026-12-19 ~13:06 CST):
+   exactly ONE code-named product (SB-129 EdT); ZERO d-505 in any title/handle.
+3. Scent Descriptions page (live, 615,190 bytes; text 410,682 chars): code-like tokens
+   are D-503 (×2, Fall/Winter section) and INF-1976 (a Judge.me widget code in page JS,
+   not a scent). D-505: zero mentions. SB-129: zero mentions. Page still
+   "Last Updated: 11/14/2025" — (846) currency watch NO CHANGE.
+4. Web search "\"D-505\" Stirling soap": zero D-505 hits anywhere; retailers (New England
+   Shaving) list D-503 Shave Soap only.
+5. Catalog shards: no D-505 entry anywhere; D-503 verified in soap/aftershave/fragrance.
+6. Wayback CDX wildcard stirlingsoap.com/products/d-505*: [] (zero captures ever;
+   weak alone — CDX [] can flap — but consistent with 1–5).
+7. Literary check: Zamyatin's *We* has no D-505 citizen (D-503 narrator, I-330, O-90,
+   R-13, S-4711) — a "D-505" sequel scent would have no in-novel referent.
+Fold rule: "Stirling D-505" (Zosomeone 2019-05-27) folds into the verified
+soap/stirling-soap-co-d-503-shave-soap-5-8oz entry as an author-scoped misspelling.
+Never a separate product. Residual: only a photo of Zosomeone's actual tub could
+overturn this; author last posted 2020-12-17 — effectively unresolvable, watch only
+(new lead 946).
+
+## WS-23 glossary entry [catalog]
+WS-23 = synthetic cooling agent (2-Isopropyl-N,2,3-trimethylbutyramide), NOT a Stirling
+product code and NOT a Stirling ingredient. 88 rows / 45 authors in Stirling-mentioning
+strings, overwhelmingly notes-field ("with WS-23", "thanks to the WS-23 in it") —
+posters ADD it to Stirling splashes/soaps as a cooling booster, or it rides in from
+another maker's product in the same post (HoM's cooled splashes are the known case;
+HoM phased WS-23 out of much of its line Oct 2024–Jan 2025, see lineages.md).
+Maker-side negative: Stirling's own cooling additive Frost Drops is menthol-only —
+live product page (fetched 2026-12-19): "Ingredients: Water, Polysorbate 20, Glycerin,
+Menthol"; page text WS-23 ×0, menthol ×165, cooling ×18. Never read a "WS-23" token
+in a Stirling string as a Stirling scent code or a Stirling formula claim.
+
+## (784) RESOLVED — full Stirling scent-code list is TWO codes
+- SB-129 (SpongeBob episode production code; Azzaro Chrome homage) — live as EdT only.
+- D-503 (Zamyatin's protagonist; Montblanc Legend homage) — fully store-delisted,
+  maker-classed Fall/Winter seasonal, may return.
+- D-505 = D-503 typo (this run). No other alphanumeric scent code exists in the dataset,
+  the live store, the Scent Descriptions page, or web search. (835) D-503 maker-intent
+  confirmation stays open (residual route: B&B Stirling Syndicate deep read or asking
+  Rod directly).
+
+## Watches — ALL NO CHANGE (watchdiff c945_watchdiff_2026-12-19.py + output .txt;
+raw feeds knowledge/work/c945_stirling_codes_2026-12-19/watches/)
+- (478) B&M: 90 products, any-avail 45->45, zero flips; Ubrique splash AVAILABLE $24.99;
+  Spice splash sold out.
+- (756) Stirling: 850/822, zero flips; Goron Spice bath still sold out; Liguria +
+  Rejuvenation baths still out; Peffercorn all in stock; 2026 Discontinued Products tag
+  set stable at 7.
+- (e) CL Parfums wind-down: 12 products, same four TBD titles, all available:true;
+  stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE (bare handles).
+- (849) SB-129 EdT live + available; soap + splash still delisted.
+- (846) Scent Descriptions page NO CHANGE (still "Last Updated: 11/14/2025").
+
+## Dataset
+No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+
+## Files in this run dir
+- st_p1..p4.json (live Stirling feed, 850 products) + st_count.json
+- scent_desc.html + scent_desc_text.txt (live Scent Descriptions page)
+- frost_drops.html (live Frost Drops product page)
+- watches/ (bm/cl/st*_products_2026-12-19_13.json)
+- c945_watchdiff_2026-12-19.py + .txt (watch diff vs c944 11:06 feeds)
+- c945_stirling_codes_2026-12-19_evidence.txt (this file)

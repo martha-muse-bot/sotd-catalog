@@ -1,0 +1,26 @@
+# Evidence note — (1112) CuAg + (1113) Blue vs Red Crush, run 2026-12-26 ~13:06 CST
+
+## Thread pulled
+Backlog (1112) CuAg — did a "CuAg" listing exist (slug "cuag" behind CuAu), copper+silver colourway never shipped or renamed? + (1113) Blue Crush vs Red Crush photo comparison + whether "Crush" is a WWBW colourway family. Both WWBW, same live feed.
+
+## Sources used
+- Maker store feed: wildwestbrushworks.com/products.json?limit=250, live curl fetch 2026-12-26 ~13:15 CST (118 products) — file wwbw_products.json. NOTE: urllib now 403s on this host (worked in all prior runs); curl + browser UA works.
+- Wayback CDX via sandbox curl: wildwestbrushworks.com/products/cuag* (cdx_cuag.json = []), /products/cuau* (cdx_cuau.json = []), whole-domain control wildwestbrushworks.com* (cdx_domain.json = 5 rows: 2018 homepage/favicon/robots 301s + one 2025-08-19 homepage 301; ZERO product-page captures of the current store). IA flapped ("Temporarily Offline") during the run; the [] files are genuine JSON, the domain control re-fetched until valid JSON.
+- Web search ×2: "CuAg" + Wild West Brushworks (zero WWBW hits); "CuAg" shaving brush resin handle copper silver (zero WWBW hits; only industrial CuAg materials + Cayuen Copper Ore).
+- Maker listing photos downloaded from the Shopify CDN and read directly: Blue Crush blc1/2/3 (photos/bluecrush_1/2/3.jpg) vs Red Crush redcrush_0/1 (reused from c1112_red_crush_realm_2026-12-25/photos/).
+- Full-corpus census: c1112_census_1776.py/.txt (242,991 rows, max 2026-12-20).
+- Standing watches via c1112_fetch_watches.py (curl) + c1112_watchdiff.py/.txt (OLD = c1148 feeds — VERIFY the OLD=/NEW= lines; the first run of the copied script compared NEW vs NEW, same sed error class as c1128/c1140/c1146, caught before citing).
+
+## Findings
+- (1112) ADVANCED, binary still open: CuAu handle "cuag" confirmed (created 2026-09-30T09:10:47-07:00, $70, sold out, 7 images); NO "CuAg" title in the 118-product feed; "cuag" appears only inside the CuAu product in a full-JSON grep. Zero web hits (×2 rounds), zero dataset rows. CDX [] for both product URLs is a NO-COVERAGE negative (domain control: IA holds zero product-page captures of the store) — do not cite it as proof none existed.
+- Copy-chain mechanics (NEW): "1776" handle "cuau-copy" created 2026-10-02T15:58:10 ($75, 71mm, 28mm socket, 17mm depth, body copy identical to Red Crush) and "Red Crush" handle "cuau-copy-1" created 2026-10-02T15:59:29 are both duplicates of a handle-"cuau" listing, 79 seconds apart; the surviving CuAu listing carries handle "cuag". So either (a) the surviving listing's handle was "cuau" on Oct 2 and was later manually changed to "cuag", or (b) a separate "cuau"-handled listing existed and is gone, or (c) the copy handles were manually edited. The "cuag" slug is a fossil of a retitled "CuAg" listing OR a manual handle edit/typo — feed alone cannot decide.
+- (1113) RESOLVED: Blue Crush = deep royal-blue metallic shimmer swirl, all-over, no zoning, 57mm handle; Red Crush = deep burgundy-red metallic shimmer swirl, all-over, no zoning, 71mm handle (both 28mm socket / 17mm depth). Same collared shape (rounded collar, ring groove, waisted body, smooth foot), same two-tone knot style (dark base, cream tips), same WWBW star/cactus base medallion. Blue Crush $45, 2026-08-12 (store-opening day, human-named photos blc1-6.jpg, body copy lacks the "Field Guide to Knots" prefix); Red Crush $70, 2026-10-02 (rn-image_picker temp photo names). "Crush" IS a WWBW colourway-family word (Blue + Red). Both zero dataset rows — no entries owed.
+- Side-find "1776" (WWBW): third collared handle in the copy chain, $75, ZERO dataset rows; the single brush-field "1776" row is a 2017 L&L "(Pre-1776)" string. Any-field "1776" = 82 rows, all Wholly Kaw 1776 (25 soap/aftershave rows) + Long Rifle 1776 (30 rows) + history-note mentions — year-collision trap.
+- Watches — ALL NO CHANGE vs c1148 feeds: (478) B&M 90/43/41, zero flips (Spice splash out $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99). (e) CL 12 products, same four TBD titles, all available:true, $70/2 oz. WWBW 118/2 (Bronze Spring $80, Gokopelli $65). (756) Stirling p1 250/240/239, zero flips; (1101) BF2026 bath: Liguria/Verbena/Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still missing per the Dec 22 keeper ruling.
+
+## Backlog changes
+- (1113) RESOLVED. (1112) ADVANCED, still open. 2 new narrow leads: (1149) the "cuau"-source listing's fate — was the surviving CuAu's handle "cuau" on Oct 2 (later manually changed to "cuag"), or did a separate "cuau" listing exist and get deleted? Ask Derek, or a future feed/handle change; (1150) WWBW "1776" pour description — what does the colourway look like (photos are rn-image_picker temp names; read them on a future photo pass).
+
+## Reporting
+Routine learning — no report (a narrowed slug question and a photo-comparison resolution are catalog guidance recorded in the knowledge files, not a lineage/merge emergency, brand closure, or named-mystery solution; no entry changes).

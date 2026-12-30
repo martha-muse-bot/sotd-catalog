@@ -1,0 +1,89 @@
+Bob: WW-qualified brush rows=149 authors=2 years=['2017', '2025', '2026']
+    authors: {'OnaBlueCloud': 1, '2SaintsDude': 148}
+     2017-06-08 OnaBlueCloud | Wolf Whiskers Black Wolf "Bob" in Midnight Orchid
+     2025-11-06 2SaintsDude | Wolf Whiskers - “Bob” CCC (Custom Color Combination) "Earth's Core/Marmalade”25mm Motherlode synthet
+     2025-11-08 2SaintsDude | Wolf Whiskers - “Bob” CCC (Custom Color Combination) "Earth's Core/Marmalade”25mm Motherlode synthet
+TSE: WW-qualified brush rows=1 authors=1 years=['2019']
+    authors: {'HammurabisTooth': 1}
+     2019-02-26 HammurabisTooth | WW TSE with 25mm Timberwolf
+DWW-3: WW-qualified brush rows=19 authors=5 years=['2017', '2020', '2022', '2024']
+    authors: {'Garewolf': 1, 'Steves_Shaves': 2, 'ShavingInCT': 1, 'J33pGuy13': 1, 'SamIAmShepard': 14}
+     2017-07-14 Garewolf | Wolf Whiskers 24mm Black Wolf RCE#28 DWW-3
+     2020-04-14 Steves_Shaves | Wolf Whiskers DWW-3 + TGN 24mm Silvertip
+     2020-04-20 Steves_Shaves | Wolf Whiskers DWW-3 Burnt Oak Whiskey + TGN 24mm Silvertip
+Julie: WW-qualified brush rows=6 authors=2 years=['2019', '2025']
+    authors: {'Aresmsu': 4, 'Environmental-Gap380': 2}
+     2019-08-31 Aresmsu | Wolf Whiskers 'Julie' handle - vertical colors on top and 'Rite of Spring' theme on bottom, 28mm Mag
+     2019-09-12 Aresmsu | Wolf Whiskers "Julie" cranberry and gold handle with Maggard 28mm SHD Badger Fan Knot,
+     2019-10-07 Aresmsu | Wolf Whiskers “Julie” handle in multicolor with 28mm SHD Maggard 2 band badger fan knot
+Bishop: WW-qualified brush rows=45 authors=10 years=['2017', '2019', '2020', '2021']
+    authors: {'Devilsmaycry1974': 2, 'mrjoshuawsmith': 3, 'freshvintage': 1, 'assistantpigkeeper': 1, 'terroreyesed': 16, 'Asafiev': 2, 'St_Hobbes': 15, 'Aresmsu': 1, 'BVsaPike': 2, 'DoctorRotor': 2}
+     2017-04-24 Devilsmaycry1974 | WW Bishop shape with a 25mm synthetic
+     2017-11-18 Devilsmaycry1974 | Wolf Whiskers Bishop shape 30mm With a TGN Grade A knot  tranquility color theme
+     2017-11-20 mrjoshuawsmith | Wolf Whiskers Bishop
+Pi Day: WW-qualified brush rows=8 authors=1 years=['2016']
+    authors: {'lakluster': 8}
+     2016-05-31 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-04 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+     2016-06-08 lakluster | Wolf Whiskers "Pi Day" in Le Rouge et le Noir w/ Envy White
+Raptor: WW-qualified brush rows=8 authors=1 years=['2023']
+    authors: {'tim33z': 8}
+     2023-01-05 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-01-07 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+     2023-01-09 tim33z | Wolf Whiskers Raptor Grey SHD Badger
+WWL7: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+WW-PJ: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+Odyssey: WW-qualified brush rows=56 authors=6 years=['2017', '2019', '2020', '2021', '2024', '2025', '2026']
+    authors: {'wetshaver007': 5, 'myersb68': 1, 'robemtnez': 4, 'Aresmsu': 2, 'Ramjet615': 7, '35048467': 37}
+     2017-06-09 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-06-12 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+     2017-06-26 wetshaver007 | WW Odyssey in Cobalt 25mm black wolf
+WW-Eagle: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+WW Roman Vase: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+PJ2: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+WW-Chubby: WW-qualified brush rows=2 authors=2 years=['2016', '2025']
+    authors: {'llee89x': 1, 'Crossan1983': 1}
+     2016-08-12 llee89x | Wolf Whiskers Chubby 2 w/ Ubersoft II
+     2025-06-19 Crossan1983 | Wolf Whiskers - Boti Chubby 2-Band Fan $SHD $TWOBAND $FRANKENBRUSH
+Tuxedo: WW-qualified brush rows=5 authors=3 years=['2017', '2018', '2023']
+    authors: {'starlightjude': 3, 'Icoorsv': 1, 'RedMosquitoMM': 1}
+     2017-02-23 starlightjude | Wolf Whiskers Handle with 24mm Tuxedo Knot
+     2017-02-28 starlightjude | Wolf Whiskers Handle with 24mm Tuxedo Knot
+     2017-03-13 starlightjude | Wolf Whiskers with 24mm Tuxedo Knot
+Illiad: WW-qualified brush rows=83 authors=5 years=['2016', '2017', '2019', '2020', '2022']
+    authors: {'justasapling': 10, 'terroreyesed': 41, 'shadowman-12': 30, 'adoreyou': 1, 'Steves_Shaves': 1}
+     2016-08-26 justasapling | [Wolf Whiskers Illiad w/ Black Wolf 25mm fan](http://imgur.com/a/hhiXK)
+     2016-08-28 justasapling | Wolf Whiskers Illiad w/ Black Wolf 25mm fan
+     2016-08-31 justasapling | Wolf Whiskers Illiad w/ Black Wolf 25mm fan
+LJ / Little Jonny: WW-qualified brush rows=55 authors=2 years=['2021', '2022', '2023', '2024', '2025', '2026']
+    authors: {'ChangoBat': 1, 'InfernalInternal': 54}
+     2021-06-19 ChangoBat | Wolf Whiskers LJ TGN Finest
+     2022-05-10 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+     2022-05-13 InfernalInternal | Wolf Whiskers LJ w/ 28mm DG B13
+DWW-NG: WW-qualified brush rows=0 authors=0 years=[]
+    authors: {}
+WW Beehive: WW-qualified brush rows=80 authors=5 years=['2018', '2022', '2023', '2024', '2025', '2026']
+    authors: {'Devilsmaycry1974': 1, 'jeffm54321': 52, 'ShavingInCT': 11, 'J33pGuy13': 1, 'brokenjaw622': 15}
+     2018-03-23 Devilsmaycry1974 | Wolf whiskers 26mm beehive
+     2022-01-27 jeffm54321 | Wolf Whiskers Beehive / Maggard Silvertip
+     2022-01-29 jeffm54321 | Wolf Whiskers Beehive / Maggard Silvertip
+WW Tyrion: WW-qualified brush rows=8 authors=1 years=['2019']
+    authors: {'reguyw_nothingtolose': 8}
+     2019-04-13 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-04-16 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+     2019-05-11 reguyw_nothingtolose | Wolf Whiskers “Tyrion” One off Color in Black, Teal, and Copper #2019-2996 SHD 26mm
+WW 1301: WW-qualified brush rows=61 authors=2 years=['2016', '2019', '2020', '2025']
+    authors: {'shawnengland': 2, 'wyze0ne': 59}
+     2016-07-03 shawnengland | Wolf Whiskers oversized WW 1301 w/ Nathan Clark Envy White 26mm
+     2016-07-05 shawnengland | Wolf Whiskers oversized WW 1301 w/ Nathan Clark Envy White 26mm
+     2019-03-01 wyze0ne | [Wolf Whiskers 1301 / Declaration B7](https://imgur.com/a/Nzy3yYg)
+Scorpion: WW-qualified brush rows=21 authors=2 years=['2018', '2020']
+    authors: {'chrismcshaves': 2, 'NickelCity_716': 19}
+     2018-03-05 chrismcshaves | Wolf Whiskers “Scorpion” Creamicle pour with 25mm super plush fan
+     2018-04-10 chrismcshaves | Wolf Whiskers “Scorpion”
+     2020-01-28 NickelCity_716 | Wolf Whiskers ***Scorpion/Shadows of Stonehenge*** | Maggard SHD 28mm Fan

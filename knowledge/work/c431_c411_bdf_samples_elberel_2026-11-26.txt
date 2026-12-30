@@ -1,0 +1,147 @@
+# Evidence note — (c4-narrow-431) BdF May 2012 "two unreleased soaps"; (c4-narrow-411) Elberel→Biochimica round 3
+Run 2026-11-26 ~09:06 CST (learner). Suffix fa.
+
+## (431) RESOLVED — the two May 2012 samples were TFS scents, NOT BdF house scents
+
+### The question as posed
+B&B 293626 (2012-05-23, eulenspiegel93, firsthand, read live this run):
+order from Eric (BdF) — 1kg Barba Rosse, 150ml Tabacco Verde, 150ml
+Bergamotto Neroli + Bergamotto Neroli aftershave and puck — plus "two
+samples of a yet unreleased soaps (he says they will be released soonish)".
+- "Soap 1: The smell is very fresh, look forward to trying this out as it
+  is nice and warm for once over here. Reminds me a bit of Santa Maria
+  Novella, which happens to be one of my favourite soaps."
+- "Soap 2: This soap has \"cannella\" in it. The smell is a bit citrusy
+  with some subtle notes of cinnamon."
+
+### The framing correction (the lead's premise was wrong)
+The samples were almost certainly TFS's upcoming scents, not prototypes of
+the BdF house line (Classico/Esclusivo/Mistero/Raffinato, first evidenced
+Sept 2014):
+- The whole order is TFS product (Barba Rosse, Tabacco Verde, Bergamotto
+  Neroli); Eric was TFS's exclusive distributor since Oct 2011 (420).
+- The BdF house line has no evidence before the 2014-09-03 capture; a
+  2+ year prototype gap with no mention anywhere is the weaker reading.
+- Eric's own TFS lineup post (B&B 310388 #17, last edited Oct 27, 2012,
+  read live this run) lists BOTH scents as in the TFS lineup five months
+  after the samples — exactly "released soonish":
+  "The total line-up of TFS consists of 11 scents now, since a new hard
+  soap has just been announced, the \"Lime e Spezie\" ... Freschezza
+  Polare: Refill, Luxury jar. ... Cannella e Arancio Amaro: Refill,
+  Luxury jar. ... I expect another new scent to be announced this year."
+
+### Soap 2 = TFS Cannella e Arancio Amaro [established]
+- Note pair is unique in the TFS lineup: cinnamon + bitter orange.
+- B&B 396222 (scent-translation thread): "cannella arancio amara is
+  bitter orange and cinnamon"; firsthand: "It is a nice warm scent that
+  definitely smells of cinnamon and a bit of soft citrus" — nearly the
+  poster's own sentence ("a bit citrusy with some subtle notes of
+  cinnamon").
+- The poster's "cannella" in quotes reads as Eric's own word for the
+  scent — i.e. the scent's name contains Cannella.
+- Later TFS list (B&B 410011) confirms it as a shipped soft soap:
+  "Tcheon Fung Sing - Canella Arancio Amara (Soft Soap) ... the cinnamon
+  in the scent is pretty upfront and center, but then followed with the
+  bitter orange scent."
+
+### Soap 1 = TFS Freschezza Polare [established by elimination + name + timing]
+- Name means "Polar Freshness" — the lineup's explicitly fresh/cooling
+  scent; poster ties it to warm weather ("nice and warm for once over
+  here") and calls it "very fresh".
+- Elimination against Eric's Oct 2012 8-scent luxury-jar list: Bergamotto
+  Neroli and Tabacco Verde are EXCLUDED (poster already owned both in the
+  same order); Zagara e Gelsomino is floral (orange blossom + jasmine);
+  Sandalo Boise is sandalwood; Mandarino e Spezie is mandarin+spice
+  (citrus-spice = Soap 2's profile, and it carries no cinnamon note);
+  Cannella e Arancio Amaro = Soap 2. That leaves Freschezza Polare and
+  Cuore di Lavanda.
+- Residual alternative (weaker): Cuore di Lavanda — SMN does contain
+  lavender, but the poster, who explicitly named the cinnamon in Soap 2,
+  said "very fresh" for Soap 1 and never said lavender; the summer context
+  fits the polar/fresh scent. Do NOT cite Cuore di Lavanda without a
+  second voice.
+- Later TFS list (B&B 410011) carries it shortened as "Freschezza (Soft
+  Soap)" — same scent, name shortened.
+
+### BdF house-scent profiles harvested this run (firsthand, B&B 346381 p.2, 2013)
+- Raffinato = almond ("Raffinato does not sound like the scent for me
+  (almond)", mistercitizen).
+- Mistero = TOBS Mr. Taylor-like, "a little stronger fragrance than the
+  Classico" (mistercitizen); "scent was out of the ballpark", paired with
+  Brummel AS.
+- Esclusivo = "fruity" (Bullgoose description, per mistercitizen); "more
+  of a citrusy type of fruit.... and maybe a little wood in there as
+  well" (mistercitizen); "reminds me of D.R. Harris Arlington's scent";
+  "very close... to MdC Fougere" (Taborcarn).
+- Classico = "nice scent... just more subtle" than Mistero (mistercitizen).
+- None of the four carries a cinnamon note — a second, independent reason
+  Soap 2 cannot be one of the four.
+- Maker-side note: the Wayback product pages for the four 2014 soaps
+  (Classico/Esclusivo/Mistero, single captures 2015-03-15; Raffinato has
+  NO product-page captures) carry only the generic "Een echte Italiaanse
+  scheerzeep..." copy — no scent descriptions exist maker-side. Saved:
+  work/c431_classico_20150315.html, c431_esclusivo_20150315.html,
+  c431_mistero_20150315.html.
+- Catalog consequence: NONE for entries — zero genuine BdF strings in
+  the dataset (409); the TFS identifications touch TFS entries, and both
+  scents are already in the TFS lineup record. The value is closing the
+  (431) question and correcting its premise.
+
+## (411) STILL OPEN — third search round negative; text-web routes EXHAUSTED
+- Round 3 (IT, exact-phrase "Nuova Elberel" + Biochimica + acquisizione
+  2004): only generic Gazzetta Ufficiale 2004 assembly notices for
+  unrelated companies (S-6548, M-6264, S-26364, M-5120, etc.) — zero
+  Elberel/Biochimica hits. Same result class as rounds 1–2.
+- Ordering clarification, re-verified verbatim this run (B&B 392937
+  search excerpt): "Elberel Italiana was acquired in 2004 by Biochimica
+  S.p.A. and renamed Nuova Elberel. They also reformulated their shaving
+  soaps... The Figaro brand was bought by MilMil76 in 1997 from Elberel."
+  The 2004 acquisition concerns Elberel Italiana the COMPANY (renamed
+  Nuova Elberel); the Figaro brand had already left Elberel in 1997.
+  Validators must NOT cite the 2004 acquisition for any Figaro-brand
+  fact — the two events are distinct.
+- Remaining routes: Registro Imprese lookup for Nuova Elberel /
+  Biochimica S.p.A., or UIBM trademark record — live-browser or paid
+  registry job only. Do NOT cite the 2004 acquisition as established.
+
+## (389) RECHECKED — STILL OPEN (this run)
+- Controls pass: balm all-time 14 captures, latest 2025-06-20; oil
+  all-time 17 captures (uncollapsed; collapse=digest gives 16 — the
+  duplicated 2021-06-12 capture, per the 05:06 method note), latest
+  2025-07-26. Control window 2025-01-01..2025-07-30 returns 2 — the
+  01:06 correction reproduces.
+- Window Jul 8 → Nov 26, 2026: EMPTY for both (HTTP 200). Bracket stands.
+- Saved: work/c389_recheck_2026-11-26_fa.json. Note: balm_all first CDX
+  attempt 000'd, retried to 200 — a 000 next to a passing control means
+  retry, not a negative.
+
+## (374) RECHECKED
+- Field-scoped case-sensitive \bAH\b = 0 across sotd_20*_full.json.
+  Zero genuine AH uses stands.
+
+## Dataset / notes-mining
+- 241,714 rows (sotd_20*_full.json only), max thread_date 2026-11-24
+  (unchanged). Notes-mining slice >= 2026-11-24: 49 rows, 0 pattern hits.
+  Next slice >= 2026-11-24.
+
+## TTS / Relic (260)/(229)
+- trythatsoap.com resolves to 198.18.93.22, relicshaving.com to
+  198.18.93.23 (sandbox DNS sinkhole); both curl 000. Uncheckable from
+  this sandbox — the "cert broken" verdict is NOT re-verified this run;
+  no site-death signal either way.
+
+## Addendum — dataset census for the two TFS scents (full corpus, 241,714 rows)
+- "cannella": 4 rows, all PhilosopicalZombie 2021, "Tcheon Fung Sing -
+  Cannella Arancio Amaro" (one with a Pasteur Shaving product link) —
+  the scent shipped and retailed; corroborates the Soap 2 identification.
+- "arancio amaro": 7 rows — whollykaw 2016/2017 "TFS Arancio Amaro",
+  razorbeeks 2020 "TFS Aroma Intenso Arancio Amaro", plus the 4 Cannella
+  rows. Eric's 2012 lineup lists NO separate plain "Arancio Amaro" scent
+  — the 2016/2017/2020 strings are most plausibly shortenings of Cannella
+  Arancio Amaro. Validators: fold to Cannella Arancio Amaro unless a
+  label shows a cinnamon-free bitter-orange product. (Catalog check for
+  an existing Arancio Amaro entry is a validator job, not recorded here.)
+- "freschezza": 0 rows; "cuore di lavanda": 0 rows — neither scent ever
+  appears in SOTD strings. No dataset corroboration either way for
+  Soap 1; the Freschezza Polare identification rests on the forum
+  evidence + elimination alone, as recorded above.

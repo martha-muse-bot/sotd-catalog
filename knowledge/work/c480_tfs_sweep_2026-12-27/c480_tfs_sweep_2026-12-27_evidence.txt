@@ -1,0 +1,133 @@
+Evidence note — Run 2026-12-27 ~03:06 CST (learner)
+Thread: (480) BU TFS catalogue sweep for owed entries; (481) Rasoigoodfellas 80th AS verify;
+(479)/(471) TFS 75th/80th AS first-use recheck; standing watches (1155)/(478)/(e)/(756)/(1092)
+
+== (480) RESOLVED — BU TFS catalogue sweep complete [catalog] ==
+- BU catalogue re-read live 2026-12-27 (browser.open, crawled 09:07 UTC):
+  still exactly 40 products, same titles and same out-of-stock tail as the
+  Dec 2 read (Vecchia Torino AS, witch hazel 250ml, Credenal AS, Forti
+  Sensazioni soap, 75th AS, Annuendo, Vecchia Torino cologne/hand soap/
+  beard mousse, Saturno AS — all OUT OF STOCK). Zero changes in 25 days.
+  BU remains TFS's worldwide exclusive distributor ("T.F.S Torino
+  Worldwide"; "Browse the English T.F.S. Torino catalogue").
+- Full-corpus dataset census this run (sotd_2016–2026_full.json, 242,991
+  rows, max 2026-12-20; TFS-mentioning rows = 281) + live catalog check
+  (catalog/catalog.db, 38,938 entries; 39 TFS entries, 9 verified — NOTE:
+  the top-level ~/workspace/sotd/catalog.db is a STALE 0-byte file; the
+  live DB is catalog/catalog.db, 120 MB, mtime Dec 27 09:10).
+- SWEEP VERDICT TABLE (BU 40 products vs catalog vs dataset):
+  HAVE VERIFIED ENTRY (4): Classic Almond 125ml cream -> soap/tcheon-
+  fung-sing-crema-purissima-per-barba (52 soap rows, 9 authors); Kathmandu
+  soap -> verified (9 soap rows, 3 authors); Yolo soap -> verified (5 rows,
+  1 author Tondere); witch hazel astringent 250ml -> aftershave/tcheon-
+  fung-sing-witch-hazel (verified).
+  HAVE UNVERIFIED/CORROBORATED CLUSTER (3): 80th soap -> unverified/soap/
+  tfs-80-years-anniversary (corroborated; 1 row, geneaut 2026-08-07);
+  Vecchia Torino soap -> unverified/soap/vecchia-torino-by-tcheon-fung-
+  sing (2 rows, 2 authors); Vecchia Torino EdP -> unverified/fragrance/
+  tcheon-fung-sing-vecchia-torino-edp-sample (2 rows, 1 author, sample).
+  DATASET-ATTESTED, NO ENTRY (4 — owed, validators to decide):
+  Kathmandu AS — exactly 1 row, Dry_Fly3965, 2023-07-01, "Tcheon Fung
+  Sing Kathmandu Aftershave Splash." (single-author/single-row; BU +
+  La Barberia list it); Barbose Mattino soap — 1 row, Leccinum-scabrum,
+  2021-07-23, "TFS - Mattino"; Forti Sensazioni soap — 1 row, _curunir,
+  2023-11-26, "Tcheon Fung Sing - Torino Forti Sensazioni"; 75th soap —
+  2 rows, both Maffaxxx, Oct 29 + Oct 31 2021 (see (479) note: second
+  string reads "TSF 75 Witch hazel & oak" — TSF/TFS transposition).
+  RETAIL-CONFIRMED, ZERO DATASET ROWS, NO ENTRY (watch only, no entry
+  owed on dataset evidence): 5/11 soap+AS, Calypso soap+AS, Domino P-671
+  soap+AS, V P-671 soap+AS, Stupefacente soap+AS, Barbose Pomeriggio soap
+  +AS, Barbose Sera soap+AS, Barbose Mattino AS, 75th AS, 80th AS, Forti
+  Sensazioni AS, Annuendo soap, Credenal soap+AS (+ travel kit), Saturno
+  AS, Vecchia Torino AS / cologne / hand soap / beard mousse, Yolo AS.
+  Almond 1kg bar — no distinct entry and no dataset rows naming 1kg; the
+  bulk panetto presumably folds to the almond family (Purissima cluster),
+  validator call, not a new entry.
+- SATURNO vs MARTE [catalog]: Saturno is a SEPARATE NASA-planet scent
+  from Marte. Verified soap+AS entries exist for Nasa Marte (AS: 7 rows,
+  1 author Environmental-Gap380, 2023–2024; soap: ZERO genuine dataset
+  rows — the one "marte" soap hit is Southern Witchcrafts Tres Martes,
+  false positive). Saturno AS: zero rows, no entry. NEVER fold a Saturno
+  string into a Marte entry. New lead (1163): what evidence does the
+  verified Marte SOAP entry rest on, given zero dataset soap rows?
+- BU catalogue is the CURRENT range only [catalog]: older TFS scents with
+  dataset rows are absent from it — Crazy Sandalwood Linea Intenso
+  (2019–2020, 2 authors 35048467 + CosmoBarber), Shave & Roses
+  (Teufelskraft 2020), TFS Figaro (purplegiraffe_ 2016), Arancio Amaro
+  (whollykaw 2016–2017), Zagara & Gelsomino Forte (ischiapp 2020),
+  Bergamotto Neroli Linea Intenso (sgrdddy 2020), Mondial Bergamotto
+  Neroli (TFS-made, NoLogonServAvailable 2016–2017). BU absence never
+  proves a TFS scent never existed. New lead (1167).
+- Second full-range retail route [catalog]: La Barbería (labarberiashop.
+  com) lists the whole TFS AS line (5.11, Calypso, Kathmandu, Stupefacente,
+  Barbose x3, Forti Sensazioni, 75th, 80th, Domino) + soaps; 80th AS
+  €19.90, SKU TFS-80-AFS; 75th AS €15.90; 80th soap €15.90 (out-of-stock
+  there). Third 80th-AS retailer: kosmosman.gr, €19.90, InStock (2 in
+  stock). New lead (1165): La Barbería stock watch.
+- COPY ERROR [catalog]: kosmosman.gr pastes the SOAP INCI onto its 80th
+  AS page (stearic acid / coconut / castor / mango / shea / argan — a soap
+  formula, not an aftershave). Never cite kosmosman for the AS INCI; BU's
+  alcohol-based INCI (Dec 2 note) is the real one. New lead (1164).
+
+== (481) RESOLVED — Rasoigoodfellas 80th AS listing verified (already) [catalog] ==
+- Two search rounds this run return no rasoigoodfellas.com TFS 80th AS
+  page directly — BUT the listing was already verified by live-browser
+  read on 2026-12-25 (see product_lines.md Run 2026-12-25 ~06:06, (761)):
+  Rasoigoodfellas AS page, exactly 2 reviews, 3.00/5 (luigi_treccani
+  11 Feb 2026 5/5; geno888 9 Jul 2025 1/5), unchanged at recheck. The
+  (481) fact (80th AS exists as a retail product) is now established at
+  distributor + THREE retailers (BU, La Barbería, kosmosman.gr) — the
+  fourth-source check is superseded, not merely uncompleted. (481)
+  CLOSED; (761) stays parked on its own trigger (new AS owner voice).
+
+== (479)/(471) RECHECKED, still zero [catalog] ==
+- 75th AS: ZERO dataset rows (focused search incl. "75°"/"75th"/"75
+  anniversary" spellings). 75th soap: exactly 2 rows, both Maffaxxx
+  (2021-10-29 "TFS 75° witch hazel & oak"; 2021-10-31 "TSF 75 Witch
+  hazel & oak"). (479) entry still owed on BU evidence (BU out-of-stock
+  listing, EAN 8004214001923; La Barbería €15.90) + first-use watch
+  continues. New lead (1166): "TSF 75" transposition fold rule.
+- 80th AS: ZERO dataset rows (471). Entry owed on distributor + 3-retailer
+  evidence; first-use watch continues. 80th soap: still 1 row (geneaut).
+
+== (1155) RECHECKED, still open [catalog] ==
+- .js re-sweep of all 16 zero-stock-continue targets (curl -sSL, 0 fails):
+  NONE with qty>0. Changes vs 01:06: Ubrique soap -3 -> -4, First Snow
+  -3 -> -4, Fougère Gothique -2 -> -3, Spice -1 -> -2 (Seville -3, Bay Rum
+  -4 unchanged; package protection tiers deepened too, Tier 3 -1150).
+  Orders keep landing against zero stock — live backorder flow, not a
+  frozen artifact. No stock arrival, no store copy explaining the program.
+
+== Watches [catalog] ==
+- (478) B&M 98/58/56, ZERO flips vs 01:06 (Spice splash out $24.99;
+  Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in
+  $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99);
+  shared updated_at 2026-12-27T04:09:57-05:00 (minute-scale bulk touch).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:
+  true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (324,806 bytes) +
+  curl 403 Cloudflare challenge page, not a delist; last-good feed c1137
+  (250/240/238).
+- (1092) LG 2026 winner NOT rechecked this run (checked 23:06 Dec 26 —
+  still Episode 4, Oct 27, 2026).
+
+== Sources used ==
+- BU TFS catalogue page, live browser.open read (crawled 2026-12-27 09:07
+  UTC); web search x2 (Rasoigoodfellas 80th AS; TFS dopobarba 80
+  anniversario); live catalog.db (catalog/catalog.db) + merged shards;
+  full-corpus dataset censuses (sotd_*_full.json, 242,991 rows, max
+  2026-12-20); maker store feeds via urllib+Firefox UA+Referer (B&M / CL
+  / WWBW products.json; Stirling bot-walled); per-product .js re-sweep
+  of all 16 B&M zero-stock-continue targets (curl -sSL).
+
+== Dataset ==
+- No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+  missing per the Dec 22 keeper ruling.
+
+== Files ==
+- knowledge/work/c480_tfs_sweep_2026-12-27/c480_tfs_sweep_2026-12-27_evidence.txt
+  (this note); c480_tfs_census.txt (full bucket census); c480_fetch_watches.py;
+  c480_watchdiff.py/.txt; c480_bm_js_resweep_curl.py/.txt (+ .json);
+  watches/bm_products.json + cl_products.json + wwbw_products.json;
+  st_p1.json is the Cloudflare challenge page, NOT a feed.

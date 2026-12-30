@@ -1,0 +1,730 @@
+{
+ "c841_sitemap_2023-01-03.xml": {
+  "locs": 0,
+  "real": false,
+  "barbershop-soap": null,
+  "d-503-soap": null,
+  "sb-129-soap": null,
+  "sb-129-splash": null,
+  "christmas-eve-soap": null,
+  "autumn-glory-soap": null,
+  "autumn-glory-splash": null,
+  "pumpkin-spice-soap": null,
+  "eggnog-soap": null,
+  "eggnog-splash": null,
+  "candy-cane-soap": null,
+  "candy-cane-splash": null,
+  "gingerbread-man-soap": null,
+  "chestnuts-roasting-soap": null,
+  "northumbria-soap": null,
+  "northumbria-splash": null,
+  "northumbria-edt": null,
+  "lampasas-soap": null,
+  "lampasas-splash": null,
+  "ski-lodge-soap": null,
+  "apple-waffle-soap": null,
+  "bonafide-soap": null,
+  "hot-apple-cider-soap": null,
+  "deton-8-soap": null,
+  "deton8-soap": null
+ },
+ "c841_sitemap_2023-02-03.xml": {
+  "locs": 651,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [
+   "autumn-glory-shave-soap"
+  ],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-03-19.xml": {
+  "locs": 669,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-06-28.xml": {
+  "locs": 745,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-08-10.xml": {
+  "locs": 714,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [
+   "sb-129-aftershave-splash-2oz"
+  ],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [
+   "bonafide-shave-soap-3oz"
+  ],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-10-17.xml": {
+  "locs": 744,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [
+   "autumn-glory-shave-soap"
+  ],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-11-10.xml": {
+  "locs": 763,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [
+   "autumn-glory-shave-soap"
+  ],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2023-12-12.xml": {
+  "locs": 827,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [
+   "autumn-glory-shave-soap"
+  ],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2024-01-07.xml": {
+  "locs": 827,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [
+   "autumn-glory-shave-soap"
+  ],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2024-02-04.xml": {
+  "locs": 658,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2024-03-30.xml": {
+  "locs": 537,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2024-04-01.xml": {
+  "locs": 538,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2024-07-13.xml": {
+  "locs": 692,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2025-02-17.xml": {
+  "locs": 0,
+  "real": false,
+  "barbershop-soap": null,
+  "d-503-soap": null,
+  "sb-129-soap": null,
+  "sb-129-splash": null,
+  "christmas-eve-soap": null,
+  "autumn-glory-soap": null,
+  "autumn-glory-splash": null,
+  "pumpkin-spice-soap": null,
+  "eggnog-soap": null,
+  "eggnog-splash": null,
+  "candy-cane-soap": null,
+  "candy-cane-splash": null,
+  "gingerbread-man-soap": null,
+  "chestnuts-roasting-soap": null,
+  "northumbria-soap": null,
+  "northumbria-splash": null,
+  "northumbria-edt": null,
+  "lampasas-soap": null,
+  "lampasas-splash": null,
+  "ski-lodge-soap": null,
+  "apple-waffle-soap": null,
+  "bonafide-soap": null,
+  "hot-apple-cider-soap": null,
+  "deton-8-soap": null,
+  "deton8-soap": null
+ },
+ "c841_sitemap_2025-07-04.xml": {
+  "locs": 781,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [],
+  "pumpkin-spice-soap": [],
+  "eggnog-soap": [],
+  "eggnog-splash": [],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [],
+  "gingerbread-man-soap": [],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [],
+  "hot-apple-cider-soap": [],
+  "deton-8-soap": [],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2025-12-06.xml": {
+  "locs": 803,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [
+   "eggnog-shave-soap"
+  ],
+  "eggnog-splash": [
+   "eggnog-aftershave-splash"
+  ],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [
+   "gingerbread-man-shave-soap"
+  ],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [
+   "northumbria-shave-soap-3oz"
+  ],
+  "northumbria-splash": [
+   "northumbria-aftershave-splash-2oz"
+  ],
+  "northumbria-edt": [
+   "northumbria-eau-de-toilette-cologne"
+  ],
+  "lampasas-soap": [
+   "lampasas-shave-soap-3oz"
+  ],
+  "lampasas-splash": [
+   "lampasas-aftershave-splash-2oz"
+  ],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [
+   "bonafide-shave-soap"
+  ],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2026-01-23.xml": {
+  "locs": 834,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [],
+  "sb-129-splash": [],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [
+   "eggnog-shave-soap"
+  ],
+  "eggnog-splash": [
+   "eggnog-aftershave-splash"
+  ],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [
+   "gingerbread-man-shave-soap"
+  ],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [
+   "bonafide-shave-soap"
+  ],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ },
+ "c841_sitemap_2026-03-02.xml": {
+  "locs": 859,
+  "real": true,
+  "barbershop-soap": [
+   "barbershop-shave-soap"
+  ],
+  "d-503-soap": [
+   "d-503-shave-soap"
+  ],
+  "sb-129-soap": [
+   "sb-129-shave-soap"
+  ],
+  "sb-129-splash": [
+   "sb-129-aftershave-splash"
+  ],
+  "christmas-eve-soap": [
+   "christmas-eve-shave-soap"
+  ],
+  "autumn-glory-soap": [],
+  "autumn-glory-splash": [
+   "autumn-glory-aftershave-splash"
+  ],
+  "pumpkin-spice-soap": [
+   "pumpkin-spice-shave-soap"
+  ],
+  "eggnog-soap": [
+   "eggnog-shave-soap"
+  ],
+  "eggnog-splash": [
+   "eggnog-aftershave-splash"
+  ],
+  "candy-cane-soap": [
+   "candy-cane-shave-soap"
+  ],
+  "candy-cane-splash": [
+   "candy-cane-aftershave-splash"
+  ],
+  "gingerbread-man-soap": [
+   "gingerbread-man-shave-soap"
+  ],
+  "chestnuts-roasting-soap": [],
+  "northumbria-soap": [],
+  "northumbria-splash": [],
+  "northumbria-edt": [],
+  "lampasas-soap": [],
+  "lampasas-splash": [],
+  "ski-lodge-soap": [],
+  "apple-waffle-soap": [],
+  "bonafide-soap": [
+   "bonafide-shave-soap"
+  ],
+  "hot-apple-cider-soap": [
+   "hot-apple-cider-shave-soap"
+  ],
+  "deton-8-soap": [
+   "deton-8-shave-soap"
+  ],
+  "deton8-soap": []
+ }
+}

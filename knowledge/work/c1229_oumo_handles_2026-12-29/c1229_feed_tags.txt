@@ -1,0 +1,104 @@
+distinct tags: 40
+  x81 '2026.12 Updates - Christmas'
+  x76 '2027.01 Updates'
+  x48 'Classic'
+  x41 '2026.11.11'
+  x33 'handtied knot'
+  x33 'Wooden Handle'
+  x31 'Custom Resin'
+  x29 'Cerberus'
+  x26 '2026.9 Resin'
+  x21 '9th Metal'
+  x20 'custom ebonite'
+  x19 'TWOFACE CREAM'
+  x11 'Custom Glaze'
+  x11 'TWO FACE OIL'
+  x10 '2026.7.Tulip'
+  x9 '2025 Knots'
+  x9 '2026.7.Resin'
+  x9 'Metal'
+  x8 'Frosted'
+  x8 'barrel'
+  x7 'Custom Foil Gilding'
+  x7 '2026 spring'
+  x6 '2025.6 Knots'
+  x6 'Exceed-玖'
+  x6 'Honeycomb Master'
+  x6 'shaving tools'
+  x5 'shangzhou'
+  x4 '9th Glaze Hybrid'
+  x3 'HorseExceed-1'
+  x3 '2026.11.11 knots'
+  x3 '2026.10 Updates'
+  x3 'Lattice-Labyrinth'
+  x2 'chitu-2'
+  x2 '9th knots'
+  x2 'Classic Honeycomb'
+  x2 '炎黄图腾'
+  x2 '金阙丹霄'
+  x2 '2024 Halloween'
+  x2 'shaving brush handle'
+  x1 '玄绛流丹'
+
+=== products with 'classic' in tags ===
+  'Meiping - Ivory White shaving brush handle' tags=['Classic']
+  'Dougong - Ivory White shaving brush handle' tags=['Classic']
+  'Wusha - Ivory White shaving brush handle' tags=['Classic']
+  'Zhanjiao - Ivory White shaving brush handle' tags=['Classic']
+  'Yuxi - Ivory White shaving brush handle' tags=['Classic']
+  'Wusha - Classic Black shaving brush handle' tags=['Classic']
+  'Meiping - Classic Black shaving brush handle' tags=['Classic']
+  'Zhanjiao - Classic Black shaving brush handle' tags=['Classic']
+  'Dougong - Classic Black shaving brush handle' tags=['Classic']
+  'Yuxi - Classic Black shaving brush handle' tags=['Classic']
+  'Classic Honeycomb - ‘Weave Through‘ shaving brush handle' tags=['Classic Honeycomb']
+  'Classic Honeycomb - ‘紫气东来‘ shaving brush handle' tags=['Classic Honeycomb']
+  'Connon - Ivory White shaving brush handle' tags=['Classic']
+  'Connon - Classic Black shaving brush handle' tags=['Classic']
+  'Exceed-陆-Classic shaving brush handle' tags=['Classic']
+  'Venus - Classic Black shaving brush handle' tags=['Classic']
+  '杜康 - Ivory White shaving brush handle' tags=['Classic']
+  '国士无双 - Ivory White shaving brush handle' tags=['Classic']
+  'New Chubby - Ivory White shaving brush handle' tags=['Classic']
+  'Climber - Ivory White shaving brush handle' tags=['Classic']
+  'Big Hand - Ivory White shaving brush handle' tags=['Classic']
+  'Compass -Ivory White shaving brush handle' tags=['Classic']
+  'Warhammer - Ivory White shaving brush handle' tags=['Classic']
+  'Venus - Ivory White shaving brush handle' tags=['Classic']
+  'Destiny- Ivory White shaving brush handle' tags=['Classic']
+  'Pandora - Ivory White shaving brush handle' tags=['Classic']
+  'Fortress - Ivory White shaving brush handle' tags=['Classic']
+  'Lighthouse - Ivory White shaving brush handle' tags=['Classic']
+  'Element  - Ivory White shaving brush handle' tags=['Classic']
+  'Ding-2-Ivory White shaving brush handle' tags=['Classic']
+  'Ding-1 - Ivory White shaving brush handle' tags=['Classic']
+  'Element  - Classic Black shaving brush handle' tags=['Classic']
+  'Lighthouse - Classic Black shaving brush handle' tags=['Classic']
+  'Fortress - Classic Black shaving brush handle' tags=['Classic']
+  'Pandora - Classic Black shaving brush handle' tags=['Classic']
+  'Destiny- Classic Black shaving brush handle' tags=['Classic']
+  'Warhammer - Classic Black shaving brush handle' tags=['Classic']
+  'Compass -Classic Black shaving brush handle' tags=['Classic']
+  'Big Hand - Classic Black shaving brush handle' tags=['Classic']
+  'Climber - Classic Black shaving brush handle' tags=['Classic']
+  'Ding-2-Classic Black shaving brush handle' tags=['Classic']
+  'Exceed-叁-Classic shaving brush handle' tags=['Classic']
+  'Exceed-贰-Classic shaving brush handle' tags=['Classic']
+  'Exceed-伍-Classic shaving brush handle' tags=['Classic']
+  '国士无双 - Classic Black shaving brush handle' tags=['Classic']
+  '杜康 - Classic Black shaving brush handle' tags=['Classic']
+  'Ding-1 - Classic Black shaving brush handle' tags=['Classic']
+  'New Chubby - Classic Black shaving brush handle' tags=['Classic']
+  'Exceed-壹-Classic shaving brush handle' tags=['Classic', 'shaving brush handle']
+  'Exceed-肆-Classic shaving brush handle' tags=['Classic', 'shaving brush handle']
+
+=== '5th Anniversary' knot body (first 800 chars) ===
+  TITLE: '5th Anniversary Special Edition Handtie badger knot' created=2022-04-18T23:37:28-07:00
+  BODY: About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width &amp; depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } 5th Anniversary Special Edition - Here's our gift for you all. This is the Finest two band that is closest to the touch of the last century. It has a strong scratching feeling, moderate softness and moderate Backbone. This batch of products was produced on April 18, 2022, with a total of 400 pieces, and it is also out of pri
+  variants: [('23 / Bulb', '20.40'), ('23 / Fan', '20.40'), ('25 / Bulb', '22.10'), ('25 / Fan', '22.10'), ('27 / Bulb', '28.70'), ('27 / Fan', '28.70'), ('29 / Bulb', '34.00'), ('29 / Fan', '34.00')]
+
+=== products with 'new gen' in title/body ===
+  'Manchuria M-7  finest two band badger handtied knot' created=2025-01-15T01:46:30-08:00
+  'Tyrant T-8 finest two band badger handtied knot' created=2025-01-15T01:44:11-08:00
+
+=== products with 'brown tip' in title/body ===

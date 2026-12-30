@@ -1,0 +1,134 @@
+# Evidence note — (389) Stirling balm/oil price-change timing, CDX retry + capture reads
+Run 2026-12-27 ~09:06 CST. Thread: backlog's oldest unchecked item (389)
+— Stirling balm/oil price-change timing (bracket 2025-06-20 → 2026-11-24;
+Jul 8, 2026 bulk re-publish is the working attribution). Twin item (388)
+already resolved 2026-12-27 ~05:06 (no buyer-side narration; JoelB Oct 19
+Island Man row is the one post-changeover use).
+
+## (389) RESOLVED as NARROWED (not date-pinned to a day)
+- CDX is BACK UP this run: exact-handle queries returned HTTP 200 first
+  attempt via urllib (c389b_cdx_check.py). Window Jul 8 → Dec 27, 2026 is
+  genuinely EMPTY for both Executive Man handles (0 rows each):
+  - balm (stirlingsoap.com/products/executive-man-post-shave-balm):
+    alltime 14 captures, latest 2025-06-20 13:10:16 (cdx_balm_alltime.json).
+  - oil (stirlingsoap.com/products/executive-man-beard-pre-shave-oil):
+    alltime 17 captures, latest 2025-07-26 18:26:58 (cdx_oil_alltime.json;
+    note the 2021-06-12 20:08:29 capture is duplicated in CDX).
+  - Confirms the 2026-11-25 recheck (oil latest 2025-07-26, balm latest
+    2025-06-20); the 05:06 run's CDX failure was transport, not data.
+- Store-wide prefix query (url=stirlingsoap.com/products/*,
+  from=20260708&to=20261227, filter=statuscode:200, collapse=urlkey):
+  30 captures in-window (cdx_products_prefix_window.json) — the store WAS
+  crawled Jul 10 – Dec 10, 2026, so the Executive Man empty window is
+  genuine absence, not a crawl gap. In-window captures: aftershave-splash
+  -sample-pack-5ml + Falkor splash (+.json) 2026-07-10; Bergamot Lavender
+  witch hazel, Campania conditioner bar, Iced Pineapple conditioner bar,
+  lip scrub, Mountain Man splash, Multicam dopp kit, Rosemary Mint
+  conditioner bar, synthetic 2-band brush, collapsible bowl 2026-08-08;
+  Stirling Black EdT + Vanilla Sandalwood balm 2026-09-06; Carmichael
+  bath soap 2026-09-30; Cockbite soap, Goron Spice soap + splash, Yue
+  soap + splash 2026-12-05; Ski Lodge soap 2026-12-06; Arkadia soap,
+  Campania soap, Christmas Eve EdT (.json), Hot Apple Cider soap
+  2026-12-09/10.
+- Vanilla Sandalwood balm capture PAIR read by live browser (two
+  browser tasks, 09:09–09:12 CST; both loaded as real product pages,
+  standard replay URLs; first task also read the Falkor .json capture):
+  - 2025-06-20 12:44:26 capture: price $9.45 (regular price); size
+    ~4.0oz; SKU 1088-PSB; in stock; 5 stars / 5 ratings. Ingredients in
+    PLAIN-ENGLISH names: "Distilled Water, Witch Hazel, Aloe, Emulsifying
+    Wax, Meadowfoam Seed Oil, Glycerin, Myristyl Myristate
+    (Co-Emulsifier), Grapeseed Oil, Refined Shea Butter, Fragrance Oil,
+    Vitamin E, Optiphen Plus, Stearic Acid, Coconut Oil, Allantoin,
+    Vanilla Stabilizer" (+ Allantoin white-specks note).
+  - 2026-09-06 11:11:42 capture: price $9.60 (under "Price / Regular
+    price"); size 4.0oz; SAME SKU 1088-PSB; in stock, ready to ship;
+    5.00 stars / 9 reviews. Ingredients in INCI names: "Aqua (Distilled
+    Water), Hamamelis Virginiana (Witch Hazel), Aloe Barbadensis (Aloe)
+    Leaf Juice, Cetyl Stearyl Alcohol & Polysorbate 60 (Emulsifying
+    Wax), Limnanthes Alba (Meadowfoam) Seed Oil, (Vegetable) Glycerin,
+    Myristyl Myristate (Co-Emulsifier), Vitis Vinifera (Grape) Seed Oil,
+    Butyrospermum Parkii (Shea Butter), Parfum (Fragrance),
+    Phenoxyethanol & Caprylyl Glycol & Sorbic Acid (Optiphen Plus),
+    Tocopheryl Acetate (Vitamin E), Stearic Acid, Cocos Nucifera
+    (Coconut) Oil, Allantoin" (+ same Allantoin white-specks note).
+    Product image failed to load in the capture; all text rendered.
+    Toolbar confirms 16 captures for the URL, 19 Sep 2019 – 6 Sep 2026.
+  - CDX alltime for this handle: 17 rows (cdx_vanilla_balm_alltime.json);
+    the 2025-06-20 capture is the immediate predecessor of 2026-09-06
+    (same crawl day as the Executive Man balm's last capture).
+- VERDICT: balm price change CONFIRMED between Jun 20, 2025 and Sep 6,
+  2026 on a second scent (Vanilla Sandalwood $9.45 → $9.60, same SKU,
+  same size), and the relabel plain-English → INCI in the same window —
+  corroborates the Nov 24 (c386) "balm relabeled only, same ingredient
+  set" verdict on a second scent. Bracket for the change moment tightens
+  to Jul 8 → Sep 6, 2026 IF the Jul 8 bulk re-publish is the change
+  moment (working attribution, still not directly proven — no capture
+  falls between Jul 8 and Sep 6 for any balm handle).
+- NEW: balm prices are SCENT-SPECIFIC — Vanilla Sandalwood $9.60
+  (Sep 6, 2026) vs Executive Man $9.95 (live site, Nov 24 read). The
+  Nov 24 "balm $9.45 → $9.95" phrasing was Executive-Man-specific;
+  never cite a single balm price for the line. Old price was uniform
+  $9.45 (both scents at $9.45 in the Jun 2025 captures).
+- NUANCE (observation, not a formula verdict): the 2025 Vanilla list
+  ends with "Vanilla Stabilizer"; the 2026 INCI list shows no stabilizer
+  equivalent — possibly folded into Parfum or dropped from the label.
+  New narrow lead (1173).
+- OIL TIMING STILL UNPINNED: no oil-handle capture in the window
+  (latest Jul 26, 2025); oil $13.95 → $14.95 still rests on the Jul 8
+  re-publish attribution alone. New narrow lead (1171).
+- BONUS: Falkor Aftershave Splash (2oz) .json capture 2026-07-10
+  15:36:44: "price":"9.10", "compare_at_price":"11.95", SKU 1198-ASR2,
+  2oz bottle, 6.0 oz weight — splash on sale two days after the
+  re-publish; a data point, not a pin (splash pricing is separate
+  from balm/oil).
+
+## (1155) RECHECKED, still open
+- B&M .js re-sweep, 16 targets, 0 fails (curl -sSL; script
+  c389b_bm_js_resweep_curl.py; output c389b_bm_js_resweep.json — renamed
+  from the copied script's hardcoded c1161_bm_js_resweep.json name).
+  Baseline is the 05:06 run's file (the 07:06 run compared against the
+  same baseline and found all SAME). NONE with qty>0.
+- Deepenings vs 05:06: Seville soap −3 → −5, Bay Rum soap −4 → −5,
+  Ubrique soap −4 → −5, First Snow soap −4 → −5, 42 LE soap 0 → −2,
+  Waves soap 0 → −1, Leviathan soap 0 → −2, package protection Tier 3
+  −1150 → −1151. Unchanged: Fougère Gothique −3, Spice −2, Cheshire
+  −1, Sunny Lane splash 0, Sunny Lane soap −1, Lavender splash 0,
+  Leviathan EdT 0, Leviathan balm 0. Orders keep landing against zero
+  stock — live backorder flow.
+
+## (1092) LG 2026 winner STILL UNPINNED
+- Web search this run: Spotify for Creators LG podcast still at
+  Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread.
+
+## Watches
+- (478) B&M 98 products / 58 any-avail / 56 all-avail, ZERO flips vs
+  07:06 (c389b_watchdiff.py/.txt; OLD = c1161 watches). Watch handles:
+  Spice splash out $24.99; Seville splash out $24.99; Seville balm in
+  $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out
+  $1.49; Lavanille sample in $3.99. Shared updated_at
+  2026-12-27T10:07:25-05:00 (single value across all 98 — bulk touch).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all
+  available:true, $70/2 oz (samples $4).
+- WWBW 118 products / 2 any-avail, ZERO flips (Bronze Spring $80,
+  Gokopelli $65).
+- (756) Stirling UNCHECKED — urllib IncompleteRead (63,180 bytes) +
+  curl 403/000 (empty reply), not a delist; last-good feed c1137
+  (250/240/238). watches/st_p1.json absent (fetch failed both
+  transports; curl wrote no file).
+- Fetch scripts: c389b_fetch_watches.py (copied from c1161),
+  c389b_watchdiff.py (OLD path repointed to c1161 watches).
+
+## Dataset
+- No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24
+  still missing per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1171) Stirling oil price timing — no oil-handle capture in the
+  Jul 8 → Dec 27, 2026 window; needs another route (live price
+  history? none known) or a future capture.
+- (1172) Stirling balm scent-specific price ladder — map other
+  scents' balm prices from captures/live (Vanilla $9.60 vs Executive
+  Man $9.95 already splits the line; how many price points are there?).
+- (1173) Vanilla Stabilizer present in the 2025 Vanilla Sandalwood
+  balm list, absent from the 2026 INCI list — label omission or
+  formula tweak? Check another scent's pair for a stabilizer line.

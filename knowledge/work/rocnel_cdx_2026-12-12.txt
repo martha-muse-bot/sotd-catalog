@@ -1,0 +1,105 @@
+Rocnel 2026-12-12 ~23:06 CST run — CDX inventory + 2023 MC / 2025 copper MC
+========================================================================
+
+CDX queries (web.archive.org/cdx, url=rocnel.com*, filter=statuscode:200,
+collapse=urlkey) — run 2026-12-12 ~23:06 CST. The `rocnel.com/product/*`
+wildcard shape returned [] / empty both times (bot-wall); the `rocnel.com*`
+shape worked (200, 28,218 bytes for 2022; 9,656 bytes for 2024).
+
+2022 product_id captures (timestamp, URL):
+- 20220818094504 product_id=426
+- 20220411131411 product_id=427  (2022 standard Sailor L, EUR 440 — read 21:06 run)
+- 20220818110633 product_id=428
+- 20220818114400 product_id=429
+- 20220818111524 product_id=430
+- 20221207171548 product_id=433  (MODEL SE-P ALL SOLID 316L, EUR 25 — read 21:06 run)
+- 20221207175922 product_id=434  (ELITE MODEL (2022), EUR 285, 99 g — read 21:06 run)
+No other 2022 product IDs captured. 426/428/429/430 titles UNRECOVERED this
+run: raw `id_` snapshot reads returned the Wayback "One moment, please..."
+bot-check interstitial; `if_` reads returned 200 with playback JS then 429
+Too Many Requests on alternating IDs. CDX files saved: /tmp/cdx2022.json
+(123 rows), /tmp/cdx2024.json (49 rows) — NOT copied into knowledge/work
+(they are re-derivable from CDX; this note is the record).
+
+2024 product_id captures (timestamp, URL):
+- 20240418160506 product_id=426 (still listed in 2024)
+- 20240519115526 product_id=430 (still listed in 2024)
+- 20240617211026 product_id=434 (still listed in 2024)
+- 20240418172349 product_id=436
+- 20240617205929 product_id=437
+- 20240418162327 product_id=438
+- 20240617200356 product_id=439
+- 20240418163339 product_id=440
+- 20240418172045 product_id=441
+- 20240418161756 product_id=443
+- 20240418170731 product_id=444
+- 20240418174840 product_id=445
+NOT captured in 2024: 427, 428, 429, 433 (delisted by Apr 2024, or uncaptured
+— absence from CDX is not proof of delisting), 435, 442 (never captured in
+either year). 436-445 titles unrecovered (same bot-wall as 2022 IDs).
+
+2023 MC owner watch (746) — new evidence, still NO owner attestation:
+- B&B thread 649716 "Rocnel Sailor 2024", #6 (Feb 2024, verbatim via search):
+  "The 2023 version saw the rounded top cap remained, but the razor was
+  pretty much the same as the 2022 which saw only the faithful buying it
+  to stay loyal to Murat and purchased to have one for their collection
+  mostly... I don't think I've seen a 2023 MC posted on any forum and
+  suspicions are it was due to price as it was the highest we've seen to
+  date."
+- Same thread #8: "As I have stated previously I can't recall actually
+  seeing a 2023 MC out in the wild but I have no doubt there will be a few
+  of the Ti roaming around with the collectors, but I'm sure it won't be
+  many!!"
+- Second independent community statement (after 649716's earlier-cited
+  "I don't think I've seen a 2023 MC posted on any forum") of zero 2023 MC
+  sightings in the wild as of Feb 2024. Watch continues; new route: BST /
+  resale listings (a 2023 MC changing hands would be the first sighting).
+
+2023 MC listing details (B&B Sailor thread p.27, Feb 1, 2023, verbatim):
+- "as of today only the 2023 MC model is available, she retails for 950 EUR
+  (or if you desire a solid gold adjuster ring there's the option to shell
+  out 1900 EUR)"
+- 2023 standard EUR 620, "identical to the EUR 950 Master Collection model"
+- MC number "lasered under the base plate rather than on an intricate
+  button in the handle base" (2021's button numbering retired)
+- "the idea seems to be that the Master Collection is made end-to-end by a
+  single 'master builder'"
+- Cosmetic change: flattened sides on the head (poster disliked vs prior
+  rounded); rounded top cap retained; gold-plating on the adjustment ring
+  gone (2021 MC gold-plated band; 2022 MC/standard brass ring)
+- "I'm still very satisfied with my 2021 MC."
+
+2025 copper MC (748) — PRICE PINNED to a named source:
+- Elite Traveler, "The Best Luxury Grooming and Beauty Gifts For Him",
+  published 2025-11-21, updated 2025-11-24
+  (https://elitetraveler.com/lifestyle/shopping/gift-guides/grooming):
+  "Adjustable copper razor, Rocnel ... This unique all-copper model from
+  their 2025 Master Collection is a feat of engineering, and with a limited
+  number set for production, it will become an instant collector's item.
+  Price $1,060"
+- Same entry: "The Istanbul-based artisans work with materials ranging
+  from 316 stainless steel to grade five titanium and manage to craft their
+  products without resorting to plating, welding or pressing methods ...
+  finishing techniques usually reserved for luxury watches."
+- WEIGHT still unpinned: no weight in the Elite Traveler entry; the only
+  weight figure anywhere remains Sharpologist Mar 2026 AI-note "copper
+  editions can reach up to 193 grams" — single source, AI-garbled block,
+  stays lead-grade. The 190 g on product 454's May 2026 snapshot is NOT
+  corroboration (454 is the 2026 steel MC listing; hypothesis only).
+- Note: the OTHER Elite Traveler guide checked this run ("Editor's Choice
+  Gift Guide", 2025-12-01) contains NO Rocnel — the copper MC is only in
+  the grooming guide above. Do not cite the Editor's Choice guide for it.
+
+B&M (478) — products.json live 2026-12-12 ~23:06 CST (curl):
+- 90 products; bulk updated_at 2026-12-13T00:07:03-05:00
+- Ubrique Aftershave Splash AVAILABLE $24.99 (unchanged)
+- Shaving soaps: still ALL OUT except Shaving Soap Sample: Lavanille $3.99
+- Hand & Body Soaps AVAILABLE (6): Lavanille, Spice, Waves, Lavender, Bay
+  Rum, Seville — first run to enumerate these as available; prior runs
+  counted shaving-soap listings only, so do NOT cite this as a restock
+  without a prior-run comparison (the 21:06 run did not check hand/body).
+- 5 for $35 Soap Bundle AVAILABLE.
+
+Dataset: no new pull — still 242,662 rows, max 2026-12-11. Notes-mining
+slice >=2026-12-11 already covered by the 17:06 run (39 rows, 0 hits);
+no re-run on identical data.

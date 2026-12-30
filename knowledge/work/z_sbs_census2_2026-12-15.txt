@@ -1,0 +1,101 @@
+names: 73
+ 318 rows   1 authors  2020-10-05 -> 2026-12-03  | Maize | ['scribe__']
+ 207 rows   1 authors  2020-09-01 -> 2026-06-30  | Confidence | ['rocketk455']
+ 197 rows   2 authors  2020-09-22 -> 2026-09-04  | Kearney | ['rocketk455', 'rocketk456']
+ 143 rows   1 authors  2022-07-31 -> 2026-09-07  | DeMaranville | ['rocketk455']
+ 109 rows   1 authors  2020-09-23 -> 2025-05-04  | Alvo | ['wallygator88']
+  94 rows   1 authors  2024-10-12 -> 2026-07-11  | Ord | ['BossHoggins10']
+  84 rows   1 authors  2023-07-27 -> 2026-06-25  | Grant | ['jwoods23']
+  81 rows   1 authors  2022-11-15 -> 2025-09-12  | Tekamah | ['wyze0ne']
+  70 rows   2 authors  2022-07-28 -> 2026-03-29  | Geneva | ['OnionMiasma', 'Zimora']
+  64 rows   1 authors  2021-06-25 -> 2026-10-15  | Sheridan | ['Tetriside']
+  62 rows   4 authors  2022-06-02 -> 2026-12-11  | Crofton | ['InfernalInternal', 'brokenjaw622', 'wallygator88', 'wyze0ne']
+  59 rows   1 authors  2024-12-29 -> 2026-12-12  | Elyria | ['snoo-ting']
+  54 rows   1 authors  2024-08-01 -> 2025-09-03  | Burton | ['wyze0ne']
+  41 rows   1 authors  2021-06-18 -> 2022-07-30  | Rope Swing | ['nickasimpson']
+  41 rows   1 authors  2023-10-04 -> 2025-09-12  | Mood Indigo | ['OnionMiasma']
+  36 rows   2 authors  2024-08-02 -> 2025-11-11  | Steinauer | ['StopTheHumans', 'brokenjaw622']
+  32 rows   1 authors  2025-08-01 -> 2025-09-01  | Verdel | ['KerblimeySkal']
+  31 rows   1 authors  2020-08-01 -> 2020-08-31  | Albion | ['NickelCity_716']
+  31 rows   1 authors  2025-08-01 -> 2025-08-31  | Sprague | ['InfernalInternal']
+  28 rows   1 authors  2026-01-06 -> 2026-06-29  | Courage | ['AdWorried2804']
+  24 rows   1 authors  2022-01-13 -> 2025-05-09  | Springview | ['wallygator88']
+  24 rows   1 authors  2022-12-22 -> 2025-04-11  | Elk | ['Ramjet615']
+  24 rows   2 authors  2023-06-24 -> 2026-10-13  | Barada | ['InfernalInternal', 'brokenjaw622']
+  22 rows   1 authors  2024-08-01 -> 2025-07-15  | Pierce | ['souleater7173']
+  20 rows   1 authors  2023-07-02 -> 2026-06-08  | Otoe | ['Ramjet615']
+  17 rows   2 authors  2021-05-12 -> 2022-08-18  | Seneca | ['ChangoBat', 'wyze0ne']
+  17 rows   1 authors  2024-09-04 -> 2025-06-10  | Red | ['Ramjet615']
+  16 rows   3 authors  2021-03-01 -> 2024-02-28  | Naponee | ['BVsaPike', 'OnionMiasma', 'SamIAmShepard']
+  16 rows   1 authors  2022-12-25 -> 2024-12-09  | Hopper | ['sahenders']
+  16 rows   1 authors  2024-07-27 -> 2026-02-28  | Garland | ['brokenjaw622']
+  15 rows   1 authors  2023-08-25 -> 2026-04-06  | Naper | ['Ramjet615']
+  14 rows   1 authors  2021-02-12 -> 2022-02-01  | Zuma | ['el_charminman']
+  12 rows   1 authors  2024-09-18 -> 2025-09-14  | Murdock | ['Gaidin23']
+  11 rows   1 authors  2021-09-03 -> 2025-11-05  | Rimmington | ['Ramjet615']
+  10 rows   1 authors  2024-06-28 -> 2024-11-11  | Decatur | ['InfernalInternal']
+   9 rows   1 authors  2025-07-18 -> 2026-02-25  | Cowles | ['Ramjet615']
+   8 rows   1 authors  2021-09-02 -> 2025-12-10  | Boyd | ['Ramjet615']
+   8 rows   1 authors  2025-07-22 -> 2026-03-15  | Kimball | ['Ramjet615']
+   6 rows   1 authors  2022-04-20 -> 2023-07-14  | custom | ['Degensfromupcountry']
+   5 rows   1 authors  2021-09-17 -> 2022-01-13  | Custom | ['Degensfromupcountry']
+   5 rows   1 authors  2026-06-07 -> 2026-11-23  | Resilience | ['hugbckt']
+   4 rows   1 authors  2021-06-01 -> 2021-06-25  | McConaughy | ['ShavingInCT']
+   4 rows   1 authors  2022-09-05 -> 2023-01-18  | Dustin | ['Zimora']
+   4 rows   1 authors  2022-11-06 -> 2026-04-08  | Elkhorn | ['Ramjet615']
+   4 rows   1 authors  2024-09-01 -> 2025-07-31  | Ohio | ['Impressive_Donut114']
+   4 rows   1 authors  2025-07-13 -> 2026-03-25  | Napier | ['Ramjet615']
+   4 rows   1 authors  2025-08-01 -> 2025-08-04  | Hardy | ['Specialist-Quiet-833']
+   3 rows   1 authors  2021-02-28 -> 2021-06-03  | Tilden | ['Dbc00per']
+   3 rows   1 authors  2021-03-05 -> 2021-04-17  | Rimington | ['Ramjet615']
+   3 rows   1 authors  2022-01-19 -> 2022-01-27  | Cass | ['Zosomeone']
+   3 rows   1 authors  2025-05-25 -> 2025-07-07  | Blue | ['Ramjet615']
+   2 rows   1 authors  2020-09-01 -> 2024-06-03  | Devaney | ['BVsaPike']
+   2 rows   1 authors  2020-10-15 -> 2020-10-16  | Kindergarden | ['Ythin']
+   2 rows   2 authors  2020-12-09 -> 2022-12-10  | Elsie | ['DoctorRotor', 'imblasted']
+   2 rows   1 authors  2022-05-30 -> 2022-09-06  | Cushing | ['purple_ombudsman']
+   2 rows   1 authors  2022-06-07 -> 2022-06-18  | Alive | ['OBeardWanKenobe']
+   2 rows   1 authors  2023-12-01 -> 2023-12-02  | Council Bluffs | ['OnionMiasma']
+   2 rows   1 authors  2024-11-15 -> 2026-12-13  | Ohiowa | ['Impressive_Donut114']
+   2 rows   1 authors  2026-07-20 -> 2026-09-10  | Dundy | ['Just_Bit2698']
+   1 rows   1 authors  2020-08-11 -> 2020-08-11  | Soaps- | ['chrismcshaves']
+   1 rows   1 authors  2020-08-16 -> 2020-08-16  | Leigh | ['nickasimpson']
+   1 rows   1 authors  2020-09-02 -> 2020-09-02  | Hastings | ['chrismcshaves']
+   1 rows   1 authors  2021-06-28 -> 2021-06-28  | Hooper | ['Misplaced_Texan']
+   1 rows   1 authors  2021-08-27 -> 2021-08-27  | Butterscotch | ['leiaw']
+   1 rows   1 authors  2022-06-03 -> 2022-06-03  | Sabbatical | ['purple_ombudsman']
+   1 rows   1 authors  2022-08-22 -> 2022-08-22  | Hamilton | ['purple_ombudsman']
+   1 rows   1 authors  2023-01-20 -> 2023-01-20  | Knox | ['Zosomeone']
+   1 rows   1 authors  2023-07-03 -> 2023-07-03  | Duele | ['unitedstatesghost']
+   1 rows   1 authors  2023-07-10 -> 2023-07-10  | Mood | ['OnionMiasma']
+   1 rows   1 authors  2025-06-14 -> 2025-06-14  | Gresham | ['souleater7173']
+   1 rows   1 authors  2026-05-31 -> 2026-05-31  | Dundee | ['putneycj3']
+   1 rows   1 authors  2026-10-01 -> 2026-10-01  | Soaps-Authenticity | ['Specialist-Break-495']
+   1 rows   1 authors  2026-10-07 -> 2026-10-07  | Starscape | ['ginopono']
+
+unparsed strings: 271 distinct, 1459 rows
+ 139  Summer Break GP B11
+  50  Summer Break Soaps B9A
+  49  Summer Break Soaps - [Mountain Laurel, synthetic 26mm Maggard knot](https://i.imgur.com/Zk63C7Z.jpg) (from London Razors Mountain Laurel release PIF)
+  40  Summer Break Soaps handle, 28mm Declaration Grooming B11
+  35  Summer Break Soaps 26mm APSC Synbad Fan
+  34  Summer Break GP B11.
+  34  Summer Break Soaps “Dundy” Maggard Boar 26mm
+  33  Summer Break Soaps &quot;Kindergarden&quot; / Declaration Grooming 26mm B10
+  33  Summer Break Soaps 28mm Synthetic
+  33  Summer Break Soaps “Stanton” w/ V8 Tip
+  33  Summer Break Soaps Handle w/ 26mm Quartermoon Synthetic
+  32  Summer Break “Rosalie” w/ 28mm TnS Tip V8
+  30  Summer Break DG B11
+  28  Summer Break Soaps / Maggard SHD
+  27  Summer Break Soaps - Nemaha (Custom Resin Handle 28mm & Maggards SHD 2-Band Badger Buld)
+  27  Summer Break Soaps - Unbleached Zenith 28mm Boar
+  24  Summer Break Soaps - [Mountain Laurel Handle, synthetic 26mm Maggard B&W knot](https://i.imgur.com/Zk63C7Z.jpg) (from SBS/London Razors tie-in PIF)
+  23  Summer Break Soaps w/Maggard 28mm Silvertip Badger
+  18  Summer Break Soaps “Tommy” 28mm V8 Badger Badger
+  18  Rad Dinosaur Creations + Summer Break Soaps - Joy - 26mm High Mountain Rex Silvertip Badger
+  17  Summer Break Soaps handle with 28mm boar
+  16  Summer Break Soaps DG B11 Declaration Grooming B11 Badger
+  15  SummerBreak 26m SHD
+  15  Summer Break 28mm Knight Knot
+  14  Summer Break Soaps &quot;Archie&quot; with 26mm Big Cypress silvertip badger bulb

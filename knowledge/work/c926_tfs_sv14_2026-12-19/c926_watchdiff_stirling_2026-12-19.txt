@@ -1,0 +1,21 @@
+--- Stirling: (850, 823) -> (850, 823)
+  SPOT: Rejuvenation - Shave Soap (3oz) | avail True
+  SPOT: Goron Spice - Shave Soap (3oz) | avail True
+  SPOT: Peffercorn - Shave Soap (3oz) | avail True
+  SPOT: Liguria - Shave Soap (3oz) | avail True
+  SPOT: Rejuvenation - Post-Shave Balm | avail True
+  SPOT: Goron Spice - Post-Shave Balm | avail True
+  SPOT: Peffercorn - Post-Shave Balm | avail True
+  SPOT: Liguria - Post-Shave Balm | avail True
+  SPOT: Rejuvenation - Bath Soap | avail False
+  SPOT: Goron Spice - Bath Soap | avail False
+  SPOT: Peffercorn - Bath Soap | avail True
+  SPOT: Liguria - Bath Soap | avail False
+  SPOT: Rejuvenation - Aftershave Splash (2oz) | avail True
+  SPOT: Goron Spice - Aftershave Splash (2oz) | avail True
+  SPOT: Peffercorn - Aftershave Splash (2oz) | avail True
+  SPOT: Liguria - Aftershave Splash (2oz) | avail True
+  SPOT: Rejuvenation - Eau de Toilette (Cologne) | avail True
+  SPOT: Goron Spice - Eau de Toilette (Cologne) | avail True
+  SPOT: Peffercorn - Eau de Toilette (Cologne) | avail True
+  SPOT: Liguria - Eau de Toilette (Cologne) | avail True

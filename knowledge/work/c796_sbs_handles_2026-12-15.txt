@@ -1,0 +1,233 @@
+# (796) Summer Break Soaps handle line — Nebraska-town naming RESOLVED — 2026-12-15 ~17:06 CST
+
+## Thread
+Backlog (796), from the 15:06 RDC×SBS run: SBS is itself a handle maker
+(3,583 brush rows / 83 authors). Maker-page check + multi-author census
+per the Dogwood/H1 rule. Is the naming Nebraska towns, and which handles
+are multi-owner (handle-entry candidates)?
+
+## Verdict [catalog]
+**Nebraska-town naming is ESTABLISHED.** SBS handles are named after
+Nebraska places — mostly tiny villages, which is the tell: the pattern
+holds across 30+ names verified against Wikipedia's List of
+municipalities in Nebraska (528 municipalities, read 2026-12-15) plus
+unincorporated Nebraska communities. The maker's home city Kearney is
+one of the names. Non-town names exist too (virtues, words, surnames) —
+they are the exceptions, listed below.
+
+## Census (full corpus sotd_2016–2026_full.json, 242,784 rows, max 2026-12-14)
+- SBS brush-field rows: **3,606** (15:06's 3,583 + 23 Dec-14 rows) / **83 authors**.
+- Named handles extracted: **73 names** by quoted/dash/bare-token parse
+  (census scripts + outputs: knowledge/work/z_sbs_census_2026-12-15.py/.txt/.json,
+  z_sbs_census2_2026-12-15.py/.txt, z_sbs_names_2026-12-15.json),
+  PLUS **Ogallala** (5 rows) and **Gresham** (1 row) found via a catalog
+  cross-check — **75 names total**. Distinct brush strings: 449.
+- **Method caveat:** `&quot;`-quoted names were undercounted by the
+  census2 quoted-name regex (Kindergarden 33 rows, not 2; Ogallala
+  missed entirely until the catalog cross-check). Row counts for
+  &quot; names are lower bounds; author counts are unaffected (all
+  single-author).
+
+## Verified Nebraska municipalities among the handle names
+(cities/villages, Wikipedia municipalities list, read 2026-12-15)
+- Kearney (city, Buffalo — maker's home), Hastings (city, Adams),
+  Geneva (city, Fillmore), Ord (city, Valley), Grant (city, Perkins),
+  Tekamah (city, Burt), Crofton (city, Knox), Pierce (city, Pierce),
+  Albion (city, Boone), Stanton (city, Stanton), Ponca (city, Dixon),
+  Tilden (city, Madison/Antelope), Hooper (city, Dodge), Kimball (city,
+  Kimball), Alvo (village, Cass), Elyria (village, Valley), Burton
+  (village, Keya Paha — pop. 11), Verdel (village, Knox), Naponee
+  (village, Franklin), Steinauer (village, Pawnee), Barada (village,
+  Richardson — pop. 19), Naper (village, Boyd), Murdock (village,
+  Cass), Decatur (village, Burt), Cowles (village, Webster — pop. 21),
+  Dustin (see below), Ohiowa (village, Fillmore), Elsie (village,
+  Perkins), Cushing (village, Howard — pop. 36), Leigh (village,
+  Colfax), Sprague (village, Lancaster), Garland (village, Seward),
+  Springview (village, Keya Paha), Memphis (village, Saunders —
+  pop. 109; PhilosphicalZombie's note calls it "beautiful in blue
+  swirls"), Ogallala (city, Keith), Gresham (village, York).
+- Unincorporated Nebraska communities (NOT in the 528-municipality
+  list): **Seneca** (Thomas Co. — CDP, disincorporated 2014, pop. 33
+  in 2010; multiple sources incl. Nebraska TERC report + Wikipedia
+  unincorporated list) and **Sheridan** (ghost town, Wheeler Co. —
+  post office 1913–1935, Wikipedia). **Dustin** (Holt Co.) — NOT in
+  the municipalities list; unincorporated-community reading is a
+  LEAD, not verified this run.
+- County-only names (a Nebraska county, no matching town — pattern
+  still fits, weaker): Nemaha, Boyd, Cass, Knox, Dundy, Hamilton, Otoe.
+- Border-town exception: **Council Bluffs** (2 rows, OnionMiasma) is
+  in IOWA, across the Missouri from Omaha — counts as regional, not
+  Nebraska, but consistent with the geography theme.
+
+## H1 multi-author handle-entry candidates [catalog]
+Per the Dogwood/H1 multi-owner rule (named drops/shapes with 2+
+independent owners). Catalog has ZERO verified SBS brush entries and
+ZERO handle-shard SBS entries; the candidates below map onto existing
+unverified brush clusters validators can promote:
+- **Crofton — 62 rows / 4 authors** (InfernalInternal, brokenjaw622,
+  wallygator88, wyze0ne) — STRONGEST candidate. Clusters:
+  summer-break-soaps-crofton-26mm-ap-mig-v1 / -g5c / -apsc-mig /
+  -croton-w-26mm-tns-tip-v9-badger (+ summer-break-crofton-w-26mm-g5c…).
+- **Naponee — 16 rows / 3 authors** (BVsaPike, OnionMiasma,
+  SamIAmShepard). Cluster: summer-break-soaps-naponee-26mm-b3.
+- **Geneva — 70 rows / 2 authors** (OnionMiasma, Zimora). Clusters:
+  summer-break-soaps-geneva-b16-28mm / -geneva-w-apshaveco-g5c /
+  -geneva-w-oumo-tyrant-t-3-xd.
+- **Steinauer — 36 rows / 2 authors** (StopTheHumans, brokenjaw622).
+  Clusters: summer-break-steinauer-26mm-zenith-boar /
+  summer-break-steinauer-w-boti-26mm-sweet-grape.
+- **Barada — 24 rows / 2 authors** (InfernalInternal, brokenjaw622).
+- **Seneca — 17 rows / 2 authors** (ChangoBat, wyze0ne). Clusters:
+  summer-break-soaps-seneca-2bed / -seneca-synbad. NOTE: "Seneca
+  2BED" carries a Dogwood 2BED knot — split credit, knot is not SBS's.
+- **Elsie — 2 rows / 2 authors** (DoctorRotor, imblasted) — thin,
+  weakest candidate. Clusters: sbs-quot-elsie-quot-b11 (×3 variants).
+- **Zuma Tower — 16 rows / 2 authors** (el_charminman 14,
+  reguyw_nothingtolose 2) — NON-TOWN name; handle-entry candidacy is
+  a validator call (thinner than the town names). Cluster:
+  summer-break-soaps-zuma-tower-b10-28mm. B&B SOTD Jan 2022
+  corroborates el_charminman's string.
+- **Kearney — 197 rows / 2 authors — NOT a candidate:** the two
+  authors are rocketk455 (Kyle, the maker — 194 rows) + rocketk456
+  (3 rows, Jul 2023, same LG2023 posts, same SBS brushes — maker's
+  second account). Effectively maker-only. Same-household trap;
+  never count rocketk455 + rocketk456 as two independent owners.
+
+## Single-owner trap names (no entry, poster-frequency trap)
+High row counts, ONE author each — never an entry on volume alone:
+- **Maize — 318 rows / 1 author (scribe__, 2020-10-05 → 2026-12-03).**
+  NOT a Nebraska town (Maize is in Kansas) — corn-color reading is a
+  LEAD; do not file as a town name.
+- **Confidence — 207 rows / 1 author (rocketk455, the maker,
+  2020-09-01 → 2026-06-30).** A virtue word, pre-dating the 2025
+  RDC collab virtues by 5 years; Kyle's own daily brush. No entry.
+- **DeMaranville — 149 rows / 1 author (rocketk455).** Kyle's own
+  purple handle (his 2022-07-31 note: "I couldn't bare to let this
+  beautiful purple handle go so I sent it off for a b15 instead").
+  Derivation unpinned (surname? local family?) — lead (800).
+- **GP B11 — 139+34 rows / 1 author (rocketk455).** "GP" expansion
+  unknown — lead (799). (My census2 KNOT skip-list wrongly swallowed
+  "GP" as a knot token; GP is the handle name, B11 the DG knot.)
+- Alvo 109/1 (wallygator88), Ord 94/1 (BossHoggins10), Grant 84/1
+  (jwoods23), Tekamah 81/1 (wyze0ne), Elyria 59/1 (snoo-ting),
+  Burton 54/1 (wyze0ne), Sheridan 64/1 (Tetriside), Springview 24/1,
+  Elk 24/1 (Ramjet615 — "Elk" likely short for Elk Creek, Johnson
+  Co. — lead), Otoe 20/1, Pierce 22/1, Verdel 32/1, Sprague 31/1,
+  Albion 31/1, Nemaha 27+/1, Memphis 17/1, Hopper 16/1 (sahenders),
+  Naper 15/1, Murdock 12/1, Decatur 10/1, Cowles 9/1, Boyd 8/1,
+  Kimball 8/1, Ogallala 5/1, Elkhorn 4/1, McConaughy 4/1 (Lake
+  McConaughy, Keith Co. — a lake, not a town), Cushing 2/1,
+  Ohiowa 12/1 (CORRECTED 2026-12-15 ~17:30 — census2 undercounted: 6
+  "Ohiowa" + 6 "Ohio~wa~"/"Ohio's" rows, all Impressive_Donut114,
+  same AP Gelousy 28mm knot; "Ohio" folds into "Ohiowa",
+  author-scoped — catalog holds THREE clusters for this one handle:
+  summer-break-ohio-s-26mm-ap-shave-co-gelousy,
+  summer-break-ohiowa-28-mm-apshaveco-gelousy,
+  summer-break-ohiowa-28mm-apshaveco-gelousy), Dundy 2/1, Gresham 1/1, Dundee 1/1 (Omaha-neighborhood
+  reading is a lead), Hastings 1/1, Leigh 1/1, Hooper 1/1, Hamilton 1/1,
+  Knox 1/1, Tilden 3/1, Garland 16/1.
+
+## Non-town / other names (leads, never town-fold)
+- **Mood Indigo — 45 rows / 1 author (OnionMiasma, 2023).** A brush
+  named "Mood Indigo" (28mm Synthetic/Maggard Synthetic) — breaks
+  the town pattern; colorway-or-song-title reading, unpinned. **TRAP:
+  never fold into House of Mammoth Mood Indigo (the soap scent).**
+- **Rope Swing — 41 rows / 1 author (nickasimpson, Jun–Jul 2021).**
+  Scent-matched handle (SBS Rope Swing soap launched ~Jun 2021) OR a
+  soap string in the brush field; knot is Maggard SHD Bulb 28mm, so
+  it reads as a brush. Single-author; scent-match reading is a lead.
+- **Kindergarden — ~33 rows / 1 author (Ythin, Oct 2020).** School-theme
+  word (misspelled Kindergarten); among the earliest SBS handle
+  strings. No entry.
+- **Alive — 3 rows / 1 author (OBeardWanKenobe, 2022).** "Summer Break
+  Soaps Alive handle" + "SBS x House of Mammoth Alive" — a handle
+  named "Alive" (word, not town); the HoM pairing is a composite
+  (SBS handle + HoM Alive scent), not a collab. No entry.
+- **Field Day — 1 row (Mentioned_Videos, 2020-06-01).** Scent name in
+  the brush field — misfile or scent-matched handle; ignore.
+- **Zuma Tower** — see H1 list (non-town, 2 authors).
+- **Hopper, Rimington/Rimmington, Napier, Devaney, Tommy, Archie,
+  Lucas, Zuma, Red, Blue, Sabbatical, Butterscotch, Starscape** —
+  single-author words/names; Devaney likely honors Bob Devaney
+  (Nebraska football) — lead; Rimington is a surname/English village,
+  not a Nebraska town — lead; "Starscape" (1 row, ginopono) collides
+  with the Dogwood Starscape colorway — **TRAP: never fold an SBS
+  "Starscape" string into Dogwood Starscape.**
+- **Council Bluffs** — Iowa, see above.
+
+## Maker-side: the handle line [catalog]
+- Kyle turns handles since ~2020: earliest dataset handle strings
+  Jun 2020 (Field Day 2020-06-01; Albion/Hastings Aug 2020;
+  Confidence/Kearney Sep 2020). Independent corroboration: B&B
+  thread 605874 #3 (Apr 2021): "the maker of Summer Break Soaps is
+  turning some cool handles now too"; djudge.me LG2025: "he also turns
+  some pretty cool brushes these days too." Lather Games hardware
+  sponsor (brushes = Hardware Sponsor Points, LG2024/2025).
+- Sales channel: DROPS ("wait for drops" per B&B #6, Apr 2021).
+  Maker site summerbreaksoaps.com (live 2026-12-15, 66 products) lists
+  NO own-brand handles: the "Shaving Brushes" collection holds exactly
+  the 12 RDC collab handles (all sold out) — own-brand handles are
+  delisted between drops (unlike the collab handles, which were
+  retained sold-out). Wayback CDX check of SBS handle listings was
+  BLOCKED this run (IA "Temporarily Offline") — retry later, not a
+  negative. Collections list (30) saved:
+  knowledge/work/sbs_collections_2026-12-15.json;
+  brush-collection feed: knowledge/work/sbs_brushes_collection_2026-12-15.json.
+- Knots: THIRD-PARTY throughout — DG B-series dominant (B3/B9A/B10/
+  B11/B13/B15/B16), Maggard (SHD, Timberwolf, G5, boar, 70/30),
+  TurnNShave (Tip V8/V9, Quartermoon, Shoat), AP Shave Co (G5C, Synbad,
+  Gelousy), Zenith boar, Griffith High Mountain, Omega, Oumo Tyrant,
+  Boti. **Split credit per the handle/knot rule; no SBS house knot.**
+  SBS sells Maggard knots as supplies (26mm/28mm listings on the
+  maker site). One verified catalog knot entry exists
+  (brush/summer-break-soaps-timberwolf-synthetic-24mm) — a Maggard
+  Timberwolf knot sold by SBS, not an SBS-made knot.
+- Catalog state: **153 SBS brush clusters, ZERO verified SBS brush
+  entries, ZERO handle-shard SBS entries.** The H1 candidates above
+  map onto existing unverified clusters.
+
+## Watches (live products.json, 2026-12-15 ~17:10 CST)
+- **(478) B&M NO CHANGE** — 90 products, 47 any-avail / 44 all-avail,
+  zero flips vs 15:06; Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+  listings, only Lavanille sample available; bulk updated_at
+  2026-12-15T18:10:10-05:00 (recurring Shopify bulk touch).
+- **(756) Stirling NO CHANGE** — 851 products, 804/784, zero flips;
+  Goron Spice EdT still IN STOCK ($25.15), bath soap still sold out;
+  shave soap/splash/balm available.
+- **(e) CL Parfums wind-down NO CHANGE** — 12 products, same four TBD
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true, $70/2 oz; stall ~8 weeks.
+- (769) TryThatSoap NOT rechecked this run (checked 15:06, still
+  sinkholed); (776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)
+  not rechecked — no new data (dataset max still 2026-12-14).
+
+## Sources
+- Dataset census sotd_2016–2026_full.json (242,784 rows, max 2026-12-14).
+- Wikipedia, List of municipalities in Nebraska (read 2026-12-15;
+  528 municipalities; page crawled 2026-10-31).
+- Wikipedia, List of unincorporated communities in Nebraska; Seneca,
+  Thomas County, Nebraska (disincorporated 2014); Sheridan, Nebraska
+  (ghost town, Wheeler Co.); Memphis, Nebraska (village, Saunders Co.).
+- B&B thread 605874 (Apr 2021), djudge.me LG2024/LG2025 threads.
+- summerbreaksoaps.com/products.json + collections.json + collections/
+  shaving-brushes/products.json (live 2026-12-15).
+- barristerandmann.com / stirlingsoap.com (p1–p4) / chatillonlux.com
+  products.json (live 2026-12-15 ~17:10 CST).
+- Catalog shards catalog/catalog_merged/{brush,handle,knot}.json.
+
+## New narrow leads
+- (799) "GP" handle expansion (rocketk455-only; 173 rows).
+- (800) "DeMaranville" derivation (surname? Kearney family? street?).
+- (801) "Maize" derivation (corn-color resin vs Maize, KS).
+- (802) SBS handle drop history — Wayback CDX retry when IA is back
+  (own-brand handle listings + first-drop date; earliest strings
+  Jun 2020, first maker announcement unpinned).
+- (803) Zuma Tower same-handle check (el_charminman 14 vs
+  reguyw_nothingtolose 2 — one handle passed along, or two?).
+- (804) "Confidence" virtue series? — is Confidence the lone pre-collab
+  virtue handle, or are there others (scan the 75-name list for virtue
+  words; only Confidence + the 2025 collab twelve found so far).
+- (805) "Elk" = Elk Creek? "Devaney" = Bob Devaney? "Rimington" =
+  surname? — three one-line derivation pins, low priority.
+- (806) SBS handle price/shape record — any surviving drop listing
+  (price, shape names) for the H1 candidates; makers' IG/Facebook.

@@ -1,0 +1,79 @@
+# Evidence note — (c4-narrow-389) Stirling balm/oil price-change timing recheck
+Run 2026-12-26 ~09:06 CST. Thread pulled: backlog (389), the oldest open
+item with a text-web route — Stirling balm/oil price-change timing, bracket
+2025-06-20/2025-07-26 → 2026-11-24, Jul 8 bulk re-publish as working
+attribution; pin with a Wayback snapshot between Jul 8 and Nov 2026 (none
+existed; re-check CDX later). Plus the standing watches.
+
+## CDX recheck (Wayback, sandbox curl)
+Handles (same four as the 2026-12-19 run):
+- executive-man-post-shave-balm
+- executive-man-beard-pre-shave-oil
+- sandalwood-post-shave-balm
+- sandalwood-beard-pre-shave-oil
+
+All-time controls (this run, cdx_balm_20261226.json / cdx_oil_20261226.json):
+- Balm: 14 captures, latest 2025-06-20 13:10:16 — byte-identical row set to
+  the 2026-11-24 (386) file. No new capture.
+- Oil: 16 captures (collapse=digest), latest 2025-07-26 18:26:58 —
+  byte-identical row set to the (386) file. No new capture. (Some run
+  notes say "17" — that counts the uncollapsed set; the deduped count
+  is 16. Do not cite 17.)
+
+Window Jul 8 → Dec 26, 2026 (c389_<handle>_window_20261226.json):
+- All four handles: `[]` — genuinely empty, not a flap. Each handle was
+  queried up to 5 times; every attempt returned `[]`.
+- Method note: the retry loop's `grep -q timestamp` break condition
+  misfires on a valid empty result (`[]` has no header row) — it retried
+  a good answer 5 times. An empty CDX array IS the answer; check file
+  content, not the header grep.
+- First attempt via the python script (http:// CDX) returned empty
+  stdout for all four (IA flapping); the https:// curl retries returned
+  the `[]` results above.
+
+Filter validation (control window 2025-01-01..2025-07-30):
+- Oil control returns exactly 3 captures (2025-02-08, 2025-07-18,
+  2025-07-26); balm control returns exactly 2 (2025-01-19, 2025-06-20).
+  The from/to filter works — the Jul 8 → Dec 26 empties are real.
+  (c389_oil_control_20261226.json, c389_balm_control_20261226.json.)
+
+## Verdict
+(389) STILL OPEN. Bracket stands (2025-06-20 → 2026-12-26); Jul 8 bulk
+re-publish remains the working attribution for the balm relabel + oil
+reformulation price rises ($9.45 → $9.95 balm; $13.95 → $14.95 oil).
+Captures can land late — keep re-checking. No new lead spun off.
+
+## Watches (this run, watches/ + fetch_watches.py + watchdiff.py)
+- (478) B&M NO CHANGE vs 07:06 feeds: 90 products, 43 any-avail, zero
+  flips (118 available variants in both feeds). Markers: Spice splash OUT $24.99
+  (handle barristers-reserve-spice-aftershave-splash — the bare
+  'spice-aftershave-splash' handle does not exist; do not guess it);
+  Seville splash OUT $24.99 (handle seville-aftershave); Seville balm
+  IN $21.99; Ubrique splash IN $24.99 (handle ubrique-aftershave-splash);
+  Dorco Prime Platinum DE Blades (10) OUT $1.49; Lavanille sample IN
+  $3.99 (handle shaving-soap-sample-lavanille).
+- (e) CL NO CHANGE: 12 products, same four TBD titles, all
+  available:true, $70/2 oz (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle).
+- WWBW NO CHANGE: 118 products, 2 any-avail (Bronze Spring $80,
+  Gokopelli $65).
+- (756) Stirling UNCHECKED — bot-check wall again (urllib
+  IncompleteRead; curl exit 18, "Verifying your connection..." page,
+  11,854 bytes, saved as st_p1_botwall.html), not a delist; last-good
+  feed c1140 (250/240/239).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24
+still missing per the Dec 22 keeper ruling. (471)/(479) TFS 80th/75th
+AS first-use rechecks not re-run — no new dataset rows since the
+Dec 24 recheck (still zero).
+
+## Files in this directory
+- cdx_balm_20261226.json / cdx_oil_20261226.json (all-time controls)
+- c389_<handle>_window_20261226.json (4 window queries, all [])
+- c389_oil_control_20261226.json / c389_balm_control_20261226.json
+- c389_window_4h.py (first-attempt script; its http:// calls flapped)
+- fetch_watches.py / watchdiff.py (copies of the c1148 scripts)
+- watches/bm_products.json + cl_products.json + wwbw_products.json
+- st_p1_botwall.html (Stirling bot-wall page)
+- c389_recheck_2026-12-26_evidence.txt (this file)

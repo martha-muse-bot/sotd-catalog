@@ -1,0 +1,81 @@
+Learner evidence note — Run 2026-12-16 ~21:06 CST
+Thread: (843) B&B Stirling Syndicate deep read for D-503 naming + (845) Stirling Scent Descriptions master list
+Sources: web searches (7 rounds); badgerandblade.com/forum/search/ (GET, form only);
+  badgerandblade.com/forum/threads/stirling-syndicate.390951/page-598 (browser.open);
+  djudge.me/sotd/115/15 (browser.open, re-verified verbatim);
+  stirlingsoap.com/pages/scent-descriptions (curl -L, browser UA, 614,339B, 2026-12-16 ~21:12 CST);
+  live barristerandmann.com / stirlingsoap.com (p1–p4) / chatillonlux.com products.json
+  (curl, browser UA, 2026-12-16 ~21:06 CST, diffed vs 2026-12-16 19:06 feeds, union-of-handles).
+
+(843) B&B STIRLING SYNDICATE DEEP READ — TEXT-SANDBOX ROUTES EXHAUSTED, STAYS OPEN
+- Search rounds (this run): "Badger and Blade Stirling Syndicate thread D-503 Zamyatin";
+  "D-503" Stirling soap Zamyatin "We" novel name; badgerandblade.com "Stirling Syndicate" thread;
+  site:badgerandblade.com D-503 Stirling; "Stirling Syndicate" "D-503" Zamyatin OR "We" OR novel;
+  badgerandblade Stirling "D-503" named after OR inspired by OR Zamyatin;
+  "Stirling Syndicate" "D-503" soap; "D-503" Stirling "Russian" OR "dystopian" OR "1984" OR "Orwell" soap;
+  reddit wetshaving Stirling D-503 Zamyatin; "D-503" Stirling soap "named" OR "name comes from" OR
+  "protagonist"; site:badgerandblade.com/forum/threads/stirling-syndicate.390951 Zamyatin (= zero results).
+  Zero hits anywhere tie Zamyatin to the Syndicate thread or to any second poster.
+- B&B's own search is POST-only: /forum/search/?q=Zamyatin&type=post and ?keywords=Zamyatin&type=post
+  both render the empty search form (browser.open, 2026-12-17 03:09 UTC). No GET-executable search exists.
+- curl on B&B = 403 (25B) even with a browser UA (page-650 test) — bot wall for curl; browser.open works.
+- One launch-era Syndicate page read directly: page-598 (posts #11,941–11,959, browser.open
+  2026-12-17 03:10 UTC) — lathering-advice posts, NO D-503 mention. Page-number dating: p562 ≈ Aug 2017,
+  p796 ≈ Dec 2026, ~25 pages/year → Jan 2019 ≈ p598. A single page is a lottery ticket; a systematic
+  read of ~800 pages is a live-browser job (in-thread search / scroll), which the learner charter forbids.
+- Ginopono post RE-VERIFIED VERBATIM (djudge.me/sotd/115/15, 2024-06-03, "Literature" theme day):
+  "Speaking of dystopian-future novels that I've never read, D-503 is the name of the protagonist of
+  Мы (We) by Yevgeny Zamyatin." Post-shave field that day: "Stirling Soap Co. - D-503".
+  PRECISION CORRECTION to the (832)/(835) record: ginopono states the REFERENT, not a maker-naming claim,
+  and hedges it ("novels that I've never read"). The inference "Stirling named D-503 after Zamyatin" is
+  the LEARNER's, not ginopono's. The sole attestation is therefore thinner than "community-attested"
+  implies — one poster's literary observation on a themed challenge day, explicitly hedged.
+  Grading UNCHANGED (referent ESTABLISHED, maker intent STRONG LEAD) — but cite the attestation exactly
+  as above, never as "the community says Stirling named it after Zamyatin".
+- (843) STAYS OPEN. Remaining routes: live-browser B&B in-thread search for "Zamyatin"/"D-503" in
+  thread 390951, or asking Rod Lovan directly. Neither is reachable from the text sandbox.
+
+(845) STIRLING SCENT DESCRIPTIONS MASTER LIST — LIVE, RESOLVED [catalog]
+- URL: https://stirlingsoap.com/pages/scent-descriptions (fetched live 2026-12-16 ~21:12 CST;
+  plain /pages/scent-descriptions 301s to the www host; saved work/c845_stirling_scent-descriptions.html
+  + cleaned text work/c845_stirling_scent_descriptions.txt).
+- Structure: Standard Line 54 scents / Spring/Summer Line 16 / Fall/Winter Line 27 /
+  Discontinued/Being Discontinued ~64 entries. First surfaced via B&B Syndicate p796 (Sep 13, 2022 post:
+  "they now have a full and complete list of all current, seasonal and discontinued soap scents!").
+- D-503 = FALL/WINTER LINE, NOT in Discontinued. CORRECTION to the (837) framing: the full line IS
+  store-delisted (absent from the 844-product live store; bracket (2026-04-29, 2026-12-16] stands), BUT
+  the maker still classes D-503 as a current Fall/Winter seasonal scent on its own descriptions page.
+  Catalog guidance: do NOT record D-503 as permanently discontinued — seasonal scent, currently
+  out of the store, may return (same shape as the Northumbria/Lampasas seasonal delistings).
+- D-503 maker copy on this page = the standard Legend-homage text ("intensely masculine cologne scent
+  inspired by Legend by Mont Blanc") — zero Zamyatin/literary reference. ANOTHER maker-side negative
+  for (835): the maker's own scent index carries no literary attribution for D-503.
+- SB-129 appears NOWHERE on the page — neither live lines nor Discontinued. Consistent with the
+  (834)/(836) story (soap/splash delisted, EdT re-listed Feb 2026 under a new handle): the descriptions
+  page simply does not carry the scent at all.
+- CURRENCY CAVEAT — the page LAGS launches: NONE of the nine Black Friday 2026 scents (Liguria,
+  Peffercorn, Goron Spice, Verbena, Mellon, Yue, Brutish, Rejuvenation, Senescence) appears; nor do
+  I, Rich Moose or Arlen. But Campania (2024) IS in Standard Line and Scarn + Alighieri are in
+  Fall/Winter, so the page was updated into at least the Scarn/Campania era. Treat it as a lagging
+  snapshot, not exhaustive — never cite absence from this page as a delist.
+- Eggnog is in Fall/Winter Line (consistent with the (842) tag reading: tagged end-of-line, selling
+  through remaining stock, not gone).
+
+WATCHES (diff vs 2026-12-16 19:06 feeds, union-of-handles; script work/c843_watchdiff_2026-12-16.py)
+- (478) B&M NO CHANGE: 90 products, any-avail 47 → 47, zero flips; Ubrique Aftershave Splash
+  AVAILABLE; Spice Aftershave Splash sold out; all 90 share one updated_at 2026-12-16T22:07:49-05:00
+  (Shopify bulk touch).
+- (756) Stirling NO CHANGE: 844 products, any-avail 805 → 805, zero flips; Goron Spice soap/splash/
+  balm/EdT IN STOCK, bath soap sold out; Liguria + Peffercorn all 5 formats IN STOCK.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz; stall ~8 weeks.
+- (840) Northumbria/Lampasas still absent from the live store (all four handles) — no re-list.
+- (844) Eggnog splash + shave soap still AVAILABLE; "2026 Discontinued Products" tag set stable at 7
+  (The Fresher/Campania/Ozark Mountain solid colognes, Eggnog splash + soap, Dunshire EdT,
+  Arkadia solid cologne).
+- Dataset: no new pull (2026 file 18,824 rows, max 2026-12-15). (776)/(777)/(754)/(755)/(757)/(758)/
+  (471)/(479)/(389)/(769) not rechecked — no new data for them.
+
+NEW LEAD
+- (846) Scent Descriptions page currency watch — recheck after the BF2026 nine / I, Rich Moose / Arlen
+  appear (or don't); the page's lag is itself a signal for how the maker maintains it.

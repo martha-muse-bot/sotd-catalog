@@ -1,0 +1,113 @@
+(c4-narrow-297) The Black Stuff audit — evidence note
+Run 2026-11-21 ~15:06 CST. Source: live theblackstuff.com/products.json
+(2026-11-21, HTTP 200, 206 products, saved knowledge/work/c297_tbs_products_2026-11-21.json)
++ dataset full-corpus census (sotd_2016–2026_full.json) + catalog_merged shards.
+Full output: knowledge/work/c297_tbs_audit.py / .txt.
+
+STORE LINE MAP (206 products)
+- Shaving soaps: 18, $24, 13 avail. Core (created 2025-06-25): Black Stout,
+  Citrus Cedarwood Blast, Fresh Lime. Oct 2025 adds: Dog's Bay Beach,
+  Galway Bay Rum, Irish Mountain Rain. LE: Chill Yer Beans, Deck The Balls,
+  Dublin Rose (SOLD OUT), Relax The Cacks, TBS Cure, The Shamrock Saint
+  (SOLD OUT), What's Yer Poison. 2026: Arthur's Bane + Arthur's Choice
+  (2026-07-28, both SOLD OUT), Atlantic Pine On Ice + Irish Blast
+  (2026-09-10, avail), Sligo Surfin (2026-05-21, SOLD OUT).
+  Shaving-line launch pinned: 2025-06-25 (first four soaps + splashes).
+  Soap body copy: "sturdy glass container", 155g — no INCI in products.json.
+- Aftershave Recovery Splashes: 18, $23, 12 avail — same scent set 1:1
+  (Arthur's pair, Atlantic Pine On Ice, Black Stout, Citrus Cedarwood Blast,
+  Dog's Bay Beach, Fresh Lime, Galway Bay Rum, Irish Blast, Irish Mountain
+  Rain, Sligo Surfin + 7 LE: Chill Yer Beans, Deck The Balls, Dublin Rose
+  (SOLD OUT), Relax The Cacks, TBS Cure, Shamrock Saint (SOLD OUT),
+  What's Yer Poison (SOLD OUT)).
+- EDPs/colognes: 16 products, $13 singles. Core 10 created 2024-10-14:
+  Atlantic Pine, Black Stout, Citrus Cedarwood Blast, Dog's Bay Beach,
+  Eucalyptus On Ice, Fresh Lime, Galway Bay Rum, Ginger Honey Tea, Irish
+  Mountain Rain, The Good Room, Wicklow Waterfalls (11 incl. Wicklow).
+  LE: Atlantic Pine On Ice + Irish Blast (2026-10-16), Arthur's Bane +
+  Arthur's Choice (2026-07-28, SOLD OUT). EDP line launched 2024-10-14,
+  ~8 months before the shaving line.
+- FrankenSoaps: 10 products. 5 soap EDITIONS, product_type "Soap", $9,
+  body copy never mentions shaving — BODY BARS, not shaving soaps:
+  Atlantic Stout, Irish Scrub, Mountain Tea, Pine Tar on Ice, The Good
+  Bay Rum (created 2022-10-18, Irish Scrub 2023-09-28; 8 avail).
+  + 2 deodorant editions + EDP bundle + 2 bundles (both sold out).
+- Deodorants: 28 (26 avail), $14 — core + LE incl. Dublin Rose (avail),
+  Twilight Rose (avail, 2026-06-03).
+- Beard care: 14 oils + butters in "other"; hardware: Merkur 34C ($45),
+  Muhle Jet Black razor ($120), TBS brush ($45), bowl & brush set ($55),
+  Lather Blaster bowl ($16), Muhle + Merkur blades — RESOLD hardware,
+  not TBS-made. Home fragrance: 6 reed diffusers. Body bars ("other",
+  $9): core scent bars from 2021-05-06 (Black Stout first).
+- Tags: `jervis` = stocked in the Jervis Shopping Centre shop;
+  `hf_hide` on LE items; `sold_out` tag on sold-out LE items;
+  `frankensoaps` tag on Atlantic Pine On Ice + Irish Blast shaving
+  products (shaving scents derived from the FrankenSoap line — lead-grade
+  reading of a maker-applied tag, not a stated fact).
+
+TITLE/HANDLE TRAPS (never cite a handle as the scent name)
+- "Atlantic Pine On Ice" (soap+splash) ↔ handles `...-pine-tar-on-ice`
+  (bar/Frankensoap name is "Pine Tar on Ice").
+- "Irish Blast" (soap+splash) ↔ handles `...-irish-scrub`
+  (bar/Frankensoap name is "Irish Scrub").
+- "Dog's Bay Beach" splash ↔ handle
+  `aftershave-recovery-splash-irish-mountain-rain-copy` (copy-duplicate of
+  the Irish Mountain Rain splash listing).
+- "What's Yer Poison" soap ↔ handle
+  `limited-edition-shaving-soap-the-shamrock-saint-copy` (copy of the
+  Shamrock Saint soap listing).
+- "TBS Cure" soap ↔ `shaving-soap-the-cure`; splash ↔
+  `aftershave-recovery-splash-cure`; bar ↔ `d-cure-limited-edition`.
+- "Fresh Lime" EDP ↔ `cologne-fresh-aloe-and-lime` (bar = "Fresh Lime
+  and Aloe"); "Fresh Lime" beard oil ↔ `beard-oil-the-cure-copy`;
+  "The Good Room" beard oil ↔ `beard-oil-dogs-bay-beach-copy`;
+  Dublin Rose beard oil ↔ `limited-edition-beard-butter-dublin-rose-1`
+  (says "butter"); Twilight Rose deodorant ↔
+  `limited-edition-natural-deodorant-dublin-rose-copy`.
+- Scent-family collisions: "Atlantic Pine" (EDP/deo, 2021) vs "Atlantic
+  Pine On Ice" (shaving, 2026) vs "Atlantic Pine Tar" (bar, 2021) vs
+  "Pine Tar on Ice" (Frankensoap); "Irish Scrub" vs "Irish Blast" vs
+  "Irish Mountain Rain" (three different things); "Sligo Surfin'" vs
+  bar editions "Sligo Surfin' - Sea" / "- Shore"; "Twilight Rose"
+  (deodorant+bar, 2026-06-03) vs "Dublin Rose" — DISTINCT scents, never fold.
+
+DUBLIN ROSE (7 products, all LE-tagged): shaving soap SOLD OUT, splash
+SOLD OUT, bar SOLD OUT, reed diffuser SOLD OUT, beard oil SOLD OUT,
+bundle SOLD OUT; deodorant AVAILABLE (only live Dublin Rose format).
+LE status confirmed across formats; mostly sold out Nov 2026.
+
+DATASET CENSUS (24 field hits; 2025: 11, 2026: 13)
+- Dublin Rose 21 rows: Gerry7070 19, ashbeowulf_returns 2 (first use
+  2025-07-31, ~5 weeks after the shaving launch), expoqeteer 1.
+  Soap 20 + aftershave 1 (ashbeowulf_returns 2025-07-31, same post as soap).
+- Black Stout 3 rows: expoqeteer 2025-11-13 + 2026-04-13, pi-rho 2026-07-01.
+- The 2026-06-07 Gerry7070 "Dublin Rose & Speick shave stick" row is the
+  (264) DIY composite — splits per P-25, not a product.
+- ZERO dataset strings for the other 16 shaving soaps, 17 other splashes,
+  and all EDPs. The SOTD footprint is Dublin-Rose-dominated and
+  Gerry7070-dominated.
+
+CATALOG STATUS (catalog_merged shards, live read)
+- Verified: soap/the-black-stuff-dublin-rose, aftershave/the-black-stuff-dublin-rose.
+- Corroborated: unverified/soap/the-black-stuff-black-stout — PROMOTION-READY
+  on maker evidence (live listing `shaving-soap-black-stout`, $24, avail).
+- Unverified composite cluster (264) still present — split per the (264)
+  resolution (validator action).
+- OWED, maker-evidence-only (zero dataset strings): the other 16 shaving
+  soaps + 17 splashes + 14 EDPs. Maker listings ARE primary evidence, so
+  verified entries are creatable — but with no dataset attestation the
+  bulk-create call is the validators'; flag, don't assume. Black Stout
+  splash is set-cross-validation-ready once the soap promotes.
+
+NEW NARROW LEADS
+- (299) "Arthur's Bane / Arthur's Choice" — who/what is Arthur? Lead:
+  Guinness-founder Arthur Guinness nod (brand is Guinness-themed; "The
+  Black Stuff" = Guinness slang). Maker statement or About-page read only.
+- (300) TBS shaving-soap base/INCI — products.json carries no ingredient
+  list; maker product page or tub-label photo wanted (glass tub, 155g).
+- (301) "Irish Blast" / "Atlantic Pine On Ice" frankensoaps-tag reading —
+  maker statement that the shaving scents derive from FrankenSoap fusions
+  would promote the tag inference to established.
+- (302) Twilight Rose launch story — second rose scent (June 2026,
+  deodorant+bar only, no shaving formats): LE or permanent? Watch for a
+  shaving-format Twilight Rose.

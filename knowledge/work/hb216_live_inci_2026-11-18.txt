@@ -1,0 +1,29 @@
+hb216 — live metafield INCIs for the other five Hand & Body scents vs pinned goat→coconut brackets
+Run 2026-11-18 ~23:06 CST (learner run). Files: hb216_<scent>.html in this dir.
+
+Method: curl -L (required — barristerandmann.com 301s bare-domain product URLs to www;
+a bare curl without -L returns 301/0B for all five) with browser UA, 30s spacing.
+Each live page ~910–950 KB. Formula judged by the Ingredients accordion INCI tail only
+("Responsibly-Sourced Palm Oil, Aqua, Coconut Oil, Olive Oil Pomace, Sodium Hydroxide*,
+Avocado Oil, Glycerin, Castor Oil, Cupuaçu Butter, Sodium Lactate, Fragrance,
+Saccharide Isomerate, Coconut Milk") — raw counts are NOT enough (see 17:06 run note:
+embedded related-product JSON carries other products' INCIs). Lowercase "goat milk"
+hits are fossil BODY copy (the description still says goat milk powder); the INCI
+tail governs. Identical INCI text on all five pages (same base, fragrance differs).
+
+- Seville: Coconut Milk 11, Goat Milk 0. Bracket (2024-05-26, 2024-11-03] — CONSISTENT.
+- Bay Rum: Coconut Milk 11, Goat Milk 0. Bracket (2024-09-13, 2024-12-02] — CONSISTENT.
+- Cologne Russe: Coconut Milk 16, Goat Milk 0. Bracket (2024-09-13, 2024-12-02] — CONSISTENT.
+  Body still says "Net Wt. 5.25 oz" (fossil copy per (c4-narrow-211); line is 4.75 oz).
+- Lavanille: Coconut Milk 16, Goat Milk 0. Bracket (2024-08-12, 2024-12-14] — CONSISTENT.
+- Le Grand Chypre: Coconut Milk 16, Goat Milk 0. Bracket (2024-09-13, 2025-01-16] — CONSISTENT.
+- Lavender (21:06 run): Coconut Milk, Goat Milk 0 — bracket (2025-08-15, 2026-11-18].
+
+Goat→coconut map now LIVE-CONFIRMED for all six scents. (c4-narrow-216) RESOLVED.
+No exact switch dates recoverable from the live pages (no metafield history) — the
+Wayback brackets stand as the date record. Residual: (c4-narrow-217) Lavender exact
+switch date (label photo / maker statement only).
+
+Count note: 11 vs 16 Coconut Milk hits is a page-rendering difference (Seville/Bay Rum
+render the metafield class literally once; Cologne Russe/Lavanille/LGC carry the INCI
+in more JSON-escaped copies). The INCI text itself is identical and goat-free on all five.

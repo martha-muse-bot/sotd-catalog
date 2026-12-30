@@ -1,0 +1,73 @@
+corpus rows: 242870
+
+===== campania
+  first soap: ('2021-05-05', 'nonsenseofsight', 'Stirling Soap Co - Campania')
+  first beardbalm: None
+  first psbalm: ('2022-12-02', 'gosutoneko', 'Stirling Soap Co - Campania balm')
+  first splash: ('2021-05-29', 'n1cho7as', 'Stirling Sample - Campania - Aftershave')
+  first fragrance: ('2021-05-30', 'scribe__', 'Stirling - Campania Eau de Toilette')
+  first anyprod: ('2021-05-05', 'nonsenseofsight', 'Stirling Soap Co - Campania')
+
+===== candy-cane
+  first soap: ('2021-11-14', 'intertextonics', 'Stirling - Candy Cane - Soap')
+  first beardbalm: None
+  first psbalm: None
+  first splash: ('2021-11-14', 'intertextonics', 'Stirling - Candy Cane - Aftershave')
+  first fragrance: ('2019-06-25', 'adoreyou', "Moonalisa Holiday Moxie: We've all been there!! Seasonal Yuletide greetings, Mall Santa's, employee parties! The scent of freshly-cut Christmas trees, steaming mugs of apple cider, orange peels, cinnamon sticks and clove")
+  first anyprod: ('2019-03-27', 'He_Himself', 'Cold water, coffee and a 4-month old candy cane')
+
+===== evergreen-forest
+  first soap: ('2020-12-05', 'Terciel1976', 'Stirling - Evergreen Forest')
+  first beardbalm: None
+  first psbalm: ('2026-01-15', 'AdWorried2804', 'Stirling Soap Co. - Evergreen Forest AS Balm (1)')
+  first splash: ('2021-01-02', 'PhilosphicalZombie', 'Stirling  - Evergreen Forest [Link](https://www.stirlingsoap.com/collections/aftershave-splash/products/evergreen-forest-aftershave-splash-2oz)')
+  first fragrance: None
+  first anyprod: ('2019-03-15', 'Mesingw', 'Hot Coffee/Hot Shower with Stirling Evergreen Forest')
+
+===== deep-blue-sea
+  first soap: ('2019-03-02', 'NoPantsJake', 'Stirling Deep Blue Sea')
+  first beardbalm: None
+  first psbalm: ('2020-03-13', '[deleted]', 'Stirling Soap Deep Blue Sea Balm')
+  first splash: ('2019-06-04', 'Ythin', 'Stirling Soap Co. - Deep Blue Sea (Aftershave)')
+  first fragrance: ('2019-06-04', 'Ythin', 'Stirling Soap Co. - Deep Blue Sea')
+  first anyprod: ('2019-03-02', 'NoPantsJake', 'Stirling Deep Blue Sea')
+
+===== margaritas-in-the-arctic
+  first soap: ('2016-05-27', 'Nocturnx', 'Sterling Margaritas in the Arctic')
+  first beardbalm: ('2022-09-19', 'jrhunter25', 'Stirling Margaritas in the Arctic Hazel and Aloe, Splash, Balm, Beard Oil, and Beard Balm')
+  first psbalm: ('2016-09-22', 'BigHairyNordic', 'Alum block and Stirling Margaritas in the Arctic balm')
+  first splash: ('2016-06-18', 'airbornesimian', "*Extra lather, cold water splashes, Stirling Soap Company* Margaritas in the Arctic *Witch Hazel & Aloe, Captain's Choice* Lime *Aftershave.")
+  first fragrance: ('2024-04-16', 'OnionMiasma', 'Stirling Soap Co. - Margaritas in the Arctic')
+  first anyprod: ('2016-05-05', 'RealDavyJones', 'Margaritas in the Arctic')
+
+===== sandpiper
+  first soap: ('2016-10-16', 'Old_Hiker', 'Stirling - Sandpiper')
+  first beardbalm: ('2022-12-24', 'miceonparade', 'Stirling Sandpiper Beard Balm & EdT')
+  first psbalm: ('2016-11-11', 'starvinghippo', 'Stirling Sandpiper and balm')
+  first splash: ('2017-06-17', 'moebimoebi', '[Stirling Soap Co. - Sandpiper - Aftershave](https://trythatsoap.com/collection/359/?product_type=aftershave)')
+  first fragrance: ('2019-01-11', 'shredsofmetal', 'Stirling Sandpiper')
+  first anyprod: ('2016-10-14', 'jdubba', 'Stirling Soap Co. &mdash; Sandpiper')
+
+===== christmas-eve
+  first soap: ('2016-12-09', 'JohnB413', 'Stirling Christmas Eve')
+  first beardbalm: None
+  first psbalm: ('2018-01-09', 'mjanth', 'Nivea Sensitive Balm / Stirling Christmas Eve')
+  first splash: ('2019-12-05', 'CosmoBarber', 'Stirling - Christmas Eve Splash')
+  first fragrance: ('2019-06-25', 'miRNA183', 'Stirling’s Christmas Eve. The scent very much reminds me of how my grandparents’ house smelled during Christmas. I think the combination of vanilla and cranberry with the woodiness of pine just nails the vibe that most p')
+  first anyprod: ('2016-12-09', 'JohnB413', 'Stirling Christmas Eve')
+
+===== oro-valley
+  first soap: ('2021-12-03', 'intertextonics', 'Stirling Soap Co. - Oro Valley - Soap')
+  first beardbalm: None
+  first psbalm: ('2023-09-02', 'USCryptocyber', 'Stirling Oro Valley balm')
+  first splash: ('2021-12-03', 'intertextonics', 'Stirling Soap Co. - Oro Valley - Aftershave')
+  first fragrance: ('2023-07-23', 'ginopono', 'Stirling Soap Co. - Oro Valley')
+  first anyprod: ('2021-12-03', 'intertextonics', 'Stirling Soap Co. - Oro Valley - Soap')
+
+===== sandalwood
+  first soap: ('2016-05-04', 'Quadricwan', 'C&E Indian Sandalwood')
+  first beardbalm: None
+  first psbalm: ('2016-05-04', 'kaesees', 'Barclay Crocker Sandalwood & Juniper balm')
+  first splash: ('2016-05-15', 'ACMEanvils', 'Cold water, Dickenson Witch hazel with lime essential oil, DR Harris sandalwood aftershave splash')
+  first fragrance: ('2016-06-02', 'unbrownloco', 'St. James of London Sandalwood and Bergamot')
+  first anyprod: ('2016-05-01', 'merikus', 'Hot shower &amp; MLS Sandalwood pre-shave butter')

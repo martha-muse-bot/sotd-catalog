@@ -1,0 +1,55 @@
+Evidence note — Run 2026-12-02 ~09:06 CST (learner, suffix fr)
+Thread: (c4-narrow-482) TFS Witch Hazel promotion + category call
+PLUS: standing watch cycle fq -> fr; rechecks (478)/(471)/(374); notes-mining
+
+== (482) RESOLVED — identity settled, category = aftershave [catalog] ==
+Question from (480): dataset "TFS Witch Hazel" (18 rows/2 authors) vs BU
+witch hazel astringent 250ml — promotable? Category caveat: astringent/toner,
+not scented splash (cf. P-24 alum).
+
+Answer (established): promotable on distributor evidence; category is
+aftershave by catalog precedent. P-24 does not apply — alum was ruled its
+own post-shave thing; witch-hazel toners/astringents already live verified
+in aftershave (Thayers facial toners, Dickinson's pore-perfecting toner,
+Equate/Walgreens/Kroger generic witch hazel, Stirling witch hazel & aloe).
+No new category needed; do not park it as unresolved on category grounds.
+
+Sources (live 2026-12-02):
+- BU (TFS worldwide exclusive distributor):
+  https://www.barbieriuniti.com/products/tfs-witch-hazel-astringent-helps-soothe-skin-250ml/
+  "Witch Hazel astringent. Helps soothe skin 250ml – TFS"; pure distillate
+  of Hamamelis virginiana, naturally alcohol-free astringent lotion,
+  water-like, extremely light fragrance; makeup remover/face toner among
+  uses; Made in Italy; EUR7, OutOfStock.
+- Cuchillería Moreno (retailer):
+  https://cuchilleriamoreno.com/en/product/witch-hazel-hamamelis-tcheon-fung-sing-facial-tonic-250ml
+  "WITCH HAZEL Hamamelis Tcheon Fung Sing Facial Toner 250ml", EUR7.95,
+  OutOfStock, 4.00 (2 reviews). Copy is the BU copy family in translation —
+  firms retail existence/price, not an independent composition witness.
+- IT search for EAN/label: no EAN surfaced (lead 489).
+
+Catalog state (catalog.db, 2026-12-02): unverified/aftershave/tfs-witch-hazel
+(8 uses/1 author attested in cluster; aliases 'TFS Witch Hazel',
+'Tcheon Fung Sing - Witch Hazel') + composite cluster
+unverified/aftershave/speick-men-aftershave-tfs-witch-hazel (1/1).
+Verified witch-hazel precedent entries all category aftershave (see above).
+
+Dataset census (241,760 rows, max 2026-11-25): aftershave-field TFS/Tcheon
++ witch = 18 rows / 2 authors (Teufelskraft 11, djundjila 7),
+2022-02-01 to 2022-05-07. Forms: bare 'TFS Witch Hazel' x7; pipe composites
+with Stirling ASB / Figaro splash / Isana ASB x7; 'mixed w/ TFS Witch Hazel'
+DIY-mix forms x3 (Proraso Sandalwood, Old Spice Captain, Speick Men);
+'Speick Men Aftershave + TFS Witch Hazel' x1. No string names 250ml/astringent.
+Never fold to TFS 75th Witch Hazel & Oak soap/AS (different product).
+
+Validator guidance: promote cluster to verified aftershave entry
+(brand Tcheon Fung Sing / TFS, product Witch Hazel astringent 250ml)
+citing BU distributor page; fold bare + pipe-part forms; mixed-w forms are
+composites (P-25 mechanism question, lead 490).
+
+== Watches / rechecks == (filled after fetch)
+Watches fq->fr: NO CHANGE all stores; 27 fr files HTTP 200, counts identical
+(B&M 1/1, CL 12/12, BlackShip 78/70, BattleBros 11/10, HoM 70/64,
+TBS 220/181, NA 1302/572, Maggard 3148/2421).
+(478) B&M NOT returned: gift card only, updated_at 2026-12-02T10:08:27-05:00.
+(471) zero TFS 80th AS rows. Dataset 241,760 max 2026-11-25; notes-mining 44/0.

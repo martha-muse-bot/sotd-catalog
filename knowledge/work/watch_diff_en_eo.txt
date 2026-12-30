@@ -1,0 +1,28 @@
+Watch diff — en (2026-11-25 ~07:06) -> eo (2026-11-25 ~09:06)
+All stores en -> eo (both full sets).
+
+== B&M (en->eo) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (en->eo) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (en->eo) ==  old 63/54 avail  ->  new 63/54 avail
+  NO CHANGE
+
+== Battle Brothers (en->eo) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (en->eo) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (en->eo) ==  old 218/165 avail  ->  new 218/165 avail
+  NO CHANGE
+
+== Naked Armor (en->eo) ==  old 1302/632 avail  ->  new 1302/632 avail
+  NO CHANGE
+
+== Maggard (en->eo) ==  old 3151/2494 avail  ->  new 3152/2494 avail
+  NEW: black-friday-maggard-razors-special-de-shaving-kit | [SPECIAL] Maggard Razors MR14 DE Shaving Kit | created 2026-11-19T10:19:12-05:00 | published 2026-11-25T08:33:31-05:00 | avail True | $33.99
+  AVAIL FLIPS: stirling-soap-co-scots-pine-aftershave-splash-100ml True->False
+

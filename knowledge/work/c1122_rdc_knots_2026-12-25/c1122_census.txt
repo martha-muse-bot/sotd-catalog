@@ -1,0 +1,89 @@
+corpus rows: 242991
+corpus date span: 2016-05-01 -> 2026-12-20
+
+== Munchuridon (misspelling) [munchuridon] fields=ALL: 7 rows ==
+authors: {'Just_Bit2698': 7}
+first-hit fields: {'brush': 7}
+date span: 2026-07-16 -> 2026-12-02
+  2026-07-16 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-10-06 Just_Bit2698 [brush] brush='Rad Dinosaur Creations - Nebuloyalty Munchuridon'
+  2026-11-03 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-16 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-20 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-28 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-12-02 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+
+== Nebuloyalty [nebuloyalty] fields=ALL: 7 rows ==
+authors: {'Just_Bit2698': 7}
+first-hit fields: {'brush': 7}
+date span: 2026-07-16 -> 2026-12-02
+  2026-07-16 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-10-06 Just_Bit2698 [brush] brush='Rad Dinosaur Creations - Nebuloyalty Munchuridon'
+  2026-11-03 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-16 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-20 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-11-28 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+  2026-12-02 Just_Bit2698 [brush] brush='Rad Dinosaur Creations  Nebuloyalty - Munchuridon  Badger'
+
+== Manchuridon in brush field [manchuridon] fields=['brush']: 111 rows ==
+authors: {'hugbckt': 6, 'brokenjaw622': 11, 'frankieIVfingers': 2, 'Priusaurus': 11, 'coco_for_cocoapuffs': 23, 'snoo-ting': 15, 'Confident_Media_4304': 18, 'InfernalInternal': 25}
+first-hit fields: {'brush': 111}
+date span: 2026-05-07 -> 2026-12-18
+
+== Manchuridon anywhere [manchuridon] fields=ALL: 117 rows ==
+authors: {'hugbckt': 6, 'brokenjaw622': 11, 'frankieIVfingers': 2, 'Priusaurus': 11, 'coco_for_cocoapuffs': 23, 'snoo-ting': 15, 'Confident_Media_4304': 18, 'InfernalInternal': 25, 'jbird996': 6}
+first-hit fields: {'brush': 111, 'notes': 1, 'other': 5}
+date span: 2026-05-07 -> 2026-12-18
+
+== Manchurion (misspelling) [manchurion] fields=ALL: 1 rows ==
+authors: {'JoboozeRum': 1}
+first-hit fields: {'brush': 1}
+date span: 2026-06-30 -> 2026-06-30
+  2026-06-30 JoboozeRum [brush] brush='Rad Dino - Royal Glacier w/ 26mm Manchurion'
+
+== Mancuridon (typo) [mancuridon] fields=ALL: 1 rows ==
+authors: {'brokenjaw622': 1}
+first-hit fields: {'notes': 1}
+date span: 2026-05-19 -> 2026-05-19
+  2026-05-19 brokenjaw622 [notes] brush='Rad Dinosaur Creations  ~ISS Special~26mm Manchuridon Badger'
+
+== Raptor in brush field [raptor] fields=['brush']: 375 rows ==
+authors: {'whiskyey': 1, 'tim33z': 8, 'Priusaurus': 47, 'anchovie7468': 39, 'brokenjaw622': 29, 'Crossan1983': 7, 'sahenders': 10, 'tsrblke': 111, 'hugbckt': 3, 'JoboozeRum': 1, 'Lathered_Yeti': 1, 'bmac92': 53, 'oswald_heist': 54, 'TheStallionPartThree': 5, 'johnnyxcupcake': 4, 'partyman97_3': 2}
+first-hit fields: {'brush': 375}
+date span: 2017-09-14 -> 2026-12-19
+  of which RDC-context: 361 rows; authors: {'Priusaurus': 47, 'anchovie7468': 39, 'brokenjaw622': 29, 'Crossan1983': 7, 'sahenders': 10, 'tsrblke': 111, 'hugbckt': 3, 'JoboozeRum': 1, 'Lathered_Yeti': 1, 'bmac92': 53, 'oswald_heist': 54, 'TheStallionPartThree': 3, 'johnnyxcupcake': 1, 'partyman97_3': 2}
+  non-RDC Raptor brush rows: 14
+    2017-09-14 whiskyey brush='24mm Raptor Wolflaration'
+    2023-01-05 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-01-07 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-01-09 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-04-19 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-04-20 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-05-10 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-06-08 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2023-06-09 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+    2026-03-01 TheStallionPartThree brush='RDC X FNZN “Buzzcoks” Raptor Synth'
+    2026-03-15 johnnyxcupcake brush='RadDino - Quench with Raptor Knot'
+    2026-03-17 johnnyxcupcake brush='RadDino - Quench w/ Raptor'
+    2026-03-19 johnnyxcupcake brush='RadDino’s Quench w/ Raptor'
+    2026-10-26 TheStallionPartThree brush='RDC Buzzcocks W/ Raptor Synth'
+
+== Raptor + synth in brush field [raptor.*synth|synth.*raptor] fields=['brush']: 332 rows ==
+authors: {'Priusaurus': 47, 'anchovie7468': 29, 'brokenjaw622': 29, 'Crossan1983': 7, 'sahenders': 8, 'tsrblke': 111, 'hugbckt': 3, 'Lathered_Yeti': 1, 'oswald_heist': 54, 'TheStallionPartThree': 5, 'bmac92': 37, 'johnnyxcupcake': 1}
+first-hit fields: {'brush': 332}
+date span: 2024-12-31 -> 2026-12-19
+
+== DinoBoar in brush field [dinoboar] fields=['brush']: 140 rows ==
+authors: {'Priusaurus': 9, 'BossHoggins10': 1, 'coco_for_cocoapuffs': 21, 'Just_Bit2698': 19, 'oswald_heist': 31, 'putneycj3': 31, '_walden_': 3, 'tsrblke': 25}
+first-hit fields: {'brush': 140}
+date span: 2024-12-27 -> 2026-12-16
+
+== High Mountain Rex in brush field [high mountain rex|hmr.*rex|rex silvertip] fields=['brush']: 276 rows ==
+authors: {'souleater7173': 24, 'frankieIVfingers': 6, 'brokenjaw622': 9, 'tsrblke': 71, 'lakes1964': 18, 'JoboozeRum': 1, 'putneycj3': 23, 'AdWorried2804': 35, 'Priusaurus': 23, 'snoo-ting': 23, 'coco_for_cocoapuffs': 1, 'RedMosquitoMM': 14, 'hugbckt': 5, 'schontzm': 9, 'Confident_Media_4304': 2, 'bmac92': 4, 'loudmusicboy': 8}
+first-hit fields: {'brush': 276}
+date span: 2025-07-28 -> 2026-12-18
+
+== BrontoBoar / Black Boarty [brontoboar|black boarty] fields=['brush']: 42 rows ==
+authors: {'Priusaurus': 42}
+first-hit fields: {'brush': 42}
+date span: 2025-08-01 -> 2026-08-28

@@ -1,0 +1,83 @@
+# Evidence note — (1176) TFS three single-row owed soaps: Barbose Mattino, Forti Sensazioni, 75th
+Run 2026-12-27 ~15:06 CST. Thread: backlog (1176) — the other three single-row owed entries from (480), same create-on-retail+row call as (1162) Kathmandu AS (resolved CREATE 13:06 today); each needs its own live retail re-verification.
+
+## The question
+From the (480) BU-catalogue sweep (03:06 run): three TFS soaps are dataset-attested by 1–2 rows each and have NO catalog entry. Create entries on retail evidence + 1–2 rows, or wait for more uses?
+
+## Dataset rows (verified fresh this run, full corpus 242,991 rows, max 2026-12-20)
+
+### 1. Barbose Mattino soap — 1 row
+- Leccinum-scabrum, 2021-07-23, thread opw6hn ("Friday SOTD Thread - Jul 23, 2021"), soap field: "TFS - Mattino".
+- Notes verbatim (excerpt): "First time using a TFS soap, and I was pleasantly suprised. Easy to lather, slick and dense lather, no dry feeling post shave. The scent is really sweet, for some reason it reminds me of a mixture of candy and Marseille soap (although the scent notes on the description are different)..." — genuine firsthand first use, with a photo (imgur 6wbneCb). Aftershave that row: Epsilon Blue Mediterranean (no TFS set pairing — unlike Kathmandu AS).
+- Corpus-wide "mattino" = exactly this 1 row (no collision, no second meaning in the dataset).
+- matched_2021.json row [18827]: soap = None — currently uncredited.
+
+### 2. Forti Sensazioni soap — 1 row
+- _curunir, 2023-11-26, thread 18441mc ("Sunday SOTD Thread - Nov 26, 2023"), soap field: "Tcheon Fung Sing - Torino Forti Sensazioni".
+- Notes verbatim: "Wonderful shaving experience. I love the fragrance emanating from Torino Forti Sensazioni by the Italian brand Tcheon Fung Sing (founded in the 1950s by a Chinese immigrant in my hometown, Turin), and it pairs nicely with the classic Clubman by Pinaud!" — genuine firsthand use; the author narrates the Turin origin.
+- matched_2023.json row [23073]: soap = null — currently uncredited.
+
+### 3. 75th soap — 2 rows, both Maffaxxx, Oct 2021
+- 2021-10-29, thread qi61y5, soap: "TFS 75° witch hazel & oak WTG, rice starch baby powder ATG" (the WTG/ATG is pass notation embedded in the soap field — soap used WTG, baby powder ATG).
+- 2021-10-31, thread qjihn1, soap: "TSF 75 Witch hazel & oak" (TSF/TFS transposition — fold rule already recorded in (1166)).
+- Both rows are genuine (barber-visit narrative, shavette learning curve). Scent = witch hazel & oak in both.
+- matched_2021.json rows [27286]/[27362]: soap = None / null — both uncredited.
+- Third-party owner voice (bonus, found this run): B&B "Overlooked Soaps" thread p.5 — "I have a tub of this soap. It has some very unique ingredients which TFS doesn't use in their other soaps like Capuccu Butter, and is a much more nourishing soap base..." — independent attestation that the 75th soap is a real, owned product (cupuaçu butter matches La Barbería's formula copy).
+
+## Catalog check (catalog/catalog.db, live this run, 38,938 entries)
+- %mattino% = 0 entries. %barbose% = 0 entries. %forti% = only Soap Commander Fortitude / Grooming Dept Fortis false positives — no Forti Sensazioni entry. %75% = 45 hits, all unrelated (Strike Gold Murray Hill 1775, Gillette, etc.) — no TFS 75th entry.
+- Verified TFS soaps still: Purissima, Yolo, Kathmandu, Rasozero Pelli Delicate, Farinik, Tabacco Verde, Nasa Marte; verified AS: Witch Hazel, Nasa Marte (+ Kathmandu AS verdict from (1162), not yet created at run time).
+- NOTE: the top-level ~/workspace/sotd/catalog.db is a STALE 0-byte file; the live DB is catalog/catalog.db (see (480) note).
+
+## Retail evidence (live, this run)
+
+### Distributor — Barbieri Uniti TFS catalogue, re-read live 2026-12-27 21:11 UTC
+https://barbieriuniti.com/category/brands/t-f-s-torino/ — still exactly 40 products, same out-of-stock tail as the Dec 2 and 09:07 UTC reads. All three soaps present:
+- [Image 16] "TFS Shaving cream Barbose Mattino 150ml" — in-stock section (no OUT OF STOCK tag).
+- [Image 20] "TFS shaving cream 75° anniversary witch hazel e oak 150ml" — in-stock section.
+- [Image 33] "T.F.S shaving soap Torino Forti Sensazioni 150ml" — OUT OF STOCK (same as Dec 2 / 09:07).
+- BU intro copy names "Barbose" as a COLLECTION alongside Kathmandu, Yolo, Forti Sensazioni, the 80th Anniversary range and Calypso. Mattino/Pomeriggio/Sera are its three day-part scents (morning/afternoon/evening).
+- BU titles Barbose Mattino and 75th as "shaving cream" and Forti Sensazioni as "shaving soap" — TFS soft-soap/cream format naming; the catalog's soap category covers both (precedent: Kathmandu "Shaving Cream" → verified soap entry).
+
+### Retailer 2 — La Barbería, TFS search page read live 2026-12-27 21:11 UTC
+- Barbose Mattino: "TFS Barbosè Mattino Shaving Cream, 150 ml", ref 00773, €15.90, In Stock. Product page read live 21:12 UTC: URL slug carries EAN 8004214000773; "dense shaving cream or soft shaving soap", 150 ml, vegetable-based (coconut/castor oils, mango/shea butters, argan oil); pyramid marine + blackcurrant → sandalwood/rose/lemon → cedarwood/musk. "Mattino — Italian for 'morning' — is the freshest and brightest member of the Barbosè family."
+- 75th: "TFS 75th Anniversary Witch Hazel & Oak Shaving Soap 150 ml" (title carries a trailing "r" typo — "150 mlr"), ref 01916, €15.90, In stock. Product-page URL from search: .../1132-tfs-75th-anniversary-witch-hazel-oak-shaving-soap-150-mlr-8004214001916.html — EAN 8004214001916. Copy: "soft Italian shaving soap with a vegetable-based formula enriched with mango, cupuaçu and shea butters, coconut oil and witch hazel extract. Fresh, balsamic and woody fragrance with oak, patchouli, sandalwood, clove and musk."
+- Forti Sensazioni: "TFS Torino Forti Sensazioni Shaving Soap 150 ml – Bergamot, Orchid & Woods", ref TFS-FSZ-SP, €15.90, IN STOCK (disagrees with BU's out-of-stock — the product is live at retail; stock differs by channel, not existence). Product page read live 21:12 UTC: URL slug EAN 8004214002470; "soft shaving soap or croap" (retailer FAQ); pyramid galbanum/bergamot/jasmine → ozonic orchid heart → woods/amber; 1 review, 5/5; matching AS listed (TFS-FSZ, €15.50, in stock).
+- La Barbería prose is SEO-generated (prior finding) — cite the listings (title/price/stock/ref/EAN-in-slug), not the copy. Note the Pomeriggio listing's copy is a copy-paste of the Mattino copy — retailer sloppiness, same rule.
+- ALSO this run (1165 advance): 80th soap is now IN STOCK at La Barbería, €15.90, ref TFS-80-SS (was out-of-stock in the (480) read). Kathmandu AS still in stock €15.50 (TFS-KTHM-100) — (1162) retail evidence still live. 75th AS is OUT OF STOCK, €15.25, ref 01923 — reads €15.25 today vs €15.90 in (480); price-change or (480) misread, pin on the next read. New at La Barbería: TFS 5.11 soap + AS (soap €15.90 ref J-TFS-5.11; AS €19.90 ref L-TFS-5.11) — new lead (1177); dataset census this run: ZERO TFS 5.11 rows.
+
+### Retailer 3 — The English Shaving Company (Mattino only)
+- "Tcheon Fung Sing Mattino Shaving Soap 150ml: 14.00 GBP, InStock" (live JSON-LD listing, crawled within the last day). TESC titles it WITHOUT "Barbose" — the retailer's own bare-Mattino shortening, which corroborates the dataset string's bare "TFS - Mattino" form. TESC does NOT list Forti Sensazioni or the 75th soap.
+
+## Rule + precedent
+- N-uses bar (catalog-rules.md): no primary-evidence research for L1-connected families under 5 uses unless a real hint exists. All three are in the TFS family (verified L1 targets exist: Kathmandu/Yolo/Purissima soaps) and each has a genuine row — research is permitted.
+- Precedent (1163), resolved 11:06 today: a ZERO-row verified entry is legitimate on a live retailer listing (Marte soap). Each of these three is stronger: 1–2 genuine rows + live retail at 2–3 sources.
+- Precedent (1162), resolved 13:06 today: CREATE on retail evidence + 1 genuine row (Kathmandu AS). The same logic extends to all three soaps; the evidence does not need a second use.
+
+## Verdicts — (1176) RESOLVED: CREATE all three [catalog]
+Validators create these three verified soap entries now; do NOT wait for a second use:
+1. `soap/tcheon-fung-sing-barbose-mattino` — Barbose Mattino. Entry facts: soft soap/cream, 150 ml, vegetable-based (coconut/castor, mango/shea butters, argan oil), marine/blackcurrant → sandalwood/rose/lemon → cedarwood/musk, €15.90, in stock at La Barbería (ref 00773, EAN 8004214000773) + BU + TESC (£14.00). Suggested aliases: "TFS - Mattino", "Tcheon Fung Sing Mattino Shaving Soap", "TFS Barbosè Mattino Shaving Cream". Fold rule: bare "TFS - Mattino" (and bare "Mattino" in a TFS context) folds here; the corpus has exactly 1 "mattino" row, so no collision. Never fold the Mattino AS into the soap entry.
+2. `soap/tcheon-fung-sing-torino-forti-sensazioni` — Torino Forti Sensazioni. Entry facts: soft soap/croap, 150 ml, vegetable-based (mango/shea/argan/castor, no tallow per published INCI), galbanum/bergamot/jasmine → ozonic orchid → woods/amber, €15.90, in stock at La Barbería (ref TFS-FSZ-SP, EAN 8004214002470); BU lists it out of stock. Suggested aliases: "Tcheon Fung Sing - Torino Forti Sensazioni", "TFS Torino Forti Sensazioni Shaving Soap". GUARD: "Torino Forti Sensazioni" is ALSO TFS's brand-name expansion (2015 70th-anniversary: TFS = "Torino Forti Sensazioni", "Turin, Strong Sensations" — GeekHub review of the Corte Sabauda 70th cream; the 70th lines were Corte Sabauda + Sotto La Mole). In a SOAP field the string is the soap; never fold brand-expansion mentions (e.g. "TFS = Torino Forti Sensazioni") into the soap entry. Scent-line date: Thirsty Badger's homage list dates "Torino Forti Sensazioni 2021" — the scent is a 2021 line, not the 2015 expansion.
+3. `soap/tcheon-fung-sing-75th-anniversary` — 75th Anniversary (Witch Hazel & Oak). Entry facts: soft soap, 150 ml, vegetable-based (mango/cupuacu/shea butters, coconut oil, witch hazel extract), oak/patchouli/sandalwood/clove/musk, €15.90, in stock at La Barbería (ref 01916, EAN 8004214001916) + BU in-stock section. Suggested aliases: "TFS 75° Witch Hazel & Oak", "TSF 75 Witch Hazel & Oak" (transposition, (1166)), "TFS 75th Anniversary Witch Hazel & Oak Shaving Soap". 75th = founded 1945 + 75 (La Barbería AS copy: "Created to celebrate the 75th year anniversary of TFS which was founded in 1945") — 2020 launch range. Never fold the 75th AS (EAN 8004214001923 per (480); out of stock at La Barbería, €15.25) into the soap entry.
+- "Barbose" is a COLLECTION (line), not a product: Mattino/Pomeriggio/Sera are its three scents. Pomeriggio and Sera soaps have zero dataset rows — watch only (new lead 1179). Forti Sensazioni AS exists at BU + La Barbería (TFS-FSZ, €15.50, in stock) with zero dataset rows — entry owed on retail evidence, first-use watch (new lead 1178).
+
+## Watches (this run)
+- (478) B&M 98/58/56, ZERO flips vs 13:06 (Spice splash out $24.99; Seville splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10) out $1.49; Lavanille sample in $3.99); shared updated_at 2026-12-27T16:12:46-05:00 (bulk touch continues).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true, $70/2 oz (samples $4).
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (62,776 bytes) + curl 403 Cloudflare challenge page, not a delist; last-good feed c1137 (250/240/238). Note: this run's watches/st_p1.json IS the truncated Cloudflare challenge page (utf-8 decode fail) — never parse it.
+- (1155) B&M .js re-sweep, 16 targets, 0 fails, none qty>0; deepenings vs 13:06: Seville −7 → −13 (six orders in ~2h), Bay Rum −7 → −8, First Snow −7 → −8, Waves −2 → −3, package protection Tier 3 −1151 → −1152; Spice −5, Fougère Gothique −6, 42 LE −4, Cheshire −2, Leviathan soap −4, Ubrique soap −5, Sunny Lane soap −3, Leviathan balm −1 unchanged. Orders keep landing against zero stock — live backorder flow. NOTE: the resweep script writes its JSON as c1161_bm_js_resweep.json (stale filename, inherited); the .txt in this run's dir is authoritative.
+- (1092) LG 2026 winner STILL UNPINNED — search this run: Spotify for Creators LG podcast still at Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread.
+- (1175) RG Kathmandu AS page — NOT re-surfaced this run either: a targeted "rasoigoodfellas TFS Forti Sensazioni OR Mattino OR 75th" search returned only film-"Goodfellas" noise. RG attestation still rests on the Dec-2 EAN-header read. (1175) stays open.
+- (1165) La Barbería TFS stock watch — ADVANCED this run: 80th soap now IN STOCK €15.90 (TFS-80-SS); Kathmandu AS still in stock €15.50; 75th AS out of stock €15.25 (was €15.90 in (480)); Forti Sensazioni soap+AS both in stock; 5.11 soap+AS newly listed.
+- (1137) NOT rechecked this run (CDX was genuine [] at 07:06; no new signal expected).
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still missing per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1177) TFS 5.11 soap + AS — newly listed at La Barbería (soap €15.90 ref J-TFS-5.11; AS €19.90 ref L-TFS-5.11) and in BU's 40; dataset census this run: ZERO TFS 5.11 rows. Watch-only; entry call if rows appear.
+- (1178) Forti Sensazioni AS — exists at BU + La Barbería (TFS-FSZ, €15.50, in stock), zero dataset rows; entry owed on retail evidence (same shape as 75th/80th AS); first-use watch continues.
+- (1179) Barbose Pomeriggio + Sera soaps — in BU's 40 + La Barbería in stock (€15.90 each), zero dataset rows; watch-only (no dataset hint; entry would rest on retail alone — Marte precedent covers it, validators decide).
+- (1180) 75th AS price at La Barbería reads €15.25 today vs €15.90 in (480) — price change or (480) misread; pin on the next La Barbería read.
+
+## Files in this dir
+c1176_tfs_three_2026-12-27_evidence.txt (this file), c1176_census.py/.txt, c1176_fetch_watches.py, c1176_watchdiff.py/.txt, c1176_bm_js_resweep_curl.py/.txt (+ c1161_bm_js_resweep.json, stale filename — see note above), watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json (Cloudflare challenge page, NOT a feed).

@@ -1,0 +1,55 @@
+Benton Park third-batch check — 2026-11-25 ~07:06 learner run
+Lead: (b) under the Maher Olfactive / American Perfumer thread (2026-11-03):
+"any Benton Park 2023+ third batch (dataset 2023–2025 trickle likely destash)".
+
+DATASET CENSUS (sotd_2016–2026_full.json, 241,663 rows; case-insensitive
+"benton park" over all string fields + notes):
+- Total rows: 47. By year: 2021: 23 (6 authors), 2022: 19 (6 authors),
+  2023: 1, 2024: 1, 2025: 3.
+- Top author: rocketk455, 24 rows (2021–2022, the batch-1/2 holder).
+- 2023+ rows (5): 2023-06-24 wallygator88 "American Perfumer Benton Park";
+  2024-01-26 wallygator88 "Maher Olfactive - Benton Park" (the known
+  misattribution; AP stays brand of record per the 2026-11-03 run);
+  2025-05-14 wyze0ne notes-only mention ("Maher Olfactive's American
+  Perfumer exclusive Benton Park" — he knows it as an AP exclusive);
+  2025-06-23 PhilosphicalZombie "American Perfumer - Benton Park" (notes
+  give the full note list + "by Shawn Maher for American Perfumer");
+  2025-09-30 chronnoisseur42O "American Perfumer - Benton Park".
+- Batch/restock/new-purchase narration scan (batch|restock|new bottle|
+  just got/received/picked|second|third; then lottery|34 mL|30 mL|won|draw
+  with word boundaries): ZERO genuine hits in any Benton Park row.
+  The 4 raw hits on the loose pattern are false positives ("won't",
+  "draw" inside other words).
+
+WEB (two search rounds):
+- Batch 1 ESTABLISHED: May 29, 2021 lottery, 25 bottles (+26th name wins
+  one free). Sources: Maher's own Scent Notes post 2021-05-14
+  (scent-notes.com/2021/05/14/benton-park-for-american-perfumer-evolving-tradition-with-tuberose-and-vetiver/);
+  cafleurebon review + draw (May 29, 2021); campaign-archive newsletter
+  "Sunrise on LaSalle Reviews and New American Perfumer Release"
+  (drawing Sat May 28).
+- Batch 2 ESTABLISHED: summer 2022, 50 bottles in 34 mL (+51st free),
+  lottery, deadline June 4, 2022. Sources: Maher's "New Releases for the
+  Summer Season!" newsletter (campaign-archive id 3a56c4298b: "For the
+  second year, I've created a limited batch... There will be 50 available
+  this year in 34 mL bottles"); "Benton Park for American Perfumer Lottery
+  Is Now Open!" (id 1db9b78f71: "For the second year in a row... Limited
+  to 50 bottles"); Fragrantica interview "History as Perfume" (announces
+  "another run of Benton Park this summer", 2022).
+- NO third batch: both search rounds surface nothing dated 2023+; the
+  "Here's What's Coming in 2023" newsletter (mailchi.mp) is about
+  Lamplight Penance's last run, not Benton Park.
+- American Perfumer's own site is UNREACHABLE from this sandbox
+  (curl americanperfumer.com/ + /products.json both HTTP 000) — the
+  maker-site route for a third-batch listing is untested, not negative.
+  Fragrantica lists the fragrance (nose Shawn Maher, designer American
+  Perfumer) with no batch info.
+
+VERDICT: RESOLVED as NEGATIVE — no third batch. Two batches only
+(2021: 25; 2022: 50 × 34 mL). The 2023–2025 dataset trickle (5 rows /
+4 authors, no batch narration, no new-purchase notes) is destash of the
+2021/2022 bottles. Re-open only on a maker/AP announcement or a
+2023+ purchase note naming a new batch. Catalog: AP stays brand of
+record for ALL Benton Park strings (the 2024 "Maher Olfactive" string
+is a poster misattribution, not a second product); bottle size for
+batch 1 is unpinned (2022 = 34 mL — do not back-apply).

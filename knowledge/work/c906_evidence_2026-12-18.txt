@@ -1,0 +1,114 @@
+Evidence note — (479)/(471)/(481)/(389) TFS anniversary pair + Stirling CDX + store watches
+Run 2026-12-18 ~13:06 CST (learner run)
+
+THREAD: oldest open TFS items — (479) TFS 75th aftershave entry owed +
+first-use watch, (471) TFS 80th aftershave zero-row watch, (481) already
+resolved Dec 2 (Rasoigoodfellas = verified TFS AS retailer, 80th AS EAN
+8004214002678) — this run adds a second retail source + live availability.
+
+DATASET CENSUS (full corpus, 11 files; scripts
+knowledge/work/c906_tfs75_479_census_2026-12-18.py (+ .txt) and inline
+census2; 2026 file 18,884 rows, max 2026-12-17 — NO new pull since 11:06):
+- TFS 75th rows corpus-wide: exactly ONE — Maffaxxx 2021-10-29, SOAP field:
+  "TFS 75° witch hazel & oak WTG, rice starch baby powder ATG" (aftershave
+  field in that row = rice starch baby powder). ZERO aftershave-field rows.
+- TFS 80th rows corpus-wide: exactly ONE — geneaut 2026-08-07, SOAP field:
+  "TFS - 80 Years Anniversary" (AS field = TOBS Sandalwood + Thayers Milky
+  Toner + Stirling Frost Drops). ZERO aftershave-field rows.
+- (471) RECHECKED, still zero 80th AS rows. (479) first-use watch: still
+  zero 75th AS rows; the single 75th row is a SOAP string, first use
+  2021-10-29.
+
+RETAIL EVIDENCE (La Barbería Shop, live read 2026-12-18 ~19:10 UTC,
+search page https://www.labarberiashop.com/en/module/iqitsearch/searchiqit?s=tfs&resultsPerPage=36&order=product.reference.asc):
+- TFS 75th Anniversary Witch Hazel & Oak Shaving Soap 150 ml — ref 01916,
+  €15.90, IN STOCK (live read; the search-index snippet said Out-of-Stock
+  — snippet stale, live page governs). Copy: "soft Italian shaving soap
+  with a vegetable-based formula enriched with mango, cupuaçu and shea
+  butters, coconut oil and witch hazel extract. Fresh, balsamic and woody
+  fragrance with oak, patchouli, sandalwood, clove and musk."
+- TFS 75 anniversary Aftershave Witch Hazel & Oak 100 ml — ref 01923,
+  €15.25, OUT OF STOCK (live read). Copy: "Created to celebrate the 75th
+  year anniversary of TFS which was founded in 1945. The aftershave has
+  been made with distilled Witch Hazel rather than water... enriched with
+  Hamamelis..." Ref 01923 = EAN suffix ...1923, agreeing with the (509)
+  La Barbería slug-EAN harvest (Dec 3) and BU EAN 8004214001923 (Dec 2).
+- TFS 80th Anniversary Aftershave Lotion 100 ml — ref TFS-80-AFS, €19.90,
+  IN STOCK (live read). Second retail source alongside BU + Rasoigoodfellas
+  (kosmosman.gr was the 8th retail source for the pyramid, Dec 14).
+- TFS 80th Anniversary Shaving Soap 150 ml — ref TFS-80-SS, €15.90, IN
+  STOCK (live read).
+- B&B firsthand corroboration for the 75th SOAP (search result,
+  badgerandblade.com/forum/threads/overlooked-soaps.639509/page-5): "As is
+  their 75th anniversary release. The witch hazel and oak... I have a tub
+  of this soap. It has some very unique ingredients which TFS doesn't use
+  in their other soaps like Capuccu Butter [sic], and is a much more
+  nourishing soap base than the old school Razorock soap..." — owner voice
+  for the soap's distinct base (cupuaçu butter).
+
+CATALOG STATE (catalog_merged shards, read 2026-12-18):
+- Soap: 37 TFS entries; 7 verified (Crema Purissima per Barba, Yolo,
+  Kathmandu, Rasozero Pelli Delicate, Farinik, Tabacco Verde, Nasa Marte);
+  80th soap = corroborated unverified/soap/tfs-80-years-anniversary; NO
+  75th soap entry at all.
+- Aftershave: 5 TFS entries; 2 verified (Witch Hazel, Nasa Marte); NO 75th
+  or 80th aftershave entry.
+- (479) VERDICT REFINED: TWO entries owed, not one — 75th soap (retail
+  evidence now La Barbería + B&B owner voice; dataset row Maffaxxx
+  2021-10-29) AND 75th aftershave (BU + La Barbería, EAN 8004214001923;
+  zero dataset rows). 80th aftershave entry likewise still owed (retail
+  evidence BU + RG + La Barbería live + kosmosman; zero dataset rows).
+  (484) BU zero-use harvest decision still open — the anniversary pair
+  are the priority harvest candidates; new La Barbería sightings below
+  widen the harvest list.
+
+NEW LEADS (for the (484) harvest decision):
+- (906) TFS "5.11" soap + aftershave — NEW at La Barbería (both In Stock):
+  soap 150 ml ref J-TFS-5.11 €15.90 (fruity/floral/spicy; walnut butter,
+  coconut/castor/rice-bran oils); AS lotion 100 ml ref L-TFS-5.11 €19.90
+  (alcohol + menthol). Dataset + catalog check owed.
+- (907) TFS Stupefacente soap + aftershave — In Stock at La Barbería:
+  soap 150 ml ref TFS-02654 €15.90 (Sicilian lemon, thyme, cannabis accord,
+  lavender, eucalyptus, pine, coumarin); AS 100 ml ref TFS-02661 €15.50
+  (alcohol + menthol). Dataset + catalog check owed.
+- (908) TFS Domino P-671 aftershave — In Stock at La Barbería, ref 01879
+  €15.90 (osmanthus, green bergamot, patchouli, amber, precious woods;
+  alcohol + menthol; matches Domino P-671 shaving cream). NOTE: ref 01879
+  is the SAME ref the (506)/(508) runs found duplicated across Yolo AS /
+  Pomeriggio AS slugs — La Barbería ref reuse, do not cite ref 01879 as a
+  Domino EAN suffix without a duplicate check. Dataset + catalog check
+  owed.
+- (909) 75th soap EAN — ref 01916 implies EAN 8004214001916 by the
+  La Barbería slug rule, but the soap's own product-page slug was not read
+  this run; verify via the product page before citing.
+
+(389) STIRLING BALM/OIL CDX RECHECK — INCONCLUSIVE THIS RUN (not a
+negative): all 12 CDX calls (4 window queries Jul 8 -> Dec 18 + 2 all-time
+controls, two rounds, 20s apart) returned curl 000 / 0 bytes — IA
+unreachable from this sandbox right now. Window cannot be confirmed
+empty; bracket stands unchanged (2025-06-20 -> 2026-12-18); Jul 8 remains
+the working attribution. Files: knowledge/work/c389_recheck_2026-12-18/
+(six empty .json files = the 000 evidence). Retry next run.
+
+WATCHES (live products.json, 2026-12-18 ~13:06 CST, all HTTP 200):
+- (478) B&M — NO CHANGE: 90 products / 46 any-variant-available (same as
+  11:06). Ubrique Aftershave Splash AVAILABLE $24.99; Spice splash sold
+  out; Spice balm/EdT/HB available; of 28 shaving-soap listings only the
+  Lavanille sample available (unchanged).
+- (e) CL Parfums wind-down — NO CHANGE: 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz. Stall ~8+
+  weeks.
+- (756) Stirling — 850 products, any-avail 819 -> 822; FIVE flips, all
+  routine: Barbershop bath soap False->True (restock), Chestnuts Roasting
+  candle False->True (restock), Duchess body lotion False->True (restock —
+  reverses the 11:06 sell-out), Flexfit 110 snapback hat navy/white
+  False->True (restock), Naked & Smooth bath soap True->False (sell-out).
+  Goron Spice UNCHANGED (soap/splash/balm/EdT in stock; bath soap sold
+  out $4.35; EdT True $25.15 at 11:06 too — the Dec 15 "EdT False" memory
+  is stale, do not cite a restock). Rejuvenation bath soap still sold out.
+  Raw feeds: knowledge/work/st1-4_products_2026-12-18_13.json +
+  barristerandmann/chatillonlux_products_2026-12-18_13.json.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17). Notes-mining
+slice: nothing new to mine (no new rows since the 11:06 run).

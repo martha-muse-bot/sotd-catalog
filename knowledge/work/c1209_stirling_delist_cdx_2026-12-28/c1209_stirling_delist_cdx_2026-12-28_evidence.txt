@@ -1,0 +1,37 @@
+# Evidence note — (1204) Stirling delist CDX brackets BLOCKED (CDX down); (1205) MITA maker-email attestation; (903) Oumo Super Fiber ST-1 series RESOLVED
+Run 2026-12-28 ~11:06 CST. Thread: backlog (1204) + (1205) + (903); standing watches (478)/(e)/WWBW/(756)/(1155)/(1092).
+
+## (1204) delist-date brackets — BLOCKED, CDX transport down (stays open)
+- c1209_cdx_prefix.py: 6 queries (5 scent-prefix + 1 store-wide 2026 window), 3 attempts each = 18 attempts, ALL RemoteDisconnected via urllib. Exact-handle retry (seine-reserve-post-shave-balm, limit=5) also RemoteDisconnected. Earlier curl probe: HTTP 000 (exit 52).
+- CDX availability flaps: UP 2026-12-27 ~09:06 (c389b exact-handle queries HTTP 200 first attempt), DOWN 2026-12-26 (12x000) and again now. This is transport, not data — do NOT record any delist conclusion from this run. Retry next run; the script is saved as c1209_cdx_prefix.py (urllib-first, prefix discovery + store-wide window).
+- Scents in scope (from (1198)): Seine Reserve, Praia, Cypress, Outdoor Man, Scarn (shaving line). Handles to query when CDX is back: stirlingsoap.com/products/<slug>-post-shave-balm (+ -shaving-soap / -aftershave-splash for the line bracket).
+
+## (1205) MITA maker-side attestation — ADVANCED (store leg still no; email leg YES; label leg still open)
+- Maker-side MITA use ESTABLISHED: Stirling's own Constant Contact email "More Glacials, New Items, and a Sale!" — "Margaritas in the Arctic Body Lotion: This finally completes our MITA line." (myemail.constantcontact.com/More-Glacials--New-Items--and-a-Sale-.html?soid=1122084605171&aid=eiU2y-kDBLo; fetched live 2026-12-28 17:11 UTC; page carries no send date in the fetched copy — undated).
+- So MITA is maker-used in marketing copy, community-only in the store channel (zero "MITA" strings in the live Stirling store feed, checked 2026-12-28 ~07:06). The remaining leg: does the balm/soap LABEL print MITA? Needs a label photo — new lead (1210).
+- Same email also attests Glacial Black Cherry + Electric Sheep splash launch context ("We're finally adding it as a splash") — useful for dating the email later via first-row dates if needed.
+
+## (903) Oumo Super Fiber ST-1 series — RESOLVED [catalog]
+Sources: B&B threads 644351 (New Oumo Synthetic, Oct 2023), 653870 (Oumo shaving brush), 656946 (ST-2 test knot), 666954 (Oumo sale 2025-03-21), 635249 (Sparrow S-1), 659000 (Brotherhood of Oumo); maker site oumoshavingbrush.com (ST-1 product page via B&B quote; 2026 Roadmap blog 2026-01-12; Update Log); full-corpus census (242,991 rows, max 2026-12-20); live catalog.db shard read (catalog/catalog_merged/brush.json).
+- ST-1 = Oumo's "Super Fiber" synthetic knot, first of the series. On the market by Oct 2023 (B&B 644351, Oct 2023: "That knot only appears to be on the Oumo website"; first dataset row ischiapp 2023-10-22). Launch month unpinned (Oct vs Nov 2023 — new lead (1209)). Maker positions it as a Mühle STF peer ("very close to the Muehle", "as good or better than the Muhle STF"); bulb is a hybrid shape; EX = extra-density variant (denser, less flow-through).
+- ST-2 = successor, ~8 months after ST-1 (maker's own post, quoted B&B 653870: "It has been eight months since the release of ST-1... we began developing ST-2 immediately after ST-1 launched"); thinner fiber, less hair curvature, "cloud-like softness"; global testing late Jul/early Aug 2024. Community verdict mixed (some call production ST-2 floppy/poorly glued; ST-1 preferred) — record as opinion, not fact.
+- ST-3 = 2026 debut (maker Roadmap blog, published 2026-01-12: "In 2026, the ST-3 knot will debut... ST-1 excels as an all-rounder and the ST-2 focuses on cloud-like softness, the ST-3 strives to blend the strengths of both"; fiber transition DONGLI -> BASF). Update Log lists "Super fiber ST-3 SHD" Jul/Sep/Oct 2026. Dataset: 22 brush-field rows / 4 authors (RenegadeLamp 10, Just_Bit2698 8, Violanza 2, hugbckt 2), first 2026-09-08, last 2026-12-16. Catalog: FOUR corroborated clusters already exist (unverified/brush/oumo-st-3, oumo-25mm-st-3, oumo-st-3-25mm-fan, oumo-st3) — merge/promotion is a validator call.
+- Fortress L Aurora: ischiapp's brush was a SPECIAL ORDER for the Spanish forum SCNHG (B&B 644351 firsthand: "it was a special order for a Spanish Wetshaving forum, SCNHG, with a 26mm Fan knot") — handle + ST-1 knot, NOT a distinct knot product. Catalog cluster unverified/brush/oumo-fortress-l-aurora-limited-edition-scnhg exists (attestation 9 uses, 2024, ischiapp only — a subset of his 22 rows 2023-10-22 -> 2024-05-28 per the Dec 19 census).
+- Sparrow S-1 vs ST-1 CONFLATION [catalog]: Oumo's Sparrow knot is "Sparrow S-1" (rayon synthetic, hand-tied; B&B firsthand: "the Sparrow S-1 is rated with the highest density and stiffest backbone" in Oumo's synthetic lineup; thread title "OUMO Sparrow S-1 Synthetic Knot" 635249). The dataset/catalog string "Oumo Sparrow ST1" (catalog cluster unverified/brush/grizzly-bay-oumo-sparrow-st1-premiumplastic, 1 row Str8_Razor 2024-06-27) is a poster conflation of S-1 with ST-1 — fold to the Sparrow S-1 family, never a separate ST1 product. The same conflation occurs in B&B and is corrected in-thread ("the Sparrow S-1 is the one listed on sale on the Oumo site").
+- Dragon Slayer: HC&C "ST1 Dragon Slayer knot" (1 row, Hendrix-Classics-Co 2025-10-05; catalog cluster unverified/brush/hc-c-w-st1-dragon-slayer-knot) = handle + Oumo ST-1 knot combo; the knot is ST-1.
+- Collision guard (stands, Dec 19): bare "ST1" stays the Oumo-knot reading by default; a future Trowell-razor string needs a Trowell qualifier. ST-1 (knot) vs ST1 (Trowell AC razor) are unrelated products sharing a code.
+- New leads: (1209) ST-1 launch month; (1211) ST-2 dataset census (first rows/authors; does ST-2 need its own knot entry vs folding to ST-1?); (1212) Sparrow S-1 standalone knot-entry check (S-1 attestations currently live only inside handle+knot combos: Chisel & Hound Geaux, Oumo Babel Nebula).
+
+## Watches — all no-change except B&M .js deepenings [catalog]
+- (478) B&M: 98 products, ZERO flips, 56 available (first-variant basis); shared updated_at 2026-12-28T12:10:45-05:00 (platform bulk touch).
+- (e) CL: 12 products, ZERO flips; same four TBD titles, all available:true, $70/2 oz; Confluence $75, La Petite Prairie $75.
+- WWBW: 118 products, ZERO flips; available still 2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling: 850 products, ZERO flips (p1-p4).
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, NONE qty>0. Deepenings vs c1208 (09:06): Seville soap -14 -> -20, Fougere Gothique -11 -> -13, First Snow -8 -> -11, Bay Rum -8 -> -9, Sunny Lane soap 0 -> -6, 42 LE -5 -> -6; package protection tiers deepened (Tier 3 -1153 -> -1155 etc.). Live backorder flow continues.
+- (1092) LG 2026 winner STILL UNPINNED — podcast still at Episode 4 (Oct 27, 2026); no Episode 5/finale, no results thread.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, 24 still missing per the Dec 22 keeper ruling.
+
+## Files in this run dir
+c1209_cdx_prefix.py (+ cdx_*_prefix.json — empty/failed, kept as transport record), c1209_fetch_watches.py, c1209_watchdiff.py/.txt, c1209_bm_js_resweep_curl.py/.json (+ c1209_bm_js_resweep.txt), watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json ... st_p4.json.

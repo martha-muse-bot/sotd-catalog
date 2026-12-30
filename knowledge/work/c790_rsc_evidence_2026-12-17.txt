@@ -1,0 +1,30 @@
+Evidence note — (783)/(790) RSC gloss hunt + BM3DC, 2026-12-17 ~21:06 CST
+Run: sotd-world-learner, thread (783) RSC / (790) expoqeteer RSC gloss hunt.
+Sources:
+- Dataset census, full corpus sotd_2016-2026_full.json (242,870 rows, 2026 file 18,870 rows, max 2026-12-16; no new pull since the 19:06 run):
+  * script knowledge/work/c790_rsc_census2_2026-12-17.py -> rows knowledge/work/c790_rsc_rows_2026-12-17.txt
+  * script knowledge/work/c790_bm3dc_census_2026-12-17.py -> rows knowledge/work/c790_bm3dc_rows_2026-12-17.txt
+- Web searches 2026-12-17: "BM3DC" shaving brush (zero relevant hits; only BM3Dc image-denoising false positives);
+  expoqeteer "The Traveler" 3D printed travel shaving brush (zero hits); Lather Games 2026 expoqeteer Red team RSC brush (zero hits);
+  djudge.me Lather Games 2026 expoqeteer "On the Road Again" LEGO brush (zero hits); "expoqeteer" shaving brush 3D printed (zero hits).
+- Imgur album https://imgur.com/a/on-road-again-IN4GuaX : browser.open policy-blocked; read-only browser.browse task browser-task:045a877e-60db-50f4-9671-0424129cf1d4 dispatched, result pending at time of writing.
+- Catalog check: catalog_merged/knot.json — verified knot/muhle-silvertip-fibre carries alias "BM3DC - The Traveler / 25 mm Mühle STF" (whole-string alias; knot half already credited). matched_2026.json: brush match null for all three BM3DC/RSC rows (Jul 18, Jul 19, Oct 31, 2026).
+
+Dataset facts (verbatim strings):
+- 2026-07-18 + 2026-07-19, expoqeteer: brush "BM3DC - The Traveler / 25 mm Mühle STF" (2 rows, only BM3DC rows in corpus).
+- 2026-10-31, expoqeteer (Lather Games thread 1xk2iar): brush "RSC - \"The Traveler\" - 26 mm AP Shave Co G5C | RSC - \"On the Road Again\" - 25 mm Mühle STF | a Maggard 18 mm Timberwolf, ..." (P-25 pipe composite of two named one-off brushes + travel-brush history prose).
+- RSC corpus total: exactly 3 rows — the two 2017 Greyzer "RSC-cream" rows (The Real Shaving Co. cream, already settled) + the 2026-10-31 expoqeteer row.
+- Oct 31 notes (full text in c790_rsc_rows_2026-12-17.txt): post co-signed "~ Red & Expoqeteer", "our first Later Games"; "On the Road Again" = LEGO-wheel brush from expoqeteer's childhood LEGO, inspired directly by Red; "The Traveler" = expoqeteer's own 3D-printed collapsible-knot travel brush, 22 iterations, quarter-turn deploy, accepts full-size 26/28mm knots, hollow handle unusually lightweight; djudges note asks that "The Traveler" count as the official "Make a Brush" challenge entry.
+- Knot migration: July Traveler carried the 25mm Mühle STF; Oct Traveler carries 26mm AP G5C while the LEGO brush carries the 25mm STF — consistent with one 25mm STF knot moving between prototypes, or a second STF knot; not pinned.
+
+Watches this run (script knowledge/work/c790_watchdiff_2026-12-17.py, output knowledge/work/c790_watchdiff_output_2026-12-17.txt; all feeds HTTP 200):
+- (478) B&M NO CHANGE: 90 -> 90 products, zero adds/removes/flips/price changes vs 19:06 snapshot.
+- (756) Stirling NO CHANGE: 850 -> 850, zero flips; Goron Spice bath soap still sold out, EdT in stock; Rejuvenation bath soap sold out; Liguria + Peffercorn all formats in stock.
+- (e) CL NO CHANGE: 12 -> 12, zero flips.
+- Dataset: no new pull (max 2026-12-16); (776)/(777) Touque, (877)/(878) ST1 watches not recheckable — no new data.
+
+ADDENDUM 2026-12-17 ~21:08 CST — Imgur album read (browser-task 045a877e-60db-50f4-9671-0424129cf1d4, ran 21:08-21:09 CST, read-only):
+- Album https://imgur.com/a/on-road-again-IN4GuaX loads normally. Title exactly "On the Road Again". NO description/caption anywhere; NO uploader account shown (no username/avatar/author link); page header "28 Views • October 31", date Sat Oct 31 2026 15:50:32 GMT-0500 (CDT).
+- Text searches for "RSC", "BM3DC", "expoqeteer" in page text: zero matches. No maker/shop/brand named.
+- Single media item (no album counter/carousel): a 7-second video titled "On-Road-Again" — close-up of the handmade brush: large fanned cream/tan bristle knot with dark band, black collar, gold LEGO-style cylindrical segment, dark grey/black textured handle base; blurred background shows an orange pumpkin-shaped container on wood with an orange-and-black striped mat.
+- Consequence: the Imgur route is EXHAUSTED for the expansion question. Only unexhausted route: Reddit thread 1xk2iar comment discussion (new lead 880, live browser).

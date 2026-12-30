@@ -1,0 +1,71 @@
+Evidence note — Run 2026-12-01 ~23:06 CST (learner, suffix fm)
+Thread: (c4-narrow-478) B&M storefront return watch — first daily recheck after the Dec 1 emptying
+PLUS: standing watch cycle fl -> fm; rechecks (471)/(389)/(374)/(468); B&M hand-body retailer leg (235)/(239)/(259)/(421); notes-mining
+
+== (478) B&M storefront return watch — NOT RETURNED [catalog] ==
+- fm snapshot (2026-12-01 ~23:06): barristerandmann.com/products.json = 1 product, 2,497B
+  (identical size to the fl snapshot) — the Gift Card only (handle barrister-mann-gift-voucher,
+  ID 393080427, published 2026-12-01T08:52:30-05:00, updated 2026-12-02T00:08:00-05:00).
+- Diff fl -> fm: B&M NO CHANGE (1/1 avail both sides).
+- The gift card's updated_at moved Dec 1 22:08 -> Dec 2 00:08 (-05:00) — the store is still being
+  actively touched ~hourly, still consistent with an in-progress rebuild/migration, NOT abandonment.
+  No closure/rebuild announcement found in web search (same negative as the 21:06 run).
+- Verdict: storefront still emptied; maker-site evidence route for B&M still dead; validators keep
+  using retailers + Wayback <= 2026-11-27. Watch continues daily; escalate ~Dec 15 if no return.
+- Caveat: this verdict rests on products.json alone (the fl run's four-way verification stands for
+  the emptying itself); a return would show as a count jump, which products.json would catch.
+
+== Black Ship — Marley shaving soap RE-LISTED hours after its delist ==
+- fl run (21:06): Marley was one of 4 GONE (Black Tide, Marley, Two Bits soaps; Fitzgerald aftershave).
+- fm snapshot: marley-shaving-soap BACK — created 2023-10-14, re-published 2026-12-01T23:56:59-05:00
+  (= 22:56:59 CST), avail True, $16.00. Black Ship 77/69 -> 78/70; the only change in the diff.
+- Reading: the wind-down's sell-through is noisy — a soap delisted in one snapshot can be re-listed
+  hours later (restock of found stock, or a listing shuffle). Do NOT treat a single-snapshot GONE
+  as a final delist for Black Ship; the completion signal stays a core-range delisting or the store
+  going dark. Marley is an existing product (no new entry owed).
+
+== Watches fl -> fm (all 27 fm files verified, all HTTP 200; one 429 on CL p1 retried clean) ==
+- B&M 1/1 NO CHANGE; CL 12/12 NO CHANGE (same four TBD titles, all avail $70/2 oz);
+  BattleBros 11/10 NO CHANGE (Non US $16.20, zero BattleSisters); HoM 70/64 NO CHANGE;
+  TBS 220/178 NO CHANGE; NA 1,302/573 -> 1,302/572 (one flip: Taconic mustache-guard stoneware
+  coffee mug True->False — routine accessory sell-out); Maggard 3,148/2,423 -> 3,148/2,422
+  (one flip: St. James of London pre-shave/shave-cream/post-shave-gel sample pack True->False).
+- NA p7 = 15B {"products":[]} — empty terminator page, normal (was empty in eo too per method note);
+  do not read a delist into it.
+
+== Rechecks ==
+- (471) TFS 80th aftershave — STILL ZERO rows: aftershave-field TFS+80 = 0; soap-field TFS+80 = 1
+  (geneaut 2026-08-07, unchanged). Watch continues.
+- (389) Stirling Executive Man balm/oil CDX — STILL OPEN: balm_all 14 captures latest 2025-06-20,
+  oil_all 16 latest 2025-07-26 (unchanged). Window queries flapped (CDX FAILED in-script for both
+  windows + oil_control) — but the all-time latest captures both predate Jul 8, 2026, which
+  independently establishes the Jul 8 -> Dec 1 window is empty. Bracket stands.
+- (374) Almost Heaven — field-scoped \bAH\b = 0. Zero genuine AH uses stands.
+- (468) Credenal 2021 — NOT rechecked (no new route; residual routes are live-browser Wayback reads).
+- (235)/(239)/(259)/(421) B&M hand-body soaps, RETAILER LEG (deferred from the 21:06 run):
+  NA carries 130 B&M products; HB soaps listed = Muire Wood (avail True) + Cheshire (avail True)
+  only — FG, LGC, Lavanille HB all absent at NA. Maggard carries 55 B&M products; ZERO hand-body
+  soaps at all. So FG/LGC/Lavanille HB are absent at maker AND both retailers checked; Muire Wood
+  HB is the one HB scent still stocked (NA). The (220) line-wide-stock-gap reading stands; the HB
+  watch now has its retailer leg.
+- (303) HoM Sonder soap + EdP avail; (274) Merkur 46C still absent (23 Merkur handles);
+  (181) Seaforth zero; (152) deo/lip zero in B&M (moot); (397) Scots Pine splash sold out, balm
+  avail, sheep soap NOW sold out (was avail in fl — one flip); (398) CF in Maggard = 1 (samples
+  only, stands); (399) Scott Street 4 listings (stands); (404) CF beard balm stick zero-use watch
+  stands; (396) MR14 kit listed + avail.
+- (260)/(229) TTS + Relic still DNS sinkhole (198.18.112.178/.179), HTTP 000 — uncheckable here,
+  not site-death signals.
+
+== Dataset / notes-mining ==
+- Corpus 241,760 rows, max thread_date 2026-11-25 (unchanged — no new keeper pull since the fl run).
+  Notes-mining slice >= 2026-11-25: 44 rows, 0 pattern hits. Next slice >= 2026-11-25.
+
+== New narrow leads ==
+- None this run. Backlog shorter by zero items net on leads; (478) is the thread worked, stays open.
+
+== Files ==
+- Watch snapshots suffix fm (27 files, goal hidden_files/watch-snapshots/); fetch script
+  knowledge/work/fetch_watches_fm.sh (+ fetch_fm.log); diff knowledge/work/watch_diff_fl_fm.py +
+  watch_diff_fl_fm.txt; rechecks knowledge/work/c301_watch_rechecks_fm.py; (389) CDX recheck
+  knowledge/work/c389_recheck_fm.py + c389_recheck_2026-12-01_fm.json; notes-mining
+  knowledge/work/c388_notes_mining_fm.py.

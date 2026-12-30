@@ -1,0 +1,290 @@
+total rows: 242991
+max thread_date: 2026-12-20
+2026 rows: 18991 max: 2026-12-20
+new rows >=2026-12-18: 107
+new rows >=2026-12-18 (2026 file): 107
+
+== BF2026 Liguria: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== BF2026 Goron Spice: 1 field hits ==
+authors: {'snoo-ting': 1}
+new >=2026-12-18: 0
+  2026-12-13 snoo-ting [soap] 'Stirling - Goron Spice - Soap'
+
+== BF2026 Verbena: 3 field hits ==
+authors: {'MMCZ86': 1, 'geneaut': 1, 'scribe__': 1}
+new >=2026-12-18: 0
+  2016-08-11 MMCZ86 [aftershave] 'Coconut Lime Verbena Scale Polish | Stirling Iced Pineapple'
+  2026-12-08 geneaut [soap] 'Stirling Verbena'
+  2026-12-17 scribe__ [soap] 'Stirling - Verbena Soap'
+
+== BF2026 Peffercorn: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== BF2026 Mellon: 5 field hits ==
+authors: {'Reinhold83': 1, 'scribe__': 3, 'snoo-ting': 1}
+new >=2026-12-18: 0
+  2026-11-14 Reinhold83 [razor] 'Stirling Aggressive & YAQI Mellon'
+  2026-12-10 scribe__ [fragrance] 'Stirling - Mellon EdP'
+  2026-12-11 scribe__ [fragrance] 'Stirling - Mellon EdP'
+  2026-12-12 snoo-ting [soap] 'Stirling - Mellon - Soap'
+  2026-12-16 scribe__ [fragrance] 'Stirling - Mellon EdT'
+
+== BF2026 Yue: 3 field hits ==
+authors: {'35048467': 2, 'scribe__': 1}
+new >=2026-12-18: 1
+  2026-12-06 35048467 [aftershave] 'Stirling Soap Co. - Yue - Aftershave'
+  2026-12-06 35048467 [soap] 'Stirling Soap Co. - Yue - Soap'
+  2026-12-18 scribe__ [fragrance] 'Stirling - Yue EdT' NEW
+
+== BF2026 Brutish: 10 field hits ==
+authors: {'geneaut': 1, 'snoo-ting': 1, 'partyman97_3': 8}
+new >=2026-12-18: 2
+  2026-12-02 geneaut [soap] 'Stirling - Brutish'
+  2026-12-11 snoo-ting [soap] 'Stirling - Brutish - Soap'
+  2026-12-14 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-14 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+  2026-12-15 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-15 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+  2026-12-16 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish'
+  2026-12-16 partyman97_3 [soap] 'Stirling Soap Co. - Brutish'
+  2026-12-18 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish' NEW
+  2026-12-19 partyman97_3 [aftershave] 'Stirling Soap Co. - Brutish' NEW
+
+== BF2026 Rejuvenation: 3 field hits ==
+authors: {'vigilantesd': 1, '35048467': 2}
+new >=2026-12-18: 0
+  2019-08-14 vigilantesd [preshave] 'Morning rejuvenation'
+  2026-12-15 35048467 [aftershave] 'Stirling Soap Co. - Rejuvenation - Aftershave'
+  2026-12-15 35048467 [soap] 'Stirling Soap Co. - Rejuvenation - Soap'
+
+== BF2026 Senescence: 3 field hits ==
+authors: {'snoo-ting': 1, '35048467': 2}
+new >=2026-12-18: 0
+  2026-12-10 snoo-ting [soap] 'Stirling - Senescence - Soap'
+  2026-12-16 35048467 [aftershave] 'Stirling Soap Co. - Senescence - Aftershave'
+  2026-12-16 35048467 [soap] 'Stirling Soap Co. - Senescence - Soap'
+
+== bare Liguria (all fields): 25 field hits ==
+authors: {'eaterofworld': 4, 'Aresmsu': 19, 'jfim88': 2}
+new >=2026-12-18: 0
+  2018-07-15 eaterofworld [fragrance] 'AdP Chinotto di Liguria'
+  2018-07-18 eaterofworld [fragrance] 'AdP Chinotto di Liguria'
+  2018-09-06 eaterofworld [fragrance] 'ADP Chinotto di Liguria'
+  2018-10-18 eaterofworld [fragrance] 'ADP Chinotto di Liguria'
+  2019-06-05 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2019-06-11 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2019-07-31 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2019-08-07 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2019-08-16 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2019-09-07 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2019-09-24 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2019-10-24 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2019-11-25 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2019-12-13 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2020-01-05 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2020-01-07 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2020-01-22 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria edt'
+  2020-06-03 Aresmsu [fragrance] 'Acqua di Parma Chinotto di Liguria'
+  2020-06-10 Aresmsu [fragrance] 'Acqua di Parma Cipresso di Liguria edt'
+  2021-03-25 Aresmsu [fragrance] 'Acqua di Parma - Chinotto di Liguria - EdP'
+  2021-04-14 Aresmsu [fragrance] 'Acqua di Parma - Chinotto di Liguria - EdT'
+  2021-06-12 Aresmsu [fragrance] 'Acqua di Parma - Chinotto di Liguria'
+  2021-06-28 Aresmsu [fragrance] 'Acqua di Parma - Chinotto di Liguria'
+  2026-11-15 jfim88 [aftershave] 'Lodrino - Aroma de Liguria'
+  2026-11-15 jfim88 [soap] 'Lodrino - Aroma de Liguria'
+
+== bare Peffercorn (all fields): 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== Touque and Toucan (all spellings): 3 field hits ==
+authors: {'JoelB': 1, 'Kelvinator_61': 2}
+new >=2026-12-18: 0
+  2025-09-23 JoelB [other] '{\'Beer\': ["l\'Octant - Toucan NEIPA"]}'
+  2026-12-03 Kelvinator_61 [aftershave] 'Osma alum block | Toque and Toucan Caprificus aftershave splash | Henri et Victoria Unscented aftershave balm'
+  2026-12-03 Kelvinator_61 [soap] 'Toque and Toucan Caprificus shave soap'
+
+== T&T meridian: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== T&T br.l.: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== T&T taiga: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== T&T plume noire: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== T&T limoeiro: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== T&T caprificus: 2 field hits ==
+authors: {'Kelvinator_61': 2}
+new >=2026-12-18: 0
+  2026-12-03 Kelvinator_61 [aftershave] 'Osma alum block | Toque and Toucan Caprificus aftershave splash | Henri et Victoria Unscented aftershave balm'
+  2026-12-03 Kelvinator_61 [soap] 'Toque and Toucan Caprificus shave soap'
+
+== Rocnel 2023 Hybrid: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== Rocnel Hybrid (any): 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== RDC Blue Skys: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== Enigma (all fields): 15 field hits ==
+authors: {'Mentioned_Videos': 1, 'chefkoolaid': 3, 'Teufelskraft': 4, 'solyomb': 1, 'RedMosquitoMM': 4, 'Mister_Steve_820': 2}
+new >=2026-12-18: 0
+  2016-06-15 Mentioned_Videos [brush] 'unmarked Virginia Sheng synthetic (about 22mm) After: alum Scent: Lalique Encre Noire Tunes: Elgar - Enigma Var...'
+  2021-06-15 chefkoolaid [other] '{\'Knot\': [\'Tuxedo\'], \'Buttero\': [\'is a simple, strong scent. Off the tub a slight whiff of leather is all I get, but this soap really springs to life when lathered. The slight note of leather becomes a poweful wave, adjoined by deep notes of dry cedar and a touch of sharp fir that cuts through the richness of leather and wood.\'], \'MOTI\': ["is a sweet and sumptuous scent that is easy going and approachable while hiding a dark and tempting heart.  It opens with a gentle and creamy note of cinnamon atop a vsguely sweet and fruity smell I take to be the osmanthus. Rich tobacco supported by a bit of spicy incense and deep, mysterious labadnum form the strong heart of this fragrance. A bouquet of woody notes sweetened by a touch of vanilla join in. This is a sultry blend with some added depth from the enigmatic Iso Super E which seems to function as a frgrantic umami bomb. I am mot too familiar with this stuff, but whatever it\'s doing in *MOTI* it seems to be working. A hint of musk helps round off some of the lingering sweeter notes and draw a close to the scent."], \'Hallows\': [\'is an appropriately deep and dark Halloween scent that would work well any time during fall or early winter.\']}'
+  2021-06-18 chefkoolaid [other] "{'Knot': ['Declaration Grooming B8'], 'Raconteur': ['is a complex and distinctly masculine scent from the artisinal soap maker and perfumer Australian Private Reserve, and features notes of *Roast Arabica Coffee, Whisky, Tuberose, Cedarwood, Spice, Labdanum, Leather, Patchouli, Sandalwood, Guaiac Wood, Castoreum, Civet and Animal Musk.', 'is enigmatic and intriguing off the puck and grows into a masterpiece once lathered. This scent fairs remarkably well in the soap medium and does not lose much from its aftershave interpretation. I have not tried the Edp but I assume it is more of the same.'], 'Themes fulfilled': ['18/30'], 'Hardware Sponsors': ['3/12'], 'Software sponsors': ['9/15'], '': ['Unique', 'Unique', 'Unique', 'Unique'], 'Soap Brands': ['18/29'], 'Unique Fragrances': ['18/30'], 'SOTD Pics': ['18/30'], 'Daily Challenges': ['18/30'], 'Unique Bowls Used': ['6']}"
+  2021-06-22 chefkoolaid [other] '{\'Knot\': [\'Tuxedo\'], \'Nocturne\': [\'is the quintessential fall scent, at least in my opinion, with notes of: *apple, leaves, benzoin, smoke, amd cinnamon.\'], \'Hot\': [\'Apple* *Cider* starts off with an apple note that leans toward the crispier end of the spectrum when compared to *Nocturne.* The apple note gains considerable warmth from the spice of cinnamon and cloves.  *Hot* *Apple* *Cider*  is more true to the actual scent of a cup of mulled cider than is *Nocturne.* Still I like both scents. *HAC* if I need an IV infusion of hot cider in my life and *Nocturne* if I just want some general fall time feel goods.\', \'Apple* *Cider* did give me a wee bit of a burn for a few minutes after application, but nothing nearly as bad as actually shaving with the stuff.\'], \'Darkfall\': [\'is a resinous and complex oriental fragrance with notes of:  *agarwood, cinnamon, amber, clove, benzoin, birch tar, and treemoss.\', "is enigmatic and smooth. Every part of the scent melds seamlessly with the whole each layer weaving and tucking into the next. *Darkfall* manages to be dark while remaining sweet and spicy without being sharp. It\'s truly a masterfully executed fragrance and one of my personal favorites for fall and cool weather."], \'Themes fulfilled\': [\'22/30\'], \'Hardware Sponsors\': [\'3/12\'], \'Software sponsors\': [\'12/15\'], \'\': [\'Unique\', \'Unique\', \'Unique\', \'Unique\'], \'Soap Brands\': [\'22/29\'], \'Unique Fragrances\': [\'22/30\'], \'SOTD Pics\': [\'22/30\'], \'Daily Challenges\': [\'22/30\'], \'Unique Bowls Used\': [\'6 + 1 Plate\']}'
+  2022-07-18 Teufelskraft [fragrance] 'Enigma - *Bois Noir* - EDP'
+  2022-07-19 Teufelskraft [fragrance] 'Enigma - *Bois Noir* - EDP'
+  2022-07-20 Teufelskraft [fragrance] 'Enigma - *Bois Noir* - EDP'
+  2022-07-31 Teufelskraft [fragrance] 'Enigma - *Bois Noir* - EDP'
+  2023-05-24 solyomb [fragrance] 'Roja Dove Enigma EdP'
+  2024-05-29 RedMosquitoMM [fragrance] 'Clandestine Laboratories - Enigma - EDT'
+  2024-07-10 RedMosquitoMM [fragrance] 'Clandestine Laboratories - Enigma'
+  2024-08-29 RedMosquitoMM [fragrance] 'Clandestine Laboratories - Enigma'
+  2025-08-15 RedMosquitoMM [fragrance] 'Clandestine Laboratories - Enigma'
+  2025-11-02 Mister_Steve_820 [aftershave] 'Phoenix Artisan Accoutrements Enigma Machine Aftershave Splash 🍓'
+  2025-11-02 Mister_Steve_820 [soap] 'Phoenix Artisan Accoutrements Enigma Machine Formula CK-6 🍓'
+
+== RazoRock EZ1: 24 field hits ==
+authors: {'Kelvinator_61': 24}
+new >=2026-12-18: 2
+  2026-10-23 Kelvinator_61 [razor] 'Razorock EZ1 Standard - Foundation series'
+  2026-10-25 Kelvinator_61 [razor] 'Razorock EZ1 standard - aluminum'
+  2026-10-26 Kelvinator_61 [razor] 'Razorock EZ1 standard - aluminum'
+  2026-10-27 Kelvinator_61 [razor] 'Razorock EZ1 standard - aluminum'
+  2026-10-30 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-11-01 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-03 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-06 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-08 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-10 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-13 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-17 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-20 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-22 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-24 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-27 Kelvinator_61 [razor] 'Razorock Ez1 standard aluminum'
+  2026-11-29 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-01 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-06 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-08 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-12 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-15 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum'
+  2026-12-18 Kelvinator_61 [razor] 'Razorock EZ1 standard aluminum' NEW
+  2026-12-20 Kelvinator_61 [razor] 'Razorock EZ1 standard - aluminum' NEW
+
+== EZ1 PLUS+: 0 field hits ==
+authors: {}
+new >=2026-12-18: 0
+
+== SBS GP (word-boundary): 187 field hits ==
+authors: {'ET_Torment': 1, 'Pele2048': 4, 'rocketk455': 180, 'rocketk456': 1, 'bmac92': 1}
+new >=2026-12-18: 0
+  2017-02-15 ET_Torment [soap] '[The Real Shaving Co. Shave2 Cream](https://www.amazon.com/gp/offer-listing/B000UVNJSE/ref=dp_olp_new_mbc?ie=UTF8&condition=new)'
+  2019-10-14 Pele2048 [blade] '[Feather](https://smile.amazon.com/gp/product/B00AGG3MRG/)'
+  2019-10-14 Pele2048 [brush] '[Cheap Ass Brush from Amazon](https://smile.amazon.com/gp/product/B07RT5B1QN/)'
+  2019-10-14 Pele2048 [razor] '[Merkur 23c Three Piece](https://smile.amazon.com/gp/product/B00374F5CY/)'
+  2019-10-14 Pele2048 [soap] '[Vikings Blade Sandalwood-Cedar](https://smile.amazon.com/gp/product/B01GDZC0ZS/)'
+  2021-03-12 rocketk455 [brush] 'Summer Break GP B11'
+  2021-03-13 rocketk455 [brush] 'Summer Break GP B11'
+  2021-03-14 rocketk455 [brush] 'Summer Break GP B11'
+  2021-03-20 rocketk455 [brush] 'Summer Break GP B11'
+  2021-03-24 rocketk455 [brush] 'Summer Break GP B11'
+  2021-04-07 rocketk455 [brush] 'Summer Break GP B11'
+  2021-04-12 rocketk455 [brush] 'Summer Break GP B11'
+  2021-04-17 rocketk455 [brush] 'Summer Break GP B11'
+  2021-04-21 rocketk455 [brush] 'Summer Break GP B11'
+  2021-04-27 rocketk455 [brush] 'Summer Break GP B11'
+  2021-05-14 rocketk455 [brush] 'Summer Break GP B11'
+  2021-05-26 rocketk455 [brush] 'Summer Break GP B11'
+  2021-05-30 rocketk455 [brush] 'Summer Break GP B11'
+  2021-06-03 rocketk455 [brush] 'Summer Break GP B11'
+  2021-06-14 rocketk455 [brush] 'Summer Break GP B11'
+  2021-06-16 rocketk455 [brush] 'Summer Break GP B11'
+  2021-06-24 rocketk455 [brush] 'Summer Break GP B11'
+  2021-07-04 rocketk455 [brush] 'Summer Break GP B11'
+  2021-07-10 rocketk455 [brush] 'Summer Break GP B11'
+  2021-07-27 rocketk455 [brush] 'Summer Break GP B11'
+  2021-08-17 rocketk455 [brush] 'Summer Break GP B11'
+  2021-08-24 rocketk455 [brush] 'Summer Break GP B11'
+  2021-08-30 rocketk455 [brush] 'Summer Break GP B11'
+  2021-09-15 rocketk455 [brush] 'Summer Break GP B11'
+  2021-09-24 rocketk455 [brush] 'Summer Break GP B11'
+  2021-10-06 rocketk455 [brush] 'Summer Break GP B11'
+  2021-10-15 rocketk455 [brush] 'Summer Break GP B11'
+  2021-10-22 rocketk455 [brush] 'Summer Break GP B11'
+  2021-10-31 rocketk455 [brush] 'Summer Break GP B11'
+  2021-11-04 rocketk455 [brush] 'Summer Break GP B11'
+  2021-11-22 rocketk455 [brush] 'Summer Break GP B11'
+  2021-11-25 rocketk455 [brush] 'Summer Break GP B11'
+  2021-12-07 rocketk455 [brush] 'Summer Break GP B11'
+  2021-12-15 rocketk455 [brush] 'Summer Break GP B11'
+  2022-01-03 rocketk455 [brush] 'Summer Break GP B11'
+  2022-01-17 rocketk455 [brush] 'Summer Break GP B11'
+  2022-01-23 rocketk455 [brush] 'Summer Break GP B11'
+  2022-02-16 rocketk455 [brush] 'Summer Break GP B11'
+  2022-03-02 rocketk455 [brush] 'Summer Break GP B11'
+  2022-03-10 rocketk455 [brush] 'Summer Break GP B11'
+  2022-03-17 rocketk455 [brush] 'Summer Break GP B11'
+  2022-03-22 rocketk455 [brush] 'Summer Break GP B11'
+  2022-03-30 rocketk455 [brush] 'Summer Break GP B11'
+  2022-04-05 rocketk455 [brush] 'Summer Break GP B11'
+  2022-04-10 rocketk455 [brush] 'Summer Break GP B11'
+  2022-04-19 rocketk455 [brush] 'Summer Break GP B11'
+  2022-04-24 rocketk455 [brush] 'Summer Break GP B11'
+  2022-04-28 rocketk455 [brush] 'Summer Break GP B11'
+  2022-05-04 rocketk455 [brush] 'Summer Break GP B11'
+  2022-05-10 rocketk455 [brush] 'Summer Break GP B11'
+  2022-05-22 rocketk455 [brush] 'Summer Break GP B11'
+  2022-05-27 rocketk455 [brush] 'Summer Break GP B11'
+  2022-06-22 rocketk455 [brush] 'Summer Break GP B11'
+  2022-06-24 rocketk455 [brush] 'Summer Break GP B11'
+  2022-07-02 rocketk455 [brush] 'Summer Break GP B11'
+  ... +127 more
+
+== notes-field 'gp' gloss check ==
+  2016-07-08 hawns | 'I got a new Shovel Head that was in much nicer condition and this one definitely felt more aggressive than the last, but it may also be a blast. The most recent blade I pulled out felt equally as rough as the last one, a'
+  2017-06-17 darkfox45 | 'June 17, 2017 - Barbershop Saturday**\nCoffee:** Happy Mug Coffee Steadfast Java\n-\n-\n-\n-\n-\n(https://trythatsoap.com/collection/526/?product_type=soap)\n-\nAlright, first thing is first. Special shout-outs to /r/coffee, /u/a'
+  2017-11-13 SupercriticalLock | 'Pre- Shower\nBrush- Cheap one of of this [set](https://www.amazon.com/gp/aw/d/B01HETW85E/ref=mp_s_a_1_13_a_it?ie=UTF8&qid=1510624120&sr=8-13&keywords=shave+set)  (breaking it in for field training duty)\nSoap- Col Conk Alm'
+  2018-08-29 [deleted] | 'AUSTERE AUGUST, ~~ULTRA-NIGHTMARE~~ EXTREME MODE, DAY 29*** *(shave #27)*\n[Austere as fuck.](https://imgur.com/5fT1sl1)\n-\n-\n-\n-\n-\n-\nSong:** [2004 Rock & Roll Hall of Fame Induction Ceremony. Tom Petty (and a few Heartbre'
+  2018-10-25 MadDingersYo | 'Brush**: Stirling 22mm 2-band Tuxedo\n-\n-\n-\nLather**: Arko\n-\nSong:** [Sublime - Santeria](https://www.youtube.com/watch?v=T0EXzv3CfKE)\nI set out to make this the most unpleasant, scariest shave that I could, within reason'
+  2019-07-05 jgraybill | '[July 5, 2019 - SOTD - 7/5/19](https://imgur.com/zYzVxFh)**\nYesterday I used almost exactly the same setup, but with a different brush and a 5th-use Merkur blade.  I had a nice but not that remarkable shave.  Subbing a b'
+  2019-08-28 namziah | '[Aug 28, 2019](https://imgur.com/vJ9ghrg)**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather**'
+  2019-08-29 namziah | 'Aug 29, 2019**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather**: [Sir Hare Classic Barber](h'
+  2019-09-06 namziah | '[Sep 6, 2019](https://imgur.com/a/hQQH6tM)**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather*'
+  2019-09-17 namziah | 'Sep 17, 2019**\nPre**: [Proraso Pre Shave](https://www.amazon.com/gp/product/B0082BYLS6)\nLather**: [Tallow + Steel West Coast IPA](https://trythatsoap.com/collection/816/)\nBrush**: [Parker Safety Razor Handmade Deluxe "Lo'
+  2019-10-02 namziah | '[Oct 2, 2019](https://imgur.com/lQnIDZt)**\nPre**: [Proraso Pre-Shave Cream](https://www.amazon.com/gp/product/B0082BYLS6)\nLather**: [Declaration Grooming Original](https://trythatsoap.com/collection/64/)\nBrush**: [Parker'
+  2019-10-04 namziah | '[Oct 4, 2019](https://imgur.com/l88HPL5)**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather**:'
+  2019-10-05 namziah | '[Oct 5, 2019](https://imgur.com/xoZGcUE)**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather**:'
+  2019-10-06 namziah | '[Oct 6, 2019](https://imgur.com/RVCaFxE)**\nPre**: [Shea Butter Beard Softener & Skin Protector](https://www.sheamoisture.com/sheamoisture-for-men-shea-butter-beard-softener-and-skin-protector/764302250012.html)\nLather**:'
+  2019-10-08 namziah | '[Oct 8, 2019](https://imgur.com/ZxRVbVX)**\nPre**: [Proraso Pre-Shave Cream](https://www.amazon.com/gp/product/B0082BYLS6)\nLather**: [Barrister and Mann Leviathan - Soap](https://www.barristerandmann.com/collections/new-p'
+notes GP rows: 33
+
+== notes liguria ==
+  2020-06-03 Aresmsu | "(photo achieved before my 22 lb monster cat eclipsed my lighting)\n*\n*\n*\n*\n*\n*\n*\n*\nThe judges have correctly assumed that had I desired to try to draw my soap's artwork, I would INDEED have disappointe"
+  2022-06-18 brienc23 | '[June 18, 2022 - MR LG](https://i.imgur.com/K0TjQrK.jpg)**\nNot the best shave today.  I decided to use my default razor that lives in my shower, which I though I had used at some point in the games so'
+notes liguria: 2
+
+== notes peffercorn ==
+  2023-07-11 Impressive_Donut114 | '[July 11, 2023 – LG23 Day 11: Sunny Days](https://i.imgur.com/ReghNfq.jpg)**\nBefore Ron Burgundy made an ass of himself and spoofed his own inclination of reading inappropriate things on the telepromp'
+notes peffercorn: 1

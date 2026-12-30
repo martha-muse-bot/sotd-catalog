@@ -1,0 +1,233 @@
+corpus rows: 242991
+max thread_date: 2026-12-20
+
+== brush-field B17: 42 rows, 14 authors
+years: [('2019', 5), ('2020', 2), ('2022', 1), ('2024', 33), ('2025', 1)]
+authors: [('oswald_heist', 8), ('benjammin_t_g', 5), ('souleater7173', 4), ('frankieIVfingers', 4), ('wolfpackncsu1', 4), ('InfernalInternal', 3), ('mpontiff', 2), ('EldrormR', 2), ('BourbonInExile', 2), ('OnionMiasma', 2), ('tsrblke', 2), ('wyze0ne', 2), ('Impressive_Donut114', 1), ('truck_nuts', 1)]
+
+-- ALL B17 rows, chronological --
+2019-03-04  mpontiff             | 'Zenith B17' | notes: - - - - - This tiny little brush makes the Omega 40033 look like a skyscraper when next to it. Seriously. If I was the type to take unsolicited sexy pics, I'd include this brush in the photo cuz it makes everything look 
+2019-09-28  benjammin_t_g        | 'Zenith B17' | notes: September 28, 2019**
+2019-10-05  benjammin_t_g        | 'Zenith B17 short scrubby boar' | notes: October 5, 2019** WTG/XTG. Great shave. First time using a Polsilver and it didn't disappoint. The blade was sharp yet smooth right out of the box. The GC Jaws seems to be quite a bit more efficient than the GC .84 but i
+2019-10-07  benjammin_t_g        | 'Zenith B17 short scrubby boar' | notes: October 7, 2019**
+2019-12-10  benjammin_t_g        | 'Zenith B17 short scrubby boar' | notes: December 10, 2019**
+2020-01-21  mpontiff             | 'Zenith B17' | notes: - - - - - Leviathan is slowly dying, kicking and screaming the whole way. Using this tiny brush didn’t help it along and if anything, probably only snagged sop from the sides of the tub and nothing from the edge of the r
+2020-06-14  benjammin_t_g        | 'Zenith B17 short scrubby boar' | notes: June 14, 2020**
+2022-06-10  Impressive_Donut114  | 'Zenith B17 #STUBBY' | notes: [June 10, 2022 - LG22 Day 10: Freeze Your Face Off](https://i.imgur.com/UoAyCKo.jpg)** Daily Surprise Challenge** For those of you who saw this coming, be glad it wasn’t add *ass* to your lather. I mean last year we had 
+2024-02-07  EldrormR             | 'Declaration Grooming B17' | notes: * * * * * Was reaching for something else when this called to me.
+2024-02-08  EldrormR             | 'Declaration Grooming B17' | notes: * * * * * Love this scent combo.
+2024-02-14  oswald_heist         | 'Declaration B17' | notes: [February 14 2024](https://imgur.com/a/soJDkf9)** Today was my first try with the passaround B17, and my first time using a brush with a Dec handle. And man, it is a gorgeous sparkly purple. The knot itself is fine, but 
+2024-02-15  BourbonInExile       | 'Declaration Grooming B17 Jeffo "Scrooge"' | notes: Feb 15, 2024**
+2024-02-15  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 15 2024](https://i.imgur.com/YxVsL4V.jpg)** Seville in Reserve is an all time combination of scent and base, unreal that this was limited to a sub exclusive release. Used a barbershop today in honor of my upcom
+2024-02-17  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: February 17 2024**
+2024-02-19  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 19 2024: Mammoth Monday](https://imgur.com/a/bE7p53j)** I got this tub of Voices in a swap a few weeks ago and kinda forgot about it until now, though I have tried this soap before. Great software as I also slo
+2024-02-21  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 21 2024](https://i.imgur.com/xaDsUpv.jpg)** Waves is excellent, especially in Reserve base. B17 remains a bit poky for my liking (poky = bad, scritchy = good), I'll give it a few more uses and send it on its wa
+2024-02-22  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 22 2023 - Dupe Day](https://i.imgur.com/rQ8Y3jf.jpg)** Perfectly fine shave with a deep cut from my sample box (not to be confused with the traveling sample box; I am drowning in samples). Vanille de Tabac is a
+2024-02-23  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 23 2024](https://i.imgur.com/iiG7Gpx.jpg)** A few firsts today, which is always fun in this hobby. Today was my first time using an adjustable razor, a Slim that I picked up in a lot of antique razors a few wee
+2024-02-24  oswald_heist         | 'Declaration Grooming Vaster w/ B17' | notes: [February 24 2024](https://imgur.com/a/w4cesrR)** Final shave with u/ShavinginCT’s generously passed-around B17. The knot isn’t awful but doesn’t feel very high-end to my somewhat inexperienced face. The handle though, t
+2024-03-02  InfernalInternal     | 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT' | notes: [March 2, 2024](https://imgur.com/a/QTAOYzg)**
+2024-03-03  InfernalInternal     | 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT' | notes: [March 3, 2024](https://imgur.com/a/qd4Ymp6)** SW FTW.
+2024-03-04  InfernalInternal     | 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT' | notes: [March 4, 2024](https://imgur.com/a/C1nmdzf)** \#MMarch24 yall.
+2024-03-11  OnionMiasma          | 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT 26mm' | notes: March 11, 2024 - Second Luxury (?) Shave** I'm putting in some SLS work this month to try out some new stuff and keep some passarounds going while still not missing out on the MMarch24 fun. The Good:** this razor is real
+2024-03-12  OnionMiasma          | 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT 26mm' | notes: March 12, 2024** \#MMarch24 This brush is a no from me, dawg. The handle is amazing, but in my somewhat meager brush collection I have at least 5 I'd rather use. Off to the next person on Thursday. If y'all don't have Al
+2024-03-25  truck_nuts           | 'Declaration Grooming B17' | notes: 25 March 24 Had to go with B&M this time around. Also my first go with the B17
+2024-03-26  souleater7173        | 'DG B17' | notes: March 26, 2024** I think I found the first HoM scent I don’t feel the need to buy. It’s nice, I’m just not feeling like I immediately need to pull the trigger on it.
+2024-03-27  souleater7173        | 'DG B17' | notes: March 27, 2024**
+2024-03-28  souleater7173        | 'DG B17' | notes: March 28, 2024** These scents don’t go together at all. The next hour or so are gonna smell real weird.
+2024-03-29  frankieIVfingers     | 'Dogwood Handcrafts - E(Ph)er Ready 200T - 28mm B17' | notes: Friday, March 29, 2024**
+2024-03-29  souleater7173        | 'DG B17' | notes: March 29, 2024** Throwback to AA with a “look how far I’ve come” razor. Great shave this morning. Left side of my face still isn’t quite as smooth as the right side while using this razor, but it’s already way better. Ma
+2024-04-05  tsrblke              | 'U/shavinginCT B17 Pass Around' | notes: April 5, 2024** Yeah this thing is pokey and shed quite a bit. Like lathering with random thumb tacks in my brush. I stopped at 2 passes. I’ll try it again tomorrow.
+2024-04-06  tsrblke              | 'u/shavinginCT B17 Pass Around' | notes: April 6, 2024** Posting late.
+2024-04-08  frankieIVfingers     | 'Dogwood Handcrafts - E(Ph)er Ready 200T - 28mm B17' | notes: Monday, April 8, 2024**
+2024-04-16  frankieIVfingers     | 'Dogwood Handcrafts - E(Ph)er Ready 200T - 28mm B17' | notes: Tuesday, April 16, 2024**
+2024-04-24  wyze0ne              | 'Declaration Grooming *"Vast(er)"* Jefferson / B17' | notes: April 24, 2024 - Sample Slaying Spring - Day 24** That does it for Persephone. I think I'm going with Guac tomorrow. IYKYK I can't stop using Eclipse. It's so good!
+2024-04-26  frankieIVfingers     | 'Dogwood Handcrafts - E(Ph)er Ready 200T - 28mm B17' | notes: Friday, April 26, 2024**
+2024-04-26  wyze0ne              | 'Declaration Grooming *"Vast(er)"* Jefferson / B17' | notes: April 26, 2024 - Another break in the sample slaying**
+2024-09-15  wolfpackncsu1        | 'Declaration Grooming B17' | notes: [Sunday 9/15 SOTD](https://imgur.com/a/2LIi9nJ) Top notch Sunday evening shave. No complaints at all.
+2024-09-29  wolfpackncsu1        | 'Declaration Grooming B17' | notes: [September 29, 2024](https://imgur.com/a/Y6t7PxS) Lather/Post: Stirling Black Great shave. Back to the vector after a brief hiatus. Waiting on my La Falux to arrive and compare to the vector.
+2024-10-11  wolfpackncsu1        | 'Declaration Grooming B17' | notes: [October 11, 2024](https://imgur.com/a/Uc22Pre) Great shave. My wife loves this scent more the closer it gets to Halloween.
+2024-10-17  wolfpackncsu1        | 'Declaration Grooming B17' | notes: [October 17, 2024](https://imgur.com/a/MzE43V1) No beer in the shave, only in my belly.
+2025-04-09  BourbonInExile       | 'Declaration B17 Jeffo "Magic Hour"' | notes: April 9** Haven't dug this one out in a while. I'd forgotten just how bright and tropically fruity it is. It just smells green and orange and purple and sweet and juicy.
+
+-- notes-field "B17" mentions (any field) --
+2024-03-12  OnionMiasma          | brush: 'Dogwood Handcrafts / DG B9A on loan from u/InfernalInternal 26mm' | notes: Second Luxury Shave
+March 12, 2024**
+SLS to continue to work through some passaround stuff.
+First of all, the GC landed today. It just looks like a normal razor, and doesn't feel like anything special.  But it's solidly 
+2024-04-13  souleater7173        | brush: 'Dogwood Handcrafts w/ DG B10' | notes: April 13, 2024**
+I think this B10 was a perfect first DG knot purchase. It’s miles better than the B17 I tried, and surprisingly different from the B3. The B10 is way way way softer than the B3. Absolutely zero scritch, 
+2024-05-06  tsrblke              | brush: 'Declaration Grooming SSB B5 on loan from u/UbaldJr' | notes: May 6, 2024**
+Was discussing my experiences with Dec brushes with u/ubaldJr when I sent him u/shavinginCT’s B17.
+Noted that I was still perplexed by them. He insisted that the B3 and B17 were not the best ways to cut one
+2024-06-01  tsrblke              | brush: 'New Men Shaving Brush - Black Badger Hair #WEDONTNEEDNOSTINKINGBADGERS #SMOLL #RUNT' | notes: [June 1, 2024 – HERE WE GO!!!!](https://i.imgur.com/RlKC0Mn.jpeg)**
+[:Looks around: Am I in the right place?](https://www.reddit.com/r/Wetshaving/comments/1d5ga98/comment/l6maq5a/?utm_source=share&utm_medium=web3x&utm_na
+2024-06-24  Ramjet615            | brush: 'Craving Shaving  Black & White   Badger' | notes: Jun. 24, 2024**
+Really nice shave from this Stirling set from 2 years ago?
+I haven’t been able to buy sell trade or PIF much lately, but I intend to get back into the swing of things soon. I have a Declaration Broosh in 
+2024-10-01  Ramjet615            | brush: 'Declaration Grooming  B15 “Artisan’s Choice” SHD Badger' | notes: [Oct. 1, 2024](https://i.imgur.com/BkbNz5Y.png)**
+Rabbit, Rabbit….
+Today is Jimmy Carter’s 100 birthday. 🎂 He is the only President to have lived to that age.
+Today’s razor is a Wolfman Guerrilla. Great everyday driver. 
+2024-12-12  tsrblke              | brush: 'Chisel and Hound Brasilia V18' | notes: December 12, 2024**
+The V18 and V20 are sublty different, I think 18 is a bit softer, perhaps more gelly. I prefer it by a bit. Bt I like the handle my v20 is in more. So they get used about the same.
+I’ve compared it to
+2025-06-21  Ramjet615            | brush: 'Declaration Grooming  Jefferson Artist’s Choice B15 SHD  Badger' | notes: [Jun. 21, 2025](https://i.imgur.com/9Hshk7t.png)**
+It is not every day that the two soaps you were considering using today are called out as an example of what to use, and what NOT to use; so here we are.
+B&M Reserve is 
+
+-- "pass around" / "on loan" rows mentioning ShavingInCT or B17 --
+2022-03-27  VisceralWatch        | brush: 'Yaqi Rainbow Synthetic' | notes: [March 27, 2022 - Henson Part 2](https://i.imgur.com/douUXRt.jpg)**
+u/RuggerRigger PIF&#39;d me this razor a while back, and it just returned back home to me after a couple months on passaround. I had a rather bad, infamous shave with the razor, so I wanted to
+2023-12-15  oswald_heist         | brush: 'Summer Break handle w/ 26mm AP Shave Co MiG' | notes: [December 15 2023](https://i.imgur.com/2kx1bea.jpg)**
+Braeburn sample care of u/ShavinginCT. It is a pleasant apple scent with an herbal note to it that adds some complexity. I bet this would really shine in splash form. I'm below the bottom of the label of th
+2024-01-18  VisceralWatch        | brush: '' | notes: January 18, 2024**
+Brush**: Declaration Grooming B16
+Razor**: Razorock Superslant L2++
+Blade**: Polsilver Super Iridium (3)
+Lather**: Razorock - The Freedberg - Soap
+Post Shave**: Fine - Platinum - Splash
+Post Shave**: Declaration Grooming- Unscented - Linimen
+2024-02-14  oswald_heist         | brush: 'Declaration B17' | notes: [February 14 2024](https://imgur.com/a/soJDkf9)**
+Today was my first try with the passaround B17, and my first time using a brush with a Dec handle. And man, it is a gorgeous sparkly purple. The knot itself is fine, but definitely does not feel super high end.
+2024-03-11  OnionMiasma          | brush: 'Declaration Grooming Vast(er) B17 on loan from u/ShavinginCT 26mm' | notes: March 11, 2024 - Second Luxury (?) Shave**
+I'm putting in some SLS work this month to try out some new stuff and keep some passarounds going while still not missing out on the MMarch24 fun.
+The Good:** this razor is really pretty good.  I don't know that I lov
+2024-03-12  OnionMiasma          | brush: 'Dogwood Handcrafts / DG B9A on loan from u/InfernalInternal 26mm' | notes: Second Luxury Shave
+March 12, 2024**
+SLS to continue to work through some passaround stuff.
+First of all, the GC landed today. It just looks like a normal razor, and doesn't feel like anything special.  But it's solidly made, and will outlast us all. Plus it's
+2024-06-13  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co 26mm Pure Bliss™ SHD Premium Synthetic Knot #COMPOSITE #FAUXFUR #FRANKENBRUSH #PREMIUMPLASTIC #SHD #TOLL' | notes: *Daily Gratitude*
+Thanks to ShavinginCT for the soap and fragrance sample. Thanks to my grandma for buying me the aftershave a couple months ago. Thanks to EldrormR for including some free blades with my MM24. Thanks to my sister for finding a baseball bat for
+2024-06-19  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *Daily Gratitude*
+Thanks to tsrblke for this soap I think? Thanks to ShavinginCT for the aftershave. Thanks to my dad for the cologne. Thanks to engineeredshave for doing the winning passaround. Thanks to the judges and fabulous people putting this whole thing
+2024-06-21  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *Daily Gratitude*
+Thanks to ShavinginCT for the frag. Thanks to engineeredshave for doing the winning passaround. Thanks to the judges and fabulous people for putting this whole thing together.
+*Daily Mistakes*
+None
+*Daily Writeup*
+Fougere Friday,
+What a wonde
+2024-06-22  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *Daily Gratitude*
+Thanks to ShavinginCT for the soap and frag. Thanks to engineeredshave for doing the winning passaround. Thanks to the judges and fabulous people for putting this whole thing together.
+*Daily Mistakes*
+Forgetting to press markdown so I had to
+2024-06-23  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *[Daily Video](https://www.youtube.com/watch?v=09nZgypXHnQ)*
+*Daily Gratitude*
+Thanks to OnionMiasma for the soap. Thanks to ShavinginCT for the frag. Thanks to engineeredshave for doing the winning passaround. Thanks to anyone who watches the whole vid. Thank
+2024-06-24  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *[Daily Video](https://www.youtube.com/watch?v=bgDOYItskKc)*
+*Daily Gratitude*
+I do the basic gratitude every day so I thought I would do something special for today, I will say what I enjoy about each person I thank. First person to thank is u/Cowzilla3 who P
+2024-06-27  bacconchop           | brush: 'Chisel and Hound Vitae Taper w/AP Shave Co. 26mm Pure Bliss Knot' | notes: *[Daily Video](https://www.youtube.com/watch?v=on3Q0Hfx7CQ)*
+*Daily Gratitude*
+Thanks to ShavinginCT for the soap and frag. Thanks to engineeredshave for doing the winning passaround. Thanks to anyone who watches the whole vid. Thanks to the judges and fabulou
+2024-06-28  bacconchop           | brush: 'Bevel Shave Brush' | notes: *Daily Gratitude*
+Thanks to someone in some passaround for the soap. Thanks to ShavinginCT for the fragrance. Thanks to my grandma for buying the razor, blade, and aftershave. Thanks to my mom who bought me the shave brush in a starter kit. Thanks to anyone wh
+2025-02-19  InfernalInternal     | brush: 'Wald Shaving 26mm S1 on loan from u/ShavinginCT' | notes: [February 19, 2025](https://imgur.com/a/92l96yQ)**
+Incredible brush. I've tried a fair number of fancy brushes, but this knot construction might take the cake. I did not go into this passaround with a plan to drop 550€, but damn...
+2026-06-10  partyman97_3         | brush: 'Chisel & Hound w/ 26MM v30 Fanchurian' | notes: Spring Shaves - June 10, 2026**
+Great BBS 2 pass shave with Risk's Pecker Palace Shave Soap.  Plenty slick.
+Used the V30 from the passaround courtesy of u/ShavingInCT.
+Now for a cup of Stirling Breakfast Blend in my Wolf Whiskers mug.
+
+-- ShavingInCT brush rows with DG B-batch tokens, 2023-2026 --
+2021-05-29  | '[DG Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: May 29, 2021**
+I think I might be at my end game for razors. I tried my first slant a few months back (a 37C) and found it really worked well for me because I t
+2021-06-02  | '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: [**June 2, 2021 - LG Day #2 - New to You**](https://i.imgur.com/9uA5UUE.jpg)
+ROTY**
+I think one of the reasons why I love Trader Joe's as a grocery store is tha
+2021-06-05  | '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: [**June 5, 2021 - LG Day #5 - The People's Choice**](https://i.imgur.com/W4BmEvi.jpg)
+ROTY**
+After getting back into the hobby aspect of wet-shaving over the pa
+2021-06-09  | '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: [**June 9, 2021 - LG Day #9 - XWMBO Day**](https://i.imgur.com/fuHV58i.jpeg)
+ROTY**
+I think there is only one scent that my wife can pick out when I use it and 
+2021-06-18  | '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: [**June 18, 2021 - LG Day #18 - Flex Day**](https://i.imgur.com/rp0I7a1.jpeg)
+ROTY**
+[https://www.reddit.com/r/Frugal/comments/o2epk7/safety\_razors\_are\_way\_
+2021-06-30  | '[Declaration Grooming Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: [**June 30, 2021 - LG Day #30 - Fall Out of Lather Games**](https://i.imgur.com/T6WLvit.jpeg)
+ROTY**
+It only felt right to rep my home state and use Connecticut
+2021-07-12  | '[DG Jefferson Vast(er) 28mm B12](https://imgur.com/a/Er9FNIs)' | notes: July 12, 2021**
+2021-09-07  | 'Dogwood Hybrid 26mm B13' | notes: September 7, 2021**
+Hamami is one of my favorite scents in wet shaving. It's unique enough to always be a bit different and interesting, but not so unusual that
+2021-09-13  | 'DH Washington Austere 28mm B13' | notes: September 13, 2021**
+One of my best shaves in a while. No idea what exactly what I did differently, but everything was on point for this one. Nice and close 2 p
+2021-10-01  | '[DG Washington Austere 28mm B13](https://i.imgur.com/4msn7pU.jpg)' | notes: October 1, 2021**
+It's October, so I finally broke out Samhain for the season. This set was my LG prize this year, so it's definitely a special set in my den. R
+2021-10-04  | '[DG Washington Austere 28mm B13](https://i.imgur.com/4msn7pU.jpg)' | notes: October 4, 2021**
+2021-10-25  | 'DG Jefferson Dumb Courage 28mm B13' | notes: October 25, 2021**
+I skipped a few days between shaves, so definitely more scruff than usual, but the S1 did a great job in getting a nice shave in just 2 passe
+2021-11-09  | 'DG Jefferson Dumb Courage 28mm B13' | notes: November 9, 2021**
+Apparently I missed the Tabac memo. Not too upset about that though.
+2021-11-15  | '[DG Washington Austere 28mm B13](https://i.imgur.com/5fdsMyB.mp4)' | notes: November 15, 2021**
+First time I've nicked myself in a long time. I hadn't shaved in probably 5 days, so I had a bit more growth than usual and this blade was p
+2021-11-24  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: November 24, 2021**
+I'm really liking Troll Toll. I feel like this one really flew under the radar for a lot of people and maybe the scent profile just isn't th
+2021-11-28  | '[DG Washington Austere 28mm B13](https://i.imgur.com/5fdsMyB.mp4)' | notes: November 28, 2021**
+I think I have a few Christmas soaps stashed in the back of my cabinet from last year that I probably need to dig out to start getting mysel
+2021-12-05  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: December 5, 2021**
+We just got our Christmas tree yesterday, so after this shave my whole house and I smell like evergreen and I'm here for it.
+2021-12-08  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: December 8, 2021**
+I enjoyed my shave software so much the other day I ran it back today. Finally got a chance to try out B14 and it's good. Really good. Can't 
+2021-12-14  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: December 14, 2021**
+Dumb Courage is such a good brush. B13 might be my favorite DG batch (in the top 2 for sure). I loved this pour when I first saw it and it's
+2021-12-16  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: December 16, 2021**
+We are in the middle of a rough sleep regression patch with my son, which is why I'm making SotD posts at 4:30 am. I don't recommend it, unl
+2022-01-07  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: January 7, 2022**
+Had the lather really well dialed in today, which isn't exactly hard with HoM but always feels good to nail. Nice and easy 2 pass shave.
+Snow 
+2022-01-14  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: [**January 14, 2022**](https://imgur.com/a/fCjWSZa)
+Despite hearing a bunch of people recommend it, I really slept on Vespers. Finally picked up a sample and it
+2022-01-23  | '[DG Washington Austere 28mm B13](https://i.imgur.com/5fdsMyB.mp4)' | notes: January 23, 2022**
+Finally got around to trying out Gravefruit 2 for the first time. Not sure exactly what I was expecting, but it was a nice smooth citrus scen
+2022-02-14  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: February 14, 2022**
+Everytime I use either B13, B11 or B14 I convince myself it's the best current batch. Lot of recency bias. B13 is definitely the best though
+2022-02-22  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: February 22, 2022**
+3rd shave with the Henson. I saw a recommendation to try out Astras in this razor, since that's what Henson recommends and ships it with, bu
+2022-03-20  | '[DG Jefferson Pearl of the Stars 28mm B15](https://i.imgur.com/LlhkgYy.mp4)' | notes: March 20, 2022**
+Loved this shave. Second go with both the B15 and the 0.75 WR2 and everything just hit right. Great lather, great scent, really nice knot and a
+2022-03-30  | 'DG Jefferson Ambition B14' | notes: March 30, 2022**
+TNeV might currently be my top scent. I feel like I'm always shuffling my top 5 around, but I probably reach for this one the most. I've been d
+2022-04-01  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: April 1, 2022**
+I usually prefer soaps over creams, but figured why the hell not for today. I definitely overloaded and had enough for a dozen passes in my brus
+2022-04-11  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: April 11, 2022**
+When I'm not quite sure what I want to use I find I reach for LGC pretty often. It's an excellent anytime scent.
+2022-04-13  | 'DG Jefferson Ambition B14' | notes: April 13, 2022**
+Vernal is really nice. I feel like a lot of DG releases fly under the radar, this one included, which is a shame. To my nose it's a light green
+2022-09-12  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: September 12, 2022**
+Perfect scent for a rainy day as we transition into fall.
+I think I'm going to start moving my summer scents into storage and rotate in the
+2022-09-22  | '[DG Jefferson Know It All 28mm B14](https://i.imgur.com/U33USrR.mp4)' | notes: September 22, 2022**
+Grabbed a sample of the new scent from B&M, Muire Wood - and I'm a big fan. Off the puck it smelled a lot more jammy/fruity to me, but when
+2022-10-02  | 'DG Jefferson Miscellaneous 28mm B15' | notes: [October 2, 2022](https://i.imgur.com/3n4qBOj.jpeg)**
+2022-10-26  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: October 26, 2022**
+2022-10-28  | 'DG Jefferson Ambition 28mm B14' | notes: October 28, 2022**
+Thanks to J33p for sample of this one! Never used Oaken Labs before, but this was a very nice scent and pretty solid performance. I may have 
+2022-12-16  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: December 16, 2022**
+2022-12-29  | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)' | notes: December 30, 2022**
+First go with the B16. I usually don't put too much weight on the first go with a new batch, but felt like a winner right out of the box.
+2023-01-03  | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)' | notes: January 3, 2023**
+First shave in a couple of days, because it's been a stretch of rough days around here. Hoping by end of this week we are able to get everythi
+2023-01-09  | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)' | notes: January 9, 2023**
+Woke up to a nice dusting of snow today. Just enough to look nice without messing up the road. Probably going to keep rolling with Christmas s
+2023-01-25  | '[DG Jefferson Crown 28mm B16](https://i.imgur.com/q6OasQV.mp4)' | notes: January 25, 2023**
+New scent today! Was happy I had a chance to grab a set. Old Fashioned cocktails are one of my go to drinks and always thought it would be co
+2023-03-15  | 'DG Jefferson B16 Know It All 2.0' | notes: March 15, 2023**
+2023-03-20  | 'DG Jefferson B16 Know It All 2.0' | notes: March 20, 2023**
+First time using the Superslant. The head geometry is very different and head size is pretty big. Took me a minute to get the hang on the right
+2023-04-13  | 'DG Jefferson Know it All B16' | notes: April 13, 2023 - The Muse**
+New soap day! This one is driving me a little crazy. Every time I smell The Muse I get a huge hit of nostalgia from some forgotten s
+2023-04-24  | 'DG Jefferson Miscellaneous 28mm B15' | notes: April 24, 2023 - I Conk Quit You Baby**
+I'll be very happy when I'll stop mixing in Conk every second or third shave at the end of the month. Love this hardware
+2023-07-24  | 'DG Jefferson Miscellaneous 28mm B15' | notes: July 24, 2023**
+Shout out to u/J33pGuy13, who I've probably probably borrowed half his den at some point. During one of our many shipments of stuff back and for
+2024-03-07  | 'DG Jefferson Ambition 28mm B14' | notes: March 7, 2024**
+Even though the weather is gross out, it's warmish, so I guess Spring is here? I went and dug out my spring time scents and Vernal is my favorit
+2025-03-01  | '[DG Jefferson Dumb Courage 28mm B13](https://imgur.com/bnsktKt)' | notes: March 1, 2025**
+Using the set I won as an LG prize 4 years ago from Southern Witchcrafts, since I just want to get it on the record how easily my loyalty can be
+2025-03-07  | 'DG Jefferson Know It All 2.0 28mm B16' | notes: March 7, 2025**
+The Blackbird never disappoints. 2 quick passes for a nice efficient shave.
+2025-06-04  | 'DG Jefferson Know It All 2.0 28mm B16' | notes: June 4, 2025**
+Using Blugere, Crangere, and LegenBerry today almost feels like cheating and slightly against the spirit of the theme, but it makes for a great p
+
+-- B19 watch --

@@ -1,0 +1,88 @@
+# Evidence note — (c4-narrow-229) Apache launch recheck + (c4-narrow-228) Norse Viking first-SOTD census + (c4-narrow-230) WI DFI attempt
+Run 2026-11-19 ~07:06–08:20 CST. Files: relic229_home_2026-11-19.html (69,811 B),
+relic229_sitemap_2026-11-19.xml, relic229_sierra_2026-11-19.html,
+relic229_products_2026-11-19.json (404 body, 6,421 B).
+
+## (c4-narrow-229) Apache — STILL UNLAUNCHED, waitlist open
+- relicsoaps.com homepage, live read 2026-11-19 (curl -L, browser UA, HTTP 200):
+  "Apache: in conversation with the Mescalero — waitlist open"
+  "Apache (Summer '26)"
+  "Apache. A return trip is planned for the autumn. Summer 2026 is the hope,
+  not the promise. Join the waitlist and we'll wr[ite]..."
+  "Apache desert sage soap with wax seal" (image alt).
+- Sitemap (live 2026-11-19, 44 URLs): NO Apache product page — only
+  /aleppo-soap, /norse-viking + 6 bar pages, /dispatches (incl.
+  sierra-blanca-desert-sage, already read 2026-11-19 05:06 run),
+  /faq, /field-notes, /reviews, /resources, /wholesale, etc.
+- relicsoaps.com/products.json → HTTP 404 (6,421 B body). This store does
+  not expose products.json; homepage/sitemap are the watch routes.
+- Verdict: summer-2026 hope has now passed with no launch; still
+  waitlist-only, no product page, no price. (229) stays open as a watch.
+  Next recheck signal: an /apache* URL appearing in the sitemap, or a
+  dispatch announcing the launch.
+
+## (c4-narrow-228) Norse Viking first-SOTD watch — still zero
+- Field-level census over sotd_2016–2026_full.json (241,408 rows,
+  max thread_date 2026-11-17, dataset UNCHANGED since prior runs):
+  product fields (razor/blade/soap/aftershave/fragrance/brush/other/
+  pre_shave/post_shave) — "relic soap" 0, "relic soaps" 0,
+  "norse viking" 0, "halliday" 0.
+- Line-level substring counts (for the record — these are NOT product
+  strings): "relic" 35, "norse" 22, "apache" 15 across the sotd files.
+  Spot-checked samples are notes text or other products:
+  "Viking Shaving Soap - Old Norse" (a different product),
+  "Personna Apache" blades.
+- TRAP NOTE [catalog]: every dataset "Apache" string is the PERSONNA
+  APACHE blade (a known blade line; "Apache Personna", "Personna Apache
+  (came with the Ming Shi)"), unrelated to Relic's Nº 03 Apache bar.
+  Never fold a dataset Apache blade string into a Relic Apache entry.
+
+## (c4-narrow-230) WI DFI lookup — text routes exhausted, live-browser read delegated
+- Web search "Relic Soaps" Wisconsin corporation LTD Eau Claire:
+  no entity record — only generic DFI pages (apps.dfi.wi.gov CorpSearch,
+  entitysearch.us, corpsearch.org, statepedia.org) and unrelated
+  filings (UK "Relic Parfum Limited" via Companies House; Florida
+  RELICO/RELICPASSAGE). No "Relic Soaps LTD" record surfaced.
+- Direct text fetch of the DFI results URL
+  https://apps.dfi.wi.gov/apps/CorpSearch/Results.aspx?type=Simple&q=Relic+Soaps
+  → HTTP 403 (access denied). A browser.browse read of the exact URL
+  was delegated at run end.
+- HANDOFF 07:30 CST — live-browser read BLOCKED by Cloudflare Turnstile:
+  07:18–07:30 CST (11 min, harness-measured), two browsers; the
+  "Verify you are human" checkbox never cleared despite repeated clicks
+  (Ray IDs a5cf809e3f7069d2 / a5cf862029eff099); no results table reached,
+  no form submitted. Follow-up web search ("Relic Soaps" Wisconsin
+  business entity registration) surfaced only generic DFI-guide pages
+  (commenda.io, boostsuite.com, entitylookup.us, entityfinder.us) —
+  none carries a Relic Soaps record; all point back to apps.dfi.wi.gov.
+- (230) stays open. Remaining routes: a human passing the Turnstile
+  check on the DFI site, or a DFI phone/annual-report query. The 2019
+  founding stays maker-stated only — do NOT cite as established.
+
+## Watches (suffix bw, bv → bw)
+- B&M 86/54 (was 56): TWO flips — 'shaving-soap-sample-kanno' True→False,
+  'waves-eau-de-toilette-50-ml' True→False. Routine churn.
+- (c4-narrow-220): FG + LGC Hand & Body STILL sold out in bw
+  (hand-body-soap-fougere-gothique / hand-body-soap-le-grand-chypre,
+  both False; also Lavanille + Muire Wood sold out — unchanged).
+  Out since Nov 18 ~23:06 (~33 h); one-week test not yet met.
+- (c4-narrow-181): zero "seaforth" hits in HoM bw (67 products).
+- (c4-narrow-152): zero deodorant/lip-balm handles in B&M bw (86 products).
+- CL 12/12, same four TBD titles, all avail $70 (samples $4).
+  Black Ship 66/55, latest created 2026-06-14.
+  Battle Brothers 11/10, Non US $16.20 listed, zero BattleSisters.
+  HoM 67/64, Tusk 19 variants, Mull all sold out, Sonder/K2 absent,
+  Snippid 0. NA 1,302/652, Figarose splash $27 avail / soap sold out,
+  Samhain splash sold out, B&M Hand & Body (NA vegan) 11.
+  Maggard 3,167/2,536, zero flips.
+- Fetch notes: first round 429'd B&M + Battle Brothers (5 KB bodies);
+  45s-spacing retries both HTTP 200 on try 1 (B&M 86 products,
+  BattleBros 11). All 26 bw files verified present, all HTTP 200.
+  NA p7 and Maggard p14 are 15 B empty pages (as in prior runs).
+- B&M balm census 10, 8 avail (same 8); Sessions soaps all sold out,
+  Kanno splash sold out, other 3 splashes avail; Hua 12; newest
+  created 2026-10-16.
+
+## Notes-mining slice ≥ 2026-11-17
+- Dataset unchanged (241,408 rows, max thread_date 2026-11-17);
+  slice 44 rows, 0 pattern hits. Next slice ≥ 2026-11-17.

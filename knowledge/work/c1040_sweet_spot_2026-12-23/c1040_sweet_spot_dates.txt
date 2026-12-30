@@ -1,0 +1,19 @@
+sample row keys: ['aftershave', 'author', 'blade', 'blade_uses', 'bowl', 'brush', 'comment_id', 'created_utc', 'fragrance', 'notes', 'other', 'preshave', 'rating', 'razor', 'soap', 'thread_date', 'thread_id', 'thread_title']
+sample row: {'author': 'justateburrito', 'comment_id': 'None', 'created_utc': '1462126064', 'thread_id': '4haea3', 'thread_title': 'Daily SOTD Thread - Sunday, 5/1/2016', 'thread_date': '2016-05-01', 'razor': 'None', 'blade': 'None', 'blade_uses': 'None', 'brush': 'None', 'soap': 'None', 'preshave': 'None', 'aftershave': 'None', 'fragrance': 'None', 'bowl': 'None', 'rating': 'None', 'notes': 'Razor** - Broken glass from the bottle I threw out of frustr', 'other': 'None'}
+brush rows: 115
+date-ish keys: {'thread_date': 115}
+first 5 dates: ['?', '?', '?', '?', '?'] last 5: ['?', '?', '?', '?', '?']
+by year: {'?': 115}
+
+REVIEW ROW author: Aresmsu date: ?
+brush: ['Wild West Brushworks - Carbon Teal | Wild West Brushworks - Sweet Spot Badger']
+note: Aug. 17, 2021 - SotD - 8.17.2021**
+New brush day. I have several handles from Derek at WWB and he does a great job providing affordable handles for the market. I had not previously purchased a knot from him so I thought I would give it a try. There are very few reviews online about his Sweet Spot Badger so I took a chance on this one. He set it much lower than I prefer and that&#39;s on me for not being specific. It was high enough to have nice flow through but the middle was a bit dense as a result of the knot setting. Tips are very white, slightly curled, and there is a bit of gelling. Overall, it&#39;s a nice knot. In the same range as Maggard&#39;s HD 2 band.
+
+non-WWBW brush rows: 0
+author Aresmsu: 1 rows, ? -> ?
+author RedMosquitoMM: 47 rows, ? -> ?
+author gcgallant: 27 rows, ? -> ?
+author nickasimpson: 3 rows, ? -> ?
+author sahenders: 34 rows, ? -> ?
+author wallygator88: 3 rows, ? -> ?

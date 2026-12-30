@@ -1,0 +1,18 @@
+== 'Beard & Pre-Shave Oil' rows: 129
+  FIRST for heybobitsme 2018-03-23 | Stirling Unscented Beard & Pre-Shave Oil
+  FIRST for Mentioned_Videos 2018-04-12 | Hot shower, Stirling - Coniferous | Stirling Unscented Beard & Pre-Shave Oil | glycerin soap, hot sh
+  FIRST for Jimtasticness 2018-07-06 | Stirling Mountian Man Beard and Pre-Shave Oil
+  FIRST for Civilized_Pirate 2019-08-30 | Sterling Beard & Pre-shave oil, then Hot shower | Stirling Beard & Pre-Shave Oil
+  FIRST for djundjila 2021-06-07 | Cleaning and hermetic sealing of designated dickhole shave den | 24 hours of strict olfactory isolat
+  FIRST for gosutoneko 2022-05-31 | Stirling Soap Company - Beard & Pre-Shave oil - Lime
+== latest 'Preshave Oil' (no beard) preshave-field rows:
+   2023-04-09 jrhunter25 | Shower and Stirling Unscented Preshave Oil
+   2023-04-11 jrhunter25 | Shower and Stirling Unscented Preshave Oil
+   2023-04-13 jrhunter25 | Shower and Stirling Unscented Preshave Oil
+   2023-05-07 seventiesfro | Stirling Spice preshave oil
+   2023-05-17 seventiesfro | Stirling Spice preshave oil
+   2024-01-08 jrhunter25 | Warm Shower and Stirling Preshave Oil
+   2024-01-09 jrhunter25 | Warm Shower and Stirling Preshave Oil
+   2025-09-04 pi-rho | Stirling Soap Co. - Haverford Preshave Oil
+== count of 'Preshave Oil' rows by year: {'2017': 8, '2018': 32, '2019': 8, '2020': 12, '2021': 5, '2022': 22, '2023': 8, '2024': 2, '2025': 1}
+== count of 'Beard & Pre-Shave Oil' rows by year: {'2018': 113, '2019': 12, '2021': 1, '2022': 2, '2023': 1}

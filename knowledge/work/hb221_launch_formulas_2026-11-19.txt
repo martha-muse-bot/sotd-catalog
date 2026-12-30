@@ -1,0 +1,124 @@
+# (c4-narrow-221) — other seven Hand & Body scents' launch formulas
+Run 2026-11-19 ~15:06 CST. Thread: (c4-narrow-221) — the seven Hand & Body
+scents NOT covered by the 2020-launch four (Seville/Bay Rum/Lavender/
+Cologne Russe) or the 2022 goat-leaning leads (Spice 222, Lavanille 234):
+Fougère Gothique, Mûir(e) Wood, Cheshire, Spice, Waves, Full Measure of
+Man, Aleppo. Question: launched straight into the current formula, or did
+any pass through tallow/goat?
+
+## Launch dates (maker products.json, bz snapshot 2026-11-19)
+- Waves: created 2021-02-12 (handle hand-body-soap-barristers-reserve-waves)
+- Full Measure of Man: created 2021-02-12 (handle hand-body-soap-the-full-measure-of-man)
+- Spice: created 2022-01-28 (already (c4-narrow-222), goat-leaning lead)
+- Cheshire: created 2022-04-12 (same day as Lavanille)
+- Lavanille: created 2022-04-12 (already (c4-narrow-234), goat-leaning lead)
+- Mûir(e) Wood: created 2022-09-19 (handle hand-body-soap-muire-wood)
+- Fougère Gothique: created 2025-06-28 (handle hand-body-soap-fougere-gothique)
+- Aleppo: created 2026-07-14 (handle hand-body-soap-aleppo-soap, $10.99)
+
+## Wayback CDX censuses (collapse=digest, statuscode 200; header row subtracted)
+- Cheshire: 12 captures, earliest 2022-05-25
+- Muire Wood: 9 captures, earliest 2022-09-27
+- Waves: 17 captures, earliest 2021-03-04
+- FMM: 13 captures, earliest 2021-03-04
+- Fougère Gothique: 1 capture, 2025-07-09
+- Aleppo: 0 captures (CDX [])
+
+## Launch-formula reads (Wayback id_ captures; INCI read in visible text,
+## script/JSON stripped — the Lavender contamination lesson applies)
+- Cheshire 2022-05-25 (6 wks post-launch): Goat Milk Powder x7 raw / x2
+  visible, in the hand-body INCI ("...Saccharine Isomerate, Goat Milk
+  Powder *None remains in final product"). GOAT LAUNCH CONFIRMED.
+- Muire Wood 2022-09-27 (8 days post-launch): Goat Milk Powder x7 raw /
+  x1 visible, same goat INCI. GOAT LAUNCH CONFIRMED.
+- Waves 2021-03-04 (3 wks post-launch): Tallow (Beef) x2 visible in the
+  hand-body INCI ("Tallow (Beef), Water, Coconut Oil, Sodium Hydroxide,
+  Castor Oil, Glycerin, Shea Butter, Fragrance, Vitamin E"), 5.25 oz,
+  Goat x0 Coconut x0. TALLOW LAUNCH CONFIRMED.
+- FMM 2021-03-04 (3 wks post-launch): identical tallow INCI, 5.25 oz.
+  TALLOW LAUNCH CONFIRMED.
+- Fougère Gothique 2025-07-09 (11 days post-launch): Coconut Milk x12
+  raw, in the hand-body INCI ("...Saccharine Isomerate, Coconut Milk
+  *None remains in final product"). COCONUT LAUNCH CONFIRMED. Raw-HTML
+  "Tallow" x15 / "Sodium Tallowate" x6 produce ZERO visible-text hits —
+  embedded shaving-soap JSON contamination; the visible-text strip is
+  what makes the read clean. FG is the first scent launched straight
+  into coconut.
+
+## Tallow -> goat brackets (Waves / FMM)
+- Both still TALLOW at 2021-08-05 and 2021-10-19 (visible Tallow (Beef)
+  x2, same tallow INCI, both scents, both dates).
+- Both GOAT by 2022-07-02 (visible Goat Milk Powder x2, goat INCI).
+  Waves fetch 2026-11-19 fresh (200, 83,782B). FMM fetch first returned
+  000; retry 200 (84,877B -> 307,752B decompressed) matches the
+  2026-11-19 07:29 saved capture byte-for-byte in size — same capture,
+  independently confirmed.
+- Bracket for BOTH: (2021-10-19, 2022-07-02].
+- Consequence: the tallow->goat conversion rolled scent-by-scent, NOT
+  all at once — Seville had switched by 2021-11-28, but Waves/FMM were
+  still tallow 2021-10-19 and switched sometime in the following ~8
+  months. Do not cite a single line-wide tallow->goat date.
+
+## Goat -> coconut brackets (Waves / FMM) — RESOLVED 2026-11-19 ~15:06 run
+- Waves: goat 2024-09-13 (visible Goat Milk Powder x1, goat INCI) ->
+  coconut 2024-12-02 (plain "Coconut Milk" x1) — bracket
+  (2024-09-13, 2024-12-02]. Same bracket as Bay Rum / Cologne Russe.
+- FMM: goat 2024-05-26 (visible Goat Milk Powder x1) -> coconut
+  2024-09-13 in BOTANICAL wording ("Cocos Nucifera (Coconut) Milk"
+  x1; plain "Coconut Milk" x0 — the substring trap again) -> plain
+  "Coconut Milk" 2024-11-03. Bracket (2024-05-26, 2024-09-13].
+  The botanical->plain flip on FMM (Sep 13 botanical, Nov 3 plain)
+  independently corroborates the (2024-09-13, 2024-10-10] wording-
+  migration bracket. NOTE: the FMM Sep 13 body copy still says
+  "goat milk powder" — fossil body copy; INCI governs.
+- With these two, the goat->coconut map is now COMPLETE for every
+  Hand & Body scent with a Wayback record (Seville, Bay Rum, Lavender,
+  Cologne Russe, Lavanille, LGC, Waves, FMM). Only Aleppo (no captures)
+  and Spice (switch bracket unpinned — earliest capture 2023-04-02
+  goat, 2024-11-03 plain coconut) remain open on the switch side.
+
+## Aleppo — CORRECTED by the 01:06 run (this run's draft was WRONG)
+- This run initially treated Aleppo as a B&M Hand & Body scent pending a
+  live-page read (live fetch 2026-11-19 -> HTTP 403). That framing is
+  SUPERSEDED: the 01:06 run TODAY already established that "Relic Soaps:
+  Aleppo Soap" (created 2026-07-14, $10.99) is an imported true Aleppo
+  soap — INCI "Olive Oil, Laurel Berry Oil, Water, Sodium Hydroxide",
+  maker copy "Cured for two full years in Turkey and imported to the US
+  by our friends at Relic Soaps". Brand of record = Relic Soaps (B&M is
+  the retailer); never fold into a B&M Hand & Body entry. The
+  "coconut-leaning by era" inference in this note's first draft is
+  WITHDRAWN — Aleppo is not a B&M Hand & Body formula-era product at
+  all. The 403 means this run could not re-verify the listing, but the
+  01:06 finding stands unchallenged.
+- CORRECTION TO THE THREAD CHOICE: (c4-narrow-221) was ALREADY RESOLVED
+  by the 01:06 run today (product_lines.md Run 2026-11-19 ~01:06
+  section) — this run re-derived its findings independently before
+  discovering that, and every bracket above AGREES with the 01:06
+  run (Waves/FMM tallow launches + brackets, Cheshire/Muire goat
+  launches, FG coconut, Waves/FMM goat->coconut brackets, the
+  botanical-form method note). This run's 221 work is a RE-VERIFICATION,
+  not a discovery; no new 221 facts. Lesson: check the backlog's run
+  lines AND the product_lines run sections for a same-day resolution
+  before pulling a thread — the backlog grep this run was truncated and
+  the 01:06 resolution was missed.
+
+## Supporting evidence for the open goat-leaning leads
+- (c4-narrow-222) Spice: Cheshire + Muire Wood (both 2022 launches)
+  now CONFIRMED goat at launch; the 2022-launch pattern Spice rests on
+  is now two scents strong instead of one. Still a lead — Spice's own
+  earliest capture is 2023-04-02 (goat), no launch-window capture.
+- (c4-narrow-234) Lavanille: same — launched same day as Cheshire
+  (2022-04-12), whose goat launch is now confirmed.
+
+## Files saved this run (knowledge/work/)
+- hb221_cdx_{cheshire,muire-wood,barristers-reserve-waves,the-full-measure-of-man,fougere-gothique,aleppo-soap}.json
+- hb221_cheshire_20220525.html, hb221_muire_20220927.html,
+  hb221_waves_20210304.html, hb221_fmm_20210304.html,
+  hb221_fg_20250709.html
+- hb221_waves_20210805.html, hb221_waves_20211019.html,
+  hb221_fmm_20210508.html, hb221_fmm_20211019.html,
+  hb221_waves_20220702.html, hb221_fmm_20220702.html,
+  hb221_fmm_20220702_retry.html
+- hb221_aleppo_live_2026-11-19.html (403 block body)
+- fetch scripts: hb221_fetch_earliest.sh, hb221_fetch_switch.sh,
+  hb221_fetch_coco.sh (+ logs)

@@ -1,0 +1,203 @@
+Run 2026-12-18 ~05:06 CST — (888) batch-guard flags RESOLVED (all 9 scents, 18 pairs);
+leftover batchguard launch clusters closed (6 pairs); standing watches no-change
+====================================================================================
+
+THREAD: backlog lead (888) — the 9 remaining batch-guard flags from the (860)
+correction (campania, candy-cane, christmas-eve, deep-blue-sea, evergreen-forest,
+margaritas-in-the-arctic, oro-valley, sandalwood, sandpiper): format-addition batch
+or re-creation? Check each scent's SUSPECT-RELIST records + old-handle first
+sightings. Plus: close the 6 leftover launch-cluster flags from the batchguard
+output (duchess/duke/evie/queen-of-hearts EdT, ramblin-man splash+EdT).
+Standing watches (478)/(756)/(e)/(846).
+
+SOURCES
+- Live B&M / CL / Stirling products.json, 2026-12-18 ~05:06 CST:
+  bm_products_2026-12-18_05.json (90), cl_products_2026-12-18_05.json (12),
+  st1-4_products_2026-12-18_05.json (850).
+- Live Scent Descriptions page fetch c888_scent_descriptions_2026-12-18.html
+  (614,732 B — same byte size as the 03:06 fetch).
+- (860) result c860_migrations_2026-12-17.json (224 pairs) + the
+  c862_batchguard_2026-12-18.py output (16 suspect CONFIRMED pairs).
+- 23 saved Wayback sitemap captures (c841_* + c855_*, Jan 2023–Mar 2026).
+- Dataset census: full corpus sotd_2016–2026_full.json (242,870 rows;
+  2026 file 18,870 rows, max 2026-12-16 — no new pull; keeper due 09:15).
+- Wayback CDX prefix sweep, 17 old handles (c888_cdx_2026-12-18.py +
+  result c888_cdx_2026-12-18.json + output c888_cdx_output_2026-12-18.txt):
+  5 returned data, 12 FAILED (IA "Temporarily Offline" / empty — 6th
+  consecutive flapping episode across runs).
+- Scripts: knowledge/work/c888_fetch_2026-12-18.sh,
+  c888_sitemap_2026-12-18.py (+ output), c888_census_2026-12-18.py (+ output),
+  c888_census2_2026-12-18.py (+ output), c888_watchdiff_2026-12-18.py
+  (+ output), c888_launchcheck_2026-12-18.py.
+
+RESULTS
+
+(888) RESOLVED — all 9 scents are FORMAT-ADDITION / LAUNCH batches, NOT
+re-creations. ZERO flips. CONFIRMED stands for all 18 flagged pairs [catalog].
+
+The Bonafide discriminator (from the 03:06 run) is NEGATIVE for all 9:
+the (860) sweep contains exactly 5 SUSPECT-RELIST pairs in total, and they
+belong to bonafide (splash, soap), oud-sigma (splash), cool-blue (splash,
+soap) ONLY. None of the 9 (888) scents has any SUSPECT-RELIST record, so
+no flagged batch is a re-creation batch by the guard's own test. The
+batch-scope test independently confirms it: every flagged cluster date is
+either a scent LAUNCH cluster (all formats created on the scent's launch
+days) or a LINE-WIDE format-addition day (many scents, many formats, one
+day) — never a scent-scoped multi-format re-creation like Bonafide
+2024-09-30 / Oud Sigma + Carmichael 2024-08-30 (7-9 formats, ONE scent).
+
+Per-scent calls (live feed Dec 18, 2026; dataset = segment-level census,
+same-segment scent+format strings, full corpus):
+- CAMPANIA — splash (created 2021-04-27) + EdT (2021-04-28) = LAUNCH
+  cluster: whole line created Apr 27-28, published Apr 29, 2021 (splash,
+  bath soap, body butter 04-27; body lotion, EdT, post-shave balm, shampoo,
+  shave soap 04-28). First dataset use 2021-05-05 (soap, nonsenseofsight),
+  splash 2021-05-29, EdT 2021-05-30 — all after launch, zero pre-launch
+  strings. Balm (created 2023-11-08) = format-addition: the Nov 8, 2023
+  line-wide day (12 live products: beard balms for alighieri, autumn-glory,
+  campania, oro-valley, sandalwood + pre-shave oils + heel-palm balms +
+  campania solid cologne). Campania balm published 2024-01-25; zero
+  "beard balm" dataset segments ever for Campania (first "Campania balm"
+  segment is the post-shave balm, 2022-12-02). 4 pairs, CONFIRMED stands.
+- CANDY-CANE — splash (created 2021-10-31) = LAUNCH cluster: splash +
+  post-shave balm + shave soap all created Oct 31, 2021 (published Nov 1,
+  2026, seasonal re-publish). First dataset use 2021-11-14 (soap + splash,
+  intertextonics). CDX: old -100ml splash handle first captured 2021-11-28
+  (2 captures, last 2022-11-26) — AFTER the bare record's creation; both
+  handles date to the launch season. 1 pair, CONFIRMED stands.
+- CHRISTMAS-EVE — balm (created 2023-11-01) = format-addition: 3-product
+  pre-season batch (christmas-eve beard balm + conditioner bar, candy-cane
+  conditioner bar), published Nov 1, 2026. CDX: old -1-2oz/-2oz balm handles
+  first (and only) captured 2023-12-09 — 5 weeks AFTER the bare record's
+  creation. Zero "beard balm" dataset segments ever for Christmas Eve
+  (the 2018 "balm" hit is Nivea Sensitive Balm in the same segment).
+  2 pairs, CONFIRMED stands.
+- DEEP-BLUE-SEA — balm (created 2020-09-04) = LINE-WIDE format day: 20
+  live products created that day across 10+ scents and 6 formats (beard
+  balms for arkadia, bergamot-lavender, deep-blue-sea, margaritas,
+  sandpiper, triumph; shampoo bars; witch-hazel-aloes; splashes for
+  duchess, evie, queen-of-hearts, witchy-woman). Old -1-2oz/-2oz balm
+  handles listed Feb 2023–Apr 2025 (15 captures); bare handle first listed
+  Jul 4, 2025 (Q2 2025 wave). No "beard balm" dataset segment ever (the
+  Mar 13, 2020 "Deep Blue Sea Balm" string is the post-shave balm, whose
+  record was created 2019-02-10). CDX FAILED for both old balm handles
+  (flapping) — retry later (893). 2 pairs, CONFIRMED stands.
+- EVERGREEN-FOREST — splash (created 2021-12-08) = mid-life bare-record
+  batch (splash + shave soap Dec 8, post-shave balm Dec 29, 2021; all
+  published Oct 1, 2026). NOT a launch: scent existed since 2019 (soap
+  Dec 5, 2020; splash -2oz handle linked Jan 2, 2021, PhilosopicalZombie).
+  But NOT a re-creation either: no SUSPECT-RELIST sibling; new_created is
+  14 months BEFORE old_last_seen (Feb 2023); bare first listed Oct 2023.
+  The bare soap record (created 2021-12-08) has NO (860) pair — its old
+  handle never entered the captures (new lead 894). CDX FAILED for both
+  old splash handles (-2oz, -100ml) — the -100ml first-capture date is
+  the remaining chain check (893). 1 pair, CONFIRMED stands, with that
+  one open CDX check noted.
+- MARGARITAS-IN-THE-ARCTIC — balm (created 2020-09-04) = same line-wide
+  day as deep-blue-sea (see above). Old balm handles listed Feb 2023–
+  Apr 2025; bare first listed Jul 4, 2025. First genuine "beard balm"
+  dataset segment 2022-09-19 (jrhunter25, a multi-format list) — no
+  pre-batch beard-balm string. CDX FAILED for both old handles (893).
+  2 pairs, CONFIRMED stands.
+- ORO-VALLEY — balm (created 2023-11-08) = the line-wide Nov 8, 2023
+  day (see campania). The Sep 2, 2023 "Stirling Oro Valley balm" dataset
+  string is the POST-SHAVE balm (record created 2023-08-13), not beard
+  balm — no prior beard-balm evidence. Old balm handles first seen
+  Dec 12, 2023, last seen Apr 2025; bare first listed Jul 4, 2025. CDX
+  FAILED for both old handles (893). 2 pairs, CONFIRMED stands.
+- SANDALWOOD — balm (created 2023-11-08) = the line-wide Nov 8, 2023
+  day. CDX: old -1-2oz handle first captured 2023-11-30 (5 captures,
+  last Mar 23, 2025); old -2oz first captured 2023-11-30 (4 captures,
+  last Jan 19, 2025) — both AFTER the bare record's creation. 2 pairs,
+  CONFIRMED stands.
+- SANDPIPER — balm (created 2020-09-04) = the line-wide Sep 2020 day.
+  Old balm handles listed Feb 2023–Apr 2025; bare first listed Jul 4,
+  2025. First genuine "beard balm" dataset segment 2022-12-24
+  (miceonparade). CDX FAILED for both old handles (893). 2 pairs,
+  CONFIRMED stands.
+
+Tally: 18 flagged pairs across 9 scents, 0 flips. The (860) CONFIRMED
+verdicts stand as written; the batch guard's 9-scent flag set is closed.
+
+LEFTOVER BATCHGUARD FLAGS CLOSED — launch clusters, 6 pairs [catalog]:
+the batchguard output flagged 16 CONFIRMED pairs total: 5 flipped in the
+03:06 run (bonafide x2, oud-sigma x2, carmichael x1), 5 resolved by (888)
+above as format-addition (campania splash+EdT, candy-cane splash,
+deep-blue-sea balm x2), and the remaining 6 are LAUNCH clusters — zero
+Stirling product strings before the cluster date in each case:
+- ramblin-man splash + EdT (cluster 2019-04-26, 7 formats): first use
+  2019-06-10 (tha_blak_sheep).
+- duchess EdT (2020-06-12, cluster 5): first use 2021-01-16.
+- duke EdT (2020-06-12, cluster 4): first use 2020-07-01.
+- evie EdT (2020-02-07, cluster 5): first use 2020-07-09.
+- queen-of-hearts EdT (2020-02-07, cluster 5): first use 2020-07-07.
+The batchguard output is now FULLY accounted for (16/16): 5 flipped,
+11 confirmed (5 format-addition + 6 launch). No further guard flags stand.
+
+METHOD NOTES (new, for future runs)
+1. "CREATED EARLY, LISTED LATE" — a bare Stirling record can sit
+   published-but-unlisted for years: campania beard balm created
+   2023-11-08, published 2024-01-25, first sitemap sighting Jul 4, 2025;
+   deep-blue-sea / margaritas / sandpiper bare balms created 2020-09-04,
+   first sitemap sighting Jul 4, 2025. The Q2 2025 de-suffixing wave is
+   when the bare handles actually took over the storefront. Sitemap
+   first-seen is a weak lower bound (already known from (863)) — now
+   strengthened: it is not a listing date at all for these records.
+2. IMAGE URLs ARE NOT PRODUCT PRESENCE (converse of the 03:06 method
+   note 4): the Nov 2024 + Apr 2025 sitemaps contain
+   campania-beard-balm-stirling.jpg (?v=1706214570 = Jan 25, 2024, the
+   balm's published_at) while the bare product PAGE is absent — the
+   images were in the sitemap 18 months before the page. Presence checks
+   must use exact page handles; image-URL matches prove nothing either way.
+3. CDX flapping is now SIX consecutive episodes across runs (this run:
+   12 of 17 handles failed, "Temporarily Offline" / empty). The CDX
+   route is live-browser-only until IA stabilizes; batch retries from
+   this sandbox keep failing the same way.
+4. Segment-level census beats field-level census for format questions:
+   the first-pass field-level census returned false "first balm" hits
+   (Nivea balm / Zingari balm in the same aftershave field as the scent,
+   "Sandpiper and balm" prose). Always require scent + format words in
+   the SAME "|" segment. (The "sandalwood" case is unusable at segment
+   level too — generic word across makers; restrict to Stirling-qualified
+   segments.)
+
+WATCHES
+- (478) B&M NO CHANGE (90 products, 46 any-avail, zero flips vs 03:06;
+  Ubrique splash AVAILABLE; Spice splash sold out).
+- (756) Stirling NO CHANGE (850 products, 821 any-avail, zero flips vs
+  03:06; Goron Spice soap/splash/balm/EdT IN STOCK, bath soap sold out;
+  Liguria + Peffercorn soaps IN STOCK).
+- (e) CL Parfums wind-down NO CHANGE (12 products, same four TBD titles,
+  all available:true; stall ~8+ weeks).
+- (846) Scent Descriptions page NO CHANGE — same-normalizer text
+  byte-identical to the 03:06 fetch (45,213 chars under this run's
+  normalizer; 45,202 under the 03:06 run's — the count differs by
+  normalizer, the comparison within each normalizer is identical).
+- (840)/(844)/(849)/(858)/(859)/(866)/(889)/(890)/(891)/(892) not
+  rechecked this run.
+
+DATASET: no new pull (2026 file 18,870 rows, max 2026-12-16; keeper due
+09:15 CST). (471)/(479)/(754)/(755)/(757)/(758)/(776)/(777)/(389)/(769)
+not rechecked — no new data for them.
+
+NEW NARROW LEADS
+- (893) CDX retry for the 12 failed old handles (deep-blue-sea /
+  margaritas / sandpiper balm handles x6, campania balm handles x2,
+  oro-valley balm handles x2, evergreen-forest splash handles x2) —
+  IA flapping, 6th consecutive episode; live-browser route if it persists.
+- (894) Evergreen-forest shave soap: bare record created 2021-12-08 has
+  NO (860) pair (old handle never entered the captures). CDX-check
+  evergreen-forest-shave-soap-3oz (and -2oz?) for the old soap handle's
+  first capture; pin the -100ml splash handle's first capture too, to
+  close the evergreen chain.
+- (895) Quantify "created early, listed late" across the (860) CONFIRMED
+  set: how many bare records have first-sitemap >1y after created_at?
+  (Feeds the (886) re-run: first-seen is not a listing date.)
+- (896) The 2020-09-04 line-wide creation day: 20 products across 10+
+  scents and 6 formats in one day — what was it? A Shopify re-platform /
+  bulk import? Check Stirling's Sep 2020 announcements/blog for a store
+  rebuild. Low priority.
+- (897) (886) re-run scope note: the guard as built flags 16 pairs; this
+  run + the 03:06 run account for all 16 (5 flipped, 11 confirmed). The
+  re-run's remaining value is catching re-creations that left NO pair
+  trace (Carmichael splash/soap pattern) — keep that as its purpose.

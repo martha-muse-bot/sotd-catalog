@@ -1,0 +1,187 @@
+Run 2026-12-17 ~11:06 CST — (861) Cool Blue June-2026 re-launch check; standing watches
+====================================================================================
+
+THREAD: backlog lead (861) — bare Stirling Cool Blue splash + soap created
+2026-06-04; suffixed handles last seen Aug/Oct 2025 (from the (860) sweep).
+Re-launch of a retired scent, or a new scent sharing the name? Check Scent
+Descriptions page + live copy vs old line.
+
+SOURCES
+- Live B&M / CL / Stirling products.json, 2026-12-17 ~11:08 CST:
+  bm_products_2026-12-17_11.json (90), cl_products_2026-12-17_11.json (12),
+  st1-4_products_2026-12-17_11.json (848).
+- Live Scent Descriptions page c861_scent_descriptions_2026-12-17.html
+  (614,735 B; first curl returned 0 bytes, retry with -L returned 200).
+  Normalized text c861_scent_desc_text.txt.
+- 21 saved Wayback sitemap captures (c841_* 16 + c855_* 5) — Cool Blue
+  presence history (see below).
+- (860) migration sweep result c860_migrations_2026-12-17.json (Cool Blue
+  pairs already classified SUSPECT-RELIST).
+- Dataset census: matched_YYYY.json (canonical, no _llm dupes), field-level
+  regex stirling.*cool.blue / cool.blue.*stirling; plus a full-corpus
+  "cool blue" scan (303 rows) and the Dec 2024 first-use notes.
+- Web search: Stirling Cool Blue / Will Carius / Floid Blue (BazaarSpot
+  retailer mirror corroborates the maker copy).
+- Wayback CDX: UNREACHABLE this run (CDX 000/empty for three cool-blue
+  URLs AND for the known-good SB-129 control; archive.org root 200 —
+  same split-brain as 05:06 / (859)). Old product-page copy comparison
+  NOT done — lead (866), not a negative.
+
+RESULTS — (861) RESOLVED: RE-LAUNCH of the SAME scent, not a new scent
+sharing the name [catalog]
+
+1. OLD LINE (Nov 2024 – fall 2025):
+   - Launched ~Nov 27, 2024: bath soap / post-shave balm / EdT records
+     created 2024-11-27 (live feed); image filenames v=1732735474
+     (Nov 28, 2024) in sitemaps. First dataset use 2024-12-06.
+   - Sitemap presence: absent through 2025-02-17; present 2025-07-04
+     (5 handles: 50ml EdT, splash-2oz, bath-soap, balm, shave-soap-3oz)
+     and 2025-08-18; 2025-10-22 only shave-soap-3oz; absent 2025-12-06,
+     2026-01-23, 2026-03-02. (The Dec 2025 absence is weak evidence
+     alone per (852); the splash/soap last-seen dates come from (860).)
+   - Delist brackets (first-observed-absence): splash after 2025-08-18,
+     soap after 2025-10-22; whole old line out by Dec 2025–Mar 2026.
+   - The Nov 2024 line was itself a NEW scent launch: zero Stirling
+     Cool Blue dataset rows before Dec 2024 (first rows 2024-12-06).
+
+2. SCENT IDENTITY — SAME at launch and at re-list (the deciding
+   evidence):
+   - Live copy, IDENTICAL on all 11 current formats (fresh feed):
+     "We owe a huge debt of gratitude to the master himself, Will
+     Carius of Barrister and Mann fame, for this scent. This is the
+     exact fragrance used for his Cool scent, which is based on the
+     iconic Floid Blue. An Italian barbershop staple."
+   - Launch-era dataset notes narrate the SAME attribution at first
+     use, Dec 2024: intertextonics 2024-12-06 "Barrister and Mann's
+     Cool scent in a Stirling soap"; oswald_heist 2024-12-15 "Stirling's
+     release of Barrister and Mann's Cool scent... The scent is a close
+     approximation but the menthol definitely alters it"; Impressive_
+     Donut114 2024-12-20 "Stirling and Will Carius' homage to Floyd
+     Blue is fantastic" ("Floyd" = poster misspelling of Floid).
+   - Retailer mirror (BazaarSpot, Cool Blue Shave Soap 5.8oz):
+     "captures the unmistakable character of the legendary Floïd Blue
+     aftershave. Inspired by the same fragrance featured in Barrister
+     and Mann's Cool collection" — corroborates, not independent
+     (likely scraped maker copy).
+   - VERDICT: same fragrance (B&M Cool / Floid Blue homage) in both
+     eras → the June 2026 line is a RE-LAUNCH (re-list), not a new
+     scent. Catalog: ONE Stirling Cool Blue scent; the 2024 and 2026
+     records are the same product line, era-split by the delist gap,
+     not two scents. The (860) SUSPECT-RELIST verdict stands and is now
+     explained: new Shopify records for a returning scent.
+
+3. THE HANDOFF (lineage) [catalog]:
+   - B&M trimmed Cool in Feb 2024 (B&B 633259 #324, geneaut, Feb 20,
+     2024 — see lineages.md c4-narrow); B&M store today (90 products)
+     still has ZERO Cool products. Stirling launched Cool Blue ~Nov 27,
+     2024 — nine months after B&M dropped the scent. Stirling's Cool
+     Blue is the fragrance's continuation in Stirling's line, with
+     maker-attested credit to Will Carius. B&M Cool entries and Stirling
+     Cool Blue entries are DIFFERENT products sharing a fragrance —
+     never fold across brands.
+   - "Debt of gratitude" copy appears on exactly 11 live Stirling
+     products, ALL Cool Blue — the B&M fragrance borrowing is a
+     ONE-OFF, not a pattern (no other Stirling scent carries it).
+
+4. RE-LAUNCH ROLLOUT (June–Sep 2026) [catalog]:
+   - Jun 4, 2026: 6 NEW records created (splash, shave soap, shampoo
+     bar, conditioner bar, body lotion, body butter — all published
+     Jun 4) + 2 OLD records re-published (bath soap, EdT — created
+     2024-11-27). Jul 8: post-shave balm re-published; beard & pre-shave
+     oil created + published; body butter published Jul 18. Sep 17–18:
+     beard balm created + published (mid-September wave). All 11
+     available:true Dec 17, 2026.
+   - Re-list bracket: (2026-03-02, 2026-06-04] (absent Mar 2 sitemap,
+     created/published Jun 4).
+
+5. NAME COLLISION WARNING [catalog]:
+   - "Cool Blue" is THREE different products by brand: Knockout Shave
+     Cool Blue (2016, maker closed — "Too bad they closed shop before
+     I even started wet shaving", 2016-06-07 note); Park Avenue Cool
+     Blue cream (Indian brand, dataset 2019–2023); Stirling Cool Blue
+     (Nov 2024–). Bare "Cool Blue" strings need the brand; never fold
+     across brands. Dataset "cool blue" census: 303 rows mentioning the
+     phrase, only 148 field rows are Stirling (18 authors).
+
+6. SCENT DESCRIPTIONS PAGE (846) — Cool Blue ABSENT [catalog]:
+   - "Cool Blue" appears NOWHERE on the live page (both the 09:06 and
+     11:06 fetches; normalized-text diff of the two fetches is
+     byte-identical, 45,204 chars — the 105-byte HTML size difference
+     is dynamic content, not page content). A scent launched Nov 2024
+     and re-launched Jun 2026 is still missing from a page "Last
+     Updated: 11/14/2025" — the page's lag is worse than the (845)
+     reading; absence from this page proves nothing about a scent's
+     status. (846) stays open.
+
+7. DATASET CENSUS — Stirling Cool Blue, matched files [catalog]:
+   - 148 field rows (soap 55, aftershave 54, fragrance 39), 18 authors,
+     first 2024-12-06, last 2026-12-03.
+   - Monthly: Dec 2024 launch (5+5); steady Jan–Jul 2025; Sep 2025
+     (4+4+2, destash after splash delist); ZERO rows Aug/Oct/Nov/Dec
+     2025; 2026 rows resume Jan–Dec continuously (Feb–May 2026 = old-
+     stock destash before the Jun 4 re-list; Jun–Dec 2026 = new stock
+     + destash). The 2025 gap is consistent with the fall-2025 delist;
+     small numbers, corroborating only.
+
+WATCHES [catalog]
+- (478) B&M: 90→90 products; any-avail 47→46. ONE flip: Henson AL13
+  Safety Razor - Medium True→False (sold out). Ubrique splash
+  AVAILABLE $24.99; Spice splash still sold out.
+- (756) Stirling: 844→848 products (+4 NEW merch created today
+  10:24–10:49 CST: Beanie - Spruce + 3 trucker hats, all available);
+  any-avail 799→813 (+14). Flips: 13 False→True restocks (Barbershop
+  post-shave balm, Candy Cane candle, Christmas Eve candle + wax melt,
+  Deton-8 bath soap, Executive Man shampoo bar, Flexfit 110 hat,
+  Honey Oatmeal bath soap BACK in stock, Pumpkin Spice body butter,
+  Sharp Dressed Man body butter, Yupoong hat) and 1 True→False (Derby
+  Razor Blades 1-pack of 5 sold out). Goron Spice soap/splash/balm/EdT
+  IN STOCK, bath soap sold out; Liguria + Peffercorn all 5 formats IN
+  STOCK.
+- (e) CL Parfums wind-down: NO CHANGE (12 products, same four TBD
+  titles, all available:true; stall ~8 weeks).
+- (840) Northumbria/Lampasas still absent — no re-list.
+- (844) Eggnog splash + soap still AVAILABLE; "2026 Discontinued
+  Products" tag set stable at 7 (same titles).
+- (846) Scent Descriptions page NO CHANGE (normalized text identical
+  to 09:06; still "Last Updated: 11/14/2025"; D-503 present; BF2026
+  nine / I, Rich Moose / Arlen absent; Cool Blue absent — see §6).
+- (849) SB-129: EdT live + available; soap + splash still delisted.
+- (858) Fresher solid cologne present + available, tagged '2026
+  Discontinued Products', published 2026-10-23 — still open.
+- (859) Sep-25 capture: CDX unreachable again this run (000) — stays
+  live-browser-only.
+
+DATASET: no new pull (2026 file 18,824 rows, max 2026-12-15).
+(776)/(777)/(754)/(755)/(757)/(758)/(471)/(479)/(389)/(769) not rechecked
+— no new data for them.
+
+METHOD NOTES [catalog]
+- Scent Descriptions currency check: compare NORMALIZED TEXT, not byte
+  size — the 09:06 vs 11:06 HTML differs by 105 bytes but the
+  normalized text is identical. Byte size is not a change signal.
+- First-fetch 0-byte: the Scent Descriptions page returned 0 bytes on
+  the first curl (no -L); retry with -L returned 200 / 614,735 B. A
+  0-byte fetch is a transient failure, not a page change — always
+  retry before recording.
+- CDX 000 with archive.org root 200 = Wayback API split-brain (third
+  occurrence: 05:06, (859), this run). CDX emptiness under these
+  conditions proves nothing about capture existence.
+
+NEW NARROW LEADS
+- (866) CDX retry for the old Cool Blue product pages
+  (cool-blue-aftershave-splash-2oz, cool-blue-shave-soap-3oz,
+  cool-blue-50ml-eau-de-toilette-cologne) when Wayback CDX is
+  reachable again — capture the Nov 2024 maker copy verbatim to close
+  the last (861) gap (the launch-era dataset notes already settle the
+  scent identity, so this is corroboration, not a blocker).
+- (867) B&M Cool launch date — when did B&M's Cool first appear, and
+  was Stirling's Nov 2024 launch coordinated with Will Carius or a
+  post-trim pickup? (Maker announcement / B&B thread route; the Feb
+  2024 trim date is pinned, the launch date is not.)
+
+FACTS ADDED: lineages.md, hardware_lore.md, product_aliases.md (run
+sections [catalog]); evidence note knowledge/work/c861_cool_blue_2026-12-17.txt;
+scripts knowledge/work/c861_fetch_2026-12-17.sh +
+c861_watchdiff_2026-12-17.py (+ output c861_watchdiff_output_2026-12-17.txt);
+Scent Descriptions fetch knowledge/work/c861_scent_descriptions_2026-12-17.html
+(+ text c861_scent_desc_text.txt); raw feeds bm|cl|st1-4_products_2026-12-17_11.json.

@@ -1,0 +1,51 @@
+rows 242884 maxdate None
+--- barbos field hits ---
+   4  [notes] *
+*
+*
+*
+*
+*
+Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil
+
+   1  [notes] *
+*
+*
+*
+*
+Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil
+A 
+   3  [notes] Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil
+   8  [notes] Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil
+[SOTDphoto](
+   1  [notes] Care: Alum Block & Barbossa Organic Sandalwood Beard Oil
+   1  [notes] June 19, 2020 - LG Day 19**
+Hmmm well I didn’t get this bad boy at any pharmacy 
+   1  [notes] [Day 18 – Get Goopy](https://imgur.com/a/n8s6GIb)
+Soap Theme Justification: Lath
+   1  [notes] [July 19, 2023 – I Creamed a sock](https://i.imgur.com/1wyPpHY.jpeg)**
+Since tod
+   2  [soap] Grooming Cult - Barbossa
+--- genuine rows detail ---
+('', 'B_S80', 'notes', 'June 19, 2020 - LG Day 19**\nHmmm well I didn’t get this bad boy at any pharmacy locally in Dallas, I got it at THE em ef')
+('', 'WegianWarrior', 'notes', '*\n*\n*\n*\n*\n*\nAdditional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\nAnother week, [another shave](https://we')
+('', 'WegianWarrior', 'notes', '*\n*\n*\n*\n*\n*\nAdditional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[A citrusy and woodsy Wednesday morning ')
+('', 'WegianWarrior', 'notes', '*\n*\n*\n*\n*\n*\nAdditional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[A fast Friday shave](https://wegianwets')
+('', 'WegianWarrior', 'notes', '*\n*\n*\n*\n*\n*\nAdditional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[Recreating my first ever traditional we')
+('', 'WegianWarrior', 'notes', '*\n*\n*\n*\n*\nAdditional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\nA mighty midweek shave with wood tones. A ')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Additional Care: Alum Block & Barbossa Organic Sandalwood Beard Oil\n[SOTDphoto](https://wegianwetshaving.com/wp-content/')
+('', 'WegianWarrior', 'notes', 'Care: Alum Block & Barbossa Organic Sandalwood Beard Oil')
+('', 'curbside_champ', 'soap', 'Grooming Cult - Barbossa')
+('', 'curbside_champ', 'soap', 'Grooming Cult - Barbossa')
+('', 'iamhonestlylying', 'notes', '[Day 18 – Get Goopy](https://imgur.com/a/n8s6GIb)\nSoap Theme Justification: Lather and Aftershave were purchased at CVS ')
+('', 'tsrblke', 'notes', '[July 19, 2023 – I Creamed a sock](https://i.imgur.com/1wyPpHY.jpeg)**\nSince today is cream day and I’m traveling, I use')

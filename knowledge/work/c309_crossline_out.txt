@@ -1,0 +1,10 @@
+DFS: la-superieure-dfs-2021-shave-cream | La Supérieure DFS 2021 Shaving Cream | line: None | tags: ['attr:antioxidants', 'base:cream', 'base:vegan', 'family:gourmand', 'note:artemisia', 'note:blood orange', 'note:patchouli', 'note:peach', 'note:sugar', 'note:vanilla']
+DFS: dfs-2021-after-shave-splash | DFS 2021 After Shave Splash | line: dfs-2021 | tags: ['attr:alcohol', 'attr:menthol', 'attr:pheromones', 'base:vegan', 'family:woody', 'line:dfs-2021', 'note:amber', 'note:ginger', 'note:makandi root', 'note:oud', 'note:patchouli', 'note:tobacco', 'note:tonka bean', 'note:vanilla']
+DFS: dfs-2021-shaving-soap | DFS 2021 / Tobaccowala Shaving Soap | line: dfs-2021 | tags: ['base:tallow', 'family:woody', 'line:dfs-2021', 'note:amber', 'note:ginger', 'note:makandi root', 'note:oud', 'note:patchouli', 'note:tobacco', 'note:tonka bean', 'note:vanilla', 'offers:tallow']
+
+cross-line strict-subset pairs: 0
+
+cross-line exact-duplicate tag sets:
+
+=== same-line soap vs cream tag comparison ===
+  dulci-tobacco: DIFFER soap=['family:gourmand', 'family:woody', 'line:dulci-tobacco', 'note:cacao', 'note:cashmeran', 'note:dragons blood', 'note:ginger', 'note:leather', 'note:makandi root', 'note:nutmeg', 'note:patchouli', 'note:plum', 'note:sandalwood', 'note:sugar', 'note:tobacco', 'note:tonka bean', 'note:vanilla', 'note:woody notes', 'offers:tallow', 'offers:vegan'] cream=['attr:antioxidants', 'base:cream', 'base:vegan', 'family:gourmand', 'family:woody', 'line:dulci-tobacco', 'note:cacao', 'note:cashmeran', 'note:dragons blood', 'note:ginger', 'note:leather', 'note:makandi root', 'note:nutmeg', 'note:patchouli', 'note:plum', 'note:sandalwood', 'note:sugar', 'note:tobacco', 'note:tonka bean', 'note:vanilla', 'note:woody notes']

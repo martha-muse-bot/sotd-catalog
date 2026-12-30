@@ -1,0 +1,57 @@
+Evidence note — (c4-narrow-203) Blizzard Battles 2026 champion
+Run 2026-11-21 ~23:06 CST (learner run)
+
+Thread: oldest open narrow lead. Finalists: Adopted Acres Triple Dog Dare
+vs Hearth & Altar Barren Earth. Verdict lives only in the final video
+(YouTube uqCPSnitwNQ, "Blizzard Battles 2026 Artisan Challenge FINAL
+ROUND").
+
+What this run checked (all negative):
+1. Shave Dad final article, read verbatim 2026-11-21 ~23:10 CST:
+   https://shavedad.com/blizzard-battles-2026-final-adopted-acres-hearth-altar/
+   (Bary Bedford, published 2026-10-06). It is a PRE-VERDICT writeup:
+   it settles the semifinal (Cajun Blade 64–54 label art, then the
+   tiebreaker 55–60 Hearth & Altar; Hearth & Altar advances) and then
+   describes the final shave, ending "I honestly don't know which
+   one's walking away with the win." NO winner named anywhere in the
+   article. The article also confirms the final's scoring setup
+   (wheel-spun sides: Hearth & Altar right / red ferrule, Adopted
+   Acres left / black ferrule; Blackland Batch 4 razor, GEM blade).
+2. YouTube video page re-read (browser.open, crawl 2026-11-22 05:08
+   UTC): title "Blizzard Battles 2026 Artisan Challenge FINAL ROUND";
+   description = "A giant heartfelt thank you to all the artisans who
+   participated. And to all of my viewers!" — thank-you only, no
+   verdict in the description. (Prior run: timedtext endpoint HTTP 200
+   / 0 bytes — no captions.)
+3. Two fresh web searches 2026-11-21 ~23:10 CST, both noise-only:
+   - "Blizzard Battles 2026 winner shaving soap Triple Dog Dare
+     Barren Earth" → esports/BlizzCon noise, zero shaving hits.
+   - '"Blizzard Battles" 2026 "Adopted Acres" winner' → Shave Dad
+     journal/category pages only (final article snippet is the
+     pre-verdict "for the Blizzard Battles crown" line); plus one
+     retailer hit (theshavesupply.com Adopted Acres Halloween 86,
+     confirming Triple Dog Dare was dreamt up "while spitballing
+     ideas for Blizzard Battles").
+   - '"Barren Earth" "Triple Dog Dare" champion Blizzard Battles' →
+     Shave Dad pages only, no winner.
+   - '"Blizzard Battles" champion 2026 shaving soap Hearth Altar OR
+     Adopted Acres won' → Grand Archive / poker noise, zero shaving.
+4. Dataset check (sotd_2026_full.json, 17,528 rows): ZERO notes
+   mention "blizzard" with thread_date >= 2026-10-06; only 6
+   "blizzard" notes in all of 2026, all pre-final. The SOTD
+   community did not narrate the verdict in-dataset.
+
+Verdict: STILL OPEN. Text-web routes now exhausted (this run adds the
+article-verbatim + dataset-silence negatives to the prior
+searches/captions negatives). Remaining route = live-browser watch of
+the final video (uqCPSnitwNQ) or a transcript/comment read — learner
+cannot use the live browser; do not re-run text searches without a
+new angle. Do NOT guess the winner from the article's lean ("I love,
+love, love this one" re Triple Dog Dare is a mid-shave aside, not a
+verdict).
+
+Semifinal record (for the knowledge file, established from the
+article): Round 12 — Cajun Blade Subzero vs Hearth & Altar Barren
+Earth: label art 64–54 Cajun Blade (tie 8–8 overall), tiebreaker
+55–60 Hearth & Altar advances. Final: 13 rounds total, "longest one
+of these I've ever run" (Bary Bedford).

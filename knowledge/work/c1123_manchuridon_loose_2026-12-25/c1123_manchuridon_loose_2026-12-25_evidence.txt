@@ -1,0 +1,110 @@
+# (1123) Manchuridon loose-knot sales — evidence note
+Run 2026-12-25 ~16:06 EST. Thread: jbird996's Chisel & Hound Islander
+carrying an RDC Manchuridon knot — find a listing/review naming a
+loose-knot purchase.
+
+## Verdict: RESOLVED (channel established; Manchuridon-specific listing still open)
+- The loose-knot channel is ESTABLISHED for RDC house knots: the maker
+  sells house knots as standalone Etsy listings. The Dec 11, 2025 shop
+  snapshot (Wayback, fetched this run) lists BOTH:
+  - "26mm Raptor Synthetic Knot" — etsy.com/listing/1855413035 — $16.00,
+    InStock (JSON-LD Product block, position 11).
+  - "26mm High Mountain Rex Silvertip Badger Fan Knot" —
+    etsy.com/listing/4337404143 — $65.99, InStock (position 9, featured).
+  This OVERTURNS the c1122 run's "maker-side still silent for three
+  knots" line: the maker was never silent for Raptor/HMR — the snapshot
+  fetch had just failed (IA flapping) and the search rounds never saw
+  the listings. The "no maker listing" premise is retired for Raptor
+  and HMR. DinoBoar: NO loose-knot listing in the Dec 2025 snapshot
+  (only Raptor + HMR sold loose then) — see lead (1127).
+- jbird996's Manchuridon came from Rad Dino as a SEPARATE knot
+  purchase — firsthand, Oct 16, 2026 note (verbatim): "Shout out to
+  Chisel & Hound and Rad Dino for the new addition handle / knot
+  respectively. Excellent workmanship on the handle, and very
+  underrated knot in the manchuridon – stirs up a fantastic lather.
+  I'm glad to have jumped down the rabbit hole!" Handle = C&H Islander,
+  knot = RDC Manchuridon, 5 brush rows + Knot other-field, Oct 16–28,
+  2026. No price/channel named in any note — the purchase route
+  (Etsy listing vs DM/commission) is NOT pinned by the note alone.
+- NO Manchuridon-specific listing found anywhere: web searches for
+  "Manchuridon" (3 rounds, incl. site:badgerandblade.com) return only
+  dataset mirrors (djudge/lathergames SOTD pages); no Wayback shop
+  snapshot postdates the May 2026 Manchuridon launch (latest shop
+  capture is Dec 11, 2025 — the (898) lead's "Dec 11 2026" date was a
+  misread of timestamp 20251211; corrected this run); the filtered CDX
+  query for a Manchuridon listing URL FAILED (IA "Temporarily Offline"
+  page mid-run) — that is a failed check, NOT a negative. See lead
+  (1126). NOTE: the "4 shop captures" in the c1122 run was also wrong —
+  CDX lists 12 captures of the shop URL (query variants); see
+  cdx_rdc.json.
+- Maker-side test lineage (BONUS): Priusaurus himself used the SAME
+  C&H Tropical Hive2 5664RC handle with a "26mm RDC 2Band Tester"
+  (2026-02-02, ×2 rows) and later with a "26mm Rad Dino Manchuridon
+  Tester" (2026-07-24 + 2026-07-31). Same handle, pre-name → named.
+  The knot was in testing in Nate's own C&H test handle from at least
+  Feb 2026; first public Manchuridon use was hugbckt 2026-05-07. Notes
+  are empty ($Discord tag only) — no gloss.
+- Second cross-maker loose-knot use (Raptor): Lathered_Yeti,
+  2025-06-19 — Spot Prints 3D "Captain America" handle w/ 26mm RDC
+  Raptor Synthetic knot (verified in sotd_2025_full.json; also on
+  djudge.me/sotd/244/27). Raptor travels too. CAVEAT on c1123_census.py:
+  its "Raptor in non-RDC handles" section is case-sensitive and misses
+  "RAD Dinosaur" (anchovie7468) and "RadDino" (johnnyxcupcake) strings,
+  and excludes any string naming RDC — so it UNDERCOUNTS cross-maker
+  Raptor rows; the Captain America row is only in the standalone grep
+  above, not in c1123_census.txt. Do not cite the census section as a
+  complete cross-maker Raptor list.
+
+## Census (full corpus, sotd_20*_full.json; c1123_census.py/.txt)
+- Manchuridon-family total: 124 rows (117 exact "Manchuridon" + 7
+  "Munchuridon" + 1 "Manchurion"; the "Mancuridon" notes typo sits
+  inside brokenjaw622's May 19 ISS row, already counted). Matches the
+  c1122 117 once the week-file jbird996 row is accounted for.
+- Cross-maker Manchuridon uses: ONLY jbird996's 5 Islander rows
+  (brush string names no RDC; knot in the 'other' Knot field) + the
+  maker's own 2 Tropical Hive2 tester rows (brush string DOES name
+  RDC, so the filter missed them — they are cross-maker handles too).
+- Top combos: InfernalInternal custom 25, coco_for_cocoapuffs
+  Riverbend Walnut 23, snoo-ting Trench Line 15, brokenjaw622 ISS 10,
+  Priusaurus Unicorn 9, Just_Bit2698 Nebuloyalty 6, jbird996 Islander 5.
+
+## Method notes
+- Wayback snapshot fetch WORKS from this sandbox now: curl -sL with
+  the `id_` suffix + gunzip (the Dec 11 file arrived gzip-encoded;
+  without decompression it looks like binary garbage and greps find
+  nothing). The c1122 "snapshot fetch HTTP 000" failure was IA
+  flapping, not a permanent block. IA went "Temporarily Offline"
+  mid-run (the Manchuridon CDX query) — retry later, do not treat as
+  empty.
+- Live Etsy still 403s (Cloudflare "enable JS" page) — Wayback is the
+  route for the shop.
+- Watchdiff still carries the wrong Seville splash handle
+  ('seville-aftershave-splash', NOT IN FEED) from the c1121 script;
+  correct handle is 'seville-aftershave'. Cosmetic only — the B&M
+  summary counts are unaffected. Fix the handle list next time the
+  script is copied.
+
+## Watches — ALL NO CHANGE vs 2026-12-25 14:06 feeds
+- (478) B&M 90 products / 43 any-avail / 41 all-avail, zero flips
+  (Spice splash out $24.99; Seville splash out; Seville balm in
+  $21.99; Ubrique splash in $24.99; Lavanille sample in $3.99;
+  Dorco Prime Platinum (10) out $1.49).
+- (e) CL 12 products, same four TBD titles, all available:true,
+  $70/2 oz (samples $4).
+- WWBW 118 products / 2 any-avail (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250 / 240 / 239, zero flips; (1101) BF2026 bath:
+  Liguria/Verbena/Peffercorn/Mellon/Brutish in; Goron Spice/Yue/
+  Rejuvenation/Senescence still out. Stirling needed the full-header
+  curl --compressed (urllib IncompleteRead + bare curl 403 this run).
+
+## Files
+- c1123_census.py/.txt (Manchuridon-family + Raptor cross-maker census)
+- cdx_rdc.json (12 shop-URL captures, query variants)
+- etsy_shop_snapshot_20251211.html (decompressed Wayback snapshot,
+  463,822 bytes — Raptor $16.00 + HMR $65.99 JSON-LD listings)
+- rdc_shop_20250714.html (July 2025 snapshot; pre-Manchuridon)
+- cdx_manch.json (IA-offline page — the filtered query FAILED, not empty)
+- cdx_raptor.json / cdx_hmr.json (empty — no listing-URL captures)
+- c1123_fetch_watches.py, c1123_watchdiff.py/.txt,
+  watches/bm_products.json + cl_products.json + wwbw_products.json
+  + st_p1.json

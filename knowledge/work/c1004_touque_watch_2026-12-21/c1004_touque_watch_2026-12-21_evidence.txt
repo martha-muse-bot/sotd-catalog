@@ -1,0 +1,82 @@
+Run 2026-12-21 ~20:06 EST — (776)/(777) Touque and Toucan first-string watch
+========================================================================
+
+THREAD: backlog (776) Touque Meridian/Brûlé first-string watch + (777)
+Taiga / Plume Noire / Limoeiro first-string watch. Last check Dec 19
+(corpus 242,884 rows, max 2026-12-17); this run re-censuses the updated
+corpus (Dec 18/19/20 threads recovered Dec 21) + re-reads the maker site.
+
+DATASET CENSUS (full corpus, sotd_2016–2026_full.json)
+- Total rows: 242,991 (2026 file 18,991 rows, max thread_date 2026-12-20).
+- Script: knowledge/work/c1004_touque_watch_2026-12-21/census.txt
+  (touque/toque, toucan-only, caprificus, meridian, br[uû]l, plume noire,
+  limoeiro; per-field blob over soap/aftershave/fragrance/razor/blade/
+  brush/other/notes/pre_shave/post_shave).
+
+FINDINGS
+- Caprificus: STILL exactly 1 genuine row — Kelvinator_61, 2026-12-03,
+  "Toque and Toucan Caprificus shave soap" + "...aftershave splash"
+  (soap + AS in one row). No second author. (776)/(777) STAY OPEN.
+- Meridian / Brûlé / Taiga / Plume Noire / Limoeiro: STILL ZERO genuine
+  Touque rows (all spellings, Touque-qualified).
+- "touque/toque" rows: 4 total. Only Kelvinator_61 is genuine. The other
+  three are false positives, now pinned:
+  * urfrendlipiro 2020-06-01 — "natoque" inside lorem-ipsum notes text
+    ("Orci varius natoque penatibus...") — substring trap.
+  * purple_ombudsman 2021-06-19 — "I should have worn a toque" — the
+    Canadian winter hat, genuine word, not the brand.
+  * Engineered_Shave 2024-06-16 — "toque" inside a YouTube video ID
+    (FTnTToWEHvI, "The Missing Cryptoqueen" link) — substring trap.
+- "toucan"-only rows: 11, all Froot Loops / Saturday Morning cereal
+  jokes (PhilosphicalZombie ×8, 2022–2025) + JoelB 2025-09-23 "Toucan
+  NEIPA" beer (already recorded trap). None is the brand.
+- "brûlé" rows: 9, ALL false positives — 8× "crème brûlée" (dessert
+  prose, 2020–2026) + 1× "DuBrul Vineyard" (UbaldJr 2016-06-12, wine).
+  METHOD NOTE: a Brûlé census must exclude crème brûlée / DuBrul.
+- "plume noire" rows: 0. "limoeiro" rows: 0.
+- Meridian rows: 5 total — 2 prose false positives (2022/2024) + 3 igord
+  American Vintage MERIDIAN rows (2026-10-06, 2026-11-30, 2026-12-19).
+  No change vs the Dec 21 14:06 AVSC count (3 rows / 6 field-hits);
+  the Dec 19 row was already in the corpus at the c995 run.
+
+MAKER SITE (touqueandtoucan.com, live 2026-12-21 ~20:15 EST)
+- WP REST /wp-json/wc/store/v1/products?per_page=100 — HTTP 200, 68,137 B.
+  Raw: touque_wc_2026-12-21.json. Homepage also fetched (118,779 B).
+- 12 products, ALL in stock + purchasable, prices UNCHANGED vs Dec 14:
+  6 soaps $30 CAD (Caprificus, Meridian, Brûlé, Taiga, Plume Noire,
+  Limoeiro) + 6 splashes $26 CAD (same six). No new scent, no delist,
+  no price move. Range still six scents.
+
+CATALOG CHECK
+- grep -ri "touque" catalog/catalog_merged/ → NO MATCH (all 9 shards);
+  "caprificus" in soap.json → 0. The 12 Touque entries owed since
+  Dec 14 are STILL NOT CREATED. (catalog.db is a 0-byte file on this
+  VM; the shard grep is the check.)
+- Catalog gap stands: 12 entries owed (6 soaps + 6 splashes) on maker
+  primary evidence; dataset weight unchanged at 1 row / 1 author.
+
+WATCHES (diff vs c999 18:06 EST feeds)
+- (478) B&M: NO CHANGE — 90 products, any-avail 45, zero flips.
+  Spice Aftershave Splash AVAILABLE $24.99 (handle
+  barristers-reserve-spice-aftershave-splash); Seville splash sold out
+  ($24.99); Ubrique splash AVAILABLE $24.99.
+- (756) Stirling: ONE FLIP — Christmas Eve Body Butter True→False
+  (any-avail 820→819, all-avail unchanged otherwise). 850 products.
+  Goron Spice: soap/splash/balm/EdT IN, bath soap OUT (unchanged).
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz.
+- (846) Scent Descriptions: visible text byte-identical (45,202 chars;
+  still "Last Updated: 11/14/2025"). NOTE: page 301s to www — curl -L.
+- Raw feeds: watches/ in this run dir (bm/cl/st p1–p4 + scent_desc).
+
+NEW LEAD
+- (1004) Stone Field Touque stock recheck — retailer-side stock was last
+  read Dec 14 (Caprificus + Meridian soaps avail, Brûlé soap out;
+  Meridian + Brûlé splashes avail, Caprificus splash out). Maker site
+  is all-in-stock; check whether Stone Field has drifted since.
+
+BACKLOG: (776)/(777) stay open (first-string watches); (1004) new.
+REPORTING: Routine learning — no report (no new strings, no new
+products, no stock change on the maker site; one routine Stirling
+body-butter sell-out).

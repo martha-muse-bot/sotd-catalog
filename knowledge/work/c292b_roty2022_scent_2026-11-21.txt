@@ -1,0 +1,112 @@
+ROTY 2022 scent profile — evidence note, learner run 2026-11-21 ~07:06 CST
+Backlog: (c4-narrow-292) — ROTY 2022 scent profile: str8_razor's sample described
+by J33pGuy13 as "basically scentless" NOS soap; is the ROTY 2022 scent unscented,
+or was that a different sample?
+
+CORPUS: sotd_2016–2026_full.json, 241,497 rows, max thread_date 2026-11-19 (unchanged).
+CATALOG: live catalog_merged shards read 2026-11-21 — verified soap entry
+`soap/summer-break-soaps-roty-2022` exists (nmrs corroboration + folds; evidence is
+external-catalog only, NO scent notes recorded in the entry); fragrance clusters
+`unverified/fragrance/summer-break-soaps-roty-2022` (5 uses, 1 author) and
+`...-roty-2022-edp` (4 uses, 2 authors) are unverified — EdP entry owed via
+set-cross-validation from the verified soap sibling (same pattern as the verified
+2020/2023/2024 ROTY EdPs).
+
+=== VERDICT: RESOLVED, ESTABLISHED — ROTY 2022 is SCENTED; the "scentless" sample was a DIFFERENT soap ===
+
+SCENT PROFILE (two independent firsthand sources, in agreement):
+- Winner's chosen notes (3): patchouli, vetiver, leather — str8_razor's picks.
+- Maker's 4th note: pine — rocketk455 added it ("I experimented with some different
+  4th notes and found that pine tied it together beautifully").
+- Profile: leather hits first, then deep green/woody vetiver + pine, landing firmly
+  on patchouli; "dark and dank on paper" but with an element of freshness.
+  Heavy patchouli, pine second, leather + vetiver in the background.
+
+SOURCES (verbatim, dataset firsthand):
+(1) wyze0ne 2023-02-09 (label designer; SOAP use): "The selected notes from the
+    winner on this one are patchouli, leather, vetiver, and pine. It sounds like a
+    dark and dank scent on paper, but Kyle blended the notes well and it came out
+    with an element of freshness to it that balances the whole scent out."
+(2) rocketk455 2023-07-13 (THE MAKER; soap + EdP use): "When u/Str8_Razor won ROTY
+    last year and chose patchouli, vetiver, and leather as his 3 notes, I didn't
+    have high hopes... However, when combined, I was blown away... I experimented
+    with some different 4th notes and found that pine tied it together beautifully.
+    To my nose, the leather hits tou initially followed by the deep green and woody
+    notes of vetiver and pine before landing firmly on the patchouli. The scent
+    comes through nicely in soap, but the fragrance is a real treat."
+(3) wyze0ne 2023-07-13 (corroborating, soap use): "LG ROTY '22 is four note blend
+    of scents that are commonly considered 'dank'... I get heavy patchouli in the
+    mix with pine coming in second. The leather and vetiver are lurking in the
+    background to fill out this wonderful earthy blend."
+(4) oswald_heist 2025-05-21 (third voice, soap use, via wyze0ne's mystery-box PIF):
+    "Like the scent on this one a lot" — the soap is scented in 2025 destash use too.
+(5) wyze0ne 2022-10-17 (soap use): "Great scent too. I decided to play up the pine
+    note and used Santa Noir for the post shave smellz."
+
+THE J33pGUY13 ROW — WHY IT IS NOT THE ROTY 2022 SOAP:
+- J33pGuy13 2022-09-18, soap field "Summer Break Soaps - ROTY 2022 - Soap", note:
+  "From what he tells me this is some NOS soap that is basically scentless but
+  lathers like a beast. This little soap sample is special to me..."
+- Four points against the field string:
+  (a) str8_razor HIMSELF told J33pGuy13 it was "some NOS soap" — NOS = new old
+      stock, i.e. an old soap, not the fresh 2022 prize soap (made weeks earlier).
+  (b) "basically scentless" contradicts the patchouli-forward profile attested by
+      the maker, the label designer, and a 2025 user — including SOAP uses.
+  (c) It was a "little soap sample" among "extra goodies" sent with a Rubberset 200
+      handle proxy-ship — not the prize tub (the prize is a tub; cf. 2021's 4 tubs,
+      2023's ~5, 2024's 6).
+  (d) J33pGuy13's own note is internally inconsistent with his field: he wanted "a
+      chance to smell this soap" (the ROTY soap) yet reports it scentless — he was
+      sent a different soap than the one he named in the field.
+- CATALOG GUIDANCE [catalog]: treat J33pGuy13's 2022-09-18 soap field as a
+  MIS-ATTRIBUTION — the soap actually used was an unidentified NOS soap sent by
+  str8_razor, NOT ROTY 2022. The row still counts for the winner pin (the
+  dedication sentence is unambiguous) but must not be cited as a ROTY 2022 use
+  for scent or attestation purposes. Do NOT fold "NOS scentless" into the ROTY
+  2022 entry; do NOT create an "unscented ROTY 2022" variant.
+- The sample's actual identity is unpinned (no label named in the note).
+
+NEGATIVE CHECKS:
+- Maker's scent-descriptions page (summerbreaksoaps.com/pages/scent-descriptions,
+  live read 2026-11-21): stale 2020-era page — NO ROTY entries at all; no
+  maker-side ROTY 2022 note list. (Dataset firsthand is the source, not the page.)
+- Web searches (ROTY 2022 scent; djudge LG 2022 awards): noise only; no awards
+  announcement post surfaced (same as for 2020/2023). One corroborating scrap:
+  Environmental-Gap380's 2023-07-01 djudge note, "In honor of his glorious victory
+  in 2022" — third voice for str8_razor as 2022 winner (already established).
+- str8_razor has ZERO dataset rows of his own (re-verified this run) — he never
+  posted his own scent choice; the maker + label designer are the only record.
+
+STILL UNPINNED (narrow leads spun off):
+- (293) ROTY 2022 run size + presenter — no tub count or presenter named anywhere
+  (2021: 4 tubs / steelersroc86; 2023: ~5 / unpinned; 2024: 6 / J33pGuy13).
+  Route: tub-lid photo — J33pGuy13's imgur album X4YFUC3 ("extra goodies") or
+  oswald_heist's mystery-box tub (2025-05-21). Imgur is policy-blocked for text
+  fetch; live-browser photo read.
+- (294) J33pGuy13's imgur album X4YFUC3 photo read (same live-browser job) — could
+  confirm the NOS sample's identity (tub/label visible?) and close the sample
+  question outright.
+
+=== ROTY WINNER TABLE (scent column now complete 2020–2025) ===
+2020 K1986 — passion fruit / green tea / oakmoss / cedar; presenter steelersroc86
+2021 jwoods23 — cedar / rosemary / bergamot / galbanum; 4 tubs; presenter steelersroc86
+2022 str8_razor — patchouli / leather / vetiver + pine (maker-added); run size + presenter unpinned
+2023 pridetwo — smoke / dirt / bourbon / oakmoss / hops; ~5 tubs; presenter unpinned
+2024 BossHoggins10 — lemon / lavender / cardamom / vetiver; 6 tubs; presenter J33pGuy13
+2025 coco_for_cocoapuffs — PARTIAL: raspberry (subtle) + woody + clean; presenter unpinned
+Catalog: verified soap entries 2020–2024; EdP entries owed for 2021, 2022, 2025
+(2022 EdP now set-cross-validation-ready on the verified soap sibling + this
+scent record; 2021 EdP already known-owed; 2025 pending a second attestation).
+
+=== METHOD NOTES ===
+(1) A field string contradicted by its own note loses to the note — J33pGuy13's
+    soap field says ROTY 2022 while his note says NOS scentless soap; the note is
+    firsthand description, the field is an assumption about what he was sent.
+    When a sender's own words ("From what he tells me this is some NOS soap")
+    name the object, believe the sender over the field.
+(2) "NOS" is a dating claim, not a vibe word — a prize soap made weeks earlier
+    cannot be new old stock; the word itself is the disproof.
+(3) Scent attestation needs the SOAP user, not just the EdP user — wyze0ne's
+    2023-02-09 and 2022-10-17 soap uses (plus rocketk455's "scent comes through
+    nicely in soap") are what kill the unscented reading; EdP-only notes would
+    have left a soap-vs-EdP split open.

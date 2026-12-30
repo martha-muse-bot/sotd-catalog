@@ -1,0 +1,55 @@
+page 1 250
+page 2 250
+page 3 250
+page 4 250
+page 5 250
+page 6 250
+page 7 250
+page 8 250
+page 9 250
+page 10 250
+page 11 250
+page 12 250
+page 13 131
+TOTAL 3131
+
+### knot titles with black / synthetic / brown / faux
+- Timeless Razor TRBR Adjustable Aluminum Shaving Brush Handle, Holds 9 Different Knots, Black Handle | timeless-razor-trbr-adjustable-aluminum-shaving-brush-handle-holds-9-different-knots-black-handle | created 2024-08-14T13:26:37-04:00 | avail False | prices ['69.00']
+- Muhle 31M96 Rocca Black and Stainless Steel Silvertip Fibre Synthetic Shaving Brush with Replaceable Knot, 21mm | muhle-31m96-rocca-black-and-stainless-steel-silvertip-fibre-synthetic-shaving-brush-with-replaceable-knot-21mm | created 2023-07-27T09:29:14-04:00 | avail True | prices ['123.00']
+- Muhle 31M94 Rocca Matte Silver Stainless Steel Silvertip Fibre Synthetic Shaving Brush with Replaceable Knot, 21mm | muhle-31m94-rocca-matte-silver-stainless-steel-silvertip-fibre-synthetic-shaving-brush-with-replaceable-knot-21mm | created 2023-07-26T15:36:55-04:00 | avail True | prices ['123.00']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 30mm | maggard-razors-g5-synthetic-shaving-brush-knot-30mm | created 2021-07-12T15:39:09-04:00 | avail True | prices ['42.95']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 28mm | maggard-razors-g5-synthetic-shaving-brush-knot-28mm | created 2021-07-12T15:37:14-04:00 | avail True | prices ['39.95']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 26mm | maggard-razors-g5-synthetic-shaving-brush-knot-26mm | created 2021-07-12T15:35:35-04:00 | avail True | prices ['34.95']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 24mm | maggard-razors-g5-synthetic-shaving-brush-knot-24mm | created 2021-07-12T15:33:17-04:00 | avail True | prices ['31.95']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 22mm | maggard-razors-g5-synthetic-shaving-brush-knot-22mm | created 2021-07-12T15:29:11-04:00 | avail True | prices ['28.95']
+- Maggard Razors G5 Synthetic Shaving Brush Knot, 20mm | maggard-razors-g5-synthetic-shaving-brush-knot-20mm | created 2021-07-12T15:22:58-04:00 | avail True | prices ['25.95']
+- Maggard Razors Shaving Brush Knot 22mm Brown Synthetic | maggard-razors-shaving-brush-knot-22mm-brown-synthetic | created 2021-03-22T08:12:59-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 20mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-20mm-timberwolf-grey-synthetic | created 2021-03-22T08:12:54-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 30mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-30mm-timberwolf-grey-synthetic | created 2021-03-22T07:52:47-04:00 | avail True | prices ['14.95']
+- Maggard Razors Shaving Brush Knot 22mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-22mm-timberwolf-grey-synthetic | created 2021-03-22T07:52:43-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 28mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-28mm-timberwolf-grey-synthetic | created 2021-03-22T07:52:38-04:00 | avail True | prices ['13.95']
+- Maggard Razors Shaving Brush Knot 26mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-26mm-timberwolf-grey-synthetic | created 2021-03-22T07:52:34-04:00 | avail True | prices ['12.95']
+- Maggard Razors Shaving Brush Knot 24mm Timberwolf Grey Synthetic | maggard-razors-shaving-brush-knot-24mm-timberwolf-grey-synthetic | created 2021-03-22T07:52:31-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 26mm Brown Synthetic | maggard-razors-shaving-brush-knot-26mm-brown-synthetic | created 2021-03-22T07:44:01-04:00 | avail True | prices ['12.95']
+- Maggard Razors Shaving Brush Knot 24mm Brown Synthetic | maggard-razors-shaving-brush-knot-24mm-brown-synthetic | created 2021-03-22T07:43:53-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 24mm Beige Synthetic | maggard-razors-shaving-brush-knot-24mm-beige-synthetic | created 2021-03-22T07:33:39-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 30mm Black and White Synthetic | maggard-razors-shaving-brush-knot-30mm-black-and-white-synthetic | created 2021-03-22T07:09:50-04:00 | avail True | prices ['14.95']
+- Maggard Razors Shaving Brush Knot 28mm Black and White Synthetic | maggard-razors-shaving-brush-knot-28mm-black-and-white-synthetic | created 2021-03-22T07:09:44-04:00 | avail True | prices ['13.95']
+- Maggard Razors Shaving Brush Knot 26mm Black and White Synthetic | maggard-razors-shaving-brush-knot-26mm-black-and-white-synthetic | created 2021-03-22T07:09:39-04:00 | avail True | prices ['12.95']
+- Maggard Razors Shaving Brush Knot 24mm Black and White Synthetic | maggard-razors-shaving-brush-knot-24mm-black-and-white-synthetic | created 2021-03-22T07:09:34-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 22mm Black and White Synthetic | maggard-razors-shaving-brush-knot-22mm-black-and-white-synthetic | created 2021-03-22T07:09:28-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 20mm Black and White Synthetic | maggard-razors-shaving-brush-knot-20mm-black-and-white-synthetic | created 2021-03-22T07:09:22-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 30mm Synthetic | maggard-razors-shaving-brush-knot-30mm-synthetic | created 2021-03-22T07:09:16-04:00 | avail True | prices ['12.95']
+- Maggard Razors Shaving Brush Knot 28mm Synthetic | maggard-razors-shaving-brush-knot-28mm-synthetic | created 2021-03-22T07:08:41-04:00 | avail True | prices ['11.95']
+- Maggard Razors Shaving Brush Knot 26mm Synthetic | maggard-razors-shaving-brush-knot-26mm-synthetic | created 2021-03-22T07:08:36-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 20mm Synthetic | maggard-razors-shaving-brush-knot-20mm-synthetic | created 2021-03-22T07:08:29-04:00 | avail True | prices ['7.95']
+- Maggard Razors Shaving Brush Knot 22mm Black Fiber Synthetic | maggard-razors-shaving-brush-knot-22mm-black-fiber-synthetic | created 2021-03-22T06:58:39-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 24mm Synthetic | maggard-razors-shaving-brush-knot-24mm-synthetic | created 2021-03-22T06:25:15-04:00 | avail True | prices ['9.95']
+- Maggard Razors Shaving Brush Knot 22mm Synthetic | maggard-razors-shaving-brush-knot-22mm-synthetic | created 2021-03-22T06:25:09-04:00 | avail True | prices ['8.95']
+
+### complete 22mm synthetic brushes (black/bronze/marble handles)
+- Simpson M7 Sovereign Grade Synthetic Fibre Shaving Brush, 22mm | simpson-m7-sovereign-grade-synthetic-fibre-shaving-brush-22mm | created 2022-09-15T11:56:49-04:00 | avail True | $62.00
+- Simpson Chubby 1 Sovereign Grade Synthetic Fibre Shaving Brush, 22mm | simpson-chubby-1-sovereign-grade-synthetic-fibre-shaving-brush-22mm | created 2022-09-14T10:21:20-04:00 | avail False | $66.00
+- Maggard Razors Black Resin Handle Black and White Synthetic Shaving Brush, 22mm | maggard-razors-black-resin-handle-black-and-white-synthetic-shaving-brush-22mm | created 2021-03-22T07:33:11-04:00 | avail True | $13.95
+- Maggard Razors Bronze Resin Handle Black Synthetic Hair Shaving Brush, 22mm | maggard-razors-bronze-resin-handle-black-synthetic-hair-shaving-brush-22mm | created 2021-03-22T06:40:36-04:00 | avail True | $13.95
+- Maggard Razors Black Resin Handle Synthetic Shaving Brush, 22mm | maggard-razors-black-resin-handle-synthetic-shaving-brush-22mm | created 2021-03-22T06:24:36-04:00 | avail True | $11.95

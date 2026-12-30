@@ -1,0 +1,191 @@
+Evidence note — (931) Parfumo 53-TFS audit + (932) Kathmandu EdP launch-year pin
+Run 2026-12-19 ~03:06 CST (learner run)
+
+THREAD: backlog (931) — audit Parfumo's 53 TFS "perfumes" for further true
+wearable fragrances beyond ScentVerdict's 14 — plus (932) pin the Kathmandu
+EdP launch year, plus standing store watches (478)/(756)/(e).
+
+SOURCES: Parfumo TFS brand page (53 perfumes, 13 ratings, 8.2/10 avg;
+fetched live 2026-12-19 09:07 UTC via curl, browser UA — pages 1–3,
+20/page) + all 53 individual Parfumo perfume pages (curl, same morning;
+audit53.txt) + all 53 Parfumo bottle photos (downloaded to bottles/;
+contact sheets sheets/sheet00–sheet10.jpg, read directly) + Parfumo
+Kathmandu EdP page (browser.open text fetch, 2026-12-19 09:10 UTC, reviews
+with relative dates) + web searches (B.F.F. Fenomeno; Fragrantica
+Kathmandu TFS — no entry) + dataset field-scoped censuses (full corpus,
+261,768 rows; sotd_2016–2026_full.json) + live B&M/CL/Stirling
+products.json (curl, browser UA, 2026-12-19 ~03:11 CST).
+
+METHOD: Parfumo's text almost never states concentration — format was
+decided from (a) the title when it carries one ("Eau de Parfum",
+"Eau de Toilette", "Acqua di Colonia", "Dopobarba"), else (b) the bottle
+photo: square/cylindrical glass bottle + screw/black cap + a label word
+"dopobarba / aftershave / aftershave splash" = AS; small spray bottle +
+"eau de parfum / eau de toilette" on the label = wearable. Calibration
+sheet (sheet00_controls.jpg): Mattino + Kathmandu Dopobarba (AS) vs
+Kathmandu EdP + Assoluto EdP (wearable) — the discriminator is unambiguous
+at this scale. Two photos carry NO format word at this scale and were
+decided on bottle form alone (flagged below).
+
+HEADLINE — THE 53, AUDITED [catalog]: TEN true wearable fragrances,
+FORTY-TWO aftershaves, ONE unresolved.
+- TRUE WEARABLES (10): Kathmandu (Eau de Parfume) — EdP; Vecchia Torino
+  (Acqua di Colonia) — EdC; Assoluto 72 Primavere (Eau de Parfum) — EdP;
+  Assoluto 72 Primavere (Eau de Toilette) — EdT (NEW — the c926 audit
+  knew only the Dopobarba); Linea Intenso Bergamotto Neroli Forte — EdT;
+  Linea Intenso Crazy Sandalwood Forte — EdT; Linea Intenso Tabacco Verde
+  Forte — EdT; Linea Intenso Zagara Gelsomino Forte — EdT; One Shot
+  01/2017 — EdT (limited edition 2017); diVino — EdP (label "T.F.S. eau
+  de parfum diVino dal 1945", round flat bottle).
+- THE FORTE RULE [catalog]: in the Linea Intenso line, "Forte" = the EdT
+  concentration and plain = the dopobarba — all four Forte are EdT sprays
+  ("EAU DE TOILETTE" on the label), all four non-Forte (Bergamotto
+  Neroli, Mandarino Tachibana, Rabarbaro Italiano, Tabacum Crepito) are
+  "Dopobarba" AS bottles. Never read a bare "Linea Intenso" string as the
+  EdT; never fold a Forte EdT string into the AS entry.
+- AFTERSHAVES (42): Assoluto 72 Primavere (Dopobarba), Kathmandu
+  (Dopobarba), Vecchia Torino (Dopobarba) — title-settled; bottle-read:
+  Mattino, Pomeriggio, Sera, Marte, Saturno, Bobstone ("AFTER SHAVE"),
+  Figaro Monsieur ("DOPOBARBA AFTER SHAVE Splash 100 ml"), Figaro
+  Monsieur Ambra, Figaro Monsieur Bluice, Corte Sabauda ("AFTERSHAVE
+  SPLASH 70"), Sotto la Mole ("AFTERSHAVE SPLASH 70"), Rasage
+  Traditionnel ("APRÈS-RASAGE", 2019 LE), DaniDevil Revolution ("AFTER
+  SHAVE"), Dani Devil ("aftershave"), Paolo Barrasso Blu + Rosso
+  ("profumo dopobarba 100 ml"; "dal 1969 il Barbiere di Torino"),
+  Shave & Roses Dracaris + Rosehip ("Aftershave - Dopobarba"), Linea
+  Intenso Bergamotto Neroli / Mandarino Tachibana / Rabarbaro Italiano /
+  Tabacum Crepito ("Dopobarba"), Farinik ("AFTER SHAVE"), Granducato
+  Toscano ("AFTERSHAVE SPLASH"), Mastro Miche + Mastro Miche Annuendo
+  ("aftershave splash"), Rasozero Agrumella / Barbacco / Spiffero
+  ("Dopobarba Aftershave" + scent), Alluro 2 ("Aftershave Splash"),
+  Anniversary Italian Fern – Felce Italica ("aftershave splash"),
+  Hercules ("aftershave splash"), Il Capitano ("AFTERSHAVE SPLASH"),
+  Mandorlo di Sicilia ("after shave splash"; "I am A.B. FREE",
+  boric-acid-free), PantaRei ("Aftershave Splash & Fragranza intensa"),
+  Uncle Walter ("AFTERSHAVE SPLASH"). Bottle-form-only (no format word
+  legible at this scale): Il Solito Ignoto (cylindrical AS bottle,
+  "BARBIERE PAOLO / TORINO"), PerBacchus (cylindrical AS bottle,
+  Caravaggio Bacchus label), Stupefacente (cylindrical AS bottle,
+  cannabis-leaf label; AS independently established via La Barbería AS
+  listing, c926).
+- UNRESOLVED (1): B.F.F. Fenomeno — Parfumo's photo for it is
+  byte-identical (md5 0d4db1a9644784fd632db066b6dd8bc5) to the Kathmandu
+  EdP photo: a reuse, not a Fenomeno bottle. No other source found in
+  one search round ("Tcheon Fung Sing B.F.F. Fenomeno" — zero hits).
+  Zero dataset rows. Format unknown; do not cite the Parfumo photo for
+  it. New lead (934).
+
+CORRECTIONS TO THE 01:06 RUN (926) [catalog]:
+- "Parfumo lists NO entries for ... Stupefacente" is WRONG — Stupefacente
+  IS on Parfumo (AS bottle, cannabis leaf). The other five absences stand:
+  Domino P-671, Calypso, Yolo, 5.11, 80 Anniversario are all absent from
+  the 53.
+- The 53 enumeration CONFIRMS there is no Vecchia Torino EdP entry on
+  Parfumo (only Dopobarba + Acqua di Colonia) — the (923) inference that
+  ScentVerdict's Vecchia Torino EDP row is a duplicate/mislabel of the
+  Colonia is now supported on the Parfumo side too. (923) itself stays
+  open until the ScentVerdict page is read (Turnstile-blocked 01:06).
+  Supporting dataset evidence, NEW this run: two fragrance-field Vecchia
+  Torino rows, both Teufelskraft — 2021-12-07 "TFS - Vecchia Torino EdT
+  (sample)" and 2022-06-16 "Tcheon Fung Sing - Vecchia Torino - EdP
+  sample" — one poster calling the same wearable EdT in one post and EdP
+  in another. Loose naming of the Colonia is the likelier reading than a
+  real EdP (no EdP trace anywhere else); do not create a Vecchia Torino
+  EdP entry on these two rows.
+
+(932) KATHMANDU EdP LAUNCH YEAR — NARROWED, not pinned [catalog]:
+Parfumo lists release year UNKNOWN; the entry was submitted by WiB,
+updated 03/09/2025. Earliest Parfumo statement: Bloodxclat, "6 years
+ago" (read 2026-12-19) → ~2020; three more "5 years ago" (~2021), one
+"1 year ago". No Fragrantica entry for TFS Kathmandu. Verdict: in the
+market by ~2020; bracket 2019–2020 (the "6 years ago" rounding could
+reach late 2019). No exact year is citable. The c926 "~2019–2021"
+bracket is tightened to 2019–2020 on the statement dates.
+
+DATASET PRESENCE OF THE 10 TRUE WEARABLES (field-scoped, full corpus)
+[catalog]: Kathmandu EdP 0 fragrance rows (c926, confirmed); Vecchia
+Torino EdC — 2 fragrance rows, both Teufelskraft samples (see above,
+loose EdT/EdP naming); Assoluto EdP/EdT 0 fragrance rows (the 8
+fragrance "Assoluto" rows are Fendi Pour Homme Assoluto; 2 soap rows are
+TFS Assoluto 72 Primavere soap, Teufelskraft 2021-05-07/24 — the scent
+exists in FOUR formats: soap + AS + EdP + EdT); Linea Intenso Forte
+EdTs 0 rows in ANY field; diVino EdP 0 fragrance rows (3 soap rows,
+Teufelskraft 2021, "Tcheon Fung Sing diVino shaving soap", dambiro link
+— soap and EdP are distinct formats of one scent); One Shot EdT 0
+product rows (16 "one shot" hits are all notes-field generic phrase).
+Catalog consequence: under the N-uses bar, NO fragrance-format entry is
+owed for any of the 10 on dataset presence alone — but the Kathmandu EdP
+entry is already owed per the (926) name-collision ruling, and the
+Assoluto/diVino/Vecchia Torino fragrance entries are watch items, not
+queue items. Never create them on a bare scent string: a bare
+"Kathmandu"/"diVino"/"Assoluto" string is the shaving line unless the
+poster says EdP/EdT/sample.
+
+NAME COLLISIONS FOUND IN THE CENSUS [catalog]:
+- TFS PantaRei (AS) vs "Panta Rei" the artisan soap/AS brand
+  (Gattopardo, Ibla, Tabacum — 35 field rows, vigilantesd /
+  TheStallionPartThree / Enndeegee / Admirable_Record8483, 2019–2026;
+  plus "Panta Rei Wildebeest" BRUSHES, money_minnow 2017). TFS PantaRei
+  has ZERO genuine dataset rows. Never fold across; the TFS entry, if
+  ever created, is the AS only. New lead (936).
+- "Fenomeno" dataset rows (40) are "Fenomeno Shave – Pilgrim" SOAP
+  (wyze0ne ×31 et al., 2020) — a different brand, not TFS B.F.F.
+  Fenomeno. TFS Fenomeno has zero rows.
+- "Rasage Traditionnel" rows (6) are "E&S Rasage Traditionnel –
+  Solstice" SOAP (worbx ×3, 2022) — not TFS. TFS Rasage Traditionnel AS
+  has zero rows.
+- "One Shot" rows are generic notes text, not the TFS EdT.
+- "Hercules" rows (84) are the username HerculesRockefeller, not the
+  TFS AS. TFS Hercules AS has zero rows.
+- "Figaro Monsieur" rows (366) are overwhelmingly MilMil76 Figaro
+  Monsieur soap — the TFS Figaro Monsieur AS (and Ambra/Bluice) need
+  field-scoped separation before any fold; the 2016 B&B note (Figaro
+  Monsieur "Gold" made for MilMil76 by TFS) means TFS-made ≠ TFS-branded
+  here. Do not fold MilMil76 Figaro rows into TFS entries.
+
+OTHER CENSUS NOTES [catalog]:
+- Shave & Roses: 21 soap rows (Teufelskraft ×13 et al., 2020–2021) —
+  TFS "Shave & Roses" Rosehip shaving SOAP exists alongside the Dracaris
+  + Rosehip aftershaves. Soap + AS, same line.
+- Rasozero: 23 rows (2019–2021) — the three AS scents (Agrumella /
+  Barbacco / Spiffero) are confirmed as aftershaves; this partially
+  resolves backlog (c4-narrow-454): the scent axis IS the AS scent, but
+  the soap-side function variants (Pelli Delicate / Rinfrescante /
+  Protettivo) still need a label-photo mapping — lead (940).
+- Mastro Miche: 119 rows (2016–) — the TFS-made brand; Parfumo's Mastro
+  Miche + Annuendo entries are both aftershaves.
+- Bobstone, DaniDevil, PerBacchus, Il Solito Ignoto, Paolo Barrasso,
+  Uncle Walter, Il Capitano, Alluro: 0 dataset rows each.
+- Mandorlo di Sicilia: 6 rows (Aresmsu 2019, drbear92 2020).
+- Anniversary Italian Fern: 2 rows (Guitarslinger1817 2019, ischiapp
+  2020).
+- Farinik: 1 row (tim33z 2020). Granducato Toscano: 19 rows (12
+  anchovie7468 2024–2025 per the earlier note; this census's 19 includes
+  notes mentions).
+
+PARFUMO DATA-QUALITY FLAGS [catalog]:
+- B.F.F. Fenomeno's image is a Kathmandu EdP reuse (md5-identical) —
+  Parfumo images are not always per-entry; a bottle photo proves a
+  format only when the image is that entry's own.
+- Parfumo's "Popular by Tcheon Fung Sing" sidebar shows only 21 of 53;
+  the full list needs pagination (3 pages × 20). Any "Parfumo knows N
+  perfumes" audit must page through, not trust the sidebar.
+- Parfumo lists "Assoluto 72 Primavere" as THREE entries (EdP + EdT +
+  Dopobarba) — the only TFS scent with all three concentrations on
+  Parfumo; Kathmandu has two (EdP + Dopobarba), Vecchia Torino two
+  (EdC + Dopobarba).
+
+WATCHES (vs 2026-12-19 ~01:06 feeds):
+- (478) B&M NO CHANGE — 90 products / 45 any-avail, zero flips;
+  Ubrique Aftershave Splash AVAILABLE $24.99; Spice + Seville splashes
+  sold out; Lavanille sample available:true.
+- (756) Stirling NO CHANGE — 850 products / 823 any-avail, zero flips;
+  Goron Spice bath + Rejuvenation bath still sold out; Liguria bath
+  still out; Peffercorn all in stock (bath in stock, unlike the other
+  three). Shave soaps/splashes/balms/EdTs all in stock for the four
+  tracked scents.
+- (e) CL NO CHANGE — 12 products, same four "To Be Discontinued"
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle),
+  all variants available:true; stall ~8+ weeks.
+
+DATASET: no new pull (2026 file 18,884 rows, max 2026-12-17).

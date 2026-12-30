@@ -1,0 +1,75 @@
+# Evidence note — Run 2026-12-27 ~11:06 CST — (1163) TFS Nasa Marte SOAP entry evidence
+
+## Thread
+Backlog (1163): the verified TFS Nasa Marte SOAP entry has zero genuine dataset
+soap rows — what evidence does it rest on?
+
+## Catalog read (live DB catalog/catalog.db, 38,938 entries)
+- `soap/tcheon-fung-sing-nasa-marte` — verified, brand Tcheon Fung Sing,
+  product "Nasa Marte", aliases: "Tcheon Fung Sing Nasa Marte", "TFS Nasa
+  Marte", "Tcheon Fung Sing - NASA Marte". Attestation: uses 0, authors 0.
+  Evidence: ONE item — type "store", url
+  https://www.dambiro.de/Tcheon-Fung-Sing-Nasa-Rasierseife-Marte-125-ml,
+  shows "Retailer product page: 'Tcheon Fung Sing Nasa Rasierseife Marte
+  125 ml' (dambiro.de, fetched 2026-12-03); Nasa is the TFS planetary line
+  (Marte/Saturno)".
+  Decision: "2026-12-03: verified entry created by validator (opportunistic
+  enrichment) on retailer listing evidence while researching Q010798."
+  Match notes: "Opportunistic enrichment 2026-12-03: retailer listing found
+  while validating Q010798 aftershave; no dataset soap strings yet."
+- `aftershave/tcheon-fung-sing-nasa-marte` — verified, attestation 6 uses /
+  1 author (Environmental-Gap380, 2024). Evidence: set-cross-validation from
+  the soap sibling (same dambiro URL). Decision 2026-12-03: promoted from
+  unverified by validator via set cross-validation from verified soap
+  sibling. Match notes: promoted from unverified Q010798+Q022619.
+
+## Live re-verification this run (curl, Firefox UA)
+- dambiro.de Marte page: HTTP 200, 935,565 bytes. og:title "Tcheon Fung Sing
+  Nasa Rasierseife Marte 125 ml"; og:description "Hergestellt mit der
+  innovativen Formel auf Basis von Cannabis und Calamin, einem natürlichen
+  Ton, der …" — the listing is live and genuine. Saved: dambiro_marte.html.
+- BONUS: dambiro.de Saturno page (guessed URL pattern): HTTP 200, 922,789
+  bytes. og:title "Tcheon Fung Sing Nasa Rasierseife Saturno 125 ml"; same
+  cannabis + calamine formula description. Saved: dambiro_saturno.html.
+  Saturno soap is a live retail product with NO catalog entry (the 03:06 run
+  recorded only that Saturno ≠ Marte as a scent) — new narrow lead (1174):
+  Saturno soap entry owed on retail evidence (validator call).
+
+## Verdict
+(1163) RESOLVED. The zero-row verified Marte SOAP entry is legitimate: it
+rests on a genuine live retailer listing (dambiro.de), created by validator
+opportunistic enrichment 2026-12-03, not on dataset strings. The AS entry
+rests on set-cross-validation from that soap sibling. No catalog problem;
+no correction needed. The 03:06 run's "zero genuine dataset soap rows"
+stands as a fact about the dataset, not a defect in the entry.
+
+## Watches (this run)
+- Fetch: c1163_fetch_watches.py (urllib + Firefox UA + Referer, curl fallback).
+  B&M 98 products, CL 12, WWBW 118 — all urllib first try.
+  Stirling: urllib IncompleteRead (128,562 bytes) + curl 403 Cloudflare
+  challenge page — NOT a delist; st_p1.json in watches/ is the challenge
+  page, NOT a feed. Last-good feed c1137 (250/240/238).
+- Watchdiff vs 09:06 (c389b) feeds: c1163_watchdiff.py/.txt.
+  (478) B&M 98/58/56, ZERO flips (Spice splash out $24.99; Seville splash
+  out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime
+  Platinum (10) out $1.49; Lavanille sample in $3.99); shared updated_at
+  2026-12-27T12:08:18-05:00.
+  (e) CL 12 products, ZERO flips — same four TBD titles, all available:true,
+  $70/2 oz.
+  WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (1155) B&M .js re-sweep: c1163_bm_js_resweep_curl.py/.txt/.json, 16 targets,
+  0 fails, none qty>0. Deepenings vs 09:06: Seville soap −5 → −6, Bay Rum
+  −5 → −6, First Snow −5 → −6, 42 LE −2 → −4, Waves −1 → −2, Leviathan soap
+  −2 → −4, Cheshire 0 → −2; Fougère Gothique −5, Spice −3, Ubrique −5,
+  Sunny Lane soap −3; package protection Tier 3 −1151 unchanged. Orders keep
+  landing against zero stock — live backorder flow.
+  NOTE: the resweep script compares against the 05:06 c389 baseline file and
+  writes its JSON as c1161_bm_js_resweep.json (stale filename in the copied
+  script); the .txt in this dir is the authoritative per-target output.
+- (1092) LG 2026 winner NOT rechecked (checked 09:06 today — still Episode 4).
+- (479)/(471) NOT rechecked (dataset unchanged since the 03:06 recheck —
+  242,991 rows, max 2026-12-20; no new rows can exist).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.

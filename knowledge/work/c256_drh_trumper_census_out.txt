@@ -1,0 +1,189 @@
+rows: 241569 max thread_date: 2026-11-21
+
+DRH/Trumper soap-field rows: 696
+
+=== DRH Almond (catalog soap=True cream=False): 25 rows ===
+  'soap'-worded: 6 | 'cream'-worded: 7 | bare/neither: 12 | both words: 0
+  'soap' authors: {'beslayed': 2, 'sgrdddy': 2, 'namziah': 1, 'dpunkadellic': 1}
+  'soap' years: {'2016': 2, '2020': 3, '2023': 1}
+  'soap' strings:
+    1x 'D.R. Harris almond hard soap'
+    1x 'DR Harris Almond hard soap'
+    1x 'DR Harris** Hard Soap - **Almond | Got this to a great consistency.  It is a beautifully elastic soap when I get it watered the way I like it.'
+    1x 'DR Harris** Hard Soap - **Almond | Lather was slick and performed really well.'
+    1x '[D.R. Harris - Almond - Soap](https://trythatsoap.com/collection/258/?product_type=soap)'
+    1x 'D.R. Harris - Almond - Soap'
+  'soap' TTS vs plain: 1 TTS / 5 plain
+  'cream' authors: {'MrLamper1': 3, 'Semaj3000': 2, 'BVsaPike': 1, 'WegianWarrior': 1}
+
+=== DRH Arlington (catalog soap=True cream=False): 203 rows ===
+  'soap'-worded: 33 | 'cream'-worded: 26 | bare/neither: 144 | both words: 0
+  'soap' authors: {'iamsms': 9, 'CosmoBarber': 6, 'VisceralWatch': 5, 'BossHoggins10': 4, '[deleted]': 2, 'OrganMeat': 2, 'Boar_is_better': 1, 'Hyvasuomi79': 1, 'wonkynerddude': 1, 'Dganjo': 1, 'Gaidin23': 1}
+  'soap' years: {'2017': 2, '2018': 1, '2019': 2, '2020': 4, '2021': 12, '2022': 7, '2024': 1, '2025': 3, '2026': 1}
+  'soap' strings:
+    22x '[D.R. Harris - Arlington - Soap](https://trythatsoap.com/collection/259/?product_type=soap)'
+    4x 'D.R. Harris & Co - Arlington - Soap'
+    2x 'DR Harris Arlington soap'
+    2x 'DR Harris Arlington Soap'
+    1x 'D.R. Harris Arlington | [D.R. Harris - Arlington - Soap](https://trythatsoap.com/collection/259/?product_type=soap)'
+    1x 'Dr. Harris hard soap. Arlington'
+    1x 'D.R. Harris - Arlington - Soap'
+  'soap' TTS vs plain: 22 TTS / 11 plain
+  'cream' authors: {'BourbonInExile': 12, '35048467': 3, 'pppork': 2, 'djundjila': 2, 'lopsided_louche': 1, 'CheLabani': 1, 'Boar_is_better': 1, 'Nusquam-Humanitus': 1}
+
+=== DRH Lavender (catalog soap=True cream=True): 18 rows ===
+  'soap'-worded: 4 | 'cream'-worded: 2 | bare/neither: 12 | both words: 0
+  'soap' authors: {'LOCO_X': 2, 'dpunkadellic': 1, 'georgejo314159': 1}
+  'soap' years: {'2019': 1, '2020': 1, '2023': 1, '2024': 1}
+  'soap' strings:
+    1x '[D.R. Harris - Lavender - Soap](https://trythatsoap.com/collection/260/?product_type=soap)'
+    1x '[D.R. Harris - Lavender - Soap](https://trythatsoap.com/collection/260/?product_type=soap) | The D.R. Harris lavender soap is a tricky bitch to lather.  It is light, airy, and can take a lot of water and still dry out.  That’s why it’s a difficult soap to work with, it can be well hydrated, but appear dry, which is misleading for noobs.  You need experience with this soap so it doesn’t punk you.  I aint no punk, though.  Today’s lather was slick with amazing residual slickness.  Not much in terms of Post Shave.  The lavender scent is very light and subtle,  Its like a powdery lavender. its nice but almost undetectable when lathering.'
+    1x 'Dr. Harris - Lavender - Soap'
+    1x 'D.R. Harris Lavender Shaving Soap'
+  'soap' TTS vs plain: 2 TTS / 2 plain
+  'cream' authors: {'dpunkadellic': 1, 'GaryG7': 1}
+
+=== DRH Marlborough (catalog soap=True cream=False): 51 rows ===
+  'soap'-worded: 16 | 'cream'-worded: 6 | bare/neither: 29 | both words: 0
+  'soap' authors: {'loudmusicboy': 12, 'sgrdddy': 2, 'darkfox45': 1, 'Gaidin23': 1}
+  'soap' years: {'2017': 1, '2019': 1, '2021': 1, '2022': 7, '2023': 5, '2024': 1}
+  'soap' strings:
+    8x '[D.R. Harris - Marlborough - Soap](https://trythatsoap.com/collection/261/?product_type=soap)'
+    4x 'D. R. Harris - Marlborough Soap'
+    1x 'DR Harris** Hard Soap - **Marlborough | I ended up with a perfect lather, at least to me.  It gave excellent glide and slickness, with just enough cushion.'
+    1x 'DR Harris** Hard Soap - **Marlborough'
+    1x 'D. R. Harris - Marlborough Soap Stick'
+    1x 'D.R. Harris - Marlborough - Soap Stick'
+  'soap' TTS vs plain: 8 TTS / 8 plain
+  'cream' authors: {'redwingzfandave': 2, 'ShavingInCT': 1, '35048467': 1, 'OutlawDan86': 1, 'Gerry7070': 1}
+
+=== DRH Rose (catalog soap=False cream=True): 14 rows ===
+  'soap'-worded: 0 | 'cream'-worded: 8 | bare/neither: 6 | both words: 0
+  'cream' authors: {'Newtothethis': 3, 'chill31613': 1, 'Jimtasticness': 1, 'k33lBo55a': 1, 'Mr_OneMoreTime': 1, 'socialkittielynx': 1}
+
+=== DRH Sandalwood (catalog soap=True cream=False): 66 rows ===
+  'soap'-worded: 21 | 'cream'-worded: 9 | bare/neither: 37 | both words: 1
+  'soap' authors: {'35048467': 9, 'youarebreakingthings': 5, 'ACMEanvils': 3, 'purple_ombudsman': 1, 'sublingual': 1, 'FireDragonMonkey': 1, 'Gaidin23': 1}
+  'soap' years: {'2017': 3, '2018': 1, '2019': 4, '2022': 1, '2023': 2, '2024': 5, '2025': 3, '2026': 2}
+  'soap' strings:
+    11x 'D.R. Harris - Sandalwood - Soap'
+    3x 'DR Harris Sandalwood soap'
+    1x 'DR Harris Sandalwood shaving soap'
+    1x 'DR Harris sandalwood soap'
+    1x 'D R Harris Sandalwood soap stick'
+    1x 'D.R. Harris Sandalwood | [D.R. Harris - Sandalwood - Soap](https://trythatsoap.com/collection/263/?product_type=soap)'
+    1x '[D.R. Harris - Sandalwood - Soap](https://trythatsoap.com/collection/263/?product_type=soap)'
+    1x 'DR Harris - Sandalwood - Cream - Soap'
+    1x "D.R. Harris Sandalwood Stick | The stick is similar to a glue stick with the twist up bottom and cap, and quite compact at only 40g of soap (barely larger than a standard sized glue stick). The twist mechanism is extremely stiff and also doesn't seem to want to retract; the cap threads also appear to have gotten slightly cross-threaded (or not properly aligned) so it doesn't close perfectly flush. But for now it seems to work sufficiently well and I think it's a better type of stick for travel purposes than the type that's just wrapped in foil with a cover. The scent is very powdery and honestly I wouldn't consider it distinctly masculine or feminine, but could pass for either. Normally I'm not a fan of powdery scents, but this scent isn't very strong at all so it didn't bother me; and despite being a faint scent it lingers for a bit after rinsing off the shave. Surprisingly a little bit of the scent poked through the stronger smelling balm I used after!"
+  'soap' TTS vs plain: 1 TTS / 20 plain
+  'cream' authors: {'35048467': 3, 'sublingual': 2, 'phillylaw': 1, 'youarebreakingthings': 1, 'rDuck85': 1, 'hop_now': 1}
+
+=== DRH Twenty Nine (catalog soap=True cream=False): 24 rows ===
+  'soap'-worded: 6 | 'cream'-worded: 18 | bare/neither: 0 | both words: 0
+  'soap' authors: {'FireDragonMonkey': 6}
+  'soap' years: {'2024': 6}
+  'soap' strings:
+    6x 'D.R. Harris - Twenty Nine - Soap'
+  'soap' TTS vs plain: 0 TTS / 6 plain
+  'cream' authors: {'FireDragonMonkey': 16, 'Misplaced_Texan': 1, 'djundjila': 1}
+
+=== DRH Windsor (catalog soap=True cream=False): 152 rows ===
+  'soap'-worded: 36 | 'cream'-worded: 22 | bare/neither: 94 | both words: 0
+  'soap' authors: {'gorgbob': 18, 'snoo-ting': 8, 'loudmusicboy': 3, 'urfrendlipiro': 2, 'beslayed': 1, 'ACMEanvils': 1, 'MalthusTheShaver': 1, '73rasty': 1, 'Gaidin23': 1}
+  'soap' years: {'2016': 1, '2017': 2, '2018': 1, '2019': 1, '2021': 1, '2022': 8, '2023': 10, '2024': 4, '2026': 8}
+  'soap' strings:
+    18x 'D.R.Harris - Windsor - Soap'
+    9x 'D.R. Harris - Windsor - Soap'
+    4x '[D.R. Harris - Windsor - Soap](https://trythatsoap.com/collection/262/?product_type=soap)'
+    1x 'DR Harris Windsor thrice milled hard soap'
+    1x '[D.R. Harris - Windsor - Soap](https://trythatsoap.com/collection/262/?product_type=soap) | 1'
+    1x 'DR Harris Windsor soap'
+    1x 'DR Harris (Estd 1790) Windsor tallow soap | Erm. The FAYS score is about an 80, meaning the soap desperately needs a post shave to keep me from face ache. Actually, this is much better than the other British stuff I’ve used. However, there is a lot of blade feel during use even after extensive lather building on the face, and a lot of stubble left afterwards. Due to the formula or my easing off on the shave due to blade feel? Not sure and not really caring – the alleged vetiver based scent is mild and dull. The packaging is nice, the smell is probably appealing for those of you who like mild scents, and the performance was worlds better than Proraso or TOBS. But this soap will not be featured in my lineup again.'
+    1x 'D.R. Harris Windsor hard soap'
+  'soap' TTS vs plain: 5 TTS / 31 plain
+  'cream' authors: {'MrLamper1': 4, 'ischiapp': 3, 'Semaj3000': 3, 'starvinghippo': 2, 'Madflava81': 2, 'nonsenseofsight': 2, '35048467': 2, 'BillHosler': 1}
+
+=== GFT Coconut (catalog soap=False cream=True): 13 rows ===
+  'soap'-worded: 1 | 'cream'-worded: 4 | bare/neither: 8 | both words: 0
+  'soap' authors: {'XSATC': 1}
+  'soap' years: {'2018': 1}
+  'soap' strings:
+    1x 'Geo F Trumper Coconut Oil Shave Soap'
+  'soap' TTS vs plain: 0 TTS / 1 plain
+  'cream' authors: {'_drc': 1, 'iamhonestlylying': 1, 'Lyolyo': 1, 'BatmanBrady': 1}
+
+=== GFT Eucris (catalog soap=True cream=True): 14 rows ===
+  'soap'-worded: 0 | 'cream'-worded: 6 | bare/neither: 8 | both words: 0
+  'cream' authors: {'USS-SpongeBob': 3, 'fuckchalzone': 1, 'Scorpio93x': 1, 'solongamerica': 1}
+
+=== GFT Limes (catalog soap=False cream=True): 35 rows ===
+  'soap'-worded: 9 | 'cream'-worded: 22 | bare/neither: 4 | both words: 0
+  'soap' authors: {'ChangoBat': 8, 'Jdoki': 1}
+  'soap' years: {'2018': 4, '2019': 2, '2020': 2, '2021': 1}
+  'soap' strings:
+    3x 'Geo F Trumper Extract of Limes Shaving Soap in Wooden Bowl'
+    1x 'Geo F Trumper - Extract of Limes Shaving Soap in Wooden Bowl'
+    1x 'Geo F Trumper Extract of Limes Hard Shaving Soap'
+    1x 'Geo F Trumper - Extract of Limes Shaving Soap in Wooden Bowl | Geo F Trumper - Extract of Limes Shaving Soap in Wooden Bowl'
+    1x 'Geo F Trumper - Extract of Limes - Soap'
+    1x 'Geo F Trumper, Extract of Limes - Soap'
+    1x '[Geo. F. Trumper - Extract of Limes - Soap](https://trythatsoap.com/collection/2384/?product_type=soap)'
+  'soap' TTS vs plain: 1 TTS / 8 plain
+  'cream' authors: {'35048467': 15, 'Tetriside': 3, 'reguyw_nothingtolose': 1, 'MadDingersYo': 1, 'SwampFoxer': 1, 'squid_monk': 1}
+
+=== GFT Rose (catalog soap=True cream=True): 29 rows ===
+  'soap'-worded: 5 | 'cream'-worded: 13 | bare/neither: 12 | both words: 1
+  'soap' authors: {'gosutoneko': 2, 'assistantpigkeeper': 1, 'reddeckwinning': 1, 'Violanza': 1}
+  'soap' years: {'2016': 1, '2020': 1, '2021': 1, '2022': 1, '2026': 1}
+  'soap' strings:
+    1x 'Geo F. Trumpers Rose (old formula soap) | 17, unique AS: 17, unique makers: 17'
+    1x 'Geo F. Trump - St. James of London - Rose Shaving Cream | Geo F. Trumper; St. James of London Rose Cream.  I got this sample from a vendor at some point, honestly never thought I’d use it.  But the cream challenge was the right excuse so I took a spoon and somehow got this stiff stuff out of its container and into my lather bowl.  Usually for a cream I’d just face lather, but figured what the hell.  Honestly, other than the Rose scent which isn’t for me, this cream provided an excellent lather.  Dense, peaky, and well, creamy, it looked good to me.  It never took on the hyper-slick properties of an artisan soap (as expected), but that’s fine because it protected my skin.  I’m going to buy another one from them at some point with a smell I care for and it will become one of my road warriors if I get to travel again. | 4/29.'
+    1x 'Geo. F. Trumper - Rose Shaving Soap in a bowl'
+    1x 'Geo. F. Trumper - Rose shave soap in a bowl'
+    1x "Geo F. Trumper's Rose Shaving Soap Puck"
+  'soap' TTS vs plain: 0 TTS / 5 plain
+  'cream' authors: {'Kammander-Kim': 2, 'chronnoisseur42O': 2, 'socialkittielynx': 2, 'Khalypso': 1, '35048467': 1, 'SeeREd23': 1, 'reddeckwinning': 1, 'Senior_Economics_122': 1}
+
+=== GFT Sandalwood (catalog soap=False cream=True): 19 rows ===
+  'soap'-worded: 2 | 'cream'-worded: 9 | bare/neither: 8 | both words: 0
+  'soap' authors: {'kaesees': 2}
+  'soap' years: {'2020': 2}
+  'soap' strings:
+    1x 'George F. Trumper sandalwood (hard soap)'
+    1x 'George F. Trumper sandalwood hard soap'
+  'soap' TTS vs plain: 0 TTS / 2 plain
+  'cream' authors: {'partyman97_3': 4, '35048467': 3, 'Briliant-Idiot': 1, 'B_S80': 1}
+
+=== GFT Spanish Leather (catalog soap=False cream=True): 27 rows ===
+  'soap'-worded: 1 | 'cream'-worded: 17 | bare/neither: 9 | both words: 0
+  'soap' authors: {'Ramjet615': 1}
+  'soap' years: {'2023': 1}
+  'soap' strings:
+    1x 'Geo. F. Trumper - Spanish Leather  - Soap'
+  'soap' TTS vs plain: 0 TTS / 1 plain
+  'cream' authors: {'BourbonInExile': 8, 'ACMEanvils': 2, 'Just_Bit2698': 2, 'enormoshob': 1, 'boreonthefloor': 1, 'ginopono': 1, 'BVsaPike': 1, 'DealeyLama': 1}
+
+=== GFT Violet (catalog soap=True cream=False): 6 rows ===
+  'soap'-worded: 0 | 'cream'-worded: 4 | bare/neither: 2 | both words: 0
+  'cream' authors: {'35048467': 2, 'beslayed': 1, 'OutlawDan86': 1}
+
+=== Cream-only scents: 'soap'-worded authors ===
+authors: ['ChangoBat', 'Jdoki', 'Ramjet615', 'XSATC', 'kaesees']
+overlap with Moon Soaps plain-'soap' author set: []
+
+=== Per-scent author overlap: same author uses BOTH 'soap' and 'cream' ===
+  DRH Almond: soap-authors=4 cream-authors=4 both=[]
+  DRH Arlington: soap-authors=11 cream-authors=11 both=['Boar_is_better']
+  DRH Lavender: soap-authors=3 cream-authors=2 both=['dpunkadellic']
+  DRH Marlborough: soap-authors=4 cream-authors=5 both=[]
+  DRH Rose: soap-authors=0 cream-authors=6 both=[]
+  DRH Sandalwood: soap-authors=7 cream-authors=6 both=['35048467', 'sublingual', 'youarebreakingthings']
+  DRH Twenty Nine: soap-authors=1 cream-authors=3 both=['FireDragonMonkey']
+  DRH Windsor: soap-authors=9 cream-authors=11 both=[]
+  GFT Coconut: soap-authors=1 cream-authors=4 both=[]
+  GFT Eucris: soap-authors=0 cream-authors=4 both=[]
+  GFT Limes: soap-authors=2 cream-authors=6 both=[]
+  GFT Rose: soap-authors=4 cream-authors=10 both=['reddeckwinning']
+  GFT Sandalwood: soap-authors=1 cream-authors=4 both=[]
+  GFT Spanish Leather: soap-authors=1 cream-authors=8 both=[]
+  GFT Violet: soap-authors=0 cream-authors=3 both=[]

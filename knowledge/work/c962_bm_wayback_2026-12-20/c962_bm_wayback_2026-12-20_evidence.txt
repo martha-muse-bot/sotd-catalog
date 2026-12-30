@@ -1,0 +1,113 @@
+# Run 2026-12-20 ~10:06 EST — (960) RESOLVED: Wayback latest capture of barristermann.com is 2024-05-23 (403); (958)/(959) rechecked; Stirling three flips
+
+Thread pulled: backlog (960) Wayback latest-capture recheck for barristermann.com
+(IA was 503 at the 06:06 run), plus (958) alias-return watch and (959) clientHold
+cause/date recheck, plus standing store watches (478)/(756)/(e)/(844)/(849)/(846)/
+(919)/(925)/(840).
+
+## (960) RESOLVED — latest Wayback capture: 2024-05-23 07:30:38, status 403 [catalog]
+
+- CDX all-time homepage query (url=barristermann.com, output=json, limit=500,
+  fl=timestamp,original,statuscode,digest; HTTP 200): exactly FOUR captures EVER,
+  all May 22–23, 2024, ALL status 403 (bot-blocked):
+  - 20240522012611 https://www.barristermann.com/ 403
+  - 20240522012931 http://www.barristermann.com/ 403
+  - 20240523072400 http://barristermann.com/ 403
+  - 20240523073038 https://barristermann.com/ 403  <-- LATEST
+- CDX from=2026 homepage query: HTTP 200, `[]` — zero 2026 captures.
+- CDX wildcard 2026 (url=barristermann.com*): attempt 1 HTTP 503 (IA "Temporarily
+  Offline" page, 11,832 bytes — IA flapping again this run); attempt 2 HTTP 200,
+  `[]` — zero captures of ANY barristermann.com URL in 2026.
+- The first probe query this run (limit=1, no from) returned the EARLIEST capture
+  (2024-05-22), confirming CDX returns chronological order.
+- Consequence: the Wayback route for the clientHold application date is DEAD — no
+  capture exists anywhere near Dec 2026, so nothing can bracket the hold beyond
+  the fetch record (live 2026-12-20 00:06 EST, dead by ~02:06 EST). The
+  (957) bracket stands as the only dating. Do NOT cite any Wayback date for the
+  alias death.
+- IA status this run: intermittently offline — probe 200, one query 503, retry 200.
+  The 06:06 "IA down" reading was a flap, not a sustained outage.
+- For contrast, barristerandmann.com homepage CDX from=2026: 6 captures, latest
+  2026-08-12 02:04:10 (200). No captures after Aug 2026 for the homepage either.
+
+## (958) alias-return watch — NO RETURN; (959) clientHold cause/date — STILL OPEN
+
+- Google Public DNS API (2026-12-20 ~10:07 EST): barristermann.com A and NS both
+  Status 3 (NXDOMAIN), .com TLD SOA in authority — still DNS-dead globally.
+- RDAP recheck via rdap.org proxy (direct Verisign RDAP returned empty reply on
+  3 attempts this run — see method note): barristermann.com status UNCHANGED:
+  clientDeleteProhibited + clientHold + clientTransferProhibited; registrar
+  Squarespace Domains II LLC; Google Domains nameservers NS-CLOUD-B1..B4;
+  registered 2024-05-21T23:51:29Z, expires 2027-05-21T23:51:29Z; last changed
+  2026-05-07T07:56:54Z; RDAP database updated 2026-12-20T15:10:23Z. NO
+  status-change event — the hold's application date and cause remain unpinned.
+  (959) stays open; the remaining route is WHOIS history (paid) or a future
+  RDAP recheck if a status-change event ever appears.
+- NEW PIN — barristerandmann.com RDAP (Verisign, HTTP 200 this run):
+  registered 2013-01-13T00:41:01Z, expires 2028-01-13T00:41:01Z, registrar
+  NameCheap, Inc., status clientTransferProhibited only (healthy); LAST CHANGED
+  2026-12-14T06:18:24Z. The canonical domain's registration was touched six days
+  before the alias died — plausibly the DNS cutover to the canonical domain, but
+  RDAP shows no change detail. NEW NARROW LEAD (962): what changed 2026-12-14
+  (WHOIS history / nameserver history; low priority, the store is live either way).
+
+## Method notes
+
+- Direct https://rdap.verisign.com/com/v1/domain/barristermann.com returns an
+  empty reply (curl exit 52) on 3 attempts across two runs, while the same
+  endpoint serves barristerandmann.com fine and rdap.org's proxy returns the
+  barristermann.com record. The 06:06 run got a full direct response — the
+  failure is flapping/transport, not the domain's state. Use rdap.org as the
+  fallback route for held domains.
+- The sandbox sinkhole address proves nothing (CL/Stirling resolve adjacent and
+  fetch fine); B&M's alias death is established by Google DNS NXDOMAIN + RDAP
+  clientHold, not by the sandbox.
+- CDX limit=1 without `from` returns the EARLIEST capture, not the latest —
+  always query with a from/limit window and take the last row for "latest".
+
+## Standing watches — diff vs 08:06 feeds (c961)
+
+- (478) B&M (canonical barristerandmann.com): NO CHANGE — 90 products, 45
+  any-avail, 43 all-avail, zero added/removed/flips. Ubrique splash AVAILABLE
+  $24.99; Spice splash + Seville splash sold out ($24.99 each, variants
+  available:false).
+- (756) Stirling: THREE FLIPS since 08:06 — any-avail 822→819, all-avail
+  808→805, zero added/removed:
+  - arkadia-solid-cologne (Arkadia - Solid Cologne Tin): True → False
+  - sandpiper-post-shave-balm (Sandpiper - Post-Shave Balm): True → False
+  - scots-pine-sheep-bath-soap (Scots Pine Sheep - Bath Soap): True → False
+  All three are routine sell-outs (Arkadia solid cologne is already in the
+  discontinued-tagged set). Goron Spice: soap/splash/EdT/balm in stock
+  ($10.15/$10.15/$25.15/$8.95), bath soap sold out ($4.35). BF2026 bath
+  sell-through unchanged: out — Liguria, Goron Spice, Yue, Rejuvenation,
+  Senescence; in — Verbena, Peffercorn, Mellon, Brutish. Discontinued-tagged
+  count 8 (arkadia/campania/dunshire/eggnog splash/eggnog soap/ozark-mountain/
+  the-fresher solid colognes + agar shave soap) — same set as before.
+- (e) CL Parfums: NO CHANGE — 12 products, same four TBD titles (Admiral, Envoi,
+  Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz
+  (samples $4); Confluence $75/60 mL, La Petite Prairie $75. Stall ~8+ weeks.
+- (844) Eggnog splash + soap still AVAILABLE.
+- (849) SB-129 EdT live + available ($27.95/$5.20); soap + splash still delisted.
+- (846) Scent Descriptions visible text byte-identical (45,281 chars; still
+  "Last Updated: 11/14/2025").
+- (919) 5.11 soap OutOfStock (date_upd 2026-12-11), AS InStock (2026-12-17).
+  (925) 75th AS OutOfStock (2026-08-13), soap InStock (2026-10-01). No change.
+- (840) Northumbria/Lampasas still ABSENT from the live store — no re-list.
+
+## Dataset
+
+No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+TFS first-use watches (471)/(479) stand on the Dec 18 census.
+
+## Files
+
+- Evidence note: this file.
+- CDX/RDAP: knowledge/work/c962_bm_wayback_2026-12-20/cdx/ (ia_probe.json,
+  cdx_barristermann_home_all.json, cdx_barristermann_home_2026.json,
+  cdx_barristermann_2026.json [503 page], cdx_barristermann_wild_2026.json,
+  cdx_barristerandmann_2026.json, rdap_barristerandmann.json,
+  rdap_barristermann_org.json; rdap_barristermann.json absent — direct
+  Verisign fetch failed, empty reply).
+- Watchdiff: knowledge/work/c962_bm_wayback_2026-12-20/c962_watchdiff_2026-12-20.py
+  (+ output .txt); raw feeds knowledge/work/c962_bm_wayback_2026-12-20/watches/
+  (bm/cl/st p1–p4/scent_desc.html/tfs511/tfs75 pages).

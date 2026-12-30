@@ -1,0 +1,158 @@
+# Evidence note — Run 2026-12-29 ~07:06 CST
+## Thread: (1244) "ORIGIN" as an Oumo knot line — RESOLVED; (1245) Epoch-2 size-label discrepancy — RESOLVED
+
+## (1244) ORIGIN — what it is (ESTABLISHED)
+ORIGIN is Oumo's collectible-grade luxury badger knot — the pinnacle of the
+finest two-band line. Maker-side sources, all live-read 2026-12-29:
+
+1. Live store listing (products.json, fetched 2026-12-29 ~07:10 CST, saved
+   oumo_products_p1..p4.json in this dir):
+   - Title: "Origin（Pre-order） - Collectible Grade luxury badger knot"
+   - Handle: origin-collectible-grade-luxury-badger-knot
+   - Created 2023-08-30T20:13:58-07:00; updated 2026-12-29T03:07:35-08:00
+     (shared bulk-touch timestamp across the feed)
+   - 20 variants, ALL available: 21/23/25/27/29mm x Bulb/Fan x SHD/Ex,
+     $334.50–$615.50 (21 SHD $334.50; 29 Ex $615.50)
+   - Body copy (verbatim, key lines):
+     "Origin: The Pinnacle of Badger Craftsmanship"
+     "True to its name, Origin embodies the purest expression of
+     traditional brushmaking - a homage to ancestral wisdom preserved
+     through generations of master artisans."
+     "300:1 Material Ratio : 300kg raw materials yield a single knot"
+     "8-10 Hour Manual Screening : Per-knot curation by master artisans"
+     "4-Stage Preservation Process : Zero-compromise hair integrity
+     protection"
+     "Longest intact hair tips in badger history"
+     "Distinctive charcoal-to-ivory gradient banding"
+     "Signature gray transition band - exclusive to Origin"
+     "Limited Allocation Protocol ... Oversubscribed orders refunded
+     chronologically ... 20-35 working days from reservation to delivery"
+2. ZhuQue listing body copy (same feed): "ZHUQUE will mark the culmination
+   of the undyed two-band shaving knot, much like how the Origin shaving
+   knot represents the pinnacle of the finest two-band." + "Like Origin,
+   ZHUQUE uses raw materials with an annual output of less than 2
+   kilograms, making it extremely scarce."
+3. Epoch-2 listing body copy (same feed): "Epoch-2 stands proudly alongside
+   ORIGIN, ZHUQUE, and Tyrant as a pillar of the OUMO luxury matrix."
+4. Maker blog "Badger Tales & The Rationale Behind OUMO Specs"
+   (oumoshavingbrush.com/blogs/carry-says/badger-tales-the-rationale-behind-oumo-specs,
+   published 2026-05-03; search-result read 2026-12-29):
+   - Full knot lineup: "ACE, Manchuria, Tyrant, Zhuque, Origin, Emperor,
+     Epoch, Elixir… each tuned for specific traits"
+   - Three tiers: Daily Use = 5th, 7th, ACE, Manchuria; Luxury Collection =
+     Tyrant, Zhuque, Origin.
+   - "Zhuque and Origin are OUMO's price ceiling. Zhuque tops natural Hog
+     Badger performance; Origin tops Finest Two Band performance."
+   - "Origin marks the upper limit" of tip length (the raw-material
+     performance ceiling).
+   - Maker-quantified scores (maker claim, quote as such): "if Tyrant
+     scores 90 points overall, Origin might reach 100, Manchuria around
+     85, and Epoch perhaps 92".
+   - "ST-3 adopts the color scheme of the Origin series" (2026-06-10 post).
+5. OUMO Chronicles (maker timeline page; search-result read 2026-12-29):
+   "2023 | Collector's Odyssey — Origin Series redefined exclusivity in
+   brush craftsmanship. Limited to 50 globally annual units, these
+   museum-grade pieces using proprietary materials represent our ultimate
+   tribute to traditional artisanship."
+6. Firsthand ownership OUTSIDE the maker (B&B thread 655084, "Whispers of
+   Wood, Echoes of Metal: A Tale of Two Brushes", ~2024): poster owns an
+   Oumo Origin knot and commissioned Rudy Vey to make a Hinoki-wood /
+   Amboyna-burl handle for it ("Captivated by the luxurious Oumo Origin
+   shaving brush knot..."). Second B&B hit is the same thread quoted in
+   "On Shaving" (658099). No other forum attestation surfaced.
+7. Cerberus handle listings (29 listings, created 2026-12-23/24 — see
+   (1248)): knot options list reads "Manchuria Tyrant Origin Zhuque
+   Kirin Emperor Silk" — Origin is still an offered knot on the newest
+   Oumo Lab handles.
+
+Dataset census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20):
+- ZERO genuine "Oumo Origin" knot strings. The 1 brush-field hit for
+  origin+oumo is a false positive (hugbckt 2026 image URL containing
+  "_origin_"); the 6 all-field origin+oumo rows are all false positives
+  (image-URL "_origin_" fragments, or "Oumo" + unrelated "origin" words).
+- Catalog check: knot.json has 47 entries, only 2 Oumo (ST-1, ST-2);
+  brush.json has 58 Oumo entries, none Origin. NO Origin entry exists.
+- Verdict: knot/oumo-origin entry is OWED on maker evidence (live listing
+  + blog tier + B&B firsthand ownership), with the zero-dataset-string
+  caveat stated — validators decide whether a zero-string maker product
+  gets an entry. Bare "Origin" is a polluted token (soap scent names) —
+  never fold bare "Origin" strings; only Oumo-qualified "Origin" strings
+  fold to this knot.
+
+Maker-copy tension (LEAD 1246, not resolved): Chronicles says "Limited to
+50 globally annual units" while the ZhuQue copy says Origin raw material
+is "<2 kilograms" annual output, and the Origin listing claims a "300:1
+material ratio (300kg raw materials yield a single knot)". 300kg-per-knot
+against <2kg/yr raw cannot both be literal in the same units — at least
+one figure is marketing (sorted raw vs finished-grade material, or units
+vs kg). Do not cite any of the three numbers as the production cap
+without reconciling them.
+
+## (1245) Epoch-2 size-label discrepancy — RESOLVED (maker-side internal inconsistency)
+- Feed variants (live 2026-12-29 ~07:10): 23mm / Bulb $157.50, 25mm / Bulb
+  $179.80, 27mm / Bulb $207.90 — all sold out (available:false).
+- Feed body_html spec table (same listing, same fetch): "Specifications
+  Total Knot Height: 70mm Recommended Loft Sizes Type Size Loft Size
+  Sharp: Bulb 24mm 48mm Sharp: Bulb 26mm 50mm Sharp: Bulb 28mm 52mm"
+- So the discrepancy is INSIDE the maker's own listing, not feed-vs-page:
+  variants 23/25/27 vs spec table 24/26/28.
+- Comparison across all 28 knot-type listings in the 591-product feed:
+  Epoch-2 is the ONLY one whose spec-table sizes are each exactly +1mm vs
+  its variants with no overlap. Golden Tip's table matches its variants
+  exactly (23/25/27/29, labelled "Knot Size Shape Loft Height (mm)");
+  Silk-3, Manchuria M-10, Tyrant T-11, ST-3, Elixir-1, Kirin-2, Emperor
+  E-5/E-6/E-7, ST-1/ST-2, Rorschach, EX Density ST-1, 7th Anniversary all
+  match. Manchuria M-8 and Tyrant T-9 tables list an EXTRA 22mm row with
+  no 22mm variant (stale/extra row — different pattern, lead 1249).
+  Epoch-2 and Elixir-1 share the "Recommended Loft Sizes / Type Size Loft
+  Size / Sharp: ..." table format; Elixir-1's table MATCHES its variants
+  (23/25/27/29), so the format alone does not explain Epoch-2.
+- Most plausible reading (LEAD-level interpretation, not established): the
+  Epoch-2 table lists recommended HANDLE-OPENING sizes (24/26/28 opening
+  for 23/25/27 knots), matching Oumo's own +1mm hole convention — Element
+  handle specs read "Hole Size 23/24mm–27/28mm", and the maker's
+  performance-charts blog says "a 25mm knot is tested with a 26.5mm
+  Handle opening". But the table never labels the column as opening size
+  ("Type Size Loft Size"), so this stays an interpretation.
+- Catalog guidance: cite the VARIANT sizes (23/25/27mm) as the Epoch-2
+  knot sizes; never cite 24/26/28 as knot sizes; never cite the spec
+  table's loft numbers (48/50/52) without the size caveat. Epoch-2 is
+  sold out, so no live purchase can arbitrate it.
+- Side note: "Sharp:" in the Epoch-2/Elixir-1 tables is most plausibly a
+  mistranslation of "Shape" ("Sharp: Bulb", "Sharp: EVO Bulb") — lead
+  (1247), needs the Chinese copy to confirm.
+
+## Watches (live fetches 2026-12-29 ~07:10 CST; baselines = c1237 05:06 run)
+- Oumo feed: 591 -> 591, zero churn, zero flips. (1234)
+- B&M (478): 98 products, 55 available (first-variant), zero flips;
+  shared updated_at 2026-12-29T08:09:26-05:00 (another bulk touch).
+- CL (e): 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW: 118 products, 2 available (Bronze Spring, Gokopelli), zero flips.
+- Stirling (756): 850 products (250+250+250+100), zero flips.
+- B&M .js re-sweep (1155): 16 targets, 0 fails, ALL SAME vs 05:06 run —
+  Seville -64, Cheshire -20, First Snow -27, Spice -24, Waves -15,
+  Bay Rum -17, Fougère Gothique -36, Leviathan EdT -3, package-protection
+  Tier 5 -377; none qty>0. The rush has fully stalled this ~2h window.
+- EdT/splash price census (1223): zero store-wide price changes;
+  Leviathan EdT holds $59.99 — still a single-product rise ~27h on.
+- (1224): orderable-zero-stock still 14 (no flips, no qty>0).
+- (1220): rush at a trickle -> zero movement this window.
+- (1215): Stirling zero flips — no new sellout.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4
+  (Oct 27, 2026); web search returned no winner announcement.
+- (1230)/(1232) CDX STILL DOWN: curl HTTP 000 (exit 52, empty reply).
+- (1231)/(1240)/(1243): no new dataset pull (max 2026-12-20) — Epoch /
+  Elixir / ZhuQue / Kirin-2 / Golden Tip still zero strings.
+- (1238) Ding: no new dataset pull — cannot check yet.
+
+## Files in this dir
+- c1244_fetch.py / c1244_watchdiff.py / c1244_watchdiff.txt — live feed +
+  watch fetches and diff vs c1237
+- c1244_bm_js_resweep_curl.py / c1244_bm_js_resweep.txt / c1244_bm_js_resweep.json
+- c1244_edt_splash_prices.py / c1244_edt_splash_prices.txt
+- oumo_products_p1..p4.json — live Oumo feed 2026-12-29 ~07:10 CST
+- oumo_sitemap.xml, sitemap_*.xml (404s), carry_says_atom.xml,
+  update_log_atom.xml (404)
+- watches/bm_products.json, cl_products.json, wwbw_products.json,
+  st_p1.json … st_p4.json

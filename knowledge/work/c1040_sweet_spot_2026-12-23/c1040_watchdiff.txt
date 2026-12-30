@@ -1,0 +1,82 @@
+OK   https://barristerandmann.com/products.json?limit=250 311230
+OK   https://chatillonlux.com/products.json?limit=250 29443
+OK   https://summerbreaksoaps.com/products.json?limit=250 184255
+OK   https://stirlingsoap.com/products.json?limit=250&page=1 805056
+OK   https://stirlingsoap.com/products.json?limit=250&page=2 774243
+OK   https://stirlingsoap.com/products.json?limit=250&page=3 786690
+OK   https://stirlingsoap.com/products.json?limit=250&page=4 349122
+OK   https://gatsby.sg/product/facecare/shaving/ 31841
+OK   https://stirlingsoap.com/pages/scent-descriptions 619176
+OK   https://stonefieldshave.com/products.json?limit=250&page=1 1433457
+OK   https://stonefieldshave.com/products.json?limit=250&page=2 616532
+OK   https://touqueandtoucan.com/wp-json/wc/store/v1/products?per_page=100 68137
+OK   https://avsoapco.com/products.json?limit=250 49303
+OK   https://www.labarberiashop.com/es/jabones-afeitar/1785-jabon-de-afeitar-tfs-511-150-ml-8004214002715.html 153063
+OK   https://www.labarberiashop.com/en/pre-post-shave/1786-tfs-511-aftershave-lotion-100-ml-8004214002722.html 160095
+OK   https://www.labarberiashop.com/en/home/1132-tfs-75th-anniversary-witch-hazel-oak-shaving-soap-150-mlr-8004214001916.html 185172
+OK   https://www.labarberiashop.com/en/pre-post-shave/1133-tfs-75-anniversary-aftershave-witch-hazel-oak-100ml-8004214001923.html 147731
+
+B&M: total 90->90 any-avail 43->43 all-avail 41->41
+CL: total 12->12 any-avail 12->12 all-avail 12->12
+SBS: total 66->66 any-avail 46->46 all-avail 45->45
+Stirling p1: total 250->250 any-avail 240->240 all-avail 239->239
+Stirling p2: total 250->250 any-avail 244->244 all-avail 242->242
+Stirling p3: total 250->250 any-avail 237->237 all-avail 234->234
+Stirling p4: total 100->100 any-avail 98->98 all-avail 96->96
+--- B&M watch items ---
+  'Spice Aftershave Splash' handle=barristers-reserve-spice-aftershave-splash variants=[('Default Title', False, '24.99')]
+  'Seville Aftershave Balm' handle=seville-aftershave-balm variants=[('Default Title', True, '21.99')]
+  'Seville Aftershave Splash' handle=seville-aftershave variants=[('Default Title', False, '24.99')]
+  'Ubrique Aftershave Splash' handle=ubrique-aftershave-splash variants=[('Default Title', True, '24.99')]
+  'Shaving Soap Sample: Lavanille' handle=shaving-soap-sample-lavanille variants=[('Default Title', True, '3.99')]
+  'Dorco Prime Platinum DE Blades (10)' handle=dorco-prime-platinum-de-blades-10 variants=[('Default Title', False, '1.49')]
+--- CL TBD titles ---
+  'Admiral Eau de Toilette - To Be Discontinued' handle=admiral-eau-de-toilette variants=[('2 oz Bottle', True, '70.00'), ('2 mL Sample w/Atomizer', True, '4.00')]
+  'Envoi Eau de Toilette - To Be Discontinued' handle=envoi-eau-de-toilette variants=[('2 oz', True, '70.00'), ('2mL sample sprayer', True, '4.00')]
+  "Can't Stand the Rain Eau de Toilette - To Be Discontinued" handle=cant-stand-the-rain-eau-de-toilette variants=[('2 oz', True, '70.00'), ('2mL sample', True, '4.00')]
+  'Sunrise on LaSalle Eau de Toilette - To Be Discontinued' handle=sunrise-on-lasalle-eau-de-toilette variants=[('60 mL', True, '70.00'), ('2 mL', True, '4.00')]
+  'Confluence Eau de Toilette' handle=confluence-eau-de-toilette variants=[('60 mL Bottle', True, '75.00'), ('2 mL w/atomizer', True, '5.00')]
+  'La Petite Prairie Eau de Toilette' handle=la-petite-prairie-eau-de-toilette variants=[('2 oz', True, '75.00'), ('2 mL Sample', True, '5.00')]
+--- Stirling watch items ---
+  'Goron Spice - Shave Soap (3oz)' handle=goron-spice-shave-soap-3oz variants=[('Default Title', True, '10.15')]
+  'Goron Spice - Post-Shave Balm' handle=goron-spice-post-shave-balm variants=[('Default Title', True, '8.95')]
+  'Goron Spice - Bath Soap' handle=goron-spice-bath-soap variants=[('Default Title', False, '4.35')]
+  'Goron Spice - Aftershave Splash (2oz)' handle=goron-spice-aftershave-splash-2oz variants=[('Default Title', True, '10.15')]
+  'Goron Spice - Eau de Toilette (Cologne)' handle=goron-spice-eau-de-toilette-cologne variants=[('Default Title', True, '25.15')]
+  'Liguria - Bath Soap' handle=liguria-bath-soap variants=[('Default Title', True, '4.35')]
+  'Peffercorn - Shave Soap (3oz)' handle=peffercorn-shave-soap-3oz variants=[('Default Title', True, '10.15')]
+  'Peffercorn - Post-Shave Balm' handle=peffercorn-post-shave-balm variants=[('Default Title', True, '8.95')]
+  'Peffercorn - Bath Soap' handle=peffercorn-bath-soap variants=[('Default Title', True, '4.35')]
+  'Peffercorn - Aftershave Splash (2oz)' handle=peffercorn-aftershave-splash-2oz variants=[('Default Title', True, '10.15')]
+  'Peffercorn - Eau de Toilette (Cologne)' handle=peffercorn-eau-de-toilette-cologne variants=[('Default Title', True, '25.15')]
+  'Rejuvenation - Bath Soap' handle=rejuvenation-bath-soap variants=[('Default Title', False, '4.35')]
+  'SB-129 - Eau de Toilette (Cologne)' handle=sb-129-eau-de-toilette variants=[('Full-Size - 50ml', True, '27.95'), ('Sample - 5ml', True, '5.20')]
+  'Eggnog - Aftershave Splash' handle=eggnog-aftershave-splash variants=[('100ml Full-Size', False, '7.38'), ('100ml +Regular Menthol (+$0.50)', False, '13.77'), ('100ml +Glacial Menthol (+$0.75)', False, '14.02'), ('5ml Sample', True, '3.01')]
+  'Eggnog - Shave Soap' handle=eggnog-shave-soap variants=[('Shave Jar - 5.8oz', True, '7.47'), ('Refill Puck - 4.5oz', False, '5.97'), ('Sample Puck - 1.0oz', False, '2.25')]
+  'Christmas Eve - Body Butter' handle=christmas-eve-body-butter variants=[('Default Title', False, '11.95')]
+--- SBS ---
+SBS total 66
+--- gatsby ---
+  gatsby_shaving_2026-12-22_22.html sha=f4a7e7b5ec70980a bytes=31841
+  gatsby_shaving_2026-12-23_00.html sha=f4a7e7b5ec70980a bytes=31841
+--- Scent Descriptions ---
+  scent_desc_2026-12-22_22.html chars=45281 sha=150b29b61155d0cb
+  scent_desc_2026-12-23_00.html chars=45281 sha=150b29b61155d0cb
+--- TFS La Barberia ---
+  tfs511_soap: old=('OutOfStock', []) new=('OutOfStock', []) SAME
+  tfs511_as: old=('InStock', []) new=('InStock', []) SAME
+  tfs75_soap: old=('InStock', []) new=('InStock', []) SAME
+  tfs75_as: old=('OutOfStock', []) new=('OutOfStock', []) SAME
+--- Stone Field ---
+  22:06: total 376 touque SKUs 6 titles=['Touque and Toucan- Brûlé Aftershave Splash', 'Touque and Toucan- Caprificus Aftershave Splash', 'Touque and Toucan- Meridian Aftershave Splash', 'Touque and Toucan- Shave Soap - Brûlé', 'Touque and Toucan- Shave Soap - Caprificus', 'Touque and Toucan- Shave Soap - Meridian']
+  00:06: total 376 touque SKUs 6 titles=['Touque and Toucan- Brûlé Aftershave Splash', 'Touque and Toucan- Caprificus Aftershave Splash', 'Touque and Toucan- Meridian Aftershave Splash', 'Touque and Toucan- Shave Soap - Brûlé', 'Touque and Toucan- Shave Soap - Caprificus', 'Touque and Toucan- Shave Soap - Meridian']
+--- Touque maker site ---
+  touque_wc_2026-12-22_22.json: 12 products; Caprificus Aftershave Splash=in, Taiga Aftershave Splash=in, Plume Noire Aftershave Splash=in, Meridian Aftershave Splash=in, Limoeiro Aftershave Splash=in, Brûlé Aftershave Splash=in, Caprificus Shaving Soap=in, Plume Noire Shaving Soap=in, Meridian Shaving Soap=in, Limoeiro Shaving Soap=in, Taiga Shaving Soap=in, Brûlé Shaving Soap=in
+  touque_wc_2026-12-23_00.json: 12 products; Caprificus Aftershave Splash=in, Taiga Aftershave Splash=in, Plume Noire Aftershave Splash=in, Meridian Aftershave Splash=in, Limoeiro Aftershave Splash=in, Brûlé Aftershave Splash=in, Caprificus Shaving Soap=in, Plume Noire Shaving Soap=in, Meridian Shaving Soap=in, Limoeiro Shaving Soap=in, Taiga Shaving Soap=in, Brûlé Shaving Soap=in
+--- AVSC ---
+  AVSC total 39 any-avail 34
+    OUT: 'CATALYST FRONTIER DEODORANT'
+    OUT: 'MERIDIAN FRONTIER DEODORANT'
+    OUT: 'HEIRLOOM XL SOAP BAR'
+    OUT: 'CITADEL FRONTIER DEODORANT'
+    OUT: 'AETHERIUM XL SOAP BAR'

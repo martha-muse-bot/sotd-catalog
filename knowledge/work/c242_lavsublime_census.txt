@@ -1,0 +1,16 @@
+Lav Sublime soap-field rows: 202
+Concerto: 38 first 2016-05-10 last 2021-06-01
+Bare: 164 first 2016-06-09 last 2026-10-02
+CONCERTO-LAST ('2017-06-28', 'fitzman49', 'WK Lav Sublime Concerto')
+CONCERTO-LAST ('2017-07-07', 'Quadricwan', 'Lav Sublime Concerto')
+CONCERTO-LAST ('2018-03-06', 'Johnnedefrakroen', 'Wholly Kaw - Lav Sublime Concerto')
+CONCERTO-LAST ('2020-06-15', 'Ramjet615', '[Wholly Kaw - Lav Sublime Concerto - Soap](https://trythatsoap.com/collection/253/?product_type=soap)')
+CONCERTO-LAST ('2021-06-01', 'Ramjet615', '[Wholly Kaw - Lav Sublime Concerto - Soap](https://trythatsoap.com/collection/253/?product_type=soap)')
+BARE-FIRST ('2016-06-09', 'unbrownloco', '9 | WhollyKaw Lav Sublime')
+BARE-FIRST ('2016-06-29', 'ItchyPooter', 'Lav Sublime')
+BARE-FIRST ('2017-01-22', 'enormoshob', 'Wholly Kaw Lav Sublime')
+BARE-FIRST ('2017-03-02', 'airbornesimian', '*Wholly Kaw* Lav Sublime.')
+BARE-FIRST ('2017-06-28', 'ItchyPooter', 'Lav Sublime')
+BARE-FIRST ('2017-09-12', 'Matuhg', 'Wholly Kaw *Lav Sublime* (Vegan)')
+BARE-FIRST ('2017-09-13', 'Matuhg', 'Wholly Kaw *Lav Sublime')
+BARE-FIRST ('2017-09-15', 'Matuhg', 'Wholly Kaw *Lav Sublime* Vegan')

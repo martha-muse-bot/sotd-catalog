@@ -1,0 +1,164 @@
+# Evidence note — (813) SBS 2025+ drop history; (814) Union/Bellevue; (815) 2023-batch channel; (816) 2024 price rule
+Run 2026-12-16 ~01:06 CST (learner run). Sources below; all files in knowledge/work/ unless noted.
+
+## Wayback CDX (recheck — the (812) "no 2025 captures" line is WRONG)
+- CDX query 2025–2026 for summerbreaksoaps.com/collections/shaving-brushes returned
+  SIX captures (file: sbs_brushes_cdx_2025_2026.json): 2025-03-16, 2025-06-15,
+  2025-07-31, 2025-09-17, 2025-10-08, and 2026-11-29. The (812) run's "no 2025
+  CDX captures" was a query artifact (its CDX call was range-limited to 2021–2023).
+  Lesson: a "no captures" verdict must state its queried range.
+- Collapsed CDX (sbs_brushes_cdx_collapsed.json): full capture list now 2019-04-25,
+  2020-11-12, 2021-01-29, 2023-08-12, 2024-09-13, 2024-12-01, 2024-12-12,
+  2024-12-28, 2025-03-16, 2025-06-15, 2025-07-31, 2025-09-17, 2025-10-08,
+  2026-11-29. (2024-12-12 and 2024-12-28 are two further 2024-batch snapshots not
+  read this run — low priority, the batch was already all-sold-out by 2024-12-01.)
+
+## Snapshots read (id_ raw fetches; 2025-07-31, 2025-09-17, 2026-11-29 arrived gzipped
+## and needed gunzip — filenames sbs_brushes_collection_<yyyymmdd>.html)
+- 2025-03-16 + 2025-06-15: page 1 = the 2024 batch still listed (9 products,
+  $54/$60). Pixel JSON (collection_viewed web-pixel block) gives per-product
+  price + title + handle:
+  Belden 26mm $60 /products/belden-26mm; Bellevue 26mm $60 /products/union-26mm;
+  Elyria 28mm $54; Gresham 28mm $54; Nemaha 28mm $60; Ord 26mm $54;
+  Royal 26mm $60; Solich 28mm $60; Union 26mm $60 /products/union-26mm-1.
+  All nine carry "Sold Out" badges in both snapshots (9 badges each).
+- 2025-07-31: NEW BATCH, all $65.00, photos IMG_20250702 (40 refs), ALL EIGHT
+  carrying "Sold Out" badges by 2025-07-31:
+  Banner 26mm, De Witt 26mm, Hardy 28mm, Indianola 26mm, Loup 28mm,
+  Sprague 28mm, Tommy 28mm, Verdel 26mm.
+  Launch bracket: photos 2025-07-02 → first dataset use 2025-07-16 (Tommy) →
+  sold out by 2025-07-31.
+- 2025-09-17 + 2025-10-08 + 2026-11-29: page 1 = the 12 Rad Dinosaur x SBS
+  "Steady" collab virtue handles only. Sep 17 snapshot prices: ONLY $150.00
+  present (zero "$125" hits) — all twelve launched at $150. Oct 8 snapshot:
+  $125.00 + $150.00 both present. So three virtues were repriced $150 → $125
+  between 2025-09-17 and 2025-10-08 (see live feed for which three).
+
+## Live store (summerbreaksoaps.com/products.json?limit=250, live 2026-12-16 ~01:07 CST;
+## file sbs_products_live_2026-12-16.json) — 66 products total
+- ZERO town-handle brush products listed: the maker DELETES sold-out handle
+  listings (not merely unpublishes — sold-out collab virtues remain listed, so
+  deletion is the town-handle treatment). Consequence: the live store is NOT a
+  backstop for sold-out handle evidence; Wayback snapshots are the only record.
+- Collab virtues: all 12 still listed, all sold out, all created 2025-09-06.
+  $125: Connection, Patience, Authenticity. $150: Joy, Compassion, Optimism,
+  Serenity, Gratitude, Honesty, Empathy, Courage, Resilience.
+- HANDLE/TITLE SWAPS (maker-side, catalog trap): "Courage" carries handle
+  rad-dinosaur-creations-x-summer-break-soaps-empathy; "Empathy" carries handle
+  ...-empathy-1; "Resilience" carries handle ...-resilient. Key on TITLE, never
+  handle, for the collab virtues.
+- Steady scent line exists beyond the brushes (all created 2025-08-02): Steady
+  Shaving Soap (handle trouble-maker-shaving-soap-copy — another handle quirk),
+  Steady Aftershave (both still AVAILABLE, $20), Steady Bath Soap + Steady Eau
+  de Parfum (both sold out, $6.50/$40).
+- Store still ACTIVE in 2026: newest products Evergreen Bath Soap (2026-07-19),
+  Coconut Banana + Teacher's Pet Shampoo Bars (2026-07-07), Shark Super Chrome
+  + Gillette Platinum Blades (2026-05-29), Woodshop Pumice Bath Soap (2026-01-24).
+  Also live: Trouble Maker line (2024-03-25), Maggard knots/blades, Baili BD191.
+
+## Dataset census (full corpus sotd_2016–2026_full.json, 242,784 rows, max 2026-12-14;
+## no new pull; brush field, SBS-tokened incl. "SBS" abbreviation)
+- July-2025 batch: Banner 0 rows; De Witt 0; Indianola 0; Loup 0 (all Wayback-only);
+  Hardy 4/1 (Specialist-Quiet-833, 2025-08-01→04, Turn n Shave Shoat 28mm);
+  Sprague 31/1 (InfernalInternal, Aug 2025, Griffith High Mountain HD Fan 28mm);
+  Tommy 18/1 (brokenjaw622, 2025-07-16→2026-12-10, V8 Badger 28mm);
+  Verdel 32/1 (KerblimeySkal, Aug–Sep 2025, TurnNShave Shoat fan 26mm).
+  NO new H1 multi-author candidates. Wayback-only SBS handle names now 21
+  (17 + Banner/De Witt/Indianola/Loup); known names ≈ 110 dataset-attested + 21
+  = ~131.
+- Banner all-field 35 rows are all the word "banner" (forum banner, "soap in the
+  banner") — zero SBS Banner brush rows confirmed.
+- (816) knot census (2024 batch, SBS-brush-tokened rows): $54 tier = Elyria TNS v9
+  badger 28mm, Ord TnS Quartermoon synthetic 26mm, Gresham Maggard Mixed
+  Badger/Boar 28mm; $60 tier = Nemaha Maggard SHD badger 28mm. Knot TYPE does not
+  explain the split (badger in both tiers, synthetic/mixed only in $54); size
+  does not either (mixed sizes in both tiers). No observable product attribute
+  tracks the split — verdict: no rule; likely a maker pricing choice, unpinnable
+  from public evidence. (816) closed as negative with exclusions documented.
+- COUNT RECONCILIATION (method note): the (812) figures Ord 104/1 and Elyria 64/1
+  STAND. My first pass this run counted 94/59 because it required the literal
+  word "summer" in the brush string and missed the "SBS"-abbreviated rows
+  ("SBS Ord w/ TnS Quartermoon" ×10, "SBS Elyria - TNS v9 28mm badger" ×5).
+  The 105th "Ord"-in-brush row is a FALSE POSITIVE (Dogwood Seascape "Maggard
+  ORD badger"). LESSON: SBS censuses must accept the "SBS" abbreviation token;
+  a "summer"-only filter undercounts by exactly the abbreviated rows.
+
+## Municipality verification (Wikipedia List of municipalities in Nebraska, 528 rows,
+## parsed properly — 2nd table column is the name; 1st column is rank. Files:
+## ne_municipalities.html, ne_unincorporated.html)
+- July batch: De Witt = Village (Saline Co.); Hardy = Village (Nuckolls Co.);
+  Indianola = City (Red Willow Co.); Sprague = Village (Lancaster Co.);
+  Verdel = Village (Knox Co.).
+- Banner = NOT a municipality, NOT unincorporated → Banner County derivation
+  (county-name pattern, same as Hitchcock). Loup = NOT a municipality (Loup City
+  IS a city, Sherman Co.) → shortened "Loup City" (lead) or Loup County/River.
+- Tommy = NOT a municipality, NOT unincorporated → first-name handle (811):
+  Tommy joins Archie/Ezra/Will/Johnny/Lucas as the sixth first-name handle; the
+  "named after a person" reading stays a lead, but "not a place" is established.
+- Boyd (2020 batch) = NOT a municipality, NOT unincorporated → Boyd County
+  derivation (same county-name pattern). Hitchcock = county only, re-confirmed
+  (the earlier crude grep that matched "Hitchcock" hit the county column —
+  parse the name column, not raw text).
+- Loper (810) = NOT a municipality, NOT unincorporated → STILL OPEN (surname?
+  person name like Tommy? no evidence either way).
+- Solich/Rimington/Devaney = not municipalities (football leads stand, (808)).
+
+## (814) RESOLVED — Union and Bellevue are TWO distinct products
+- Mar 2025 pixel JSON: "Bellevue (26mm)" $60 at /products/union-26mm AND
+  "Union (26mm)" $60 at /products/union-26mm-1. The Bellevue product was created
+  first by duplicating the Union listing (inheriting its slug); the Union product
+  created second got the -1 slug. The alt-text "Bellevue (26mm)" on the union-26mm
+  handle is NOT a mislabel of one product — it is a duplicated-slug artifact
+  across two products. Title is authoritative; both are 26mm, $60, zero dataset
+  rows. The (814) "mislabel" framing is RETIRED.
+
+## (815) RESOLVED (negative) — 2023 batch channel = the store
+- 2023-08-12 snapshot re-read: 3 of 4 products already carry "Sold Out" badges
+  (Mitchell, Oxford, Shickley, Tobias — which one was still available is not
+  pinned from the badge count alone), all $50. The batch sold through the maker
+  store like every other batch; NO alternate channel (IG/DM/meetup) is evidenced
+  anywhere. Zero dataset rows = no poster uptake, the same outcome as the eight
+  Wayback-only 2020–21 names and the four Wayback-only 2025 names. No channel
+  mystery remains.
+
+## (813) RESOLVED — 2025 drop history complete through Nov 2026
+- 2025 batches: July town batch (8 handles, $65, photos 2025-07-02, sold out by
+  2025-07-31) + September RDC×SBS "Steady" collab (12 virtues, created 2025-09-06,
+  launched all $150, three repriced to $125 by 2025-10-08, all sold out).
+- No 2026 batch on the 2026-11-29 snapshot (page 1 still the collab) and no new
+  town handles in the live store — the July 2025 batch is the latest town batch.
+- Price ladder extended: $45 (2020–21) → $50 (2023) → $54/$60 (2024) → $65 (2025)
+  → $125/$150 (collab, different product class).
+
+## Watches (live 2026-12-16 ~01:07 CST; diffed vs 2026-12-15 23:06 feeds — ZERO flips)
+- (478) B&M: 90 products, 47 any-avail / 44 all-avail — NO CHANGE. Spice Aftershave
+  Splash still sold out ($24.99); Ubrique splash AVAILABLE $24.99; 28 shaving-soap
+  listings, only Lavanille sample available.
+- (756) Stirling: 851 products, 803 any-avail / 783 all-avail — NO CHANGE (diff vs
+  2026-12-15_23 paged feeds: 0 flips, 0 new, 0 gone). Goron Spice soap/splash/balm/
+  EdT all IN STOCK ($10.15/$10.15/$8.95/$25.15); bath soap still sold out.
+  Senescence Bath Soap still sold out (flipped 2026-12-15 23:06).
+- (e) CL Parfums wind-down: 12 products, same four "To Be Discontinued" titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz — NO CHANGE; stall ~8 weeks.
+
+## New leads spun off
+- (817) SBS 2026 drop watch — no 2026 town batch as of the 2026-11-29 snapshot;
+  recheck CDX quarterly; the July-2025 batch is the latest.
+- (818) Steady scent line catalog entries — Steady Shaving Soap + Aftershave are
+  live and available ($20); EdP + bath soap sold out; the 12 virtue brushes are
+  maker-listed and dataset-attested (Joy 19/1, Optimism 1, Authenticity 1 so far);
+  validators: brand of record for the collab products (RDC×SBS joint — P-16
+  Reading B pattern?) is unsettled; do not fold into SBS-only or RDC-only entries
+  without a ruling.
+- (819) Collab virtue price split — why did Connection/Patience/Authenticity drop
+  to $125 while the other nine stayed $150? (Knot difference? The memory says all
+  26mm High Mountain Rex — check individual product pages / knot specs.)
+- (820) The 2024-12-12 + 2024-12-28 collection snapshots (CDX) unread — low
+  priority; the 2024 batch was already all-sold-out by 2024-12-01.
+- (821) "Boyd" county derivation — record Boyd = Boyd County in the SBS handle
+  derivation list (same pattern as Banner/Hitchcock); check whether any other
+  early-batch name is county-derived (Rimington is football, Byron is a village).
+- (810) Loper derivation STILL OPEN. (811) first-name handles UPDATED (Tommy
+  confirmed not-a-place; six first-name handles now). (808) maker attestation for
+  the three football legends STILL OPEN (now Devaney/Rimington/Solich).

@@ -1,0 +1,50 @@
+# SBS handle-name derivations — (799) GP, (800) DeMaranville, (801) Maize, (810) Loper, (809) Lentfer
+Learner run 2026-12-18 ~01:06 CST. Census script knowledge/work/c800_census_2026-12-18.py (full corpus sotd_2016–2026_full.json, 242,870 rows, max 2026-12-16).
+
+## Census (brush-field qualified, full corpus)
+- Maize: 317 rows "Summer Break Soaps Maize 26mm Timberwolf" (+1 struck-through variant), ALL scribe__ (320 rows incl. struck-through); 2020-10-05 → 2026. False friend: 21-22 rows "Heritage Collection Ever Ready 3 Step Maize & Blue - WCS Abyss Knot" (namziah/EH52/Wazwhat) = Michigan-colors Ever Ready, NOT SBS.
+- DeMaranville: 150 rows, ALL rocketk455 (the maker), "Summer Break DeMaranville B15" (101) / "...B15." (42) / "Summer Break - DeMaranville B15" (7); 2022-07-31 → 2026, first row = the naming day.
+- GP: 181 rows, ALL maker accounts (rocketk455 180, rocketk456 1), "Summer Break GP B11" (139) / "...B11." (34) / "Summer Break - GP B11" (7); first row 2021-03-12.
+- Loper: ZERO SBS brush rows corpus-wide (17 raw "loper" hits are other-field/notes false positives, 8 authors). Wayback-only name (2021-01-29 second batch, 26mm, $45).
+
+## Maize (801) — RESOLVED, ESTABLISHED (maker-side verbatim)
+Maker product page snapshot 2020-10-20 (Wayback id_, saved c800_maize_2020-10-20.html):
+"Name Factoid: Maize is of course another word for corn, which is of course, what Nebraska is most known for. Nebraska's corn is the best in the world, most importantly, it is far superior to Iowa's corn."
+Page: "Maize (26mm)", $45.00, Sold Out; "This resin handle was poured and turned by Kyle of Summer Break Soaps."
+Corroborated by scribe__'s first-use note 2020-10-05 quoting the same factoid ("Love the flyover pride there haha") + imgur album ajC3w4J (his first artisan brush).
+SUPERSEDES the "corn-color reading is a lead" line: the derivation is the word-play (maize = corn = Nebraska), not a color description. Maize is NOT a Nebraska town (Maize is in Kansas) — never file it as one. Single-owner trap (scribe__ only) — no entry.
+
+## DeMaranville (800) — RESOLVED, ESTABLISHED (maker's own words)
+rocketk455's own SOTD note, 2022-07-31 (first DeMaranville row):
+"I couldn't bare to let this beautiful purple handle go so I sent it off for a b15 instead. I just got it back yesterday and decided to name it after my favorite high school teacher who had a big impact on my life and is definitely a large part of why I am in education. Unfortunately, he is no longer with us."
+So: surname of Kyle's favorite high school teacher (deceased by Jul 2022); maker's own purple handle, DG B15 knot; never a listed product (no Wayback product page — CDX gp/demaranville queries empty; the brush was never sold).
+Teacher's FIRST name unpinned — new lead (883). Web search shows DeMaranville is a Nebraska family name (Gering/Scottsbluff area: Jason E. DeMaranville, Gering theatre educator, b. 1961) but NO link to Kyle's high school is established — do NOT cite Jason E. DeMaranville as the teacher. Kyle's high school is unpinned.
+
+## Loper (810) — RESOLVED, ESTABLISHED (maker-side verbatim)
+Maker product page snapshot 2021-03-05 (Wayback id_, saved c800_loper_2021-03-05.html):
+"Name Factoid: Loper is the shortened nickname of the mascot of my grad school alma mater the University of Nebraska Kearney."
+Page: "Loper (26mm)", $45.00, Sold Out; "poured and turned by Kyle of Summer Break Soaps."
+Corroborated: UNK athletic teams are the Lopers (pronghorn antelope nickname since the 1950s; mascot Louie the Loper) — UNK student-athlete handbook + NRRS + tourpods history.
+BONUS: establishes Kyle's grad-school alma mater = University of Nebraska at Kearney (new people.md fact).
+SUPERSEDES "Loper = NOT a municipality, not unincorporated" as the whole story — it is a mascot name, not a place name at all. Wayback-only (zero dataset rows) — no entry owed.
+
+## GP (799) — STILL OPEN, narrowed
+- No Wayback product page exists: CDX exact handles gp / gp-26mm / gp-28mm all [] (3 attempts each, IA responding), prefix gp* [] , *grand* [] — GP was never a listed product; a maker's own one-off like DeMaranville.
+- No maker gloss anywhere: 0 of rocketk455/456 notes mention "GP" as a word outside the brush field; "grandpa" appears in many notes but only about inherited gear (Father's Day posts 2017–2026) — never about the brush.
+- Leading hypothesis "GP = GrandPa" is CIRCUMSTANTIAL ONLY: the first GP row (2021-03-12) shares its note with his grandpa's restored/replated 1912 razor ("this 1912, which belonged to my grandpa... my first go around by brand new b11"). The note is about the razor, not the brush. Do NOT cite GP = GrandPa as established.
+- Other hypotheses with zero evidence: Great Plains, General Purpose, a person's initials. Remaining routes: maker IG/drop post, or asking Kyle directly — new lead (884).
+- Catalog: single-maker-owner trap (181 rows / 2 maker accounts) — no entry; "GP B11" = handle "GP" + DG B11 knot, never a "GP" knot (already recorded in product_aliases.md).
+
+## Lentfer Custom Woodworks (809) — RESOLVED (maker-supplier, community-corroborated)
+r/Wetshaving wiki, Summer Break Soaps page (read live 2026-12-18): "In late 2018, Summer Break soaps also started offering hand-turned brushes on their site done by Lentfer Custom Woodworks."
+Corroborates the 2019-04-25 Wayback collection snapshot naming Lentfer brushes (zero products listed at capture). Kyle himself used Lentfer brushes (dataset rows 2020-06-08, 2021-06-25 "Lentfer Custom Woodworks"; djudge 2025-06-06 "Lentfer Custom Woodworks Red and Black Synth").
+So: SBS's pre-own-handle brush source = Lentfer Custom Woodworks, from late 2018; Kyle's own turned handles began with the Nov 2020 batch ($45).
+Lentfer maker identity (first name, location) STILL UNPINNED — no source names the person behind Lentfer Custom Woodworks; web search returns only the wiki + dataset/djudge mentions. New lead (885).
+
+## Watches (this run, live products.json, curl browser UA, 2026-12-18 ~01:06 CST)
+- (478) B&M NO CHANGE: 90 products / 46 any-avail, zero flips vs 2026-12-17_23 feeds. Ubrique splash AVAILABLE; Spice splash (handle barristers-reserve-spice-aftershave-splash) sold out, unchanged.
+- (756) Stirling NO CHANGE: 850 products / 821 any-avail, zero flips. Goron Spice bath soap + Rejuvenation bath soap still sold out; Goron Spice soap/splash/balm/EdT IN STOCK; Liguria + Peffercorn shave soaps IN STOCK.
+- (e) CL Parfums wind-down NO CHANGE: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true.
+- Dataset: no new pull (2026 file 18,870 rows, max 2026-12-16; Dec 17 pull due 09:15 CST). Watches (471)/(479)/(754)/(755)/(757)/(758)/(776)/(777)/(389)/(769) not rechecked — no new data.
+- Raw feeds: knowledge/work/bm|cl|st1-4_products_2026-12-18_01.json (per-page files bm_products_2026-12-18_01.json, cl_products_2026-12-18_01.json, st1-4_products_2026-12-18_01.json); watchdiff knowledge/work/c800_watchdiff_2026-12-18.py (+ combined old feed st1-4_products_2026-12-17_23.json built from per-page files).
+- Method note: IA CDX flapped "Temporarily Offline" intermittently this run (gp/demaranville prefix queries first, then recovered); empty [] results were re-attempted ×3 before being read as real empties. A single CDX [] proves nothing without a retry.

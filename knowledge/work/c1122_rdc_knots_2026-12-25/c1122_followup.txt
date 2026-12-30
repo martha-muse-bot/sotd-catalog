@@ -1,0 +1,102 @@
+corpus rows: 242991
+
+== BrontoBoar [brontoboar]: 11 rows ==
+authors: {'Priusaurus': 11}
+date span: 2026-08-01 -> 2026-08-28
+  2026-08-01 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes="[**August 1, 2026**](https://i.imgur.com/WRlw7r2.jpeg)\nOnly doing $ShepherdsofStirling this year. I already know I won't"
+  2026-08-02 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 2, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-04 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 5, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-06 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 6, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-07 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 7, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-13 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 13, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-16 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 16, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-17 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 17, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-21 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 21, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-22 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 22, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-28 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' other={'': ['Post,']} notes='August 28, 2026**\n$Discord $ShepherdsofStirling'
+
+== Black Boarty [black boarty]: 31 rows ==
+authors: {'Priusaurus': 31}
+date span: 2025-08-01 -> 2025-08-31
+  2025-08-01 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes="[**August 1, 2025**](https://imgur.com/a/EIQq85D)\nTags: $MammothMafia25 $RawHoggin\nUp until a few days ago, I wasn't sur"
+  2025-08-02 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 2, 2025**](https://imgur.com/a/hdZlUiL.jpg)\nTags: $MammothMafia25 $RawHoggin\nDay 2. Brush not much better than'
+  2025-08-03 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 3, 2025**](https://imgur.com/a/fIWLTNe.jpg)\nTags: $MammothMafia25 $RawHoggin\nUneventful shave. Maybe one day t'
+  2025-08-04 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 4, 2025**](https://imgur.com/a/nf1AQTk)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-05 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 5, 2025**](https://imgur.com/a/df6ZMyU.jpg)\nTags: $MammothMafia25 $RawHoggin\nStill unsure about this knot. Got'
+  2025-08-06 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 6, 2025**](https://imgur.com/a/j2FmfIT.jpg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-07 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 7, 2025**](https://imgur.com/a/EYw7loz.jpg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-08 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 8, 2025**](https://imgur.com/a/xRSxg2M.jpg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-09 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[August 9, 2025](https://imgur.com/a/KO1Wj9b)**\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-10 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 10, 2025**](https://imgur.com/a/jfnuaJ0)\nTags: $MammothMafia25 $RawHoggin\nHappy Sunday!\n$Discord'
+  2025-08-11 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 11, 2025**](https://imgur.com/a/UjRwT8C)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-12 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 12, 2025**](https://imgur.com/a/ddhsHhT)\nTags: $MammothMafia25 $RawHoggin\nThis brush is finally starting to op'
+  2025-08-13 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes="[**August 13, 2025**](https://imgur.com/a/2SYofxk)\nTags: $MammothMafia25 $RawHoggin\nI'll take it.\n$Discord"
+  2025-08-14 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 14, 2025**](https://imgur.com/a/DIE3Zt5)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-15 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 15, 2025**](https://imgur.com/a/aJGgKgG)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-16 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 16, 2025**](https://imgur.com/a/02zJHa3)\nTags: $MammothMafia25 $RawHoggin\nHappy Saturday!\n$Discord'
+  2025-08-17 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 17, 2025**](https://imgur.com/a/f1iAoUj)\nTags: $MammothMafia25 $RawHoggin\nBeautiful day for Beloved.\n$Discord'
+  2025-08-18 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 18, 2025**](https://imgur.com/a/iIpZMzB)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-19 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 19, 2025**](https://imgur.com/a/ZMrIv8v)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-20 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 20, 2025**](https://imgur.com/a/wc8Z6dW)\nTags: $MammothMafia25 $RawHoggin\nThe downside of AA is getting an awe'
+  2025-08-21 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 21, 2025**](https://imgur.com/a/Z3nIZRz)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-22 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 22, 2025**](https://imgur.com/a/5h18gLS)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-23 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 23, 2025**](https://imgur.com/a/ft56xA4)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-24 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 24, 2025**](https://i.imgur.com/xxnZxQX.jpeg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-25 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 25, 2025**](https://i.imgur.com/Tm1EdRv.jpeg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-26 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 26, 2025**](https://i.imgur.com/0OFw7Kt.jpeg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-27 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 27, 2025**](https://i.imgur.com/YNFdXAh.jpeg)\nTags: $MammothMafia25 $RawHoggin\nAlmost forgot to post today. Wo'
+  2025-08-28 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 28, 2025**](https://imgur.com/a/tWt1gyM)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-29 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 29, 2025**](https://i.imgur.com/x1MNIhI.jpeg)\nTags: $MammothMafia25 $RawHoggin\n$Discord'
+  2025-08-30 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 30, 2025**](https://i.imgur.com/HNPXIuo.jpeg)\nTags: $MammothMafia25 $RawHoggin\nAlmost there. I crave variety i'
+  2025-08-31 Priusaurus [brush] brush='Rad Dinosaur Creations - X-626 - 28mm Black Boarty' other=None notes='[**August 31, 2025**](https://i.imgur.com/JpPEqMQ.jpeg)\nTags: $MammothMafia25 $RawHoggin\nFin.\nPut a big dent in Beloved.'
+
+== Manchuridon in 'other' field (jbird996?) [manchuridon]: 6 rows ==
+authors: {'jbird996': 6}
+date span: 2026-10-16 -> 2026-10-28
+  2026-10-16 jbird996 [other] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $film']} notes='[Dictionary Day - October 16, 2026](https://imgur.com/a/MjxFsd8)**\nIntro:** Happy Friday lather hounds!  Another week en'
+  2026-10-19 jbird996 [other] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $fishy']} notes="[Int'l Talk Like a Pirate Day... but in October - October 19, 2026](https://imgur.com/a/fw08HI3)**\nDaily Chat:** Ahoy an"
+  2026-10-22 jbird996 [other] brush='CHISEL & HOUND ISLANDER' other={'KNOT': ['RAD DINOSAUR CREATIONS MANCHURIDON'], 'TAGS': ['$ROTY $PHOTOCONTEST $FOF $WILD']} notes='[SHEEP-RUH SHURSDAY - OCTOBER 22, 2026](https://imgur.com/a/sheep-ruh-shursday-october-22-2026-FqtHKPl)**\nDAILY CHAT:** '
+  2026-10-24 jbird996 [other] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $moon']} notes='[**MonsterMash - October 24, 2026**](https://imgur.com/a/ceBbBUG)\nMadd Hatter Shaving Co – Tulgey Wood (\nStirling - Autu'
+  2026-10-26 jbird996 [other] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $lavender']} notes='[The Time Warp - October 26, 2026](https://imgur.com/a/uSGSXE3)**\nDaily Chat:** Reflecting on this final 5 – 6 days of t'
+  2026-10-28 jbird996 [other] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $exposure']} notes='[You Start to Freeze - October 28, 2026](https://imgur.com/a/KSGDeBE)**\nDaily Chat:** Orbit, how I have missed thee!  Wi'
+
+== Manchuridon in notes field [manchuridon]: 7 rows ==
+authors: {'coco_for_cocoapuffs': 1, 'Confident_Media_4304': 2, 'InfernalInternal': 2, 'snoo-ting': 1, 'jbird996': 1}
+date span: 2026-06-28 -> 2026-10-16
+  2026-06-28 coco_for_cocoapuffs [notes] brush='Rad Dinosaur Creations - Riverbend Walnut w/ Manchuridon' other={'Tags': ['$Discord']} notes="June 28, 2026**\nDecided to dust off this razor, I haven't used it since I was testing razors to offer in my KSC Starter "
+  2026-07-16 Confident_Media_4304 [notes] brush='Rad Dinosaur Creations - Chathogany/Manchuridon' other=None notes='SOTD: 07/16/2026\nAdditional Care: Osma Alum Block\nFirst ride with the RDC Chathogany/Manchuridon brush and it was truly '
+  2026-08-01 InfernalInternal [notes] brush='Rad Dinosaur Creations custom 26mm Manchuridon' other=None notes='[August 1, 2026](https://imgur.com/a/gIXhiwH)**\nAnd so it begins... again... Season 6 for me, and 3rd run for Headless. '
+  2026-08-19 InfernalInternal [notes] brush='Rad Dinosaur Creations custom 26mm Manchuridon' other=None notes='[August 19, 2026](https://imgur.com/a/OXuU2Zb)**\nReally hitting stride at this point. Edge degradation is minimal and th'
+  2026-10-09 Confident_Media_4304 [notes] brush='Rad Dinosaur Creations - Chathogany - Manchuridon Badger' other=None notes='SOTD Picture:** [https://imgur.com/a/LUTSr9h](https://imgur.com/a/LUTSr9h)\n*\n*\n*\n*\n*\n*\n*\nTHEME:**\nAs I mentioned yesterd'
+  2026-10-09 snoo-ting [notes] brush='Rad Dinosaur Creations "Trench Line" - Manchuridon Two Band 26mm Badger' other=None notes="[October 9th, 2026: Friday, I'm in Love](https://media.wetshav.ing/posts/l4/pu/l4pudJEPSC8fKNJ.jpg)**\nTheme justificatio"
+  2026-10-16 jbird996 [notes] brush='Chisel & Hound Islander' other={'Knot': ['Rad Dinosaur Creations Manchuridon'], 'Tags': ['$ROTY $photocontest $FOF $film']} notes='[Dictionary Day - October 16, 2026](https://imgur.com/a/MjxFsd8)**\nIntro:** Happy Friday lather hounds!  Another week en'
+
+== RDC-context Raptor (broad regex incl. RDC/RadDino): 366 rows ==
+authors: {'Priusaurus': 47, 'anchovie7468': 39, 'brokenjaw622': 29, 'Crossan1983': 7, 'sahenders': 10, 'tsrblke': 111, 'hugbckt': 3, 'JoboozeRum': 1, 'Lathered_Yeti': 1, 'bmac92': 53, 'oswald_heist': 54, 'TheStallionPartThree': 5, 'johnnyxcupcake': 4, 'partyman97_3': 2}
+  earliest: 2024-12-31 Priusaurus brush='Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic'
+  earliest: 2025-01-26 Priusaurus brush='Rad Dinosaur Creations - Tattoo - 26mm Raptor Synthetic'
+  earliest: 2025-01-31 Priusaurus brush='Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic'
+  earliest: 2025-02-01 Priusaurus brush='Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic'
+  earliest: 2025-02-01 anchovie7468 brush='Rad Dinosaur Creations RAPTOR Synthetic (Won)'
+  earliest: 2025-02-02 Priusaurus brush='Rad Dinosaur Creations - Tattoo - 26mm RDC Raptor Synthetic'
+  earliest: 2025-02-02 anchovie7468 brush='Rad Dinosaur Creations RAPTOR Synthetic'
+  earliest: 2025-02-03 anchovie7468 brush='Rad Dinosaur Creations RAPTOR Synthetic'
+  latest: 2026-12-19 tsrblke 'Rad Dinosaur Creations - Aftermath with Raptor 26mm Synthetic'
+
+== Raptor brush rows WITHOUT 'synth': 43 ==
+authors: {'whiskyey': 1, 'tim33z': 8, 'sahenders': 2, 'JoboozeRum': 1, 'anchovie7468': 10, 'bmac92': 16, 'johnnyxcupcake': 3, 'partyman97_3': 2}
+  2017-09-14 whiskyey brush='24mm Raptor Wolflaration'
+  2023-01-05 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-01-07 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-01-09 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-04-19 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-04-20 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-05-10 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-06-08 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2023-06-09 tim33z brush='Wolf Whiskers Raptor Grey SHD Badger'
+  2025-03-19 sahenders brush='Rad Dinosaur Creations *Atlas II* 26mm Raptor Knot'
+  2025-03-27 sahenders brush='Rad Dinosaur Creations *Atlas II* 26mm Raptor Knot'
+  2025-06-01 JoboozeRum brush='Rad Dino Lavender Milkglass w/ 26mm Raptor $RESIN'
+  2025-06-09 anchovie7468 brush='RAD Dinosaur Creations Raptor'
+  2025-07-04 bmac92 brush='Rad Dinosaur Creations Buckeye Burl with 26mm Raptor knot'
+  2025-07-10 bmac92 brush='Rad Dinosaur Creations Buckeye Burl with 26mm Raptor knot'

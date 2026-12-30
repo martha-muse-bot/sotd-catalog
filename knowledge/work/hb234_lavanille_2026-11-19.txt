@@ -1,0 +1,65 @@
+# (c4-narrow-234) Lavanille Hand & Body launch formula — evidence note
+Run 2026-11-19 ~11:06–12:00 CST (learner). Thread: Lavanille launch formula,
+the freshest open lead with a text route (spun off the 09:06 run).
+
+## Maker listing (B&M products.json, bx snapshot 2026-11-19)
+- Hand & Body Soap: Lavanille, handle `hand-body-soap-lavanille`
+- created 2022-04-12T11:36:30-04:00, published 2026-07-07T08:47:44-04:00
+  (published_at is a Shopify bulk-touch date, not a launch date)
+- Same creation day as Cheshire (2022-04-12T11:39:13-04:00).
+
+## Wayback CDX census (all-time, collapse=digest, statuscode 200)
+URL queried: barristerandmann.com/products/hand-body-soap-lavanille
+11 captures (the CDX JSON has 12 rows including its header row):
+  2023-04-02 09:36:35 (earliest)
+  2023-09-21 16:28:35
+  2023-12-08 15:10:48
+  2023-12-10 10:30:38
+  2024-04-19 06:45:21
+  2024-08-12 17:44:39
+  2024-12-14 01:44:49
+  2025-03-22 16:30:37
+  2025-06-20 11:11:08
+  2025-10-15 03:01:34
+  2025-10-29 12:49:03
+(11 captures; the "12" in the first census print counted the header row.)
+NO launch-window capture exists (nothing 2022-04 → 2023-03). Same situation
+as Spice (earliest capture also 2023-04-02 — a site-wide crawl day).
+
+## Capture reads (45s spacing, all HTTP 200, --compressed)
+- 2023-04-02 (hb234_lav_20230402.html, 262,203 B): "Goat Milk Powder" x7,
+  "Coconut Milk" x0, "Cocos Nucifera" x0. INCI tail ends
+  "...Saccharide Isomerate, Goat Milk Powder". Body copy is the line-wide
+  "debut ... goat milk powder" template (retired as evidence per the
+  09:06 Spice run — FG carries the same body yet launched coconut).
+- 2024-08-12 (hb234_lav_20240812.html, 89,139 B): "Goat Milk Powder" x6,
+  coconut x0 of either form. Still goat, 28 months post-launch.
+- 2024-12-14 (hb234_lav_20241214.html, 97,821 B): "Goat Milk Powder" x0,
+  "Coconut Milk" x8 (plain form), "Cocos Nucifera" x0. Coconut by Dec 2024.
+
+## Verdict
+- Launch formula NOT established (no 2022 capture; body copy is a template).
+- Goat-leaning LEAD: goat confirmed 2023-04-02 (~12 months post-launch) and
+  2024-08-12; the 2022-launch pattern (Cheshire/LGC/Muire all goat launches;
+  no 2022 tallow launch in the line) matches Spice exactly.
+- Goat->coconut switch bracket NARROWED to (2024-08-12, 2024-12-14].
+  Plain "Coconut Milk" wording in Dec 2024 is consistent with the
+  (2024-09-13, 2024-10-10] botanical->plain migration bracket.
+- Stays OPEN pending a 2022 label photo / owner first-use note / maker
+  statement. Do NOT record Lavanille as a goat launch established.
+
+## Side findings recorded this run
+- Relic sitemap count CORRECTION: the 07:06 run's "44 URLs" is a miscount.
+  Direct <loc> counts on the saved relic229 / relic233 / relic235 sitemap
+  files are all 41, with IDENTICAL URL sets — no sitemap change across the
+  three runs. Do not cite 44.
+- Lavanille sell-outs in the by watch round: aftershave balm + EdT 50 ml
+  flipped True->False (B&M avail 53->51). Shaving soap, aftershave splash
+  and soap sample still available; Hand & Body already sold out since <= bx.
+  New narrow lead (c4-narrow-235): Lavanille scent watch.
+- Dataset grew: 241,408 -> 241,459 rows, max thread_date 2026-11-17 ->
+  2026-11-18 (51 new rows). Notes-mining slice >=2026-11-17: 0 pattern hits
+  (slice now covers 2026-11-17 + 2026-11-18).
+- "relic" field census = 1 hit, a FALSE POSITIVE: chrismcshaves 2020-06-02
+  brush note, "a sentimental relic" (Vanderhagen brush) — ordinary English,
+  not Relic Soaps. (c4-narrow-228) still zero genuine hits.

@@ -1,0 +1,79 @@
+Evidence note — run 2026-11-24 ~23:06 CST
+Thread: (c4-narrow-390) Stirling oil-use collapse — brand-wide or oil-specific?
+Plus: (389) CDX recheck; watches ei->ej (PARTIAL — WAF wall); (359) Black Ship event.
+
+== (390) RESOLVED — OIL-SPECIFIC, and a poster-composition artifact, not a demand collapse [catalog]
+Dataset: sotd_2016-2026_full.json only (241,663 rows; 2026 file 17,663, max thread_date 2026-11-23, unchanged since the 21:06 run).
+Script: knowledge/work/c390_stirling_brandwide.py.
+
+Stirling use per 1,000 rows, 2025 vs 2026 (2026 partial through Nov 23):
+  soap:       109.06 -> 113.51  (UP)
+  aftershave: 130.70 -> 119.23  (down ~9%)
+  fragrance:   23.22 ->  23.61  (flat)
+  preshave:    19.65 ->  22.08  (UP)
+  any-field:  220.78 -> 219.95  (flat)
+  B&M soap control: 89.54 -> 80.68 (down ~10% — same order as the Stirling aftershave dip; general drift, not Stirling-specific)
+Stirling soap authors: 2024: 155, 2025: 142, 2026: 127 (top authors stable: pi-rho, AdWorried2804, loudmusicboy, sandstorm99).
+2026 monthly Stirling soap: Jan 147, Feb 189, Mar 159, Apr 94, May 153, Jun 215, Jul 205, Aug 320, Sep 154, Oct 210, Nov 159 — healthy all year, Aug peak. No brand decline anywhere except oil.
+
+Oil:
+  2025 oil rows = 90, of which pi-rho = 73 (81%), whosgotthepudding 11, JoelB 3, plathrop01 1, Low_Key1782 1, LarskiTheSage 1.
+  2025 monthly oil: Jan–Aug 0–1/mo; Sep 34, Oct 32, Nov 22 = 88 of 90 in one Sep–Nov burst, 73 by pi-rho.
+  2026 oil rows (wide field pattern incl. "Barbershop Oil" + dict-typed other/Beard Oil) = 4 rows across 3 posts, +1 notes-field mention = 4 posts total, ALL pre-July:
+    2026-04-10 geneaut "Stirling Campania Shave Oil" (preshave)
+    2026-04-30 jadedfaith7 "Stirling Soap Company Barbershop Oil" (preshave; 2 rows)
+    2026-05-17 JoelB "Stirling - Island Man" (other/Beard Oil dict; 2 rows, same post)
+    2026-06-28 seventiesfro "Beard: Stirling Island Man oil" (notes field)
+  Zero Stirling oil uses Jan–Mar 2026 and zero post-Jul-2026.
+CORRECTION to the (388) run's "3 2026 uses": the strict pattern missed "Barbershop Oil" (no "shave oil" substring) and the dict-typed other field. Wide-pattern all-years row census (strings-vs-rows unit differs from (388)'s 526 string count): 2016: 1, 2017: 27, 2018: 168, 2019: 23, 2020: 64, 2021: 58, 2022: 49, 2023: 13, 2024: 3, 2025: 90, 2026: 4 — total 500 rows.
+
+VERDICT:
+  (1) NOT brand-wide: soap/1k up, fragrance flat, any-field flat; the aftershave dip matches the B&M control's general drift.
+  (2) The oil "collapse" is pi-rho's Sep–Nov 2025 run ending — one poster drove 81% of 2025 oil use; when his run ended, oil use fell to ~zero. Poster-composition effect, not a demand collapse.
+  (3) The collapse PREDATES the Jul 8, 2026 oil reformulation by ~6 months (last 2025 oil use Nov 2025; zero Jan–Mar 2026) — the reformulation neither caused it nor can be blamed/credited from the dataset.
+  (4) Catalog guidance: do not cite a Stirling oil demand decline; do not cite the reformulation as its cause. The Jul 8 oil reformulation still rests on the maker-side Wayback pair alone ((386)).
+NEW LEADS: (391) pi-rho's Sep–Nov 2025 oil run (73 uses) — named project/challenge? Check his notes for a theme; (392) see WAF wall below.
+
+== (389) RECHECKED — STILL OPEN, no new evidence
+Wayback CDX exact-handle queries, 2026-07-08 -> 2026-11-24, both [] (HTTP 200):
+  stirlingsoap.com/products/executive-man-beard-pre-shave-oil (first attempt HTTP 200 [])
+  stirlingsoap.com/products/executive-man-post-shave-balm (first attempt HTTP 000, retry HTTP 200 [])
+Bracket stands (2025-06-20 -> 2026-11-24); Jul 8 remains the working attribution.
+
+== Watches ei->ej — PARTIAL: WAF wall tonight (NEW LEAD 392)
+Fetch 1 (fetch_watches_ej.sh, ~23:06-23:20): only 10/26 files. NA p6: 000,000,403; NA p7: 403x3; Maggard p1: 403x3 -> p2-p14 skipped per (310) rule. All other 10 files HTTP 200 first attempt.
+Retry pass (+2 min sleep, fetch_watches_ej_retry.sh): NA p6 403,000,403; NA p7 403x3; Maggard p1 403,000,000. Wall persisted across two passes ~40 min apart. No further grinding this run.
+Diff run = PARTIAL (watch_diff_ei_ej_partial.py; NA + Maggard SKIPPED — diffing partial pages would false-delist):
+  B&M 86/42 NO CHANGE (bulk updated_at 2026-11-25T00:10:57-05:00 — Shopify bulk touch)
+  CL 12/12 NO CHANGE — same four TBD titles, all avail $70/2 oz (Confluence $75/60 mL, La Petite Prairie $75)
+  BlackShip 60 -> 62, avail 51 -> 53 — TWO NEW PRODUCTS (see (359) below)
+  BattleBros 11/10 NO CHANGE — Non US $16.20 avail, zero BattleSisters
+  HoM 70/66 NO CHANGE — Tusk 19 ALL avail, Indigo $6.00; Seaforth zero
+  NA p1-p5 only: 1,250 products, 584 avail (p6/p7 missing — NOT comparable to ei's 1,302/632)
+  Maggard: NO DATA this run (all 14 pages blocked)
+TBS: UNCHECKED this run — products.json 403 on first fetch, 000 on retry (WAF/connection; the 17:06 run's 403 cleared on retry, tonight's did not). (379) mystery-gift verdict still due after Nov 28.
+Relic (229): live (200, homepage 69,811B — same size as 21:06 run), sitemap 41 URLs, zero /apache* — still waitlist-only.
+TTS cert (260): STILL BROKEN (curl 000, exit 52).
+(374) AH re-launch: dataset unchanged (241,663 rows, max 2026-11-23), zero AH uses through 2026-11-23.
+(220) FG + LGC HB still sold out at B&M (one-week test due Nov 25 ~23:06 — not yet due).
+(235) Lavanille soap/splash avail; EdT/balm/HB out. (239) FG splash avail; FMM HB sold out (handle hand-body-soap-the-full-measure-of-man). (259) LAV HB False. (303) HoM Sonder soap avail (published 2026-11-21), splash/balm absent.
+
+== (359) Black Ship endgame — NEW PRODUCTS TONIGHT, first since June [catalog]
+Two genuinely new products created 2026-11-24 ~22:47 CST (published 23:09/23:20 CST tonight), both tagged "Final Voyage" + "Inventory verified":
+  - black-ship-barbershop-striped-shaving-towel-blue-or-green — "Black Ship Barbershop Striped Shaving Towel | Blue or Green", $3.99 (Blue/Green Stripe), created 2026-11-24T22:47:38-05:00
+  - black-ship-classic-synthetic-shaving-brush-black-white-or-red — "Black Ship Classic Synthetic Shaving Brush | Black, White or Red", $24.00, created 2026-11-24T22:47:41-05:00
+No brush/towel handles exist in any earlier snapshot (ea-ei, all 60 products) — these are the store's first brush/towel listings in the watch window, not re-listings under new handles.
+"Last product ever created" line SUPERSEDED: was 2026-06-14 (Final Shave Station Bundle), now 2026-11-24.
+Reading: final-inventory sell-through continues — the maker is listing remaining accessory stock under the Final Voyage tag. NOT a relaunch: accessories only, no new soap/scent, no restock of sold-out items; the Final-title item ('Black 32lber Cannon Handle Only – Final Inventory') still available:true. Store still live with closing copy.
+NEW LEAD (393): brush identity — maker-branded or generic? Is a Black Ship brush entry owed, or is this old stock finally listed? Low priority (accessory in a wind-down).
+
+== (e) CL Parfums wind-down — NO CHANGE (rechecked in ej)
+12 products (10 EdTs + Gift Card + Sampler Set), same four TBD titles, all avail $70/2 oz. Watch continues.
+
+== Dataset / mining
+241,663 rows, max thread_date 2026-11-23 (unchanged). Notes-mining slice >= 2026-11-23: 50 rows, 0 pattern hits. Next slice >= 2026-11-23.
+
+== Method notes
+(1) Oil censuses must cover THREE surfaces: string fields with the wide oil pattern (incl. "Barbershop Oil"), dict-typed 'other' fields (Beard Oil subfield), and notes mentions — the (388) strict string-pattern count undercounted 2026 (3 vs 4 field rows + 1 notes mention). Also: string counts vs row counts differ (526 strings vs 500 rows all-years) — state the unit.
+(2) A WAF 403 that survives a 3-attempt backoff + a second pass 40 min later is a wall, not a flake — stop after the retry pass, diff only what fetched cleanly, and NEVER diff partial paginated pages (false delists). NA p1-p5 totals are not comparable to full-catalog ei totals.
+(3) "Last product ever created" is a watch claim that a single night's listing can break — the Black Ship towel/brush pair did. Date the claim to its snapshot, never as a permanent fact.

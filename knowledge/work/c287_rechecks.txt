@@ -1,0 +1,13 @@
+(220) hand-body-soap-fougere-gothique SOLD OUT
+(220) hand-body-soap-le-grand-chypre SOLD OUT
+(235) lavanille-aftershave-balm SOLD OUT
+(235) lavanille-eau-de-toilette ABSENT
+(235) hand-body-soap-lavanille SOLD OUT
+(235) lavanille-tallow-shaving-soap-essential-oil-fragrance-oil avail
+(235) lavanille-aftershave avail
+(235) lavanille handles: ['hand-body-soap-lavanille', 'lavanille-aftershave', 'lavanille-aftershave-balm', 'lavanille-eau-de-toilette-50-ml', 'lavanille-tallow-shaving-soap-essential-oil-fragrance-oil', 'shaving-soap-sample-lavanille']
+(239) fougere-gothique-aftershave-splash avail
+(239) hand-body-soap-the-full-measure-of-man SOLD OUT
+(259) LAV Hand & Body True in 0 of 90 B&M snapshots
+(274) 46c handles in Maggard cs: []
+(152) deo/lip handles: []

@@ -1,0 +1,56 @@
+Wayback CDX prefix queries, 2026-12-16 ~13:15 CST (collapse=urlkey = FIRST 200-capture per URL; filter=statuscode:200).
+Query: stirlingsoap.com/products/d-503*
+  20191211104638 https://www.stirlingsoap.com/products/d-503-50ml-eau-de-toilette
+  20210921031921 https://www.stirlingsoap.com/products/d-503-5ml-eau-de-toilette
+  20231209190804 https://www.stirlingsoap.com/products/d-503-aftershave-splash
+  20211128212032 https://www.stirlingsoap.com/products/d-503-aftershave-splash-100ml
+  20211128214257 https://www.stirlingsoap.com/products/d-503-bath-soap
+  20251015055908 https://www.stirlingsoap.com/products/d-503-beard-balm
+  20231209172417 https://www.stirlingsoap.com/products/d-503-beard-balm-1-2oz
+  20231130012859 https://www.stirlingsoap.com/products/d-503-beard-balm-2oz
+  20231130014040 https://www.stirlingsoap.com/products/d-503-beard-pre-shave-oil
+  20241014234459 https://www.stirlingsoap.com/products/d-503-candle
+  20241015005344 https://www.stirlingsoap.com/products/d-503-conditioner-bar
+  20210921011856 https://www.stirlingsoap.com/products/d-503-post-shave-balm
+  20231122152905 https://www.stirlingsoap.com/products/d-503-post-shave-balm.json?_=1700666945555
+  20250106123118 https://www.stirlingsoap.com/products/d-503-post-shave-balm.json?_=1701821564717
+  20210921033713 https://www.stirlingsoap.com/products/d-503-shampoo-bar
+  20260125024242 https://www.stirlingsoap.com/products/d-503-shampoo-bar.json?_=1769308961569
+  20260125024324 https://www.stirlingsoap.com/products/d-503-shampoo-bar.json?_=1769309003797
+  20210921020008 https://www.stirlingsoap.com/products/d-503-shave-soap
+  20191209122619 https://www.stirlingsoap.com/products/d-503-shave-soap-aftershave-splash
+  20231125153938 https://www.stirlingsoap.com/products/d-503-shave-soap.json?_=1700926778703
+  20250106122421 https://www.stirlingsoap.com/products/d-503-shave-soap.json?_=1700926798351
+  20221126134508 https://www.stirlingsoap.com/products/d-503-solid-cologne
+  20241014232351 https://www.stirlingsoap.com/products/d-503-wax-melt
+Query: stirlingsoap.com/products/sb-129*
+  20230923183316 https://www.stirlingsoap.com/products/sb-129-50ml-eau-de-toilette
+  20260313001237 https://www.stirlingsoap.com/products/sb-129-body-butter
+  20260313003123 https://www.stirlingsoap.com/products/sb-129-body-lotion
+  20260313003835 https://www.stirlingsoap.com/products/sb-129-conditioner-bar
+  20260313003347 https://www.stirlingsoap.com/products/sb-129-shampoo-bar
+  20260313001750 https://www.stirlingsoap.com/products/sb-129-shave-soap
+  20221126123721 https://www.stirlingsoap.com/products/sb-129-shave-soap-3oz
+Query: stirlingsoap.com/products/*d-503* -> ERR (Wayback empty response, flapping; retried via per-URL queries below)
+Query: stirlingsoap.com/products/*sb-129* -> none (no additional URLs)
+Per-URL LAST 200-captures (see c832_cdx_last.json):
+  d-503-shave-soap n=7 first 20210921020008 last 20241014234749
+  d-503-aftershave-splash n=2 first 20231209190804 last 20241015010554
+  d-503-50ml-eau-de-toilette n=5 first 20191211104638 last 20241014231950
+  d-503-5ml-eau-de-toilette n=2 first 20210921031921 last 20241015005816
+  d-503-post-shave-balm n=6 first 20210921011856 last 20241014230740
+  d-503-bath-soap n=4 first 20211128214257 last 20241015011224
+  d-503-beard-balm n=2 first 20251015055908 last 20260429234304
+  d-503-shampoo-bar n=3 first 20210921033713 last 20241015011551
+  d-503-candle n=1 first/last 20241014234459
+  sb-129-shave-soap n=1 first/last 20260313001750
+  sb-129-shave-soap-3oz n=1 first/last 20221126123721
+  sb-129-50ml-eau-de-toilette n=1 first/last 20230923183316
+  sb-129-aftershave-splash n=0 (no Wayback capture ever)
+  sb-129-body-butter n=1 first/last 20260313001237
+  sb-129-body-lotion n=1 first/last 20260313003123
+  sb-129-conditioner-bar n=1 first/last 20260313003835
+  sb-129-shampoo-bar n=1 first/last 20260313003347
+Note: the 2024-10-15 D-503 splash snapshot read FAILED twice (curl 000, Wayback flapping);
+the 2023-12-09 snapshot read OK (c832_d503_splash_20231209.html): SKU 1096-ASRG, in stock,
+$13.65, scent description = standard Montblanc Legend homage copy, NO literary reference.

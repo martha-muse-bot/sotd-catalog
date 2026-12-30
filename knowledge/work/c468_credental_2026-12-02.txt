@@ -1,0 +1,8 @@
+Run 2026-12-02 ~21:06 CST (468) Credental launch year
+Searches EN/IT/NL: only TESC + my-beard/mijnbaard listings; no dated 2021 source, no review/forum hit.
+my-beard soap https://www.my-beard.com/shave/shaving-cream/tfs-opera-credental-shaving-cream-soap.html live 2026-12-02: 150ml EUR17.95 InStock, 76th anniversary Soap Opera, notes amber/sandalwood/juniper/ginger/petitgrain/rosemary.
+my-beard AS https://www.my-beard.com/shave/aftershave/tfs-aftershave-opera-credental.html search excerpt: 100ml EUR19.95 InStock, alcohol spray, menthol.
+TESC title spells Credenal, scent copy CREDENTAL, blurb 1946 (trap, superseded founding 1945).
+Catalog shards: 0 Credental/Credenal entries. Dataset 242017 max 2026-12-01: 0 rows. Notes >=2026-12-01: 43/0.
+B&M products.json live: 1 gift card, updated_at 2026-12-02T22:07:39-05:00.
+Verdict: 468 narrowed not resolved; 2021 arithmetic only.

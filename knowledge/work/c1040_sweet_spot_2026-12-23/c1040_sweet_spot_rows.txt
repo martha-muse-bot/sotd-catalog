@@ -1,0 +1,55 @@
+brush rows: 115
+first: 2021-02-07 RedMosquitoMM :: 'Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger'
+last:  2026-01-01 gcgallant :: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+by year: {'2021': 52, '2022': 33, '2023': 19, '2024': 7, '2025': 3, '2026': 1}
+author Aresmsu: 1 rows, 2021-08-17 -> 2021-08-17
+author RedMosquitoMM: 47 rows, 2021-02-07 -> 2025-03-30
+author gcgallant: 27 rows, 2022-04-19 -> 2026-01-01
+author nickasimpson: 3 rows, 2022-02-22 -> 2022-02-25
+author sahenders: 34 rows, 2021-07-07 -> 2023-10-26
+author wallygator88: 3 rows, 2021-07-20 -> 2021-07-28
+knot sizes: {'26': 114, '?': 1}
+
+--- rows whose NOTES mention the knot (firsthand commentary) ---
+2021-08-17 Aresmsu: 'Aug. 17, 2021 - SotD - 8.17.2021**\nNew brush day. I have several handles from Derek at WWB and he does a great job providing affordable handles for the market. I had not previously purchased a knot from him so I thought I would give it a try. There are very few reviews online about his Sweet Spot Badger so I took a chance on this one. He set it much lower than I prefer and that&#39;s on me for not being specific. It was high enough to have nice flow through but the middle was a bit dense as a re'
+
+2021-09-08 RedMosquitoMM: 'Sept. 8, 2021**\nThis knot does hit the “sweet spot” for me between backbone, softness, and density. Plus the WWB handle shape is terrifically comfortable to use.'
+
+2021-10-10 sahenders: "[Oct 10, 2021 - Santal Sunday](https://i.imgur.com/N56pWOK.jpg)**\nThe Sweet Spot badger seems to work really well with lathering Milksteak, more so than other bases I've used with this brush. My attempt to use the GEM G-Bar was not so successful. It was definitely milder than some of the other GEM razors I've used, but I think that lulled me in to a false sense of safety. What I thought was a relatively smooth shave actually resulted in quite a bit of irritation.\xa0I also managed to really cut mys"
+
+2021-10-29 sahenders: '[Oct 29, 2021 - Faux-Fragrance Friday](https://i.imgur.com/hA5WimT.jpeg)**\nI’m continuing with Faux-Fragrance Fridays, where I’m dedicating one day every week to using soaps that are fragrance dupes that have been more-or-less neglected. Today’s choice was Opulence, inspired by Parfums De Marly Layton. Off the tub, the scent and scent strength is great, but I’ve also not smelled the original. Getting the soap to properly lather was a whole other issue. I’m not a stranger to Milksteak, but this s'
+
+2021-12-07 RedMosquitoMM: 'Dec. 6, 2021 - #TabacTuesday**\nI have two Wild West Brushworks Sweet Spot knotted brushes on hand and this silver one feels much scrubbier than its Creamsicle counterpart. Looking at the two side by side, I&#39;d guess the “Ag” is set deeper.\nThe MMOC dragged a bit today. I would have sworn I needed a new blade, but my notes say this one only has eight uses on it. I suspect I messed up my tally along the way or accidentally swapped two GEM blades.'
+
+2022-06-02 sahenders: "[**Jun 2, 2022 - LG Day 2 - Barbershop Day**](https://i.imgur.com/FcglIXa.jpeg)\nThe SLOC is a unique looking razor with a double open comb design. It's based on the 1940 Grand Shave King Self Lubricating razor. It's on par with the GC .84 in terms of aggressiveness, and the added lubrication from the top cap's design aids with buffing when in a hurry. It's paired today with the Razorock Barber Pole handle to give it a nice heft. Despite its appearance, it provides a mild and comfortable shave.\nT"
+
+2022-06-13 RedMosquitoMM: '[June 13, 2022 - LG2022 - Day Thirteen - Second Chances](https://i.imgur.com/Mt80MWI.jpg)**\nToday I have both hardware and software a second chance. I&#39;m still uncertain about some of these, but overall this was a good SOTD.\nLet&#39;s start with the brush. I [immediately noticed](https://c.tenor.com/rB8hWIin-2IAAAAC/hmm-suspect.gif) this one felt different than my other Sweet Spot, but also different than any other brush I&#39;ve used. Frankly, I didn&#39;t understand or pay much attention to'
+
+2022-06-22 gcgallant: "06/22/2022 -- ROTY**\n*3 passes.   Face lather.  Excellent shave.*\nAzur is an excellent artisan soap from France. It has an aquatic scent that refers to the Côte d'Azur. I haven't been there, though my son, who lives in Paris, has. Knowing that I planned to use this soap today, last month I asked him to buy the soap, use it, and tell me how it relates to the place. Amazingly, this was not a high priority for him, so I've got nothing. Je suis désolé.\nThere's a vegan version of this soap, but I'm u"
+
+2022-12-21 RedMosquitoMM: "[Wolfman Wednesday](https://i.imgur.com/RM0Lrt2.jpg)**\nDerek's Sweet Spot knots are a terrific value and this one, as set, is one of my favorites overall. It also happens to look terrific with this yellow and white handle.\nAlso, I'm digging the Vespers / Legato combo."
+
+
+catalog brush.json type: <class 'dict'> keys: ['generated', 'source', 'entry_count', 'conflicts', 'unverified_tier']
+'sweet' occurrences in brush.json: 31
+  ... tus": "validated"}, {"id": "unverified/brush/summer-break-steinauer-w-boti-26mm-sweet-grape", "category": "brush", "brand": "Summer Break Soaps", "product": null, "l
+  ... rape", "status": "unverified", "aliases": ["Summer Break Steinauer W/ BOTI 26mm Sweet Grape"], "attestation": {"uses": 3, "distinct_authors": 1, "years": [2024, 2025
+  ... d_status": "unverified"}, {"id": "unverified/brush/wild-west-brushworks-ag-26mm-sweet-spot", "category": "brush", "brand": "Wild West Brushworks", "product": null, "
+  ... , "status": "unverified", "aliases": ["Wild West Brushworks \u201cAg\u201d 26mm Sweet Spot", "Wild West Brushworks \u201cAg\u201d 26mm Sweet Spot #STUBBY | I picked 
+  ... putting it aside and planning to sell it. I like the Wild West Brushworks &quot;Sweet Spot&quot; knot, but my other brush with this knot feels different. Now I know 
+  ... ": "unverified"}, {"id": "unverified/brush/wild-west-brushworks-creamsicle-26mm-sweet-spot", "category": "brush", "brand": "Wild West Brushworks", "product": "Badger
+  ... : "corroborated", "aliases": ["Wild West Brushworks \u201cCreamsicle\u201d 26mm Sweet Spot"], "attestation": {"uses": 8, "distinct_authors": 1, "years": [2022, 2024,
+  ... 0cebe0d329486206cdc2b", "matched_string": "wild west brushworks creamsicle 26mm sweet spot", "target": "Wild West Brushworks \u2014 Badger"}], "decisions": ["corrobo
+  ... ": "unverified"}, {"id": "unverified/brush/wild-west-brushworks-deep-pearl-26mm-sweet-spot-badger", "category": "brush", "brand": "Wild West Brushworks", "product": 
+  ... r", "status": "corroborated", "aliases": ["Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger"], "attestation": {"uses": 16, "distinct_authors": 1, "years": [202
+  ... 0cebe0d329486206cdc2b", "matched_string": "wild west brushworks deep pearl 26mm sweet spot badger", "target": "Wild West Brushworks \u2014 Badger"}], "decisions": ["
+  ... tus": "unverified"}, {"id": "unverified/brush/wild-west-brushworks-matador-26mm-sweet-spot-badger-knot", "category": "brush", "brand": null, "product": null, "label"
+  ... Knot", "status": "unverified", "aliases": ["Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot", "Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot 
+  ... sions": ["2026-12-05: folded unverified/brush/wild-west-brushworks-matador-26mm-sweet-spot-badger-knot-stubby (#STUBBY hashtag annotation, same author sahenders); us
+  ... s": "unverified"}, {"id": "unverified/brush/wild-west-brushworks-milky-way-26mm-sweet-spot", "category": "brush", "brand": null, "product": null, "label": "Wild West
+  ... ot", "status": "unverified", "aliases": ["Wild West Brushworks 'Milky Way' 26mm Sweet Spot"], "attestation": {"uses": 3, "distinct_authors": 1, "years": [2022], "exa
+  ... ", "brand_status": "unverified"}, {"id": "unverified/brush/wild-west-deep-pearl-sweet-spot-badger-26mm", "category": "brush", "brand": null, "product": null, "label"
+  ...  Spot Badger. 26mm", "status": "unverified", "aliases": ["Wild West Deep Pearl. Sweet Spot Badger. 26mm"], "attestation": {"uses": 1, "distinct_authors": 1, "years":
+  ...  "brand_group": null, "brand_status": "unverified"}, {"id": "unverified/brush/a-sweet-ass-blue-g-huck-24mm-with-batch-3-declaration-fuzzies", "category": "brush", "b
+  ...  24mm with batch 3 Declaration fuzzies", "status": "unverified", "aliases": ["a sweet ass blue G_huck 24mm with batch 3 Declaration fuzzies"], "attestation": {"uses"
+  ... ut114 as verified entry example); distinct verified Orange Creamsicle not used, Sweet Spot peer different author/knot not folded", "merged unverified/brush/wild-west

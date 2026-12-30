@@ -1,0 +1,41 @@
+Run 2026-12-25 ~02:06 EST — (1109) Red Crush vs Amethyst Realm photo comparison
+Thread: backlog (1109) — Red Crush vs Amethyst Realm (same collared shape? red sibling of the same blank family?); spun off the 00:06 purple-family run.
+Sources:
+- Maker store feed: wildwestbrushworks.com/products.json?limit=250, live curl fetch 2026-12-25 ~02:06 EST (curl --compressed, Firefox UA + Referer; urllib worked this run for the watches fetch, see below) — 118 products, saved watches/wwbw_products.json.
+- Maker listing photos (Shopify CDN, first 3 of each listing, saved photos/):
+  - Red Crush: rn-image_picker_lib_temp_50a39e85..., _d23cfb78..., _a5db53ad... (v=1790981991)
+  - Amethyst Realm: rn-image_picker_lib_temp_af31db1f..., _83776dd6..., _f9dd7afc... (v=1791245989)
+- Full-corpus census: c1112_census.py/.txt (242,991 rows, max 2026-12-20) + follow-up Blue Crush / CuAu / CuAg scan (appended to c1112_census.txt).
+- Standing watches: c1112_fetch_watches.py + c1112_watchdiff.py/.txt (OLD = c1109 00:06 feeds).
+
+Listings (maker-side, products.json):
+- Red Crush | handle cuau-copy-1 | created 2026-10-02T15:59:29-07:00 | published 2026-10-02T16:00:56-07:00 | $70.00 | avail False | body: Handle Height 71mm, Socket 28mm, Socket Depth 17mm.
+- Amethyst Realm | handle red-crush-copy | created 2026-10-05T17:15:55-07:00 | published 2026-10-05T17:20:31-07:00 | $75.00 | avail False | body: Handle Height 68mm, Socket 28mm, Socket Depth 17mm.
+- Both sold out; created 3 days apart; Realm $5 dearer; Realm 3mm shorter.
+
+Photo comparison (maker photos, read directly):
+- Red Crush (redcrush_0/_1): SAME collared shape family as Realm — rounded top cup, collar ring at mid-height, waisted body. Colourway = ALL-OVER deep red / burgundy-red metallic shimmer swirl with darker red-black marbling; no zoning, no second colour anywhere on the handle (both angles agree). Foot is smooth/rounded.
+- Amethyst Realm (realm_0/_1): TWO-ZONE — near-black glitter top cup + vivid BLUE-purple marbled swirl base; footed base with horizontal ring grooves at the foot (visible in realm_0; Red Crush's foot is smooth — the one shape-level difference, a turning detail, not a different shape family).
+- Both hero photos show a two-band badger knot (dark band, white tips) — display knot only; handles are sold with knot of choice, so do NOT cite the photo knot as the sold knot.
+- VERDICT: DISTINCT colourways, same collared shape family. Red Crush is NOT a red sibling of Realm's blank — Realm's two-zone black/blue-purple pour shares no colour with Red Crush's all-over red swirl. The slug chain (Realm built by duplicating the Red Crush listing) is explained by the shared shape, not a shared pour — consistent with the (1108) rule that a slug proves duplication, not a title change or a pour relationship. Separate entries when/if rows appear; never fold a Red Crush string into Realm or vice versa.
+
+Dataset census (242,991 rows, max 2026-12-20) [catalog]:
+- "red crush" any-field: exactly 1 row — MudAccording 2024-06-14 notes-field Lather Games theme link ("[LG SOTD Jun 14 2024 - EYES EYES BABY](https://imgur.com/a/FtThStj) Theme: Eyes...") — a FALSE POSITIVE, no "Red Crush" product string anywhere. ZERO genuine Red Crush rows corpus-wide. No entry owed on the listing alone.
+- "blue crush" any-field: 0 rows. "cuau" / "cuag" word-boundary: 0 rows each.
+- Bare "crush" brush-field: 10 rows, all other makers — Wolf Whiskers "Cranberry Crush" (MrAdamLerner 2016–2017 x4 + BVsaPike 2020 x1, incl. "THBS Cranberry Crush" Bishop 28mm SHD) and Trotter Handcrafts "Emerald Crush" Archer 26mm Pure Bliss (brokenjaw622, 2025–2026 x4). "Crush" is a shared colourway word across makers — never auto-apply a bare "Crush" string to WWBW.
+
+Store-side side-finds (feed the (1111) families audit):
+- "Crush" IS a WWBW colourway-family word after all: Red Crush (2026-10-02, $70) + Blue Crush (2026-08-12, $45 — store-opening day, the cheapest listing on the store). Blue Crush vs Red Crush photo comparison still open (new lead 1113).
+- CuAu EXISTS as a title (created 2026-09-30, $70, handle "cuag") — CuAu = copper+gold (chemical symbols). NO "CuAg" title on the store; "cuag" survives only as CuAu's handle slug, i.e. CuAu was built by duplicating a listing whose slug was "cuag" — a deleted/renamed "CuAg" listing, or a mistyped slug. A CuAg (copper+silver) colourway is unpinned (new lead 1112). Do NOT cite a CuAg product.
+- Slug chain refined: Red Crush (cuau-copy-1) was itself copied from the CuAu listing — the copy chain is CuAg? -> CuAu -> Red Crush -> Amethyst Realm, all collared-shape listings (CuAu 2026-09-30 -> Red Crush 2026-10-02 -> Realm 2026-10-05). Dates are listing-copy dates, not pour dates (per (1108)).
+
+Watches — ALL NO CHANGE vs 00:06 feeds [catalog]:
+- (478) B&M 90/43, zero flips (Spice splash still out $24.99; Seville splash out / balm in $21.99; Ubrique splash in $24.99; Lavanille sample in $3.99; Dorco Prime Platinum (10) still out $1.49).
+- (e) CL 12 products, same four TBD titles, all available:true, $70/2 oz.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240, zero flips; (1101) BF2026 bath: Liguria/Verbena/Peffercorn/Mellon/Brutish in; Goron Spice/Yue/Rejuvenation/Senescence still out.
+- Method note: urllib worked for all four watch feeds this run (B&M, CL, WWBW OK urllib); Stirling urllib IncompleteRead'd (known) — curl fallback worked first try. The 00:06 run's WWBW urllib 403 was transient, not a block — never cite a single 403 as a delist.
+
+Backlog changes: (1109) RESOLVED; 2 new narrow leads: (1112) CuAg — did a "CuAg" listing exist (slug "cuag" behind CuAu), and is it a copper+silver colourway that never shipped or was renamed?; (1113) Blue Crush vs Red Crush photo comparison + whether "Crush" is a WWBW colourway family (two-zone? swirl? price/shape differences: Blue Crush $45, store-opening day).
+Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing per the Dec 22 keeper ruling.
+Reporting: Routine learning — no report (a photo-comparison resolution with fold rules is catalog guidance recorded in the knowledge files, not a lineage/merge emergency, brand closure, or named-mystery solution).

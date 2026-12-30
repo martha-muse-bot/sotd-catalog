@@ -1,0 +1,143 @@
+Evidence note — Run 2026-12-23 ~06:06 EST — (1050) author-scoped inventory numbering, GENERAL census [catalog]
+================================================================================================
+
+Thread: backlog (1050), spun off the 02:06 run (1032). Question: does ANY author besides
+Letitroll13 number their brushes (or other products) with a leading digit as an owner-
+inventory number?
+
+CORPUS: sotd_2016–2026_full.json, 242,991 rows, max thread_date 2026-12-20 (no new pull;
+Dec 21 still missing per the Dec 22 keeper ruling).
+
+SCRIPTS / OUTPUTS (this dir):
+- c1050_inventory_numbering.py / .txt — brush-field ^digit census + any-field maker-prefix
+  census + folded (1027)/(1019)/(471)/(479) rechecks.
+- c1050_followup.py / .txt — proper TFS 75th/80th checks + oddball leading-digit strings
+  with authors/notes (NOTE: the 2XL and bare-80 sections in this file are over-broad —
+  "2XL" is the Morris & Forndran size; the TFS counts in the headers are the clean ones).
+- c1050_watchdiff.py / .txt + watches/ — standing feed rechecks vs the 04:06 feeds.
+- One-off Omega code census + single-author-code check (inline python, outputs in this note).
+
+FINDINGS — (1050) RESOLVED: NO other author numbers brushes. Letitroll13 is alone.
+----------------------------------------------------------------------------------
+Brush-field strings starting with a digit: 2,897 rows / 218 authors.
+Buckets: size-mm 2,613 ("26mm ...") | digit-attached 188 | digit-space 57 | year 22
+("1930s Rubberset") | size-dims 1 | size-weight 1 | other 15.
+
+Digit-attached (188 rows) decomposes as:
+- Letitroll13: 88 rows — his 1DG–6DG / 3Dogwood / 4Dogwood sequence (already resolved
+  02:06; re-confirmed: the ONLY multi-digit sequence in the corpus — 6 distinct
+  (digit, maker) pairs, no other author has >=2 genuine ones).
+- "3D" false positives: wallygator88 57 + RedMosquitoMM 23 + EldrormR 3 + others —
+  "3D Printed ..." handles. The "3" is the technology, never a number. METHOD NOTE:
+  any ^\d+ census must exclude "3D" FIRST, or wallygator88/RedMosquitoMM look like
+  a sequence.
+- Omega model codes: the digit-attached bucket also catches bare-code forms
+  ("011842 Premium" 1x); see Omega section below.
+- "4Tune Woodworks" 5x (Quadricwan, 2016-11-12 → 2017-02-19, "24mm VS Finest") —
+  NOT an inventory number: the "4" is part of the maker's name (pun on "fortune").
+  His own note (2016-11-12): "A friend of mine turned this handle for me" — a
+  friend-turned one-off handle with a Virginia Sheng knot. Web search 2026-12-23
+  ("4Tune Woodworks" shaving brush handle): ZERO hits anywhere. Lead-grade:
+  friend-turned one-off, no maker footprint; never a brand entry on this evidence.
+  New lead (1055): second-attestation route (Etsy/IG/B&B).
+- Singletons, all resolved as non-numbers: "1st release vie long epsilon"
+  (uncle_dubya 2016 — ordinal + Vie-Long Epsilon model, fold to the model);
+  "2nd Batch Broosh Doglaration." (see Doglaration — one row of a 394-row family,
+  "Broosh" = poster spelling, "2nd Batch" = batch descriptor, never a number);
+  "30mmTuxedo Synth" (andrewpalombo 2017 — size-attached, fold to Tuxedo knot);
+  "28ish mm Envy Shave Broom in Carnavis & Richardson" (vigilantesd 2018 — "Broom"
+  is his pet name for a stiff brush; Envy Shave handle + C&R material, both already
+  established in lineages.md; never a "Broom" model); "2XL Satin Butterscotch -
+  Paladin" 1x (2XL is a Paladin/M&F SIZE, not a number — the follow-up's 317-row
+  "2XL" section is Morris & Forndran 2XL, a known size); "15 Year Old Hands"
+  (bacconchop 2024 — JOKE brush, Lather Games-era "hands" gag, never fold);
+  "24 Maggard Timberwolf" (steelersroc86 2020 — size-first, fold to Maggard
+  Timberwolf 24mm); "1930s Rubberset" 2x (mammothben — decade dating).
+- Digit-space (57 rows): "10049 Omega Pure bristle" 37x + "10065 omega boar" 1x
+  (Omega model codes, reversed order); "1 | Semogue 620" 7x (mpontiff, June 2017 —
+  his 30/30-challenge template artifact: "1 |" is the brush-slot number in his
+  daily template; strip "1 | " on his strings only, fold to Semogue 620);
+  "2 band finest ..." (band count, not a number); "3 Claveles" 3x (brand name);
+  "2 dollar AliExpress Badger" (price joke); "011842 Premium" 1x (Omega code +
+  descriptor); "15 Year Old Hands" (joke, see above).
+
+Any-field ^\d+(maker) census: 231 rows — 143 are thread_id false positives
+(Reddit base36 IDs "1dgb9nv"/"9dgabs" start with digits; METHOD NOTE: exclude
+thread_id/comment_id from any-field digit censuses). The remaining 88 are all
+Letitroll13 brush rows. No other field carries inventory numbering.
+
+OMEGA MODEL CODES — established as the other big digit-leading family [catalog]
+----------------------------------------------------------------------------------
+Omega brushes are cited by 4–6-digit model code, heavily: 70+ distinct codes in the
+brush field. Top codes (adjacent-pattern census — conservative, misses intervening-
+word forms like "Omega - 011842" / "Omega (Boar) 011842", so true totals run higher):
+20102: 755/10 authors; 10049: 679/54; 11137: 497/19; 10066: 451/25; 10098: 434/43;
+11047: 260/25; 40033: 222/16; 20106: 202/4; 11126: 191/16; 10065: 153/16 (substring
+total 252 rows — "Omega- 10065 Boar 23mm", "Omega S10065, S-Brush"); 10048: 128/18;
+10029: 115/4; 011842: 74 adjacent (substring total 159 rows — "Omega 011842" 70x,
+"Omega - 011842 Connaught" 34x, "Omega (Boar) 011842 - Connaught" 26x, "Faux Jade
+#011842 27mm" 14x). Catalog guidance: a leading 4–6-digit code + "Omega" is a MODEL
+NUMBER, never an inventory number and never a size — fold on the code.
+Single-author codes needing a model-list check (new lead 1056): "11049" (Old_Hiker
+57x — he also uses 11047 63x, so likely his typo of 11047, lead-grade); oswald_heist
+"1137" 76x — ESTABLISHED same-author typo of 11137 (he uses 11137 124x for the same
+brush; fold his "1137" → 11137); oswald_heist "13732" 55x / "13272" 7x — unpinned
+(real models or typos?); "81151" (loudmusicboy 53x, his only Omega code — plausibly
+real, 81xxx series attested); "13109" (Kelvinator_61 29x); "146818" (FredBikes9876
+12x); "343178" (ginopono 8x).
+
+"DOGLARATION" — community portmanteau, ESTABLISHED (was missing from glossary.md)
+----------------------------------------------------------------------------------
+"Doglaration" = Dogwood-handle + Declaration Grooming knot brush. Full-corpus:
+537 all-field rows / 31 authors; 394 brush-field rows / 31 authors, 2017–2024
+(peak 2018: 230). Top strings: "Doglaration B4" 42x, "Doglaration B5" 31x,
+"Doglaration Seascape 27mm B3" 29x, "Doglaration 28mm B4" 28x, "Doglaration Custom
+B6" 25x, "B5 Doglaration Abyss" 20x. B-batch coverage (brush field, per-occurrence):
+B2: 2, B3: 29, B4: 129, B5: 82, B6: 62, B7: 25, B8: 4, B13: 3, B14: 3 (55 rows carry
+no B-number). Catalog already treats these as Dogwood Handcrafts brand brushes:
+42 unverified brush.json entries carry "doglaration" (e.g. unverified/brush/b14-
+doglaration, unverified/brush/doglaration-b13). Glossary entry added this run;
+new lead (1054): do the 42 entries cover B2–B8/B13/B14, and are the B13/B14 rows
+genuine DG-batch knots or later re-knots?
+
+FOLDED WATCH RECHECKS (dataset, no new pull — 242,991 rows, max 2026-12-20)
+----------------------------------------------------------------------------------
+- (1027) B17 Magic Hour brush rows: 1 — unchanged, watch stays open.
+- (1019) B19 rows (any field): 0 — unchanged, watch stays open.
+- (471) TFS 80th aftershave: ZERO genuine rows (proper check: aftershave field must
+  name TFS + 80th/80 anniversario — 0 rows; the bare-"80" count of 427 is sizes/
+  years/notes noise). Watch stays open as a first-use watch.
+- (479) TFS 75th aftershave: ZERO genuine rows (proper check: TFS + 75th/75
+  anniversario — 0 rows; the bare-"75" count of 384 is "(75)" balm sizes and
+  "1775" years). The 75th AS product exists (La Barbería listing, established in
+  the (479) thread) but has no dataset use yet. Watch stays open.
+- (1053) WWBW "Blemish" listings census: CDX retry attempted — IA FLAPPING this run
+  (one barristermann.com CDX query returned data; the Etsy blemish-filter query
+  returned "Internet Archive: Temporarily Offline"). Route unavailable, NOT a zero.
+  Stays open.
+- (389) c4-narrow-389: not rechecked this run (CDX-dependent; IA flapping).
+
+STANDING WATCHES (live feeds, vs 04:06 feeds — ALL NO CHANGE)
+----------------------------------------------------------------------------------
+- (478) B&M: 90 products, 43 any-avail, zero flips. Spice splash out $24.99; Seville
+  splash out $24.99 (Seville BALM in $21.99); Ubrique splash in $24.99; Lavanille
+  sample in $3.99; Dorco Prime Platinum DE Blades (10) out $1.49.
+- (e) CL: 12 products, same four "To Be Discontinued" titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz
+  (samples $4); Confluence $75/60 mL, La Petite Prairie $75.
+- (756) Stirling: 850 total (250+250+250+100), 819 any-avail, zero flips. Goron Spice
+  bath out, rest in; Liguria bath in; Peffercorn all 5 in; Rejuvenation bath out;
+  SB-129 EdT live; Eggnog splash sample in / full-size out, soap jar in.
+- SBS: 66/46. gatsby.sg byte-identical (31,841 bytes, sha f4a7e7b5ec70); gel still
+  prints 185g. Scent Descriptions visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS La Barbería: 5.11 soap out / AS in; 75th soap in / AS out — SAME.
+- (1006) Stone Field: 376 products, still exactly 6 Touque SKUs (Caprificus/Meridian/
+  Brûlé × soap/splash). Touque maker site: 12 products, no change (6 scents × 2:
+  Caprificus, Taiga, Plume Noire, Meridian, Limoeiro, Brûlé).
+- (905) AVSC: 39 products, 34 any-avail; same 5 OUT (CATALYST/MERIDIAN/CITADEL
+  FRONTIER DEODORANT, HEIRLOOM/AETHERIUM XL SOAP BAR).
+
+REPORTING: Routine learning — no report. (1050) confirms a negative (no second
+numberer) and records two established glossary/fold items (Doglaration; Omega model
+codes) plus lead-grade singles (4Tune, 11049) — catalog guidance in the knowledge
+files, not a lineage/merge emergency, brand closure, or named-mystery solution.

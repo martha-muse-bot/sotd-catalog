@@ -1,0 +1,202 @@
+2023-02-03 650 product URLs
+2023-03-19 668 product URLs
+2023-06-28 744 product URLs
+2023-08-10 713 product URLs
+2023-10-17 743 product URLs
+2023-11-10 762 product URLs
+2023-12-12 826 product URLs
+2024-01-07 826 product URLs
+2024-02-04 657 product URLs
+2024-03-30 536 product URLs
+2024-04-01 537 product URLs
+2024-07-13 691 product URLs
+2025-07-04 780 product URLs
+2025-12-06 802 product URLs
+2026-01-23 833 product URLs
+2026-03-02 858 product URLs
+live products: 844
+stirling-black handles in Mar 2026 sitemap: ['stirling-black-aftershave-splash', 'stirling-black-bath-soap', 'stirling-black-beard-balm', 'stirling-black-beard-pre-shave-oil', 'stirling-black-body-lotion', 'stirling-black-candle', 'stirling-black-conditioner-bar', 'stirling-black-eau-de-toilette', 'stirling-black-post-shave-balm', 'stirling-black-shampoo-bar', 'stirling-black-solid-cologne', 'stirling-black-solid-cologne-jar', 'stirling-black-wax-melt']
+targets: 81
+
+2023-02-03 2023-03-19 2023-06-28 2023-08-10 2023-10-17 2023-11-10 2023-12-12 2024-01-07 2024-02-04 2024-03-30 2024-04-01 2024-07-13 2025-07-04 2025-12-06 2026-01-23 2026-03-02       LIVE
+coconut-lime-bath-soap                                .          Y          Y          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+coconut-lime-beard-pre-shave-oil                      Y          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          Y          Y          .
+coconut-lime-body-butter                              .          Y          Y          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+coconut-lime-body-lotion                              .          .          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+coconut-lime-conditioner-bar                          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+coconut-lime-shampoo-bar                              .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+coconut-lime-shave-soap                               .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+gin-tonic-on-the-rocks-bath-soap                      .          Y          Y          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+gin-tonic-on-the-rocks-conditioner-bar                .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+gin-tonic-on-the-rocks-shampoo-bar                    .          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          .          .          .          .          .
+gin-tonic-on-the-rocks-shave-soap                     Y          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          .          .          .          .          .
+glastonbury-bath-soap                                 .          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          Y          .
+glastonbury-shave-soap                                .          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          Y          .
+iced-pineapple-bath-soap                              .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+iced-pineapple-beard-pre-shave-oil                    .          Y          Y          Y          Y          .          .          .          .          Y          Y          Y          Y          .          Y          Y          .
+iced-pineapple-body-butter                            .          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          .
+iced-pineapple-body-lotion                            .          .          Y          Y          Y          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+iced-pineapple-conditioner-bar                        .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+iced-pineapple-shampoo-bar                            Y          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          .
+iced-pineapple-shave-soap                             .          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-bath-soap                                  .          Y          Y          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-beard-balm-1-2oz                           .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+island-man-beard-balm-2oz                             .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+island-man-beard-pre-shave-oil                        .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          Y          Y          .
+island-man-body-butter                                .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-body-lotion                                .          .          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-conditioner-bar                            .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-shampoo-bar                                .          Y          Y          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+island-man-shave-soap                                 .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+lime-bath-soap                                        .          Y          Y          .          .          .          .          .          .          Y          Y          .          Y          .          .          Y          .
+lime-beard-pre-shave-oil                              .          Y          Y          .          .          .          .          .          .          Y          Y          Y          Y          Y          Y          Y          .
+lime-post-shave-balm                                  .          Y          Y          Y          .          .          .          .          .          Y          Y          .          Y          Y          Y          Y          .
+lime-shave-soap                                       .          Y          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          Y          .
+port-au-prince-bath-soap                              .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .          .
+port-au-prince-shave-soap                             .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .          .
+satsuma-bath-soap                                     .          Y          Y          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-beard-balm-1-2oz                              .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-beard-balm-2oz                                .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-beard-pre-shave-oil                           Y          Y          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          Y          Y          .
+satsuma-body-butter                                   .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-body-lotion                                   .          .          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-conditioner-bar                               .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-shampoo-bar                                   .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+satsuma-shave-soap                                    .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+scarn-bath-soap                                       .          Y          .          .          .          .          .          .          .          Y          Y          .          .          .          .          Y          .
+scarn-beard-balm-1-2oz                                .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+scarn-beard-balm-2oz                                  .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+scarn-beard-pre-shave-oil                             .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+scarn-conditioner-bar                                 .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          Y          .
+scarn-post-shave-balm                                 Y          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          Y          .
+scarn-shampoo-bar                                     .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          Y          .
+scarn-shave-soap                                      .          Y          Y          Y          .          .          .          .          .          Y          Y          Y          Y          .          .          Y          .
+stirling-black-aftershave-splash                      .          .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          L
+stirling-black-bath-soap                              .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-beard-balm                             .          .          .          .          .          .          .          .          .          .          .          Y          Y          .          Y          Y          L
+stirling-black-beard-pre-shave-oil                    .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-body-lotion                            .          .          .          .          .          .          .          .          .          .          .          .          .          .          Y          Y          L
+stirling-black-candle                                 .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-conditioner-bar                        .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-eau-de-toilette                        .          .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          L
+stirling-black-post-shave-balm                        .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-shampoo-bar                            .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-black-solid-cologne                          .          .          .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          .
+stirling-black-solid-cologne-jar                      .          .          .          .          .          .          .          .          .          .          .          .          .          .          Y          Y          L
+stirling-black-wax-melt                               .          .          .          Y          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          L
+stirling-green-bath-soap                              .          Y          Y          Y          .          .          .          .          Y          Y          Y          .          .          .          .          Y          .
+stirling-green-beard-balm-1-2oz                       .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .          .
+stirling-green-beard-balm-2oz                         .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .          .
+stirling-green-beard-pre-shave-oil                    .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          .          Y          .          .
+stirling-green-conditioner-bar                        .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          Y          .
+stirling-green-shave-soap-1                           .          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          Y          .          .          .          .
+stirling-green-solid-cologne                          .          .          .          .          .          .          .          .          Y          Y          Y          Y          Y          .          .          .          .
+the-fresher-bath-soap                                 .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+the-fresher-beard-balm-1-2oz                          .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+the-fresher-beard-balm-2oz                            .          .          .          .          .          .          .          .          .          Y          Y          Y          .          .          .          .          .
+the-fresher-beard-pre-shave-oil                       .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          Y          Y          .
+the-fresher-conditioner-bar                           .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+the-fresher-shampoo-bar                               .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+the-fresher-shave-soap                                .          .          .          .          .          .          .          .          .          Y          Y          Y          Y          .          .          .          .
+varen-bath-soap                                       Y          Y          Y          .          .          .          .          .          Y          Y          Y          .          .          .          .          Y          .
+varen-shave-soap                                      .          Y          Y          Y          Y          .          .          .          Y          Y          Y          Y          .          .          .          Y          .
+
+--- brackets (first-observed-absence; presence is strong, absence weak) ---
+coconut-lime-bath-soap                        DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+coconut-lime-beard-pre-shave-oil              DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+coconut-lime-body-butter                      DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+coconut-lime-body-lotion                      DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+coconut-lime-conditioner-bar                  DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+coconut-lime-shampoo-bar                      DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+coconut-lime-shave-soap                       DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+gin-tonic-on-the-rocks-bath-soap              DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+gin-tonic-on-the-rocks-conditioner-bar        DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+gin-tonic-on-the-rocks-shampoo-bar            DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+gin-tonic-on-the-rocks-shave-soap             DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+glastonbury-bath-soap                         DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+glastonbury-shave-soap                        DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+iced-pineapple-bath-soap                      DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+iced-pineapple-beard-pre-shave-oil            DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+iced-pineapple-body-butter                    DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+iced-pineapple-body-lotion                    DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+iced-pineapple-conditioner-bar                DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+iced-pineapple-shampoo-bar                    DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+iced-pineapple-shave-soap                     DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-bath-soap                          DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-beard-balm-1-2oz                   DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+island-man-beard-balm-2oz                     DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+island-man-beard-pre-shave-oil                DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+island-man-body-butter                        DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-body-lotion                        DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-conditioner-bar                    DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-shampoo-bar                        DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+island-man-shave-soap                         DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+lime-bath-soap                                DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+lime-beard-pre-shave-oil                      DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+lime-post-shave-balm                          DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+lime-shave-soap                               DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+port-au-prince-bath-soap                      DEAD  mar30=Y last_pres=2024-04-01 first_abs=2024-07-13
+port-au-prince-shave-soap                     DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-bath-soap                             DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-beard-balm-1-2oz                      DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-beard-balm-2oz                        DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-beard-pre-shave-oil                   DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+satsuma-body-butter                           DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-body-lotion                           DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-conditioner-bar                       DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-shampoo-bar                           DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+satsuma-shave-soap                            DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+scarn-bath-soap                               DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+scarn-beard-balm-1-2oz                        DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+scarn-beard-balm-2oz                          DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+scarn-beard-pre-shave-oil                     DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+scarn-conditioner-bar                         DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+scarn-post-shave-balm                         DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+scarn-shampoo-bar                             DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+scarn-shave-soap                              DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+stirling-black-aftershave-splash              LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:56:59-05:00 created_at=2024-06-04T16:33:14-05:00 avail=True
+stirling-black-bath-soap                      LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T19:50:49-05:00 created_at=2022-11-22T11:11:38-06:00 avail=True
+stirling-black-beard-balm                     LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:57:06-05:00 created_at=2024-06-05T19:32:52-05:00 avail=True
+stirling-black-beard-pre-shave-oil            LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T19:07:34-05:00 created_at=2024-06-05T19:22:29-05:00 avail=True
+stirling-black-body-lotion                    LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:57:07-05:00 created_at=2026-01-16T14:59:09-06:00 avail=True
+stirling-black-candle                         LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:56:43-05:00 created_at=2023-06-29T19:05:07-05:00 avail=True
+stirling-black-conditioner-bar                LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:57:01-05:00 created_at=2024-06-05T19:24:19-05:00 avail=True
+stirling-black-eau-de-toilette                LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2025-01-20T08:20:20-06:00 created_at=2022-11-22T11:16:42-06:00 avail=True
+stirling-black-post-shave-balm                LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:57:02-05:00 created_at=2024-06-05T19:25:30-05:00 avail=True
+stirling-black-shampoo-bar                    LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:57:03-05:00 created_at=2024-06-05T19:26:38-05:00 avail=True
+stirling-black-solid-cologne                  DEAD  mar30=. last_pres=2026-03-02 first_abs=LIVE
+stirling-black-solid-cologne-jar              LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-01-16T14:45:11-06:00 created_at=2026-01-16T10:54:38-06:00 avail=True
+stirling-black-wax-melt                       LIVE  mar30=. last_pres=LIVE first_abs=None | published_at=2026-08-06T12:56:44-05:00 created_at=2023-06-30T07:26:05-05:00 avail=True
+stirling-green-bath-soap                      DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+stirling-green-beard-balm-1-2oz               DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+stirling-green-beard-balm-2oz                 DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+stirling-green-beard-pre-shave-oil            DEAD  mar30=Y last_pres=2026-01-23 first_abs=2026-03-02
+stirling-green-conditioner-bar                DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+stirling-green-shave-soap-1                   DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+stirling-green-solid-cologne                  DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+the-fresher-bath-soap                         DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+the-fresher-beard-balm-1-2oz                  DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+the-fresher-beard-balm-2oz                    DEAD  mar30=Y last_pres=2024-07-13 first_abs=2025-07-04
+the-fresher-beard-pre-shave-oil               DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+the-fresher-conditioner-bar                   DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+the-fresher-shampoo-bar                       DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+the-fresher-shave-soap                        DEAD  mar30=Y last_pres=2025-07-04 first_abs=2025-12-06
+varen-bath-soap                               DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+varen-shave-soap                              DEAD  mar30=Y last_pres=2026-03-02 first_abs=LIVE
+
+--- live handles per (854) line (migration check) ---
+coconut-lime              live: []
+iced-pineapple            live: []
+glastonbury               live: ['glastonbury-eau-de-toilette']
+island-man                live: ['island-man-beard-balm', 'island-man-eau-de-toilette', 'island-man-solid-cologne-jar']
+satsuma                   live: []
+scarn                     live: ['scarn-eau-de-toilette', 'scarn-solid-cologne-jar']
+stirling-green            live: ['stirling-green-beard-balm', 'stirling-green-eau-de-toilette', 'stirling-green-solid-cologne-jar']
+the-fresher               live: ['the-fresher-beard-balm', 'the-fresher-eau-de-toilette-cologne', 'the-fresher-solid-cologne', 'the-fresher-solid-cologne-jar']
+varen                     live: ['varen-eau-de-toilette']
+port-au-prince            live: []
+lime                      live: ['lime-witch-hazel-aloe']
+gin-tonic-on-the-rocks    live: []
+stirling-black            live: ['stirling-black-aftershave-splash', 'stirling-black-bath-soap', 'stirling-black-beard-balm', 'stirling-black-beard-pre-shave-oil', 'stirling-black-body-lotion', 'stirling-black-candle', 'stirling-black-conditioner-bar', 'stirling-black-eau-de-toilette', 'stirling-black-post-shave-balm', 'stirling-black-shampoo-bar', 'stirling-black-shave-soap', 'stirling-black-solid-cologne-jar', 'stirling-black-wax-melt']
+
+saved c854_matrix_2026-12-17.json

@@ -1,0 +1,5 @@
+rows 242884 max thread_date 2026-12-17 hits 4
+('2020-05-21', 'iaregerard', 'notes', 'May 21, 2020 - No Picture, No Problem** | Late night shave. Very efficient shave, if but a little blade feel. No nicks, BBS. I had heard that ')
+('2020-06-28', 'iaregerard', 'notes', '[June 28, 2020 - Acutely Active Artisan Attains Annual Arena](https://i.imgur.com/LmmKNzE.jpg)** | It&#39;s 1am and I&#39;m down with the clow')
+('2021-07-23', 'Leccinum-scabrum', 'notes', '[SOTD July 23, 2021 - potential NSFW](https://imgur.com/6wbneCb) | Zenith 506U XSE - Olive Wood Handle | First time using a TFS soap, and I was ')
+('2021-07-23', 'Leccinum-scabrum', 'soap', 'TFS - Mattino')

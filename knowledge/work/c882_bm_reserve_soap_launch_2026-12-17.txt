@@ -1,0 +1,114 @@
+# (869)/(870) B&M Reserve Cool SOAP launch date + Beaudelaire pin — evidence note
+Learner run 2026-12-17 ~23:06 CST. Thread: backlog (869) Reserve Cool SOAP launch date
+(bracket (Oct 2016, May 2017] from the Dec-17 13:06 (867) run) + (870) Beaudelaire Aug 15, 2016
+pin into product_lines.md. Standing watches (478)/(756)/(e) rechecked same run.
+
+## Verdicts
+- (869) RESOLVED: Barrister's Reserve SOAP line launched **June 9, 2017** (Classic, Cool,
+  Spice). The first Reserve soaps were the **Reserve base — NOT Glissant**. Reserve is its
+  own lanolin-free base, maker-attested.
+- (870) RECORDED with correction: Beaudelaire's Aug 15, 2016 date is a full RE-release,
+  not the debut — Daily Lather's standard-line table lists Beaudelaire first released
+  Aug 2014. Never cite Aug 15, 2016 as the Beaudelaire launch.
+
+## (869) launch date — sources
+- Daily Lather, "History of Barrister and Mann" (updated 2025-05-05), Barrister's Reserve
+  Soap Line section: "This line was released on June 9, 2017. The beta formula was seen
+  in the Soapmakers of Awesometown release on April 1, 2017." Table: Classic / Cool /
+  Spice "Jun 2017"; Fern + Lavender "Sep/Dec 2017"; Waves Nov 2018; Fougère Gothique
+  Oct 2017 "listed only for the sake of completeness, as the base was used for the soap.
+  It is not part of the line, a seasonal release and without a matching Barrister's
+  Reserve aftershave (it's regular Tonique)."
+- Corroborating window (all firsthand, all consistent with a June 9 launch):
+  - 2017-05-08 MrTooNiceGuy, first dataset Reserve Cool soap row — PRE-RELEASE tub:
+    "This stuff had been sitting in my PO Box for almost a week... Y'all need to get
+    some when it comes out... Will told me it was 'miles and miles ahead' of the
+    Soapmakers of Awesometown base." (sotd_2017_full.json). Explains why first dataset
+    use (May 8) predates the launch — pre-release samples circulated ~4 weeks early.
+  - Samples in hands May 18–30 (darkfox45 May 18 Reserve Classic sample; BungleBungleBungle
+    May 28, sample from /u/Angry_Cardboard_Box; jomamarocks May 30, "sample for a week").
+  - First tub in-hands 2017-06-10 (Huckleberryking, TTS link, "so much better than
+    Awesometown").
+  - B&B SOTD "FREE WEEK" thread, published 2017-06-12: Reserve soaps in use, reviewer
+    treats the line as released ("I've been anticipating the release... When it was
+    confirmed that Soapmakers of Awesometown was essentially a beta of the base that
+    would ultimately become the Barrister's Reserve soaps").
+  - B&B 521045, "B & M Cool (soap) review", published 2017-06-15: "I ordered a tub of
+    the Cool Reserve soap when it went live."
+  - Will Carius answering the three-bases question June 11, 2017 (B&B 527966 p.2 #22,
+    see below) — Reserve treated as a live line two days after June 9.
+- Caveat: the exact day June 9 rests on Daily Lather alone (community-compiled history,
+  but one that has proven reliable on B&M dates — Latha discontinuation announcement
+  Feb 15, 2018; Beaudelaire Aug 15, 2016 re-release). New lead (882): firm the day with
+  a maker June 2017 newsletter or a B&B vendor announcement.
+- Wayback route EXHAUSTED: CDX query barristerandmann.com/products/*reserve* returns []
+  (zero captures); availability API for the guessed slug
+  barristerandmann.com/products/barristers-reserve-cool-shaving-soap returns no snapshots.
+  Live maker products.json (2026-12-17): zero Reserve products in the 90-product feed —
+  the line is delisted from the maker store. Do not cite Sept 10, 2016 (the aftershave
+  launch, (867)) for the soap.
+
+## (869) base question — NOT Glissant
+- Will Carius, verbatim, B&B 527966 p.2 #22 (June 11, 2017), answering "Why does
+  Barrister and Mann have 3 different soap bases? Your main line (glissant and
+  non-glissant), Latha and now Barrister's Reserve":
+  "Glissant is the flagship. Lanolin, shea butter, and allantoin, complex, unusual
+  scents, excellent cushion and slickness... Reserve is my baby. My very best work to
+  date. Lanolin-free for those with the (surprisingly common) sensitivity, unaffected
+  by basically all hard water conditions (including sea water; I checked), and home to
+  the vintage re-creations of Reserve. But it's difficult to manufacture and not really
+  like any soap on the market; in fact, chemically, it has more in common with a cream
+  than a soap. It also has absolutely immense water requirements, à la White Label (if
+  not greater) and IFRA-compliant fragrances, but the packaging is a little bit of a
+  work in progress, and the base is not intended for use with anything OTHER than the
+  Reserve line, with the possible exception of Fougère Gothique."
+- Corroboration: Daily Lather publishes SEPARATE ingredient lists for Barrister's
+  Reserve (Beta - SoA), Barrister's Reserve (Final - Classic), and Glissant — distinct
+  formulas, Reserve lanolin-free; and Excelsior is described as "combining the best
+  properties of White Label, Glissant and Barrister's Reserve bases" (Reserve as a
+  distinct base input). Dataset: zero Glissant tags on any of the 734 Reserve Cool
+  soap rows (4 carry the later "(Omnibus)" tag only).
+- Catalog guidance: Reserve Cool soap = scent + Reserve-base product; never fold into a
+  Glissant-era entry (no Glissant Cool soap ever existed — Cool only ever shipped as
+  Reserve, then Omnibus). The Oct-21 product_lines.md Reserve entry already asserted
+  "line AND base"; this run adds the maker verbatim + the launch-day corroboration.
+
+## (870) Beaudelaire — pin as recorded
+- Aug 15, 2016 full release (soap + aftershave), pre-orders ship week of Aug 8, per the
+  maker's July 2016 Insider newsletter — already pinned in lineages.md (867) run.
+  Recorded into product_lines.md B&M base-eras entry with the re-release caveat:
+  Daily Lather standard-line table lists Beaudelaire first released Aug 2014 (Feb 2019
+  and Dec 2023 returns follow). Aug 15, 2016 = full re-release in the Glissant era.
+
+## Method note
+- Pre-release-sample trap (complement to the AeroShave "recency trap"): first dataset
+  use can precede retail launch by weeks when samples/tubs circulate pre-launch
+  (Reserve Cool: first use May 8, launch June 9). First-use date is a lower bound on
+  circulation, never the launch date, when the note says "when it comes out" or names
+  a sample. Check the note before dating a launch off first use.
+
+## Dataset census (this run)
+- Reserve Cool soap-field rows: 734 (sotd_2016–2026 yearly files). First genuine:
+  2017-05-08 MrTooNiceGuy (pre-release, see above). First Reserve Classic soap row:
+  2017-05-18 darkfox45 (sample); first Reserve Spice: 2017-05-26 hawns (TTS link).
+  The 2017-01-18 hawns row in the raw 'reserve'+'cool' soap filter is a false
+  positive (soap = "Local Gent Tobacco Lounge"; match came from the notes field
+  mentioning "Special Reserve" + "cool" — filter artifact, not a product string).
+- No new dataset pull since the 21:06 run (max thread_date still 2026-12-16).
+
+## Watches (this run, ~23:06 CST)
+- (478) B&M: NO CHANGE — 90 products, 46 any-avail; Spice Aftershave Splash still
+  sold out, Spice balm available. Raw feed: bm_products_2026-12-17_23.json.
+- (756) Stirling: NO CHANGE — 850 products, 821 any-avail; Goron Spice bath + 
+  Rejuvenation bath still sold out; Liguria + Peffercorn all 5 formats in stock.
+  Raw feeds: st1-4_products_2026-12-17_23.json.
+- (e) CL Parfums wind-down: NO CHANGE — 12 products, same four "To Be Discontinued"
+  titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true,
+  $70/2 oz; Confluence $75/60 mL, La Petite Prairie $75. Raw feed:
+  cl_products_2026-12-17_23.json.
+
+## Files
+- This note: knowledge/work/c882_bm_reserve_soap_launch_2026-12-17.txt
+- Raw feeds: knowledge/work/bm_products_2026-12-17_23.json,
+  cl_products_2026-12-17_23.json, st1-4_products_2026-12-17_23.json
+- CDX negative: knowledge/work/c869_bm_reserve_cdx.json (empty [])

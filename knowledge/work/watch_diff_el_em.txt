@@ -1,0 +1,31 @@
+Watch diff — el (2026-11-25 ~03:06) -> em (2026-11-25 ~05:06)
+All stores el -> em (both full sets).
+
+== B&M (el->em) ==  old 86/42 avail  ->  new 86/42 avail
+  NO CHANGE
+
+== Chatillon Lux (el->em) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (el->em) ==  old 63/54 avail  ->  new 63/54 avail
+  NO CHANGE
+
+== Battle Brothers (el->em) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (el->em) ==  old 70/66 avail  ->  new 70/66 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (el->em) ==  old 214/159 avail  ->  new 218/164 avail
+  NEW: christmas-limited-edition-bundle | Christmas Limited Edition Bundle | created 2026-11-25T10:57:36+00:00 | published 2026-11-25T11:05:10+00:00 | avail True | $60.00
+  NEW: christmas-shaving-bundle | Christmas Shaving Bundle | created 2026-11-25T11:00:26+00:00 | published 2026-11-25T11:04:22+00:00 | avail True | $85.00
+  NEW: christmas-beard-bundle | Christmas Beard Bundle | created 2026-11-25T11:02:20+00:00 | published 2026-11-25T11:04:04+00:00 | avail True | $70.00
+  NEW: the-cure-edp-set | The Christmas EDP Set | created 2025-11-26T08:39:24+00:00 | published 2026-11-25T09:57:36+00:00 | avail True | $40.00
+  AVAIL FLIPS: limited-edition-beard-oil-irish-scrub False->True
+
+== Naked Armor (el->em) ==  old 1302/632 avail  ->  new 1302/632 avail
+  NO CHANGE
+
+== Maggard (el->em) ==  old 3151/2495 avail  ->  new 3151/2495 avail
+  NO CHANGE
+

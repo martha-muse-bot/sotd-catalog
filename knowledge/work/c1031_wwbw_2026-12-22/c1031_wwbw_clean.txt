@@ -1,0 +1,592 @@
+raw mention rows: 2610; genuine brush rows: 2541; notes/other-only: 63
+genuine authors: Counter({'intertextonics': 288, 'Terciel1976': 224, 'Madflava81': 175, 'EldrormR': 124, 'sahenders': 95, 'w3strnwrld': 92, 'Eructate': 87, 'cryptos9099': 85, 'gcgallant': 82, 'terroreyesed': 80, 'MadDingersYo': 72, 'jimmyg813': 68, 'Impressive_Donut114': 62, 'CosmoBarber': 59, 'leiaw': 55, 'StopTheHumans': 52, 'InfernalInternal': 47, 'RedMosquitoMM': 46, 'tim33z': 43, 'BourbonInExile': 42, 'youarebreakingthings': 39, 'FredBikes9876': 39, 'djundjila': 35, 'ChocoTacoKid': 31, 'Charlie_Bronson123': 30, 'NickelCity_716': 27, 'Ramjet615': 27, 'namziah': 25, 'smashedwindow': 25, 'JoboozeRum': 24, '[deleted]': 22, 'lthornby': 21, 'relided': 20, 'Aresmsu': 20, 'assistantpigkeeper': 16, 'A1_Shaves': 15, 'jpq3366': 14, 'mpontiff': 13, 'MadShaver': 13, 'chefkoolaid': 13, 'pjokinen': 12, 'OnionMiasma': 12, 'iaregerard': 11, 'nonsenseofsight': 11, 'NoPantsJake': 9, 'freshvintage': 8, 'PigeonMuffin': 8, 'rhconway': 7, 'VisceralWatch': 7, 'W5IEM': 7, 'godfather2889': 6, 'ilovetofaceswap': 6, 'J33pGuy13': 6, 'LathaLife': 5, 'Sleezey-Sleeze': 5, 'MalthusTheShaver': 4, 'sgrdddy': 4, 'ashbeowulf_returns': 4, 'wallygator88': 4, 'JohnB413': 3, 'HammurabisTooth': 3, 'ConquerorChromatic': 3, 'Kispian': 3, 'Clip_Clops': 3, 'uselessgreggy': 3, 'nickasimpson': 3, 'BeachCaberLBC': 2, 'Vrain_19': 2, 'chef_s': 2, 'rmic_': 2, 'TXDan': 2, 'latherhog': 2, 'majes': 2, 'chronnoisseur42O': 2, 'Scorpio93x': 2, 'Semaj3000': 2, '-Have_Heart-': 2, 'partyman97_3': 2, 'AdWorried2804': 2, 'smallbag': 1, 'chillaxdude7': 1, 'MorrRedd': 1, 'INAppraiser': 1, 'mammothben': 1, 'ckisgen': 1, 'MrTrader99': 1, 'timeclo': 1, 'jojoleb': 1, 'WiReY_GuY': 1, 'Bulana': 1})
+genuine per-year: Counter({'2021': 894, '2020': 453, '2019': 380, '2022': 309, '2024': 143, '2023': 121, '2018': 101, '2026': 52, '2017': 46, '2025': 42})
+genuine date range: 2017-06-01 -> 2026-11-25
+
+distinct genuine brush strings (425):
+ - 24mm BOSS in WWBW red & black
+ - 24mm BOSS in Wild West Brushworks
+ - 24mm Cashmere in WWBW Copper and Cream Swirl
+ - 24mm Declaration B2 in WWBW copper and cream swirl
+ - 24mm Declaration B3 in Wild West Brushworks Copper and Cream Swirl
+ - 24mm Declaration B3 in copper swirl Wild West Brushworks handle
+ - 24mm Declaration in WWBW Copper and Cream swirl
+ - BOSS in Wild West Brushworks Black 'N Red Swirl
+ - Cashmere in WWBW Copper & Cream
+ - DG B11 28mm in Wild West brushworks handle
+ - Declaration B3 in Wild West Brushworks Copper and Cream Swirl
+ - Declaration Brushworks B3 in Wild West Brushworks handle
+ - Declaration Grooming B11 28mm in Wild West brushworks handle
+ - Declaration in Wild West Brushworks handle
+ - Maggard SHD 24mm + Wild West Brushworks “Nebula”
+ - WWBW 28mm DG B14
+ - WWBW B7 30mm
+ - WWBW Blue Steel 28mm SHD
+ - WWBW Butterscotch
+ - WWBW Milky Way 26mm B9a+
+ - WWBW Orion w/DG B6 knot
+ - WWBW w/DG B6
+ - Wild West BrushWorks ~ Renaissance
+ - Wild West Brushworks
+ - Wild West Brushworks   Silvertip  Badger
+ - Wild West Brushworks  "Scheifele" Cashmere
+ - Wild West Brushworks  - 26mm synthetic
+ - Wild West Brushworks  - Synthetic
+ - Wild West Brushworks  Amethyst Water Oumo Badger
+ - Wild West Brushworks  Creamsicle 2BED
+ - Wild West Brushworks  Creamsicle 2BED 26 mm
+ - Wild West Brushworks  Hallows 26mm Maggard SHD
+ - Wild West Brushworks  Sioux / DG B09A  Badger
+ - Wild West Brushworks  Sioux Declaration Grooming B9 Badger
+ - Wild West Brushworks "Ahoy" w/ 24mm Faux Horse
+ - Wild West Brushworks "Amethyst Water"
+ - Wild West Brushworks "Aweigh" 24mm Faux Horse
+ - Wild West Brushworks "Aweigh" w/ 24mm Faux Horse
+ - Wild West Brushworks "Black Pearl"
+ - Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot
+ - Wild West Brushworks "Bob"" w/ 24mm Cashmere
+ - Wild West Brushworks "Copper Shadow" 30mm Maggard's SHD
+ - Wild West Brushworks "Creamsicle" 26mm Sweet  Spot Badger
+ - Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger
+ - Wild West Brushworks "Creamsicle" 26mm Sweet Spot Badger courtesy u/RedMosquitoMM
+ - Wild West Brushworks "Dulce" handle with 26mm synthetic horse hair knot
+ - Wild West Brushworks "Egon" tuxedo knot
+ - Wild West Brushworks "Hallows" 26mm Tuxedo
+ - Wild West Brushworks "Ice" 26mm SHD Maggards Badger Knot
+ - Wild West Brushworks "Ice" SHD Maggards Badger Knot
+ - Wild West Brushworks "Monsoon" 24mm Timberwolf
+ - Wild West Brushworks "Nebula" + Maggard 24mm SHD Two Band Badger, fan shape
+ - Wild West Brushworks "Nebula" + Maggard 24mm SHD two band badger
+ - Wild West Brushworks "Nebula" + Maggard 24mm SHD two band badger, fan knot
+ - Wild West Brushworks "Nebula" 2 Band Badger 26mm
+ - Wild West Brushworks "Scheifele" Cashmere
+ - Wild West Brushworks "Sioux" / Declaration Grooming B09A
+ - Wild West Brushworks "Starry Night" Fanchurian V.3
+ - Wild West Brushworks "Venom" 26mm Silvertip
+ - Wild West Brushworks &quot;Amethyst Water&quot;
+ - Wild West Brushworks &quot;Black Pearl&quot; Timberwolf knot
+ - Wild West Brushworks &quot;Bob&quot; w/ 24mm Cashmere
+ - Wild West Brushworks &quot;Copper Shadow&quot; 30mm Maggard&#39;s SHD
+ - Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot
+ - Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger
+ - Wild West Brushworks &quot;Desert Sunrise&quot; w/ Oumo Manchurian
+ - Wild West Brushworks &quot;Dolce&quot; 26mm synthetic horse hair knot | 10/30
+ - Wild West Brushworks &quot;Egon&quot; tuxedo knot
+ - Wild West Brushworks &quot;Hallows&quot; 26mm Tuxedo
+ - Wild West Brushworks &quot;Jerome&quot; 26mm SHD
+ - Wild West Brushworks &quot;Lime Freeze&quot; 26mm Mixed Badger/Boar
+ - Wild West Brushworks &quot;Lime Freeze&quot; 26mm Timberwolf knot
+ - Wild West Brushworks &quot;Milky Way&quot; - 26mm B9a+
+ - Wild West Brushworks &quot;Samurai&quot; 26mm Timberwolf
+ - Wild West Brushworks &quot;Sioux&quot; / Declaration Grooming B9A 26mm
+ - Wild West Brushworks &quot;Sioux&quot;/ Declaration Grooming B9A 26mm
+ - Wild West Brushworks &quot;Sioux&quot;/Declaration Grooming B09A 26mm
+ - Wild West Brushworks &quot;Starry Night&quot; Fanchurian V.3
+ - Wild West Brushworks &quot;Starry Night&quot; Fanchurian V3
+ - Wild West Brushworks &quot;Venom&quot; 26mm Silvertip
+ - Wild West Brushworks 'Enceladus' 26mm Tux
+ - Wild West Brushworks 'Enceladus' 26mm Tuxedo
+ - Wild West Brushworks 'Invasion'
+ - Wild West Brushworks 'Milky Way' 26mm Sweet Spot
+ - Wild West Brushworks 'Sea Glass' with Square Root by Pascal Manchurian HD bulb 26mm
+ - Wild West Brushworks 'Stardust' w/ West Coast Shaving 26mm Abyss knot | 10/30
+ - Wild West Brushworks 'Stardust' with West Coast Shaving 26mm Abyss knot
+ - Wild West Brushworks ***Venom*** 26mm Silvertip
+ - Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot
+ - Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot #STUBBY
+ - Wild West Brushworks *Samurai* 26mm Timberwolf Knot
+ - Wild West Brushworks *Samurai* 26mm Timberwolf Synthentic Knot
+ - Wild West Brushworks +  24mm Maggard SHD badger
+ - Wild West Brushworks +  Maggard 24mm SHD
+ - Wild West Brushworks +  Maggard 24mm SHD badger
+ - Wild West Brushworks + 24mm Maggard SHD
+ - Wild West Brushworks + Cashmere fan
+ - Wild West Brushworks + Maggard 24mm SHD
+ - Wild West Brushworks + Maggard 24mm SHD badger
+ - Wild West Brushworks + Maggard 24mm SHD fan shape
+ - Wild West Brushworks + Maggard 24mm SHD two band badger
+ - Wild West Brushworks + Maggard SHD 24mm
+ - Wild West Brushworks + Maggards SHD 24mm
+ - Wild West Brushworks -  *Valley* 26 mm Two-Band Badger Fan
+ - Wild West Brushworks -  26mm  synthetic
+ - Wild West Brushworks - "HGS" - 28mm 2BED synthetic
+ - Wild West Brushworks - "White Flame" - 26mm SHD
+ - Wild West Brushworks - &quot;Egon&quot;
+ - Wild West Brushworks - &quot;Sioux&quot; / DG B9A 26mm
+ - Wild West Brushworks - &quot;Sioux&quot; / Declaration Grooming B9A 26mm
+ - Wild West Brushworks - 24mm Cashmere Synth
+ - Wild West Brushworks - 25mm shoat boar knot
+ - Wild West Brushworks - 26mm Badger
+ - Wild West Brushworks - 26mm Bulb
+ - Wild West Brushworks - 26mm Bulb / That Darn Rob - 26mm V3 Fanchurian
+ - Wild West Brushworks - 26mm SHD 2-Band Badger
+ - Wild West Brushworks - 26mm SHD Badger
+ - Wild West Brushworks - 26mm SHD Badger #SHD #TWOBAND
+ - Wild West Brushworks - 26mm SHD Boar
+ - Wild West Brushworks - 26mm Shoat Boar
+ - Wild West Brushworks - 26mm Shoat Boar Knot
+ - Wild West Brushworks - 26mm Synthetic
+ - Wild West Brushworks - 26mm shoat boar
+ - Wild West Brushworks - 26mm shoat boar knot
+ - Wild West Brushworks - 26mm synthetic
+ - Wild West Brushworks - 26mm synthetic #TWOBAND
+ - Wild West Brushworks - 26mm synthetic #UNICOLOR
+ - Wild West Brushworks - 26mm w
+ - Wild West Brushworks - 28 mm Shoat Boar
+ - Wild West Brushworks - 28mm B14
+ - Wild West Brushworks - 28mm SHD Badger
+ - Wild West Brushworks - 28mm Shoat Boar
+ - Wild West Brushworks - 28mm shoat boar
+ - Wild West Brushworks - Anniversary Special Creamsicle - 26mm Shoat Half Gel Boar
+ - Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchuria bulb
+ - Wild West Brushworks - Anniversary Special Creamsicle | Oumo - 28mm Chubby Manchurian bulb
+ - Wild West Brushworks - Badger
+ - Wild West Brushworks - Black Pearl
+ - Wild West Brushworks - Blackbeard
+ - Wild West Brushworks - Boss Synth Black & Jade** (1 uses)
+ - Wild West Brushworks - Bright Sky - 26mm synthetic
+ - Wild West Brushworks - Bright Sky 26 mm Synthetic
+ - Wild West Brushworks - Bright Sky 26 mm synthetic
+ - Wild West Brushworks - Bright Sky 26mm Synthetic
+ - Wild West Brushworks - Bright Sky 26mm synthetic
+ - Wild West Brushworks - Brown Synth** (1 uses)
+ - Wild West Brushworks - Brown Synth** (2 uses)
+ - Wild West Brushworks - Carbon Teal | Wild West Brushworks - Sweet Spot Badger
+ - Wild West Brushworks - Copper King - 26mm Badger Bulb
+ - Wild West Brushworks - Copper Shadow with Timberwolf knot
+ - Wild West Brushworks - Copper c/boss knot
+ - Wild West Brushworks - Copper shadow with Timberwolf Knot | 11/30
+ - Wild West Brushworks - Creamsicle - 26mm Shoat Boar Knot
+ - Wild West Brushworks - Creamsicle - 26mm shoat boar knot
+ - Wild West Brushworks - Creamsicle | Oumo 28mm - Chubby Manchuria bulb
+ - Wild West Brushworks - Dulce - 26mm synthetic
+ - Wild West Brushworks - Dulce 26 mm Synthetic
+ - Wild West Brushworks - Dulce 26mm Synthetic
+ - Wild West Brushworks - Dulce 26mm synthetic
+ - Wild West Brushworks - Gila - 26mm Plissoft
+ - Wild West Brushworks - Invasion - 26mm Oumo SHD
+ - Wild West Brushworks - Invasion - 26mm Oumo SHD #SHD
+ - Wild West Brushworks - Invasion - 26mm Oumo SHD #SHD #FRANKENBRUSH
+ - Wild West Brushworks - Invasion - 26mm Oumo SHD Manchurian
+ - Wild West Brushworks - Invasion - 26mm Oumo SHD Manchurian #TWOBAND #SHD
+ - Wild West Brushworks - Kokopelli - 26mm SHD
+ - Wild West Brushworks - Milky Way - 26mm Declaration Grooming B9a+
+ - Wild West Brushworks - Nor&#39;Easter |Boti - 26mm HD HOOK gel bulb
+ - Wild West Brushworks - Nor'easter | Boti - 26mm HD Hook bulb
+ - Wild West Brushworks - Nor-easter | Boti - 26mm HD HOOK bulb
+ - Wild West Brushworks - Peacock - 26mm SHD Badger
+ - Wild West Brushworks - Peacock - SHD Badger
+ - Wild West Brushworks - Peacock SHD Badger
+ - Wild West Brushworks - SHD Badger
+ - Wild West Brushworks - Sea Glass 24 mm Badger
+ - Wild West Brushworks - Sea Glass | 26mm HD Finest bulb
+ - Wild West Brushworks - Shock - 26mm Timberwolf
+ - Wild West Brushworks - Snow c/Tuxedo
+ - Wild West Brushworks - SoCal Wetshavers Brush - 26mm Oumo WT
+ - Wild West Brushworks - Synthetic
+ - Wild West Brushworks - Turn N&#39; Shave Tip Knot
+ - Wild West Brushworks - White Flame - 26mm SHD
+ - Wild West Brushworks - [Sioux](https://imgur.com/a/rDZN1me) 26MM Tuxedo Synthetic
+ - Wild West Brushworks - synth
+ - Wild West Brushworks - | 26mm Boss
+ - Wild West Brushworks - “2018VP1”; with AP Shave Co. - 26mm Synbad
+ - Wild West Brushworks - “Copper King” 26mm Badger
+ - Wild West Brushworks / Declaration Grooming B09A 26mm
+ - Wild West Brushworks / Declaration Grooming B9
+ - Wild West Brushworks / Declaration Grooming B9 26mm
+ - Wild West Brushworks 2 Band Badger 26mm
+ - Wild West Brushworks 24 mm Plissoft
+ - Wild West Brushworks 24mm 2BED
+ - Wild West Brushworks 24mm Badger #TWOBAND
+ - Wild West Brushworks 24mm Cashmere
+ - Wild West Brushworks 24mm Maggard SHD
+ - Wild West Brushworks 24mm SHD
+ - Wild West Brushworks 24mm Tuxedo
+ - Wild West Brushworks 24mm Tuxedo in "Space" handle
+ - Wild West Brushworks 24mm Tuxedo | A Basic Bastard brush. Medium size, the crowd pleasing Tuxedo knot, and a nicely made pretty swirled plastic handle, typical of the great artisanal brushes being made by various folks these days.
+ - Wild West Brushworks 24mm Tuxedo, "Space" color
+ - Wild West Brushworks 26 mm - *Gila
+ - Wild West Brushworks 26 mm 2 Band Badger
+ - Wild West Brushworks 26 mm 2-Band Badger Fan &quot;Parfait&quot;
+ - Wild West Brushworks 26 mm 2-band Badger Fan
+ - Wild West Brushworks 26 mm 2-band Fan
+ - Wild West Brushworks 26 mm BOSS
+ - Wild West Brushworks 26 mm BOSS Knot
+ - Wild West Brushworks 26 mm Badger
+ - Wild West Brushworks 26 mm Badger (fan)
+ - Wild West Brushworks 26 mm Badger Fan
+ - Wild West Brushworks 26 mm Badger Fan &quot;Parfait&quot;
+ - Wild West Brushworks 26 mm Boss
+ - Wild West Brushworks 26 mm Boss - Hallows
+ - Wild West Brushworks 26 mm Boss Knot
+ - Wild West Brushworks 26 mm Plissoft
+ - Wild West Brushworks 26 mm Plissoft *Gila
+ - Wild West Brushworks 26 mm Plissoft - *Gila
+ - Wild West Brushworks 26 mm Plissoft Synthetic
+ - Wild West Brushworks 26 mm Tuxedo &quot;Desert Sunset&quot;
+ - Wild West Brushworks 26 mm Two Band Badger
+ - Wild West Brushworks 26 mm Two Band Badger - *Valley
+ - Wild West Brushworks 26 mm Two Band Badger Fan - *Valley
+ - Wild West Brushworks 26 mm Two Band Fan - *Valley
+ - Wild West Brushworks 26 mm Two Band Fan - Badger
+ - Wild West Brushworks 26 mm badger
+ - Wild West Brushworks 26 mm badger fan
+ - Wild West Brushworks 26 mm plissoft synthetic
+ - Wild West Brushworks 26mm Badger
+ - Wild West Brushworks 26mm Badger  "Parfait"
+ - Wild West Brushworks 26mm Boss
+ - Wild West Brushworks 26mm Boss Knot
+ - Wild West Brushworks 26mm Maggard SHD
+ - Wild West Brushworks 26mm Plissoft
+ - Wild West Brushworks 26mm Plissoft - *Gila
+ - Wild West Brushworks 26mm Synthetic
+ - Wild West Brushworks 26mm Tuxedo
+ - Wild West Brushworks 26mm Two Band Badger - *Valley
+ - Wild West Brushworks 26mm Two Band Badger Fan - *Valley
+ - Wild West Brushworks 26mm badger
+ - Wild West Brushworks 26mm badger 2 band
+ - Wild West Brushworks 26mm synthetic
+ - Wild West Brushworks 26mm two band badger fan
+ - Wild West Brushworks 27mm B9A+
+ - Wild West Brushworks Amethyst Water
+ - Wild West Brushworks Amethyst Water Oumo
+ - Wild West Brushworks Amethyst Water Oumo Badger
+ - Wild West Brushworks Amethyst Water Tuxedo
+ - Wild West Brushworks Andromeda - 24mm SHD Bulb
+ - Wild West Brushworks Aweigh 24mm faux horse
+ - Wild West Brushworks B11
+ - Wild West Brushworks B9B
+ - Wild West Brushworks Badger
+ - Wild West Brushworks Belfour
+ - Wild West Brushworks Blue & Black 26mm BOSS Knot
+ - Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot
+ - Wild West Brushworks Blue Space 26mm Cashmere
+ - Wild West Brushworks Blue Space 26mm Cashmere #UNICOLOR
+ - Wild West Brushworks Bumble Bee - 26mm Synthetic
+ - Wild West Brushworks Cashmere
+ - Wild West Brushworks Cashmere 26mm
+ - Wild West Brushworks Copper Shadow with Timberwolf knot
+ - Wild West Brushworks Copper and Cream handle with B3 Declaration knot
+ - Wild West Brushworks Creamsicle
+ - Wild West Brushworks Creamsicle 26 mm 2BED
+ - Wild West Brushworks Creamsicle 26mm 2BED
+ - Wild West Brushworks Creamsicle 2BED
+ - Wild West Brushworks Creamsicle 2BED 26mm
+ - Wild West Brushworks Declaration Grooming B9A 26mm
+ - Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger
+ - Wild West Brushworks Dreamsicle 26mm 2BED #BICOLOR
+ - Wild West Brushworks Dulce with 26mm Cashmere
+ - Wild West Brushworks Ecto Oumo Manchurian
+ - Wild West Brushworks Ecto Oumo Manchurian  Badger
+ - Wild West Brushworks Gila 26 mm Plissoft
+ - Wild West Brushworks Gila with 26mm Tuxedo
+ - Wild West Brushworks Gila with 26mm Tuxedo knot
+ - Wild West Brushworks Gila with Tuxedo knot
+ - Wild West Brushworks HMW
+ - Wild West Brushworks Hallows
+ - Wild West Brushworks Hallows 26 mm Boss
+ - Wild West Brushworks Hallows 26mm Maggard SHD
+ - Wild West Brushworks Hallows 26mm Maggard SHD  #SHD #TWOBAND
+ - Wild West Brushworks Hallows 26mm Maggard SHD Badger
+ - Wild West Brushworks Hallows Maggard SHD 26mm
+ - Wild West Brushworks Hallows Maggard SHD 26mm #SHD
+ - Wild West Brushworks Hallows Maggard SHD 26mm $SHD
+ - Wild West Brushworks Handle with 2 Band Badger Knot
+ - Wild West Brushworks Lime
+ - Wild West Brushworks Lime Freeze
+ - Wild West Brushworks M17
+ - Wild West Brushworks Matador 26mm Sweet Spot Badger Knot
+ - Wild West Brushworks Matador 26mm Sweet Spot Badger knot
+ - Wild West Brushworks Milky Way with Fanchurian v8
+ - Wild West Brushworks Monsoon 24mm Timberwolf
+ - Wild West Brushworks Monsoon 24mm timberwolf
+ - Wild West Brushworks Monsoon w/ 24mm Timberwolf
+ - Wild West Brushworks Monsoon with 24mm Timberwolf
+ - Wild West Brushworks Moonlight
+ - Wild West Brushworks Nebula 2 Band Badger 26mm
+ - Wild West Brushworks Orange Creamsicle
+ - Wild West Brushworks Orange Creamsicle 26mm 2BED
+ - Wild West Brushworks Orion w/B6 Declaration Knot
+ - Wild West Brushworks Orion w/DG B6
+ - Wild West Brushworks Orion w/DG B6 knot
+ - Wild West Brushworks Orion w/DG B6 knot | 7/30
+ - Wild West Brushworks Orion w/Declaration B6
+ - Wild West Brushworks PBJ SHD Badger
+ - Wild West Brushworks Purple Haze Keyhole 24mm tuxedo
+ - Wild West Brushworks SHD Badger
+ - Wild West Brushworks SHD Silvertip Badger
+ - Wild West Brushworks SHD Two Band Badger
+ - Wild West Brushworks SPARK 26mm
+ - Wild West Brushworks Samurai 26mm Timberwolf Knot
+ - Wild West Brushworks Sarsparilla
+ - Wild West Brushworks Silvertip
+ - Wild West Brushworks Silvertip Badger
+ - Wild West Brushworks Sioux / DG B90A 26mm
+ - Wild West Brushworks Slimer handle w/ C&H 26mm v21 Fanchurian Badger knot
+ - Wild West Brushworks Snowdrift
+ - Wild West Brushworks Space brush w 24mm Tuxedo synth | Nice design, very attractive colors, and the shape is unusual yet also ergonomic. The knot is rather generic, but still quite capable. The "coin" set in the handle base is striking and well done.
+ - Wild West Brushworks Stealth Blue with Fanchurian v8
+ - Wild West Brushworks Stormy River - TurnNShave Boss Synthetic - 26mm
+ - Wild West Brushworks Stormy River Turn N Shave Boss Knot 26mm
+ - Wild West Brushworks Synthetic
+ - Wild West Brushworks Tuxedo (Sioux)
+ - Wild West Brushworks Tuxedo Knot
+ - Wild West Brushworks Tuxedo knot
+ - Wild West Brushworks Two Band Badger Fan 26mm "Valley"
+ - Wild West Brushworks Valley 26 mm Two Band Badger Fan
+ - Wild West Brushworks Valley 26 mm badger
+ - Wild West Brushworks W / 26mm Maggard 2-band
+ - Wild West Brushworks badger 26mm
+ - Wild West Brushworks handle + Maggard 24mm SHD two band badger
+ - Wild West Brushworks handle w/ 26mm Maggard SHD Badger bulb
+ - Wild West Brushworks handle with a Maggard HD knot
+ - Wild West Brushworks jungle ebonite 26mm oumo fan
+ - Wild West Brushworks tuxedo knot
+ - Wild West Brushworks w Adobe Knot
+ - Wild West Brushworks w Cashmere knot
+ - Wild West Brushworks w/ 24mm 2BED
+ - Wild West Brushworks w/ 24mm Cashmere
+ - Wild West Brushworks w/ 24mm Maggard SHD fan know
+ - Wild West Brushworks w/ 26mm Cashmere
+ - Wild West Brushworks w/ 26mm Maggard SHD Badger
+ - Wild West Brushworks w/ 26mm Panda knot
+ - Wild West Brushworks w/ Adobe Knot
+ - Wild West Brushworks w/ Adobe knot
+ - Wild West Brushworks w/ Cashmere knot
+ - Wild West Brushworks w/ Elite 26mm Silvertip
+ - Wild West Brushworks w/ Elite Manchurian 26mm
+ - Wild West Brushworks w/ Maggard 24mm SHD Badger knot
+ - Wild West Brushworks w/ Maggard SHD 24mm fan knot
+ - Wild West Brushworks w/ Maggard SHD 24mm fan know | Summer Break Steinauer 26mm Zenith Boar
+ - Wild West Brushworks w/ Panda Knot
+ - Wild West Brushworks w/ Panda knot
+ - Wild West Brushworks w/Adobe knot
+ - Wild West Brushworks w/DG B6
+ - Wild West Brushworks w/DG B6 knot
+ - Wild West Brushworks w/Elite 26mm
+ - Wild West Brushworks w/Elite silvertip 24mm
+ - Wild West Brushworks with 26mm tuxedo
+ - Wild West Brushworks with Black Synth knot
+ - Wild West Brushworks with Horse Synth
+ - Wild West Brushworks with Timberwolf knot
+ - Wild West Brushworks with black synthetic knot
+ - Wild West Brushworks x Maggard SHD 26mm
+ - Wild West Brushworks | Declaration 26mm B6
+ - Wild West Brushworks ~ Odin
+ - Wild West Brushworks ~ Odin 24mm Boss Knot
+ - Wild West Brushworks ~ Renaissance
+ - Wild West Brushworks – Copper Shadow with Timberwolf knot
+ - Wild West Brushworks ‘Monsoon’ with 26mm Turn N Shave Boss fan knot
+ - Wild West Brushworks “Ag” 26mm Sweet Spot
+ - Wild West Brushworks “Amethyst Water”
+ - Wild West Brushworks “Boomtown”
+ - Wild West Brushworks “Creamsicle” 26mm Sweet Spot
+ - Wild West Brushworks “Creamsicle” 26mm SweetSpotBadger
+ - Wild West Brushworks “Monsoon” with Turn N Shave 26mm BOSS knot
+ - Wild West Brushworks “Monsoon” with Turn N Shave BOSS 26mm
+ - Wild West Brushworks “Nebula” + 24mm Maggard SHD badger
+ - Wild West Brushworks “Nebula” + Maggard 24mm SHD
+ - Wild West Brushworks “Nebula” + Maggard 24mm SHD Badger
+ - Wild West Brushworks “Nebula” + Maggard 24mm SHD Two band badger
+ - Wild West Brushworks “Nebula” + Maggard 24mm SHD badger
+ - Wild West Brushworks “Nebula” + Maggard 24mm SHD two band badger
+ - Wild West Brushworks “Nebula” + Maggard SHD 24mm
+ - Wild West Brushworks “Nebula” + Maggard SHD 24mm fanshape
+ - Wild West Brushworks “Nebula” 24mm Maggard SHD
+ - Wild West Brushworks “Nebula” w/ Maggard SHD 24mm
+ - Wild West Brushworks “Nebula” w/ Maggard SHD 24mm fan shape
+ - Wild West Brushworks “Nebula” w/Maggard 24mm SHD badger
+ - Wild West Brushworks “Nebula”+ Maggard 24mm SHD badger
+ - Wild West Brushworks “Samurai”
+ - Wild West Brushworks “Samurai” 26mm Timberwolf
+ - Wild West Brushworks “Sioux” / Declaration Grooming B9A 26mm
+ - Wild West Brushworks “Sioux” 26mm DG B9A (or) Declaration Grooming &quot;Never Say Dye&quot; B11.
+ - Wild West Brushworks “Sioux”/ Declaration Grooming B09A
+ - Wild West Brushworks “Sioux”/ Declaration Grooming B9 26mm
+ - Wild West Brushworks “Stardust” with WCS 26mm abyss synthetic
+ - Wild West Brushworks “Sunrise Glow” with 26mm ghost knot from Turn N Shave
+ - Wild West Brushworks “sea glass” with 26mm Square Root by Pascal Bulbchurian HD knot
+ - Wild West Brushworks, Renaissance
+ - Wild West Brushworks, “Odin”
+ - Wild West Brushworks- 26mm Synthetic
+ - Wild West Brushworks- 26mm synthetic
+ - Wild West Brushworks- Bright Sky - 26mm synthetic
+ - Wild West Brushworks-Snowdrift c/ Tuxedo Knot
+ - Wild West Brushworks/Declaration B3
+ - Wild West Brushworks/Declaration B6
+ - Wild West Brushworks/Declaration Grooming B11
+ - Wild West brushworks custom 24mm tuxedo
+ - Wild West brushworks custom 24mm tuxedo | 1
+ - Wild west Brushworks
+ - Wild west Brushworks Snowdrift
+ - Wild west Brushworks Tsunami
+ - [WWBW 'Name Here' 30mm Oumo Handmaster](https://imgur.com/YYoo1Wz)
+ - [WWBW Kokopelli](https://www.etsy.com/shop/WildWestBrushworks) w/ [AP Shave Co. 26mm Synbad](https://apshaveco.com/products/26mm-synbad-shaving-brush-knot?_pos=3&_sid=3b9736375&_ss=r)
+ - [Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot](https://img.etsystatic.com/il/d6bd67/1423905391/il_570xN.1423905391_asgr.jpg)
+ - [Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot](https://www.etsy.com/listing/565107824/blue-and-purple-24mm-tuxedo-cashmere?show_sold_out_detail=1)
+ - [Wild West Brushworks &quot;Creamsicle&quot; 26mm Sweet Spot Badger](https://imgur.com/a/ByGtwdc)
+ - [Wild West Brushworks - Copper King - 26mm Badger Bulb](https://imgur.com/a/ci9Cbt9)
+ - [Wild West Brushworks - Invasion - 26mm Oumo SHD ](Picture Link 23)
+ - [Wild West Brushworks - Shock - 26mm Timberwolf](Picture Link 24)
+ - [Wild West Brushworks 26 mm Boss](https://imgur.com/a/Twe2wKK)
+
+notes-only rows:
+ - dendj55 2017-04-21: notes='Soap - Talbot Shaving Holland Glen Brush - Wild West Brushworks "Green Demon" Razor - Boker "Elite" (6/8 full hollow) Post - Brut I was fortunate enough to meet up with the owner of Talbot Shaving las' other=
+ - dendj55 2017-04-24: notes='Soap - Storybook Soapworks Elysium Brush - Wild West Brushworks "Shorty" Razor - @Blacksheep Shaving ZY (6/8 full hollow) Post - Irish & Ruds Vanilla Cedar Well, USPS failed as per usual and didn\'t de' other=
+ - MorrRedd 2017-06-03: notes='[Lather Games SOTD - *Citrus Saturday*](http://imgur.com/ixtCuTX)** Lather**: Phoenix and Beau – Citra Royale Brush**: Wild West Brushworks Tuxedo Razor**: Gillette #77 Blade**: Astra Post**: Proraso ' other=
+ - MorrRedd 2017-06-07: notes='[Lather Games SOTD - *Woodsy Wednesday*](http://imgur.com/eYaZ4v1)** Lather**: DR Harris Marlborough Brush**: Wild West Brushworks Tuxedo Razor**: Gillette Black Beauty Blade**: PSSI Post**: Novaya Za' other=
+ - MorrRedd 2017-06-10: notes='[Lather Games SOTD - *Barber Soap Saturday*](http://imgur.com/zwlSPZn)** Lather**: B&M Seville sample Brush**: Wild West Brushworks Tuxedo Razor**: Rockwell 6S with Mongoose handle Blade**: PSSI Post*' other=
+ - LaVidaLeica 2017-08-08: notes='Jumped the gun on #HumpBay.  Ooops.  Was eager to try out the new, custom brush (a real looker!) either way. Tallow + Steel "Grog" soap Tallow + Steel "Grog" aftershave Timeless Razor "mild edition" c' other=
+ - LaVidaLeica 2017-08-09: notes='Aloha!  I review Mickey Lee Soapworks Lu\'au in this SOTD/review... Mickey Lee Soapworks "Lu\'au" soap Mickey Lee Soapworks "Lu-au" aftershave Timeless Razor custom "mild edition" Wild West Brushworks c' other=
+ - LaVidaLeica 2017-08-10: notes='A bit of a mix today... Barrister\'s Reserve "Cool" soap L\'Occitane en Provence "Eau de L\'Occitan" balm/deo Timeless Razor custom "mild edition" Wild West Brushworks custom brush Georgetown Pottery scu' other=
+ - LaVidaLeica 2017-09-05: notes='Lots of florals, woods and leather! Wholly Kaw "Chypre Rose Concerto" soap Wholly Kaw "Chypre Rose Concerto" aftershave toner Guerlain "Habit Rouge" EdT Timeless Razor custom "aggressive edition" razo' other=
+ - LaVidaLeica 2017-09-28: notes='The first - yet latest - from Barrister and Mann! Barrister and Mann "Lime|Lavender|Cedarwood" soap Barrister and Mann "Lime|Lavender|Cedarwood" aftershave Timeless Razor custom "mild edition" with St' other=
+ - LaVidaLeica 2017-10-02: notes='A truly amazing, commercial grade accord today... Wholly Kaw "Dance of Agrumes" soap Wholly Kaw "Dance of Agrumes" aftershave toner Timeless Razor custom "aggressive edition" razor: RazoRock "Halo" ti' other=
+ - LaVidaLeica 2017-10-11: notes='Why, PASSIFLORA of course - in-depth review and history. Barrister and Mann "Passiflora" soap Chatillon Lux "Blackberry Blossom Bay" aftershave (toner) Timeless Razor custom "aggressive edition" razor' other=
+ - LaVidaLeica 2017-10-19: notes='Fougère Gothique time!  The trifecta unfolds... Barrister and Mann "Fougère Gothique" soap Barrister and Mann "Fougère Gothique" aftershave Barrister and Mann "Fougère Gothique" EdP Timeless Razor "TR' other=
+ - LaVidaLeica 2017-10-25: notes='H\'yah!  Saddle up, cowpokes! Mickey Lee Soapworks "Unforgiven" soap Mickey Lee Soapworks "Unforgiven" aftershave Timeless Razor "TRBR38" bronze razor Feather blade Wild West Brushworks brush w/24mm BO' other=
+ - LaVidaLeica 2017-11-13: notes='Blood orange and passion fruit in Passiflora\'s new cousin! Barrister and Mann "Citricuyá" soap Barrister and Mann "Citricuyá" aftershave Standard Razors (black) razor PolSilver blade Wild West Brushwo' other=
+ - LaVidaLeica 2017-11-14: notes='COFFEE with the new Storybook Soapworks and Barrister and Mann! Storybook Soapworks "Coffee Spoons" soap Storybook Soapworks "Coffee Spoons" aftershave Barrister and Mann "Leviathan" EdT Standard Razo' other=
+ - LaVidaLeica 2017-11-16: notes='La Forêt de Liguest** comes back with a bang! Storybook Soapworks "La Forêt de Liguest" soap Chatillon Lux "La Forêt de Liguest" salve Chatillon Lux "La Forêt de Liguest" EdT Timeless Razor "TRBR38" (' other=
+ - cryptos9099 2017-12-14: notes='Sunday\'s shave will be a treat... got a Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot coming soon.' other=
+ - chrismcshaves 2018-03-08: notes='[Hail Arctic Hyrda!](https://instagram.com/p/BgFaJnMFM4E/) TSM Dr Jon’s Appreciation SOTD -Dr Jon’s Arctic Hydra -Wild West Brushworks “Prism” -Gillette Ball End Tech -Astra Green -Stirling Orange Chi' other=
+ - chrismcshaves 2018-03-11: notes='This was a truly great shave. Mike’s is so underrated and I don’t see it nearly enough. Arguably the best barbershop out there-think Soap Commander’s Honor but with more basil and a bit more natural s' other=
+ - ChrisVanMeer 2018-05-10: notes='Safety Razor** - Wolfman Razors - Guerrilla 316L Blade** - Polsilver - Super Iridium Shaving Brush** - Wild West Brushworks - 24mm Tuxedo (Synthetic) Shaving Soap** - PannaCrema - Nuàvia Verde After-S' other=
+ - ilovetofaceswap 2018-05-19: notes='Happy Saturday Everyone:https://i.imgur.com/CxdPGcK.jpg Razor - Timeless Razor .68 scalloped stainless steel Blade- Gillette super stainless Brush - Wild West Brushworks with 26mm Maggard Brown Synthe' other=
+ - MalthusTheShaver 2018-05-21: notes='Monday SOTD 05 21 18 * Brush Wild West Brushworks "Space" resin w 24mm Tuxedo * * * * Product Notes: * * Resin brush makers need to aim for either a relatively unique knot (many try this by claiming p' other=
+ - happyheehee 2018-05-22: notes="[**SOTD 5/22/2018**](https://i.imgur.com/2qeq57M.jpg) Razor**: Paradigm 17-4 Blade**: Gillette SharpEdge (1) Soap**: Shannon's Barbershop Aftershave**: Chatillon Lux Pure Lavender Brush**: Wild West B" other=
+ - ilovetofaceswap 2018-05-25: notes='Giving badger another chance SOTD: https://i.imgur.com/Ufibv8m.jpg Brush - 24mm Eliterazor Manchurian white Fane in a wild west brushworks handle Soal: B&M Cheshire So i have tried a few badger brushe' other=
+ - rhconway 2018-06-26: notes='Time Off Tuesday Got an upgrade to first class for my non-stop flight from Boston back to Los Angeles. The flight was great, but I had to leave the Cape at like 3:30 this morning to make my flight, so' other=
+ - mammothben 2018-11-22: notes='[Happy Thanksgiving! ](https://imgur.com/a/WWrJVim) SOTD Barrister & Mann Reserve Cool Wolfman WR1 .54 Wild West Brushworks Mantle 26mm boss fan Beautiful shave today. Really glad I was able to get th' other=
+ - terroreyesed 2018-12-08: notes='[SOTD- Saturday](https://i.imgur.com/Iz8Z8Uz.jpg) Brush - Wild West Brushworks Egon Razor - ATT SE1 Blade - Feather Pro Lather - Wet Shaving Products Gaelic Tweed Post - Wet Shaving Products Gaelic Tw' other=
+ - relided 2019-04-07: notes="* * * * On to the next sample. Citrus Musk is as advertised. I think I'd prefer it with more citrus and less musk, but then it'd be less distinctive. Not an instant favourite. I snagged [this](https:/" other=
+ - relided 2019-05-22: notes="[SOTD: Unconditional Midnight](https://i.imgur.com/VnBRNwg.jpg) __Razor:__ Masamune OC __Blade:__ Polsilver __Brush:__ Wild West Brushworks 'Enceladus' 26mm Tux __Soap:__ CB A Midnight Dreary __Post:_" other=
+ - relided 2019-05-29: notes="[SOTD: Imperial Rum](https://i.imgur.com/lP2826L.jpg) __Razor:__ Masamune OC __Blade:__ Polsilver (2) __Brush:__ Wild West Brushworks 'Enceladus' 26mm Tux __Soap:__ P&B Imperial Rum __Post:__ P&B Impe" other=
+ - relided 2019-06-02: notes="[SOTD: Try That Soap Day](https://i.imgur.com/SIqAbBK.jpg) __Razor:__ Masamune OC __Blade:__ Polsilver __Brush:__ Wild West Brushworks 'Enceladus' 26mm Tux __Soap:__ Catie's Bubbles - Le Piment de la " other=
+ - relided 2019-06-10: notes="[SOTD: New To You](https://i.imgur.com/5G6Smsw.jpg) __Razor:__ Masamune OC __Blade:__ Croma __Brush:__ Wild West Brushworks 'Enceladus' __Soap:__ Meissner-Tremonia - Black Beer No. 1 __Post:__ Chatill" other=
+ - relided 2019-06-14: notes="[SOTD: Products made in Europe](https://i.imgur.com/xqag8Ll.jpg) __Razor:__ Masamune OC __Blade:__ Ming Shi __Brush:__ Wild West Brushworks 'Enceladus' __Soap:__ Extrò Cosmesi - Felce Biancospino __Po" other=
+ - relided 2019-06-18: notes="[SOTD: National Splurge Day](https://i.imgur.com/Oi62RsX.jpg) __Razor:__ Masamune OC __Blade:__ Wizamet ~~__Brush:__ Craving Shaving 'Apollo' synth~~ __Brush:__ Wild West Brushworks 'Enceladus' __Soap" other=
+ - CosmoBarber 2019-06-19: notes='[June 19, 2019 - Nothing Weird Wildcard Wednesday](https://i.imgur.com/ABaKQu3.jpg)** For Wild Card Wednesday I’m using some stuff I’ve been anxious to try out. I’ll leave the cum shaves for the twist' other=
+ - BourbonInExile 2019-09-08: notes='Sept. 8, 2019 - Just Another Sunday Shave** Since there&#39;s been so much PIF action in the last few days, I should note that the Flat Bottom Tech was PIFed to me by u/Dganjo (rhymes with &quot;banjo' other=
+ - chefkoolaid 2019-09-27: notes='[SOTD 9/27/19 - PIF](https://imgur.com/a/Wh9aUJG) Brush** Wild West Brushworks Snowdrift Razor**  Rockwell 6c 3 Plate Blade** Astra SP Lather** Fougere Angelique Post** Fougere Angelique My Fougere An' other=
+ - TXDan 2019-09-30: notes='Sept 30th (Last Shave of September) Soap - PAA [Agharta](https://phoenixartisanaccoutrements.com/products/agharta-artisan-shave-soap-aftershave-bundle-deal?_pos=8&_sid=74143fa95&_ss=r) Aftershave - Ag' other=
+ - chefkoolaid 2019-10-16: notes='SOTD 10/16/19 Brush** Wild West Brushworks Snowdrift Razor** Rockwell 6s Blade** Astra SP Lather** Stirling Hot Apple Cider Post** Stirling Hot Apple Cider' other=
+ - chefkoolaid 2019-12-08: notes='SOTD 12/08/19 Brush** Wild West Brushworks Snowdrift Razor** Rockwell 6s Blade** Astra Sp Lather** Darkfall Post** Darkfall Frag** Darkfall Edp Birthday SOTD. Still slumming it with Icarus not Milkste' other=
+ - TXDan 2020-01-16: notes="[SOTD 1-16-20](https://imgur.com/a/ERrKURw) Went from 80 degrees yesterday to cold and stormy this morning and Black Ship Grooming's Calypso's Curse was the perfect scent for today! Calypso's Curse**:" other=
+ - Aresmsu 2020-04-17: notes='Talbot’s tangerine soap showed up yesterday so I took it for a quick spin. Per usual, it was incredibly slick. It really is a one note soap. There’s tangerine and then there’s more tangerine. I got th' other=
+ - youarebreakingthings 2020-06-01: notes='[Gear Pic](https://imgur.com/XqlA1oy) :: [Video](https://youtu.be/t6rCdTYHXqA) An old blade makes a return (for worse), and I have regret not growing a goatee in anticipation in today. Also decided to' other={"During the Shave Feel": [":"], "Cheeks": ["Not pleasant. Like hairs were stopping the blade in its tracks.", "Damn smo
+ - youarebreakingthings 2020-06-08: notes='[June 8, 2020 - Manadyne Monday](https://imgur.com/a/RZFEiYk)** [Video SOTD](https://youtu.be/tXMUmESojtA) - check back later. Here I shout out those who helped me with this shave and clumsily explain' other=
+ - Spankmeister88 2020-06-16: notes='Lather Games Day 16: [Sub Exclusive Day!](https://media.giphy.com/media/9JACSrgJyMyVb4B03Q/giphy.gif) Obligatory SOTD [Pic](https://imgur.com/R5UCS5h) Sub exclusive Day!  We have had some fantastic su' other={"": ["Prep: Hot Shower", "Brush: Wild West Brushworks B3", "Razor: Karve Brass", "Blade: Polsilver", "Lather: Storybook
+ - rmic_ 2020-08-01: notes='[Aug. 1, 2020 - SOTD 8/1/20 Austere August Ultra Nightmare Mode](https://imgur.com/a/pFRWu8I)** Austere August is here just in time for my next soap killing mission to begin. I knew I wanted to do Ult' other=
+ - ChrisVanMeer 2020-09-20: notes='Pre-Shave** - Taylor Of Old Bond Street - Sandalwood - Oil Safety Razor** - Rockwell Razors - 6C Blade** - Astra - Green Shaving Brush** - Wild West Brushworks - Tuxedo - 24mm Bulb (Synthetic) Shaving' other=
+ - Sleezey-Sleeze 2020-10-30: notes="SOTD** **October 30th, 2020** [Hallows Eve Eve](https://i.imgur.com/Z0ECk8A.jpg) Received my first Wild West Brushworks handle yesterday and is this thing gorgeous!  You obviously can't tell from the " other=
+ - RedMosquitoMM 2021-04-17: notes='[April 17, 2021 - New Brush, Cola Classic](https://i.imgur.com/qVZV2rA.jpg)** Lots of new gear today, and it made for an interesting shave. Shoutout to u/grindermonk for this sample of *Merchandise 7X' other=
+ - leiaw 2021-04-17: notes='April 17, 2021** I&#39;m planning a Noble Otter order next month, so I decided to try my Hamami sample. I have absolutely no idea what I&#39;m smelling with this one, but I like it. It would be too st' other=
+ - w3strnwrld 2021-05-14: notes='I love the Stirling Soap Co. Varen, I know it’s a either/or type soap but I like it. One thing I will say is that I think the mutton base is better than the beef tallow, in my opinion. I never used Aq' other=
+ - Eructate 2021-06-18: notes='[June 18, 2021 - Flex Day](https://imgur.com/a/NOFEo5a)** ROTY** Not a huge flex but the flex that I bring lol. The Stirling SS razor is the most expensive single item I have bought since I started we' other=
+ - scribe__ 2021-06-29: notes='[June 29, 2021 - Discontinued Day](https://i.imgur.com/yHarL67.jpg)** I really dig this soap; vanilla, bourbon, and lavender. A very nice sweet and dark blend, and the lavender really rounds things ou' other={"Billy Joel": ["[The Ballad of Billy the Kid](https://www.youtube.com/watch?v=o1ASIT5DqN0)"]}
+ - djundjila 2022-06-06: notes="I had a fantastic shave which I'll have to describe efficiently to keep enough space for the den tour analytics. The brush is the same brush model that made u/J33pGuy13's face bleed, I think, and I ca" other=
+ - Tetriside 2022-06-17: notes='[June 17, 2022 - LG: What does a fern smell like?](https://imgur.com/T4vsA8x)** Daily Challenge: I don&#39;t own alum, and don&#39;t see the point of it. The benefit of alum is to tighten your pores a' other=
+ - OnionMiasma 2023-01-03: notes='January 3, 2023** "* **Brush:** Wild West Brushworks ""Nebula"" 2 Band Badger 26mm"' other=
+ - OnionMiasma 2023-01-04: notes='January 4, 2023** "* **Brush:** Wild West Brushworks ""Nebula"" 2 Band Badger 26mm" Accidentally posted this on the 3rd\'s thread. Moving it now' other=
+ - gcgallant 2023-09-07: notes='Today I shaved with Saponificio Varesino 70^th Anniversary. I used my Wild West Brushworks Deep Pearl 26mm badger brush and a Tanifuji Spalding 6/8" straight razor. I followed up with Thayers Lemon To' other=
+ - sahenders 2023-12-29: notes="☢️🌿 Fougère Friday: Passiflora🪻 ☢️** I went to use the WWBW brush this morning and the knot popped out. Once the knot dries out, I'll clean it up and glue it back in. The V19 that I ended up using is " other={"~~": ["Brush:** Wild West Brushworks *Matador* 26mm Sweet Spot Badger Knot~~"]}
+ - souleater7173 2024-04-03: notes='April 2, 2024** Got a couple badger brushes on loan from /u/OnionMiasma to try out. This is the first one. It was perfectly serviceable. Got a great lather with it, even though I never really felt a w' other=
+ - AdWorried2804 2025-04-25: notes='April 25, 2025 - New to Me Friday** *Precision Load; Face Lather; WTG/ATG/Minor Cleanup Passes; BBS Result; 297th Consec / 693rd Overall SOTD* This v21 knot originally resided in a Wild West Brushwork' other={"Tags": ["$Discord"]}
+ - StopTheHumans 2025-07-12: notes="- - .**BRUSH:** Wild West Brushworks w/ Maggard SHD badger knot SOAP & AS:** Declaration Grooming *Epiphenomenon* THOUGHTS:** I've been at a job now since January where I have to actually shave everyd" other=
+
+2025-2026 genuine rows:
+ - gcgallant 2025-01-01: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+ - Eructate 2025-01-13: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-01-21: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - gcgallant 2025-01-24: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - Eructate 2025-01-28: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - sahenders 2025-01-31: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+ - Eructate 2025-02-11: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-02-21: '[Wild West Brushworks - Shock - 26mm Timberwolf](Picture Link 24)'
+ - sahenders 2025-02-24: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+ - gcgallant 2025-03-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - Eructate 2025-03-04: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-03-07: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-03-24: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - gcgallant 2025-03-29: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - RedMosquitoMM 2025-03-30: 'Wild West Brushworks “Creamsicle” 26mm Sweet Spot'
+ - Eructate 2025-03-31: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-04-02: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - ashbeowulf_returns 2025-04-03: 'Wild West Brushworks with Black Synth knot'
+ - Eructate 2025-04-09: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-04-25: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - Eructate 2025-04-29: 'Wild West Brushworks - Shock - 26mm Timberwolf'
+ - gcgallant 2025-05-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-05-16: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - W5IEM 2025-05-29: 'Wild West Brushworks Synthetic'
+ - gcgallant 2025-05-30: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-06-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-06-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - Impressive_Donut114 2025-06-24: 'Wild West Brushworks Hallows Maggard SHD 26mm'
+ - Impressive_Donut114 2025-06-26: 'Wild West Brushworks Hallows Maggard SHD 26mm $SHD'
+ - gcgallant 2025-07-03: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+ - gcgallant 2025-07-09: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - Ramjet615 2025-07-11: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+ - gcgallant 2025-07-15: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-07-17: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-07-19: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - Ramjet615 2025-07-24: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+ - Ramjet615 2025-09-09: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+ - W5IEM 2025-09-14: 'Wild West Brushworks Synthetic'
+ - Ramjet615 2025-09-19: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+ - W5IEM 2025-09-20: 'Wild West Brushworks Synthetic'
+ - gcgallant 2025-10-31: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2025-12-20: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2026-01-01: 'Wild West Brushworks Deep Pearl 26mm Sweet Spot Badger'
+ - gcgallant 2026-01-09: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - W5IEM 2026-01-22: 'Wild West Brushworks Synthetic'
+ - gcgallant 2026-03-31: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - gcgallant 2026-04-11: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - W5IEM 2026-05-04: 'Wild West Brushworks Synthetic'
+ - StopTheHumans 2026-05-24: 'Wild West Brushworks handle with a Maggard HD knot'
+ - sahenders 2026-05-30: 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+ - Ramjet615 2026-07-12: 'Wild West Brushworks  Sioux / DG B09A  Badger'
+ - gcgallant 2026-09-04: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - FredBikes9876 2026-09-10: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-13: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-14: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-16: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-18: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-22: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-09-24: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-01: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-02: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-05: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-06: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-07: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-11: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-17: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-19: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-20: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-23: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-25: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-26: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-27: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-28: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-29: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-10-31: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-02: 'Wild West Brushworks PBJ SHD Badger'
+ - gcgallant 2026-11-02: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - FredBikes9876 2026-11-03: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-04: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-05: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-06: 'Wild West Brushworks PBJ SHD Badger'
+ - Impressive_Donut114 2026-11-08: 'Wild West Brushworks 26mm Maggard SHD'
+ - FredBikes9876 2026-11-09: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-10: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-12: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-13: 'Wild West Brushworks PBJ SHD Badger'
+ - gcgallant 2026-11-14: 'Wild West Brushworks Blue Space 26mm Cashmere'
+ - FredBikes9876 2026-11-17: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-18: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-19: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-20: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-23: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-24: 'Wild West Brushworks PBJ SHD Badger'
+ - FredBikes9876 2026-11-25: 'Wild West Brushworks PBJ SHD Badger'

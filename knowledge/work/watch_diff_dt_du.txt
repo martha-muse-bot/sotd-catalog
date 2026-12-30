@@ -1,0 +1,20 @@
+B&M: 86 -> 86 products, avail 42 -> 42
+CL: 12 -> 12 products, avail 12 -> 12
+BlackShip: 66 -> 60 products, avail 55 -> 51
+   FLIP: ('captains-shaving-accessories-kit', 'DELISTED', True)
+   FLIP: ('final-voyage-collectors-set', 'DELISTED', True)
+   FLIP: ('lip-lubbers-captains-set', 'DELISTED', False)
+   FLIP: ('shavers-starter-set', 'DELISTED', False)
+   FLIP: ('the-final-shave-station-bundle', 'DELISTED', True)
+   FLIP: ('whydah-soap-aftershave-set', 'DELISTED', True)
+BattleBros: 11 -> 11 products, avail 10 -> 10
+HoM: 70 -> 70 products, avail 66 -> 66
+NA: 1302 -> 1302 products, avail 636 -> 636
+Maggard: 3151 -> 3151 products, avail 2506 -> 2505
+   FLIP: ('stirling-soap-co-west-indies-lime-shaving-soap-5-8oz-seasonal-release', 'AVAIL True->False', False)
+HoM seaforth hits: []
+HoM Tusk variants: 19 avail: 17
+B&M deo/lip handles: []
+BattleBros Non US: []
+BattleSisters hits: []
+BlackShip latest created: 2026-06-12T01:00:56-04:00

@@ -1,0 +1,18 @@
+20250112 Raptor ('Raptor 26mm Synthetic Knot', '15.00') | ItemList products: 13
+20250112 HMR NOT IN ITEMLIST | ItemList products: 13
+   latest review-ish date in file: none
+20250515 Raptor ('Raptor 26mm Synthetic Knot', '16.00') | ItemList products: 15
+20250515 HMR NOT IN ITEMLIST | ItemList products: 15
+   latest review-ish date in file: Apr 26, 2025
+20250523 Raptor ('Raptor 26mm Synthetic Knot', '16.00') | ItemList products: 15
+20250523 HMR NOT IN ITEMLIST | ItemList products: 15
+   latest review-ish date in file: May 18, 2025
+20250714 Raptor ('Raptor 26mm Synthetic Knot', '16.00') | ItemList products: 12
+20250714 HMR NOT IN ITEMLIST | ItemList products: 12
+   latest review-ish date in file: Jun 25, 2025
+20250916 Raptor ('26mm Raptor Synthetic Knot', '16.00') | ItemList products: 12
+20250916 HMR ('26mm High Mountain Rex Silvertip Badger Fan Knot', '65.99') | ItemList products: 12
+   latest review-ish date in file: Sep 12, 2025
+20251211 Raptor ('26mm Raptor Synthetic Knot', '16.00') | ItemList products: 14
+20251211 HMR ('26mm High Mountain Rex Silvertip Badger Fan Knot', '65.99') | ItemList products: 14
+   latest review-ish date in file: Dec 10, 2025

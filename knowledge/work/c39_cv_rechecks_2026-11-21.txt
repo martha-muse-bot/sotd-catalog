@@ -1,0 +1,20 @@
+B&M total: 86
+HB: hand-body-soap-le-grand-chypre | avail: False
+HB: hand-body-soap-fougere-gothique | avail: False
+HB: hand-body-soap-barristers-reserve-lavender | avail: True
+LAV lavanille-aftershave-balm -> SOLD OUT
+LAV lavanille-eau-de-toilette-50-ml -> SOLD OUT
+LAV lavanille-hand-body-soap -> ABSENT
+LAV lavanille-shaving-soap -> ABSENT
+LAV lavanille-aftershave-splash -> ABSENT
+fougere-gothique-aftershave-splash -> avail
+figarose-hand-body-soap -> ABSENT
+fougere-mousse-hand-body-soap -> ABSENT
+LAV HB True in 0 of 93 B&M snapshots
+B&M deo/lip-balm handles: zero
+Maggard total: 3158
+Merkur 46c handles: zero
+HoM cv: 'Kryptonite v2 shaving soap' | handle: kryptonite-shaving-soap | avail: True | published: 2026-11-20T18:15:18-05:00
+HoM cv: 'Kryptonite v2 aftershave splash' | handle: kryptonite-2-aftershave-splash | avail: True | published: 2026-11-20T18:15:02-05:00
+HoM cv: 'Kryptonite eau de parfum (2025)' | handle: kryptonite-eau-de-toilette | avail: True | published: 2026-08-15T15:13:02-04:00
+HoM cv: 'Kryptonite v2 aftershave balm with pump' | handle: kryptonite-aftershave-balm-with-pump-copy | avail: True | published: 2026-08-15T10:32:47-04:00

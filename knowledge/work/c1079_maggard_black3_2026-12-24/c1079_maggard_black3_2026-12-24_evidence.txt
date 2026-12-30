@@ -1,0 +1,168 @@
+# Evidence note — Run 2026-12-24 ~04:06 EST — (1079) Maggard Black vs Standard vs Black-Fiber three-way mapping; (1078) Black Fiber pre-migration existence
+
+## Thread
+Backlog (1079), spun off the 2026-12-24 ~02:06 (1076) run: B&B 589334 #5's
+"Black (dark grey with black tips or all black)" vs the 00:06 run's two-tone
+Standard photo read vs the solid-black 22mm Black Fiber listing. Also closes
+(1078) (Black Fiber pre-2021 existence, from the 00:06 run).
+
+## Sources
+- B&B 589334 "Help finding synthetic knots", read live 2026-12-24 via
+  browser.open (full thread, posts #1–#13). #5 (post-10740142) verbatim:
+  "Maggard's knots usually break down like this... Cashmere/Angel Hair/White
+  (all white or very light beige)... Timberwolf (grey with black tips)...
+  Brown (faux horse)... Plisson (beige with brown tips)... Black (dark grey
+  with black tips or all black): medium backbone, soft tips; a Plisson/Tuxedo
+  hybrid... Tuxedo (black with white tips)...". OP #4: "On the maggard site,
+  how do the light/black/timberwolf knots compare?"
+- Full-corpus census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20)
+  via c1079_census.py/.txt + c1079_followup.py/.txt.
+- Maggard maker sweep live 2026-12-24: products.json pp.1–13 (3,131 products,
+  same total as 00:06) via c1079_maggard_sweep.py/.txt; product .js reads:
+  bronze 22mm complete brush, Black Fiber 22mm knot, black-handle 22mm
+  complete brush.
+- Maker photos read visually: bronze22_photo.jpg (complete bronze 22mm brush,
+  Mar 2021 image), blackfiber_knot.jpg (Black Fiber loose knot, Nov 2025
+  image); owner photo gbo_brush.jpg (greatblackowl's imgur eHlYF4u,
+  2017-11-10 note photo).
+- Catalog check: ~/workspace/sotd/catalog/catalog_merged/knot.json (47 entries).
+
+## Findings (established unless noted)
+1. (1079) RESOLVED — "Black" is a COMMUNITY COLOR LABEL covering TWO
+   physical forms, exactly as B&B 589334 #5's parenthetical says: "dark grey
+   with black tips OR all black". The three-way mapping:
+   - Form 1, "dark grey with black tips" = the Standard Synthetic knot
+     (maker title "Maggard Razors Shaving Brush Knot {size} Synthetic",
+     maker-internal "Standard Synthetic", 20–30mm loose + complete brushes).
+     Photo proof: the complete bronze 22mm brush's own maker photo (Mar 2021
+     image) shows a two-tone knot — black tips over a grey-brown base — the
+     same structure as the 00:06 plain-knot photo read (dark tips over cream
+     base). The bronze brush's copy says "super soft black synthetic fibers";
+     the black-handle 22mm complete brush's copy says "similar to the famous
+     Plisson synthetic fibers". "Black" in both titles/copy reads the dark
+     tips, same as "Black Mag".
+   - Form 2, "all black" = the Black Fiber Synthetic loose knot (SKU
+     MAG-KNOT-BLACK-22, $9.95, available; tags include 'black fiber'; body
+     copy "Knot Size: 22mm, Total Height 65mm"). Photo proof: the Nov 2025
+     maker photo is solid black top-to-base — no light fiber anywhere except
+     the glue plug. Still 22mm ONLY on the maker site (full 3,131-product
+     sweep); no other Black Fiber size exists.
+   - Dataset split: "Black Mag" = Form 1 ONLY — 101 genuine rows, sizes
+     24/26/28/30mm, zero 22mm brush-field rows. "Maggard black fiber
+     synthetic" = Form 2 ONLY — 5 rows / 3 authors, ALL 22mm:
+     FranklinSoapworks 2016 ×1 ("Maggard's 22mm black fiber synthetic"),
+     pds_king21 2017 ×2 (both "Restored rubberset w/ Maggards black fiber
+     synthetic 22mm" variants), wyze0ne 2018–2019 ×2 ("Maggard 22mm black
+     fiber synthetic / Vie Long barber handle").
+   - The bare 22mm "black synthetic" zone (187 brush-field rows / 23
+     authors) is mostly complete-brush strings = Form 1: "Maggard Razors
+     22mm Black" ×49 (ALL intertextonics, 2020 — single-author shorthand
+     for the complete 22mm brush); bronze-handle strings ×~30
+     (airbornesimian 34, assistantpigkeeper 14, jdubba 15 — the complete
+     bronze brush, $11.95 in the strings, cf. geekhub 2016 review);
+     "Maggard Razors 22mm Black Handle Synthetic" ×9 + "Black Handle"
+     variants. EXCEPTION (author-scoped): wyze0ne's Vie Long barber-handle
+     re-knot — he writes the SAME brush "Maggard 22mm black fiber
+     synthetic" ×2 AND "Maggard 22mm black synthetic" ×17, so HIS bare
+     "black synthetic" = Black Fiber. Never generalize that reading.
+   - "All Black Synthetic" ×4 rows, ALL jdubba, 2016 — his four spellings
+     of one brush, one naming the bronze handle ("*Bronze All Black
+     Synthetic 22mm"). Fold to the complete bronze brush (Form 1 /
+     Standard); the 2016-era fiber read darker (geekhub 2016: "black-dyed"),
+     consistent with #5's "or all black" gloss being loose poster language
+     for the dark two-tone as well as the solid-black knot.
+2. CORRECTION to the 22:06 (1073) run's greatblackowl line [catalog]:
+   his 2017-11-10 note ("I got the Black Mag in 22mm") is NOT a 22mm
+   Black Mag attestation. His own photo (imgur eHlYF4u, read live this run)
+   shows a BLACK-handle brush with a BLACK-base / WHITE-tips knot — the
+   verified `knot/maggard-razors-black-and-white-synthetic-knot` pattern,
+   i.e. the complete "Black Resin Handle Black and White Synthetic Shaving
+   Brush, 22mm" ($13.95). His brush field "Maggard B&W 22mm" is correct;
+   the note's "Black Mag" is loose shorthand for "the black Maggard". The
+   zero-22mm-Black-Mag finding STANDS, now photo-corroborated; the (1073)
+   "loose-knot purchase" gloss for this row is RETIRED.
+3. (1078) RESOLVED — Black Fiber existed before the 2021 Shopify migration
+   [catalog]: pds_king21's 2017 "Restored rubberset w/ Maggards black fiber
+   synthetic 22mm" is explicitly a LOOSE knot set into a restored handle
+   (loose-knot sale by 2017), and FranklinSoapworks' 2016 "Maggard's 22mm
+   black fiber synthetic" attests the product phrase by 2016. Sizes: still
+   22mm-only in the dataset (all 5 rows) and still 22mm-only on the maker
+   site today. The Wayback leg of (1078) is moot — no longer needed.
+   Residual: whether the pre-2017 Black Fiber knot was sold loose vs only
+   inside complete brushes before pds_king21's 2017 set — the 2016 row
+   names no handle, so it cannot decide that; low priority.
+4. DATING CORRECTION for B&B 589334 #5 (affects the 02:06 run section):
+   the thread is NOV 2018, not 2020-05-29. The page footer carries a
+   2020-05-29 published stamp, but post IDs (10736120–10744909) and the
+   dated image in #11 (20181104_084633.jpg) place the exchange in Nov 2018;
+   #13 (post-11904444) is a 2022 addition. Cite #5 as Nov 2018.
+5. Side finding — "Beige Synthetic" 24mm-only listing (new lead 1083):
+   the full maker sweep shows "Maggard Razors Shaving Brush Knot 24mm Beige
+   Synthetic" ($11.95, available) as the ONLY Beige size — the Plisson-color
+   knot (#5: "Plisson (beige with brown tips)") apparently has its own
+   listing now, 24mm only. Unresolved whether Beige is a separate SKU or a
+   rename of the plain knot's color variant, and why 24mm-only.
+6. Catalog: knot.json (47 entries) re-confirmed — verified Maggard B&W, SHD,
+   2-band, premium-boar knots; NO plain Standard synthetic knot entry and
+   NO Black Fiber entry. OWED: `knot/maggard-razors-synthetic-knot`
+   (aliases "Black Mag" / "BlackMag" / "black Maggard synth" /
+   "Black Maggard Synthetic" / "Standard Black Maggard Synthetic") AND
+   `knot/maggard-razors-black-fiber-synthetic-knot` (aliases "Black Fiber
+   Synthetic" / "Maggard black fiber synthetic"). Fold rules: "Black Mag"
+   24mm+ → Standard always; "black fiber" Maggard 22mm → Black Fiber
+   always; bare 22mm "black synthetic" → Standard complete brush by
+   default, EXCEPT wyze0ne's Vie Long re-knot (Black Fiber) and jdubba's
+   "All Black" (bronze complete brush, Standard); greatblackowl's row stays
+   on the verified B&W entry.
+
+## (1027)/(1019) rechecks
+No new dataset pull (242,991 rows, max 2026-12-20) — B17 Magic Hour still
+1 row; B19 still zero. Dec 21 and Dec 22 still missing per the Dec 22
+keeper ruling (wait for tomorrow's keeper run).
+
+## Watches (OLD = c1077 00:06 feeds; script c1079_watchdiff.py/.txt; raw feeds watches/)
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash still out $24.99,
+  Seville splash out / balm in $21.99, Ubrique avail $24.99, Lavanille
+  sample avail $3.99, Dorco Prime Platinum $1.49 still out).
+- (756) Stirling NO CHANGE (850 total, any-avail 821, zero flips; Goron
+  Spice bath out, Rejuvenation bath out, Eggnog splash sample in /
+  full-size out, soap jar in, SB-129 EdT live $27.95/$5.20).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all available:true,
+  $70/2 oz; Confluence $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46). (961) gatsby.sg byte-identical (31,841 bytes,
+  sha f4a7e7b5ec70). (846) Scent Descriptions visible text NO CHANGE
+  (45,281 chars). (919)/(925) TFS NO CHANGE (5.11 soap out / AS in;
+  75th soap in / AS out). (1006) Stone Field NO EXPANSION (376, 6 Touque
+  SKUs). Touque maker site NO CHANGE (12 products, all in). (905) AVSC
+  NO CHANGE (39 products, 34 any-avail; same 5 OUT).
+- WWBW own site NO CHANGE (118 total, any-avail 2 — Bronze Spring $80,
+  Gokopelli $65; Orange Damascus still out; products.json 636,518 bytes).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing
+per the Dec 22 keeper ruling.
+
+## Backlog changes
+- (1079) RESOLVED. (1078) RESOLVED (pre-migration existence attested
+  2016/2017 in-dataset; Wayback leg moot).
+- New narrow lead (1083): Maggard "Beige Synthetic" 24mm-only listing vs
+  B&B #5's "Plisson (beige with brown tips)" — separate SKU or color
+  variant, and why 24mm-only?
+- (478)/(479)/(484)/(471)/(389) still open, (769), (754), (755), (757),
+  (758), (776), (777), (781), (782), (783), (785), (789), (792), (795),
+  (797), (798), (799), (806), (808), (811), (817), (820), (822), (823),
+  (828), (829), (830), (835), (838), (839), (843), (844), (846), (849),
+  (855), (856), (858), (859), (863), (864), (866), (868), (871), (872),
+  (873), (874), (878), (881), (882), (883), (884), (885), (886), (889),
+  (890), (891), (892), (893), (894), (895), (896), (897), (898), (900),
+  (901), (902), (903), (904), (917), (919), (923), (925), (929), (930),
+  (932), (933), (935), (936), (937), (938), (940), (941), (942), (943),
+  (946), (948), (949), (951), (952), (956), (959), (961), (962), (963),
+  (964), (965), (966), (967), (971), (973), (975), (978), (979), (980),
+  (981), (983), (984), (985), (987), (988), (989), (990), (991), (992),
+  (993), (994), (995), (997), (998), (999), (1001), (1002), (1003),
+  (1005), (1006), (1007), (1009), (1010), (1012), (1013), (1014), (1015),
+  (1019), (1021), (1023), (1025), (1027), (1029), (1033), (1034), (1035),
+  (1036), (1037), (1044), (1051), (1052), (1054), (1055), (1058), (1059),
+  (1060), (1062), (1065), (1066), (1070), (1072), (1074), (1075), (1076),
+  (1080), (1081), (1082), (1083) still open, (761) parked, (778b) still open.

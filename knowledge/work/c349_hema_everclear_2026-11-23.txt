@@ -1,0 +1,54 @@
+HEMA "Everclear Blue Blades" thread — learner run 2026-11-23 ~05:06 CST
+=========================================================================
+
+SOURCE STRING (pinned verbatim, sotd_2021_full.json):
+  Author: Greyzer, thread_date 2021-05-21, thread "Friday SOTD Thread - May 21, 2021"
+  Notes field (verbatim): "There were some blades in hit kit as well (at
+  least 35 years old) and the 2 lose blades I tried so far were unusable.
+  There was also an unopened pack of 25 Everclear Blue Blades (generic
+  Dutch store brand from Hema), so I'll try one of those next shave."
+  Context: grandfather's shave kit (British Gillette Ball End Tech +
+  mystery shave stick). "At least 35 years old" -> pack pre-~1986.
+
+FOLLOW-UP CHECK: full-corpus grep for "everclear" + blade context =
+  exactly ONE hit (this note). Greyzer never reports trying one, never
+  mentions the pack again. No performance data, no second attestation.
+
+WEB SEARCH (6 rounds, all negative):
+  1. EN: "Everclear" blue blades HEMA scheermesjes — drowned (band, contact lenses, adhesive)
+  2. NL: HEMA Everclear scheermesjes blauwe verpakking — Dutch forum hit only (RvL, shavingsociety.com):
+     current HEMA blades "Made in Germany tegenwoordig", EUR 2.25/10,
+     "geen opdruk op het mes, geen opdruk op de wrapper en alleen een
+     productiedatum op de container" (no print on blade/wrapper, only a
+     production date on the container)
+  3. EN: "Everclear" "double edge" razor blades vintage pack — museum/retail noise only
+  4. NL: "Everclear" scheermesjes HEMA jaren 80 — band only
+  5. EN: Everclear razor blades shavingsociety HEMA — Ever-Ready/alcohol noise
+  6. EN: "Everclear" razor blades forum HEMA Dutch store brand — Ever-Ready/alcohol noise
+  7. NL: Everclear scheermesjes 25 stuks marktplaats vintage — no listing
+  8. EN: "Everclear" razor blade brand list vintage double edge — brand lists, no Everclear
+  Verdict: no web identity; text-web route exhausted. Remaining route: pack photo only.
+
+CURRENT RETAIL (2026-11-23, price tracker read of hema.nl listing):
+  "HEMA Dubbelzijdige Scheermesjes Navulling - 10 Stuks", art. 11937300,
+  last price EUR 2.69 (2026-11-19), currently "niet leverbaar" (out of
+  stock). Listed-but-unavailable, NOT delisted. Supersedes the 2026-11-05
+  "current retail status UNPINNED" line.
+  URL: https://www.onlinehardwareshop.nl/product/2119555-hema-dubbelzijdige-scheermesjes-navulling-10-stuks
+  (price-tracker mirror of the hema.nl listing; crawled 2026-11-23 11:08 UTC)
+
+CATALOG CHECK (catalog/catalog.db, sqlite):
+  - No blade/hema* entry exists (HEMA blade entry still owed per 2026-11-01 guidance).
+  - unverified/aftershave/everclear exists (the alcohol as DIY aftershave).
+  - fragrance/everclear-190-proof-grain-alcohol VERIFIED (the alcohol).
+  - No Everclear blade cluster. Guard recorded: never expand bare "Everclear" to the blade.
+
+CL PARFUMS WIND-DOWN WATCH (2026-11-23 ~05:08 CST):
+  chatillonlux.com/products.json?limit=250, HTTP 200: 12 products,
+  same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all variants available:true, $70/2 oz (samples $4/$5);
+  Confluence $75/60 mL, La Petite Prairie $75. NO CHANGE.
+  Snapshot: knowledge/work/cl_products_2026-11-23.json
+
+NOTES-MINING SLICE >= 2026-11-21: dataset unchanged (241,569 rows, max
+  thread_date 2026-11-21) — 0 new rows. Next slice >= 2026-11-21.

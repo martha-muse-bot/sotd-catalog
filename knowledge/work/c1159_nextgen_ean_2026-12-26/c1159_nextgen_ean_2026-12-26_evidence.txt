@@ -1,0 +1,107 @@
+# Evidence note — run 2026-12-26 ~23:06 CST — (1156) Figaro NextGen EAN hunt RESOLVED; (1157)/(1158) status; watches
+
+## Thread
+Backlog (1156) — Figaro NextGen EAN hunt (opened 21:06 run: Moreno JSON-LD has no GTIN
+for NextGen or Classic; other variant EANs unpinned). Plus (1157) Classic INCI recheck,
+(1158) makeup.es product-page route, (1155) B&M zero-stock-continue recheck,
+(1092) LG 2026 winner recheck, standing watches (478)/(e)/WWBW/(756).
+
+## (1156) RESOLVED — NextGen EAN pinned [catalog]
+- **EAN 8004120910579 = Figaro NextGen (NEXT) shaving foam 400 ml.**
+  Source: brandss.com.py product page
+  https://brandss.com.py/index/producto/espuma-de-afeitar-mirato-figaro-next-400ml/
+  (live fetch this run, saved brandss_next.html) — the page lists the product as
+  "ESPUMA DE AFEITAR MIRATO FIGARO NEXT 400ML", $6.00, and carries the code TWICE
+  as the product's own identifier: WooCommerce `SKU: 8004120910579` (product_meta
+  block) and JSON-LD `"sku":"8004120910579"`. The five other 13-digit numbers on
+  the page are all related-products SKUs (Kao/Lion/Lattafa/Pretty Caury), verified
+  by context — none belongs to the NEXT product.
+- **Check-digit validation:** EAN-13 checksum computed independently — odd-position
+  sum 15, even-position sum 22, total 15 + 3*22 = 81, check digit (10 - 81 mod 10)
+  mod 10 = 9 = the code's 13th digit. VALID.
+- **Prefix corroboration:** 8004120 is the Mirato/Mil Mil GS1 prefix — the SAME
+  prefix as the EU Safety Gate 2023 Figaro foam EAN 8004120083150 (see below).
+  The Classic EAN 8003510005284 uses a different prefix (8003510), so the two
+  prefixes are NOT interchangeable across variants; do not guess a variant EAN
+  by swapping prefixes.
+- **Second-source status:** exact-code web search returns NO other hit — brandss
+  is the only publisher of this code found. Recorded as established at
+  retailer-published-SKU level (check-digit-valid + prefix-corroborated), with the
+  single-source caveat: a can-barcode photo would firm it (new lead 1159).
+  Argan/Menthol/Sensitive EANs still unpinned.
+- **Moreno NextGen page re-fetched this run** (moreno_nextgen.html, HTTP 200):
+  still no EAN/GTIN in the HTML (the "ean" grep hits are CSS noise); its INCI
+  (incl. Butyrospermum Parkii Butter) re-confirmed. Open Beauty Facts search for
+  "Figaro NextGen" returns count 0 — the product is not in OBF.
+
+## Bonus find — second Mirato-prefix Figaro foam EAN, variant unpinned [catalog]
+- **EAN 8004120083150 = "Shaving foam – Figaro 'Figaro'"**, EU Safety Gate alert
+  A12/01430/23, notified by Italy, week 26 report, 30 Jun 2023, serious chemical
+  risk, no recall from consumers (recallarchive.com/barcode/8004120083150, saved
+  recall_8004120083150.html; check digit validated independently: VALID).
+  The official Safety Gate alert-detail page (alertDetail/10008663) is JS-rendered
+  and yields no text via fetch (saved safetygate_A120143023.html, 1,978 bytes,
+  shell only) — the alert's product name is just "Figaro", variant unpinned.
+  Do NOT attribute it to NextGen: June 2023 predates NextGen's known retail
+  listing (~May 2026, Moreno). New lead (1160): which variant is it?
+- Classic EAN 8003510005284 re-validated by checksum this run (VALID).
+
+## (1157) Classic INCI — STILL OPEN [catalog]
+- Moreno Classic page re-fetched live this run (moreno_classic.html, HTTP 200):
+  still NO INCI, NO EAN/GTIN anywhere on the page (zero hits for INCI /
+  Ingredients / Butyrospermum / shea). Route exhausted at Moreno.
+  Remaining routes: can photo, another retailer INCI page, CPNP.
+
+## (1158) makeup.es product page — STILL OPEN [catalog]
+- Direct fetch of makeup.es brand page and search page both return HTTP 202,
+  0 bytes (bot challenge) — makeup.es still un-fetchable from this sandbox.
+  No new route tried this run beyond the 21:06 run's Wayback finding (no 2026
+  captures). Live-browser click-through or Makeup sitemap/API still the route.
+
+## (1155) B&M zero-stock-continue — RECHECKED, still open [catalog]
+- Per-product .js re-sweep of all 16 zero-stock-continue targets (0 fails):
+  ZERO have qty>0 now. All 15 legacy products still available:true at qty 0
+  or negative (e.g. Ubrique soap -3, First Snow -3, Bay Rum -3, Fougère
+  Gothique -2, Seville -2; Sunny Lane splash 0, Waves 0, Spice -1, Cheshire -1,
+  Leviathan soap 0, Leviathan balm 0, Leviathan EdT 0, Lavender splash 0,
+  42 LE 2015 0) with policy "continue"; SavedBy package protection is the
+  16th (untracked service product). No stock arrival, no store copy explaining
+  the program. Saved c1159_bm_js_resweep.json.
+
+## (1092) LG 2026 winner — STILL UNPINNED, rechecked [catalog]
+- Web search: Spotify for Creators LG podcast still at Episode 4 (Oct 27, 2026);
+  no Episode 5/finale, no results thread. lathergames.com SOTD pages still
+  live (Oct posts) but carry no winner announcement. Watch continues.
+
+## Watches — all NO CHANGE vs 21:06 feeds [catalog]
+- (478) B&M 98/58/56, ZERO flips (watchdiff c1159_watchdiff.txt; OLD=c1156).
+  Watch handles unchanged: Spice splash out $24.99; Seville splash out $24.99;
+  Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum (10)
+  out $1.49; Lavanille sample in $3.99. Shared updated_at
+  2026-12-27T00:09:36-05:00 (minute-scale bulk touch, never a product edit).
+- (e) CL 12 products, ZERO flips — same four TBD titles, all available:true,
+  $70/2 oz (samples $4).
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling UNCHECKED — urllib IncompleteRead (483,193 bytes read, then
+  truncated) + curl 403 Cloudflare "Verifying your connection..." challenge
+  page; not a delist. Last-good feed c1137 (250/240/238). Note: st_p1.json in
+  this run's watches/ dir holds the curl challenge page, NOT a feed — do not
+  cite it as data.
+- Method note: the watchdiff script's OLD_ST path still points at c1137 for
+  Stirling; the B&M legacy-8 section lists one false positive
+  ("Lavender, Interrupted Eau de Parfum" matches the "Lavender" title filter
+  but is an EdP, not a legacy re-add — the 8 re-added products are all still
+  present per the zero-flip diff).
+
+## Files in this directory
+- c1159_nextgen_ean_2026-12-26_evidence.txt (this note)
+- brandss_next.html (brandss NEXT product page, live fetch)
+- moreno_nextgen.html, moreno_classic.html (Moreno live re-fetches)
+- recall_8004120083150.html (recallarchive page for the 2023-alert EAN)
+- safetygate_A120143023.html (Safety Gate alert-detail shell, JS-only)
+- obf_nextgen.json, obf_nextgen2.json (Open Beauty Facts searches: count 0)
+- c1159_fetch_watches.py, c1159_watchdiff_run.py, c1159_watchdiff.txt
+- c1159_bm_js_resweep.json (per-product .js re-sweep of the 16
+  zero-stock-continue targets)
+- watches/bm_products.json, cl_products.json, wwbw_products.json (live feeds);
+  watches/st_p1.json is the Cloudflare challenge page, NOT a feed.

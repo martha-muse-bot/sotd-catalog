@@ -1,0 +1,114 @@
+EARLIEST 10 coin-option listings:
+  ('2022-10-18T19:46:03-07:00', 'ghost-2022-halloween-shaving-brush-handle-的副本-1', 'New Chubby - Classic Black shaving brush handle', 'Coins', ['1', '2', '3', '4', '5'])
+  ('2022-10-18T19:58:57-07:00', 'vase-oumo-vase-shaving-brush-handle-的副本', 'Ding-1 - Classic Black shaving brush handle', 'Coins', ['1', '2', '3', '4', '5'])
+  ('2023-03-08T18:05:45-08:00', 'metal-warhammer-black-general-shaving-brush-handle', 'Metal Warhammer - Black General shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2023-03-08T18:07:09-08:00', 'metal-warhammer-defender-shaving-brush-handle', 'Metal Warhammer - Defender shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2023-04-19T09:22:16-07:00', 'metal-new-chubby-black-general-shaving-brush-handle', 'Metal New Chubby - Defender shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2023-04-19T09:30:53-07:00', 'metal-new-chubby-black-general-shaving-brush-handle-1', 'Metal New Chubby - Black General shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2024-01-19T22:56:30-08:00', 'metal-new-chubby-bloody-battles-shaving-brush-handle', 'Metal New Chubby - Chinese Red shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2024-01-19T23:03:51-08:00', 'metal-warhammer-black-general-shaving-brush-handle-的副本', 'Metal Warhammer - Chinese Red shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2024-01-19T23:06:37-08:00', 'metal-ding-chinese-red-shaving-brush-handle', 'Metal Ding - Chinese Red shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+  ('2024-01-19T23:08:39-08:00', 'metal-ding-defender-shaving-brush-handle', 'Metal Ding - Defender shaving brush handle', 'Coin Number', ['1', '2', '3', '4', '5'])
+LATEST 5 coin-option listings:
+  ('2026-12-24T01:24:46-08:00', 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-13', "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13", 'Coin Number', ['2', '4', '5'])
+  ('2026-12-24T01:26:47-08:00', 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-14', "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14", 'Coin Number', ['2', '4', '5'])
+  ('2026-12-24T01:27:40-08:00', 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-15', "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15", 'Coin Number', ['2', '4', '5'])
+  ('2026-12-24T01:28:53-08:00', 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-17', "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17", 'Coin Number', ['2', '4', '5'])
+  ('2026-12-24T01:29:31-08:00', 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-18', "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18", 'Coin Number', ['2', '4', '5'])
+coin-option listing count: 238
+Counter({'Coins': 125, 'Coin Number': 96, 'Coins (Need coins, please contact us in the Inbox)': 15, 'Base and Coins（ Other bases and Coins, please contact us in the Inbox）': 2})
+
+"Conis" typo listings:
+  venus-brilliant-shaving-brush-handle | Venus - ‘Brilliant’ shaving brush handle | created 2026-09-29T03:41:14-07:00 | values ['1', '2', '3', '4', '5']
+  venus-classic-shaving-brush-handle | Venus - Classic Black shaving brush handle | created 2025-03-20T03:24:02-07:00 | values ['1', '2', '3', '4', '5']
+  venus-ivory-white-shaving-brush-handle | Venus - Ivory White shaving brush handle | created 2025-03-26T02:39:31-07:00 | values ['1', '2', '3', '4', '5']
+
+== Warhammer body (coins context) ==
+About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Warhammer was created in 2022. The overall design is very full, like a solid hammer. The bottom of the brush handle doesn't have coins by default because it's already very pretty. But if you need them, you can tell us in Inbox. Note: These images are for reference only. The colors are consistent, but the patterns and textures may vary. ---------------------- Warhammer Size： 40*62mm（+-0.5mm） Hole Size: 21/22mm-29/30mm Hole Depth： 18mm（+-0.5mm） ---------------------- 1. If you order knots and handles at the same time, we will
+
+== ARNO Metal Shark-1 body (coin designs) ==
+About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width & depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } 鲨鱼-1 Shark-1 🛠 Artisan Craftsmanship Meets Lightweight Design Crafted for the modern gentleman, our handles are precision-machined from 6-series aluminum. We utilize advanced CNC machiningpaired with a rugged shot-peened finishto create a distinct metallic texture and an uncompromising industrial aesthetic. Lightweight Construction:Featuring an internal hollowed core, we have significantly reduced weight without compromising structural integrity. The result is a perfectly balanced tool that feels substantial yet agile in hand. Ergonomic Grip:We’ve redesigned the form factor with deeply knurled grooves. This not only adds visual depth but ensures a secure, non-slip grip even in the wettest shaving conditions. Where mechanical beauty meets everyday utility. Specifications Size 42×65mm (±0.2mm) Hole Size 23/24mm–27/28mm Hole Depth 18mm (±0.5mm)
+OPTIONS: [('Hole Size', ['For 23/24mm Knot', 'For 25/26mm Knot', 'For 27/28mm Knot']), ('Coin Number', ['R', 'Deer'])]
+VARIANTS sample: [('For 23/24mm Knot / R', '69.00', True), ('For 23/24mm Knot / Deer', '69.00', True), ('For 25/26mm Knot / R', '69.00', True), ('For 25/26mm Knot / Deer', '69.00', True), ('For 27/28mm Knot / R', '69.00', True), ('For 27/28mm Knot / Deer', '69.00', True)]
+
+== non-numeric coin option values feed-wide ==
+  oumo-x-arno-metal-shark-1-original-shaving-brush-handle | OUMO X ARNO - Metal Shark-1 - Original shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-scarab-original-shaving-brush-handle | OUMO X ARNO - Metal Scarab - Original shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-lighthouse-original-shaving-brush-handle | OUMO X ARNO - Metal Lighthouse - Original shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-shark-1-black-general-shaving-brush-handle | OUMO X ARNO - Metal Shark-1 - Black General shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-scarab-black-general-shaving-brush-handle | OUMO X ARNO - Metal Scarab - Black General shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-lighthouse-black-general-shaving-brush-handle | OUMO X ARNO - Metal Lighthouse - Black General shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-shark-1-chinese-red-shaving-brush-handle | OUMO X ARNO - Metal Shark-1 - Chinese Red shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-scarab-chinese-red-shaving-brush-handle | OUMO X ARNO - Metal Scarab - Chinese Red shaving brush handle | Coin Number ['R', 'Deer']
+  oumo-x-arno-metal-lighthouse-chinese-red-shaving-brush-handle | OUMO X ARNO - Metal Lighthouse - Chinese Red shaving brush handle | Coin Number ['R', 'Deer']
+  ebonite-limited-custom-handle-venus-1 | Ebonite Limited Customisation Shaving Brush Handle - Venus | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-vase | Ebonite Limited Customisation Shaving Brush Handle - Vase | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-element | Ebonite Limited Customisation Shaving Brush Handle - Element | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-国士无双 | Ebonite Limited Customisation Shaving Brush Handle - 国士无双 | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-pandora | Ebonite Limited Customisation Shaving Brush Handle - Pandora | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-windmill | Ebonite Limited Customisation Shaving Brush Handle - Windmill | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-big-hand | Ebonite Limited Customisation Shaving Brush Handle - Big Hand | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-compass | Ebonite Limited Customisation Shaving Brush Handle - Compass | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-climber | Ebonite Limited Customisation Shaving Brush Handle - Climber | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-new-chubby | Ebonite Limited Customisation Shaving Brush Handle - New Chubby | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-custom-handle-ding-1 | Ebonite Limited Customisation Shaving Brush Handle - Ding-1 | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-handles-custom-page-connon | Ebonite Limited Customisation Shaving Brush Handle - Connon | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-handles-custom-page-destiny | Ebonite Limited Customisation Shaving Brush Handle - Destiny | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-handles-custom-page-warhammer-复制 | Ebonite Limited Customisation Shaving Brush Handle-Fortress | Coins (Need coins, please contact us in the Inbox) ['Default None']
+  ebonite-limited-handles-custom-page-exceed-3 | Ebonite Limited Customisation Shaving Brush Handle-Exceed-3 | Base and Coins（ Other bases and Coins, please contact us in the Inbox） ['Desert Ironwood and Coin No.1（Default）']
+  ebonite-limited-handles-custom-page-exceed-1-复制 | Ebonite Limited Customisation Shaving Brush Handle-Exceed-2 | Base and Coins（ Other bases and Coins, please contact us in the Inbox） ['Desert Ironwood and Coin No.1（Default）']
+  2023-halloween-limited-edition-shaving-brush-ghost-复制 | Ebonite Limited Customisation Shaving Brush Handle-Warhammer | Coins (Need coins, please contact us in the Inbox) ['Default None']
+
+== Cerberus body coin mentions ==
+  oumo-lab-cerberus: "coin" in body = True
+
+== Dec 22-created handles: coin option values ==
+  climber-aurora-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  climber-blue-night-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  climber-stars-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  climber-墨-shaving-brush-handle-2 | Coin Number ['1', '2', '3', '4', '5']
+  climber-腾云-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  compass-chaos-shaving-brush-handle-2 | Coins ['1', '2', '3', '4', '5']
+  compass-clouds-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-collapse-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-crimson-shaving-brush-handle-1 | Coins ['1', '2', '3', '4', '5']
+  compass-galaxy-shaving-brush-handle-1 | Coins ['1', '2', '3', '4', '5']
+  compass-nebula-shaving-brush-handle-1 | Coins ['1', '2', '3', '4', '5']
+  compass-outer-space-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-quicksand-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-rainbow-bridge-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-resin-hybird-ice-and-fire-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-spring-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-starry-sky-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  compass-sublimation-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-andromeda-nebula-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-clouds-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-crimson-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-flame-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-glaze-the-earth-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-green-light-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-mica-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-the-gilded-age-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-transmigration-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  destiny-墨-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-blood-of-god-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-chaos-shaving-brush-handle-1 | Coins ['1', '2', '3', '4', '5']
+  ding-crimson-shaving-brush-handle-3 | Coins ['1', '2', '3', '4', '5']
+  ding-deep-space-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-falling-snow-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-gaseous-star-cluster-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-glaze-karst-cave-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-glaze-red-sun-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-glaze-wormhole-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-illusion-realm-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-interstellar-travelr-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-lake-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-sandstorm-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-starry-sky-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  ding-the-gilded-age-shaving-brush-handle | Coins ['1', '2', '3', '4', '5']
+  pandora-dream-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  pandora-dream-shaving-brush-handle-1 | Coin Number ['1', '2', '3', '4', '5']
+  pandora-genesis-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  pandora-starry-night-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  pandora-travel-shaving-brush-handle | Coin Number ['1', '2', '3', '4', '5']
+  venus-crimson-shaving-brush-handle-1 | Coin Number ['1', '2', '3', '4', '5']

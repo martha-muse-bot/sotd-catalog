@@ -1,0 +1,22 @@
+corrected superieur rows: 21
+sotd_2019_full.json 2019-11-23 | UbaldJr | soap=Wholly Kaw Lavender Shaving Cream prototype (aka "La Supérieure")
+sotd_2021_full.json 2021-04-14 | luvmy07subie | soap=Wholly Kaw La Supérieure Dulci Tobacco Shave Cream
+sotd_2021_full.json 2021-05-10 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-05-11 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-05-31 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-06-25 | djundjila | soap=[Summer Break Soaps - Winter Break - Soap](https://trythatsoap.com/collection/1146/?product_type=soap) | 25/29
+sotd_2021_full.json 2021-09-11 | intertextonics | soap=Wholly Raw -La Supérieure Dulci Tobacco - Cream
+sotd_2021_full.json 2021-09-12 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-09-13 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-09-13 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2021_full.json 2021-11-16 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2022_full.json 2022-06-09 | gcgallant | soap=Wholly Kaw - La Supérieure Peach Karma - Cream
+sotd_2022_full.json 2022-06-11 | scribe__ | soap=Wholly Kaw - La Supérieure Dulci Tobacco Shave Cream
+sotd_2022_full.json 2022-06-27 | OnionMiasma | soap=[Wholly Kaw - Dulci Tobacco - Cream](https://trythatsoap.com/collection/2500/?product_type=cream)
+sotd_2022_full.json 2022-11-19 | UbaldJr | soap=WK La Supérieure cream
+sotd_2022_full.json 2022-11-30 | HitHardTactics | soap=Wholly Kaw La Superieure Dulci Tobacco
+sotd_2023_full.json 2023-01-09 | HitHardTactics | soap=Wholly Kaw - La Supérieure Shaving Cream - Dulci Tobacco
+sotd_2023_full.json 2023-01-11 | sahenders | soap=Wholly Kaw - La Supérieure Dulci Tobacco - Cream
+sotd_2023_full.json 2023-07-27 | Dry_Fly3965 | soap=Wholly Kaw - La Superieur Lavender
+sotd_2023_full.json 2023-11-08 | djundjila | soap=Wholly Kaw La Supérieure Dulci Tobacco
+sotd_2025_full.json 2025-06-19 | socialkittielynx | soap=Wholly Kaw - La Supérieure Peach Karma Cream.

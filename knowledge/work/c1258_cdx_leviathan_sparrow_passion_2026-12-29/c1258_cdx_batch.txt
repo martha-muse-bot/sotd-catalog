@@ -1,0 +1,15 @@
+cdx_leviathan_edt_alltime.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_leviathan_edt_alltime.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_leviathan_edt_alltime.json attempt 3 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_leviathan_edt_alltime.json attempt 4 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_leviathan_edt_alltime.json FAILED all attempts
+cdx_oumo_sparrow.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_sparrow.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_sparrow.json attempt 3 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_sparrow.json attempt 4 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_sparrow.json FAILED all attempts
+cdx_oumo_passion_warhammer.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_passion_warhammer.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_passion_warhammer.json attempt 3 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_passion_warhammer.json attempt 4 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_passion_warhammer.json FAILED all attempts

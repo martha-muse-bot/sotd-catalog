@@ -1,0 +1,108 @@
+# Run 2026-12-20 ~04:06 EST — (956) B&M wall RECHECKED, now two-environment; standing watches no-change [catalog]
+
+## Thread pulled
+Backlog (956) — B&M empty-reply wall, first observed 2026-12-20 ~02:06 EST
+(curl 9+ failures, TLS completes then empty reply). Plus standing store
+watches (478) B&M / (756) Stirling / (e) CL / (844) Eggnog / (849) SB-129 /
+(846) Scent Descriptions / (919) 5.11 / (925) 75th.
+
+## Sources used
+- curl, browser UA + default UA, 2026-12-20 ~04:06 EST:
+  barristermann.com/products.json?limit=250 (x2 UAs), homepage, www
+  subdomain, http://, sitemap.xml; getent hosts; openssl s_client TLS probe.
+- browser.browse live read of https://barristermann.com/products.json?limit=250
+  (task browser-task:fe4cc20c-7bc9-5d07-bda2-f7ec855656b9, ran 04:08–04:09 EST)
+  + www homepage https://www.barristermann.com/ — FAILED, DNS NXDOMAIN.
+- Live CL products.json + Stirling products.json p1–p4 (curl, browser UA).
+- Live Stirling Scent Descriptions page (curl -L, 615,190 bytes).
+- La Barberia Shop canonical product pages (curl, browser UA; canonical
+  URLs from rel=canonical in the c953 captures).
+- Dataset row counts (sotd_*_full.json).
+- Scripts: c956_watchdiff_2026-12-20.py (+ output .txt) in this directory.
+
+## Findings (established unless noted)
+
+### (956) B&M WALL — PERSISTS, now confirmed from TWO environments [catalog]
+- curl (sandbox): STILL empty reply, HTTP 000, exit 52, on every route
+  (products.json browser UA + default UA, homepage, www, http, sitemap).
+  TLS handshake COMPLETES (openssl s_client: Verify return code 0);
+  DNS resolves in-sandbox to 198.18.9.41 / 198.18.9.42 (sinkhole range).
+- Live browser: DNS_PROBE_STARTED → DNS_PROBE_FINISHED_NXDOMAIN for
+  BOTH barristermann.com and www.barristermann.com — feed URL tried 3x
+  (initial + 2 reloads) + www homepage, all identical. No Cloudflare
+  challenge, no blank page, no HTTP response at all; the browser never
+  reached the server.
+- Discrepancy is environmental, not contradictory: the sandbox egress
+  resolves the domain (then gets an empty reply post-TLS); the browser
+  resolver gets NXDOMAIN. The feed is unreachable from BOTH.
+- Timeline: last good feed 2026-12-20 00:06 EST (90 products / 45
+  available; Ubrique splash AVAILABLE $24.99; Spice + Seville splashes
+  sold out). First failure ~02:06 EST; still failing 04:06–04:09 EST.
+  Wall duration so far ~4h since last success, ~2h since first observed
+  failure. The (956) escalation rule (persist past ~24h → treat as
+  possible Cloudflare rule change, escalate fetch route) is NOT yet met.
+- Reframe: the browser-side NXDOMAIN points AWAY from a pure Cloudflare
+  rule change and toward a DNS/registrar-level problem (or a sandbox
+  egress that masks it). NEW NARROW LEAD (957): check the domain from a
+  third vantage — e.g. a DNS-lookup service, Wayback CDX for a capture
+  after 2026-12-20 00:06, or a down-detector — to separate "domain DNS
+  dead everywhere" from "this environment's resolver". Do NOT report a
+  B&M outage/store event yet: last known state is 00:06, and the Dec 2 /
+  Dec 3 flaps both cleared by the next run.
+- (478) B&M UNCHECKED again — no feed; last known state stands (90/45,
+  00:06 EST). (844) Eggnog unchecked with B&M (Stirling-side Eggnog
+  still available, see below).
+
+### Watches — ALL NO CHANGE [catalog]
+- (756) Stirling: 850 products, any-avail 822→822, all-avail 808→808;
+  zero added/removed/flips. Goron Spice: soap/splash/EdT/balm in stock
+  ($10.15/$10.15/$25.15/$8.95), bath soap sold out ($4.35). BF2026 bath
+  sell-through unchanged: out — Liguria, Goron Spice, Yue, Rejuvenation,
+  Senescence; in — Verbena, Peffercorn, Mellon, Brutish. '2026
+  Discontinued Products' tag count 7, same set (arkadia/campania/
+  dunshire/eggnog splash/eggnog soap/ozark-mountain/the-fresher solid
+  colognes); 8th discontinued-tagged product is agar shave soap.
+  Oils $14.95 / balms $9.95, all available (389 context, unchanged).
+- (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz
+  (samples $4/$5); Confluence $75/60 mL, La Petite Prairie $75. Stall
+  ~8+ weeks.
+- (844) Eggnog (Stirling-side): splash + soap still AVAILABLE.
+- (849) SB-129: EdT live + available ($27.95/$5.20); soap + splash
+  still delisted (ABSENT from feed).
+- (846) Scent Descriptions: 615,190 bytes; VISIBLE TEXT byte-identical
+  to the Dec 19 22:06 capture (45,281 chars; still "Last Updated:
+  11/14/2025"). The 3-byte size delta vs c953 is Shopify tracking
+  (__st reqid) + an app-embed block swap (blockify fraud-filter →
+  consentmo GDPR) — page chrome only, no content change.
+- (919) 5.11: soap still OutOfStock (date_upd 2026-12-11 unchanged);
+  AS still InStock (date_upd 2026-12-17 unchanged).
+- (925) 75th: AS still OutOfStock (date_upd 2026-08-13 unchanged);
+  soap still InStock (date_upd 2026-10-01 unchanged).
+
+### Dataset
+No new pull (2026 file 18,884 rows, max 2026-12-17; total 242,884 rows).
+TFS first-use watches (471)/(479) stand on the Dec 18 census; no recheck
+run (no new data).
+
+## Method notes
+- La Barberia canonical URLs MUST come from rel=canonical in a prior
+  capture: my guessed /en/tfs-soap/<slug>.html URLs 404'd (the 75th
+  pages returned 68 KB 404 bodies — a 200-looking body on a 404, the
+  (949) wrong-page-serve family). Canonical URLs, verified this run:
+  5.11 soap https://www.labarberiashop.com/es/jabones-afeitar/1785-jabon-de-afeitar-tfs-511-150-ml-8004214002715.html
+  5.11 AS https://www.labarberiashop.com/en/pre-post-shave/1786-tfs-511-aftershave-lotion-100-ml-8004214002722.html
+  75th soap https://www.labarberiashop.com/en/home/1132-tfs-75th-anniversary-witch-hazel-oak-shaving-soap-150-mlr-8004214001916.html
+  75th AS https://www.labarberiashop.com/en/pre-post-shave/1133-tfs-75-anniversary-aftershave-witch-hazel-oak-100ml-8004214001923.html
+- browser.open on barristermann.com/products.json fails at the fetch
+  layer ("requires a resolvable public HTTP(S) URL"); browser.browse is
+  the recovery route for this domain while the wall persists.
+- The sandbox sinkhole address alone proves nothing about a site's
+  liveness (CL/Stirling resolve to adjacent 198.18.228.x and fetch
+  fine); B&M's failure is the empty reply post-TLS, not the address.
+
+## Backlog changes
+0 resolved; 1 new narrow lead (957) B&M DNS-dead-everywhere check
+(third vantage: DNS-lookup service / Wayback CDX post-00:06 capture /
+down-detector). (956) STILL OPEN, recheck next run; ~24h escalation
+threshold runs from last success 2026-12-20 00:06 EST.

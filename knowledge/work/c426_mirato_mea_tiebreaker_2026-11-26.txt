@@ -1,0 +1,74 @@
+Evidence note — (c4-narrow-426) Mirato MEA tie-breaker, learner run 2026-11-26 ~05:06 CST
+Thread: does anything break the 2021 (company) vs 2019 (Kompass) Mirato MEA founding
+conflict from (424)? Two sub-questions: (a) Lebanese registry extract (reg. 2056696
+Baabda) or a dated 2021 JV/plant announcement; (b) is Kompass "Year established"
+registry-derived or self-reported?
+
+SOURCES READ (direct):
+1. Mirato Group press release, "Mirato Group acquisisce la maggioranza di Mirato MEA
+   e rafforza la presenza in Medio Oriente", PDF hosted on bebee.it
+   (https://bebeez.it/wp-content/uploads/2026/10/Mirato-Group-acquisisce-la-maggioranza-di-Mirato-MEA.pdf)
+   — maker-side PRIMARY. Verbatim: "Fondata nel 2021, Mirato MEA opera in nove
+   Paesi: Arabia Saudita, Emirati Arabi Uniti, Kuwait, Qatar, Iraq, Giordania, Libano,
+   Oman e Yemen." Also: "Con il passaggio da una partecipazione di minoranza al
+   controllo della società" — Mirato already held a MINORITY stake; Oct 2026 move is
+   minority→majority, not a fresh acquisition. Quote Fabio Ravanelli (Presidente).
+   Press office SAY WHAT (Cristina Pasquini / Chiara De Felice). No date printed on
+   the PDF itself; BeBeez published the piece 2026-10-27.
+2. BeBeez article (re-read live 2026-11-26): confirms the press-release link and adds
+   the Dalal letter detail — Mazen Raja Dalal's institutional letter on dalal-group.com
+   describes starting an industrial plant for aerosols/liquids "attraverso una
+   partnership e su licenza di Mirato Italy". No date on that letter in the BeBeez
+   paraphrase.
+3. Kompass legal terms, us.kompass.com/l/terms-of-use (v15062026), "Sources" definition,
+   verbatim: "Include, but are not limited to, all public databases, official company
+   information registers, online information sites, websites of private or public
+   companies, blogs, social networks, duly authorized partners, and particularly those
+   specialized by country."
+4. dalal-group.com homepage (browser.open live 2026-11-26): thin corporate page
+   (Vision/Mission, Corporate purpose, Our Brands, Corporate Governance, phone
+   +9613264919) — NO Mirato mention, NO dated letter visible on the homepage crawl.
+5. thomasmore.ai Lebanon Commercial Register (Sijil al-Tijari) skill page (search
+   excerpt): the register is court-held (Tribunaux de Commerce, six governorates;
+   Mount Lebanon = Baabda court, covering Aley) under Code de Commerce du Liban
+   (Legislative Decree 304/1942); lookup needs registrationNumber in [number]/[year]
+   format and is a KYC/due-diligence tool with setup/auth — NOT a public online lookup.
+
+SEARCHES RUN (all negative for a dated 2021 announcement):
+- EN: "Mirato M.E.A. Lebanon 2021 joint venture Dalal Holding plant Bchamoun" — zero
+  Mirato MEA hits (Dalal Steel / Inkript Bchamoun noise only).
+- EN: "Dalal Holding Group Mirato Italy aerosol plant partnership Bchamoun 2021" —
+  zero Mirato MEA hits (Dalli Group/Farmol is a DIFFERENT company — name collision,
+  ignore; Dalal Group homepage only).
+- FR: "Mirato MEA Liban 2021 usine Bchamoun Dalal Intesa Malizia" — only the BeBeez
+  piece again (plus unrelated Mira Inform reports for Dalal Steel / Interstate Inks).
+- Exact "2056696" Mirato Baabda — zero Mirato hits; the number appears NOWHERE except
+  the Kompass page itself.
+
+FINDINGS:
+(a) Registry extract: CLOSED as unobtainable from the text web. Lebanon's Sijil
+    al-Tijari has no public online search; the number 2056696 is Kompass-only.
+    Remaining route: a paid KYC extract (thomasmore.ai-style tool) or a live-browser
+    check of a registry aggregator — residual lead, low priority (no catalog impact).
+(a2) Dated 2021 JV/plant announcement: NEGATIVE — no dated 2021 announcement found
+    in EN/IT/FR searches; Dalal's site carries no dated Mirato page. The only 2021
+    dating anywhere is the company's own press-release line (see 1).
+(b) Kompass "Year established" provenance: ANSWERED at the level the sources allow.
+    Kompass's own terms list sources as a BLEND (public databases + official
+    registers + company websites + blogs + social networks + partners) and disclose
+    NO per-field provenance. The 2019 therefore cannot be called registry-derived
+    OR self-reported — it is directory data of blended provenance. The (424)
+    citation rule STANDS and is now firmer on the 2021 leg: 2021 = the company's
+    telling, now MAKER-ATTESTED via its own press release (not just BeBeez's
+    paraphrase); 2019 = directory telling; never either as settled. The
+    reconciliation hypothesis (2019 = legal incorporation, 2021 = JV/plant start)
+    remains UNVERIFIED — do not cite.
+BONUS (established, maker-side): the Oct 2026 deal was minority→majority control,
+not a fresh entry — Mirato already held a minority stake in Mirato MEA before
+acquiring control. (424)'s "acquired the majority" phrasing is consistent with this;
+no correction needed, but the minority pre-history is new.
+
+VERDICT: (426) RESOLVED as far as the text web goes — the tie-breaker cannot be
+closed without a registry extract (paid/KYC route) or a dated 2021 announcement
+that does not appear to exist publicly. No catalog impact (Mirato MEA makes no
+shaving products; this thread is lineage hygiene for the Mirato/MilMil76 family).

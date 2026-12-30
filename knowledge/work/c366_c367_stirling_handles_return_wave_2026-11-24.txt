@@ -1,0 +1,40 @@
+# (c4-narrow-366)/(c4-narrow-367) Stirling splash handles + Jan 2021 return-wave audit — evidence note, 2026-11-24 ~01:06–02:00 CST
+
+## (366) Question
+Why do some Stirling splashes carry `-2oz` (Tangerine, Lavender Sage, Stirling Green) while most carry `-100ml`? Is 2oz the only Tangerine splash size, and does -2oz mark a distinct smaller-format line or a handle-naming quirk?
+
+## (366) Answer — RESOLVED: -2oz is a parallel size handle, not a line; Tangerine is only evidenced in -2oz [catalog]
+- CDX census, `*-100ml-aftershave-splash*` handles (collapse=urlkey): **71 distinct handles**, captures back to 2019-09 (black-cherry, peach, piacenza). The -100ml pattern is the majority/standard Stirling splash handle.
+- CDX census, `*-aftershave-splash-2oz*` handles (collapse=urlkey): **51 rows, ~40 distinct scents** (alighieri, deton-8, evergreen-forest, scarn, stirling-green, lavender-sage, bay-laurel, tangerine, ...). Many scents carry BOTH handles (alighieri, deton-8, evergreen-forest, scarn, stirling-green all appear in both censuses) — so -2oz is a parallel size variant (2 oz vs 100 ml ≈ 3.4 oz), NOT a distinct product line and NOT a naming quirk confined to three scents. The (365) "also appears on lavender-sage and stirling-green" line understated the pattern.
+- Tangerine specifically: NO `tangerine-100ml-aftershave-splash` handle in the 71-row -100ml census; the only evidenced Tangerine splash handle is `tangerine-aftershave-splash-2oz` (Jan 18, 2021 splash grid; sole Wayback product-page capture 2022-09-29). **Catalog guidance: do NOT invent a 100ml Tangerine splash handle/entry; the aftershave entry's size attribute is 2 oz.** Caveat: capture absence is not proof of product absence — but the Jan 2021 grid lists Tangerine as -2oz while its five T/U grid-mates are -100ml, which is positive evidence the maker listed it that way.
+- Third handle style in the same Jan 2021 grid: `-aftershave-splash-stirling` suffix (tangerine, triumph, varen, weekend-in-malibu) — legacy/duplicate handles, unresolved (see lead 369).
+
+## (367) Question
+Between Oct 29, 2020 and Jan 18, 2021 the splash page-4 tail gained six products (Sweet Stuff, Tangerine, Texas on Fire, Triumph, Tuscany, Unscented). Audit the full Jan 2021 return wave across soap + splash: which scents returned together?
+
+## (367) Answer — RESOLVED: only Tangerine is a genuine Jan 2021 return across soap+splash; the other five were already live [catalog]
+Per-scent audit (Wayback product-page CDX + dataset first-use, sotd_2020/2021_full.json):
+- **Tangerine — GENUINE RETURN, both formats.** Soap `tangerine-shave-soap-3oz` first capture 2021-01-18 19:42 UTC; splash `tangerine-aftershave-splash-2oz` first /collections/all capture 2021-01-22 00:24 UTC (grid presence Jan 18). Dataset first soap use 2021-01-21, first splash use 2021-01-23. Consistent with the (361) soap return bracket Oct 22, 2020 → Jan 21, 2021.
+- **Sweet Stuff — NOT a return.** Splash `sweet-stuff-100ml-aftershave-splash` captured 2020-09-30; shave soap `sweet-stuff-shave-soap` captured 2020-09-29 (status 200). Both live Sep 2020. The Jan 25, 2021 /collections/all hit is a crawl artifact, not a listing event. Anomaly spun off as lead (368): ZERO 'sweet stuff' soap-field strings in the dataset 2020–2022 despite a live shave-soap page — listed-but-never-posted.
+- **Triumph — NOT a return.** Soap `triumph-shave-soap` captured 2020-09-30; splash captured 2020-09-30. Dataset continuous 2020 use both fields (soap from 2020-02-17, splash from 2020-03-04).
+- **Texas on Fire — NOT a return.** Soap page first capture 2023-03-22 (sparse captures only); dataset continuous 2020 use both fields (soap from 2020-01-21, splash from 2020-01-01). Capture sparsity, not absence.
+- **Tuscany — NOT a return (capture gap).** Soap handles `tuscany-shave-soap` and `tuscany-shave-soap-3oz`: ZERO Wayback captures ever. Dataset continuous 2020 use both fields (soap from 2020-01-17, splash from 2020-01-13). Product existed; the archive simply never captured its soap page.
+- **Unscented — NOT a return (capture gap).** Soap handles `unscented-shave-soap` and `unscented-shave-soap-3oz`: ZERO captures (one query hit a 504, one returned `[]`). Dataset continuous 2020 use (soap from 2020-01-10; aftershave field is polluted by generic 'unscented' strings, 2,029 hits — do not read as Stirling-specific).
+- **Correction to the (365) "batch re-listing" reading:** the six-item tail growth is a COLLECTION-GRID event (pagination/re-listing), not a coordinated six-scent product return. Only Tangerine's underlying product was actually returning. The (365) bracket (Oct 29, 2020 → Jan 18, 2021) stands for Tangerine only; do not cite it for the other five.
+- **Method note:** /collections/all/products/<handle> first-capture dates are CRAWL dates, not listing dates — a product page captured months earlier (Sweet Stuff soap, Sep 2020) proves the /collections/all hit is not a listing event. Always check the product-page CDX before reading a collection crawl as a launch/return.
+
+## Watches rechecked this run (dw → dx, programmatic diff)
+- **ONE flip only:** Maggard Stirling Soap Co. Unscented with Beeswax Shaving Soap 5.8 oz, available True→False (sold out at Maggard).
+- No change: B&M 86/42; CL 12, same four TBD titles, all avail $70/2 oz; BlackShip 60/51 (Final item 'Black 32lber Cannon Handle Only – Final Inventory' still available:true, $17.99 — note: "Final" is in the TITLE, not the handle, so the handle-only check in the diff script misses it; checked by title this run); BattleBros 11/10, Non US $16.20 listed, zero BattleSisters; HoM 70/66, Tusk 19 variants ALL available, Indigo $6.00; NA 1,302/636; Maggard 3,151/2,499→2,498. All 26 dx files verified, all HTTP 200, zero 429s.
+- Rechecks: (220) FG + Muire Wood HB still sold out (one-week test due Nov 25 ~23:06 — not met). (235) LAV soap/splash/sample avail; balm/EdT/HB out. (239) FG splash avail. (259) LAV HB False. (303) HoM Sonder soap + EdP avail (published 2026-11-21), splash/balm absent. (274) 46C still absent from Maggard. (260) TTS cert STILL BROKEN (000). (181) Seaforth zero in HoM dx. (152) still unlaunched (zero deo/lip handles in B&M dx). (304) TBS NOT rechecked this run (theblackstuff.com is outside the 26-file watch set; last state 207/151 from the 23:06 run stands). (229) Relic NOT rechecked this run. (359) Black Ship endgame — NO CHANGE (see above).
+- Notes-mining slice ≥ 2026-11-22: 41 rows, 0 pattern hits (dataset 241,610 rows, max thread_date 2026-11-22). Next slice ≥ 2026-11-22.
+- IA flakiness this run: "Temporarily Offline" page + one 504 on CDX queries (unscented/tuscany retries) — the Tuscany/Unscented `[]` results were re-verified as clean empties where stated; the 504 query was retried as the -3oz variant.
+
+## Snapshots saved
+- knowledge/work/c366_c367/ (cdx_100ml_splash.json 71 rows; cdx_2oz_splash.json 51 rows; cdx_all_colls.json; cdx_soap_coll.json []; cdx_soap_colls.json [IA offline]; cdx_unscented_soap.json []; cdx_unscented2.json []; cdx_unscented_3oz.json [504]; cdx_tuscany_soap.json [IA offline]; cdx_tuscany_3oz.json [])
+- Watch fetch script knowledge/work/fetch_watches_dx.sh (+ fetch_dx.log); watch diff knowledge/work/watch_diff_dw_dx.py + watch_diff_dw_dx.txt.
+
+## NEW NARROW LEADS
+- (c4-narrow-368) Stirling Sweet Stuff shave soap — live page captured Sep 29, 2020, zero dataset soap strings 2020–2022: real shave soap nobody posted, or a mislabeled bath-soap listing? Read the Sep 2020 capture's content.
+- (c4-narrow-369) Stirling `-aftershave-splash-stirling` suffixed handles (tangerine, triumph, varen, weekend-in-malibu in the Jan 2021 grid) — legacy/duplicate handles? What do they resolve to, and do they duplicate the -100ml/-2oz listings?
+- (c4-narrow-370) Tuscany + Unscented soap-page capture gaps — retry the product-page CDX when IA is healthy; if still `[]`, note as a standing capture gap (products existed per dataset; not absence evidence).

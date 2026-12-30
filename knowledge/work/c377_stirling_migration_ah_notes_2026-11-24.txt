@@ -1,0 +1,125 @@
+# Evidence note — (c4-narrow-377) Stirling migration date / (c4-narrow-378) Almost Heaven scent notes
+Run 2026-11-24 ~11:06 CST
+
+## (377) Stirling Shopify created_at census — live catalog fetch 2026-11-24
+Source: https://stirlingsoap.com/products.json?limit=250&page=1..4, fetched live
+2026-11-24 ~11:10 CST, all HTTP 200. 823 products total (same count as the
+Nov 23 snapshot c358). Files: knowledge/work/stirling_products_2026-11-24ec_p1..p4.json.
+
+### created_at by month (live catalog, 823 products)
+2017-07: 18 | 2017-08: 11 | 2017-10: 11 | 2017-12: 9
+2018-01: 190 | 2018-02: 8 | 2018-03: 5 | 2018-04: 1 | 2018-05: 5 | 2018-07: 1
+2018-08: 2 | 2018-09: 15 | 2018-10: 13 | 2018-11: 7 | 2018-12: 4
+(2019 onward: normal trickle; 2023-11: 63; 2026-01: 48 — later launch waves.)
+
+### Earliest products — store birth
+Earliest created_at overall: 2017-07-23T15:10:39-05:00
+  almond-creme-bath-soap
+  2017-07-23T15:13:24  almost-heaven-bath-soap
+  2017-07-23T15:17:39  arkadia-bath-soap
+  2017-07-23T15:19:44  baker-street-bath-soap
+  2017-07-26T20:06:24  bay-rum-witch-hazel-aloe (first of 14 witch-hazel tonics,
+                        Jul 26-27)
+2017-08: 11 beard pre-shave oils.
+2017-10: 11 bath soaps.
+2017-12: 8 bath soaps + mentholated-pre-shave-soap (2017-12-21, the first
+shave-category product; a pre-shave soap, not a shave soap).
+
+### January 2018 wave — the full-catalog port (190 products, Jan 4-27)
+Jan 4:  17 — 16 bath soaps + unscented-pre-shave-soap
+Jan 5:  55 — 23 post-shave balms + 28 aftershave splashes + 3 starter kits +
+             DE razor (de3p1s)
+Jan 8:   1 — razor-head
+Jan 11: 35 — ALL shave soaps (british-leather, almond-creme, almost-heaven,
+             arkadia, autumn-glory, baker-street, barbershop, bay-rum, ...)
+Jan 12: 12 — blades (Astra/Derby/Feather/Gillette 7 O'Clock Yellow/Shark/
+             Silver Blue/Voskhod 5-packs) + heel/palm balms + shea butter
+Jan 15: 14 — DE razors (de3p2s/de3p6s/de3p67), brushes (Kong, Lil' Brudder,
+             24mm synthetic, finest badger, Pro handle, 2-band), brush stand,
+             3 shampoo bars
+Jan 16: 38 — 13 body butters + 18 body lotions + lip balm + shave jars/tins
+             + t-shirt
+Jan 17: 15 — razor heads, more balms/splashes, beard oils, facial soap
+Jan 25:  1 — island-man-aftershave-splash
+Jan 27:  2 — rosemary-mint-bath-soap (last of the wave)
+
+Live shave-soap handles total: 69. Created Jan 2018: 39. After Jan 2018 by
+year: 2018: 3, 2019: 2, 2020: 4, 2021: 5, 2022: 1, 2023: 3, 2024: 4, 2025: 5,
+2026: 2 (plus the 2017-12-21 mentholated pre-shave soap, substring-matched
+as "shave-soap" — NOT a shave soap).
+
+### Almost Heaven in the live catalog (7 products, all available:true)
+almost-heaven-bath-soap        created 2017-07-23  published 2025-10-01
+almost-heaven-shave-soap       created 2018-01-11  published 2025-10-01
+almost-heaven-body-butter      created 2018-01-16  published 2025-10-01
+almost-heaven-body-lotion      created 2018-01-16  published 2025-10-01
+almost-heaven-aftershave-splash created 2025-09-29 published 2025-10-01
+almost-heaven-eau-de-toilette-cologne created 2025-09-29 published 2025-10-01
+almost-heaven-post-shave-balm  created 2025-09-29 published 2026-07-08
+Sweet Stuff live products: 0 (delisted — confirms (368)).
+
+### Verdict (377) — RESOLVED
+- Shopify store live by Jul 23, 2017 (first products created that day:
+  4 bath soaps + 14 witch-hazel tonics). The BigCommerce -> Shopify
+  migration happened by then.
+- Full-catalog port was STAGED Jan 4-27, 2018 (190 products); the shave-soap
+  line was created Jan 11, 2018 (35 soaps in ~one hour, 11:01-11:18).
+- (364) bracket NARROWED: Apr 2017 -> Jul 23, 2017 for the store move
+  (was Apr 2017 -> Jan 11, 2018). The Jan 11, 2018 date is the shave-soap
+  port date, not the migration date — the (375)/(376) run's phrasing
+  ("migration-era re-creations") stands, but the bracket tightens.
+- Caveat: created_at dates Shopify product creation; a product could have
+  been created after the store opened. The clean July 2017 start (nothing
+  earlier in 823 products) + the staged Jan 2018 wave make the reading
+  solid. BigCommerce death date still unpinned (last BigCommerce capture
+  unknown) — residual lead.
+- Method note: wk_products_2026-11-23_p1.json in work/ is a Cloudflare
+  challenge HTML page, NOT a catalog snapshot — the plain
+  wk_products_2026-11-23.json is the valid Nov 23 snapshot. Do not cite
+  the _p1 file as data.
+
+## (378) Almost Heaven scent notes — harvested from the Oct 15, 2025 snapshot
+Source: knowledge/work/c373/stirling_ah_soap_20251015.html (Wayback capture
+of the maker shave-soap page). Meta description truncated at 320 chars;
+full text recovered from the stripped page body.
+
+Verbatim scent description:
+"Almost Heaven is a luminous, warm floral fragrance that feels like a soft
+embrace - effervescent fruits sparkle at the top, giving way to a creamy
+bouquet of white flowers like jasmine, peony, freesia, and lotus, all
+grounded in a cozy base of gold musk, bourbon vanilla, and sandalwood.
+It's clean, sophisticated, and subtly indulgent, like fresh linens warmed
+by golden sunlight."
+
+Notes: top = effervescent fruits; heart = jasmine, peony, freesia, lotus
+(white flowers); base = gold musk, bourbon vanilla, sandalwood.
+Tags: "All October Release Products", almost heaven, clean, floral,
+fragrance, freesia, heavenly, jasmine, lotus, musk, musky, peony,
+sandalwood, standard, stirling, warm, woman, women, women's.
+Ingredients (tallow): Beef Tallow, Stearic Acid, Distilled Water, Castor
+Oil, Potassium Hydroxide, Vegetable Glycerin, Fragrance Oil, Almond Oil,
+Shea Butter, Coconut Milk, Lanolin, Sodium Hydroxide, Sodium Lactate.
+Sizes: Shave Jar 5.8oz / Refill Puck 4.5oz / Sample Puck 1.0oz.
+Prices at capture: jar $14.45 / refill $11.45 / sample $4.25.
+created_at 2018-01-11T11:06:05-06:00; published_at 2025-10-01T08:38:10-05:00.
+
+Caveat: this is the 2025 re-launch page copy; the 2014 BigCommerce
+description was truncated and is NOT recovered — whether the 2014 scent
+copy matched this one is unpinned. The tallow ingredient list matches
+the 2014 BigCommerce list (beef tallow, castor oil, coconut milk,
+lanolin, clay, sodium lactate), so the formula family is continuous.
+RESOLVED (378) as far as maker copy goes.
+
+## New narrow leads spun off
+- (c4-narrow-380) BigCommerce death date — last Wayback capture of
+  stirlingsoap.com on the BigCommerce platform (flat /<slug>/ URLs);
+  pins when the old store went dark vs the Jul 2017 Shopify opening
+  (parallel-running window?).
+- (c4-narrow-381) Stirling Jan 2018 wave — the Jan 5 aftershave line
+  (28 splashes + 23 balms created in one day): were balms/splashes
+  NEW products in Jan 2018, or BigCommerce-era lines ported late?
+  Dataset first-use dates for the Jan 5 splash handles would tell.
+- (c4-narrow-382) Stirling 2023-11 (63 products) + 2026-01 (48 products)
+  created_at spikes — what launch waves are these? (Likely the
+  2023 holiday / 2026 new-year line expansions; one fetch of the
+  handles in each spike answers it.)

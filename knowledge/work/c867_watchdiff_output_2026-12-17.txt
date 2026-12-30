@@ -1,0 +1,31 @@
+== B&M: 90 -> 90 products; any-avail 46 -> 46
+== CL: 12 -> 12 products; any-avail 12 -> 12
+== Stirling: 848 -> 848 products; any-avail 813 -> 812
+  FLIP: almond-creme-bath-soap | Almond Creme - Bath Soap | True -> False
+
+840 check northumbria-eau-de-toilette-cologne in Dec17 store: False | in Dec16-23:06 store: False
+840 check northumbria-aftershave-splash-2oz in Dec17 store: False | in Dec16-23:06 store: False
+840 check lampasas-aftershave-splash-2oz in Dec17 store: False | in Dec16-23:06 store: False
+840 check northumbria-shave-soap-3oz in Dec17 store: False | in Dec16-23:06 store: False
+840 check lampasas-shave-soap-3oz in Dec17 store: False | in Dec16-23:06 store: False
+840 check northumbria-bath-soap in Dec17 store: False | in Dec16-23:06 store: False
+840 check lampasas-bath-soap in Dec17 store: False | in Dec16-23:06 store: False
+840 check northumbria-post-shave-balm in Dec17 store: False | in Dec16-23:06 store: False
+840 check lampasas-post-shave-balm in Dec17 store: False | in Dec16-23:06 store: False
+842 tag set (n=7): ['The Fresher - Solid Cologne Tin', 'Campania - Solid Cologne Tin', 'Ozark Mountain - Solid Cologne Tin', 'Eggnog - Aftershave Splash', 'Eggnog - Shave Soap', 'Dunshire - Eau de Toilette (Cologne)', 'Arkadia - Solid Cologne Tin']
+844 check eggnog-aftershave-splash present: True avail: True
+844 check eggnog-shave-soap present: True avail: True
+849 check sb-129-eau-de-toilette present: True avail: True
+849 check sb-129-shave-soap present: False avail: None
+849 check sb-129-aftershave-splash present: False avail: None
+758 Goron: goron-spice-aftershave-splash-2oz | avail: True
+758 Goron: goron-spice-bath-soap | avail: False
+758 Goron: goron-spice-eau-de-toilette-cologne | avail: True
+758 Goron: goron-spice-post-shave-balm | avail: True
+758 Goron: goron-spice-shave-soap-3oz | avail: True
+478 check ubrique-aftershave-splash avail: True
+478 check barristers-reserve-spice-aftershave-splash avail: False
+CL TBD: Envoi Eau de Toilette - To Be Discontinued avail: True
+CL TBD: Can't Stand the Rain Eau de Toilette - To Be Discontinued avail: True
+CL TBD: Sunrise on LaSalle Eau de Toilette - To Be Discontinued avail: True
+CL TBD: Admiral Eau de Toilette - To Be Discontinued avail: True

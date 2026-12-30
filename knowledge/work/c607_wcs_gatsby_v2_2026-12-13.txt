@@ -1,0 +1,180 @@
+# (607) WCS Gatsby V2 — evidence note, learner run 2026-12-13 ~17:06 CST
+
+## Question
+WCS Gatsby V2 identity: Oleo duck-fat reformulation vs PAA #1 original, launch date,
+splash existence, verified-entry alias/attestation refresh. (Backlog lead (607),
+from the 2026-12-07 Gatsby collision deep-dive.)
+
+## Verdict: RESOLVED — V2 is the Oleo duck-fat reformulation, spring 2019
+
+### Maker page (Wayback snapshot 2019-08-21, earliest capture)
+URL: https://www.westcoastshaving.com/products/wcs-shaving-soap-gatsby-v2
+Archived: https://web.archive.org/web/20190821100759/https://www.westcoastshaving.com/products/wcs-shaving-soap-gatsby-v2
+Raw snapshot saved: knowledge/work/wcs_gatsby_v2_20190821.html (curl, 200, 220,423 bytes)
+Live page Dec 2026: 404 (browser.open 2026-12-13) — delisted.
+CDX captures (10, collapse=timestamp:6): 2019-08-21, 2019-10-15, 2020-09-24,
+2020-11-28, 2021-01-26, 2021-09-18, 2022-05-20, 2023-01-28, 2023-06-10, 2023-12-01.
+Last capture 2023-12-01; delist window Dec 2023 → Dec 2026 unpinned (770).
+
+Page copy (verbatim, maker):
+- Title "WCS Shaving Soap, Gatsby V2", item SS-WCS-019, 5 oz, $21.97 (sale $17.57
+  in the Aug 2019 snapshot), Made in USA.
+- "Second Generation shaving soap / Duck fat base / Scented with a barbershop
+  aroma with cologne-like notes."
+- "We've combined our new Gatsby v2 aroma in our equally as well-loved duck fat
+  base."
+- "If you love wet shaving for all its traditional, nostalgic beauty, then we
+  think you will love our take on a barbershop aroma with some complex cologne
+  notes. #1 Gatsby is an elegant, masculine scent that might remind you of
+  dressing to the nines, speakeasies, and the clink of ice on crystal. This
+  1920s inspired scent is from the days when men were dapper, clean-shaven, and
+  well-groomed. Notes of oakmoss, cardamom, bergamot, lavender, cedarwood,
+  amber, coumarin, and vetiver. For this v2 reformulation, we've added Sicilian
+  orange for a more prominent citrus note."
+- "We think this evolution of Gatsby is great... Is v2 Gatsby's last chapter?
+  Only time will tell. Cheers!"
+- Ingredients: Stearic Acid, Water, Kokum Butter, Potassium Hydroxide, Palm
+  Kernel Oil, Duck Fat, Sodium Hydroxide, Castor Oil, Glycerin, Jojoba Oil &
+  Sodium Lactate.
+- 2 customer reviews by Aug 2019, 4.5 stars.
+- "Oleo" appears NOWHERE on the page — the maker never names Oleo; the Oleo
+  attribution rests on the INCI match + B&B (below). No aftershave mentioned
+  anywhere on the soap page; no "you may also like" section in the snapshot.
+
+### Launch date
+- Product image asset version `?v=1556065716` = 2019-04-24 00:28 UTC (Shopify
+  upload timestamp) — launch-proximity signal, lead-grade for the exact day.
+- Page live by first Wayback capture 2019-08-21.
+- First dataset use 2019-11-25 (ohyeahyesmaam).
+- Launch window: spring 2019 (Apr–Aug 2019). NOT in the Aug 2018 duck-fat
+  launch (Sharpologist 2018-08-22 lists Fougere/Cologne/Chypre/Oriental/
+  Pear-Brrr-Shoppe only — no Gatsby).
+
+### Oleo attribution (established)
+- V2 INCI is IDENTICAL (same order) to the Oleo Canard INCI published in
+  B&B 557090 ("Oleo is good...", optimum-lather review): Stearic Acid, Water,
+  Kokum Butter, Potassium Hydroxide, Palm Kernel Oil, Duck Fat, Sodium
+  Hydroxide, Castor Oil, Glycerin, Jojoba Oil & Sodium Lactate.
+- B&B 557090: "The soap maker of Oleo Soapworks has confirmed that the same
+  formula is used in her collaboration with West Coast Shaving."
+- Sharpologist 2018-08-22 (duck-fat line launch): collaboration with Vida Perez
+  (Oleo Soapworks) + Chris (Catie's Bubbles); "duck fat base with kokum butter,
+  palm oil, castor oil and jojoba oil."
+- B&B 549847 (Aug 2018 launch thread): "The soap is made by Oleo"; "Deep Dive
+  Collaboration with Vida (from Oleo), Chris (from Catie's Bubbles), and WCS."
+- Maker of record stays West Coast Shaving (purchase identity, P-04); Oleo
+  manufacture is an attribute — same treatment as the verified Chypre/Fougere/
+  Cologne/Oriental/Pear-Brrr-Shoppe WCS entries.
+
+### Scent: reworked, not just re-based (established, maker copy)
+- #1 (Sharpologist 2017-07-03, PAA-made vegan): ginger, citrus, white pepper,
+  vetiver, mint, cedar, amber, musk.
+- V2 (maker page 2019): oakmoss, cardamom, bergamot, lavender, cedarwood,
+  amber, coumarin, vetiver + Sicilian orange added.
+- Maker frames it as an evolution/reformulation of the same scent ("our new
+  Gatsby v2 aroma", "this evolution of Gatsby"), NOT a new scent. Per P-22
+  (base as attribute) the V2 folds into the Gatsby entry as an era/variant;
+  the note-list change is recorded on the entry, not a split. Validators own
+  the final call; the evidence points to fold.
+
+### Dataset census (all years, 242,703 rows, max 2026-12-12)
+- #1 Gatsby soap strings: 18 rows / 9 authors / 2018-04-24 → 2021-09-26.
+  Authors: MadDingersYo, chillaxdude7, 35048467, JFG3, Kcam9908, terroreyesed,
+  matty21wtx, Crust3d, hugbckt. Forms: "West Coast Shaving - #1 Gatsby - Soap
+  (Vegan)" (TryThatSoap collection 1074), "West Coast Shaving - Gatsby",
+  "WCS Gatsby".
+- V2 soap strings: 4 rows / 2 authors / 2019–2021:
+  2019-11-25 ohyeahyesmaam "West Coast Shaving/Oleo Duck Fat Gatsby V2 soap";
+  2020-03-27 ohyeahyesmaam "Oleo/WCS Gatsby V2";
+  2020-11-19 ohyeahyesmaam "Chicago Grooming (Oleo) /WCS Gatsby V2 soap";
+  2021-01-22 Atlastheafterman "[WCS Shaving Soap, Gatsby V2]
+  (https://www.westcoastshaving.com/products/wcs-shaving-soap-gatsby-v2)".
+- V2 aftershave strings: 2 rows / 2 authors:
+  2019-11-25 ohyeahyesmaam "WCS/Oleo Gatsby V2 AS Splash" (same post as the
+  first V2 soap row); 2025-03-23 frankieIVfingers "West Coast Shaving -
+  Gatsby V2 - Aftershave".
+- Total WCS Gatsby soap rows 22 / 11 authors (matches the Dec-7 count).
+- Correction to the Dec-7 run line: it said "Gatsby V2 ... 5 rows/3 authors";
+  the precise split is 4 soap rows/2 authors + 2 aftershave rows/2 authors =
+  6 rows/3 authors (ohyeahyesmaam, Atlastheafterman, frankieIVfingers).
+
+### The Gatsby aftershave splash (the (607) "splash" leg)
+- A Gatsby splash DID exist in the #1 line — ESTABLISHED:
+  - Sharpologist 2017-07-03: "An aftershave 'splash' is also in the lineup...
+    sort of a cross between a splash or a cologne" (Alcohol, Rose Water,
+    Fragrance, Vegetable Glycerin, Aloe Vera, Alum).
+  - B&B 548719 (WCS branded shaving soaps): "I just recently got the Gatsby
+    soap & aftershave... the Gatsby aftershave was off the charts good IMO!!!"
+  - B&B 549644: "WCS Gatsby soap and aftershave".
+  - B&B 591089: "Aftershave - Gatsby Splash USD2.8" (sample price).
+  - Same pattern as the sibling #1-line splashes: catalog already has verified
+    aftershave/west-coast-shaving-silk-road (4 uses) and unverified
+    #14-sequoia-aftershave (4 uses, 1 author).
+- A DISTINCT V2 splash product: NOT established — no V2 splash product page
+  found (no Gatsby aftershave URL anywhere in the V2 soap page's links; CDX
+  wildcard query for westcoastshaving.com/products/*gatsby* returned empty /
+  failed; web searches return only the #1 splash evidence). The two V2 splash
+  strings are best read as the Gatsby splash used alongside / labeled after
+  the V2 soap — but a dedicated V2 splash is not ruled out. Lead (768):
+  re-open on a WCS aftershave-collection Wayback snapshot or a V2 splash
+  bottle photo.
+- Catalog gap: NO verified aftershave/west-coast-shaving-gatsby entry exists.
+  The two V2 splash clusters sit unverified
+  (west-coast-shaving-gatsby-v2-aftershave, 2025, 1 row;
+  wcs-oleo-gatsby-v2-as-splash, 2019, 1 row).
+
+### Catalog actions owed (validators)
+1. soap/west-coast-shaving-gatsby (verified): attestation refresh — 18 #1 rows
+   / 9 authors / 2018–2021 (entry still says 5/2/2018–2019). Aliases to add:
+   "West Coast Shaving - #1 Gatsby - Soap (Vegan)", "West Coast Shaving -
+   #1 Gatsby", "#1 Gatsby", the four V2 soap strings above, "WCS Shaving
+   Soap, Gatsby V2". Evidence to add: Wayback V2 maker page (URL above) +
+   Sharpologist 2018-08-22 duck-fat line launch. Record V2 era: Oleo duck-fat
+   base, INCI, reworked notes (+ Sicilian orange), spring 2019 launch,
+   delisted after Dec 2023 (live 404 Dec 2026).
+2. NEW aftershave/west-coast-shaving-gatsby (verified): evidence = Sharpologist
+   2017-07-03 splash-in-lineup + B&B 548719/549644 owner use. Fold the two
+   V2 splash clusters in as V2-era variant aliases, with the caveat that no
+   distinct V2 splash product page was found (768). Do NOT fold Mandom
+   clusters here (separate product, (606) resolved).
+3. Pattern note: this matches the catalog's existing treatment of the
+   duck-fat-line scents — one entry per scent spanning makers/bases
+   (Chypre, Fougere, Cologne, Oriental, Pear-Brrr-Shoppe all verified with
+   Oleo/Catie's/Chicago Grooming alias forms).
+
+### WCS maker-pairing sequence (context, Sharpologist 2023-07-26)
+WCS's A&E line article quotes WCS marketing (Abraham): the A&E pairing was
+"actually the fourth time WCS has paired with a soap maker" — sequence:
+(1) Utah artisan Nov 2016 line, (2) PAA Jul 2017 (#1–#17 line),
+(3) Oleo/Catie's Bubbles Aug 2018 (duck-fat line), (4) A&E Jul 2023.
+The Nov 2016 Utah line was made by The Blades Grim (grimblades.com) per
+B&B 548719 (WCS told the poster; line discontinued, pulled from site) —
+NOT the PAA Gatsby. Trap: do not attribute the Grim discontinuation to
+Gatsby.
+
+## Standing watches (this run)
+- (478) B&M: NO CHANGE. products.json live 2026-12-13 ~17:08 CST: 90 products,
+  bulk updated_at 2026-12-13T18:08:01-05:00; Ubrique Aftershave Splash
+  AVAILABLE $24.99; 28 soap listings, only Lavanille sample available
+  (any-variant avail 49; all-variants method 46 per the 09:06 run).
+  Raw: knowledge/work/barristerandmann_products_2026-12-13_17.json.
+- (756) Stirling Goron Spice: STILL sold out (bath soap + EdT); other 43
+  batch products available, prices unchanged; batch still 45 created
+  2026-11-16. Raw: knowledge/work/stirlingsoap_products_2026-12-13_17.json.
+- (e) CL Parfums wind-down: NO CHANGE. chatillonlux.com/products.json live
+  2026-12-13: 12 products, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz.
+  Raw: knowledge/work/chatillonlux_products_2026-12-13_17.json.
+
+## Gaps / method notes
+- TryThatSoap Gatsby aftershave collection check (769): browser.open on
+  https://trythatsoap.com/collection/1074/?product_type=aftershave failed
+  (network/DNS error, no HTTP status) — site unreachable from this sandbox
+  this run; NOT a negative. Live-browser route logged as lead.
+- CDX wildcard query `westcoastshaving.com/products/*gatsby*` returned empty
+  twice (once via the background job, once direct) — treat as method failure,
+  not as "no other Gatsby product pages exist". The exact-slug CDX queries
+  (V2 soap page: 10 captures; wcs-shaving-soap-gatsby: zero captures) did work.
+- Live WCS #1 Gatsby soap page status unpinned (771): curl returned 403
+  (WCS blocks curl); browser.open not attempted for that slug since the slug
+  itself is inferred (V2 slug minus "-v2"), not evidenced.

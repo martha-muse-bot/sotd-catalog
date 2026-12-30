@@ -1,0 +1,39 @@
+== Scent Descriptions same-normalizer: old 45202 new 45202 identical=True
+
+== Carmichael live records ==
+  carmichael-aftershave-splash: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-bath-soap: created 2021-11-22 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-beard-balm-2oz: created 2024-08-30 published 2026-09-17 avail True tags ['All Mid-September Release Products']
+  carmichael-beard-pre-shave-oil: created 2024-08-30 published 2026-09-21 avail True tags ['All Mid-September Release Products']
+  carmichael-body-lotion: created 2026-09-17 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-candle: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-conditioner-bar: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-eau-de-toilette: created 2021-11-22 published 2025-08-25 avail True tags ['All Mid-September Release Products']
+  carmichael-post-shave-balm: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-shampoo-bar: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-shave-soap: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+  carmichael-solid-cologne-jar: created 2026-01-16 published 2026-01-16 avail True tags ['All Mid-September Release Products']
+  carmichael-wax-melt: created 2024-08-30 published 2026-09-18 avail True tags ['All Mid-September Release Products']
+== Carmichael pairs in (860) ==
+   -beard-balm carmichael-beard-balm-1-2oz -> carmichael-beard-balm-2oz | last 2024-11-08 first 2024-11-08 | live True created 2024-08-30 pub 2026-09-17 | CONFIRMED (B created before A last seen)
+   -eau-de-toilette carmichael-50ml-eau-de-toilette -> carmichael-eau-de-toilette | last 2024-11-08 first 2025-07-04 | live True created 2021-11-22 pub 2025-08-25 | CONFIRMED (B created before A last seen)
+
+== gap-core live status now (Dec 2026, in-season) ==
+  autumn-glory: 13 live handles
+  hot-apple-cider: 10 live handles
+  deton-8: 0 live handles
+  pumpkin-spice: 10 live handles
+  evergreen-forest: 7 live handles
+  british-leather: 8 live handles
+  carmichael: 13 live handles
+  sweet-pecan: 3 live handles
+  burgundy: 3 live handles
+  agar: 1 live handles
+  apple-waffle: 3 live handles
+  bourbon-pumpkin: 3 live handles
+  bonafide: 13 live handles
+  oud-sigma: 12 live handles
+  d-503: 0 live handles
+
+== refined batch guard: CONFIRMED pair, new_created inside window, after old first sighting, cluster>=2 ==
+  total flagged (distinct): 0

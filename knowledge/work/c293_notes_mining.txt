@@ -1,0 +1,3 @@
+corpus: 241528 max date: 2026-11-20
+slice >= 2026-11-19 rows: 69
+pattern hits: 0

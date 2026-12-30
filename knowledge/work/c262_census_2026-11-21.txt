@@ -1,0 +1,15 @@
+corpus rows: 241528 max date: 2026-11-20
+(228) 'relic soap': 0 field hits
+(228) 'relic soaps': 0 field hits
+(228) 'norse viking': 0 field hits
+(228) 'halliday': 0 field hits
+speick+stick field rows: 105
+ by year: {'2016': 11, '2017': 8, '2018': 7, '2019': 5, '2020': 8, '2021': 11, '2022': 3, '2023': 16, '2024': 4, '2025': 16, '2026': 16}
+ by author top: [('redwingzfandave', 10), ('Old_Hiker', 9), ('Gerry7070', 8), ('ItchyPooter', 6), ('blipsnchitz7', 6)]
+stick rows w/ 'vegan' in notes: 2 | w/ 'tallow': 1
+  VEGAN: 2021-06-13 djundjila Korean Axe Murder Incident and Operation Paul Bunyan** Paul Bunyan isn't a well-known myth around where I grew up, and the only context I've heard the name in i
+  VEGAN: 2026-05-28 arcaderehab May. 28, 2026** Very impressed with the Speick Shaving Stick (Vegan). I did not rub on much, but it lathered up really well enough for 2 passes. Replaced the Th
+TBS field rows: 23 | Dublin Rose: 20
+TBS by year: {'2025': 10, '2026': 13}
+slice >=2026-11-20 rows: 31
+pattern hits: 0

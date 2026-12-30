@@ -1,0 +1,164 @@
+# Evidence note — Run 2026-12-23 ~08:06 EST — (1056) Omega single-author codes RESOLVED
+
+Thread: backlog (1056) — retailer model-list check for the three single-author
+Omega codes from the 06:06 run: Old_Hiker's "11049" (57x), oswald_heist's
+"13732" (55x) and "13272" (7x). Are they real Omega models or author typos?
+
+## Dataset census (c1056_omega_codes_census.py/.txt)
+Corpus: sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20. Brush-field
+SUBSTRING census (per the 06:06 method note — adjacent-pattern regex
+undercounts codes with intervening words).
+
+- 11049: 57 rows / 1 author (Old_Hiker), ALL exactly 'Omega 11049',
+  2017 (4), 2018 (18), 2019 (22), 2020 (11), 2023 (2). Old_Hiker ALSO uses
+  11047 63x (the Mixed Midget — mixed badger/boar, 20/22mm) with
+  distinct strings ('Mighty Midget', 'Mixed Midget', 'Mixed 22mm'...).
+  Any-field: brush 57, notes 2, aftershave 1 (noise).
+- 13732: 55 rows / 1 author (oswald_heist), 'Omega 13732 24mm' 52x +
+  'Omega 13732 24mm Boar' 3x; 2024 (42), 2025 (12), 2026 (1).
+  Full-row read (c1056_oswald_rows.py/.txt): the 2024 rows are a
+  30-day break-in sequence, Aug 1–31 2024 ("Brush progress album",
+  "Shave #2", "My brush is breaking in", "Halfway there", "Four shaves
+  left!") — one brush, broken in daily. Sporadic use resumes May 2025
+  → Jan 2026.
+- 13272: 7 rows / 1 author (oswald_heist), 'Omega 13272 24mm' 6x +
+  'Omega 13272 24mm boar' 1x; 2024-11-22, 2024-12-15, 2025-01-16,
+  2025-01-17, 2025-02-28, 2025-03-08, 2025-03-09. The window is
+  DISJOINT from his 13732 window (Aug–Oct 2024, then May 2025+):
+  two distinct brushes in sequence, not one string alternating.
+- Controls (brush-field substring): 11047: 288/27; 11137: 504/21
+  (oswald_heist 124x; he also writes "1137" — established typo of
+  11137, 06:06 run); 10049: 1,165/69; 10098: 726/51; 10066: 495/26;
+  20102: 940/15; 40033: 266/17; 11126: 224/17; 20106: 247/4;
+  11037: 0 rows (control zero — no such code in the corpus).
+
+## Web evidence
+
+### 11049 — REAL (established). CORRECTION of the 06:06 "likely typo" lead.
+- Tailor & Barber, "Holiday Special: Traveling with Safety Razors"
+  (published 2014-11-19, updated 2017-11-05; read live 2026-12-23):
+  "I would suggest buying a Semogue 1305 or Omega 11049 boar brush"
+  with an Amazon product link on "Omega 11049". A 2014 retailer-named
+  boar brush — predates Old_Hiker's first dataset use (2017) by years.
+- The typo hypothesis is REFUTED on dataset-internal grounds too:
+  a typo does not sustain 57 identical uses over 6 years while the
+  same author also uses the "correct" code 63x with a different
+  string profile (11047 strings name the Mixed Midget / mixed knot;
+  11049 strings are bare). Two brushes, two codes.
+- NOT in Omega's current web catalog (products sitemaps, lastmod
+  2026-12-03): 0 hits for 11049 while every known-current code
+  (10048, 10049, 10098, 20102, 40033, 80265, 80266, 13109, 10066,
+  11126, 20106, 10005, 10029) has 2–4 hits. So: real model,
+  probably discontinued / delisted-era. Knot size, handle, and
+  delist date unpinned (new lead 1059).
+
+### 13732 — REAL (established).
+- Familiprix (Quebec pharmacy chain), live listing, read via search
+  2026-12-23: "Omega shaving brush #4145" — "OMEGA BLAIREAU PURE
+  SOIE HETRE" (pure bristle, beech handle), $11.99 CAD, InStock,
+  U.P.C. 8001673137323.
+  https://magasiner.familiprix.com/en/Personal-Care/Men%27S-Shaving-And-Skin-Care/Electric-Shavers-and-Accessories/OMEGA-BLAIREAU-PURE-SOIE-HETRE-1/p/000000000000004145
+- EAN structure check (METHOD): Omega EAN-13 = 8001673 + 5-digit
+  article + check digit. Verified against known models:
+  11137 → 8001673111378 (Trendyol barcode field); 80265 →
+  8001673802658 (hairmaker.gr URL); 80266 → 8001673802665 (Ubuy
+  "Item model number"). For 13732: 8001673137323 — check digit
+  computed 3, matches. So the Familiprix UPC decodes to article
+  13732: a genuine Omega article number, not a retailer code.
+- Consistent with oswald_heist: "24mm Boar" = pure bristle;
+  beech handle. His Aug 2024 break-in sequence is the dataset
+  attestation of a real, currently-retail brush.
+- NOT in Omega's current web catalog (0 sitemap hits) — a
+  pharmacy/drugstore-channel SKU, like 13109. The maker's web
+  catalog is not the full range; absence there proves nothing
+  about existence (13732 proves it).
+
+### 13272 — UNPINNED (lead-grade, stays open as 1058).
+- ZERO web attestation: searches "Omega 13272" (EN + IT
+  "pennello barba"), EAN 8001673132724 (check digit computed 4),
+  Familiprix-scoped search — all return nothing (only watch
+  noise + the 13732 Familiprix page).
+- NOT in Omega's current web catalog (0 sitemap hits) — but see
+  13732: that alone is not a negative.
+- Dataset-internal: 7 rows, one author, a DISJOINT Nov 2024–
+  Mar 2025 window vs his 13732 rows — consistent with a second
+  brush, but 7 rows is thin and no external source exists.
+  13272 is NOT a simple transposition of 13732 (13732 → swap
+  positions 3/4 gives 13372, not 13272; "73"→"27" is a
+  two-digit change). Could be a real 13xxx drugstore-family
+  model (13109 pure badger, 13732 beech boar both live in that
+  family) OR oswald_heist's stable misreading of his own
+  brush's stamp. No fold without a second attestation or a
+  photo. Re-open routes: a retail listing / EAN hit, a second
+  author, or a photo of oswald_heist's brush (his Nov 2024–
+  Mar 2025 posts carry imgur links — a live-browser photo
+  read could settle it).
+
+## Catalog state (catalog/catalog_merged/brush.json, 8,767 entries)
+- 11049: 1 entry — unverified/brush/omega-11049 (alias 'Omega 11049').
+  PROMOTABLE to verified on this run's evidence.
+- 13732: 2 entries — unverified/brush/omega-13732-24mm and
+  unverified/brush/omega-13732-24mm-boar, both corroborated.
+  MERGE into one verified entry (same brush; 'Boar' is the fiber,
+  not a variant).
+- 13272: 1 entry — unverified/brush/omega-13272-24mm (corroborated,
+  aliases both strings). LEAVE as-is; no promotion, no fold.
+- Controls: 11137 has verified brush/omega-11137; 10049 verified
+  brush/omega-10049-pro-49; 11047 has 31 unverified entries (the
+  Mixed Midget sprawl — separate validator work).
+
+## Bonus (narrow lead 1057)
+Bigshopper.ie lists "Blaireaux de Rasage Monture Bois Frêne, Poils
+Pure Soie Omega" (ash-wood handle, pure bristle) with EAN
+8001673117127 — article 11712 (check digit verified 7). That is a
+SECOND ash-wood pure-bristle article beside 11137 (EAN
+8001673111378). Handle colour / set membership unpinned — is
+11712 a variant of the 11137 brush or a distinct model?
+
+## Watches (c1056_watchdiff.py/.txt; OLD = c1050 06:06 feeds)
+- (478) B&M NO CHANGE (90/43, zero flips; Spice splash out $24.99,
+  Seville splash out / balm in $21.99, Ubrique avail $24.99,
+  Lavanille sample avail $3.99, Dorco Prime Platinum $1.49 out).
+- (756) Stirling NO CHANGE (850/819, zero flips; Goron Spice bath
+  out, rest in; Liguria bath in; Peffercorn all 5 in; Rejuvenation
+  bath out; SB-129 EdT live $27.95/$5.20; Eggnog splash sample in /
+  full-size out, soap jar in).
+- (e) CL NO CHANGE (12 products, same four TBD titles, all
+  available:true; Confluence $75/60 mL, La Petite Prairie $75).
+- SBS NO CHANGE (66/46).
+- (961) gatsby.sg byte-identical to 06:06 (31,841 bytes, sha
+  f4a7e7b5ec70); gel still prints 185g.
+- (846) Scent Descriptions visible text NO CHANGE (45,281 chars).
+- (919)/(925) TFS NO CHANGE (5.11 soap out / AS in; 75th soap in /
+  AS out).
+- (1006) Stone Field NO EXPANSION (376, 6 Touque SKUs).
+- Touque maker site NO CHANGE (12 products).
+- (905) AVSC NO CHANGE (39 products, 34 any-avail).
+- (1027)/(1019): no new dataset pull (242,991 rows, max
+  2026-12-20) — B17 Magic Hour still 1 row; B19 still zero.
+
+## Method notes
+- Omega EAN-13 decode (8001673 + article + check) is a first-class
+  verification route for single-author Omega codes: a retail UPC
+  containing the code as its middle five digits, with a valid check
+  digit, is maker-side evidence the article exists. Validate the
+  check digit by hand (mod-10) before citing; cross-check the
+  structure against 2+ known models first.
+- Maker web-catalog absence is NOT a negative for Omega: 13732
+  is real and retail-live yet absent from omegabrush.com's
+  products sitemaps (lastmod 2026-12-03). The 13xxx family is a
+  pharmacy/drugstore channel the maker site does not list.
+- A single author using BOTH a suspect code and its "correct"
+  neighbour with distinct string profiles refutes the typo
+  hypothesis (11049 vs 11047) — the parallel-use test.
+- A disjoint time window for two codes by one author (13272
+  Nov 2024–Mar 2025 vs 13732 Aug–Oct 2024 + May 2025+) is
+  consistent with two brushes but is NOT external attestation;
+  it keeps the question a lead, it does not settle it.
+- Watchdiff hygiene: the c1050 script's OLD/OLD8 paths needed
+  the "c" prefix fix (c1049_...); this run's copy had OLD/OLD8
+  sed-replaced onto the NEW dir and had to be repaired before
+  the run — verify OLD points at the previous run's dir before
+  executing (the fetches still land in N, so a wrong OLD would
+  have diffed the feed against itself and reported all-no-change
+  vacuously).

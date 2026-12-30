@@ -1,0 +1,103 @@
+corpus rows: 242991
+
+=== Babel Nebula: brush-field 20 rows / 1 authors; all-field 22 ===
+  authors: {'ischiapp': 20}
+  date range:  -> 
+  x20 'Oumo Brush, Babel Nebula, Sparrow S1, 27x50x115mm, 93g'
+
+=== Jupiter: brush-field 56 rows / 6 authors; all-field 146 ===
+  authors: {'FredBikes9876': 26, 'sahenders': 10, 'hughmonstah': 9, 'twagshot': 9, 'Eric--M': 1, 'Manadyne': 1}
+  date range:  -> 
+  x26 'Oumo Jupiter’s Surface w/ ST2 Synth Fan'
+  x8 'Declaration Jefferson Black Jupiter #5'
+  x7 'Declaration Brushworks Black Jupiter (#5) Ebonite Teddy B3'
+  x5 'Farvour Turn Craft *Eye of Jupiter* 27mm Motherlode Knot'
+  x5 'Farvour Turn Craft *Eye of Jupiter* 27mm Motherlode Synthentic Knot'
+  x2 'Declaration Brushworks Black Jupiter Teddy (#5) B3'
+  x1 'Declaration Black Jupiter Ebonite 24mm'
+  x1 'Declaration Black Jupiter #5'
+  x1 'Declaration Brushworks Blue Jupiter B4'
+  non-brush field combos: {('razor',): 41, ('notes',): 21, ('soap',): 13, ('razor', 'notes'): 10, ('fragrance',): 4, ('soap', 'notes'): 1}
+
+=== O4 Venus: brush-field 202 rows / 1 authors; all-field 202 ===
+  authors: {'AndImLars': 202}
+  date range:  -> 
+  x173 'Oumo O4 Venus SHD Badger Brush 26MM'
+  x29 'Oumo O4 Venus SHD Badger Brush 26 MM'
+
+=== Passion (Oumo): brush-field 121 rows / 2 authors; all-field 979 ===
+  authors: {'Environmental-Gap380': 109, 'JohnB413': 12}
+  date range:  -> 
+  x94 'Oumo Passion Warhammer 29mm 5th Anniversary Fan'
+  x7 'Brad Sears *Magistrate* in Passionate Pink - 30mm 2-band 1801A2B Select Badger'
+  x4 'Oumo Passion Warhammer 29mm 5th Anniversary Fan Badger'
+  x3 'Brad Sears Magistrate in Passionate Pink - 30mm 2-band 1801A2B Select Badger'
+  x3 'Oumo Passion Warhammer 29mm 5th Anniversary Badger'
+  x2 'Oumo - Passion Warhammer 29mm 5th Anniversary Fan'
+  x1 'Morris &amp; Forndran 2XL in Passionate Pink'
+  x1 'Brad Sears - Passionate Pink Magistrate - 30mm 1804A2F'
+  x1 'Oumo Warhammer Passion 29mm Fan 5th Anniversary Special Edition'
+  x1 'Oumo Passion Warhammer29mm 5th Ann. SE Fan'
+  x1 'Oumo Passion Warhammer 29mm 5th Anniversary Badger Fan'
+  x1 'Oumo Passion Warhammer 29mm 5th Anniversary'
+  non-brush field combos: {('notes',): 440, ('fragrance',): 85, ('aftershave',): 72, ('soap',): 72, ('soap', 'notes'): 55, ('soap', 'aftershave'): 33}
+
+=== Universe (Oumo): brush-field 56 rows / 3 authors; all-field 334 ===
+  authors: {'nofun': 43, 'igord': 10, 'blufury1': 3}
+  date range:  -> 
+  x43 'Oumo Warhammer Universe ST-2'
+  x10 'Oumo Element, Universe'
+  x3 'Declaration Brushworks &quot;Universe Superstructure&quot;'
+  non-brush field combos: {('notes',): 272, ('soap',): 3, ('fragrance',): 2, ('fragrance', 'notes'): 1}
+
+=== Venus (Oumo): brush-field 539 rows / 10 authors; all-field 574 ===
+  authors: {'AndImLars': 203, 'landreth01': 162, 'AdWorried2804': 94, 'SSG-M': 44, 'USS-SpongeBob': 17, 'brokenjaw622': 11, 'sgrdddy': 4, 'Eructate': 2}
+  date range:  -> 
+  x173 'Oumo O4 Venus SHD Badger Brush 26MM'
+  x161 'Oumo Venus SHD Manchuria Badger 28mm'
+  x90 'Oumo Venus Red handle w/ 25mm SHD 5th Anniversary Gel Tip Badger fan knot'
+  x29 'Oumo O4 Venus SHD Badger Brush 26 MM'
+  x22 'Oumo Venus SHD 28mm'
+  x20 'Oumo Venus SHD Manchuria 28mm'
+  x12 'Oumo Venus (26x54mm Synth)'
+  x11 'Trotter Handcrafts  Pearl Rose Venus W/ 25mm Bulb Muhle STF XL Synthetic ++'
+  x4 'Oumo 25mm SHD 5th Anniv. Finest Two Band Gel Tip Badger fan knot set in Oumo Venus Red handle'
+  x3 'Oumo Venus (26mm Silvertip Badger)'
+  x2 'Oumo Venus 28mm Manchurian'
+  x1 'Oumo Venus SHD  Manchuria 28mm'
+  non-brush field combos: {('notes',): 21, ('razor', 'notes'): 5, ('razor',): 3, ('soap',): 3, ('soap', 'notes'): 2, ('fragrance',): 1}
+
+=== Hybrid Fan: brush-field 39 rows / 1 authors; all-field 42 ===
+  authors: {'ohyeahyesmaam': 39}
+  date range:  -> 
+  x28 'Rick Montalvo 25mm black wolf hybrid fan'
+  x3 'Rick Montalvo 25mm black wolf hybrid fan knot'
+  x2 'Rick Montalvo 25mm Black Wolf hybrid fan'
+  x2 '25mm Rick Montalvo black wolf hybrid fan'
+  x1 'Rick Montalvo 25mm Black wold hybrid fan knot'
+  x1 'Rick 25mm black wolf hybrid fan'
+  x1 '25mm Rick Montalvo black wolf hybrid fan knot'
+  x1 'Rick Montalvo 25mm Black Wolf hybrid fan knot'
+
+=== Classic (Oumo): brush-field 901 rows / 72 authors; all-field 8470 ===
+  authors: {'landreth01': 139, 'el_charminman': 91, 'Admirable-Nobody-946': 72, 'MaplePoplar': 58, 'ischiapp': 55, 'pi-rho': 51, 'igord': 38, 'gcgallant': 35}
+  date range:  -> 
+  x139 'Oumo Classic New Gen Synthetic 24mm'
+  x71 '[Semogue Barbear Classico Cerda 22mm](https://i.imgur.com/IFK3RLP.jpg)'
+  x51 'Oumo - Exceed 壹 Classic w/ PIGSY-2 29mm Boar'
+  x38 'Oumo Classic White, Brown Tip Synth, 30x50x115mm, 83g'
+  x34 'Chisel & Hound Classic 26mm V23 Fanchurian'
+  x33 'Simpson Classic #1 Synthetic Brush'
+  x22 'Alpha Shaving Works Classic'
+  x20 'Classic edge badger 20mm'
+  x20 'Muhle Classic STF XL'
+  x18 'classic edge badger'
+  x18 'Simpson Classic #1 synthetic brush'
+  x17 'Fine classic'
+  non-brush field combos: {('notes',): 2804, ('aftershave',): 1916, ('soap',): 669, ('blade',): 575, ('razor',): 466, ('soap', 'aftershave'): 237}
+
+=== O4 (bare): brush-field 202 rows / 1 authors; all-field 213 ===
+  authors: {'AndImLars': 202}
+  date range:  -> 
+  x173 'Oumo O4 Venus SHD Badger Brush 26MM'
+  x29 'Oumo O4 Venus SHD Badger Brush 26 MM'

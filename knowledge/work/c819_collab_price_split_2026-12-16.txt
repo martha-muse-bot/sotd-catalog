@@ -1,0 +1,72 @@
+# Evidence note — (819) RESOLVED: RDC×SBS "Steady" collab $125-vs-$150 price split
+Run 2026-12-16 ~03:06 CST (learner run). Sources below; all files in knowledge/work/ unless noted.
+
+## Question
+(819): why did Connection / Patience / Authenticity drop to $125 while the other nine
+"Steady" collab virtue brushes stayed $150? (Knot difference?)
+
+## Answer — clearance markdown on the three slowest sellers, NOT a product difference
+- **Knot hypothesis DEAD:** all 12 maker product descriptions are IDENTICAL on the knot —
+  "Rad Dinosaur 26mm High Mountain Rex Sivertip knot" (sic) linked to the same Etsy
+  listing 4337404143. Verified against the saved live feed sbs_products_live_2026-12-16.json
+  (fetched 2026-12-16 ~01:07 CST): every virtue's body_html carries the same knot sentence.
+  No knot, size, or coin difference exists anywhere in the maker copy.
+- **Pour/turn split does NOT correlate:** the 12 bodies split 6+6 on who poured vs turned —
+  A: "poured by Kyle of Summer Break soaps and turned by Nate of Rad Dinosaur Creations"
+  (Connection, Joy, Compassion, Patience, Optimism, Authenticity); B: "poured by Nate of
+  Rad Dinosaur Creations and turned by Kyle of Summer Break Soaps" (Serenity, Gratitude,
+  Honesty, Empathy, Courage, Resilience). The three $125 virtues are all in group A, but
+  so are Joy/Compassion/Optimism at $150 — the split is orthogonal to price. It is a
+  production-batch note (two pour/turn sessions), not a price driver.
+- **Snapshot proof (decisive):** per-product grid parse of the saved Wayback collection
+  snapshots (script inline; cards keyed by /products/ handle + sold-out class + price block):
+  - 2025-09-17 (5 days after the Sep 12, 2025 Shave Against Suicide launch): ALL TWELVE
+    at $150.00, and exactly THREE still available — Authenticity, Connection, Patience.
+    The other nine already carry "Sold Out" badges (9 badges total).
+  - 2025-10-08: the SAME three still available, now shown as Sale price $125.00 /
+    Regular price $150.00 with a "Save $25" tag; the nine sold-out ones unchanged at
+    $150.00. (Price-mention counts: 12× "$150.00" = 9 full-price + 3 compare-at;
+    3× "$125.00" = the three sale prices.)
+  - 2026-11-29: all 12 sold out; the three retain the $125 sale price (they sold at the
+    markdown; the price was never restored).
+  So the $125 is a $25 clearance cut on the last three unsold handles, applied between
+  Sep 17 and Oct 8, 2025. The three virtues' eventual sell-out date is UNPINNED within
+  Oct 8, 2025 – Nov 29, 2026 (no CDX captures of the collection in between).
+- **Dataset corroboration (proxy, not proof):** full-corpus brush-field census
+  (sotd_2016–2026_full.json, 242,784 rows, max 2026-12-14; SBS/RDC/Steady-tokened rows
+  = 5,915): the three $125 virtues have ~zero uptake — Connection 0 rows, Patience 0
+  rows, Authenticity 1 row (Specialist-Break-495, 2026-10-01, AFTER the markdown).
+  The nine $150 virtues include the heavily-posted ones: Courage 35/1 (AdWorried2804),
+  Joy 19/1 (lakes1964), Honesty 9/1 (brokenjaw622), Resilience 5/1 (hugbckt),
+  Optimism 1/1. Zero-row virtues: Compassion, Serenity, Gratitude, Empathy (plus
+  Connection, Patience). (797) virtue-row counts updated accordingly (was: Joy 19,
+  Optimism 1, Authenticity 1 "so far" — now complete: 6 of 12 virtues attested, all
+  single-author; no virtue is an H1 multi-author candidate).
+- **Catalog guidance:** the $125/$150 split carries NO product identity — same knot,
+  same coin, same price at launch; the three are not a cheaper variant line. Never
+  split collab-virtue entries by price tier. The price history is a sell-through
+  footnote only. (818) brand-of-record question is UNCHANGED by this run.
+
+## Watches (live 2026-12-16 ~03:06 CST; diffed vs 2026-12-16 01:06 feeds — ZERO flips)
+- (478) B&M: 90 products, 47 any-avail / 44 all-avail — NO CHANGE. Spice Aftershave
+  Splash still sold out; Ubrique splash AVAILABLE $24.99; 28 shaving-soap listings,
+  only Lavanille sample available.
+- (756) Stirling: 851 products, 803 any-avail / 783 all-avail — NO CHANGE (diff vs
+  2026-12-16_01 paged feeds: 0 flips, 0 new, 0 gone). Goron Spice soap/splash/balm/
+  EdT all IN STOCK ($10.15/$10.15/$8.95/$25.15); bath soap still sold out.
+- (e) CL Parfums wind-down: 12 products, same four "To Be Discontinued" titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz — NO CHANGE; stall ~8 weeks.
+
+## New leads spun off
+- (822) Maker-side confirmation of the clearance reading — did Kyle/Nate announce the
+  $25 cut (IG/FB post, Sep–Oct 2025)? Low priority; the snapshot evidence is already
+  decisive, this would only add a maker voice.
+- (823) The 6+6 pour/turn split — two production sessions? (No catalog relevance;
+  record only if a maker post explains it. Low priority.)
+
+## Files
+- Evidence note: knowledge/work/c819_collab_price_split_2026-12-16.txt (this file)
+- Raw feeds: *_products_2026-12-16_03*.json (B&M, CL, Stirling p1–p4); saved live
+  feed reused: sbs_products_live_2026-12-16.json; snapshots reused:
+  sbs_brushes_collection_{20250917,20251008,20261129}.html

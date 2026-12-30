@@ -1,0 +1,159 @@
+== FredBikes9876 distinct brush strings (all years) ==
+  764 total rows
+    231x 'The Ca Yuen Workshop (Etsy) Blue Meany'
+    173x 'Chisel & Hound / AP Shave Morado w/ G5C'
+    105x 'Chisel & Hound 5914CC Cobalt Dark w/ v30 Fanchurian 2 Band Fanchurian Badger'
+    71x 'Grizzly Bay Gold & Granite w/ Fanchurian v30 2 Band Fan Badger'
+    39x 'Wild West Brushworks PBJ SHD Badger'
+    35x 'A.P. Shave Co Amber Smoke G5C Fan'
+    28x 'Chisel And Hound 5474GC Peridot Smoke'
+    26x 'Zenith B37'
+    26x 'Oumo Jupiter’s Surface w/ ST2 Synth Fan'
+    12x 'Omega 146818'
+    7x 'Chisel And Hound 5474GC Peridot Smoke w/ CH boar knot'
+    2x ''
+    1x 'Omega HI Synthetic'
+    1x 'Chisel & Hound / AP Shave Morado w/ G5C $COMPOSITE $FRANKENBRUSH'
+    1x 'The Ca Yuen Workshop (Etsy) Blue Meany $RESIN'
+    1x 'Muhle 31m530 Anodized Aluminum Travel Brush  $HOLLOW $SMOLL'
+    1x 'Chisel And Hound 5474GC Peridot Smoke  w/ CH boar knot'
+    1x 'Chisel And Hound 5474GC Peridot Smoke | https://imgur.com/a/bPYHDoZ'
+    1x 'Chisel And Hound 5474GC Peridot Smoke | https://imgur.com/a/EeLtR2t'
+    1x 'GRIZZLY BAY GOLD & GRANITE W/ FANCHURIAN V30 2 BAND FAN BADGER'
+    1x 'Chisel & Hound 6331SC Jingle All The Way V32 Fanchurian Badger'
+  Fred rows with SHD anywhere (brush/notes/other): 39
+  Fred rows with Maggard anywhere: 1
+
+== WWBW rows naming a third-party knot maker in the brush string ==
+  maggard: 373 rows, 15 authors
+      72x 'Wild West Brushworks + Maggard 24mm SHD'
+      66x 'Wild West Brushworks w/ 26mm Maggard SHD Badger'
+      31x 'Wild West Brushworks w/ Maggard SHD 24mm fan knot'
+      12x 'Wild West Brushworks “Nebula” + Maggard 24mm SHD'
+  ap shave co: 245 rows, 9 authors
+      45x 'Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot'
+      34x 'WildWestBrushworks - Brenly w/ APShaveCo SynBad'
+      28x '[Wild West Brushworks "Blue and Purple" handle w/ APShaveCo 24 mm Tuxedo knot](https://img.etsystatic.com/il/d6bd67/1423905391/il_570xN.1423905391_asgr.jpg)'
+      26x 'WildWestBrushworks - Super Copper Patina w/ APShaveCo 2BED'
+  turn n shave: 30 rows, 2 authors
+      14x 'Wild West Brushworks Stormy River Turn N Shave Boss Knot 26mm'
+      11x 'Wild West Brushworks Stormy River - TurnNShave Boss Synthetic - 26mm'
+      1x 'Wild West Brushworks “Sunrise Glow” with 26mm ghost knot from Turn N Shave'
+      1x 'Wild West Brushworks ‘Monsoon’ with 26mm Turn N Shave Boss fan knot'
+  oumo: 348 rows, 13 authors
+      122x 'Wild West Brushworks Milky Way with Fanchurian v8'
+      102x 'Wild West Brushworks Stealth Blue with Fanchurian v8'
+      29x 'Wild West Brushworks &quot;Starry Night&quot; Fanchurian V.3'
+      25x 'Wild West Brush Works Purple Swirl 28mm Oumo SHD Manchuria'
+  declaration/dg knot: 131 rows, 17 authors
+      42x 'Wild West Brushworks/Declaration B3'
+      7x 'Wild West Brushworks/Declaration Grooming B11'
+      5x 'Wild West Brushworks Orion w/DG B6'
+      5x 'Wild West Brushworks  Sioux / DG B09A  Badger'
+  elite: 9 rows, 1 authors
+      6x 'Wild West Brushworks w/ Elite 26mm Silvertip'
+      1x 'Wild West Brushworks w/Elite silvertip 24mm'
+      1x 'Wild West Brushworks w/Elite 26mm'
+      1x 'Wild West Brushworks w/ Elite Manchurian 26mm'
+  black mag: 81 rows, 1 authors
+      56x 'Wild West Dreamsicle 24mm black mag'
+      18x 'Wildwest Creamsicle 26mm Black Mag'
+      4x 'Wild West Dreamsicle 24mm Black mag'
+      2x 'Wild West dreamsicle 24 mm black mag'
+  wolf whiskers: 1 rows, 1 authors
+      1x '(H) Wolf Whiskers Black Wolf synthetic / (F) Wild West B5 (24mm)'
+  simpson: 0 rows, 0 authors
+
+== WWBW rows: bare knot-type tokens WITHOUT a third-party maker named ==
+  tuxedo: 274 total, 188 bare (no third-party maker named)
+      43x 'Wild West Brushworks Gila with 26mm Tuxedo knot'
+      26x 'Wild West brushworks custom 24mm tuxedo | 1'
+      19x 'Wild West Brushworks 26mm Tuxedo'
+      18x "Wild West Brushworks 'Enceladus' 26mm Tuxedo"
+      12x 'Wild West Brushworks 26 mm Tuxedo &quot;Desert Sunset&quot;'
+  cashmere: 122 total, 90 bare (no third-party maker named)
+      55x 'Wild West Brushworks Blue Space 26mm Cashmere'
+      4x 'Wild West Brushworks w/ Cashmere knot'
+      4x 'Wild West Brushworks &quot;Bob&quot; w/ 24mm Cashmere'
+      3x 'Wild West Brushworks 24mm Cashmere'
+      3x 'Wild West Brushworks w/ 24mm Cashmere'
+  boss: 100 total, 72 bare (no third-party maker named)
+      27x 'Wild West Brushworks 26 mm Boss'
+      12x 'Wild West Brushworks Blue & Black 26mm BOSS Knot'
+      6x 'Wild West Brushworks Blue & Black 26mm BOSS Synthentic Knot'
+      5x 'Wild West Brushworks 26mm Boss'
+      4x 'Wild West Brushworks 26 mm Boss Knot'
+  timberwolf: 387 total, 386 bare (no third-party maker named)
+      119x 'Wild West Brushworks Monsoon 24mm Timberwolf'
+      57x 'Wild West Brushworks - Shock - 26mm Timberwolf'
+      46x 'Wild West Brushworks &quot;Samurai&quot; 26mm Timberwolf'
+      39x 'Wild West Brushworks with Timberwolf knot'
+      31x 'Wild West Brushworks Copper Shadow with Timberwolf knot'
+  2-band: 120 total, 100 bare (no third-party maker named)
+      25x 'Wild West Brushworks - 26mm SHD 2-Band Badger'
+      25x 'Wild West Brushworks 26 mm 2-Band Badger Fan &quot;Parfait&quot;'
+      9x 'Wild West Brushworks SHD Two Band Badger'
+      8x 'Wild West Brushworks Nebula 2 Band Badger 26mm'
+      6x 'WildWestBrushworks “Nebula” with 26mm SHD 2BandBadger'
+  silvertip: 89 total, 82 bare (no third-party maker named)
+      26x 'Wildwest Blemish Dewey Silvertip Badger'
+      21x 'Wild West Brushworks Silvertip Badger'
+      19x 'Wild West Brushworks ***Venom*** 26mm Silvertip'
+      5x 'Wild West Brushworks &quot;Venom&quot; 26mm Silvertip'
+      3x 'Wild West Brushworks "Venom" 26mm Silvertip'
+
+== corpus-wide bullseye / adobe / panda brush rows (any maker) ==
+  bullseye: 213 rows
+      115x 'Bullseye Brushworks 26mm Synbad'
+      47x 'Bullseye Brushworks'
+      26x "Bullseye Brushworks 26mm Odin's Beard Bulb"
+      12x 'Bullseye Brushworks 26mm Oumo LotusTip Manchuria SHD'
+      5x 'Bullseye Brushworks Synbad'
+      4x 'Bullseye Brushworks 26mm Odin&#39;s Beard Bulb'
+      2x 'Bullseye Brushworks 24mm Tuxedo'
+      1x '@bullseyebrushworks'
+      1x '[Bullseye Brushworks 26mm Synbad](https://www.facebook.com/Bullseyebrushworks-114860700244584/)'
+  adobe: 6 rows
+      3x 'Wild West Brushworks w/ Adobe knot'
+      1x 'Wild West Brushworks w/Adobe knot'
+      1x 'Wild West Brushworks w/ Adobe Knot'
+      1x 'Wild West Brushworks w Adobe Knot'
+  panda: 117 rows
+      71x 'Yaqi Panda 24mm Two Band Badger'
+      7x 'Yaqi Panda'
+      7x 'Yaqi 24mm Synthetic "Panda"'
+      5x 'Yaqi 24mm Synthetic Panda'
+      4x 'Yaqi Panda - 24mm Tuxedo'
+      3x 'Yaqi Panda Synthetic Brush'
+      2x 'Wild West Brushworks w/ Panda Knot'
+      2x 'Yaqi Panda Synthetic'
+      1x 'Wild West Brushworks w/ 26mm Panda knot'
+      1x 'Wild West Brushworks w/ Panda knot'
+
+== WWBW rows where the knot is named ONLY in notes (brush has no knot token) ==
+  2018-12-16 NoPantsJake brush='Wild West Brushworks w/Elite 26mm'
+      NOTE: I struggled to load enough from my sample, and I think I’m realizing I should just use a synthetic when using a sample. Or maybe I just scoop more into my bowl. Regardless, I underlathered today, but this stuff has such 
+  2018-12-29 jpq3366 brush='Wild West Brushworks "Ahoy" w/ 24mm Faux Horse'
+      NOTE: Seems like 2 days is the sweet spot for me avoiding irritation, but I think I'm too stubborn to actually stick to that timeline. After all, how else am I going to kill all of these soaps?! (only in my dreams). Welcome to
+  2019-03-27 chillaxdude7 brush='Custom Wildwest Brushworks “Blackbeard”'
+      NOTE: I haven’t used a Wholly Kaw product in quite some time before this week. This will mark the 3rd time out of 3 days this week that I have used this soap and splash combo. Can’t believe I’ve neglected it for so long but I 
+  2019-05-06 terroreyesed brush='Wild West Brushworks "Black Pearl"'
+      NOTE: Another glorious shave with the Game Changer/Feather combo. Smooth easy shave with a great lather. Haven't used my synthetics for a long time, so I thought I'd throw some back in the rotation. I was going to go with Hero
+  2019-05-11 BourbonInExile brush='Wild West Brushworks/Declaration B3'
+      NOTE: Going to top 80 degrees today for the third day in a row up here in the Seattle suburbs, so I went to my den in search of something mentholated.  THB is not my favorite soap base.  Secondary slickness and post-shave feel
+  2019-06-08 ilovetofaceswap brush='Wild West Brushworks/Declaration B6'
+      NOTE: I still think Declaration has the best badger knots on the market, but i have yet to try a Black Eagle which i hear gets wonderful reviews. Went with a classic soap/aftershave today, Leviathan is my favorite scent for dr
+  2019-06-09 EavestheGiant brush='Wild West Dreamsicle 24mm Black mag'
+      NOTE: This is my end all be all shave. I freaking love the donkey milk soap base. It&#39;s absolutely my top soap. It performs do damn well, particularly while I use a synthetic brush. I love this scent, it&#39;s my favorite f
+  2019-07-02 rmic_ brush='Wild West B5'
+      NOTE: With Day 1 already in the books I can’t say I was looking forward to day 2, especially since I’m alternating between synthetic cooling and menthol soaps and Day 2 brought Arctique. It was last offered in the glissant bas
+      NOTE: Also a quick update from yesterday’s shave. I can’t remember if Will posted it or if I read it here in one of the comments but the synthetic cooling agent used in Terror, specifically in the aftershave, remains on your h
+  2019-07-08 ChangoBat brush='WildWestBrushworks - Brenly w/ APShaveCo SynBad'
+      NOTE: Felt like I haven&#39;t used 42 at all this year. I think my atomizer is broken. It squirts in the straight line. I have to test all my EdTs as I have quite a few and then bug support. I&#39;m really digging the Synbad k
+  2019-08-23 ChangoBat brush='WildWestBrushworks - Super Copper Patina w/ APShaveCo 2BED'
+      NOTE: Another shot with the 2BED. I&#39;m starting to dig the slight scrubiness of this knot. I officially gave up on the FlatTop knot for my Dogwood brush. I ordered a SHD Fan with the Maggard newsletter discount since they j
+  2019-09-05 ChangoBat brush='WildWestBrushworks - Super Copper Patina w/ APShaveCo 2BED'
+      NOTE: I really enjoy this knot. It&#39;s a bit scrubby for a synth. I was rushing this morning and went with a fast shave combo of Synth + CF Soap + V3A. CF lathers the easiest IMO.
+  2019-09-24 Aresmsu brush='Wild West Brushworks “Sunrise Glow” with 26mm ghost knot from Turn N Shave'
+      NOTE: This handle is supposed to glow in the dark but I have no idea how. Neither Hot water nor hot water does it. It’s pretty but it would be nice if it did the schtick I bought it for. That’s likely user error. TNS ghost kno
+  total: 44

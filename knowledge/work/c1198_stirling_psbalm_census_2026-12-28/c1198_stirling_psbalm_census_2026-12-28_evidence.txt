@@ -1,0 +1,254 @@
+# Evidence note — (1198) Stirling Post-Shave Balm line dataset census
+Run 2026-12-28 ~05:06 CST (learner run). Work dir: knowledge/work/c1198_stirling_psbalm_census_2026-12-28/
+
+## Sources
+- Maker store feed LIVE (curl --http1.1, Firefox UA, Referer stirlingsoap.com, 2026-12-28 ~11:10 UTC):
+  st_p1.json … st_p4.json — 850 products (250+250+250+100).
+- Full corpus census: sotd_2016–2026_full.json, 242,991 rows, max thread_date 2026-12-20
+  (Dec 21, 22, 23, 24 still missing per the Dec 22 keeper ruling).
+  Script c1198_census3.py (v3 FINAL; v1→v2→v3 fixes: TTS comma forms "Glacial, Unscented",
+  form C "<scent> balm by Stirling", form D "Stirling balm (scent)", em/en-dash separators,
+  bare "soap", "soaps co.", markdown stripping, ";" and "]" in FOLLOW, new-scent discovery
+  from the unmatched sweep). Results: c1198_census3.txt, c1198_results.json.
+- Catalog check: catalog/catalog_merged/aftershave.json (+ all shards) — 15 verified
+  Stirling PSB entries; evidence items read for D-503 / Frozen Tundra / Stirling Noir /
+  Unscented (retailer store-product pages: Maggard, The Razor Company).
+- MITA expansion: Badger & Blade "Stirling Syndicate" thread (multiple pages, web search
+  2026-12-28): "Margaritas in the Arctic (MITA)", "MITA ... smells like a margarita",
+  "Witchhazel MitA", "Glacial Spearmint when it becomes available again".
+- Watches: c1198_fetch_watches.py + c1198_watchdiff.py (OLD = c1168 Dec 27 23:06 feeds);
+  c1198_bm_js_resweep_curl.py (16 targets); LG winner search (Spotify creators page).
+
+## Live PSB line (maker feed, 2026-12-28)
+- 60 products titled "<scent> - Post-Shave Balm", 58 available, 2 unavailable
+  (Deton-8, Unscented). Prices: 51 × $9.95; 9 × $8.95 — the 9 are a Black Friday /
+  Cyber Monday 2026 launch wave, ALL created 2026-11-16, all tagged
+  "All Black Friday Cyber Monday Products": Brutish, Goron Spice, Liguria, Mellon,
+  Peffercorn, Rejuvenation, Senescence, Verbena, Yue. Each of the 9 is a full
+  5-format line (shave soap, PSB, bath soap, splash, EdT) — a genuine 9-scent launch,
+  not balm-only. Zero dataset rows in any field as of Dec 20, 2026 (balm verified
+  zero by scent+balm segment grep; soap/splash not censused this run).
+- Core list created 2018-01-05 (bulk) through 2025-10-30 (Gingerbread Man); newest
+  core additions: I, Rich Moose 2025-03-28, Stirling Clubman 2025-02-28,
+  Almost Heaven 2025-09-29, Gingerbread Man 2025-10-30.
+
+## Census results (clean rows / amb rows / authors / first→last)
+- TOTAL: 10,575 clean + 248 amb rows, 73 of 91 census scents attested.
+- Unscented 4552/24/167 2016-05-12→2026-12-19 (top OnionMiasma 363)
+- Glacial Unscented 993/0/26 2017-05-01→2026-12-20 (snoo-ting 279)
+- Unscented with Menthol 709/0/21 2016-09-13→2026-12-01 (USS-SpongeBob 378)
+- Executive Man 545/20/76 2016-07-03→2025-11-10 (sgrdddy 55)
+- Sharp Dressed Man 386/12/36 2016-06-05→2026-05-29 (glink48 94)
+- Barbershop 263/34/42 2016-05-03→2025-03-30 (glink48 70)
+- Haverford 237/13/31 2019-10-25→2026-12-10 (FW_Aaron 51)
+- Glacial Lemon Chill 203/1/9 2016-06-02→2026-08-27 (RedMosquitoMM 150)
+- Arkadia 161/0/8 2019-04-12→2026-06-03 (Crisp_Mango 137)
+- Varen 154/4/13 2019-09-10→2026-11-24 (_walden_ 107) — verified entry exists
+- I, Rich Moose 145/0/7 2025-07-02→2026-12-03 (pi-rho 51)
+- Island Man 135/1/16 2016-05-24→2024-06-13 (dpunkadellic 45) — DELISTED, no entry
+- Tea Tree 129/0/3 2018-01-29→2022-01-31 (RedMosquitoMM 103) — verified entry exists
+- Autumn Glory 125/1/5 2017-01-03→2026-12-16 (RedMosquitoMM 112)
+- Margaritas in the Arctic 103/21/29 (WITH MITA folded; standalone 85/19/20)
+  2016-09-22→2026-10-28 (gorgbob 23)
+- Ozark Mountain 96/1/14 2016-05-14→2022-05-25 (masonsjax 58) — verified entry exists
+- Deep Blue Sea 93/5/16 2020-03-13→2026-10-16 (seanpjohns 43)
+- Stirling Blu 91/21/6 2018-07-26→2026-05-15 (AdWorried2804 79) — verified entry exists
+- Baker Street 83/12/19 2017-01-26→2026-11-14 (Zimora 24)
+- Mountain Man 83/16/21 2017-03-31→2025-10-15 (coco_for_cocoapuffs 41)
+- Oro Valley 76/0/2 2023-09-02→2025-07-31 (Crossan1983 75)
+- Eucalyptus Mint 75/0/4 2020-12-28→2022-06-13 (jwoods23 72)
+- Christmas Eve 66/7/14 2018-01-30→2026-06-27 (miRNA183 19)
+- Friends to the End 65/0/3 2024-04-12→2026-12-16 (seanpjohns 53)
+- Gatlinburg 65/1/9 2016-11-06→2025-11-04 (merikus 32)
+- Iced Pineapple 57/1/7 2017-07-05→2023-05-26 (n1cho7as 38) — DELISTED, no entry
+- Orange Chill 51/2/13 2016-12-08→2025-06-13 (JohnB413 15)
+- Stirling Spice 51/5/15 2016-09-28→2025-10-12 (Crossan1983 16)
+- Electric Sheep 50/0/4 2020-02-07→2025-11-15 (wallygator88 42)
+- Sandalwood 43/1/11 2016-05-26→2023-12-02 (gosutoneko 17)
+- Hipster 42/7/5 2019-06-12→2026-10-02 (glink48 33) — DELISTED, no entry
+- Port-au-Prince 41/2/4 2017-12-01→2022-06-29 (RuggerRigger 37) — DELISTED, no entry
+- Bergamot Lavender 38/0/7 2018-03-30→2026-10-03 (tsrblke 18)
+- Vanilla Sandalwood 38/0/4 2020-10-06→2026-10-17 (Emmenias 16)
+- British Leather 36/1/4 2020-12-28→2026-06-02 (AdWorried2804 24)
+- Stirling Gentleman 36/1/7 2017-01-03→2023-03-29 (seanpjohns 28) — verified entry exists
+- South Padre 36/0/3 2021-05-18→2026-08-22 (verdadkc 25) — verified entry exists
+- Coniferous 34/3/7 2016-09-09→2025-11-22 (gosutoneko 14)
+- Sandpiper 33/0/9 2016-11-11→2023-06-09 (gosutoneko 17)
+- Ben Franklin 33/1/4 2020-10-02→2026-09-24 (RedMosquitoMM 24) — DELISTED, no entry
+- Gin and Tonic 31/1/5 2016-09-16→2022-08-16 (Semaj3000 23) — verified entry exists
+- Cypress 26/0/1 2025-10-25→2026-04-26 (wallygator88 26) — DELISTED, no entry;
+  rows read: "Stirling Soap Co - Cypress A/S | Thayer's Concoction | NA | Stirling Soap Co - Cypress Balm"
+- Piacenza 21/2/8 2017-04-08→2022-08-12 (greatblackowl 7)
+- Coconut Lime 20/4/7 2018-04-21→2023-06-20 (wohnjilliams 9) — verified entry exists
+- Boat Drinks 20/1/6 2020-06-07→2026-05-09 (djundjila 8, londonexpat 8) — DELISTED, no entry;
+  TTS collection 1909 splash + "Boat Drinks edt" corroborate the scent
+- Mita 19/2/12 2016-05-15→2022-06-23 — FOLDS to Margaritas in the Arctic (see MITA note)
+- Bonafide 18/0/1 2026-02-26→2026-12-07 (seanpjohns 18)
+- Lime 17/14/9 2017-10-11→2022-06-18 (loudmusicboy 8) — verified entry exists
+- Bay Rum 16/1/9 2016-06-20→2021-12-10 (Matuhg 5)
+- D-503 13/1/2 2020-01-18→2026-10-25 (AdWorried2804 13) — verified entry exists
+- Scarn 13/0/2 2024-09-24→2026-01-13 (FredBikes9876 12) — DELISTED, no entry;
+  rows read: "Stirling - Scarn - Balm" (travel-kit run, Sep 2024–May 2025); splash rows
+  2020-12-12→2021-01-08 (seventiesfro, djmikeyswag) + 2024 (FredBikes9876)
+- Glacial Strawberry Lemonade 12/0/1 2022-05-18→2022-11-06 (CHR-Enthusiast 12) — DELISTED, no entry
+- Stirling Green 12/0/1 2023-10-14→2026-10-22 (AdWorried2804 12) — verified entry exists
+- Dunshire 11/0/8 2018-01-24→2025-02-18 — DELISTED, no entry
+- Weekend in Malibu 10/0/3 2020-07-07→2025-11-30 (Ghaelmash 5) — DELISTED, no entry
+- Creamy Coconut 10/0/2 2023-06-23→2026-06-03 (AdWorried2804 8) — DELISTED, no entry;
+  row 2024-06-04 links Wayback capture 20230208004704 of the maker product page
+  (creamy-coconut-post-shave-balm) — maker-page evidence exists via Wayback
+- Ramblin' Man 9/4/5 2020-11-28→2024-06-18 (WheezySoul 5)
+- Campania 8/0/3 2022-12-02→2026-05-31 (B_S80 4)
+- Seine Reserve 7/0/1 2025-12-05→2026-06-30 (BossHoggins10 7) — DELISTED, no entry;
+  scent corroborated: splash 2025-12-04 (oswald_heist), EdT 2025-12-08 (snoo-ting);
+  Dec 2025 release, gone from the live feed within a year
+- Outdoor Man 7/0/1 2026-01-23→2026-12-15 (Just_Bit2698 7) — DELISTED, no entry;
+  rows: "Stirling - Outdoor Man - Balm"; soap+splash 2024 (Impressive_Donut114);
+  feed now: beard balm + solid cologne + EdT live, shaving line gone
+- Nag Champa 6/0/1 2022-11-27→2022-12-01 (gosutoneko 6) — DELISTED, no entry;
+  rows: "Stirling Soap Co - Nag Champa aftershave | Stirling Soap Co - Nag Champa balm"
+- Stirling Clubman 5/0/3 2016-12-20→2026-05-24 (CAMEL_HUMPer 3)
+- Pharaoh's Dreamsicle 5/1/3 2020-01-18→2020-05-25 — DELISTED, no entry;
+  splash rows 2017 (jmoney_84, Jac254)
+- Stirling Black 4/0/1 2021-02-15→2021-06-14 (xyzd95 4)
+- Stirling Noir 4/0/4 2017-03-02→2020-02-27 — verified entry exists
+- Satsuma 3/0/2 2018-05-23→2025-03-20 — verified entry exists
+- Glacial Spearmint 3/0/1 2017-06-12→2018-06-30 (Aken42 3) — DELISTED, no entry;
+  rows: "Stirling Glacial Spearmint Balm"; splash 2017-11-10, soap 2017-12-19;
+  B&B corroborates ("Glacial Spearmint when it becomes available again")
+- Praia 3/0/1 2026-10-07→2026-10-13 (Priusaurus 3) — DELISTED, no entry;
+  rows: "Stirling Soap Co. - Praia Balm"; soap Jul 2025 (scribe__ notes);
+  feed now: Praia EdT live only, shaving line gone
+- Cool Blue 2/1/2 2025-07-18→2026-10-28 (pilgrim32 2)
+- Evergreen Forest 2/0/1 2026-01-15→2026-01-21 (AdWorried2804 2)
+- Oud Sigma 2/0/1 2025-09-14→2025-11-10 (Old_Hiker 2)
+- Pumpkin Spice 1/0/1 2022-05-28 (BlackCat137)
+- Scots Pine 1/0/1 2022-06-29 (MrTangerinesky)
+
+## Zero-row scents (18) — all verified zero by scent+balm segment grep
+- Live, established (7): Alighieri, Almost Heaven, Candy Cane, Carmichael, Duke,
+  Gingerbread Man, Hot Apple Cider. Noise documented: Duke 593 scent+balm rows are
+  all other-Duke (Duke 3 brush, Nivea balm); Carmichael/Alighieri 8/4 rows are
+  "Stirling <scent> | Nivea Cooling Balm" (the balm is Nivea's); Candy Cane 1 row
+  is a Zingari balm; Hot Apple Cider 5 rows are soap + other balms.
+- Listed-unavailable (1): Deton-8 (18 scent+balm rows are Unscented-balm combos /
+  Deton-8 splash rows — zero genuine Deton-8 balm).
+- BFCM-9, launched 2026-11-16 (9): Brutish, Goron Spice, Liguria, Mellon,
+  Peffercorn, Rejuvenation, Senescence, Verbena, Yue (Mellon 3 / Verbena 10 /
+  Yue 16 scent+balm rows are all non-Stirling noise: Mellon razor, NYSC cream,
+  Ca Yuen workshop).
+- Frozen Tundra (verified entry, zero balm rows): 98 corpus rows are soap 65 /
+  aftershave 39 (splash) / notes 46; the 11 scent+balm rows pair Frozen Tundra
+  with CL Unscented Balm. Entry rests on the Maggard store-product page, not
+  dataset balm rows — legitimate on retailer evidence (same pattern as (1163) Marte).
+
+## MITA = Margaritas in the Arctic [catalog]
+- ESTABLISHED from B&B "Stirling Syndicate" (multiple pages, community consensus):
+  "Margaritas in the Arctic (MITA)", "MITA ... smells like a margarita",
+  "Witchhazel MitA", "MiTA equal with Lemon Chill balm". The acronym is Stirling's
+  own shorthand as used by the community; maker-side packaging use unpinned (new lead 1205).
+- Dataset: 19 MITA balm rows, 12 authors, 2016-05-15→2022-06-23 (andrewpalombo
+  "Stirling MITA Balm" 2016-05-15). FOLD all MITA balm rows into the Margaritas in
+  the Arctic PSB entry: combined 103 clean + 21 amb rows, 29 authors.
+- Do NOT create a MITA entry; do NOT fold MITA into any other scent.
+
+## Verified-entry correction [catalog]
+- The (1198) lead's "15 verified entries for delisted scents" is WRONG as phrased:
+  15 verified Stirling PSB entries exist (aftershave category), but only 12 are
+  delisted scents (D-503, Frozen Tundra, Stirling Noir, Coconut Lime, Satsuma,
+  Varen, Gin and Tonic, South Padre, Lime, Stirling Blu, Tea Tree, Stirling Green);
+  2 are LIVE scents (Ozark Mountain, Stirling Gentleman) and 1 is listed-but-
+  unavailable (Unscented). The 15 verified entries rest on retailer store-product
+  pages (Maggard / The Razor Company) + Wayback maker captures (D-503), NOT on
+  dataset balm rows — e.g. Frozen Tundra verified with attestation uses=1 (a 2026
+  splash row) and Maggard evidence; D-503 with a Dec 6, 2023 Wayback maker-page
+  capture in its aliases.
+
+## Build order [catalog]
+- Live + attested, no verified entry, multi-author first: Unscented with Menthol
+  (709/21) → Glacial Unscented (993/26) → Executive Man (545/76) → Sharp Dressed
+  Man (386/36) → Barbershop (263/42) → Haverford (237/31) → Glacial Lemon Chill
+  (203/9) → Arkadia (161/8) → I, Rich Moose (145/7) → Autumn Glory (125/5) →
+  Margaritas in the Arctic (103/29 incl. MITA) → Deep Blue Sea (93/16) →
+  Baker Street (83/19) → Mountain Man (83/21) → Oro Valley (76/2) →
+  Eucalyptus Mint (75/4) → Christmas Eve (66/14) → Friends to the End (65/3) →
+  Gatlinburg (65/9) → Orange Chill (51/13) → Stirling Spice (51/15) →
+  Electric Sheep (50/4) → Sandalwood (43/11) → Bergamot Lavender (38/7) →
+  Vanilla Sandalwood (38/4) → British Leather (36/4) → Coniferous (34/7) →
+  Sandpiper (33/9) → Piacenza (21/8) → Bay Rum (16/9) → Campania (8/3) →
+  Stirling Clubman (5/3). Single-author live second: Stirling Black (4),
+  Cool Blue (2), Oud Sigma (2), Evergreen Forest (2), Pumpkin Spice (1),
+  Scots Pine (1). Zero-row live: retail-only (7 established + 9 BFCM-new +
+  Deton-8 unavailable).
+- Delisted + attested, no verified entry: Island Man (135/16) → Iced Pineapple
+  (57/7) → Hipster (42/5) → Port-au-Prince (41/4) → Ben Franklin (33/4) →
+  Cypress (26/1) → Boat Drinks (20/6) → Dunshire (11/8) → Weekend in Malibu
+  (10/3) → Creamy Coconut (10/2) → Outdoor Man (7/1) → Seine Reserve (7/1) →
+  Nag Champa (6/1) → Pharaoh's Dreamsicle (5/3) → Glacial Spearmint (3/1) →
+  Praia (3/1) → Glacial Strawberry Lemonade (12/1).
+- PSB entries file under aftershave (15 verified already there) — the PSB build is
+  NOT blocked by the (1197)/(1199) category decisions, which concern oil and
+  beard balm only.
+
+## Fold rules / warnings [catalog]
+- "Stirling <scent> Balm" (bare, aftershave field or "Post -" notes line) = POST-SHAVE
+  balm (per (1196): 9,901 aftershave-field bare segments + 247 notes AMB lines,
+  sampled 20/20 post-shave). Never fold a bare-balm string into a beard-balm entry.
+- "Stirling <scent> Beard Balm" / "Beard:" label = beard balm, never PSB.
+- TTS comma forms: "Stirling Soap Co. - Glacial, Unscented - Balm" and
+  "Glacial, Lemon Chill" are the Glacial Unscented / Glacial Lemon Chill PSB entries.
+- Misspellings harvested: "Marguritas in the Arctic" → Margaritas; "Vanilla Sandlewood"
+  → Vanilla Sandalwood; "Varan" → Varen; "Unsented" → Unscented; "Gatliburg" →
+  Gatlinburg; "I. Rich Moose" → I, Rich Moose; "Baker St" → Baker Street;
+  "Benjamin Franklin" → Ben Franklin; "Ramblin Man" → Ramblin' Man; bare "Spice"
+  with Stirling prefix → Stirling Spice.
+- Bare "Stirling [post-shave] balm" (no scent): 81 segments — never auto-assign
+  (Unscented is modal, not safe). "Stirling menthol balm" (4 rows): ambiguous
+  (Glacial Unscented vs Unscented with Menthol vs other menthol balm) — never
+  auto-assign (new lead 1201). Bare "Glacial balm" (2 rows): ambiguous across the
+  three Glacial balms — never auto-assign. "STD" (3 rows): unexpanded, possibly
+  Sharp Dressed Man — never fold (new lead 1202).
+- "Duchess" is a REAL Stirling scent (soap/splash/croap 2021→2026, multi-author)
+  with NO balm listing and NO balm rows — do not create a Duchess PSB entry;
+  balm existence unpinned (new lead 1203).
+- "Stirling Lime splash and balm" combos: the balm is Lime's (amb rows, counted
+  separately in the census); "Stirling <scent> | Nivea Cooling Balm" rows are
+  Nivea's balm, never Stirling's.
+
+## Method traps (verified by reading the rows)
+- TTS renders use "Glacial, Unscented" / "Glacial, Lemon Chill" (comma) — a
+  contiguous-name matcher misses 219 + 39 rows.
+- "MITA" rows (19) are Margaritas rows under the acronym — a scent-name-only
+  census undercounts Margaritas by ~18% and invents a phantom scent.
+- Rendered "Preshave" strings and TTS markdown links ("[satsuma](url) (balm)")
+  evade naive token censuses — the FOLLOW class must include "]" and ";".
+- "Unscented" is a substring trap: "Glacial Unscented" / "Unscented with Menthol"
+  must match longest-first or the bare-Unscented count inflates.
+- Zero-row verdicts need the scent+balm segment grep, not the census alone:
+  Duke (593 noise rows), Carmichael/Alighieri (Nivea-balm combos), Deton-8
+  (Unscented-balm combos), Frozen Tundra (CL-balm combos) all look non-zero
+  until the balm's owner is checked.
+
+## Watches this run
+- (478) B&M: products.json 98, ZERO flips vs Dec 27 23:06 (c1168); 56 available
+  (first-variant basis; the 01:06 run's "58" was an any-variant count — flips=0
+  is the signal).
+- (e) CL Parfums wind-down: 12 products, ZERO flips; same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true.
+- WWBW: 118 products / 2 available (Bronze Spring $80, Gokopelli $65), ZERO flips.
+- (756) Stirling: products.json p1/p2 ZERO flips vs Dec 27 23:06; store total
+  still 850 products; oil line 36 (from this run's fresh p1–p4 fetch).
+- (1155) B&M .js re-sweep: 16 targets, 0 fails, NONE qty>0; deepenings vs the
+  resweep baseline — Seville soap −14, Fougère Gothique −11, Bay Rum −8,
+  First Snow −8, Spice −6, 42 LE −5, Sunny Lane soap −4, Leviathan soap −4,
+  Cheshire −3, Waves −3, Leviathan balm −2, package protection Tier 3 −1153.
+  Orders keep landing against zero stock — live backorder flow continues.
+- (1092) Lather Games 2026 winner STILL UNPINNED — podcast still at Episode 4
+  (Oct 27, 2026); no Episode 5/finale, no results thread (search 2026-12-28).
+
+## Files in this work dir
+c1198_census.py (v1), c1198_census2.py (v2), c1198_census3.py (v3 FINAL) +
+c1198_census.txt/.txt v2/v3, c1198_results.json, psb_live_list.txt,
+st_p1.json … st_p4.json (live maker feed), c1198_fetch_watches.py,
+c1198_watchdiff.py/.txt, c1198_bm_js_resweep_curl.py/.txt/.json,
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json + st_p2.json.

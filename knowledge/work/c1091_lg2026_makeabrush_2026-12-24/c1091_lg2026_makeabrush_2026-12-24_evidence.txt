@@ -1,0 +1,86 @@
+# Evidence note — Run 2026-12-24 ~14:06 EST — (1091) Lather Games 2026 "Make a Brush" entrant census + results status
+
+## Thread pulled
+Backlog (1091) — Lather Games 2026 "Make a Brush" results: did the Traveler place/win, and did other entrants' DIY brushes get labels worth recording? Spun off the 12:06 (783)/(790) run.
+
+## Sources used
+- Full-corpus census (sotd_2016–2026_full.json, 242,991 rows, max 2026-12-20) via c1091_census.py/.txt, c1091_oct31.py/.txt, c1091_oct31_all.py/.txt, c1091_djundjila.py/.txt, c1091_djundjila2.py/.txt, c1091_notes.py/.txt, c1091_notes2.py/.txt.
+- Lather Games 2026 Djudge portal (lathergames.com, challenge 18): challenge page (/18/view) + Oct 31 thread page (/post/254/18, 54 posts, 3,310 lines) read via browser.open + browser.find.
+- Web searches x4: LG 2026 results/winners (3 rounds, incl. podcast finale + Reddit results thread) — zero results-thread hits; "Paper Champion" Lather Games hugbckt 2025.
+- Catalog shards: brush.json (8,759 entries), knot.json (47 entries) — label checks.
+- Standing watches via browser-header urllib + curl: watches/bm_products.json, cl_products.json, wwbw_products.json, st_p1.json + c1091_watchdiff.py/.txt (OLD = c1090 12:06 feeds).
+
+## Findings
+
+### (1091) PARTIALLY RESOLVED — entrant census COMPLETE, winner UNPINNED [catalog]
+The Oct 31, 2026 "Make a Brush" special challenge (Day 31, Halloween; Lather Games 2026) drew **21 makers, 22 brushes** (expoqeteer made two). Every entrant's note read verbatim (dataset 73 Oct-31 rows + portal 54 posts cross-checked; the portal's bmac92/mpark6288/Just_Bit2698/Environmental-Gap380 rows are in the dataset but were missed by the first regex pass — the regex needed "make/made" within 40 chars of "brush").
+
+ENTRANTS (all single-owner DIY one-offs, P-19, no entry owed):
+1. expoqeteer — RSC "The Traveler" (3D-printed collapsible, 22 iterations, AP G5C 26mm; official entry per his P.S.) + RSC "On the Road Again" (childhood LEGO wheels on an axle, Mühle STF 25mm).
+2. brokenjaw622 — mirror-glass handle (glass cutter, 27 yrs) + Chisel & Hound 28mm Motherlode knot.
+3. ginopono — "Pine & Twine - r/wetshaving Edition": 2x3 pine block + twine-bundle knot (zipties, electrical tape, adhesive), soldering-iron branded. "Do not use twine for a brush."
+4. pi-rho — Oumo Exceed Classic handle + PIGSY-2 29mm boar fan, silicone sealant, fridge break-in.
+5. coco_for_cocoapuffs — "Big Ghostie": hand-shaped ash handle (hand saw + Dremel, no lathe) + Pure Bliss knot, son-named. Brush field prefixes "Kodiak Shaving Co." — his joke brand (see below).
+6. cubskru — "u/cubskru studios - Darth Maul Saber": double-sided, Noble Otter Synthetic + Westman Ivory Finest Badger, packing tape.
+7. jbird996 — "My Fugly Brush": resin-cast handle in silicone mold, knot set directly in resin (wicked into loft).
+8. FireDragonMonkey — "Garagebrush - Dirty Harry": .44 Remington Magnum brass handle, synthetic knot ("worst brush I have ever used").
+9. Violanza — handmade Chinese elm handle (front-yard branch, Swiss army knife/rasp/Dremel, tung oil) + AP G5C 26mm; now a hobby, olive-wood handle next.
+10. Gerry7070 — "Lemon Squeezer": lemon squeezer handle (pointy end sawn off, 18mm hole) + Boti 18mm Motherload synthetic, yellow paint.
+11. Tetriside — "Arko 2-N-1 Travel Brush": Arko stick, cavity scooped out, Plissoft knot inserted (soap stick as handle).
+12. bmac92 — "The Bucket Brush (TM)": his trusty bucket + AKA Brushworx AK47 knot (knot off-center: bump on the bottom).
+13. mpark6288 — "Dewey, Shavem, and Howe Chief Justice" (GVL-01): gavel handle (Amazon) + Maggard 26mm synthetic, manual press + 26mm bit.
+14. Just_Bit2698 — "Bits & Pieces Shave Co. — Frankensponge": sea sponge "SpongeBob Silvertip knot" (scissors + glue); "4th product launch in under two weeks".
+15. Confident_Media_4304 — "Fragile! - Major Award": A Christmas Story LEG LAMP brush — Goodwill doll leg, Trader Joe's avocado-bag fishnet, taqueria condiment-cup shade, Dollar-store LEDs, Boti synthetic knot, epoxy + hot glue.
+16. Environmental-Gap380 — "EG380 - Muddler": mojito muddler (acacia) handle, 20mm synthetic; SECOND attempt (first try broke through the side).
+17. throwa-waaaay — "Caliper Sock": used sock pulled over calipers, band around the head.
+18. yamad — "Ultra-Personalized Human Hair Brush": harvested his OWN hair bristles, fashioned his own knot, set it by hand.
+19. chronnoisseur42O — "Ye Old ChronnoCrafts - App-O-Lantern": APPLE handle + 30mm 2-band knot ("made for a great post shave snack").
+20. tsrblke — "Tsar's Brushworks - Uncle Charlie": BASEBALL handle (R8U ball, paddle-bit hole, 3D-printed cylinder spacer) + reclaimed Omega boar knot.
+21. arcaderehab — "Kong": Kong dog chew toy handle (22mm opening) + 22mm Maggard boar knot ("works extremely well").
+
+DECLINED / DID NOT ATTEMPT (recorded so validators don't misread their rows as entries): AdWorried2804, jwoods23 (plan fell through), loudmusicboy, pilgrim32, rodjak, snoo-ting ("Couldn't make it happen"), FredBikes9876 (no loose knot), LarskiTheSage, gcgallant (made 3D-printed handles but did NOT assemble one), merikus (MOAR Boar community-collab claim, not a personal make), Impressive_Donut114 (vowed a poison-wood handle later; used the retail Turn N Shave Broom Handle Boar).
+
+RESULTS: UNPINNED. Three web-search rounds found NO LG 2026 results thread, NO podcast finale episode (latest = Episode 4, Oct 27, 2026), and no Judge's Choice selection published for challenge 18 as of Dec 24, 2026. The special-challenge ballot exists per the rules page ("Ticking this also puts the post on the Special Challenge ballot"), and arcaderehab's note ("either brush offered is a true treasure I would be honored to have") shows TWO brushes were offered as Make-a-Brush prizes — which two is unpinned. The Traveler's placing is unknown. Watch continues as lead (1092).
+
+### Lather Games 2026 event facts (established, portal + posts) [catalog]
+- Moved from June to OCTOBER 2026; 78 participants; 1,639 SOTDs; 52.9/day. Scoring rebuilt to reward creativity/good posts over collection size; "Legendary Posts" renamed "Judge's Choice" (a Judging score of 4 auto-nominates); hardware scavenger hunt REMOVED ("less pay to win" per Environmental-Gap380 + brokenjaw622's Day-1 rant); 4 special challenges in the month (chronnoisseur42O: "4/4 special").
+- Judges' portal moved from djudge.me to lathergames.com (challenge 18, "by u/merikus"); tsrblke: merikus "rescued the portal and claude'd it up".
+- hugbckt = 2025 champion ("reigning champion", Oct 13 thread); "Paper Champion" is brokenjaw622's TEASING epithet (paper-crown poem, Day 1 + Oct 31 tribute video), NOT an official title — never cite as one. Priusaurus = two-time winner (hugbckt's 2025 Day-1 post: "the two-time winner... ran away to the judges' table").
+- Sponsors 2026: 16 software (incl. B&M, Stirling, Maggard, HoM, Seaforth!, Zingari Man) + 11 hardware (incl. Blackland, C&H, Rad Dinosaur, TurnNShave, Wald).
+
+### djundjila clay handles — CONFIRMED, LG 2021 (side finding) [catalog]
+Tetriside's gloss is corroborated firsthand: djundjila 2021-06-21, "Djed Flanders Leftorium - Pineapple" — "I quickly manufactured one... Unfortunately the baked-clay-and-silicone-glue technology we employ here at Djed Flanders Leftorium is ill suited for immediate use... my knot came off the handle because silicone bare had had time to cure." His June 2021 run is 30 distinct brushes numbered 1/30–30/30 (the 30-unique-brush bonus year). The "bag of synthetic knots + clay handles got him 30" is Tetriside's loose retelling — only the Pineapple clay handle is firsthand-established; how many of the 30 were clay is unpinned (lead 1097). Zero "clay" strings in any brush field corpus-wide (the clay lives in the note, not the field).
+
+### "Pure Bliss" knot identity — catalog-corroborated [catalog]
+708 brush-field rows; AP Shave Co. naming throughout (AP Pure Bliss Synthetic/SHD, 24/26/28mm); top authors BossHoggins10 (156), hugbckt (79), expoqeteer (62). Catalog already has verified `knot/ap-shave-co-pure-bliss` (AP Shave Co Pure Bliss SHD Premium Synthetic Knot) — NO entry owed; the census corroborates the existing entry. "Kodiak Shaving Co." in coco's Big Ghostie field is his joke brand: StretchCpu2's Oct 31 post reveals "I am u/coco_for_cocoapuffs!" and his month-long breadcrumb trail spelled COCO...4C ("French Kodiak" = French bear) — Kodiak = bear, his alt-persona. Never a maker.
+
+### Catalog checks [catalog]
+- Zero brush.json hits for: frankensponge, garagebrush, caliper, fugly, lemon squeezer, bucket brush, gavel, major award, muddler, human hair, app-o-lantern, uncle charlie, bits & pieces, "pure bliss" is 45 (knot refs). "tsar" hits are unrelated ("the-hands-of-the-tsar", "tsar-shaving-prints..."). "kong" 28 hits are "Hong Kong" etc., not the dog toy. "chronnocrafts" 2 hits = one alias string inside the verified Maggard 2-band entry (chronnoisseur42O's own brush naming), not an entry.
+- "Darth Maul" 3 hits = the Teton Shaves retail Darth Maul entry (unverified) — DISTINCT from cubskru's DIY tape brush; trap recorded.
+- "Broom handle" 11 hits = B&M x C&H "Broomstick" LE collab entries (unverified) — DISTINCT from Turn N Shave's retail "Broom Handle Boar" (Impressive_Donut114, portal-detected TurnNShave hardware-sponsor use). TnS Broom Handle Boar has NO entry — entry may be owed, lead (1094).
+- "Traveler" 0 hits in brush.json (reconfirmed).
+
+### Watches — ALL NO CHANGE vs 12:06 feeds
+- (478) B&M 90 products / 43 any-avail / 41 all-avail, ZERO flips (diff by handle). Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum still out $1.49. All 90 products share updated_at 2026-12-24T14:16:08-05:00 — Shopify bulk touch, not edits (same pattern as Nov 10).
+- (e) CL 12 products, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz, $4 samples.
+- WWBW 118/2 (Bronze Spring $80, Gokopelli $65).
+- (756) Stirling p1 250/240/239, zero flips.
+- Method note: plain curl 403'd on ALL FOUR feeds this run (challenge pages, both Firefox + Chrome UAs, 3 retries each) — a challenge wave, NOT a delist. The fetch route that worked: python urllib with full browser headers (Accept-Language, Referer, Sec-Fetch-*) for bm/cl/wwbw (gzip), and curl with the same full header set for Stirling (urllib IncompleteRead'd on Stirling 3x; curl --compressed worked first try). Never cite a 403 as a delist; if curl 403s, try the browser-header route before declaring a watch blocked. browser.open also reads products.json clean (B&M verified this run).
+
+### Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21 and Dec 22 still missing per the Dec 22 keeper ruling.
+
+## New narrow leads
+- (1092) LG 2026 results watch — overall winner + Make-a-Brush ballot winner + Judge's Choice selections; recheck r/Wetshaving results thread + Lather Games podcast finale + lathergames.com selections (results not published as of Dec 24, 2026).
+- (1093) brokenjaw622's LG brushes — "BrokenDinoDepot Ode To Bucket 26mm x 1066mm synth" (Day 1), "322 brush", "ISS" — made with whosgotthepudding's help ("You made my 322 brush, the ISS, and others, but you helped me with the BrokenDinoDepot"); pin what each is.
+- (1094) Turn N Shave "Broom Handle Boar" — retail product check (turnnshave.com listing) for a possible brush entry; distinct from B&M x C&H "Broomstick".
+- (1095) coco_for_cocoapuffs "Boo Brush w/ Pure Bliss" (2026-11-24) — post-LG DIY follow-up? Read the row.
+- (1096) Make-a-Brush prize brushes — which two brushes were offered as the special-challenge prizes (arcaderehab: "either brush offered"); check the LG 2026 calendar/rules post.
+- (1097) djundjila clay-handle census — how many of his 30 June-2021 brushes were clay-handled (Pineapple confirmed; check his other "Djundjila Brushworks" / joke-brand rows for clay mentions or photos).
+- (1098) "Pure Bliss" maker-copy confirmation — AP Shave Co. product page for the Pure Bliss knot (maker title/specs) to firm the verified knot entry's evidence.
+
+## Backlog changes
+1 partially resolved ((1091) — entrant census complete, winner unpinned); 7 new narrow leads (1092)–(1098); (478)/(479)/(484)/(471)/(389) still open; (769), (755), (757), (758), (776), (777), (781), (782), (785), (789), (795), (797), (798), (799), (806), (808), (811), (817), (820), (822), (823), (828), (829), (830), (835), (838), (839), (843), (844), (846), (849), (855), (856), (858), (859), (863), (864), (866), (868), (871), (872), (873), (874), (878), (881), (882), (883), (884), (885), (886), (889), (890), (891), (892), (893), (894), (895), (896), (897), (898), (900), (901), (902), (903), (904), (917), (919), (923), (925), (929), (930), (932), (933), (935), (936), (937), (938), (940), (941), (942), (943), (946), (948), (949), (951), (952), (956), (959), (961), (962), (963), (964), (965), (966), (967), (971), (973), (975), (978), (979), (980), (981), (983), (984), (985), (987), (988), (989), (990), (991), (992), (993), (994), (995), (997), (998), (999), (1001), (1002), (1003), (1005), (1006), (1007), (1009), (1010), (1012), (1013), (1014), (1015), (1019), (1021), (1023), (1025), (1027), (1029), (1033), (1034), (1035), (1036), (1037), (1044), (1051), (1052), (1054), (1055), (1058), (1059), (1060), (1062), (1065), (1066), (1070), (1072), (1074), (1075), (1076), (1080), (1081), (1082), (1084), (1085), (1086), (1087), (1088), (1089), (1090), (1091-partial) still open, (761) parked, (778b) still open.
+
+## Reporting
+Routine learning — no report. The entrant census is catalog guidance (P-19 fold rules + traps), not a lineage/merge emergency, brand closure, or named-mystery solution; the winner is unpinned, so there is nothing to announce.

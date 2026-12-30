@@ -1,0 +1,133 @@
+# Run 2026-12-27 ~19:06 CST — (1181) TFS "5.11" name meaning RESOLVED; (1183) FSZ AS review READ; watches
+Backlog (1181) — TFS "5.11" name meaning (new lead 17:06 run); (1183) — Forti
+Sensazioni AS page's single 5/5 review, content unread (new lead 17:06 run);
+standing watches (1155)/(478)/(e)/(756); (1165) La Barbería TFS stock watch.
+
+## (1181) RESOLVED — "5.11" = 5 November, Guy Fawkes Night [catalog]
+ESTABLISHED from the maker's own label artwork, read directly off the La Barbería
+product images (downloaded this run; files in this dir):
+- Soap tub image (4572-large_default/tfs-5-11-shaving-soap-150-ml.webp): Big Ben /
+  Houses of Parliament under fireworks, silhouetted men in bowler hats in the
+  foreground; "5.11" large centre; "T-671" under the TFS dragon logo at top;
+  rim text "SAPONE DA BARBA ARTIGIANALE ... FORMULATED WITH WALNUT BUTTER,
+  CASTOR OIL, RICE BRAN OIL AND CALAMINE. HANDMADE SHAVING SOAP"; "SAPONE BARBA
+  ARTIGIANALE / SHAVING SOAP / 150ml e 5oz".
+- AS bottle image (4573-large_default/tfs-511-aftershave-lotion-100-ml.webp):
+  same Parliament + fireworks + bowler-hat art; "5.11" centre; "T-671" under the
+  logo; "PROFUMO DOPOBARBA / A.S. PARFUM / 100ml e 3.4fl.oz".
+- The iconography is the canonical Guy Fawkes Night (Bonfire Night) scene:
+  fireworks over Parliament + bowler hats. In the Italian maker's day.month
+  format, "5.11" = 5 November. The May-11 reading has no supporting
+  iconography anywhere and is retired. The warm spicy pyramid (sweet orange /
+  anise / peach / apple / banana; jasmine / mint / caramel / green / cut grass /
+  violet / rose; cinnamon / amber / cedar / musk / saffron / vanilla /
+  patchouli) fits a bonfire-night theme.
+- NEW FACT — maker code "T-671" printed on BOTH 5.11 labels (soap + AS).
+  Domino's code is P-671 (same -671 family, different letter prefix; the
+  letter's meaning is unpinned — new lead 1185).
+- Routes exhausted before the label read: web search x6 (EN/IT, retailer +
+  forum + date hypotheses) returned only retailer listings, no explanation;
+  maker site tcheonfungsing.com DNS-dead and Wayback CDX shows exactly ONE
+  capture ever — homepage 2024-11-16, 540 bytes (placeholder), no product
+  pages; no founding month/day pinned anywhere (only year 1945), so the
+  founding-date hypothesis had no support; rasoigoodfellas/barbieriuniti
+  surface no 5.11 listing. Method note: retailer product images are a
+  first-class evidence route — the label art answered what six searches
+  could not.
+- Retailer treatment confirmed: La Barbería AS page "Features" lists
+  "Line: 5.11"; soap page "Product: 5.11 shaving soap"; soap title carries
+  the maker's own quotes: TFS "5.11" Shaving Soap. BU writes "5/11" — fold
+  rule (same product) stands. NEVER read "5.11" as the 5.11 Tactical brand.
+- Full INCIs pinned this run (new vs the 17:06 run's summaries):
+  - Soap (La Barbería p.1785, live): Aqua, Stearic Acid, Cocos Nucifera Oil,
+    Ricinus Communis Seed Oil, Parfum, Potassium Hydroxide, Juglans Regia
+    Seed Oil / Hydrogenated Vegetable Oil / Tocopherol (walnut butter),
+    Oryza Sativa Bran Oil, Calamine, Sodium Hydroxide, Coumarin, Pogostemon
+    Cablin Oil, Tetramethyl Acetyloctahydronaphthalenes (list truncated in
+    retailer copy: "Please check the packaging for the full ingredient list").
+  - AS (La Barbería p.1786, live): Alcohol Denat., Aqua (Water), Parfum
+    (Fragrance), Polysorbate 20, PEG-40 Hydrogenated Castor Oil, Menthol,
+    Dimethicone Copolyol, Tetrasodium EDTA, Coumarin, Pogostemon Cablin Oil,
+    Tetramethyl Acetyloctahydronaphthalenes, Vanillin.
+- Stock (live reads this run): soap €15.90 OUT OF STOCK (page: "available for
+  order"); AS €19.90 IN STOCK. (919) unchanged.
+
+## (1183) RESOLVED — FSZ AS single review READ [catalog]
+- The review text is NOT in the La Barbería product page HTML: raw HTML
+  (fsz_as_page.html, 157,439 bytes, fetched this run) has zero
+  productcomment/review-body content; the rating is rendered by an external
+  Revi.io widget. The page's JSON-LD gives aggregateRating 5/5, reviewCount 1
+  and sameAs https://revi.io/en/reviews-p/labarberiashopcom/1600.
+- Revi.io product page (read live this run): one 5/5 review, original in
+  Spanish: "Loción con un perfume muy agradable y nada empalagoso. Deja la
+  piel muy suave después del afeitado. Muy satisfecho con esta marca."
+  ("Lotion with a very pleasant fragrance, not at all cloying. Leaves the skin
+  very soft after shaving. Very satisfied with this brand.") No reviewer name
+  or date in the crawl ("Last review 1 week ago" on the shop profile).
+  Shop-wide: 479 reviews, 4.9/5, 477 verified via order invitations.
+- Catalog value: a real verified-buyer owner voice for the FSZ AS —
+  corroborates the (1178) CREATE (retail-live + owned). The review adds no
+  new scent facts beyond "very pleasant, not cloying". Method note: La
+  Barbería reviews live on Revi.io; the product page's JSON-LD sameAs is the
+  route to them.
+- FSZ AS page re-verified live: €15.50, in stock, EAN 8004214002487 in the URL
+  slug (corroborates the 17:06 EAN pin); JSON-LD gtin13 8004214002487, sku
+  TFS-FSZ.
+
+## Retailer-sloppiness note (from the TFS AS category page, live this run)
+La Barbería lists the SAME reference "01879" on three different AS products
+(Yolo AS, Domino AS, Pomeriggio AS) — refs are reused, never cite a bare
+01879 as identifying one product. (Mattino AS 01893 / Sera AS 01886 match
+their EAN suffixes; Yolo/Domino/Pomeriggio 01879 does not.)
+
+## (1165) La Barbería TFS stock watch [catalog]
+Brand page live read (2026-12-28 01:09 UTC crawl): 19 items. 5.11 soap out /
+AS in; FSZ soap + AS in; 80th AS in; Kathmandu AS in; Yolo kits (standard +
+Complete) in; Calypso soap + AS in; Stupefacente soap + AS in; Domino P-671
+AS in. 75th AS out of stock, €15.25 (ref 01923) — (925) still unpinned.
+
+## (1155) RECHECKED, still open [catalog]
+B&M .js re-sweep, 16 targets, 0 fails, none qty>0. Deltas vs 17:06:
+Leviathan aftershave balm seasonal −1 → −2; package protection Tier 2
+−1638 → −1640, Tier 4 −799 → −800 (Tier 3 unchanged −1153); Fougère
+Gothique soap −8 → −9; Seville soap −13 → −14. Orders keep landing against
+zero stock — live backorder flow. Method note: the inherited watchdiff and
+resweep scripts both carried stale hardcoded paths (c1176/c1178); both were
+re-pointed this run (OLD=c1178, NEW=c1181; baseline c1178 resweep json) and
+the first watchdiff run compared c1181 against itself — caught and re-run
+before recording. Fix-the-path note from 17:06 is now closed.
+
+## (1092) LG 2026 winner — NOT rechecked this run (checked 17:06, 2 h ago).
+(1175) RG Kathmandu AS — NOT rechecked this run.
+
+## Watches [catalog]
+(478) B&M 98/58/56, ZERO flips vs 17:06 (Spice splash out $24.99; Seville
+splash out $24.99; Seville balm in $21.99; Ubrique splash in $24.99; Dorco
+Prime Platinum (10) out $1.49; Lavanille sample in $3.99); shared updated_at
+2026-12-27T20:08:19-05:00 (another Shopify bulk touch). (e) CL 12 products,
+ZERO flips — same four TBD titles, all available:true, $70/2 oz. WWBW 118/2
+(Bronze Spring $80, Gokopelli $65), ZERO flips. (756) Stirling UNCHECKED —
+urllib IncompleteRead (0 bytes) + curl empty reply (52), Cloudflare wall,
+not a delist; last-good feed c1137 (250/240/238).
+
+## Sources used
+Web search x6 (5.11 soap/AS; IT "significato"; forum; rasoigoodfellas;
+founding-date; "5 November"/"May 11"); Wayback CDX (tcheonfungsing.com*,
+collapse=urlkey + 5.11 filter); live browser.open reads (La Barbería TFS
+brand page, TFS AS category page, FSZ AS p.1600, 5.11 AS p.1786, 5.11 soap
+p.1785 — all crawled 2026-12-28 01:09–01:10 UTC); Revi.io FSZ review page
+(read live); retailer product images downloaded + read (tfs_511_soap.webp,
+tfs_511_as.webp); live maker-store feeds via urllib+Firefox UA+Referer (B&M
+/ CL / WWBW products.json; Stirling bot-walled both transports); per-product
+.js re-sweep of all 16 B&M zero-stock-continue targets (curl -sSL).
+
+## Files in this dir
+c1181_tfs_511_2026-12-27_evidence.txt (this file); c1181_fetch_watches.py;
+c1181_watchdiff.py/.txt; c1181_bm_js_resweep_curl.py/.txt/.json;
+tfs_511_soap.webp; tfs_511_as.webp; fsz_as_page.html;
+watches/bm_products.json + cl_products.json + wwbw_products.json (+ .prev
+copies of the 17:06 feeds); no st_p1.json — Stirling fetch failed outright.
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21, 22, 23, and 24 still
+missing per the Dec 22 keeper ruling.

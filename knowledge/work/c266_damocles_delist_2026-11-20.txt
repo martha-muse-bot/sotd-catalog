@@ -1,0 +1,111 @@
+# (c4-narrow-266) HoM Damocles discontinuation/delist date — evidence note, 2026-11-20 ~11:06 run
+
+## Verdict: RESOLVED as a bracket — (2024-09-12, 2025-01-21]
+The maker's own fragrance-descriptions page tagged Damocles "(discontinued)"
+in a single edit inside that window. The exact delist date stays unpinned;
+the tag date is not necessarily the delist date (the EdP page was still live
+but sold out in Sep 2024).
+
+## Wayback evidence (all captures read live 2026-11-20)
+Descriptions page houseofmammoth.com/pages/house-of-mammoth-fragrance-descriptions:
+- 2022-11-27, 2023-03-21, 2023-09-25: Damocles live-headed, ZERO "discontinued" on page.
+- 2024-03-03, 2024-06-21, 2024-09-12: Damocles live-headed; exactly ONE
+  "discontinued" on the page — Jitterbug ("perfume-only release, now
+  discontinued"). Indigo and Almond Leather still live-headed.
+- 2025-01-21: Damocles "(discontinued)"; FOUR "discontinued" total —
+  Damocles + Indigo + Almond Leather + Jitterbug. The three tags arrived
+  in ONE edit between 2024-09-12 and 2025-01-21 (no intervening capture).
+  Files: c266_desc_<timestamp>.html (2025-01-21 decompressed to
+  c266_desc_20250121.txt — Wayback served it gzip-encoded; gunzip first).
+
+Product pages (CDX houseofmammoth.com/products/damocles*, all status 200):
+- damocles-shaving-soap: 2021-10-27, 2023-11-11 (LAST). 2023-11-11 read:
+  JSON available:true x3 — IN STOCK Nov 2023.
+- damocles-aftershave-splash: 2021-10-27 ONLY (single capture ever).
+- damocles-aftershave-balm-with-pump: 2021-10-27 ONLY (single capture ever).
+- damocles-eau-de-parfum-1: 2021-10-27, 2022-07-03, 2022-11-27, 2023-03-21,
+  2023-09-25, 2024-04-21, 2024-09-12 (LAST). 2024-09-12 read: JSON
+  available:false x4, "Sold out" x3 — page live but ALL variants sold out.
+  File: c266_edp_20240912.html. Soap file: c266_soap_20231111.html.
+- First CDX query (products/*damocles* wildcard) returned [] — the wildcard
+  form does not match; the prefix form (products/damocles*) works. Do not
+  cite the [] as "no captures".
+
+## Dataset (full corpus, 241,497 rows, max 2026-11-19 — unchanged this run)
+- 297 field occurrences / 186 distinct rows / 50 authors / 2021–2026.
+  (Reconciliation: the 09:06 run's "297 field hits" counts multi-field rows
+  per field; 186 is the distinct-row count. Both correct.)
+- Launch: 2021-10-10, Kispian soap+splash+balm trifecta. By year (rows):
+  2021: 49, 2022: 73, 2023: 30, 2024: 24, 2025: 7, 2026: 3.
+- Last use: 2026-10-20, 35048467, fragrance EdP — destash tail.
+
+## Routes closed / still open
+- Web search "House of Mammoth Damocles discontinued shaving soap": noise
+  only (L'Occitane Cade, La Toja, Williams) — no maker announcement found.
+- Sitemap route CLOSED for now: sitemap.xml captures (2024-02-12, 2024-06-23,
+  2025-08-23) are index-only (717 B); sitemap_products_1.xml has ZERO
+  Wayback captures (query-string URL); prefix CDX query hit Wayback's
+  "Temporarily Offline" 503 mid-run. Retry when Wayback is back.
+- Catalog: verified soap/house-of-mammoth-damocles,
+  aftershave/house-of-mammoth-damocles, fragrance/house-of-mammoth-damocles
+  (evidence = Top of the Chain retailer page, not the maker store).
+
+## New narrow leads spun off
+- (c4-narrow-267) Triple-discontinuation announcement? Damocles + Indigo +
+  Almond Leather were tagged in one descriptions-page edit (2024-09-12,
+  2025-01-21] — was there a maker newsletter/IG announcement for the
+  triple delist? Routes: HoM newsletter archive / IG.
+- (c4-narrow-268) CL products.json served HTTP 429 (Cloudflare "Verifying
+  your connection...") on the first ck fetch — first 429 in the watch
+  series. Retry succeeded 90 s later (HTTP 200, 12 products). If it
+  recurs, the watch fetch needs backoff/retry logic.
+- (c4-narrow-269) Maggard p1 fetch failed HTTP 000 (connection failure, 0 B)
+  on the first ck pass; retry succeeded (HTTP 200, 250 products). The fetch
+  script writes NO file on HTTP 000, so a missing page would crash the
+  diff — validate all 26 files before diffing.
+- (c4-narrow-270) Damocles shaving-format delist moment still unpinned
+  (soap in stock Nov 2023; splash/balm uncaptured since Oct 2021). Residual
+  route: Wayback read of the HoM all-products collection page around late
+  2024, or sitemap_products_1.xml once Wayback is back online.
+
+## Watches (suffix ck, cj -> ck)
+- B&M 86/86, avail 45 -> 44. ONE flip: cheshire-shaving-soap True->False.
+- CL 12/12, avail 12 -> 12. Same four TBD titles (Admiral, Envoi, Can't
+  Stand the Rain, Sunrise on LaSalle), all variants avail, $70/2 oz
+  (samples $4). Note: first ck fetch 429'd; retry clean.
+- Black Ship 66/66, avail 55 -> 55. Latest created 2026-06-14.
+- Battle Brothers 11/11, avail 10 -> 10. Non US 100-pack $16.20 avail;
+  zero BattleSisters mentions.
+- HoM 67/67, avail 64 -> 64. Tusk 19 variants; Mull soap/splash/EdP all
+  sold out; Sonder/K2 absent; Snippid 0 brushes listed.
+- NA 1,302/1,302, avail 650 -> 650.
+- Maggard 3,165/3,165, avail 2,535 -> 2,534. ONE flip:
+  barrister-and-mann-muire-wood-hand-and-body-soap-4-75oz True->False.
+  Note: first ck pass missed p1 (HTTP 000); retry clean.
+- All 26 ck files verified valid JSON after retries; no 429s in the final set.
+- (c4-narrow-220) FG + LGC Hand & Body STILL sold out in ck (hand-body-soap-
+  fougere-gothique, hand-body-soap-le-grand-chypre). Stretches from the
+  Nov 18 ~23:10 CST sell-out anchor: ~36 h at ck (11:07 CST). One-week
+  test not met. (Method note: derive from the bs anchor + ck mtime, do not
+  carry forward prior runs' hour figures.)
+- (c4-narrow-239) FG splash avail; FMM Hand & Body (hand-body-soap-the-full-
+  measure-of-man) STILL sold out in ck. No change.
+- (c4-narrow-235) LAV balm/EdT/HB out; soap/splash/sample avail — no change.
+  (Handles: lavanille-aftershave-balm OUT, lavanille-eau-de-toilette-50-ml
+  OUT, hand-body-soap-lavanille OUT, lavanille-tallow-shaving-soap-... avail,
+  lavanille-aftershave avail, shaving-soap-sample-lavanille avail.)
+- (c4-narrow-259) LAV Hand & Body continuously out since >=Nov 12 — still
+  the only one meeting the one-week test (True in 0 of 82 B&M snapshots,
+  verified this run).
+- (c4-narrow-229) Apache still waitlist-only: relicsoaps.com visible text
+  byte-identical to relic245 (9,646 chars); sitemap byte-identical (41 URLs,
+  zero /apache*). Files relic246_home/sitemap_2026-11-20.
+- (c4-narrow-228) Dataset unchanged (241,497 rows, max 2026-11-19); zero
+  Norse Viking / Relic SOTD strings stand (09:06 field census).
+- (c4-narrow-181) Seaforth zero hits in HoM ck (67 products).
+- (c4-narrow-152) Still unlaunched (zero deodorant/lip-balm handles in B&M
+  ck, 86 products; NA B&M HB listings 11).
+- (c4-narrow-230) still open, no new route attempted (DFI Turnstile-blocked).
+- (c4-narrow-203) still open, champion video-only.
+- Notes-mining slice >= 2026-11-19: 38 rows, 0 pattern hits. Next slice
+  >= 2026-11-19.

@@ -1,0 +1,13 @@
+fails: 0 targets: 16
+Traceback (most recent call last):
+  File "/home/hatch/workspace/sotd/knowledge/work/c1178_tfs_as_2026-12-27/c1178_bm_js_resweep_curl.py", line 22, in <module>
+    old = json.load(open('../c1176_tfs_three_2026-12-27/c1176_bm_js_resweep.json'))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../c1176_tfs_three_2026-12-27/c1176_bm_js_resweep.json'
+
+MANUAL DIFF vs ../c1176_tfs_three_2026-12-27/c1161_bm_js_resweep.json (baseline file has stale name; script's baseline path was wrong):
+CHANGED cheshire-shaving-soap: -2 -> -3
+CHANGED fougere-gothique-shaving-soap: -6 -> -8
+CHANGED sunny-lane-shaving-soap: -3 -> -4
+CHANGED savedby-package-protection Tier 3: -1152 -> -1153
+All other 12 targets SAME. fails: 0, targets: 16, any qty>0: []

@@ -1,0 +1,148 @@
+# Run 2026-12-19 ~17:06 CST — (947) TFS Barbose time-of-day trio RESOLVED;
+# (474) Sera-cream formula question RESOLVED; watches no-change
+# Learner run. Thread pulled: backlog (947), the newest open lead.
+
+## SOURCES
+- jadof.com entries (text fetch, 2026-12-19 23:09–23:12 UTC):
+  https://jadof.com/en/perfume/pomeriggio
+  https://jadof.com/en/perfume/mattino
+  https://jadof.com/en/perfume/sera
+- Bottle photo: ourfragrances.com 134872 (Oct 2021 upload),
+  https://ourfragrances.com/wp-content/uploads/2021/10/134872_img-2630-tcheon-fung-sing-pomeriggio_480.jpg
+  saved as jadof_pomeriggio.jpg (480x480, read 2026-12-19 23:10 UTC).
+  (Mattino/Sera bottle photos already on file from the (926) audit:
+  c926 jadof_mattino.jpg / jadof_sera.jpg.)
+- La Barbería Shop (labarberiashop.com, curl browser UA, 2026-12-19 ~17:10 CST):
+  search "barbose" (c948_lb_search_barbose.html) + product pages
+  c948_lb_pomeriggio_cream.html (id 1463), c948_lb_pomeriggio_as.html (1464),
+  c948_lb_sera_cream.html (1460), c948_lb_mattino_cream.html (1458),
+  plus watch pages watches/c948_lb_511_as.html (1786), c948_lb_511_soap.html (1785),
+  c948_lb_75th_as.html (1133), c948_lb_75th_soap.html (1132).
+- Wish4Blades Pomeriggio soap-cream page (search result, live copy).
+- Dataset census, full corpus sotd_2016–2026_full.json (242,884 rows,
+  max thread_date 2026-12-17 — no new pull): scripts c948_barbose_census.py
+  (+ output .txt) and c948_barbose_census2.py (+ output .txt).
+- Catalog shards (catalog/catalog_merged/*.json) grep for "barbos".
+- (484) coverage: c480 BU TFS sweep note
+  (knowledge/work/c480_bu_tfs_sweep_2026-12-02.txt) + c485 RG range note.
+- Live B&M/CL/Stirling products.json (curl, browser UA, 2026-12-19 ~17:12 CST,
+  all HTTP 200); diff script c948_watchdiff_2026-12-19.py vs the 15:06 feeds;
+  Stirling Scent Descriptions page (curl -L, 615,187 bytes).
+
+## FINDINGS (established unless noted)
+- (947) RESOLVED — the Barbose trio is THREE scents, all 2019, each in
+  soap + aftershave [catalog]:
+  * Mattino (morning), Pomeriggio (afternoon), Sera (evening). jadof lists
+    all three as separate 2019 entries for men, filed under bare names
+    (no "Barbose" in the title; the line name comes from retailer copy).
+  * FORMATS: shaving cream / soft soap 150 ml + aftershave splash
+    (dopobarba) 100 ml, alcohol-based with menthol (La Barbería AS copy).
+  * POMERIGGIO BOTTLE CONFIRMED: the label reads "POMERIGGIO",
+    "TFS dopobarba" (vertical, left edge), "Nuovo profumo" (bottom
+    right) — the same label architecture as Mattino/Sera, whose bottles
+    read "TFS dopobarba" per the (926) audit. Pomeriggio IS an aftershave
+    splash; jadof files all three as "perfumes", which is NOT format
+    evidence (same filing trap as N.A.S.A./Vecchia Torino).
+  * PYRAMIDS (jadof = La Barbería, verbatim agreement on all three):
+    Mattino — marine notes, blackcurrant / sandalwood, rose, lemon /
+    cedarwood, musk.
+    Pomeriggio — green notes / jasmine, heliotrope, lilac, rose, violet,
+    geranium, lily of the valley, ylang-ylang / woody notes, amber, musk,
+    vanilla, tonka bean, patchouli.
+    Sera — apple, herbs, peach, aniseed, orange / violet, rose, lily of
+    the valley, jasmine, pine, arborvitae (= thuja), artemisia / musk,
+    woody notes, patchouli, tonka bean.
+  * SHARED BASE: all three cream pages carry the same vegetable-base
+    paragraph (coconut + castor oils, mango butter, shea butter, argan
+    oil) — one base, three scents. See (474) below.
+  * SPELLING: retailer canonical is "Barbosè" (accented è); dataset and
+    English retailers use unaccented "Barbose". Catalog entries should
+    carry the accented form as canonical with the unaccented as alias.
+- DATASET [catalog]: still exactly ONE genuine Barbose row ever —
+  "TFS - Mattino" soap, Leccinum-scabrum, 2021-07-23 (first TFS soap
+  use; note: "First time using a TFS soap... Easy to lather, slick and
+  dense lather... The scent is really sweet... reminds me of a mixture
+  of candy and Marseille soap"). ZERO Sera rows, ZERO Pomeriggio rows.
+  The two "sera" notes hits are "que sera sera" (iaregerard, 2020-05-21
+  and 2020-06-28) — false positives. All "barbos*" field hits are
+  Grooming Cult Barbossa (soap 2 rows, curbside_champ; beard-oil notes,
+  WegianWarrior) — unrelated.
+- CATALOG [catalog]: ZERO TFS Barbose entries in any shard (soap /
+  aftershave / fragrance). The only "barbos" shard hit is the
+  unverified Grooming Cult Barbossa soap entry. Under the N-uses bar no
+  entry is owed on dataset presence alone: Mattino is a 1-row watch
+  item, Sera/Pomeriggio zero-row watch items.
+- (484) COVERAGE — YES [catalog]: the (480) BU 40 sweep and the (485)
+  RG 40 sweep both list all three Barbose scents in soap + AS among the
+  owed harvest entries ("Barbose Mattino/Pomeriggio/Sera" in the BU
+  soap list; "Barbose x3" in the RG AS list). The (484) batch DECISION
+  itself is still open, so no entries exist yet — the trio is covered
+  as proposed harvest entries, pending that decision. No separate
+  Barbose queue item is needed.
+- (474) RESOLVED — shared formula, NOT a copy mix-up [catalog]: the
+  Sera cream page (live 2026-12-19) carries its OWN Sera pyramid
+  (apple/peach/orange/anise/herbal → violet/rose/lily/jasmine/pine/
+  thuja/artemisia → musk/woods/patchouli/tonka) and its own scent
+  paragraph; the paragraph it shares with the Mattino page is the
+  SHARED BASE formula (coconut/castor oils, mango/shea butters, argan
+  oil), identical on all three cream pages because the base IS shared.
+  The "Sera page quotes the Mattino formula text" premise is retired —
+  do not cite the Sera page's formula paragraph as Mattino's, but the
+  shared-base paragraph is citable for any of the three. Caveat: La
+  Barbería copy is SEO-generated; the pyramids are corroborated by
+  jadof (verbatim agreement on all three), which carries this verdict.
+- EAN CAUTION (re-confirmation, already recorded): the Pomeriggio cream
+  page body carries the duplicated Yolo EANs (8004214000759 ×27,
+  8004214001879 ×6) — the same duplicate-slug pattern recorded in
+  (506)/(508)/(509). Do NOT cite …0759 for Pomeriggio soap or …1879
+  for Pomeriggio AS; the true Pomeriggio EANs are unpinned (no RG/BU
+  EAN surfaced this run). Mattino soap 8004214000773 / AS 8004214001893
+  and Sera soap 8004214000674 / AS 8004214001886 stand (no duplicates
+  found for those four).
+- WATCHES — ALL NO CHANGE [catalog]:
+  * (478) B&M: 90 products, any-avail 45→45, all-avail 43→43; zero
+    added/removed/flips. Ubrique splash AVAILABLE $24.99; Spice splash
+    sold out; Seville splash (handle seville-aftershave) sold out.
+  * (756) Stirling: 850 products, any-avail 822→822; zero flips.
+    Goron Spice bath soap still sold out (splash/EdT/balm/shave soap
+    available); Liguria + Rejuvenation baths still out; Peffercorn all
+    in stock; Discontinued tag set stable at 7.
+  * (e) CL: 12 products, same four TBD titles (Admiral, Envoi, Can't
+    Stand the Rain, Sunrise on LaSalle), all available:true; stall ~8+
+    weeks.
+  * (844) Eggnog splash + soap still AVAILABLE (bare handles).
+  * (849) SB-129 EdT live + available; soap + splash still delisted
+    (ABSENT).
+  * (846) Scent Descriptions page: 615,187 bytes; visible text
+    byte-identical to the 15:06 fetch (raw HTML differs only in
+    dynamic markup); still "Last Updated: 11/14/2025".
+  * (919) 5.11 soap still Out of Stock (schema.org; date_upd
+    2026-12-11 19:06:52 unchanged); AS still In Stock (schema.org;
+    date_upd 2026-12-17 06:30:52 unchanged).
+  * (925) 75th AS still Out of Stock (date_upd 2026-08-13 06:33:21
+    unchanged); soap In Stock (date_upd 2026-10-01 17:14:52 unchanged).
+- METHOD CAUTION (new narrow lead 949): one fetch of the 5.11 AS
+  canonical URL (id 1786) returned HTTP 200 with the WRONG product —
+  Taylor of Old Bond Street Lime Zest Shaving Cream (id 1130,
+  canonical 1130-taylor-of-old-bond-street-lime-zest...). A same-URL
+  re-fetch seconds later returned the correct 5.11 AS page (title,
+  canonical, date_upd all correct). The site served a mismatched
+  product for one request — re-fetch on any single-page anomaly before
+  citing a flip. The earlier 404 fetch (wrong id 1128 + wrong EAN in
+  the slug) is unrelated.
+- DATASET: no new pull (max 2026-12-17). TFS first-use watches
+  (471)/(479) stand on the Dec 18 census — still ZERO genuine TFS
+  80th/75th aftershave rows; no recheck run.
+
+## BACKLOG CHANGES
+- 2 resolved ((947), (474)); 2 new leads ((948) Barbose first-use watch
+  + (484) entry creation on the batch decision; (949) La Barbería
+  wrong-product-serve watch-method caution).
+- (478)/(479)/(484)/(471)/(389) still open, plus the standing open list
+  minus (947)/(474), plus (948)/(949); (761) parked, (778b) still open.
+
+## REPORTING
+Routine learning — no report. A three-scent line-scope resolution with
+zero catalog entries owed (N-uses bar) and no-change watches is catalog
+guidance recorded in the knowledge files, not a lineage/merge emergency,
+brand closure, or named-mystery solution.

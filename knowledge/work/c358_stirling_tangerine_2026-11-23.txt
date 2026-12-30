@@ -1,0 +1,169 @@
+# (c4-narrow-358) Stirling Tangerine — evidence note, 2026-11-23 ~19:06–20:00 CST
+
+## Question
+Stirling Tangerine: verified entries exist, but the scent is absent from the
+current maker catalog. Pin the delist bracket; flag the duplicate verified
+entries (aftershave + soap pairs).
+
+## Maker side — ABSENT (live 2026-11-23)
+- stirlingsoap.com/products.json p1–p6, 823 products, all HTTP 200:
+  ZERO 'tangerine' in title/handle/tags/body except ONE tag hit —
+  'Citron - Heel & Palm Balm' (handle citron-heel-palm-balm, available:true).
+  Saved: knowledge/work/c358/stirling_p1.json … p6.json.
+- Stirling collections.json (62 collections, live): NO retired/discontinued
+  collection — delisted products simply vanish from the store.
+- Control: 12 Executive Man handles present; Hipster/Scarn/West Indies Lime/
+  Barbershop/Sharp Dressed Man/Baker Street all present — the catalog read
+  is complete, not a pagination miss.
+
+## Retailer side — ABSENT at all three checked
+- Maggard Razors products.json p1–p14, 3,151 products: ZERO 'tangerine' in
+  title/handle. (Saved /tmp/c358/maggard_p*.json; not copied to work/ —
+  the zero is the finding, the files are re-fetchable.)
+- Top of the Chain (topofthechain.ca) products.json p1–p4, 1,000 products:
+  ZERO 'tangerine'.
+- TryThatSoap collection 2335 (the TTS links in the 2021 strings):
+  UNREADABLE — TTS cert still broken (curl 000), same standing issue (260).
+
+## Wayback — BLOCKED / INCONCLUSIVE this run (do not cite as absence)
+- CDX stirlingsoap.com/*tangerine* : 503 "Temporarily Offline" (attempt 1),
+  connection 000 (attempt 2 retry), then HTTP 200 with clean `[]` (attempt 3).
+  The clean [] is UNRELIABLE while the service flaps — same run returned
+  503/000 on sibling queries.
+- Availability API (archive.org/wayback/available): returns valid JSON but
+  EMPTY snapshots even for the CONTROL URL (the Ben Franklin tonic page,
+  which definitely existed and is linked from B&B 657878) — endpoint
+  degraded; proves nothing about any Tangerine URL.
+- Guessed handles tested (all empty): products/tangerine-shaving-soap,
+  products/tangerine, collections/shave-soap/products/tangerine-shaving-soap.
+
+## Dataset census (241,610 rows, max thread_date 2026-11-22)
+- Soap: 61 rows / 8 authors. 2021: 47 | 2022: 8 | 2023: 4 | 2024: 1 | 2026: 1.
+  First 2021-01-21 (seventiesfro), last 2026-03-16 (geneaut, "Stirling
+  Tangerine", no purchase language — destash-shaped).
+- Aftershave: 43 rows / 7 authors. 2021: 5 | 2022: 10 | 2023: 15 | 2024: 5 |
+  2025: 8. First 2021-01-23 (BourbonInExile, TTS link), last 2025-06-20
+  (glink48). All 8 2025 rows are glink48 "Stirling - Tangerine" (his notes
+  are boilerplate; no purchase language) — single-author destash tail.
+- Composite strings: seventiesfro 2022-08-12 + 2022-09-17 rows pair
+  "Stirling Soap Co. - Tangerine - Aftershave" with Orange Chill toner
+  (P-25 composite — the Tangerine half still counts as a use).
+- No 2016–2020 strings at all, despite a ~2015 launch (see lineage below).
+
+## Lineage — Vanilla Tangerine → Tangerine (ESTABLISHED)
+- B&B Stirling Syndicate p.321, post #6,406 (~Jul 2015, page context:
+  passaround-box round one, #6,404 "Last edited: Jul 17, 2015"):
+  "It smells good Yellowv, it was made in order to replace the vanilla
+  tangerine so Rod made a batch... not a very strong scent which is ok
+  w/ me. Tangerine comes out most, slight musk and vanilla..."
+  Read live 2026-11-23 (browser.open, page crawled 2026-11-24 01:13 UTC).
+- Vanilla Tangerine is the older scent (B&B p.95/p.168, Apr 2014-era posts:
+  "a favorite of mine", "Nice, addictive smell"; also in the 2014
+  preference lists). Plain Tangerine = Rod's replacement batch, ~Jul 2015.
+- Vanilla Tangerine dataset strings: ZERO (full-corpus census) — no catalog
+  entry owed on dataset evidence; B&B firsthand establishes existence only.
+  No Vanilla Tangerine in the current Stirling catalog either.
+- OPEN QUESTION (c4-narrow-361): 2015 launch vs 2021 burst — if Tangerine
+  was a standard scent from Jul 2015, why zero SOTD strings 2016–2020 and
+  then 47 soap rows in 2021? Hypotheses: (a) the 2015 batch was a one-off
+  that sold out and the scent returned ~late 2020/early 2021; (b) it was
+  live but unused by SOTD posters for five years (weak — Stirling scents
+  with live listings do show up). TTS collection 2335 existed by
+  2021-01-23 (first TTS-link string). B&B p.763 post "I just took delivery
+  on Tangerine" (last edited Sep 18, 2021) confirms it was buyable Sep 2021.
+
+## Delist bracket (best available — LEAD-grade, not established)
+- LIVE Sep 2021 (B&B delivery post, Sep 18, 2021) → ABSENT Nov 2026 at
+  maker + Maggard + Top of the Chain.
+- Dataset usage collapses after 2022; 2023–2026 tail is single-author
+  destash with no purchase language. Modal guess: delisted 2022–2023.
+- Exact date unpinned; Wayback route is the remaining one (c4-narrow-360).
+- Stirling retires scents WITHOUT announcement as a rule: Ben Franklin
+  (B&B 657878, ~2024: "I went to look for this product on Stirling's
+  website and it's not listed") and Satsuma (January announcement + flash
+  sale is the exception — B&B 666785: "Stirling announced in January that
+  Satsuma was being discontinued", then "vaulted for at least this year").
+  No Tangerine retirement announcement found in two search rounds.
+
+## Duplicate verified entries — CONFIRMED, merge design [catalog]
+Live state in catalog_merged (shards dated 2026-11-23 20:15):
+- soap/stirling-soap-co-tangerine — VERIFIED, product "Tangerine", 6 uses /
+  3 authors / 2022, alias = TTS soap link. Evidence: PHOTO (imgur mAVYU2c,
+  tub reads "Stirling Soap Co. — Tangerine — Small Batch Artisan Shave
+  Soap") + 3 SOTD posts. KEEP as canonical.
+- soap/stirling-soap-co-stirling-tangerine — VERIFIED, product "Stirling
+  Tangerine", 4 uses / 3 authors / 2022, 2024, 2026, aliases "Stirling
+  Tangerine" + "Stirling - Tangerine". Evidence: set-cross-validation via
+  aftershave/stirling-soap-co-tangerine only. MERGE INTO the canonical;
+  carry both aliases.
+- aftershave/stirling-soap-co-tangerine — VERIFIED, product "Tangerine",
+  3 uses / 2 authors / 2022, 2024, aliases = TTS aftershave link +
+  "Stirling Soap Co - Tangerine - Splash" + "Stirling - Tangerine".
+  Evidence: set-cross-validation via soap sibling (photo). KEEP canonical.
+- aftershave/stirling-soap-co-stirling-tangerine — VERIFIED, product
+  "Stirling Tangerine", 5 uses / 1 author (all whosgotthepudding, 2022),
+  alias "Stirling Tangerine Aftershave". Evidence: set-cross-validation
+  via soap/stirling-soap-co-tangerine only. MERGE INTO the canonical;
+  carry the alias.
+- unverified/aftershave/stirling-tangerine-aftershave-and-billy-jealousy-tangerine-beard-oil
+  — 1 use / 1 author / 2022 (whosgotthepudding). P-25 composite: fold the
+  Tangerine half to the canonical aftershave entry; the Billy Jealousy
+  Tangerine Beard Oil half is a beard product, no shaving entry owed.
+- The set_siblings unverified clusters (unverified/aftershave/stirling-
+  tangerine, unverified/soap/stirling-tangerine, unverified/aftershave/
+  stirling-soap-co-tangerine-splash, unverified/soap/stirling-soap-co-
+  tangerine-soap, unverified/aftershave/stirling-soap-co-tangerine-
+  aftershave) NO LONGER EXIST in the merged shards — already merged/
+  retired by validators before this run.
+- "Stirling - Tangerine" is a GENUINE Stirling string (unlike (357)'s
+  'Stirling - Olympus' misattribution): Tangerine IS a Stirling scent, and
+  the alias already sits on the canonical aftershave entry + the soap
+  duplicate. After the merge it must live on exactly one entry per
+  category. The "Stirling - X" poster pattern (maker token + scent) is
+  confirmed real here — cf. glink48's 'Stirling - Executive Man' rows.
+- Attestation-count note: the five entries' attestation uses sum to 18,
+  vs the 104 dataset rows — most rows route via the TTS-link strings and
+  bare "Stirling Tangerine" strings the matcher counts elsewhere; the
+  merge does not change row attribution, it removes the duplicate entry
+  pair.
+
+## Spin-off: Ben Franklin (c4-narrow-362)
+- Same Stirling products.json read: "Ben Franklin Witch Hazel & Aloe"
+  (ben-franklin-witch-hazel-aloe) is LIVE, available:true, 2 variants —
+  the B&B 657878 reviewer's ~2024 claim ("not listed... discontinued")
+  is WRONG for the tonic (or it was a temporary delist / missed
+  collection — the tonic lives under Witch Hazel & Aloe, not Aftershave
+  Splash). BUT no Ben Franklin shave soap or bath soap product exists in
+  the 823 — the SOAP is delisted while the tonic lives.
+- Dataset Ben Franklin: soap 2016: 9, 2017: 13, 2018: 2, 2019: 1, 2020: 7,
+  2021: 14, 2022: 5, 2023: 14, 2024: 1, 2026: 7; aftershave 2016–2026
+  with 13 rows in 2022 and 13 in 2026. The 2026 soap rows (7) are destash
+  of a delisted soap; the 2026 aftershave rows may be the live tonic.
+  Delist bracket for the soap: unpinned — needs the same Wayback route.
+
+## Black Ship endgame watch (c4-narrow-359) — RECHECKED, NO CHANGE
+- blackshipgroomingco.com/products.json live 2026-11-23: 60 products /
+  51 available, latest created_at 2026-06-12T01:00:56-04:00 — identical
+  to the 17:06 run (60/51, latest 2026-06-12). One "Final" item remains:
+  'Black 32lber Cannon Handle Only – Final Inventory', available:true.
+  Saved: knowledge/work/c358/blackship.json.
+- No core-range delisting yet; the endgame watch continues.
+
+## Dataset count
+- Recount 241,610 rows (per-file 9544/17488/15441/22045/29267/31542/28304/
+  25028/23206/22135/17610), max thread_date 2026-11-22 — reproduces the
+  17:06 run's count, NOT the 15:06 run's 242,020. Notes-mining slice ≥
+  2026-11-22: nothing new to mine (no new rows since the 11:06 run).
+
+## Sources
+- stirlingsoap.com/products.json p1–p6 + collections.json (live 2026-11-23)
+- maggardrazors.com/products.json p1–p14 (3,151 products, live 2026-11-23)
+- topofthechain.ca/products.json p1–p4 (1,000 products, live 2026-11-23)
+- blackshipgroomingco.com/products.json (live 2026-11-23)
+- B&B Stirling Syndicate p.321 #6,406 (browser.open live read); p.763
+  (Sep 18, 2021 delivery post); p.95/p.168 (Vanilla Tangerine, 2014-era)
+- B&B 657878 (Ben Franklin tonic review); B&B 666785 (Glacial Satsuma)
+- Dataset censuses: Stirling Tangerine soap/aftershave (241,610 rows);
+  Vanilla Tangerine (0 strings); Ben Franklin soap/aftershave by year
+- catalog_merged soap.json + aftershave.json (shards 2026-11-23 20:15)
+- Wayback CDX ×3 + availability API ×4 (all inconclusive/degraded)

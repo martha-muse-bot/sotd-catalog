@@ -1,0 +1,780 @@
+distinct normalized cream-alias forms: 223
+dataset files: 11
+dataset rows: 241459
+
+== soap-form entries whose cream aliases match REAL poster soap-field strings ==
+
+soap/proraso-sandalwood-red | 1020 matching strings
+    ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+    ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+    ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+    ('2016-06-08', 'vigilantesd', 'Proraso Sandalwood cream')
+
+soap/proraso-menthol-and-eucalyptus-green | 550 matching strings
+    ('2016-07-17', 'SeaFlyCO', 'Proraso green cream')
+    ('2016-07-17', 'SeaFlyCO', 'Proraso green cream')
+    ('2017-02-14', 'EverybodyCalmD0wn', 'Proraso green cream')
+    ('2017-02-14', 'EverybodyCalmD0wn', 'Proraso green cream')
+
+soap/west-coast-shaving-grapefroot | 384 matching strings
+    ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+    ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+    ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+    ('2019-08-02', 'ChangoBat', '[West Coast Shaving - Grapefroot - Cream](https://trythatsoap.com/collection/1412/?product_type=cream)')
+
+soap/palmolive-classic-shaving-stick | 373 matching strings
+    ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+    ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+    ('2017-12-14', 'handoverthecoffee', 'Palmolive classic cream')
+    ('2018-06-17', 'mkrher', 'Palmolive Classic Shaving Cream')
+
+soap/caties-bubbles-blugere | 356 matching strings
+    ('2019-09-24', 'verdadkc', "Catie's Bubbles Blugere")
+    ('2019-11-02', 'verdadkc', "Catie's Bubbles Blugere")
+    ('2021-09-25', 'jeffm54321', "[Catie's Bubbles - Blugère - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)")
+    ('2021-09-25', 'jeffm54321', "[Catie's Bubbles - Blugère - Cream](https://trythatsoap.com/collection/1463/?product_type=cream)")
+
+soap/taylor-of-old-bond-street-royal-forest | 256 matching strings
+    ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+    ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+    ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+    ('2020-06-04', 'MountainForest', 'Taylor of Old Bond Street - Royal Forest - Cream')
+
+soap/gillette-pure | 224 matching strings
+    ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+    ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+    ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+    ('2020-06-04', 'rainbow_65', 'Gillette Pure Cream')
+
+soap/cella-buongiorno-al-sandalo | 146 matching strings
+    ('2024-04-01', '35048467', 'Cella - Buongiorno al Sandalo - Cream')
+    ('2024-04-01', '35048467', 'Cella - Buongiorno al Sandalo - Cream')
+    ('2024-04-01', 'J33pGuy13', 'Cella - Buongiorno al Sandalo - Cream')
+    ('2024-04-01', 'J33pGuy13', 'Cella - Buongiorno al Sandalo - Cream')
+
+soap/taylor-of-old-bond-street-grapefruit | 144 matching strings
+    ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+    ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+    ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+    ('2021-09-29', 'gotham77', 'TOBS Grapefruit shaving cream')
+
+soap/caties-bubbles-322 | 132 matching strings
+    ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+    ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+    ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+    ('2018-05-17', 'jburdek', "[Catie's Bubbles - 322 - Cream](https://trythatsoap.com/collection/817/?product_type=cream)")
+
+soap/declaration-grooming-albizia | 132 matching strings
+    ('2019-07-07', 'jeffm54321', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+    ('2019-07-07', 'jeffm54321', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+    ('2019-07-14', 'steelersroc86', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+    ('2019-07-14', 'steelersroc86', '[Declaration Grooming - Albizia - Cream](https://trythatsoap.com/collection/1244/?product_type=cream)')
+
+soap/d-r-harris-arlington | 114 matching strings
+    ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+    ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+    ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+    ('2017-10-04', 'Nusquam-Humanitus', 'D.R. Harris - Arlington (cream)')
+
+soap/nivea-sensitive-post-shave-balm | 95 matching strings
+    ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+    ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+    ('2017-05-09', 'aspirinlol', 'NIVEA Sensitive Shaving Cream')
+    ('2019-09-20', 'jgraybill', 'Nivea Sensitive Shave Cream')
+
+soap/ach-brito-lavanda | 90 matching strings
+    ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+    ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+    ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+    ('2022-04-06', 'Degensfromupcountry', 'Ach Brito Lavanda - cream')
+
+soap/old-spice-original | 88 matching strings
+    ('2018-01-08', '97runner', 'Old Spice Original cream')
+    ('2018-01-08', '97runner', 'Old Spice Original cream')
+    ('2018-01-11', 'Yeysing', 'Old Spice Original cream')
+    ('2018-01-11', 'Yeysing', 'Old Spice Original cream')
+
+soap/d-r-harris-windsor | 78 matching strings
+    ('2020-03-30', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+    ('2020-03-30', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+    ('2020-03-31', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+    ('2020-03-31', 'ischiapp', '..... D.R. Harris “Windsor” Shaving Cream')
+
+soap/elvado-lake-of-the-woods | 76 matching strings
+    ('2017-06-05', 'Vrain_19', 'Elvado Lake of the Woods')
+    ('2017-06-05', 'Vrain_19', 'Elvado Lake of the Woods')
+    ('2017-06-20', 'Vrain_19', 'Elvado Lake of the Woods')
+    ('2017-06-20', 'Vrain_19', 'Elvado Lake of the Woods')
+
+soap/maurer-and-wirtz-tabac-original | 75 matching strings
+    ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+    ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+    ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+    ('2020-06-21', 'Zosomeone', 'Tabac Shaving Cream')
+
+soap/the-holy-black-gunpowder-spice | 72 matching strings
+    ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+    ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+    ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+    ('2018-02-17', 'reguyw_nothingtolose', 'The Holy Black-Gunpowder & Spice Cream')
+
+soap/taylor-of-old-bond-street-lavender | 66 matching strings
+    ('2020-06-04', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+    ('2020-06-04', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+    ('2020-08-01', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+    ('2020-08-01', 'rocketk455', '[Taylor of Old Bond Street - Lavender - Cream](https://trythatsoap.com/collection/490/?product_type=cream)')
+
+soap/sir-irisch-moos-sir-irisch-moos | 64 matching strings
+    ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+    ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+    ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+    ('2023-11-07', 'jwoods23', 'Mäurer & Wirtz SIR Irisch Moos Cream')
+
+soap/wet-shaving-products-olympus | 54 matching strings
+    ('2024-04-16', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-16', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-18', 'jrhunter25', 'WSP Olympus Shave Cream')
+    ('2024-04-18', 'jrhunter25', 'WSP Olympus Shave Cream')
+
+soap/catie-s-bubbles-dirty-prose | 50 matching strings
+    ('2018-10-12', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+    ('2018-10-12', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+    ('2018-11-07', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+    ('2018-11-07', 'ChangoBat', '[Catie&#39;s Bubbles - Dirty Prose - Cream](https://trythatsoap.com/collection/1032/?product_type=cream)')
+
+soap/geo-f-trumper-limes | 50 matching strings
+    ('2019-07-14', '35048467', 'Geo. F. Trumper - Limes - Cream')
+    ('2019-07-14', '35048467', 'Geo. F. Trumper - Limes - Cream')
+    ('2020-06-04', 'Tetriside', 'Geo F. Trumpers - Limes - Shave Cream')
+    ('2020-06-04', 'Tetriside', 'Geo F. Trumpers - Limes - Shave Cream')
+
+soap/catie-s-bubbles-dusk | 48 matching strings
+    ('2019-12-03', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+    ('2019-12-03', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+    ('2019-12-05', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+    ('2019-12-05', 'VisceralWatch', '[Catie&#39;s Bubbles - Dusk - Cream](https://trythatsoap.com/collection/1466/?product_type=cream)')
+
+soap/taylor-of-old-bond-street-jermyn-street | 45 matching strings
+    ('2016-06-18', 'ACMEanvils', 'Taylor of Old Bond Street -Jermyn Street cream')
+    ('2016-06-18', 'ACMEanvils', 'Taylor of Old Bond Street -Jermyn Street cream')
+    ('2017-04-04', 'kentishman', 'TOOBS Jermyn Street Shaving Cream')
+    ('2017-04-04', 'kentishman', 'TOOBS Jermyn Street Shaving Cream')
+
+soap/caties-bubbles-menage-a-lavande | 44 matching strings
+    ('2019-09-24', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+    ('2019-09-24', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+    ('2020-06-22', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+    ('2020-06-22', 'relided', "[Catie's Bubbles - Menage a Lavande - Cream](https://trythatsoap.com/collection/1501/?product_type=cream)")
+
+soap/taylor-of-old-bond-street-cedarwood | 43 matching strings
+    ('2016-10-30', 'mpontiff', 'TOBS Cedarwood Cream')
+    ('2016-10-30', 'mpontiff', 'TOBS Cedarwood Cream')
+    ('2019-11-14', 'jgraybill', '[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)')
+    ('2019-11-14', 'jgraybill', '[Taylor of Old Bond Street - Cedarwood - Cream](https://trythatsoap.com/collection/486/?product_type=cream)')
+
+soap/stirling-soap-co-i-rich-moose | 38 matching strings
+    ('2025-07-15', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+    ('2025-07-15', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+    ('2025-08-04', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+    ('2025-08-04', 'mpark6288', 'Stirling - I, Rich Moose (Reddit Special) - Cream')
+
+soap/aos-sandalwood | 34 matching strings
+    ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+    ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+    ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+    ('2019-09-01', '35048467', 'The Art of Shaving - Sandalwood - Cream')
+
+soap/palmolive-classic | 32 matching strings
+    ('2017-03-01', 'cheeewblackaa', 'Palmolive shave cream')
+    ('2017-03-01', 'cheeewblackaa', 'Palmolive shave cream')
+    ('2017-03-03', 'cheeewblackaa', 'Palmolive shave cream')
+    ('2017-03-03', 'cheeewblackaa', 'Palmolive shave cream')
+
+soap/captain-s-choice-45th-parallel | 32 matching strings
+    ('2017-05-18', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+    ('2017-05-18', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+    ('2017-07-12', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+    ('2017-07-12', 'Old_Hiker', "Captain's Choice - 45th Parallel cream")
+
+soap/d-amaris-barber | 32 matching strings
+    ('2023-09-04', 'privremen', "D'Amaris Barber Shave cream")
+    ('2023-09-04', 'privremen', "D'Amaris Barber Shave cream")
+    ('2023-09-27', 'privremen', "D'Amaris Barber Shave cream")
+    ('2023-09-27', 'privremen', "D'Amaris Barber Shave cream")
+
+soap/cremo-refreshing-mint | 30 matching strings
+    ('2022-05-23', 'BlackCat137', '[Cremo - Refreshing Mint](https://trythatsoap.com/collection/1649/?product_type=cream)')
+    ('2022-05-23', 'BlackCat137', '[Cremo - Refreshing Mint](https://trythatsoap.com/collection/1649/?product_type=cream)')
+    ('2022-06-04', 'Engineered_Shave', 'Cremo – Refreshing Mint Shave Cream')
+    ('2022-06-04', 'Engineered_Shave', 'Cremo – Refreshing Mint Shave Cream')
+
+soap/d-r-harris-twenty-nine | 30 matching strings
+    ('2024-08-29', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+    ('2024-08-29', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+    ('2026-05-24', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+    ('2026-05-24', 'FireDragonMonkey', 'D.R. Harris - Twenty Nine - Cream')
+
+soap/palmolive-sensitive | 28 matching strings
+    ('2020-06-01', 'Broedels', 'Palmolive sensitive cream')
+    ('2020-06-01', 'Broedels', 'Palmolive sensitive cream')
+    ('2020-06-04', 'SkyWarrior21', 'Palmolive - Sensitive - Cream')
+    ('2020-06-04', 'SkyWarrior21', 'Palmolive - Sensitive - Cream')
+
+soap/edwin-jagger-limes-pomegranate | 27 matching strings
+    ('2019-04-15', 'WendishAngst', 'Edwin Jagger Lime and Pomegranates shaving cream')
+    ('2019-04-15', 'WendishAngst', 'Edwin Jagger Lime and Pomegranates shaving cream')
+    ('2019-04-29', 'WendishAngst', 'Edwin Jagger Limes &amp; Pomegranate Cream')
+    ('2019-04-29', 'WendishAngst', 'Edwin Jagger Limes &amp; Pomegranate Cream')
+
+soap/stirling-soap-co-cool-blue | 24 matching strings
+    ('2019-06-29', 'MalbecApologist', 'Park Avenue *Cool Blue* cream')
+    ('2019-06-29', 'MalbecApologist', 'Park Avenue *Cool Blue* cream')
+    ('2020-06-04', 'MalbecApologist', 'Park Avenue Cool Blue cream')
+    ('2020-06-04', 'MalbecApologist', 'Park Avenue Cool Blue cream')
+
+soap/the-art-of-shaving-lavender-after-shave-balm | 24 matching strings
+    ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+    ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+    ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+    ('2020-06-04', 'eaterofworld', 'The Art of Shaving - Lavender (Cream)')
+
+soap/catie-s-bubbles-literal-lilac | 24 matching strings
+    ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+    ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+    ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+    ('2025-05-15', 'BossHoggins10', "Catie's Bubbles - Literal Lilac - Cream")
+
+soap/ariana-evans-agarwood | 24 matching strings
+    ('2025-07-03', 'InfernalInternal', 'A&E - Agarwood - Cream')
+    ('2025-07-03', 'InfernalInternal', 'A&E - Agarwood - Cream')
+    ('2025-07-09', 'brokenjaw622', 'Ariana and Evans - Agarwood - Cream')
+    ('2025-07-09', 'brokenjaw622', 'Ariana and Evans - Agarwood - Cream')
+
+soap/fitjar-islands-havn | 22 matching strings
+    ('2019-04-13', 'WendishAngst', 'Fitjar Islands Havn Shaving Cream')
+    ('2019-04-13', 'WendishAngst', 'Fitjar Islands Havn Shaving Cream')
+    ('2019-04-27', 'WendishAngst', 'Fitjar Havn Shaving Cream')
+    ('2019-04-27', 'WendishAngst', 'Fitjar Havn Shaving Cream')
+
+soap/proraso-wood-spice | 22 matching strings
+    ('2022-05-03', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+    ('2022-05-03', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+    ('2022-05-13', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+    ('2022-05-13', 'Teufelskraft', 'Proraso - Wood & Spice - shaving cream')
+
+soap/barrister-and-mann-seville | 22 matching strings
+    ('2025-07-13', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+    ('2025-07-13', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+    ('2025-07-14', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+    ('2025-07-14', 'mpark6288', 'Barrister and Mann - Seville - Cream')
+
+soap/barbasol-soothing-aloe | 21 matching strings
+    ('2021-06-13', 'Elemonator23', '[Barbasol - Soothing Aloe - Cream](https://www.youtube.com/watch?v=dQw4w9WgXcQ)')
+    ('2021-06-13', 'Elemonator23', '[Barbasol - Soothing Aloe - Cream](https://www.youtube.com/watch?v=dQw4w9WgXcQ)')
+    ('2022-06-19', 'dpunkadellic', 'Barbasol - Soothing Aloe - Cream')
+    ('2022-06-19', 'dpunkadellic', 'Barbasol - Soothing Aloe - Cream')
+
+soap/taylor-of-old-bond-street-almond | 20 matching strings
+    ('2018-09-26', 'brienc23', '[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)')
+    ('2018-09-26', 'brienc23', '[Taylor of Old Bond Street - Almond - Cream](https://trythatsoap.com/collection/489/?product_type=cream)')
+    ('2020-06-04', 'Not_a_robot_101', 'Taylor of Old Bond Street - Almond Shaving Cream')
+    ('2020-06-04', 'Not_a_robot_101', 'Taylor of Old Bond Street - Almond Shaving Cream')
+
+unverified/soap/catie-s-bubbles-eau-de-th-soap | 20 matching strings
+    ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+    ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+    ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+    ('2023-07-19', 'ChrisDaBombz', "Catie's Bubbles - Eau de The - Cream")
+
+soap/edwin-jagger-sandalwood | 18 matching strings
+    ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+    ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+    ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+    ('2019-09-05', '35048467', 'Edwin Jagger - Sandalwood - Cream')
+
+soap/gillette-foamy-regular | 18 matching strings
+    ('2022-04-09', 'USS-SpongeBob', 'Gillette - Foamy - Shaving Cream')
+    ('2022-04-09', 'USS-SpongeBob', 'Gillette - Foamy - Shaving Cream')
+    ('2022-12-14', 'USS-SpongeBob', 'Gillette - Foamy - Cream')
+    ('2022-12-14', 'USS-SpongeBob', 'Gillette - Foamy - Cream')
+
+soap/barbus-classic | 18 matching strings
+    ('2022-05-14', 'redwingzfandave', 'Barbus Cream')
+    ('2022-05-14', 'redwingzfandave', 'Barbus Cream')
+    ('2022-05-19', 'redwingzfandave', 'Barbus Cream')
+    ('2022-05-19', 'redwingzfandave', 'Barbus Cream')
+
+soap/barbasol-1919-after-shave-balm | 18 matching strings
+    ('2022-11-04', 'intertextonics', 'Barbasol - 1919 - Cream')
+    ('2022-11-04', 'intertextonics', 'Barbasol - 1919 - Cream')
+    ('2022-11-09', 'intertextonics', 'Barbasol - 1919 - Cream')
+    ('2022-11-09', 'intertextonics', 'Barbasol - 1919 - Cream')
+
+soap/wars-classic | 18 matching strings
+    ('2024-01-07', 'frankieIVfingers', 'Wars - Classic - Cream')
+    ('2024-01-07', 'frankieIVfingers', 'Wars - Classic - Cream')
+    ('2025-09-27', 'Gerry7070', 'Wars classic shave cream.')
+    ('2025-09-27', 'Gerry7070', 'Wars classic shave cream.')
+
+soap/catie-s-bubbles-cape-cod-cranberry | 18 matching strings
+    ('2025-05-01', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+    ('2025-05-01', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+    ('2025-05-17', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+    ('2025-05-17', 'brokenjaw622', 'Catie’s Bubbles  - Cape Cod Cranberry - Cream')
+
+soap/chicago-grooming-co-shiloh | 18 matching strings
+    ('2026-05-06', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+    ('2026-05-06', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+    ('2026-05-07', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+    ('2026-05-07', 'tsrblke', 'Chicago Grooming Co. - Shiloh (Cream)')
+
+soap/nivea-protect-and-care | 16 matching strings
+    ('2021-06-13', 'USS-SpongeBob', 'Nivea - Protect & Care - Shave Cream')
+    ('2021-06-13', 'USS-SpongeBob', 'Nivea - Protect & Care - Shave Cream')
+    ('2022-06-04', 'USS-SpongeBob', 'Nivea - Protect & Care - Cream')
+    ('2022-06-04', 'USS-SpongeBob', 'Nivea - Protect & Care - Cream')
+
+soap/lider-classic-aftershave-lotion | 16 matching strings
+    ('2026-05-20', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-05-20', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-05-30', 'Gerry7070', 'Lider- Classic shave cream.')
+    ('2026-05-30', 'Gerry7070', 'Lider- Classic shave cream.')
+
+soap/catie-s-bubbles-confiant | 14 matching strings
+    ('2017-05-31', 'urfrendlipiro', "[Catie's Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)")
+    ('2017-05-31', 'urfrendlipiro', "[Catie's Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)")
+    ('2017-09-20', 'urfrendlipiro', '[Catie&#39;s Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)')
+    ('2017-09-20', 'urfrendlipiro', '[Catie&#39;s Bubbles - Confiant - Cream](https://trythatsoap.com/collection/743/?product_type=cream)')
+
+soap/taylor-of-old-bond-street-mr-taylor-s | 14 matching strings
+    ('2020-06-04', 'Nocturnx', "Taylor of Old Bond Street - Mr. Taylor's Shaving Cream")
+    ('2020-06-04', 'Nocturnx', "Taylor of Old Bond Street - Mr. Taylor's Shaving Cream")
+    ('2021-01-22', 'Wolfpocalypse', "[Taylor of Old Bond Street - Mr. Taylor's - Cream](https://trythatsoap.com/collection/494/?product_type=cream)")
+    ('2021-01-22', 'Wolfpocalypse', "[Taylor of Old Bond Street - Mr. Taylor's - Cream](https://trythatsoap.com/collection/494/?product_type=cream)")
+
+soap/wholly-kaw-la-sup-rieure-peach-karma | 14 matching strings
+    ('2022-06-09', 'gcgallant', 'Wholly Kaw - La Supérieure Peach Karma - Cream')
+    ('2022-06-09', 'gcgallant', 'Wholly Kaw - La Supérieure Peach Karma - Cream')
+    ('2022-07-28', 'gcgallant', 'Wholly Kaw - Peach Karma - Cream')
+    ('2022-07-28', 'gcgallant', 'Wholly Kaw - Peach Karma - Cream')
+
+soap/cella-extra-extra-bio | 14 matching strings
+    ('2022-10-05', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+    ('2022-10-05', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+    ('2022-10-08', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+    ('2022-10-08', 'Tondere', '[Cella - Extra Extra Bio - Cream](http://www.cellamilano.it/en/organic-products/organic-shaving-cream-in-bowl)')
+
+soap/extro-cosmesi-liquirizia-magnolia | 14 matching strings
+    ('2025-05-26', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+    ('2025-05-26', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+    ('2025-06-22', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+    ('2025-06-22', 'FireDragonMonkey', 'Extro Cosmesi - Liquirizia & Magnolia - Cream')
+
+soap/cella-aloe-vera | 13 matching strings
+    ('2025-12-04', 'plathrop01', 'Cella Aloe Vera Shaving Cream (Green)')
+    ('2025-12-04', 'plathrop01', 'Cella Aloe Vera Shaving Cream (Green)')
+    ('2026-01-06', 'plathrop01', 'Cella Organic shaving cream (green)')
+    ('2026-01-06', 'plathrop01', 'Cella Organic shaving cream (green)')
+
+soap/cyril-r-salter-french-vetiver | 12 matching strings
+    ('2020-04-19', 'Semaj3000', 'Cyril R Salter - French Vetiver Cream')
+    ('2020-04-19', 'Semaj3000', 'Cyril R Salter - French Vetiver Cream')
+    ('2020-05-22', 'Semaj3000', 'Cyril R Salter - French Vetiver cream')
+    ('2020-05-22', 'Semaj3000', 'Cyril R Salter - French Vetiver cream')
+
+soap/cremo-palo-santo | 12 matching strings
+    ('2022-06-04', 'gcgallant', 'Cremo - Palo Santo - Cream')
+    ('2022-06-04', 'gcgallant', 'Cremo - Palo Santo - Cream')
+    ('2023-07-05', 'gcgallant', 'Cremo - Palo Santo - Cream')
+    ('2023-07-05', 'gcgallant', 'Cremo - Palo Santo - Cream')
+
+soap/ariana-evans-60-s | 12 matching strings
+    ('2025-05-05', 'frankieIVfingers', "Ariana & Evans - 60's Cologne - Cream")
+    ('2025-05-05', 'frankieIVfingers', "Ariana & Evans - 60's Cologne - Cream")
+    ('2025-05-23', 'oswald_heist', 'Ariana & Evans - 60’s Cologne cream')
+    ('2025-05-23', 'oswald_heist', 'Ariana & Evans - 60’s Cologne cream')
+
+soap/d-r-harris-sandalwood | 10 matching strings
+    ('2019-09-07', '35048467', '[D.R. Harris - Sandalwood - Cream](https://trythatsoap.com/collection/263/?product_type=cream)')
+    ('2019-09-07', '35048467', '[D.R. Harris - Sandalwood - Cream](https://trythatsoap.com/collection/263/?product_type=cream)')
+    ('2020-06-04', '35048467', 'D.R. Harris - Sandalwood - Cream')
+    ('2020-06-04', '35048467', 'D.R. Harris - Sandalwood - Cream')
+
+soap/musgo-real-classic-scent | 10 matching strings
+    ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+    ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+    ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+    ('2022-03-27', 'USS-SpongeBob', 'Musgo Real - Shaving Cream')
+
+soap/barbasol-original | 10 matching strings
+    ('2022-06-04', 'intertextonics', 'Barbasol - Original - Cream')
+    ('2022-06-04', 'intertextonics', 'Barbasol - Original - Cream')
+    ('2022-10-13', 'intertextonics', 'Barbasol - Original - Cream')
+    ('2022-10-13', 'intertextonics', 'Barbasol - Original - Cream')
+
+soap/taconic-shave-urban-woods | 10 matching strings
+    ('2022-06-11', 'rocketk455', 'Taconic - Urban Woods Cream')
+    ('2022-06-11', 'rocketk455', 'Taconic - Urban Woods Cream')
+    ('2022-07-05', 'rocketk455', 'Taconic - Urban Woods Cream')
+    ('2022-07-05', 'rocketk455', 'Taconic - Urban Woods Cream')
+
+soap/tcheon-fung-sing-yolo | 10 matching strings
+    ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+    ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+    ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+    ('2022-10-31', 'Tondere', 'Tcheon Fung Sing - YOLO - Cream')
+
+soap/chicago-grooming-co-susurro | 10 matching strings
+    ('2026-05-04', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+    ('2026-05-04', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+    ('2026-05-05', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+    ('2026-05-05', 'BossHoggins10', 'Chicago Grooming Co. - Susurro - Cream')
+
+soap/captains-choice-north | 8 matching strings
+    ('2019-02-08', 'Frozenshades', 'Captain’s Choice North cream')
+    ('2019-02-08', 'Frozenshades', 'Captain’s Choice North cream')
+    ('2019-06-17', 'EH52', "[Captain's Choice - North - Cream](https://trythatsoap.com/collection/133/?product_type=cream)")
+    ('2019-06-17', 'EH52', "[Captain's Choice - North - Cream](https://trythatsoap.com/collection/133/?product_type=cream)")
+
+soap/cremo-coconut-mango | 8 matching strings
+    ('2020-06-19', 'MountainForest', 'Cremo - Coconut Mango - Cream')
+    ('2020-06-19', 'MountainForest', 'Cremo - Coconut Mango - Cream')
+    ('2021-06-13', 'adoreyou', 'Cremo - Coconut Mango - Cream')
+    ('2021-06-13', 'adoreyou', 'Cremo - Coconut Mango - Cream')
+
+soap/executive-shaving-natural | 8 matching strings
+    ('2020-10-01', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+    ('2020-10-01', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+    ('2020-10-12', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+    ('2020-10-12', 'cocobolo_sunrise', 'Executive Shaving Natural shaving cream')
+
+soap/ralon-original | 8 matching strings
+    ('2021-02-20', 'VisceralWatch', 'Ralon - Original - Cream')
+    ('2021-02-20', 'VisceralWatch', 'Ralon - Original - Cream')
+    ('2021-12-11', 'VisceralWatch', 'Ralon - Original - Cream')
+    ('2021-12-11', 'VisceralWatch', 'Ralon - Original - Cream')
+
+soap/mondial-sandalo | 8 matching strings
+    ('2024-07-14', '35048467', 'Mondial - Sandalo - Cream')
+    ('2024-07-14', '35048467', 'Mondial - Sandalo - Cream')
+    ('2024-10-09', '35048467', 'Mondial - Sandalo - Cream')
+    ('2024-10-09', '35048467', 'Mondial - Sandalo - Cream')
+
+soap/extro-cosmesi-caffe | 8 matching strings
+    ('2025-06-19', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+    ('2025-06-19', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+    ('2025-07-31', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+    ('2025-07-31', 'FireDragonMonkey', 'Extro Cosmesi - Caffe - Cream')
+
+soap/noble-otter-barrbarr | 8 matching strings
+    ('2025-07-31', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+    ('2025-07-31', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+    ('2025-09-03', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+    ('2025-09-03', 'mpark6288', 'Noble Otter - Barrbarr - Cream')
+
+soap/coates-original-lavender | 6 matching strings
+    ('2016-06-09', 'beslayed', '[Coates](http://www.coatescream.com/) Original Lavender shaving cream')
+    ('2016-06-09', 'beslayed', '[Coates](http://www.coatescream.com/) Original Lavender shaving cream')
+    ('2017-02-22', 'Matuhg', "Coate's Lavender Shaving Cream")
+    ('2017-02-22', 'Matuhg', "Coate's Lavender Shaving Cream")
+
+soap/the-art-of-shaving-oud | 6 matching strings
+    ('2017-03-13', 'TheManWhoDoneIt', 'Art Of Shaving - Oud (Cream)')
+    ('2017-03-13', 'TheManWhoDoneIt', 'Art Of Shaving - Oud (Cream)')
+    ('2024-05-18', 'Impressive_Donut114', 'Art of Shaving – Oud – Cream')
+    ('2024-05-18', 'Impressive_Donut114', 'Art of Shaving – Oud – Cream')
+
+soap/proraso-white | 6 matching strings
+    ('2018-08-31', 'Timotheus2443', 'Proraso White Shaving Cream')
+    ('2018-08-31', 'Timotheus2443', 'Proraso White Shaving Cream')
+    ('2020-09-30', 'wonkynerddude', 'Proraso White shaving cream')
+    ('2020-09-30', 'wonkynerddude', 'Proraso White shaving cream')
+
+soap/d-r-harris-almond | 6 matching strings
+    ('2021-05-31', 'MrLamper1', 'D R Harris, Almond cream')
+    ('2021-05-31', 'MrLamper1', 'D R Harris, Almond cream')
+    ('2022-06-20', 'MrLamper1', '[D.R. Harris - Almond - Cream](https://trythatsoap.com/collection/258/?product_type=cream)')
+    ('2022-06-20', 'MrLamper1', '[D.R. Harris - Almond - Cream](https://trythatsoap.com/collection/258/?product_type=cream)')
+
+soap/d-r-harris-marlborough | 6 matching strings
+    ('2021-06-10', 'ShavingInCT', '[D.R. Harris - Marlborough - Cream](https://trythatsoap.com/collection/261/?product_type=cream)')
+    ('2021-06-10', 'ShavingInCT', '[D.R. Harris - Marlborough - Cream](https://trythatsoap.com/collection/261/?product_type=cream)')
+    ('2025-07-19', '35048467', 'D.R. Harris - Marlborough - Cream')
+    ('2025-07-19', '35048467', 'D.R. Harris - Marlborough - Cream')
+
+soap/barbasol-sensitive-skin | 6 matching strings
+    ('2021-06-13', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+    ('2021-06-13', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+    ('2022-06-04', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+    ('2022-06-04', 'scribe__', 'Barbasol - Sensitive Shave Cream')
+
+soap/cremo-bourbon-vanilla | 6 matching strings
+    ('2022-04-30', 'Zimora', 'Cremo Bourbon Vanilla shave cream')
+    ('2022-04-30', 'Zimora', 'Cremo Bourbon Vanilla shave cream')
+    ('2022-06-04', 'Zimora', '[Cremo - Bourbon - Cream](https://trythatsoap.com/collection/1651/?product_type=cream)')
+    ('2022-06-04', 'Zimora', '[Cremo - Bourbon - Cream](https://trythatsoap.com/collection/1651/?product_type=cream)')
+
+soap/bolero-men-s-after-shave-lotion-cedar-wood-eucalyptus | 6 matching strings
+    ('2022-06-04', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+    ('2022-06-04', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+    ('2023-07-28', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+    ('2023-07-28', 'OnionMiasma', 'Bolero - Cedar Wood and Eucalyptus - Cream')
+
+soap/crabtree-evelyn-west-indian-lime | 6 matching strings
+    ('2022-12-27', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+    ('2022-12-27', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+    ('2026-06-03', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+    ('2026-06-03', '35048467', 'Crabtree & Evelyn - West Indian Lime - Cream')
+
+soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml | 6 matching strings
+    ('2024-06-12', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+    ('2024-06-12', 'RedMosquitoMM', 'Proraso - Shaving Cream for Sensitive Skin')
+    ('2024-10-10', 'KerblimeySkal', 'Proraso - Shaving Cream Tube: Sensitive Skin')
+    ('2024-10-10', 'KerblimeySkal', 'Proraso - Shaving Cream Tube: Sensitive Skin')
+
+soap/ariana-evans-ariana-evans-60s | 6 matching strings
+    ('2025-04-27', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+    ('2025-04-27', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+    ('2025-04-28', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+    ('2025-04-28', 'wyze0ne', "Ariana & Evans *'60s Cologne* Shaving Cream")
+
+soap/catie-s-bubbles-m-nage-lavande | 6 matching strings
+    ('2025-05-14', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+    ('2025-05-14', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+    ('2025-05-27', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+    ('2025-05-27', 'Ramjet615', 'Caties Bubbles - Ménage a Lavande - Cream')
+
+soap/aveeno-therapeutic-shave-gel | 6 matching strings
+    ('2025-06-15', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+    ('2025-06-15', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+    ('2025-06-18', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+    ('2025-06-18', 'GroundbreakingRole45', 'Aveeno - Therapeutic Shave Gel - Cream')
+
+soap/spearhead-shaving-company-black-watch | 6 matching strings
+    ('2025-09-30', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+    ('2025-09-30', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+    ('2025-11-29', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+    ('2025-11-29', 'mpark6288', 'Spearhead Shaving Co.  - Seaforth! Black Watch - Cream')
+
+soap/catie-s-bubbles-greek-fire | 6 matching strings
+    ('2026-01-17', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+    ('2026-01-17', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+    ('2026-03-23', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+    ('2026-03-23', 'brokenjaw622', 'Catie’s Bubbles  - Greek Fire - Cream')
+
+soap/proraso-rinfrescante-balm | 6 matching strings
+    ('2026-05-26', 'arcaderehab', 'Proraso - Rinfrescante - Cream')
+    ('2026-05-26', 'arcaderehab', 'Proraso - Rinfrescante - Cream')
+    ('2026-07-24', 'arcaderehab', 'Proraso Rinfrescante Cream')
+    ('2026-07-24', 'arcaderehab', 'Proraso Rinfrescante Cream')
+
+soap/chicago-grooming-co-smoke-on-the-water | 6 matching strings
+    ('2026-06-15', 'hugbckt', 'Chicago Grooming Co. - Smoke on the Water (Cream)')
+    ('2026-06-15', 'hugbckt', 'Chicago Grooming Co. - Smoke on the Water (Cream)')
+    ('2026-07-01', 'Just_Bit2698', 'Chicago Grooming  - Soap On The Water - Cream')
+    ('2026-07-01', 'Just_Bit2698', 'Chicago Grooming  - Soap On The Water - Cream')
+
+soap/st-james-of-london-lavender-geranium | 4 matching strings
+    ('2018-01-14', 'Mesingw', 'St. James of London Lavender Geranium Shave Cream (sample)')
+    ('2018-01-14', 'Mesingw', 'St. James of London Lavender Geranium Shave Cream (sample)')
+    ('2018-06-21', 'Zosomeone', 'St. James of London Lavender &amp; Geranium | [St. James of London - Lavender &amp; Geranium - Cream](https://trythatsoap.com/collection/776/?product_type=cream)')
+    ('2018-06-21', 'Zosomeone', 'St. James of London Lavender &amp; Geranium | [St. James of London - Lavender &amp; Geranium - Cream](https://trythatsoap.com/collection/776/?product_type=cream)')
+
+soap/captain-s-choice-sandalwood | 4 matching strings
+    ('2019-01-30', 'Old_Hiker', 'Captain’s Choice - Sandalwood cream')
+    ('2019-01-30', 'Old_Hiker', 'Captain’s Choice - Sandalwood cream')
+    ('2026-06-12', 'mpark6288', 'Captain’s Choice - Sandalwood - Cream')
+    ('2026-06-12', 'mpark6288', 'Captain’s Choice - Sandalwood - Cream')
+
+soap/taylor-of-old-bond-street-st-james | 4 matching strings
+    ('2020-06-21', 'Lloyd--Christmas', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+    ('2020-06-21', 'Lloyd--Christmas', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+    ('2022-06-29', 'imblasted', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+    ('2022-06-29', 'imblasted', '[Taylor of Old Bond Street - St. James Collection - Cream](https://trythatsoap.com/collection/497/?product_type=cream)')
+
+soap/taylor-of-old-bond-street-coconut | 4 matching strings
+    ('2020-06-22', 'mammothben', '[Taylor of Old Bond Street - Coconut - Cream](https://trythatsoap.com/collection/498/?product_type=cream)')
+    ('2020-06-22', 'mammothben', '[Taylor of Old Bond Street - Coconut - Cream](https://trythatsoap.com/collection/498/?product_type=cream)')
+    ('2022-06-13', 'luvmy07subie', 'Taylor of Old Bond Street - Coconut - Cream')
+    ('2022-06-13', 'luvmy07subie', 'Taylor of Old Bond Street - Coconut - Cream')
+
+soap/st-james-of-london-mandarin-patchouli | 4 matching strings
+    ('2022-11-18', 'MrNemo636', 'St James of London - Mandarin and Patchouli Shaving Cream')
+    ('2022-11-18', 'MrNemo636', 'St James of London - Mandarin and Patchouli Shaving Cream')
+    ('2022-12-06', 'MrNemo636', 'St. James of London - Mandarin & Patchouli Shave Cream')
+    ('2022-12-06', 'MrNemo636', 'St. James of London - Mandarin & Patchouli Shave Cream')
+
+unverified/soap/ariana-evans-sandalwood | 4 matching strings
+    ('2025-07-15', '35048467', 'Ariana and Evans - Sandalwood - Cream')
+    ('2025-07-15', '35048467', 'Ariana and Evans - Sandalwood - Cream')
+    ('2026-02-12', 'frankieIVfingers', 'Ariana & Evans - Sandalwood - Cream')
+    ('2026-02-12', 'frankieIVfingers', 'Ariana & Evans - Sandalwood - Cream')
+
+soap/stirling-soap-co-scots-pine-sheep | 4 matching strings
+    ('2025-07-16', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+    ('2025-07-16', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+    ('2025-07-25', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+    ('2025-07-25', 'mpark6288', 'Stirling - Scots Pine Sheep - Cream')
+
+soap/noble-otter-orbit | 4 matching strings
+    ('2025-07-24', 'mpark6288', 'Noble Otter - Orbit - Cream')
+    ('2025-07-24', 'mpark6288', 'Noble Otter - Orbit - Cream')
+    ('2025-07-26', 'mpark6288', 'Noble Otter - Orbit - Cream')
+    ('2025-07-26', 'mpark6288', 'Noble Otter - Orbit - Cream')
+
+soap/noble-otter-hamam | 4 matching strings
+    ('2025-11-10', 'mpark6288', 'Noble Otter - Hamami - Cream')
+    ('2025-11-10', 'mpark6288', 'Noble Otter - Hamami - Cream')
+    ('2025-11-11', 'mpark6288', 'Noble Otter - Hamami - Cream')
+    ('2025-11-11', 'mpark6288', 'Noble Otter - Hamami - Cream')
+
+soap/catie-s-bubbles-colonia | 4 matching strings
+    ('2026-02-15', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+    ('2026-02-15', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+    ('2026-03-07', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+    ('2026-03-07', 'brokenjaw622', 'Catie’s Bubbles  - Colonia - Cream')
+
+soap/taylor-of-old-bond-street-tobacco-leaf | 4 matching strings
+    ('2026-05-29', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+    ('2026-05-29', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+    ('2026-10-20', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+    ('2026-10-20', 'geneaut', 'TOBS - Tobacco Leaf Shaving Cream')
+
+soap/taylor-of-old-bond-street-natural | 2 matching strings
+    ('2016-06-12', 'STG210', 'TOBS natural shave cream')
+    ('2016-06-12', 'STG210', 'TOBS natural shave cream')
+
+soap/taconic-shave-tequila-lime | 2 matching strings
+    ('2017-06-14', 'Eric--M', 'Teconic Tequila Lime shaving cream')
+    ('2017-06-14', 'Eric--M', 'Teconic Tequila Lime shaving cream')
+
+soap/kool-monsoon | 2 matching strings
+    ('2018-06-13', 'iamsms', 'Kool Shave Cream \\- Monsoon | Kool Shave Cream \\- Monsoon')
+    ('2018-06-13', 'iamsms', 'Kool Shave Cream \\- Monsoon | Kool Shave Cream \\- Monsoon')
+
+soap/catie-s-bubbles-blug-re | 2 matching strings
+    ('2020-06-04', 'verdadkc', 'Caties Bubbles - Blugère - cream')
+    ('2020-06-04', 'verdadkc', 'Caties Bubbles - Blugère - cream')
+
+soap/midnight-two-the-study | 2 matching strings
+    ('2020-06-22', 'Zosomeone', '[Midnight &amp; Two - The Study - Cream](https://trythatsoap.com/collection/769/?product_type=cream)')
+    ('2020-06-22', 'Zosomeone', '[Midnight &amp; Two - The Study - Cream](https://trythatsoap.com/collection/769/?product_type=cream)')
+
+soap/gentlemans-face-care-club-bergamot-neroli | 2 matching strings
+    ('2022-01-07', 'Scorpio93x', 'Gentleman face care club - bergamot & neroli shaving cream')
+    ('2022-01-07', 'Scorpio93x', 'Gentleman face care club - bergamot & neroli shaving cream')
+
+soap/scottish-beard-after-shave | 2 matching strings
+    ('2022-02-04', 'djundjila', 'Scottish Beard Shaving Cream')
+    ('2022-02-04', 'djundjila', 'Scottish Beard Shaving Cream')
+
+soap/gillette-venus-pure-deep-sea-minerals | 2 matching strings
+    ('2022-06-04', 'RedMosquitoMM', 'Gillette Venus - PURE Deep Sea Minerals Shave Cream')
+    ('2022-06-04', 'RedMosquitoMM', 'Gillette Venus - PURE Deep Sea Minerals Shave Cream')
+
+soap/st-james-of-london-sandalwood-and-bergamot | 2 matching strings
+    ('2022-06-09', 'grindermonk', 'St James of London - Sandalwood & Bergamot Shave Cream')
+    ('2022-06-09', 'grindermonk', 'St James of London - Sandalwood & Bergamot Shave Cream')
+
+soap/the-art-of-shaving-after-shave-balm-unscented | 2 matching strings
+    ('2022-06-09', 'Jimtasticness', 'Art of Shaving - Shaving Cream unscented')
+    ('2022-06-09', 'Jimtasticness', 'Art of Shaving - Shaving Cream unscented')
+
+soap/elvado-pacific-coast-kahuna | 2 matching strings
+    ('2022-06-28', 'hugbckt', '[Elvado - Pacific Coast Kahuna - Cream](https://trythatsoap.com/collection/914/?product_type=cream)')
+    ('2022-06-28', 'hugbckt', '[Elvado - Pacific Coast Kahuna - Cream](https://trythatsoap.com/collection/914/?product_type=cream)')
+
+soap/extro-cosmesi-fra-rinik | 2 matching strings
+    ('2022-06-30', 'Teufelskraft', 'Extró Cosmesi - *FraRinik* - shaving cream')
+    ('2022-06-30', 'Teufelskraft', 'Extró Cosmesi - *FraRinik* - shaving cream')
+
+soap/extro-cosmesi-pirata | 2 matching strings
+    ('2022-10-24', 'Sensitive-Jump-3041', 'Extro Cosmesi – Pirata – Shaving Cream')
+    ('2022-10-24', 'Sensitive-Jump-3041', 'Extro Cosmesi – Pirata – Shaving Cream')
+
+soap/mastro-miche-peach-and-ice | 2 matching strings
+    ('2022-10-27', 'Tondere', "Mastro Miche' - Peach & Ice - Cream")
+    ('2022-10-27', 'Tondere', "Mastro Miche' - Peach & Ice - Cream")
+
+soap/carnavis-richardson-porch-drinks | 2 matching strings
+    ('2022-11-17', 'J33pGuy13', "[Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Cream](https://trythatsoap.com/collection/742/?product_type=soap)")
+    ('2022-11-17', 'J33pGuy13', "[Carnavis & Richardson/Catie's Bubbles - Porch Drinks - Cream](https://trythatsoap.com/collection/742/?product_type=soap)")
+
+soap/catie-s-bubbles-luxury-shaving-soap-samples-2oz | 2 matching strings
+    ('2022-11-18', 'Old_Hiker', 'Catie’s Bubbles - Maggard Meet Exclusive luxury shaving cream')
+    ('2022-11-18', 'Old_Hiker', 'Catie’s Bubbles - Maggard Meet Exclusive luxury shaving cream')
+
+soap/macduffs-soap-company-morning-ritual | 2 matching strings
+    ('2024-05-01', 'J33pGuy13', 'MacDuffs Soap Co. - Morning Ritual - - Cream')
+    ('2024-05-01', 'J33pGuy13', 'MacDuffs Soap Co. - Morning Ritual - - Cream')
+
+soap/pacific-shaving-co-caffeinated-after-shave | 2 matching strings
+    ('2024-06-12', 'Impressive_Donut114', 'Pacific Shaving – Caffeinated Shave Cream')
+    ('2024-06-12', 'Impressive_Donut114', 'Pacific Shaving – Caffeinated Shave Cream')
+
+soap/summer-break-soaps-valedictorian | 2 matching strings
+    ('2024-09-18', 'InfernalInternal', 'Summer Break Soaps - Valedictorian - Cream')
+    ('2024-09-18', 'InfernalInternal', 'Summer Break Soaps - Valedictorian - Cream')
+
+soap/nanny-s-silly-soaps-moroccan-sands | 2 matching strings
+    ('2025-06-25', 'TheStallionPartThree', 'Nanny’s Silly Soaps - Moroccan Sands - Cream')
+    ('2025-06-25', 'TheStallionPartThree', 'Nanny’s Silly Soaps - Moroccan Sands - Cream')
+
+soap/noble-otter-neon-sun | 2 matching strings
+    ('2025-07-10', 'mpark6288', 'Noble Otter - Neon Sun - Cream')
+    ('2025-07-10', 'mpark6288', 'Noble Otter - Neon Sun - Cream')
+
+soap/noble-otter-monarch | 2 matching strings
+    ('2025-07-21', 'mpark6288', 'Noble Otter - Monarch - Cream')
+    ('2025-07-21', 'mpark6288', 'Noble Otter - Monarch - Cream')
+
+soap/barrister-and-mann-samhain | 2 matching strings
+    ('2025-12-11', 'FireDragonMonkey', 'Barrister and Mann - Samhain - Cream')
+    ('2025-12-11', 'FireDragonMonkey', 'Barrister and Mann - Samhain - Cream')
+
+unverified/soap/warrior-kingdom-shaving-cream-peppermint-eucalyptus | 2 matching strings
+    ('2025-12-20', 'schontzm', 'Warrior Kingdom Shaving Cream - Peppermint Eucalyptus')
+    ('2025-12-20', 'schontzm', 'Warrior Kingdom Shaving Cream - Peppermint Eucalyptus')
+
+soap/catie-s-bubbles-verdigris-premium | 2 matching strings
+    ('2026-05-06', 'brokenjaw622', 'Catie’s Bubbles  - Verdigris  - Cream')
+    ('2026-05-06', 'brokenjaw622', 'Catie’s Bubbles  - Verdigris  - Cream')
+
+soap/chicago-grooming-co-bonaire | 2 matching strings
+    ('2026-05-11', 'brokenjaw622', 'Chicago Grooming CO - Bonaire Cream - Cream')
+    ('2026-05-11', 'brokenjaw622', 'Chicago Grooming CO - Bonaire Cream - Cream')
+
+soap/chicago-grooming-co-montrose-beach | 2 matching strings
+    ('2026-05-14', 'snoo-ting', 'Chicago Grooming Co. - Montrose Beach - Cream')
+    ('2026-05-14', 'snoo-ting', 'Chicago Grooming Co. - Montrose Beach - Cream')
+
+soap/fine-accoutrements-american-blend | 2 matching strings
+    ('2026-05-19', 'frankieIVfingers', 'Fine Accouterments - American Blend - Cream')
+    ('2026-05-19', 'frankieIVfingers', 'Fine Accouterments - American Blend - Cream')
+
+soap/black-ship-grooming-co-anne-bonny | 2 matching strings
+    ('2026-06-06', 'brokenjaw622', 'Black Ship Grooming Co - Anne Bonny - Cream')
+    ('2026-06-06', 'brokenjaw622', 'Black Ship Grooming Co - Anne Bonny - Cream')
+
+unverified/soap/osma-tradition-shaving-cream-citrus | 2 matching strings
+    ('2026-06-27', 'Just_Bit2698', 'Osma Tradition Shaving Cream - Citrus')
+    ('2026-06-27', 'Just_Bit2698', 'Osma Tradition Shaving Cream - Citrus')
+
+soap/black-ship-grooming-co-ghost-ship | 2 matching strings
+    ('2026-07-14', 'RedMosquitoMM', 'Black Ship Grooming Co. - Ghost Ship - Shaving Cream Soap')
+    ('2026-07-14', 'RedMosquitoMM', 'Black Ship Grooming Co. - Ghost Ship - Shaving Cream Soap')
+
+soap/big-als-citron | 2 matching strings
+    ('2026-10-06', 'Tarpondoc', 'Big ALS - Citron - Cream')
+    ('2026-10-06', 'Tarpondoc', 'Big ALS - Citron - Cream')
+
+soap/cremo-original-moisturizing-classic-formula | 2 matching strings
+    ('2026-10-11', 'arcaderehab', 'Cremo - Original Moisturizing Classic Formula - Cream')
+    ('2026-10-11', 'arcaderehab', 'Cremo - Original Moisturizing Classic Formula - Cream')
+
+soap/cella-extra-pro-riserva-fresco | 2 matching strings
+    ('2026-10-13', 'plathrop01', 'Cella Professionale Riserva Fresco shaving cream')
+    ('2026-10-13', 'plathrop01', 'Cella Professionale Riserva Fresco shaving cream')
+
+entries with >=1 match: 140 of 140
+saved c244_census.json

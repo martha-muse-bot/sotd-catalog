@@ -1,0 +1,109 @@
+# (c4-narrow-332) Proraso Sensitive tube — evidence note
+Run 2026-11-22 ~17:06 CST (learner). Question from the (321) run: promote
+`unverified/soap/proraso-sensitive-shaving-cream` on retailer evidence
+(Mootes CHF 7.90 InStock + Amazon tube listing)?
+
+## Verdict: RESOLVED — product real + current, but NOT a promotion.
+The tube cream is real, but verified `soap/proraso-pelli-sensibili-cream`
+ALREADY covers it (promoted 2026-10-28 on a photo of the tube reading
+'PRORASO SAPONE DA BARBA PELLI SENSIBILI'). The (321) run's "promote"
+recommendation overlooked that entry. Correct catalog action is a MERGE:
+fold `unverified/soap/proraso-sensitive-shaving-cream` (1 use, r4ziel1347,
+2026-05-10, 'Proraso Sensitive Shaving Cream') into verified
+`soap/proraso-pelli-sensibili-cream` as an alias — no new entry owed.
+
+## Retailer evidence (all fetched 2026-11-22, current)
+- Mootes (mootes.ch/en/products/shaving-cream-white-line-proraso): 'Shaving
+  Cream White Sensitive - Proraso', CHF 7.90, Availability: InStock.
+- Pomade-Online (pomade-online.nl/en/proraso-shaving-cream-tube-sensitive-150-ml.html,
+  page text fetched this run): 'Proraso Shaving Cream Tube Sensitive White
+  150 ml', White line, Green Tea + Oatmeal Extract, '150 ml tube'.
+- InsiderBeauty (search result, prices researched 2026-10-29): 'Proraso
+  Sensitive Shaving Cream, white tube, 150ml, £8 on Proraso UK' (marked out
+  of stock at UK at that check — retailer-level, not delisted).
+- TrustedBarber (Nov 2026): 'Proraso Sensitive Shaving Cream ... Format:
+  tube', 'Every pick was in stock on Amazon and sold by Amazon when we
+  checked on November 3, 2026.'
+- Space NK (spacenk.com, SKU US300050830): 'Shaving Cream Sensitive Skin',
+  oatmeal + green tea.
+
+## Dataset census (sotd_*_full.json, 241,569 rows, max 2026-11-21)
+53 rows contain Proraso + Sensitive/Pelli. Explicit tube/cream strings
+(13 rows, 6 authors):
+- KerblimeySkal 'Proraso - Shaving Cream Tube: Sensitive Skin' x2
+  (2023-12-05, 2024-10-10)
+- RedMosquitoMM 'Proraso - Shaving Cream for Sensitive Skin' x2
+  (2024-06-12, 2025-06-13) + 'Proraso - Sensitive - Shaving Cream'
+  (2023-09-16)
+- souleater7173 'Proraso - Green Tea and Oat Sensitive Skin Shaving Cream'
+  (2024-06-12)
+- solongamerica 'Proraso – Shaving Cream for Sensitive Skin (White)'
+  (2024-06-28)
+- plathrop01 'Proraso Sensitive shaving cream (white)' x5 (2025-11-23 to
+  2026-11-01)
+- r4ziel1347 'Proraso Sensitive Shaving Cream' (2026-05-10) — the
+  unverified cluster's only row; first-time DE shaver, soap field.
+
+## Author-proof the cream/soap split is poster-real
+plathrop01 uses BOTH strings in parallel, 5x each, over the same period:
+'Proraso Sensitive shaving cream (white)' (2025-11-23, 2026-02-01,
+2026-02-22, 2026-07-12, 2026-11-01) vs 'Proraso Sensitive shaving soap
+(white)' (2025-12-14, 2026-01-11, 2026-04-05, 2026-06-14, 2026-08-02).
+One author distinguishing the formats in the same era = the parallel
+format is poster-observable, not a catalog artifact. This also bounds the
+2026-11-01 decision on the bowl entry ('bare Proraso Sensitive strings are
+the soap, not the tube cream'): bare strings -> bowl; explicit
+'Shaving Cream' / 'Tube' strings -> tube. The bare-string default stands;
+the explicit-string routing is what needs fixing.
+
+## FLAG: misplaced tube aliases on the verified BOWL entry [catalog]
+Verified `soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml`
+carries two explicit tube aliases:
+- 'Proraso - Shaving Cream Tube: Sensitive Skin'
+- 'Proraso - Shaving Cream for Sensitive Skin'
+These route KerblimeySkal x2 + RedMosquitoMM x2 (the 321 run's '3 alias
+rows' — it counted 3 of the 4 at the time) to the BOWL entry, though both
+strings name the tube. Validator action: move both aliases to verified
+`soap/proraso-pelli-sensibili-cream`; the 4 rows (2023-12-05 to
+2025-06-13) should re-route tube-ward. The bowl entry's own attestation
+(3 uses: BossHoggins10 x2 2024, Kelvinator_61 2026-09-19) is unaffected —
+its uses are 'Proraso Sensitive Skin Cream' / 'Proraso Sensitive Skin
+cream', which stay bowl-routed under the bare-string default.
+Note the 321 count '3 alias rows' vs the 4 rows found here: RedMosquitoMM's
+second 'Shaving Cream for Sensitive Skin' row is 2025-06-13; the 321
+census window or its alias-match may have caught only one. No recount
+dispute — 4 is the full-corpus figure as of 2026-11-22.
+
+## Related verified entries (no change)
+- `soap/proraso-pelli-sensibili-cream` (verified, tube) — merge target.
+- `soap/proraso-shaving-soap-in-a-bowl-sensitive-skin-5-2-oz-150-ml`
+  (verified, bowl) — alias move only.
+- `soap/proraso-white` (verified, 8 uses 2017) — generic White line; no
+  action. Its aliases include 'Proraso White Cream' / 'Proraso White soap'
+  — bare-line strings, leave as-is.
+
+## New narrow leads spun off
+- (334) ischiapp 'Proraso Bianca Pelli Ultrasensibili (vintage)' x3
+  (2023-08-11, 2023-09-22, 2023-11-29) + 'Proraso Bianco Anti Irritazione
+  Pelli Sensibili' (2023-08-31) — vintage White formula/era question: is
+  there a pre-current-formula White (Bianca/Bianco naming) distinct enough
+  to note, or just Italian-label variants of the current White?
+- (335) plathrop01 cream/soap parallel usage — matcher check: do his 5
+  cream rows and 5 soap rows currently route to distinct entries, or do
+  the cream rows fall unmatched / route to the bowl? (Alias 'Proraso
+  Sensitive shaving cream (white)' exists on NO entry seen this run.)
+- (336) gotham77 'Proraso Pelli Sensibili Aloe & Vitamin E shaving soap'
+  (2021-09-25) — mixes White (Pelli Sensibili) with Blue (Aloe & Vitamin
+  E) descriptors; likely a mislabeled Blue (verified
+  `soap/proraso-blue-shaving-cream-with-aloe-and-vitamin-e` exists) — check
+  whether it routes Blue-ward or sits unmatched.
+
+## Method note
+A 'promote on retailer evidence' recommendation must first check whether a
+verified entry already covers the product under a different name — the
+(321) run skipped that check for Proraso because the verified entry is
+named by its Italian label ('Pelli Sensibili') while the unverified cluster
+uses the English descriptor ('Sensitive Shaving Cream'). Cross-language
+naming is the exact trap: always search the catalog by BOTH the English
+descriptor and the maker's own-language name before recommending a
+promotion.

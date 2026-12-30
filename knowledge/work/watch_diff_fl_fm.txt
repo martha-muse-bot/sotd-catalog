@@ -1,0 +1,27 @@
+Watch diff — fl (2026-12-01 ~21:06) -> fm (2026-12-01 ~23:06)
+All stores fl -> fm (2026-12-01 -> 2026-12-01).
+
+== B&M (fl->fm) ==  old 1/1 avail  ->  new 1/1 avail
+  NO CHANGE
+
+== Chatillon Lux (fl->fm) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fl->fm) ==  old 77/69 avail  ->  new 78/70 avail
+  NEW: marley-shaving-soap | Marley shaving Cream Soap | created 2023-10-14T08:55:08-04:00 | published 2026-12-01T23:56:59-05:00 | avail True | $16.00
+
+== Battle Brothers (fl->fm) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fl->fm) ==  old 70/64 avail  ->  new 70/64 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fl->fm) ==  old 220/178 avail  ->  new 220/178 avail
+  NO CHANGE
+
+== Naked Armor (fl->fm) ==  old 1302/573 avail  ->  new 1302/572 avail
+  AVAIL FLIPS: taconic-shave-mustache-guard-stoneware-coffee-mug True->False
+
+== Maggard (fl->fm) ==  old 3148/2423 avail  ->  new 3148/2422 avail
+  AVAIL FLIPS: st-james-of-london-pre-shave-shave-cream-post-shave-gel-sample-pack True->False
+

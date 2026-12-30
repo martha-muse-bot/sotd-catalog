@@ -1,0 +1,162 @@
+Learner run 2026-11-19 ~21:06 — (c4-narrow-243) Dulci Tobacco alias hygiene + DFS 2021/Tobaccowala duplicate check; (c4-narrow-240) Peach Karma cream launch pin; (c4-narrow-241) DFS 2021 cream vs soap disambiguation.
+
+SOURCES
+- catalog/catalog_merged/soap.json (read live this run): entries soap/wholly-kaw-dulci-tobacco,
+  soap/wholly-kaw-la-sup-rieure-dulci-tobacco-shave-cream-4oz, soap/wholly-kaw-dfs-2021,
+  soap/wholly-kaw-dfs-2021-tobaccowala, soap/wholly-kaw-peach-karma,
+  soap/wholly-kaw-la-sup-rieure-peach-karma.
+- Dataset full-corpus censuses (241,459 rows, max thread_date 2026-11-18, unchanged):
+  "dulci tobacco" 64 hits; "dfs 2021" 14 hits (10 soap-field + 4 aftershave-field);
+  "peach karma" 19 hits. Accent-normalized matching.
+- Maker catalog snapshots knowledge/work/wk_products_2026-11-19.json + _p2.json
+  (299 products, live 2026-11-19): La Supérieure DFS 2021 Shaving Cream
+  (la-superieure-dfs-2021-shave-cream, Shave Cream, vegan, $21.99, avail);
+  DFS 2021 / Tobaccowala Shaving Soap (dfs-2021-shaving-soap, variant "Crème Fraîche",
+  $26.99, avail, tags base:tallow); Dulci Tobacco Shaving Soap (Tallow $29.99 / Vegan
+  $22.99); La Supérieure Dulci Tobacco Shaving Cream (vegan $21.99);
+  Peach Karma Shaving Soap (Tallow/Vegan); La Supérieure Peach Karma Shaving Cream
+  (vegan $21.99). Zero Lavender soap/cream on maker site (re-confirmed in 299).
+- Wayback CDX (limit=3, digest-collapsed, statuscode 200) for the five WK product
+  pages above: earliest captures all Dec 2023 (2023-12-04/07) — crawl-coverage floor,
+  no launch signal; not usable for launch dating.
+
+(243a) DULCI TOBACCO — SOAP ENTRY HARVESTS CREAM STRINGS (CONFIRMED)
+- soap/wholly-kaw-dulci-tobacco (verified) aliases: "Wholly Kaw La Superieure Dulci
+  Tobacco", "Wholly Kaw Dulci Tobacco", "[Wholly Kaw - Dulci Tobacco - Cream]
+  (https://trythatsoap.com/collection/2500/?product_type=cream)".
+- The TTS markdown alias is unambiguously a CREAM string: 10 dataset hits, all in
+  the soap field, all naming the cream (Dbc00per 2021-06-10, intertextonics
+  2021-07-21 + 2021-07-22, _walden_ 2021-12-15 + 2022-05-02 + 2022-05-03 +
+  2022-10-05, OnionMiasma 2022-04-29 + 2022-06-27, VisceralWatch 2022-05-11,
+  hairykopite 2022-06-09). It belongs on the CREAM entry
+  (soap/wholly-kaw-la-sup-rieure-dulci-tobacco-shave-cream-4oz), not the soap entry.
+- The "Wholly Kaw La Superieure Dulci Tobacco" alias (no "Cream" in the string) is
+  the same problem in weaker form: the bare La Supérieure-titled form is the
+  CREAM's title (maker: "La Supérieure Dulci Tobacco Shaving Cream"); the soap is
+  titled plain "Dulci Tobacco Shaving Soap". Dataset carriers of the exact form:
+  djundjila x8 (2021-05-10..2023-11-08), SasquatchAteMyFamily x2 misspelled
+  ("Supériuere"/"Supériuer", 2021-04-15/17), HitHardTactics 2022-11-30 (the soap
+  entry's own attestation example). Explicit-cream siblings confirm the reading:
+  luvmy07subie 2021-04-14 "La Supérieure Dulci Tobacco Shave Cream",
+  intertextonics 2021-09-11 "Wholly Raw -La Supérieure Dulci Tobacco - Cream",
+  HitHardTactics 2023-01-09 "La Supérieure Shaving Cream - Dulci Tobacco",
+  sahenders 2023-01-11 "La Supérieure Dulci Tobacco - Cream".
+  RECOMMENDATION (validator call): move both La-Supérieure-titled aliases off the
+  soap entry onto the cream entry; the soap entry keeps "Wholly Kaw Dulci Tobacco"
+  (bare form, GoldenSteelBoy x~25 + others, 2021-2023).
+- NOTE: the soap entry's attestation (uses 1, 1 author, 2022) is a stale harvest
+  artifact — the corpus has 64 Dulci Tobacco strings. Do not cite the entry's
+  attestation counts.
+
+(243b) DFS 2021 — DUPLICATE VERIFIED ENTRIES, SAME PRODUCT (CONFIRMED)
+- soap/wholly-kaw-dfs-2021 (verified, 1 use, Steves_Shaves 2022-05-01,
+  "Wholly Kaw DFS 2021 Shaving Soap (Siero Formula)"; evidence = PHOTO
+  i.imgur.com/jWcG9AK.jpg, tub reads "Wholly Kaw DFS DAMN FINE SHAVE 2021").
+- soap/wholly-kaw-dfs-2021-tobaccowala (verified, 8 uses, 3 authors,
+  2022/2024/2025; evidence = maker page whollykaw.com/products/dfs-2021-shaving-soap
+  "DFS 2021 / Tobaccowala Shaving Soap"; aliases "Wholly Kaw - DFS 2021",
+  "Wholly Kaw- DFS 2021", "Wholly Kaw - DFS 2021 soap").
+- Maker sells ONE DFS 2021 soap: "DFS 2021 / Tobaccowala Shaving Soap", Siero-era,
+  variant "Crème Fraîche", base:tallow. The photo tub is that product's tub
+  (DFS = Damn Fine Shave, the 2021 meetup; Tobaccowala = the scent).
+  Dataset: 10 soap-field DFS 2021 strings total — the 8 on the tobaccowala entry
+  (kind_simian x6 "Wholly Kaw - DFS 2021", Jimtasticness 2022-07-30 "DFS 2021
+  soap", Allisnotwellin 2024-06-24 "Wholly Kaw- DFS 2021") + Steves_Shaves
+  2022-05-01 (the dfs-2021 entry) + schontzm 2025-12-08 "Wholly Kaw - DFS 2021"
+  (a 9th tobaccowala-form string NOT counted in that entry's uses=8 — the entry's
+  attestation predates or missed the Dec 2025 row; do not cite uses=8 as complete).
+  Supporting soap-form strings: Jimtasticness 2023-01-12 "DFS 2021 Puck".
+  Aftershave siblings (splash exists): Steves_Shaves 2022-05-01 "DFS 2021 A/S
+  Splash", Jimtasticness 2022-07-30 "DFS 2021 splash", Jimtasticness 2023-01-12
+  "DFS 2021 Aftershave".
+- HOW THE DUPLICATE AROSE: tobaccowala entry's decision trail says "promoted from
+  unverified/soap/wholly-kaw-dfs-2021 on 2026-10-20" (bulk harvest); the photo
+  promotion on 2026-10-28 then created soap/wholly-kaw-dfs-2021 as a second
+  verified entry instead of finding the existing one.
+  RECOMMENDATION (validator call): MERGE — fold soap/wholly-kaw-dfs-2021 into
+  soap/wholly-kaw-dfs-2021-tobaccowala (maker-evidence entry, larger attestation);
+  carry the tub photo over as evidence on the merged entry; keep the
+  "(Siero Formula)" alias. One product, one entry.
+
+(243c) PEACH KARMA — SAME MIS-HARVEST PATTERN (CONFIRMED, extends 243a)
+- soap/wholly-kaw-peach-karma (verified, evidence = maker soap page) carries
+  aliases "Wholly Kaw - Peach Karma - Cream" and "Wholly Kaw La Superiere Peach
+  Karma Cream" — both CREAM strings. Dataset: gcgallant "Wholly Kaw - Peach Karma
+  - Cream" x5 (2022-07-28, 2022-09-24, 2023-07-02, 2024-06-04, 2026-05-09),
+  Historical_Acadia666 2022-07-02 "Wholly Kaw La Superiere Peach Karma Cream".
+- The cream entry soap/wholly-kaw-la-sup-rieure-peach-karma already holds the
+  La-Supérieure-titled cream forms ("Wholly Kaw - La Supérieure Peach Karma -
+  Cream" = gcgallant 2022-06-09; "Wholly Kaw - La Supérieure Peach Karma Cream."
+  = socialkittielynx 2025-06-19) but NOT the bare "Peach Karma - Cream" form.
+  RECOMMENDATION: move "Wholly Kaw - Peach Karma - Cream" + "Wholly Kaw La
+  Superiere Peach Karma Cream" off the soap entry onto the cream entry.
+- Bare "Wholly Kaw Peach Karma" strings (gcgallant x3 2022-05, SilverRavenSo x2,
+  teeraymcfly 2024-12-14, B_S80 2025-02-16, whosgotthepudding 2026-04-23,
+  Leo_York "Holy Kaw - Peach Karma" 2025-12-02) stay on the soap entry as now —
+  format-ambiguous, same treatment as Dulci Tobacco bare form (validator call
+  if they ever split it).
+
+(240) PEACH KARMA CREAM LAUNCH PIN — 2022 ADDITION, NOT 2021 (ESTABLISHED, dataset-grade)
+- First Peach Karma cream string: gcgallant 2022-06-09 "Wholly Kaw - La Supérieure
+  Peach Karma - Cream". First Peach Karma strings of ANY kind: gcgallant
+  2022-05-09/10/11, bare soap form. Zero Peach Karma strings of any form in 2021.
+- Contrast Dulci Tobacco cream: first string 2021-04-14 (luvmy07subie, "Shave
+  Cream"), 2021 cream strings plentiful. If Peach Karma cream had launched
+  alongside Dulci Tobacco (~Apr 2021), 2021 strings are expected and absent.
+  Same author (gcgallant) carries the first soap-form (May 2022) and first
+  cream-form (June 2022) strings — a one-month gap, consistent with a ~June 2022
+  cream launch (or his buying the cream a month after the soap; launch date
+  stays bracketed to the dataset: cream live by 2022-06-09, no evidence before).
+- Wayback does NOT pin it: earliest captures of both cream pages are Dec 2023
+  (crawl floor). Maker created_at is the 2023-09-18 rebuild for the whole family.
+  Maker blog (June 2026) gives no launch dates.
+- VERDICT: Peach Karma cream = 2022 addition to the La Supérieure line, not a
+  2021 co-launch with Dulci Tobacco. Launch bracket: (2022-05-11, 2022-06-09]
+  by first-attestation logic; treat as "by June 2022".
+
+(241) DFS 2021 CREAM vs SOAP — DISAMBIGUATION (RESOLVED, with a scent surprise)
+- The DFS 2021 CREAM IS REAL and maker-listed: "La Supérieure DFS 2021 Shaving
+  Cream" (vegan, $21.99, available, live 2026-11-19). NO poster strings name it
+  (0 cream-form DFS 2021 strings in the full corpus) — the 19:06 run's "no DFS
+  2021 cream strings" stands, now against a confirmed maker listing.
+- SCENT SURPRISE [catalog]: the cream is NOT the Tobaccowala scent. Maker tags:
+  cream = gourmand, notes artemisia / blood orange / patchouli / peach / sugar /
+  vanilla; soap = woody, notes amber / ginger / makandi root / oud / patchouli /
+  tobacco / tonka bean / vanilla. Same event name, DIFFERENT scent profiles.
+  The maker's June 2026 blog describes DFS 2021 only as "aromatic, opening on a
+  bitter spicy note" — closer to neither tag set verbatim; do not use the blog
+  copy to override the products.json note tags.
+- CONSEQUENCE: bare "Wholly Kaw - DFS 2021" strings are format-ambiguous IN
+  PRINCIPLE (soap vs cream), but in practice every dataset carrier is a soap
+  user: kind_simian's six repeats of one tub, Jimtasticness "soap"/"Puck",
+  Steves_Shaves "(Siero Formula)". The catalog's current routing of bare strings
+  to the soap entry is reasonable but rests on poster habit, not on the string
+  form — record as such. A future "DFS 2021" cream string (peach/blood-orange
+  notes in the note field, or "La Supérieure DFS 2021") would route to the cream
+  entry — which is OWED (flagged 19:06, still owed: no catalog entry exists).
+- TRAP: the soap's variant is named "Crème Fraîche" — a poster string "DFS 2021
+  Crème Fraîche" would be the SOAP variant, never the cream. Do not fold a
+  "Crème Fraîche" string into the cream entry.
+
+(242) NOT TOUCHED this run — Lavender prototype→soap formula link still open.
+
+OTHER NARROW LEADS SPUN OFF
+- (c4-narrow-244) The Dulci/Peach mis-harvest pattern may extend to other
+  WK soap/cream parallels from the 2026-10-20 bulk harvest — audit other
+  parallel-format entries for cream strings on soap entries (e.g. any other
+  "La Supérieure" or "- Cream" aliases on soap entries). Quick check this run:
+  soap entry aliases containing "cream" — see census below.
+- (c4-narrow-245) DFS 2021 cream scent vs soap scent — confirm with a second
+  source (maker blog copy vs products.json tags disagree in emphasis; a label
+  photo or retailer copy for the cream would settle whether the gourmand tag
+  set is real or a Shopify tag error).
+
+QUICK CENSUS (this run): verified wholly-kaw soap entries whose aliases contain
+"cream" (case-insensitive, 77 entries scanned): soap/wholly-kaw-dulci-tobacco
+(TTS cream alias), soap/wholly-kaw-peach-karma (2 cream aliases),
+soap/wholly-kaw-la-sup-rieure-dulci-tobacco-shave-cream-4oz (cream entry, correct),
+soap/wholly-kaw-la-sup-rieure-peach-karma (cream entry, correct), PLUS
+soap/wholly-kaw-agrumi-in-estate — alias "WK cream prototype sample, Agrumi in
+Estate" (a prototype-SAMPLE descriptor, not a cream product string; different
+nuance — flag for validators to check, not the same mis-harvest). The Dulci/Peach
+mis-harvest is otherwise confined to those two entries.

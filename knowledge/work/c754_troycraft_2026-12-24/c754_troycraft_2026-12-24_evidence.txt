@@ -1,0 +1,113 @@
+TroyCraft (754) — evidence note, learner run 2026-12-24 ~08:06 EST
+================================================================
+
+Thread: backlog (754) — TroyCraft knot-pairing + named-shape watch, spun off
+the 2026-12-13 ~01:06 deep-dive. Also a DATING CORRECTION to that run.
+
+DATASET CENSUS (full corpus, sotd_2016–2026_full.json, 242,991 rows,
+max 2026-12-20; no new pull this run)
+- "troycraft" (any field): exactly 3 rows / 2 authors (was 2 rows when (754)
+  was parked Dec 13; the third is new since then).
+  1. Madflava81, 2022-11-02, thread yjx2fr — brush "[TroyCraft 24mm Maggard
+     SHD](https://imgur.com/a/Wxxnc7B)", notes verbatim: "I got this brush
+     yesterday. It's is going to be a gift for my dad along with the Muhle
+     R95 and a tub of B&M Taiga. It's made from Australian Red Gum tree by
+     local brush maker [TroyCraft](https://m.facebook.com/TroyCraftCustomShavingBrushes/)"
+  2. silverlifter, 2026-12-11, thread 1yi57rm — brush "TroyCraft Unbleached
+     Boar", notes = i.redd.it photo link sqyk0c3jt17i1.jpeg + rose/heart emoji.
+  3. silverlifter, 2026-12-18, thread 1ynp5mv — brush "TroyCraft Unbleached
+     Boar" (same brush, second use; notes null). NEW since the Dec 17 watch.
+- Author census: Madflava81 = 954 rows total, exactly 1 "troy" row;
+  silverlifter = 46 rows total, exactly 2 "troy" rows. No other TroyCraft
+  strings from either author in any field.
+
+CATALOG STATE (checked live this run)
+- catalog/catalog_merged/knot.json (47 entries): the verified
+  knot/maggard-razors-shd-two-band-badger-knot entry carries the Madflava81
+  row in its `clusters` list ("troycraft 24mm maggard shd") — the knot half
+  is already correctly credited. No TroyCraft alias on the entry.
+- catalog/catalog_merged/brush.json (8,759 entries): ZERO TroyCraft brush
+  entries. The 4 "troy" hits are "Destroyer" false positives (Omega Pro 48
+  "Tub Destroyer", Zenith B37, Dogwood "Death, the Destroyer of [Soaps]",
+  RDC "Cupcake, Destroyer of Worlds").
+- No TroyCraft entry in any handle shard (per the Dec 13 check; re-confirmed
+  by the brush-shard census above).
+
+B&B ATTESTATIONS (read in full via browser.open, crawled 2026-12-24)
+- Blackland Brotherhood thread 494998, p.84, post #1,671 (post-12005263):
+  "Blackbird SS / Minora / TroyCraft 'Purple Haze' 24mm Lansky HD /
+  The Dead Sea soap and splash" + photo IMG-5661a.jpg.
+  DATE: ~Nov 2022 — post IDs 12004xxx–12015xxx; #1,675 on the same page
+  carries image 20221110_103254 (Nov 10, 2022). NEW attestation this run;
+  the Dec 13 deep-dive missed it. 'Purple Haze' is the first named TroyCraft
+  colorway; "Lansky HD" is a synthetic-knot label (see below).
+- Same thread, p.102, post #2,031 (post-12170406): "BlackBird SS, BIC,
+  TroyCraft 26mm G5C, Tabac Soap, Tuscan Oud Splash" + photo IMG-7939a.jpg.
+  DATE: ~Mar 19–20, 2023 — neighbours carry images dated 20230318–20230323
+  (#2,026 Mar 18, #2,028 Mar 19, #2,032 Mar 20). CORRECTION to the Dec 13
+  run, which dated this post "Dec 2026" from the thread page's "Updated
+  2026-12-07" stamp: that stamp is the thread's last-update date, not the
+  post date. The "maker still in circulation late 2026" conclusion SURVIVES
+  the correction — it now rests on silverlifter's Dec 11 + Dec 18, 2026 rows,
+  not on #2,031.
+- B&B post authors: NOT pinned — the text extraction strips author names
+  (avatar images only); permalink opens return the same page text. The two
+  B&B posts could share one author (same thread, both Blackbird owners) or
+  be two people. Distinct-author count for the maker is therefore 2 certain
+  (Madflava81, silverlifter) + 1–2 B&B, NOT a firm 4. The Dec 13 "3 authors"
+  gloss is softened accordingly.
+
+FACEBOOK PAGE (browser.open, 2026-12-24)
+- m.facebook.com/TroyCraftCustomShavingBrushes — exists, professional
+  account, 143 followers (140 on Dec 13). Posts login-walled; no post text
+  read. Still the only known channel: no website, Etsy, or Instagram found
+  in 5 search rounds (TroyCraft + Australia / red gum / Facebook page name /
+  Reddit / "Purple Haze").
+
+"LANSKY HD" KNOT (new narrow lead 1087)
+- B&B 635344 "Synthetic versus Badger", p.3, post #42 (post-12157323,
+  ~Feb 2023): "I now own a 26mm G5C Fan, 26mm G7 Oumo, 24mm lansky hd and
+  these are excellent, still retain their amazing lathering ability and now
+  even look like badgers." — "lansky hd" listed alongside AP G5C and Oumo G7
+  as a synthetic knot the poster owns. Second attestation of the name (with
+  the TroyCraft #1,671 string). Vendor/origin UNPINNED — no retailer or
+  maker page found; "Lansky" as a knot brand has no other trace in search.
+  Note: "HD" also appears in "Mocasoft HD" (same thread, #56) — HD may be a
+  grade suffix, not part of a brand name. Do NOT fold "Lansky HD" strings to
+  any knot entry. Re-open on a retailer listing or a second named vendor.
+
+WEB SEARCH — negative rounds (no TroyCraft maker site, Etsy, IG, or
+additional forum attestation):
+- "TroyCraft custom shaving brushes Australia" / "TroyCraftCustomShavingBrushes
+  Facebook" / "\"TroyCraft\" shaving brush" / "\"TroyCraft\" brush maker
+  Australia red gum" / "TroyCraft shaving brush reddit wicked_edge OR
+  wetshaving" / "\"TroyCraft\" \"Purple Haze\" OR \"G5C\" OR \"Lansky\" brush" /
+  "TroyCraftCustomShavingBrushes OR \"TroyCraft\" shaving brush maker Troy".
+- False friend re-confirmed: "Troycraft" (Lehman's Amish wall mops, Atlee &
+  Mary) is unrelated — never fold. Bare "Troy" ambiguous — never auto-apply.
+
+WATCHES (spot check this run)
+- (478) B&M: products.json live 2026-12-24 — 90 products, 43 any-avail, ZERO
+  flips vs the 06:06 (c1083) feed by id-level diff. 28 shaving-soap listings;
+  Lavanille sample available $3.99. (Handle-guessed price lookups for
+  spice/seville/ubrique/dorco returned None — handles differ; the id-level
+  diff is the citable check.)
+- (e) CL Parfums wind-down: products.json live — 12 products, same four
+  "To Be Discontinued" titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz, $4 samples.
+  NO CHANGE.
+- (1027)/(1019): no new dataset pull — B17 Magic Hour still 1 row; B19 still
+  zero. Dec 21 and Dec 22 still missing per the Dec 22 keeper ruling.
+
+RESOLUTION
+- (754) RESOLVED: knot-pairing pattern established (four knots across four
+  brushes — Maggard SHD 24mm, AP G5C 26mm, Lansky HD 24mm, unbleached boar);
+  TroyCraft is a handle-only maker, third-party knots, split credit.
+  Named shapes: NONE surfaced — 'Purple Haze' is a colorway name (quoted),
+  not a shape; no maker shape catalog exists (Facebook-only, no site).
+  Watch downgrades to a first-string watch for a second 'Purple Haze' owner
+  or any new named colorway (new lead 1088).
+- (752) maker identity (first name / Australian state / start date) and
+  (753) imgur Wxxnc7B photo read remain OPEN (live-browser jobs).
+
+Files: watches/bm_products.json + cl_products.json (this run's feeds).

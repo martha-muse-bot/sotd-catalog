@@ -1,0 +1,27 @@
+Watch diff — fm (2026-12-01 ~23:06) -> fn (2026-12-02 ~01:06)
+All stores fm -> fn (2026-12-01 -> 2026-12-02).
+
+== B&M (fm->fn) ==  old 1/1 avail  ->  new 1/1 avail
+  NO CHANGE
+
+== Chatillon Lux (fm->fn) ==  old 12/12 avail  ->  new 12/12 avail
+  NO CHANGE
+
+== Black Ship (fm->fn) ==  old 78/70 avail  ->  new 78/70 avail
+  NO CHANGE
+
+== Battle Brothers (fm->fn) ==  old 11/10 avail  ->  new 11/10 avail
+  NO CHANGE
+
+== House of Mammoth (fm->fn) ==  old 70/64 avail  ->  new 70/64 avail
+  NO CHANGE
+
+== TBS / The Black Stuff (fm->fn) ==  old 220/178 avail  ->  new 220/178 avail
+  NO CHANGE
+
+== Naked Armor (fm->fn) ==  old 1302/572 avail  ->  new 1302/572 avail
+  NO CHANGE
+
+== Maggard (fm->fn) ==  old 3148/2422 avail  ->  new 3148/2421 avail
+  AVAIL FLIPS: martin-de-candre-fougere-artisan-shaving-soap-200g True->False
+

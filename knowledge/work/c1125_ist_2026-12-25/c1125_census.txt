@@ -1,0 +1,99 @@
+corpus rows: 242991
+corpus date span: 2016-05-01 -> 2026-12-20
+
+== I.S.T. Special (any punctuation) [i\.?\s*s\.?\s*t\.?\s*special] fields=ALL: 15 rows ==
+authors: {'steelersroc86': 2, 'hairykopite': 1, 'hugbckt': 1, 'Priusaurus': 11}
+first-hit fields: {'soap': 2, 'notes': 2, 'brush': 11}
+date span: 2018-12-10 -> 2026-08-28
+  2018-12-10 steelersroc86 [soap] brush='26mm B6 - Dogwood Andromeda' notes='Monday SOTD:\n*\n*\n*\n*\nShoutout to my not so secret santa, /u/BourbonInExile for hooking me up with this tub of soap. Fantastic oriental scent and the chiseled face performance is good enough to get the'
+  2018-12-11 steelersroc86 [soap] brush='26mm B6 - Dogwood Andromeda' notes='Tuesday SOTD:\n*\n*\n*\n*\nSecond day in a row for a shout out?! It needs to be done. Thanks to /u/ahjoyc2 for letting me borrow and use the Gillette Hybrid Tech. Just on the first use I started to fall in'
+  2023-07-24 hairykopite [notes] brush='Simpsons – Berkeley' notes='[July 24, 2023 – LG2023 Day Twenty Four](https://imgur.com/a/jzTAqeM)**\nFirstly thank you to u/marquis90 for my smushy, Liquirizia e Magnolia is not a scent I would normally pick up with the notes see'
+  2023-09-12 hugbckt [notes] brush='Stirling Synthetic Li’l Brudder' notes='September 12, 2023**\nWays to support a loved one who you feel may be considering suicide:\nAsk. Asking someone if they are thinking about suicide will not "give someone the idea" or encourage them.[^(1'
+  2026-08-01 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes="[**August 1, 2026**](https://i.imgur.com/WRlw7r2.jpeg)\nOnly doing $ShepherdsofStirling this year. I already know I won't be able to shave daily this month and I'm gonna need to mix up the other aspect"
+  2026-08-02 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 2, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-04 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 5, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-06 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 6, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-07 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 7, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-13 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 13, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-16 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 16, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-17 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 17, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-21 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 21, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-22 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 22, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-28 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 28, 2026**\n$Discord $ShepherdsofStirling'
+
+== bare I.S.T. token [\bi\.?s\.?t\.?\b] fields=ALL: 30 rows ==
+authors: {'Tonality': 1, 'MajorMinceMeat': 1, 'Impressive_Donut114': 4, 'InfernalInternal': 1, 'djundjila': 5, 'Marquis90': 1, 'Tetriside': 1, 'Teufelskraft': 1, 'guy___________': 1, 'Eructate': 1, 'pi-rho': 1, 'Priusaurus': 11, 'cubskru': 1}
+first-hit fields: {'notes': 19, 'brush': 11}
+date span: 2019-06-14 -> 2026-10-26
+  2019-06-14 Tonality [notes] brush='Semogue 2010 LE boar' notes='-\n[June 14, 2019 - Hola, hallo, ciao, bonjour, olá](https://imgur.com/a/c0ViLRN)\n*\n*\n*\n*\n*\n*\n*\nLa rasatura odierna del giorno presenta la meravigliosa formula vegetale del Saponificio Varesino. Questo'
+  2020-06-13 MajorMinceMeat [notes] brush='stirling soap co boar brush' notes="June 13 2020 maggard razors day\nBefore today I had never tried maggard razors products. I must say I am incredibly surprised. Amazing lather great scent decent price.\nI really don't have a whole lot o"
+  2021-06-18 Impressive_Donut114 [notes] brush='Grizzly Bay Fanchurian' notes='[**June 18, 2021 - Flex Your Haiku Day**](https://i.imgur.com/pkE2zPZ.jpg)\nNot what I wanted\nTo smell like, lingering near\nThe door of The Club\nSophisticated\nSmokey, boozy, neatly sweet\nThough not for'
+  2021-07-22 InfernalInternal [notes] brush='Dogwood Handcrafts Mire 26mm Maggards B&W' notes='[July 22, 2021 - My Mjølnir](https://imgur.com/a/RAMZgGw)**\nI love this Gen 2 on the Strop handle. To quote Boris the Bullet Dodger, "Heavy is good. Heavy is reliable. If it doesn\'t work, you can alwa'
+  2022-02-21 djundjila [notes] brush='Prometheus Handcrafts Bob with 28 mm Maggard Timberwolf knot' notes='After a bunch of these leg shaves, [meine name ist Karl, ich bin expert](https://imgur.com/W0GHPss.gif), I know all the spots under the knee, around the ankle and along the shin that are susceptible t'
+  2022-06-05 Marquis90 [notes] brush='Mühle Silvertip Badger with fine resin handle' notes='[June 5, 2022 - Karpatka recipe](https://i.imgur.com/zCasQzI.jpeg)**\n[SOTD full album](https://imgur.com/a/QBMAZBX)\nA few years before I met u/Teufelskraft on reddit, we were on a road trip through ea'
+  2022-06-12 Tetriside [notes] brush='Semogue Owner&#39;s Club Mixed Badger/Boar' notes='[June 12, 2022 - LG: Everything is Rosey](https://imgur.com/a/J4snv8D)**\nDaily Challenge: It&#39;s been a long day. It&#39;s dark outside, and I just managed to get my shave done. Check my SOTD pics t'
+  2022-06-15 Impressive_Donut114 [notes] brush='Zenith B33' notes='[June 15, 2022 - LG22 Day 15: War Department Day](https://i.imgur.com/5oUGT5a.jpg)**\nWe’re in the middle of the hottest day of the year and day two of no A/C so, for the dogs’ sake we bugged out and h'
+  2022-09-21 Teufelskraft [notes] brush="grandpa's vintage yellow bakelite handle w/ 22 mm AP Shave Co. SynBad" notes="Einfach vergessen lol**\nIch kann heute Abend nicht mehr ordentlich englisch schreiben, deshalb mal auf deutsch. Für alle Interessierten gibt's ja zum Glück Google Übersetzer und ähnliches...\nHatte nen"
+  2022-11-01 djundjila [notes] brush='Chisel and Hound Azurite with 26 mm Maggard Tuxedo knot' notes="So this is one of the sillier wetshaving purchases in my recent history, but I've been wondering about the practical difference between carbon steel and stainless steel in straight razors (other than "
+  2022-11-18 guy___________ [notes] brush='Omega 10049' notes='Nov. 18, 2022**\nGood shave this morning. This brush ist still stiffer than the other boars.\nTake care :)\nShared from My Shave Den for iOS'
+  2023-07-28 Eructate [notes] brush='Zenith 80R Boar Brush' notes="[**July 28, 2023 Frugal Friday**](https://imgur.com/a/DPBoS6h)\nHow could I not use Arko today, is there actually anything in this hobby cheaper than Arko? I'm one of those that doesn't mind Arko, but "
+  2023-11-14 djundjila [notes] brush='Zenith B21 (XL chrome-plated copper handle, 28 mm knot with 50 mm loft)' notes="I was always worried about using up too much of my precious uNoBtAiNiUm Irisch Moos, but since u/J33pGuy13's group buy I have a shiny backup stick: Das Moos ist los! Aaaand, I smell glorious.\nDifficul"
+  2024-04-02 Impressive_Donut114 [notes] brush='Grizzly Bay White Tuxedo 26mm' notes='April 2, 2024 – Heute ist Tabacdienstag**\nAs I recounted to u/djunjilla, I hit the bottom bump of my Tank^TM this morning. Time to restock. Maybe I’ll find a stash of Tallow somewhere.\nHappy Tuesday a'
+  2024-11-09 djundjila [notes] brush='Zenith r/Wetshaving exclusive MOAR BADGER  (Silvertip)' notes='Santa Claus vibes in casa djundjila this Saturday morning with ~~ginger bread and mandarine oranges~~ *Seaforth! Spiced*. So nice.\nThe ginormeous soft pillow that is the Moar Badger is wonderful to us'
+  2024-11-13 djundjila [notes] brush='Mühle Purist (21 mm silvertip badger, ebonite handle)' notes="Black Watch is an all time favourite of mine. I like to combine it with Cerberus, Braeburn or other warm fruity fragrances, but this is trickhole week for me, so I'm trickholing it. It never disappoin"
+  2026-04-13 pi-rho [notes] brush='Zenith - Olivewood Boar (507U-SE) - 28mm' notes='Ugh. Monday again. *«Wenigstens ist heute Moos-Montag.»*\nHave a good day.'
+  2026-08-01 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes="[**August 1, 2026**](https://i.imgur.com/WRlw7r2.jpeg)\nOnly doing $ShepherdsofStirling this year. I already know I won't be able to shave daily this month and I'm gonna need to mix up the other aspect"
+  2026-08-02 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 2, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-04 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 5, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-06 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 6, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-07 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 7, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-13 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 13, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-16 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 16, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-17 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 17, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-21 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 21, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-22 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 22, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-28 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 28, 2026**\n$Discord $ShepherdsofStirling'
+  2026-10-05 Impressive_Donut114 [notes] brush='Grizzly Bay White Tuxedo 26mm' notes='05 Oktober 2026 - LG26 Day 5: Weltmeisterschaft Day**\nTags:** $Discord\nDas Heutige Thema**\nDie deutsche elf holt den pokal,  Ihr fußball ist eher banal.   Nur die Tabac-Rasur  Bringt sie auf siegesspu'
+  2026-10-26 cubskru [notes] brush='Trotter Emerald Sea STF XL' notes='Should\'ve pulled the trigger and bought B&M Waves so I could rub it in your smug little rule description\'s face. What do you mean "before you were born" and then exclude this banger of a 90\'s scent ba'
+
+== BrontoBoar [brontoboar] fields=ALL: 11 rows ==
+authors: {'Priusaurus': 11}
+first-hit fields: {'brush': 11}
+date span: 2026-08-01 -> 2026-08-28
+  2026-08-01 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes="[**August 1, 2026**](https://i.imgur.com/WRlw7r2.jpeg)\nOnly doing $ShepherdsofStirling this year. I already know I won't be able to shave daily this month and I'm gonna need to mix up the other aspect"
+  2026-08-02 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 2, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-04 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 5, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-06 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 6, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-07 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 7, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-13 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 13, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-16 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 16, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-17 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 17, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-21 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 21, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-22 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 22, 2026**\n$Discord $ShepherdsofStirling'
+  2026-08-28 Priusaurus [brush] brush='Rad Dinosaur Creations - I.S.T. Special - 30mm BrontoBoar' notes='August 28, 2026**\n$Discord $ShepherdsofStirling'
+
+== ISS Special [\biss\b.{0,20}special|\bspecial\b.{0,20}\biss\b] fields=ALL: 11 rows ==
+authors: {'brokenjaw622': 11}
+first-hit fields: {'brush': 11}
+date span: 2026-05-19 -> 2026-11-25
+  2026-05-19 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~26mm Manchuridon Badger' notes='[May. 19, 2026](https://i.imgur.com/fj3aFrR.jpeg)**\nWith Bonaire returning to Chicago Grooming today, figured it was the perfect time to break out the OG.\nAlso, this new Rad Dino handle is killer as i'
+  2026-06-04 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Jun. 4, 2026](https://i.imgur.com/AboQ2DP.png)**\n63 points total.\n3 points for shaving every day.\n60 points bonus points as of now.'
+  2026-07-21 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Jul. 21, 2026](https://i.imgur.com/hou74MV.png)**'
+  2026-07-29 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Jul. 29, 2026](https://i.imgur.com/xDselpn.jpeg)**'
+  2026-08-01 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Aug. 1, 2026](https://i.imgur.com/oTuOn3s.jpeg)**\nu/Drake_Mallard_1991\n$darkwing'
+  2026-08-02 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Aug. 2, 2026](https://i.imgur.com/KgQBf79.png)**\n$darkwing'
+  2026-08-03 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Aug. 3, 2026](https://i.imgur.com/YWU0573.jpeg)**\n$darkwing'
+  2026-08-18 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Aug. 18, 2026](https://i.imgur.com/8NoUO0c.png)**'
+  2026-08-24 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Aug. 24, 2026](https://i.imgur.com/vRC2MTF.png)**'
+  2026-11-15 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Nov. 15, 2026](https://i.imgur.com/R9os7BX.jpeg)**'
+  2026-11-25 brokenjaw622 [brush] brush='Rad Dinosaur Creations  ~ISS Special~ 26mm Manchuridon Badger' notes='[Nov. 25, 2026](https://i.imgur.com/HqQV9Xa.png)**'
+
+== bare ISS token [\biss\b] fields=ALL: 21 rows ==
+authors: {'mammothben': 1, 'pencilneckgeekster': 1, 'tsrblke': 4, 'brokenjaw622': 12, 'Confident_Media_4304': 1, 'jwoods23': 1, 'mpark6288': 1}
+first-hit fields: {'notes': 9, 'brush': 11, 'fragrance': 1}
+date span: 2020-05-31 -> 2026-11-25
+
+== Priusaurus in notes [priusaurus] fields=['notes']: 429 rows ==
+authors: {'Tetriside': 10, 'Priusaurus': 27, 'Enndeegee': 6, 'EldrormR': 2, 'Glass_Procedure7497': 1, 'iamhonestlylying': 15, 'wallygator88': 1, 'chronnoisseur42O': 15, '2SaintsDude': 6, 'MrTangerinesky': 16, 'loudmusicboy': 8, 'OnionMiasma': 16, 'rocketk456': 1, 'AdWorried2804': 17, 'RedMosquitoMM': 6, 'throwa-waaaay': 5, 'Eructate': 4, 'tsrblke': 32, 'oswald_heist': 3, 'Crisp_Mango': 1, 'Crossan1983': 6, 'hairykopite': 1, 'Marquis90': 3, 'wyze0ne': 1, 'hugbckt': 20, 'pridetwo': 2, 'gcgallant': 3, 'jwoods23': 7, 'ginopono': 6, 'sahenders': 6, 'Impressive_Donut114': 8, 'schontzm': 5, 'Banedon38': 1, 'worbx': 1, 'putneycj': 3, 'resolutewhatever': 1, 'Environmental-Gap380': 5, 'bmac92': 8, 'J33pGuy13': 2, 'jimm262': 1, 'gorgbob': 1, 'BatmanBrady': 3, 'InfernalInternal': 1, 'kind_simian': 1, 'rocketk455': 4, 'Allisnotwellin': 2, 'whosgotthepudding': 2, 'BossHoggins10': 7, 'brokenjaw622': 13, 'djundjila': 4, 'sandmanct1': 4, 'bacconchop': 2, 'SamIAmShepard': 2, 'merikus': 2, 'TheStallionPartThree': 2, 'solongamerica': 5, 'bloodcrab': 1, 'Newtothethis': 1, 'FireDragonMonkey': 3, 'PhilosphicalZombie': 2, 'souleater7173': 2, 'MudAccording': 2, 'curbside_champ': 4, 'blipsnchitz7': 1, 'partyman97_3': 1, 'KerblimeySkal': 1, 'snoo-ting': 33, 'User38514': 1, 'el_guapo26': 1, 'FredBikes9876': 1, 'teeraymcfly': 1, 'Breadheater9876': 1, 'raymoonie': 1, 'Admirable-Nobody-946': 1, 'Gaidin23': 1, 'kitaecw': 2, 'cowzilla3': 2, 'temnomenos': 1, 'JoboozeRum': 1, 'jesseix': 1, 'Specialist-Quiet-833': 3, 'Lathered_Yeti': 4, 'ChrisDaBombz': 1, 'expoqeteer': 2, 'socialkittielynx': 2, 'AntiGUTLLeague': 1, 'Ramjet615': 1, 'coco_for_cocoapuffs': 4, 'Confident_Media_4304': 3, 'tomorrows_LG_today': 4, 'jbird996': 1}
+first-hit fields: {'notes': 429}
+date span: 2022-05-19 -> 2026-11-09

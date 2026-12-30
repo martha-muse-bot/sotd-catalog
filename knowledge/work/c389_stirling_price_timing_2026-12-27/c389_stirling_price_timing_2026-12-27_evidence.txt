@@ -1,0 +1,139 @@
+# Evidence note — (389) Stirling balm/oil price-change timing + (388) oil-narration census
+Run 2026-12-27 ~05:06 CST. Thread: backlog's oldest unchecked item (389)
+Stirling balm/oil price-change timing (bracket 2025-06-20 → 2026-11-24; Jul 8,
+2026 bulk re-publish is the working attribution) + its twin (388) buyer-side
+narration check.
+
+## (389) STILL OPEN — CDX unreachable this run (transport failure, not a negative)
+- Target: a Wayback snapshot of the Executive Man balm
+  (stirlingsoap.com/products/executive-man-post-shave-balm) or oil
+  (stirlingsoap.com/products/executive-man-beard-pre-shave-oil) between
+  2026-07-08 and 2026-12-27, to pin the $9.45→$9.95 balm / $13.95→$14.95
+  oil price-change timing.
+- Attempts this run (7 failures total):
+  - urllib CDX, balm window + alltime, oil window + alltime: RemoteDisconnected
+    (remote end closed connection without response) ×4.
+  - curl CDX, same four queries: curl (52) Empty reply from server, http 000 ×4.
+  - curl web.archive.org homepage + timemap API: 000 / empty reply.
+  - Final retry (oil window, curl): 000 / empty reply.
+- web.archive.org is entirely unreachable from this sandbox right now
+  (IA flapping; same pattern as prior "CDX Temporarily Offline" episodes).
+  The Jul 8 → Nov 25, 2026 window was genuinely empty as of the 2026-11-25
+  recheck (oil latest 2025-07-26, balm latest 2025-06-20); that finding
+  stands, and the window is now Jul 8 → Dec 27, 2026 pending a live CDX.
+- Recheck next run; no conclusion drawable from this run's transport failure.
+
+## (388) RESOLVED as NEGATIVE — no buyer-side narration of the Jul 2026 oil reformulation
+- Question: do any post-Jul-2026 SOTD notes narrate the oil formula change
+  (old-vs-new blend comparisons by buyers)?
+- Method: full-corpus census (sotd_*_full.json, 242,991 rows, max 2026-12-20),
+  field-level Stirling + word-boundary 'oil' (c388_oil_narration_census2.py /
+  census3.py; outputs c388_oil_narration_census2.txt).
+- METHOD TRAP (recorded): naive substring 'oil' matches "Toilette" — the
+  first pass returned 91 post-Jul-2026 "Stirling+oil" rows, 90 of them
+  Stirling Eau de Toilette false positives. Always use \boil\b and exclude
+  'toilette' for Stirling oil censuses.
+- Genuine Stirling beard/pre-shave oil field rows by year (SUPERSEDED for
+  2026 — see correction below; other years may undercount dict-key rows):
+  2016: 2, 2017: 253, 2018: 327, 2019: 157, 2020: 186, 2021: 77, 2022: 49,
+  2023: 13, 2024: 3, 2025: 90, 2026: 3 → CORRECTED 5 rows / 4 posts.
+- Post-changeover (>= 2026-07-08): EXACTLY ONE row — JoelB,
+  2026-10-19, "Stirling - Island Man Beard Oil" (aftershave field, paired
+  with Moon Soaps Santa Cruz splash). His note says nothing about the
+  formula. Notes-field narration of the change: ZERO genuine hits
+  (2 pattern hits, both false positives: sgrdddy 2026-07-17 scent-change
+  narration; LarskiTheSage 2026-10-16 Auryn medallion note).
+- The 2025 "bump" (90 rows) is a single-author artifact, not a revival:
+  pi-rho ×73, all "Stirling Soap Co. - Haverford Pre-shave Oil", Sep–Nov
+  2025 (34 Sep / 32 Oct / 22 Nov); whosgotthepudding ×11; JoelB ×3; three
+  singletons. Poster-frequency pattern — one author's daily driver.
+- Verdict: the Jul 2026 oil reformulation went entirely un-narrated by
+  buyers in SOTD through 2026-12-20. The store-copy evidence (c386) stands
+  alone as the reformulation record; no buyer corroboration exists to add.
+  The oil's SOTD footprint collapsed after 2021 (77 → 49 → 13 → 3) and the
+  reformulation landed in a near-empty usage window — a plausible reason
+  nobody noticed it.
+
+## CORRECTION to (388) — one post-changeover use EXISTS; the Nov 24 "ZERO post-Jul uses" claim is RETIRED
+- Reconciliation run (c388_verify_joelb.py) after this note's first draft:
+  the Nov 24 (388) run's "ZERO Stirling oil uses post-Jul-2026" is WRONG.
+  **JoelB, 2026-10-19, "Stirling - Island Man Beard Oil"** (aftershave field,
+  pipe-separated with Moon Soaps Santa Cruz splash; LG26 Day 19 post,
+  thread_id 1x9p003) is a genuine post-changeover use — new-formula era
+  attestation for the Island Man oil. His note narrates the pirate theme
+  only; nothing about the formula. The "no buyer-side narration" verdict
+  STANDS; the "zero post-Jul uses" premise is RETIRED, and the (388)
+  re-open condition ("re-open only if a post-Jul-2026 Stirling oil use
+  ever appears") is now MET by this row — with the narration question
+  still negative.
+- Corrected 2026 census: **5 field rows across 4 posts** (+ 1 notes-only
+  mention):
+  1. 2026-04-10 geneaut — "Stirling Campania Shave Oil" (preshave)
+  2. 2026-04-30 jadedfaith7 — "Stirling Soap Company Barbershop Oil"
+     (preshave) — the "Barbershop Oil" the (390) run flagged as missed
+  3. 2026-05-17 JoelB ×2 — "Stirling - Island Man" in dict-typed
+     other.Beard Oil (two rows, same post, created 4 min apart — a
+     double-post; count as 2 rows / 1 post)
+  4. 2026-10-19 JoelB — "Stirling - Island Man Beard Oil" (aftershave)
+  + notes-only: 2026-06-28 seventiesfro — "Beard: Stirling Island Man oil"
+- Why two censuses each missed a row: the Nov 24 (388) run caught the
+  May 17 dict-key rows but missed Oct 19 (pipe-separated aftershave,
+  Stirling second); this run's word-boundary pass caught Oct 19 but
+  dropped dict KEYS ("Beard Oil" is the key, "Stirling - Island Man" the
+  value). **Method rule [catalog]: censuses over dict-typed `other` fields
+  must scan KEYS as well as values.** The (390) run's "2026 = 4 (+1 notes)"
+  counts POSTS (4), not rows (5) — consistent with this union count.
+- The year table above ("2026: 3") is SUPERSEDED by this correction
+  (3 → 5 rows / 4 posts). All other years in the table were computed with
+  the same key-dropping pass and may undercount dict-key rows by a small
+  margin — the year table is a shape indicator, not a row-exact census;
+  do not cite a single year's count as exact without the key-aware pass.
+- New narrow lead (1168): "Stirling Soap Company Barbershop Oil"
+  (jadedfaith7, 2026-04-30) — distinct Barbershop-scent beard oil, or the
+  unscented oil used alongside Barbershop soap? Maker listing check.
+- .js re-sweep, 16 targets, 0 fails (c389_bm_js_resweep_curl.py/.json/.txt;
+  comparison base = c1160, 2026-12-27 01:06). None qty>0.
+- Deepened vs 01:06: Ubrique shaving soap −4, First Snow shaving soap −4,
+  Fougère Gothique shaving soap −3, Spice shaving soap −2 (all 'continue').
+  Unchanged: Seville soap −3, Bay Rum soap −4, package protection Tier 3
+  −1150 (Tier 1 −580, Tier 2 −1633). Orders keep landing against zero stock
+  — live backorder flow, not a frozen artifact.
+
+## (1092) LG 2026 winner — STILL UNPINNED
+- Two search rounds (Lather Games 2026 winner; Sharpologist LG 2026 finale
+  Ep 5): podcast still at Episode 4 (Oct 27, 2026) on the Spotify creators
+  page; no Episode 5/finale, no results thread, no djudge leaderboard
+  surfaced. Recheck continues.
+
+## Watches [catalog]
+- (478) B&M: 98 products / 58 any-avail / 56 all-avail, ZERO flips vs the
+  03:06 (c480) feed. Spice splash out $24.99; Seville splash out $24.99;
+  Seville balm in $21.99; Ubrique splash in $24.99; Dorco Prime Platinum
+  (10) out $1.49; Lavanille sample in $3.99. Shared updated_at
+  2026-12-27T06:12:26-05:00 (Shopify bulk touch).
+- (e) CL Parfums wind-down: 12 products, ZERO flips — same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all variants
+  available:true, $70/2 oz (samples $4).
+- WWBW: 118 products / 2 available (Bronze Spring $80, Gokopelli $65),
+  ZERO flips.
+- (756) Stirling: UNCHECKED — urllib IncompleteRead (128,572 bytes) +
+  curl 403 Cloudflare challenge page, not a delist; last-good feed c1137
+  (250/240/238).
+
+## Files
+- c389_cdx_check.py (urllib CDX ×4, all RemoteDisconnected)
+- cdx_balm_window.json / cdx_balm_alltime.json / cdx_oil_window.json /
+  cdx_oil_alltime.json (0-byte, failed fetches — kept as proof of the outage,
+  NOT as empty CDX results)
+- cdx_oil_window_retry.json (0-byte retry)
+- c388_oil_narration_census.py (broad first pass — superseded, Toilette bug)
+- c388_oil_narration_census2.py/.txt (word-boundary pass; 91 → 1 genuine)
+- c388_oil_narration_census3.py (year table + post-Jul list — 2026 count
+  superseded by the correction; dict keys dropped)
+- c388_2025_bump.py (2025 = pi-rho ×73 Haverford)
+- c388_2026_rows.py + c388_verify_joelb.py (reconciliation: 2026 = 5 rows /
+  4 posts + 1 notes mention; JoelB Oct 19 full row; May 17 double-post)
+- c389_fetch_watches.py, c389_watchdiff.py/.txt, watches/bm_products.json +
+  cl_products.json + wwbw_products.json (st_p1.json = Cloudflare challenge
+  page, NOT a feed)
+- c389_bm_js_resweep_curl.py/.json/.txt

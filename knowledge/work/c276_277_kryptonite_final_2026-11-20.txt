@@ -1,0 +1,86 @@
+# (c4-narrow-276) Kryptonite v1 soap delist bracket + (c4-narrow-277) HoM "final" tag meaning
+Run 2026-11-20 ~21:06 CST. Evidence note.
+
+## (276) Kryptonite soap delist bracket — RESOLVED as bracket (2025-10-12, 2026-11-12]
+
+Wayback CDX, exact URL houseofmammoth.com/products/kryptonite-shaving-soap,
+output=json, fl=timestamp,original,statuscode,digest, no collapse:
+- 9 captures total, ALL status 200, ZERO non-200 (same pattern as (271):
+  Wayback never captured a failed fetch, so no 404 brackets the delist).
+- Captures: 2021-10-27, 2022-07-03, 2022-11-27, 2023-09-25, 2023-11-11,
+  2024-06-21, 2024-11-10, 2025-07-15, 2025-10-12.
+- Saved: c276_krypt_soap_cdx.json (collapse=digest), c276_krypt_soap_cdx_all.json.
+
+Content read of last capture 2025-10-12 (id_ form, 188,536 chars, saved
+c276_krypt_soap_20251012.html):
+- Title: "Kryptonite v2 shaving soap", $28.00, variant "available":true
+  (three occurrences in the embedded product JSON). The two "Sold out"
+  strings are theme/template strings only (x-if template + theme strings
+  block), NOT product state.
+- So unlike the (271) trio (all sold out at last capture), the Kryptonite
+  v2 soap was IN STOCK at its last Wayback capture, 2025-10-12.
+- Bracket for the soap's removal from the store: (2025-10-12, 2026-11-12]
+  (upper bound = our own watch snapshots from 2026-11-12, which already
+  show the soap absent; the page was republished 2026-11-20 18:15 CST as
+  the v1 record, created 2021-09-15 — see the 19:06 run).
+- Note the v1 soap itself left earlier, via the v1->v2 page flip
+  (bracket May 16 – Jul 15, 2025, (c4-narrow-42), already resolved).
+  (276) is about the page's removal, not the v1->v2 flip.
+
+## (277) HoM "final" tag meaning — RESOLVED as SHOP TAG, NOT a discontinuation signal
+
+Live-browser read of the maker descriptions page
+(houseofmammoth.com/pages/house-of-mammoth-fragrance-descriptions,
+2026-11-20 21:10 CST, browser-task 815854ee): the word "final" does NOT
+appear anywhere on the page — no "final formulation", "final version",
+"final batch"; "formulation"/"version"/"batch" also absent; no
+tester/prototype-to-final graduation story ("tester", "prototype",
+"graduate" all absent). Seven "(discontinued)" headings unchanged.
+BONUS: the page also heads one scent "Ausflug (custom project, no longer
+available)" — new lead (278).
+
+Store-side tag census, HoM products.json suffix "co" (2026-11-20, 69 products):
+- "final" on 43 of 69 products. It CANNOT mean final batch / final sale /
+  discontinuation: it sits on live, current products (Beloved 2022,
+  Embrace 2021, Rumble 2023, Alive, Shire 2, You & I, Voices, Fu Dao,
+  Santa Noir, Snippid, Mull, Kryptonite v2) AND on discontinued scents'
+  lingering balms (Dammusi, Smash — both also tagged "clearance").
+- It is NOT a scent-level tag: within one scent, some formats carry it
+  and others do not (Everett splash + balm = final, Everett soap = no
+  final; Hygge v2 splash = final, Hygge soap + balm = no final; Z splash
+  + balm = final, Z soap = no final).
+- It is NOT a format tag: soaps/splashes/balms both carry it and lack it.
+- It NEVER appears on any EdP/perfume (16 products), samples, gift card,
+  merch, Permafrost cooling solution, or the almond-leather balm (the
+  other discontinued-scent leftover, tags ['almond leather','clearance']).
+- Full tag vocabulary (co): final 43, HazMat 28, new 18, shaving soap 16,
+  fragrances 16, balm 16, splash 15, then scent tags; clearance 4.
+- The five shaving-format exceptions (no "final"): everett-shaving-soap-1
+  (created 2024-04-08), hygge-shaving-soap + hygge-aftershave-balm
+  (created 2021-01-19), z-unscented-shaving-soap (created 2020-06-25),
+  almond-leather-aftershave-balm (created 2021-01-19, republished
+  2026-11-09). The pattern is stable across our whole snapshot series:
+  the 2026-11-12 snapshot shows the same three soap exceptions without
+  "final" (Everett/Hygge/Z soaps), so this is a long-standing listing
+  attribute, not a recent edit.
+- VERDICT: "final" is a Shopify store tag marking the settled/final
+  listing of a shaving product (the maker's own internal "final" vs
+  earlier/tester-era listings), NOT a stock, batch, or discontinuation
+  signal. No maker-side sentence explains it — the descriptions page
+  never uses the word — so cite it only as a store-tag observation,
+  never as evidence a product is ending. The five exceptions are
+  unexplained listing-level variance (oldest listings: 2020–2021
+  creations, plus Everett soap 2024); do NOT read meaning into them.
+- Catalog guidance: ignore the "final" tag when judging whether a HoM
+  product is current, discontinued, or final-batch. Discontinuation
+  evidence stays the descriptions-page "(discontinued)" heading +
+  per-format store presence, as in (267)/(271).
+
+## (278) NEW LEAD — HoM "Ausflug" custom project
+- Descriptions page heading: "Ausflug (custom project, no longer
+  available)" — the only scent with that label (not "(discontinued)").
+- Dataset census (full corpus, 241,497 rows): 170 FIELD hits / 22 authors
+  / 2024-04-20 → 2026-11-09 (191 hits incl. notes text). Real SOTD
+  presence, not a one-off. First strings OnionMiasma 2024-04-20/21/22.
+- Open: who commissioned it, what was the project, which formats shipped,
+  catalog entries owed (Ausflug strings currently route where?).
