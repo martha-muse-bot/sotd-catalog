@@ -137,8 +137,8 @@
    "md5": "c65502f896a0f59362e6589b4d778161"
   },
   "knowledge/backlog.md": {
-   "bytes": 2234208,
-   "md5": "d18c07d87b6e7f53ff07d54167fad485"
+   "bytes": 2239955,
+   "md5": "6f3721fdfe05e6634a64ed2a97ae0657"
   },
   "knowledge/curated/arno.md": {
    "bytes": 9743,
@@ -149,28 +149,28 @@
    "md5": "81c3bcd7a2fe32da6893a890a8961b2c"
   },
   "knowledge/glossary.md": {
-   "bytes": 229503,
-   "md5": "55bae94871ec6e1556be48365313b359"
+   "bytes": 230263,
+   "md5": "a564791763f76bca0289cc456bfde866"
   },
   "knowledge/hardware_lore.md": {
    "bytes": 1274474,
    "md5": "503c5f62324e2166219da8aa4e3aa971"
   },
   "knowledge/learning_log.md": {
-   "bytes": 4031256,
-   "md5": "d5d80260cb9d02c57dc4fe14b8cb7f16"
+   "bytes": 4038486,
+   "md5": "0319d8bc3ecbd550d831ff41b6a8ef46"
   },
   "knowledge/lineages.md": {
-   "bytes": 2142222,
-   "md5": "875902e8b48f8ef80f2467cf1e1becab"
+   "bytes": 2146816,
+   "md5": "b2cc70a74ca1a00ce1552a2f2b3682fd"
   },
   "knowledge/people.md": {
-   "bytes": 156506,
-   "md5": "734393c53acd8c6fe7111795c6eabe00"
+   "bytes": 157364,
+   "md5": "18f859625ce573fabde4aae7e38c8b84"
   },
   "knowledge/product_aliases.md": {
-   "bytes": 1092343,
-   "md5": "fac7f25cc3ab1ef82fbcc3c1370a440e"
+   "bytes": 1094436,
+   "md5": "7d97088c1dd53b0a54f1da19a2259076"
   },
   "knowledge/product_lines.md": {
    "bytes": 1193667,
@@ -8885,8 +8885,8 @@
    "md5": "c11574e850b4865ee4d9428138d75806"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/scheerkwasten_p1.html": {
-   "bytes": 141445,
-   "md5": "807310a925c7f70aa5a3fca0ae477783"
+   "bytes": 141360,
+   "md5": "43f644519483ca0aa6a064a1f96a3489"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/scheerkwasten_page2.html": {
    "bytes": 0,
@@ -8897,8 +8897,8 @@
    "md5": "d41d8cd98f00b204e9800998ecf8427e"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/search_oumo_warhammer.html": {
-   "bytes": 202264,
-   "md5": "f4c5229fc088d596b38ce1099390f87a"
+   "bytes": 202179,
+   "md5": "8a88e3c6f7d4b49b98f9f9adb7e1a360"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/sitemap.xml": {
    "bytes": 2265,
@@ -8957,16 +8957,16 @@
    "md5": "474f0b1523c363bfeced4b1ecb81ccd6"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/topic_8955.html": {
-   "bytes": 77735,
-   "md5": "5a5ff0dd37c07a54fe4f1207ba958f05"
+   "bytes": 77650,
+   "md5": "69d0a2a90811aefad9368a91dba4737f"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/topic_9536.html": {
-   "bytes": 98989,
-   "md5": "c0087cd90f046c9212295a385d9bf991"
+   "bytes": 98904,
+   "md5": "915bf857527812e1c83bdeae08108808"
   },
   "knowledge/work/c1277_oumo2025_wh_le_2026-12-30/topic_9619.html": {
-   "bytes": 115499,
-   "md5": "c596ceb8f83475a383a1a4c6359c19ee"
+   "bytes": 115414,
+   "md5": "39d82197ff8bdb4777236871e4989344"
   },
   "knowledge/work/c1280_liuli_wh_2026-12-30/c1270_bm_js_resweep.json": {
    "bytes": 2948,
@@ -9133,12 +9133,12 @@
    "md5": "874947193eec7fdf4807c4654d91ef31"
   },
   "knowledge/work/c1281_knotspoll_2026-12-30/topic_9536_fresh.html": {
-   "bytes": 98986,
-   "md5": "fdc2211783d05ae6d7ca374f73655b9f"
+   "bytes": 98901,
+   "md5": "4123158dfe098279c4e56d0cf6e9f9bf"
   },
   "knowledge/work/c1281_knotspoll_2026-12-30/topic_9619_fresh.html": {
-   "bytes": 115505,
-   "md5": "448d8e11302498e05368f025e3cec254"
+   "bytes": 115420,
+   "md5": "cfc856a051d0925d970079b7e2e06fb3"
   },
   "knowledge/work/c1281_knotspoll_2026-12-30/update_log_atom.xml": {
    "bytes": 0,
@@ -10231,6 +10231,114 @@
   "knowledge/work/c1324_oumo_knots_2026-12-31/watches/wwbw_products.json": {
    "bytes": 636518,
    "md5": "e16adb5100a01d55dcf6c587b8bcf660"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_bm_js.py": {
+   "bytes": 2060,
+   "md5": "0c95e71a03c6059111582a590d85a437"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_bodies.py": {
+   "bytes": 1046,
+   "md5": "fdef7a393d21fcb7a72dcb4478a8fd52"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_bodies.txt": {
+   "bytes": 4553,
+   "md5": "abb3f2b3655c56c40346fd5a930892aa"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census.py": {
+   "bytes": 1827,
+   "md5": "7a29b5e7eeb07188ade8ab242043d3b9"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census.txt": {
+   "bytes": 26115,
+   "md5": "f5386248e2e9998ef1ae6974547d0361"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census2.py": {
+   "bytes": 1187,
+   "md5": "bdaf2d5a7cd07afb799a8708bf294a60"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census2.txt": {
+   "bytes": 2585,
+   "md5": "9b12db641409d458a4f59988e632d41e"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census3.py": {
+   "bytes": 1430,
+   "md5": "26dd903fa1e3961646e7b5a0787b14e8"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_census3.txt": {
+   "bytes": 1725,
+   "md5": "7096e9479cf2afc3317391cc34c52041"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_fetch.py": {
+   "bytes": 1531,
+   "md5": "64ca2b4a8685c81d00fe833eee388a05"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_twoface.py": {
+   "bytes": 1154,
+   "md5": "e22660a78ce860832a3a900512151b40"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_twoface.txt": {
+   "bytes": 19795,
+   "md5": "5e3fdb2fa28620b63c9d39cd53424281"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_twoface_2026-12-31_evidence.txt": {
+   "bytes": 11919,
+   "md5": "5814a59473f4f50a65142f31f77df964"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_watchdiff.py": {
+   "bytes": 4108,
+   "md5": "a3a541dcc4ea73cb11c2a9369eada777"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/c1331_watchdiff.txt": {
+   "bytes": 10244,
+   "md5": "90a06b5516570e2be10e2c99326b1ae5"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/arno_products.json": {
+   "bytes": 1285463,
+   "md5": "e720bc6b73eb4a758ee519a000d28646"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/bm_products.json": {
+   "bytes": 335202,
+   "md5": "1b66cba74c9afa41bc714193119571bc"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/cl_products.json": {
+   "bytes": 29443,
+   "md5": "bd03e4760593dddb64144f4aa9927664"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/oumo_alt_p1.json": {
+   "bytes": 2735586,
+   "md5": "e82d70341953e1260a4f1a4a26bc85fc"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/oumo_alt_p2.json": {
+   "bytes": 6845666,
+   "md5": "46b7ddd6676f11fcf156cc473fc6a164"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/oumo_alt_p3.json": {
+   "bytes": 195967,
+   "md5": "5eedd33c558453b2f746564770fe9452"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/st_p1.json": {
+   "bytes": 806277,
+   "md5": "fcb0c85fb56a95d6f1e03366e956b5b7"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/st_p2.json": {
+   "bytes": 773651,
+   "md5": "926c472850154928b8e0f1aed4116c93"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/st_p3.json": {
+   "bytes": 784497,
+   "md5": "73077fd5a6098856bffaa5ca2e80a6fd"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/st_p4.json": {
+   "bytes": 340473,
+   "md5": "ccacc593a409da5d22b598950cf280f4"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/urkunet_products.json": {
+   "bytes": 151171,
+   "md5": "29d9810513d5ae7d8d18340e2644afaa"
+  },
+  "knowledge/work/c1331_twoface_2026-12-31/watches/wwbw_products.json": {
+   "bytes": 636518,
+   "md5": "8fbdeeead6864a6e7ecb6e83c8d11e24"
   },
   "knowledge/work/c14_sunny_lane_rework_2026-11-25.txt": {
    "bytes": 8990,

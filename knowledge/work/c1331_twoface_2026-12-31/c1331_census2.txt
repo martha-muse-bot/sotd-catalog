@@ -1,0 +1,34 @@
+genuine TWOFACE product rows: 19
+  2016-07-20 TheManWhoDoneIt  [razor] 1956 Gillette Red Tip "Two Face"
+  2020-03-18 MalthusTheShaver [soap] B&M Saeryan Excelsior | Tried this as counterpoint to yesterday's PP8 Big Leap. The violet notes and (possibly
+  2020-06-06 Ythin            [soap] [Zingari - The Magician - Soap](https://trythatsoap.com/collection/1342/?product_type=soap) | This is some goo
+  2024-06-30 ChrisDaBombz     [soap] TWOFACE Brothers - Rum - Cream
+  2024-07-29 sandstorm99      [soap] Two Face shave cream - Everest
+  2025-04-07 pridetwo         [brush] Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-04-11 pridetwo         [brush] Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-04-18 pridetwo         [brush] Twoface Brothers x Oumo w/ Maggard SHD 26mm Badger
+  2025-04-22 pridetwo         [brush] Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-04-29 pridetwo         [aftershave] Twoface Brothers - Witch Hazel
+  2025-06-05 pridetwo         [brush] Oumo x Twoface w/ Maggard SHD 26mm Badger
+  2025-06-12 ChrisDaBombz     [brush] Oumo X Twoface Brothers 26mm Badger
+  2025-06-12 J33pGuy13        [brush] Oumo X Twoface Brothers Maggard SHD 26mm Badger
+  2025-06-12 J33pGuy13        [brush] Oumo X Twoface Brothers Shavemac D01
+  2025-06-12 pridetwo         [brush] Oumo X Twoface Brothers Maggard SHD 26mm Badger
+  2025-06-15 pridetwo         [aftershave] Twoface Brothers - Witch Hazel
+  2025-06-23 pridetwo         [brush] Oumo x Twoface w/ Maggard SHD 26mm Badger
+  2026-11-19 Violanza         [soap] Twoface Brothers Golden Supreme Baodao Pineapple Stick
+  2026-11-19 brokenjaw622     [soap] TwoFace Brothers - Italian Bitter Orange - Puck
+
+by field: {'razor': 1, 'soap': 6, 'brush': 10, 'aftershave': 2}
+by author: {'TheManWhoDoneIt': 1, 'MalthusTheShaver': 1, 'Ythin': 1, 'ChrisDaBombz': 2, 'sandstorm99': 1, 'pridetwo': 9, 'J33pGuy13': 2, 'Violanza': 1, 'brokenjaw622': 1}
+brush rows:
+  2025-04-07 pridetwo: Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-04-11 pridetwo: Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-04-18 pridetwo: Twoface Brothers x Oumo w/ Maggard SHD 26mm Badger
+  2025-04-22 pridetwo: Oumo x Twoface w/ 26mm Maggard SHD Badger
+  2025-06-05 pridetwo: Oumo x Twoface w/ Maggard SHD 26mm Badger
+  2025-06-12 ChrisDaBombz: Oumo X Twoface Brothers 26mm Badger
+  2025-06-12 J33pGuy13: Oumo X Twoface Brothers Maggard SHD 26mm Badger
+  2025-06-12 J33pGuy13: Oumo X Twoface Brothers Shavemac D01
+  2025-06-12 pridetwo: Oumo X Twoface Brothers Maggard SHD 26mm Badger
+  2025-06-23 pridetwo: Oumo x Twoface w/ Maggard SHD 26mm Badger

@@ -1,0 +1,187 @@
+# Run 2026-12-31 ~11:06 CST — (1329) TWOFACE x Oumo RESOLVED; watches [catalog]
+
+## Thread pulled
+Backlog (1329): TWOFACE x Oumo — sub-brand or retail partner? (spun off 09:06 run).
+Standing watches: (478) B&M, (e) CL, WWBW, (756)/(1304) Stirling, (1155) B&M .js
+re-sweep, (1223) Leviathan EdT, (1259)/(1263) Urkunet, (1289) Eggnog, (1292) BF2026
+balms, (1298) Scarab, (1309) Oumo DNS, (1092) LG 2026 winner, (1322) Exceed-7,
+(1323) ChiTu Inscribed, (1327) Suzhou missing numbers, (1328) Dynasty delist.
+
+## Sources used
+- Live Oumo alt-domain feed (oumoshavingbrush.com/products.json, curl 200,
+  525 products, 2026-12-31 ~17:10 UTC) — TWOFACE product bodies read verbatim
+  (c1331_twoface.py/.txt, c1331_bodies.py/.txt).
+- OUMO "Welcome! Twoface! Welcome! Mr. Chen!" blog, Apr 8, 2024, read verbatim
+  via browser.open (crawled 2026-12-31 17:09 UTC).
+- OUMO Update Log (saved update_log.atom, c1324) — 2025.3.21 section read verbatim.
+- Dataset census (sotd_*.json, 243,401 rows, max 2026-12-20) — c1331_census.py,
+  c1331_census2.py, c1331_census3.py + .txt.
+- Catalog shards (catalog_merged/*.json) — TWOFACE entry inventory.
+- Web searches x2 (TWOFACE 雙面 brand; Lather Games 2026 winner).
+- Standing-watch feeds via c1331_fetch.py + c1331_watchdiff.py vs c1324 (09:06)
+  baselines; B&M .js re-sweep c1331_bm_js.py (adapted from c1324_bm_js.py);
+  dns.google DoH for oumo.com; product-page HTTP probes for removed handles.
+
+## (1329) RESOLVED — TWOFACE is an INDEPENDENT brand; Oumo is its retailer + one-time co-brand partner [catalog]
+
+VERDICT: TWOFACE is NOT an Oumo sub-brand. It is a separate Chinese shaving
+brand (barbershop-founded, Beijing) that Oumo retails on its store and with
+which it did exactly ONE co-branded product — the Nov 11, 2024 brush handle.
+The catalog's existing structure (own "Twoface Brothers" brand group for
+soap/aftershave; co-brand brush filed under Oumo) is CORRECT and confirmed.
+
+### The brand — ESTABLISHED (maker-side + second source)
+- TWOFACE = 雙面 ("two faces"), a Beijing vintage-barber brand founded 2010.
+  Evidence: (a) maker copy on the Oumo store — the handmade-soap body:
+  "On the 14th anniversary of the brand's establishment, we used the Chinese
+  registered trademark '雙面' for the first time" (soap created Aug 2024 →
+  founded ~2010); (b) Barbershop Awards profile (checked Sep 29, 2026):
+  "TWOFACE's current brand channel describes a vintage format founded in
+  2010". Two independent sources agree on 2010.
+- Founder: Mr. Chen (first name only; surname unpinned) — "Known as China's
+  chief barber, he personally founded the TWOFACE barbershop and has been a
+  driving force in spreading retro culture across China" (OUMO blog, Apr 8,
+  2024, Carry's words). Retro design philosophy + Chinese elements in product
+  design; scents formulated by TWOFACE's own art director; the first shaving
+  creams "Fragranced by Master Chen" (four scents: Classic, Rum, Tobacco,
+  Snowy Mountain).
+- "TWOFACE BROTHERS" is the product line name; "GOLDEN SUPREME" (GS) is the
+  high-end series ("using more expensive raw materials"). Lines on the Oumo
+  store: shaving creams (180g, $24.90), handmade artisan shaving soaps
+  (115g, $29 — Journey 征程 / Conquer 破虏 first, Aug 2024; 悲喜 added Apr 2026),
+  GS hard soaps (100g, $15) + GS shaving sticks (40g, $10, five scents),
+  pre-shave oils, aftershave lotions/balms, Witch Hazel + Silk Milk salon
+  lotions ("Exclusive to salons").
+- The handmade soaps were "supervised and completed by the Chinese soapmaker
+  Smoking Monster" (maker copy) — a person/brand lead (new lead 1331).
+- Maker-side spelling trap: many Oumo titles/handles spell it "BORTHERS"
+  (e.g. "TWOFACE BORTHERS SHAVING CREAM", handle twoface-borthers-*) — the
+  maker's own misspelling; fold "Borthers" to "Brothers", never a separate
+  product/line.
+
+### The Oumo relationship — ESTABLISHED (maker-side, OUMO blog Apr 8, 2024)
+- "I am deeply honored to have the opportunity to bring TWOFACE's products to
+  the world." — Oumo is the INTERNATIONAL RETAILER/distributor for TWOFACE,
+  not its owner. "Our collaboration with TWOFACE has only just begun...
+  In the near future, we will work together to create special products that
+  fuse the styles of TWOFACE and OUMO."
+- First TWOFACE wave on the Oumo store: creams/oils/lotions created Apr 14–15,
+  2024, published Apr 15, 2024 (blog Apr 8 precedes listing by a week).
+- Update Log 2025.3.21 ("TWOFACE New Products Launched") is the SECOND wave —
+  the five GS shaving sticks (created Mar 18, 2025, published Mar 21, 2025),
+  not the brand's debut on the store. Do not cite Mar 21, 2025 as first listing.
+- US retail beyond Oumo: The Razor Company carries TWOFACE (ShaveIndex lists
+  17 "TwoFace Brothers" products; Razor Company product pages live, e.g.
+  Baodao Pineapple stick $6.99). US channel exists; full scope unpinned
+  (new lead 1333).
+- TWOFACE's OWN direct channel (Taobao/Tmall/WeChat store?) is unpinned —
+  Oumo's "bring to the world" phrasing implies TWOFACE sells domestically
+  through its own channels, but no store URL surfaced (new lead 1332).
+
+### The one co-brand product — ESTABLISHED (maker listing body, verbatim)
+- "OUMO X TWOFACE CO-Brand shaving brush handle" (vendor OUMOSHAVINGBRUSH,
+  created/published 2024-11-11, $89, both variants sold out): "This is our
+  first collaboration with TWOFACE... We adopted the shape of the classic
+  Rubberset handles... upper part tortoise-shell resin, yellow transition ring
+  with smoke effect, lower part ivory acrylic... 50 limited editions, of which
+  30 are sold in China." 38×70mm, hole 23/24–25/26mm, depth 18mm.
+- "First collaboration" (Nov 2024) + no second co-brand product in the
+  525-product feed → the co-brand line is ONE handle so far. Any future
+  "OUMO x TWOFACE" product would be a second collaboration, not a line.
+
+### Dataset census — 27 genuine field-hits (243,401 rows, max 2026-12-20)
+- Brush 10 rows / 3 authors, Apr 7 – Jun 23, 2025, ALL the co-brand handle:
+  pridetwo 7, J33pGuy13 2, ChrisDaBombz 1. Forms: "Oumo x Twoface w/ 26mm
+  Maggard SHD Badger" (5x), "Oumo X Twoface Brothers Maggard SHD 26mm
+  Badger" (2x), "Twoface Brothers x Oumo w/ Maggard SHD 26mm Badger" (1x),
+  "Oumo X Twoface Brothers 26mm Badger" (1x), "Oumo X Twoface Brothers
+  Shavemac D01" (1x — J33pGuy13, Jun 12: the handle RE-KNOTTED with a
+  Shavemac D01, so the handle takes third-party knots; never read "Shavemac
+  D01" as the stock knot). First dataset use Apr 7, 2025 — five months after
+  the Nov 11, 2024 listing.
+- Soap 8 rows: Rum (Cream/Soap/Shaving Cream, 4x, ChrisDaBombz ×2 + pridetwo
+  + J33pGuy13 ×2 "Rum - Soap"), "Two Face shave cream - Everest" (sandstorm99,
+  Jul 29, 2024 — "Everest" = the maker's slug for the Snowy Mountain scent;
+  handle twoface-borthers-shaving-cream-everest), GS Baodao Pineapple Stick
+  (Violanza, Nov 19, 2026 — FIRST GS stick dataset row), "Italian Bitter
+  Orange - Puck" (brokenjaw622, Nov 19, 2026 — FIRST GS soap dataset row;
+  "Puck" = poster's word for the 100g GS soap). The two Nov 19, 2026 rows
+  are the newest TWOFACE dataset rows — first GS-product attestations.
+- Aftershave 9 rows: Witch Hazel 3x (pridetwo), Lemon - Splash 2x (J33pGuy13),
+  Lemon 1x, Rum - Splash 1x, Citrus Aurantium 2x (pridetwo + brokenjaw622).
+- FALSE POSITIVES (never fold): Frank Shaving "Two Face" brushes (4 rows —
+  Frank Shaving's own model, unrelated); "1956 Gillette Red Tip 'Two Face'"
+  (TheManWhoDoneIt 2016 — a nickname for his two-tone razor); notes prose
+  ("two face passes", "two faces of Spring", Harvey Two-Face joke,
+  "two-faced nature of the head").
+
+### Catalog state (checked this run)
+- soap/twoface-brothers-rum VERIFIED (aliases incl. Rum Cream/Shaving Cream);
+  aftershave/twoface-brothers-rum VERIFIED; aftershave has 4 UNVERIFIED
+  (Citrus Aurantium, Lemon, Lemon - Splash, Witch Hazel); brush has
+  corroborated oumo-x-twoface-brothers-26mm-badger + unverified
+  oumo-x-twoface-w-26mm-maggard-shd-badger (aliases cover all 5 Maggard-SHD
+  string forms) + unverified oumo-x-twoface-brothers-shavemac-d01.
+- The catalog's brand-of-record split is CONFIRMED by this run: TWOFACE
+  soaps/aftershaves = "Twoface Brothers" brand group; the co-brand brush =
+  Oumo brand. Never fold a TWOFACE soap string to Oumo (the 09:06 rule
+  stands, now with the maker-side reason: separate brand, Oumo is retailer).
+- New alias notes for validators: "Everest" (soap) = Snowy Mountain scent;
+  "Borthers" = "Brothers" (maker misspelling); "Puck" (brokenjaw622) = the
+  100g GS soap, not a separate format.
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips. All 98 share one updated_at
+  (2026-12-31T12:07:58-05:00) — Shopify bulk touch, not edits; prices
+  unchanged. Leviathan EdT $59.99 (1223, no wave).
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75,
+  La Petite Prairie $75. Bulk updated_at touch only.
+- WWBW 118 -> 118, zero changes (bulk touch only).
+- (756)/(1304) Stirling 846 -> 846, zero flips; cull paused.
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; Assassin parts all live.
+- Arno 152 -> 152. (1298) Scarab 4 listings live, unchanged.
+- (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026 balms NO CHANGE
+  (all 9 still $8.95).
+- (1155) B&M .js re-sweep BLOCKED 16/16 (403 / empty replies) — SEVENTH
+  consecutive blocked run. No quantity claim this run.
+- (1309) Oumo DNS STILL DEAD — dns.google SERVFAIL, same three nameservers
+  refusing (checked 2026-12-31 ~17:15 UTC).
+- (1092) LG 2026 winner STILL UNPINNED — podcast still Episode 4 (Oct 27,
+  2026) per Spotify creators page; no winner announcement in search.
+- Oumo alt feed 531 -> 525. Removed 6 (all 404 on their product pages):
+  Suzhou Garden #8, #9, #12, #13; Ming-Dougong '敦煌' Glaze X Foil Gilding;
+  Dynasty Shang&Zhou 赤精子 LE handle.
+  - (1327) ADVANCED: Suzhou numbers now present 3, 6, 7, 11, 15, 16, 18–24
+    (13 of 17); #8/#9/#12/#13 were available:true at 09:06 and are gone by
+    11:06 — sold out on launch morning (published Dec 31 06:59 UTC, gone
+    within ~10 hours; 4 of 17 in the last ~2h window). Missing 1–24 now:
+    1, 2, 4, 5, 8, 9, 10, 12, 13, 14, 17.
+  - (1328) ADVANCED: BOTH Dynasty Shang&Zhou LE handles now gone (灵宝大法师
+    at 09:06, 赤精子 this run) + product pages 404. New pattern: Oumo
+    UNPUBLISHES sold-out LE handles (404), so feed absence = sold out OR
+    pulled — the feed alone cannot distinguish; the 404 test only proves
+    "unpublished". New lead (1335): confirm the unpublish-on-sellout
+    behavior against another known sold-out LE.
+  - (1323) ChiTu Inscribed STILL NO LISTING. Seal Edition No.4 + No.6 live
+    (both present at 09:06; no change).
+  - (1322) Exceed-7 still unlisted. Cerberus still 29. TWOFACE still 31.
+- No new dataset pull (max 2026-12-20). Dec 21–29 still missing per the
+  Dec 22 keeper ruling.
+
+## Backlog changes
+- 1 resolved (1329). (1327)/(1328) advanced. (1323)/(1322)/(1309)/(1092)/
+  (1155) rechecked, still open/blocked. 5 new narrow leads: (1331) Smoking
+  Monster identity (soapmaker behind TWOFACE handmade soaps — own brand?);
+  (1332) TWOFACE own direct channel (Taobao/Tmall/WeChat store?);
+  (1333) TWOFACE US retail scope (Razor Company 17 products — full list,
+  any other US retailer?); (1334) Suzhou missing numbers — were #1/#2/#4/
+  #5/#10/#14/#17 ever published, or held back?; (1335) Oumo
+  unpublish-on-sellout behavior — confirm on another sold-out LE.
+- Standing open list carried forward (see backlog.md run section).
+
+## Reporting
+Routine learning — no report. (1329) confirms the catalog's existing
+TWOFACE structure rather than changing it; the Suzhou sell-through is a
+watch datum, not a lineage/merge emergency, brand closure, or named-mystery
+solution.
