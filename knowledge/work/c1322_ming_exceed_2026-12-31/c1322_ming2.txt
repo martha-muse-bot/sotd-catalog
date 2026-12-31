@@ -1,0 +1,47 @@
+Dec29 feed: 592 products
+
+###  Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.6
+vendor: OUMOSHAVINGBRUSH | type: shaving brush handle | tags: ['HorseExceed-1']
+options: [('Hole Size', ['23/24mm', '25/26mm', '27/28mm', '29/30mm'])]
+  variant: 23/24mm | price: 159.00 | avail: True | sku: None
+  variant: 25/26mm | price: 159.00 | avail: True | sku: None
+  variant: 27/28mm | price: 159.00 | avail: True | sku: None
+  variant: 29/30mm | price: 159.00 | avail: True | sku: None
+body: About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width & depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } Exceed Shaving Handle The quintessential OUMO design | A designer favorite Ming Exceed-1 | A Year of the Horse Commemorative Handle The Exceed-1 is one of OUMO's most defining handle profiles. We re-forged its bones in the Ming idiom: the edges run sharper, the presence runs keener, and a martial intensity commands without ever raising its voice — drawing closer to the ideal of "the extreme." For the ultimate, in the end, is sharpness held in check. This Ming Exceed-1 is built primarily in stabilized wood, with a quiet, composed grain and a warm, smooth feel in the hand. Engraved upon the handle is the exclusive Year of the Horse commemorative logo — letting the commemoration live in the object itself. It is the other handle in our Year of the Horse series: one made to be held, and to be kept. Specifications Size 42×60mm (±0.2mm) Hole Size 23/24mm–29/30mm Hole Depth 18mm (±0.5mm)
+
+###  Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.1
+vendor: OUMOSHAVINGBRUSH | type: shaving brush handle | tags: ['HorseExceed-1']
+options: [('Hole Size', ['23/24mm', '25/26mm', '27/28mm', '29/30mm'])]
+  variant: 23/24mm | price: 159.00 | avail: True | sku: None
+  variant: 25/26mm | price: 159.00 | avail: True | sku: None
+  variant: 27/28mm | price: 159.00 | avail: True | sku: None
+  variant: 29/30mm | price: 159.00 | avail: True | sku: None
+body: About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width & depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } Exceed Shaving Handle The quintessential OUMO design | A designer favorite Ming Exceed-1 | A Year of the Horse Commemorative Handle The Exceed-1 is one of OUMO's most defining handle profiles. We re-forged its bones in the Ming idiom: the edges run sharper, the presence runs keener, and a martial intensity commands without ever raising its voice — drawing closer to the ideal of "the extreme." For the ultimate, in the end, is sharpness held in check. This Ming Exceed-1 is built primarily in stabilized wood, with a quiet, composed grain and a warm, smooth feel in the hand. Engraved upon the handle is the exclusive Year of the Horse commemorative logo — letting the commemoration live in the object itself. It is the other handle in our Year of the Horse series: one made to be held, and to be kept. Specifications Size 42×60mm (±0.2mm) Hole Size 23/24mm–29/30mm Hole Depth 18mm (±0.5mm)
+
+###  Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.13
+vendor: OUMOSHAVINGBRUSH | type: shaving brush handle | tags: ['HorseExceed-1']
+options: [('Hole Size', ['23/24mm', '25/26mm', '27/28mm', '29/30mm'])]
+  variant: 23/24mm | price: 159.00 | avail: True | sku: None
+  variant: 25/26mm | price: 159.00 | avail: True | sku: None
+  variant: 27/28mm | price: 159.00 | avail: True | sku: None
+  variant: 29/30mm | price: 159.00 | avail: True | sku: None
+body: About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width & depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } Exceed Shaving Handle The quintessential OUMO design | A designer favorite Ming Exceed-1 | A Year of the Horse Commemorative Handle The Exceed-1 is one of OUMO's most defining handle profiles. We re-forged its bones in the Ming idiom: the edges run sharper, the presence runs keener, and a martial intensity commands without ever raising its voice — drawing closer to the ideal of "the extreme." For the ultimate, in the end, is sharpness held in check. This Ming Exceed-1 is built primarily in stabilized wood, with a quiet, composed grain and a warm, smooth feel in the hand. Engraved upon the handle is the exclusive Year of the Horse commemorative logo — letting the commemoration live in the object itself. It is the other handle in our Year of the Horse series: one made to be held, and to be kept. Specifications Size 42×60mm (±0.2mm) Hole Size 23/24mm–29/30mm Hole Depth 18mm (±0.5mm)
+
+== 'Master Edition' titles: 9 ==
+- 'Honeycomb Master Edition shaving brush handle - #5' | created=2026-07-24T01:23:18-07:00 published=2026-07-27T07:59:49-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Honeycomb Master Edition shaving brush handle - #7' | created=2026-07-24T01:26:36-07:00 published=2026-07-27T07:59:49-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Honeycomb Master Edition shaving brush handle - #8' | created=2026-07-24T01:28:25-07:00 published=2026-07-27T07:59:50-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Honeycomb Master Edition shaving brush handle - #10' | created=2026-07-24T01:32:10-07:00 published=2026-07-27T07:59:50-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Honeycomb Master Edition shaving brush handle - #11' | created=2026-07-24T01:33:34-07:00 published=2026-07-27T07:59:50-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Honeycomb Master Edition shaving brush handle - #14' | created=2026-07-24T01:40:22-07:00 published=2026-07-27T07:59:52-07:00 | price=['149.00'] | tags=['Honeycomb Master']
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.1' | created=2026-11-10T19:08:07-08:00 published=2026-11-19T01:02:25-08:00 | price=['159.00'] | tags=['HorseExceed-1']
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.6' | created=2026-11-10T19:20:01-08:00 published=2026-11-26T19:16:20-08:00 | price=['159.00'] | tags=['HorseExceed-1']
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.13' | created=2026-11-10T19:27:59-08:00 published=2026-11-11T06:57:23-08:00 | price=['159.00'] | tags=['HorseExceed-1']
+
+== 'HorseExceed' tag: 3 ==
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.6' | tags=['HorseExceed-1']
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.1' | tags=['HorseExceed-1']
+- 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush handle - No.13' | tags=['HorseExceed-1']
+
+== Exceed-number roster (by Chinese numeral in title) ==
+{'壹': 7, '玖': 6, '伍': 5, '陆': 1, '1': 2, '叁': 1, '贰': 1, '3': 1, '2': 1, '肆': 1}

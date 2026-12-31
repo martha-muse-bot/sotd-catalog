@@ -1,0 +1,63 @@
+# Evidence note — Run 2026-12-31 ~05:06 CST
+## (1319) Five Ming Vessels pre-launch listings RESOLVED (early sales); (1318) Suzhou Garden listing watch ADVANCED (live alt-domain route); standing watches
+
+## Thread: (1319) — test listings vs early sales?
+Source: saved Dec 29, 2026 Oumo feed (knowledge/work/c1287_starry_sky_2026-12-30/oumo_products_p1–p4.json, 590 products), re-analysed this run with created_at / published_at / variant / price / tag fields.
+
+### Verdict: EARLY SALES, not test listings — with exactly one draft exception.
+- 54 pre-Dec-22 vessel listings in three waves:
+  - Oct 27, 2026 ("2026.10 Updates" tag): all five vessels' Classic Black + Ivory White ($45, 20 variants, 12 avail) + first colourways (Wusha 'Ocean' $50; Yuxi Glaze 'Crimson' $60, 'Twilight' $50).
+  - Nov 10–11, 2026 ("2026.11.11" tag — Singles' Day drop): $50 colourways + $60 Glaze + $120 Glaze X Foil Gilding (3 variants each).
+  - Dec 22–23, 2026 (bulk; see below).
+- published_at == created_at date for 50 of the 54 early listings. The 4 Dougong exceptions are all Nov 10 evening creations published the next morning Nov 11 06:57–06:58 — overnight staging for the Nov 11 drop, NOT test listings. (The Sep 28 Dougong case is separate — see below.)
+- Every early listing is a full retail listing: priced ($45 Classic / $50 standard / $60 Glaze / $120 Glaze X Foil Gilding), 2–20 variants, most variants available. No stub/test structure anywhere.
+- Per-vessel early counts: Wusha 12, Zhanjiao 11, Meiping 6, Dougong 16, Yuxi 9.
+- Full title inventory saved in c1321_ming2.txt.
+
+### The one genuine draft listing
+- "Ming-Dougong - Glaze X Foil Gilding -'敦煌' shaving brush handle" (handle ming-dougong-glaze-x-foil-gilding-敦煌-shaving-brush-handle): created 2026-09-28T19:54:42-07:00, NOT published until 2026-11-11T06:57:15-08:00 — held unpublished 44 days, released with the Nov 11 drop. It also has 15 variants vs 3 for its Glaze X Foil Gilding siblings — possibly a merged/combined listing. This is the ONLY pre-launch listing that was a draft. It is also the earliest Ming-vessel listing of any kind (Sep 28), predating the Oct 27 wave by a month.
+
+### Dec 22–23 bulk — CORRECTION to the 03:06 "bulk drop Dec 22–23" phrasing
+- 103 vessel products created Dec 22 (47) + Dec 23 (56), ALL published 2026-12-24 (07:03–07:04) — a staged Christmas Eve publication, not a Dec 22–23 on-sale.
+- The bulk splits into TWO tag waves: 79 products tagged '2026.12 Updates - Christmas' and 76 tagged '2027.01 Updates' (all five vessels: Wusha 18, Yuxi 17, Dougong 17, Meiping 12, Zhanjiao 12). OUMO staged its January 2027 update wave a week early.
+
+### Zhanjiao count correction (03:06 run)
+- Title-match census gives Zhanjiao 28 products, not 30. The 03:06 run's 30 counted 2 body-html-only mentions. Title-match totals: Wusha 36, Zhanjiao 28, Meiping 22, Dougong 38, Yuxi 33 = 157 vessel-titled products (03:06 said 159). The 03:06 launch pin is unaffected.
+
+### Meiping 'Calm' duplicate listing
+- "Ming - Meiping - 'Calm'" exists TWICE, both live, both $50 / 4 variants / 4 available: created 2026-11-11 (handle ming-meiping-calm-..., tag '2026.11.11') and created 2026-12-23 (handle ...-calm-...-1, tag '2027.01 Updates'). A re-listing for the January wave, not a new colourway. Same title, same price — validators fold both to the same product; the '-1' handle is the January-wave copy.
+
+### "Ming" body-only mentions (39 products)
+- Includes the "Ming Exceed-壹" Master Edition stabilized-wood handles (created Nov 10, 2026 — a separate "Ming" line, not a vessel; new lead 1322), Year of the Horse "ChiTu" Seal Editions (Nov 26), and Tulip handles whose body copy mentions Ming. Never cite "196 Ming products" as a product count (03:06 note already warns this).
+
+## Thread: (1318) — Suzhou Garden listing watch (live alt-domain check)
+- oumoshavingbrush.com/products.json fetched live this run (curl 200, pages 1–3): 514 products total, ZERO "Suzhou" hits (title or body_html). Suzhou Garden LE still unlisted as of Dec 31, 2026.
+- NEW LIVE EVIDENCE ROUTE [catalog]: oumoshavingbrush.com is the SAME store as oumo.com — the 514 products are exactly the Dec 29 feed MINUS the 76 '2027.01 Updates' products, zero new handles. The alt domain serves the store WITHOUT the staged January wave (its products.json omits products not yet released on that channel), while oumo.com (now DNS-dead) had them published Dec 24.
+- Consequences: (a) validators have a live Oumo feed route while oumo.com is DNS-dead; (b) absence from oumoshavingbrush.com must NEVER be read as a delist — the January wave is absent by staging, not by removal; (c) the January wave's live status cannot be re-verified until oumo.com DNS returns.
+- Alt-domain files: oumo_alt_p1.json (250), oumo_alt_p2.json (250), oumo_alt_p3.json (14); diff in c1321_alt_diff.txt.
+
+## Standing watches (vs c1314 03:06 baselines; curl 200 throughout)
+- (478) B&M 98 → 98, zero flips, zero adds/removes. Shared updated_at 2026-12-31T06:09:10-05:00 (bulk touch).
+- (e) CL 12 → 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118 → 118, zero flips.
+- (756)/(1304) Stirling 846 → 846, zero flips; cull paused.
+- (1155) B&M .js re-sweep BLOCKED 16/16 (403/curl 52 — IP-reputation flap, fourth consecutive blocked run: 01:06, 03:06, 05:06; the 23:06 run succeeded). NO quantity claim this run. (Script crashed on a stale baseline path after the failures — no data lost; the 16 fails are the finding.)
+- (1223) Leviathan EdT still $59.99 (zero price changes in the B&M feed diff).
+- (1259)/(1263) Urkunet 19 → 19, zero Strix; standard Assassin still 316L only.
+- Arno 152 → 152, zero changes.
+- (1289) Eggnog NO CHANGE (splash only, 5ml sample $3.01).
+- (1292) BF2026 balms NO CHANGE (all 9 still $8.95).
+- (1298) Scarab 4 listings live, unchanged (Arno feed zero flips).
+- (1309) Oumo DNS STILL DEAD — dns.google DoH 2026-12-31 11:10 UTC: SERVFAIL, same three nameservers refusing (148.251.254.105, 109.237.142.8, 109.237.143.8, rcode=REFUSED).
+- (1092) LG 2026 winner STILL UNPINNED — podcast still Episode 4 (Oct 27, 2026); search returns no winner announcement.
+
+## Files in this directory
+- c1321_ming.py / .txt — vessel census by created_at/published_at (1319 core analysis)
+- c1321_ming2.py / .txt — Dougong published!=created cases; Meiping 'Calm' duplicate; full early-listing inventory; body-only Ming mentions; Dec bulk publication dates
+- c1321_tags.py / .txt — update-wave tag census ('2027.01 Updates' = 76)
+- c1321_fetch.py / .txt — standing-watch Shopify feeds (curl 200 all)
+- c1321_watchdiff.py / .txt — watch diffs vs c1314 baselines
+- c1321_bm_js.py / .txt — B&M .js re-sweep (16/16 fails)
+- oumo_alt_p1.json / oumo_alt_p2.json / oumo_alt_p3.json — live oumoshavingbrush.com feed (514 products)
+- c1321_alt_diff.txt — alt-domain vs Dec 29 feed handle diff
+- watches/ — fresh watch feeds (bm/cl/wwbw/st_p1–p4/urkunet/arno)

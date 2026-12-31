@@ -1,0 +1,178 @@
+# Run 2026-12-30 ~07:06 CST — (1281) Shaving Society Oumo knots poll RESOLVED (failed); (1282) topic 9536 later posts RESOLVED (none); watches [catalog]
+## Thread pulled
+- (1281) — Shaving Society topic 9619 "Inkoop actie intresse peiling knots @ Oumo
+  Shaving": did the May 20, 2026 knots group-buy poll reach its 15-knot minimum /
+  proceed? Newest narrow lead from the 03:06 run.
+- (1282) — Shaving Society topic 9536 "Oumo - Urkunet Razor": later posts after
+  Nov 14, 2025 (Assassin / Debut / Master discussion). Same forum, same fetch
+  batch — pulled as the second half of the thread.
+## Sources used
+- Shaving Society topic pages fetched live via curl, 2026-12-30 ~07:10 CST:
+  topic 9619 (topic_9619_fresh.html, 115,505 bytes) and topic 9536
+  (topic_9536_fresh.html, 98,986 bytes). Text extraction byte-identical to the
+  03:06 run's copies — no change since 03:06.
+- Urkunet storefront, live 2026-12-30 ~07:12 CST: products.json (19 products,
+  urkunet_products.json) + Assassin Debut Edition product page
+  (urkunet_assassin.html, 605,626 bytes).
+- Standing watches via c1281_fetch.py + c1281_watchdiff.py (vs c1280 baseline,
+  2026-12-30 05:06) + c1281_bm_js_resweep_curl.py (16 targets, 0 fails) +
+  c1281_edt_splash_prices.py.
+- Web search ×1 (Lather Games 2026 winner).
+- No dataset work (no new pull; 242,991 rows, max 2026-12-20).
+## Findings
+- **(1281) RESOLVED — the knots poll FAILED; no group buy [catalog].**
+  Topic 9619 "Inkoop actie intresse peiling knots @ Oumo Shaving" (Algemeen
+  scheren), posted 2026-05-20 by admin Lampuhkap (Dordrecht, member since
+  2013-06-21). Opening post verbatim: "Eens even neuzen of er interesse is
+  hier. Minimale order, 15 knots totaal. Is er genoeg interesse om zo'n
+  aantal te halen?" (Just checking whether there is interest here. Minimum
+  order, 15 knots total. Is there enough interest to reach such a number?)
+  Poll "interessepeiling group order Oumo Shaving knots": 11 members voted, 12
+  votes cast — Ja, Das 4 (33.33%), Ja, Syntheet 2 (16.67%), Ja, Varken 2
+  (16.67%), Nee 4 (33.33%). Yes total = 8 votes, short of the 15-knot minimum
+  (and the 12-votes-cast vs 11-members discrepancy means one member voted in
+  two categories — multi-choice poll; do not cite 12 as the voter count).
+  Replies May 20: Kamp ("ik ken deze niet, zijn ze goed? en hoe groot zijn de
+  knots?" — Oumo knots were unfamiliar to at least one member), Levi (interest,
+  badger preference), Ric325i (cautious interest), Woodface (interest depends on
+  factors), koenfucius (maybe, depends what comes out of it), Tati1050 (boar
+  conditional). Lampuhkap closed it himself on 2026-05-22, verbatim: "Dit heeft
+  geen zin zie ik wel. Te weinig geintresseerden. Geeft niet, proberen we het
+  later nog eens. Gaat dicht." (This is pointless, I see. Too few interested.
+  Doesn't matter, we'll try again later. Closing it.) Topic closed May 22,
+  2026; no order placed, no Oumo knots group buy happened via Shaving Society.
+  Catalog: the 2023 forum brush used the ST-1 knot via Levi's own thread (8955),
+  NOT via this poll — never cite 9619 as the ST-1's origin. Watch: Lampuhkap's
+  "proberen we het later nog eens" (try again later) leaves a retry possible —
+  a new knots-poll topic would be the signal.
+- **(1282) RESOLVED — NO later posts in topic 9536 [catalog].** The thread ends
+  2025-11-15 with Lampuhkap's price comment; zero posts after Nov 15, 2025, so
+  there is no Assassin/Debut/Master discussion in the thread beyond the opening
+  days. What the Nov 15 posts DO pin (corroborated maker-side this run):
+  Julyan, verbatim: "Wat wel opvalt dat de Milde Plaat op een blade gap van
+  1.5! zit. Medium 2.0 en Agressieve op 2.5 de milde heeft een grotere bladegap
+  dan alle krabbers die ik heb. Dat zegt maar weer dat bladegap een relatief
+  begrip is als het gaat om agressiviteit wel jammer dat ze het niet in 316L
+  staal hebben gedaan. Het lijkt een 'common Theme' de laatste tijd om 304 te
+  gebruiken." (The Mild plate sits at a 1.5 blade gap! Medium 2.0 and
+  Aggressive 2.5 — the mild has a bigger gap than any razor I own. That just
+  shows blade gap is a relative concept when it comes to aggressiveness; a pity
+  they didn't do it in 316L steel.) Live Debut Edition listing confirms every
+  spec: created 2025-09-16, 304SS, three plates 1.5/2.0/2.5mm, $129/$159/$189
+  (27 variants). Ric325i (same day): "de 'looks' zijn best aardig al vind ik
+  de greep 'zozo'" (the looks are quite nice though I find the grip so-so) and
+  he waits for reviews given the gap + price. Lampuhkap: "voor RVS is het
+  prijskaartje overigens nieteens hoog" (for stainless the price tag isn't even
+  high). Community-lore quote worth keeping: Julyan's "bladegap een relatief
+  begrip" (gap is a relative concept) — the gap-vs-aggressiveness caution, in a
+  poster's own words, dated Nov 15, 2025.
+- **Standard Assassin listing re-verified (live, 2026-12-30) [catalog]:**
+  'Assassin' created 2026-11-17T19:43:28-08:00, updated 2026-12-30T05:08:54-08:00
+  (bulk touch, not an edit), 6 variants all available, $109–$215 (Machined
+  $109 / Matte $129 / Polished $159, +$40–$56 with stand). Body copy confirms
+  the Dec 29 record verbatim: one base plate, two gaps 1.7 + 2.2; "The 1.2 gap
+  is no longer offered"; 316L, 103g (±0.7g), +0.1mm exposure; "final retail
+  release of the Assassin series; no further designs will follow"; "Full parts
+  compatibility: every part from the Debut and Master Assassin is
+  interchangeable"; "316L is the only material offered at launch; additional
+  materials will follow." New narrow lead (1288): watch for non-316L standard
+  Assassin materials.
+- **(1263) CORRECTION + NARROWING [catalog]:** the Dec 29 15:06 watch note
+  ("no 316L stand/top-cap-only listing") is WRONG on the store as it stands.
+  Fresh products.json (2026-12-30 ~07:12 CST): "Assassin Razor Base Stand -
+  316L" (created 2026-12-23T23:51:32-08:00, 3 variants $45/$51/$61, all
+  available) and "Assassin Razor Top cap - 316L" (created
+  2026-12-23T23:47:35-08:00, 3 variants $39/$45/$55, all available) both
+  exist, alongside the 316L handle and base plate (both created Dec 23,
+  $39/$45/$55). The Dec 23 parts drop recorded in hardware_lore.md already
+  lists them — the 15:06 parenthetical most plausibly meant "no NEW parts SKU
+  since the Dec 23 drop". (1263) narrows to its remaining item only: a Strix
+  parts listing (still zero). Full Dec 23 parts roster for the record: standard
+  316L ×4; Master Titanium Alloy ×4 (handle $109/$89, top cap $99/$79 — both
+  variants unavailable, base plate $89/$69, stand $89/$69 — both unavailable);
+  Master Bronze ×4 (handle $99/$79, top cap $89/$69, base plate $79/$59,
+  stand $79/$59); Debut 304SS top cap (created 2026-09-14, $40/$50/$60).
+- **(1092) LG 2026 winner STILL UNPINNED:** podcast still Episode 4 (Oct 27,
+  2026) per the Spotify creator page in search results; no winner announcement
+  surfaced.
+## Watches [catalog]
+- (478) B&M 98/55, zero flips, shared updated_at 2026-12-30T08:10:19-05:00
+  (bulk touch).
+- (1155) .js re-sweep 16 targets, 0 fails — values UNCHANGED vs the 05:06 run
+  (Seville −76, FG −41, Cheshire −23, Leviathan soap −26, First Snow −30,
+  package-protection Tier 2 −1671 / Tier 4 −826); none qty>0. The CHANGED flags
+  in c1281_bm_js_resweep.txt are vs the script's older c1270 baseline, not vs
+  05:06.
+- (1223) zero store-wide price changes; Leviathan EdT $59.99 (handle
+  leviathan-eau-de-toilette-30-ml, still the 30-ml fossil handle).
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle).
+- WWBW 118/2 (Bronze Spring, Gokopelli).
+- (756) Stirling 850 (250×3 + 100), zero flips on all four pages.
+- (1234) Oumo 591 → 590 — ONE DELIST: 'ding-starry-sky-shaving-brush-handle'
+  ("Ding - 'Starry Sky' shaving brush handle", created 2026-12-22T04:53:30-08:00,
+  $50, 20 variants = 4 knot sizes × 5 piece numbers, 12 of 20 available at
+  last sight in the c1280 snapshot, updated 2026-12-30T03:09:33-08:00). Delisted
+  between the 05:06 and 07:06 runs with stock remaining — a pull, not a
+  sell-out. It was one of the Dec 22 Ding/Ming Christmas-update batch; 14 other
+  Ding handles from the same batch remain listed. New narrow lead (1287):
+  Starry Sky delist — pulled listing or prelude to a relist under a new handle?
+  Zero other Oumo flips; bulk updated_at touch 2026-12-30T05:10:09-08:00 across
+  Cerberus/ST-3/Elixir/Epoch/ARNO/ZhuQue (not edits).
+- (1251) Cerberus still 29 listings.
+- (1259)/(1263) Urkunet 19 → 19, zero Strix/AC/Night-Owl hits.
+- (1268) "(X-2)" — no change (Carry Says latest 2026-12-08).
+- (1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull. (1238) Ding — no new
+  pull. (389) not rechecked this run (no CDX-dependent question pending).
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21–28 still missing
+  per the Dec 22 keeper ruling.
+## Files in this dir
+- topic_9619_fresh.html, topic_9536_fresh.html (server-rendered topic pages,
+  curl, 2026-12-30 ~07:10 CST; text-identical to the 03:06 copies)
+- urkunet_products.json (19 products), urkunet_assassin.html (Debut Edition
+  product page)
+- c1281_fetch.py/.txt, c1281_watchdiff.py/.txt, c1281_bm_js_resweep_curl.py/.txt/
+  .json, c1281_edt_splash_prices.py/.txt, oumo_products_p1-3.json,
+  oumo_sitemap.xml, carry_says_atom.xml, update_log_atom.xml (404, pre-existing),
+  watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json
+  … st_p4.json
+## Backlog changes
+- 2 resolved: (1281) knots poll failed/closed May 22, 2026; (1282) topic 9536
+  has no later posts (ends Nov 15, 2025).
+- (1263) narrowed: 316L stand/top-cap SKUs exist (Dec 23 drop); remaining watch
+  is a Strix parts listing only.
+- 2 new narrow leads: (1287) Ding "Starry Sky" delist (pulled vs relist?);
+  (1288) non-316L standard Assassin materials ("additional materials will
+  follow").
+- Still open: (478)/(479)/(484)/(471)/(389), (769), (755), (757), (758), (776),
+  (777), (781), (785), (789), (795), (797), (798), (799), (806), (808), (811),
+  (817), (820), (822), (823), (828), (829), (830), (835), (838), (839), (843),
+  (844), (846), (849), (855), (856), (858), (859), (863), (864), (866), (868),
+  (871), (872), (873), (874), (878), (881), (882), (883), (884), (885), (886),
+  (889), (890), (891), (892), (893), (894), (895), (896), (897), (898), (900),
+  (901), (902), (904), (917), (919), (923), (925), (929), (930), (932), (933),
+  (935), (936), (937), (938), (940), (941), (942), (943), (946), (948), (949),
+  (951), (952), (956), (959), (961), (962), (963), (964), (965), (966), (967),
+  (971), (973), (975), (978), (979), (980), (981), (983), (984), (985), (987),
+  (988), (989), (990), (991), (992), (993), (994), (995), (997), (998), (999),
+  (1001), (1002), (1003), (1005), (1006), (1007), (1009), (1010), (1013), (1014),
+  (1015), (1019), (1021), (1023), (1025), (1027), (1029), (1033), (1034), (1035),
+  (1036), (1037), (1044), (1051), (1052), (1054), (1055), (1058), (1059), (1060),
+  (1062), (1065), (1066), (1072), (1074), (1075), (1076), (1080), (1081), (1082),
+  (1084), (1085), (1086), (1087), (1088), (1089), (1090), (1091-partial), (1092),
+  (1093), (1095), (1096), (1097), (1098), (1100), (1101), (1105), (1106), (1108),
+  (1110), (1111), (1112), (1114), (1117), (1118), (1120), (1121), (1125), (1126),
+  (1127), (1129), (1131), (1134), (1135), (1137), (1138), (1139), (1141), (1144),
+  (1145), (1147), (1148), (1152), (1153), (1155), (1157), (1158), (1159), (1161),
+  (1164), (1165), (1166), (1167), (1169), (1170), (1171), (1172), (1173), (1174),
+  (1175), (1177), (1179), (1182), (1184), (1186), (1187), (1188), (1189), (1191),
+  (1192), (1193), (1194), (1197), (1199), (1200), (1205), (1206), (1208), (1210),
+  (1213), (1215), (1217), (1220), (1222), (1223), (1224), (1231), (1234), (1238),
+  (1240), (1241), (1242), (1243), (1246), (1250), (1251), (1253), (1255), (1256),
+  (1259), (1261), (1263), (1264), (1267), (1268), (1274), (1275), (1276), (1278),
+  (1279), (1283), (1284), (1285), (1286), (1287), (1288); (761) parked, (778b)
+  still open.
+## Reporting
+- Routine learning — no report (a failed forum group-buy poll and a quiet
+  thread are catalog guidance recorded in the knowledge files, not a
+  lineage/merge emergency, brand closure, or named-mystery solution).

@@ -1,0 +1,68 @@
+OUMO: old 591 / new 591
+  Oumo flips: 0
+  ST-3 'super-fiber-st-3-shaving-brush-knot' | 'Super Fiber ST-3 shaving brush knot' | created 2026-07-24T00:38:40-07:00 | avail [False, True, True, True, False, True, True, True, True, True, True, True, True, True, True, True]
+  ST-3 listings: done (none printed = zero)
+  2026-KNOT/HANDLE 'elixir-finest-two-band-shaving-brush-knot' | 'Elixir-1 Finest Two-band shaving brush knot' | created 2025-11-27T01:37:26-08:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'epoch-2-two-band-badger-handtied-knot' | 'Epoch-2 two band badger handtied knot' | created 2026-04-14T01:30:23-07:00 | avail False | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'golden-tip-x-2-shaving-brush-knot' | 'Golden Tip (X-2) Shaving brush knot' | created 2026-12-24T00:32:34-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'metal-exceed-伍-original-shaving-brush-handle' | 'Metal Exceed-伍 - Original shaving brush handle' | created 2026-04-16T22:36:45-07:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'metal-exceed-壹-original-shaving-brush-handle' | 'Metal Exceed-壹 - Original shaving brush handle' | created 2026-04-16T22:37:35-07:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'metal-warring-states-original-shaving-brush-handle' | 'Metal Warring States - Original shaving brush handle' | created 2026-04-16T22:35:28-07:00 | avail False | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'origin-collectible-grade-luxury-badger-knot' | 'Origin（Pre-order） - Collectible Grade luxury badger knot' | created 2023-08-30T20:13:58-07:00 | avail True | updated 2026-12-29T23:07:36-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#1' | created 2026-12-23T23:57:01-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-10' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#10' | created 2026-12-24T00:54:11-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-12' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#12' | created 2026-12-24T00:56:30-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-13' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#13' | created 2026-12-24T00:57:18-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-14' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#14' | created 2026-12-24T00:58:00-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-15' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#15' | created 2026-12-24T00:58:55-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-16' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#16' | created 2026-12-24T01:00:08-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-17' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#17' | created 2026-12-24T01:01:14-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-18' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#18' | created 2026-12-24T01:01:51-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-19' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#19' | created 2026-12-24T01:03:29-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-2' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#2' | created 2026-12-24T00:47:25-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-20' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#20' | created 2026-12-24T01:04:28-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-4' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#4' | created 2026-12-24T00:49:41-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-5' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#5' | created 2026-12-24T00:50:45-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-6' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#6' | created 2026-12-24T00:51:19-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-7' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#7' | created 2026-12-24T00:52:07-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-beacon-tower-8' | 'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#8' | created 2026-12-24T00:52:44-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-12' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#12" | created 2026-12-24T01:24:04-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-13' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13" | created 2026-12-24T01:24:46-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-14' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14" | created 2026-12-24T01:26:47-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-15' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15" | created 2026-12-24T01:27:40-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-17' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17" | created 2026-12-24T01:28:53-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-18' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18" | created 2026-12-24T01:29:31-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-2' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#2" | created 2026-12-24T01:16:59-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-5' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#5" | created 2026-12-24T01:19:06-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-6' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#6" | created 2026-12-24T01:19:47-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-7' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#7" | created 2026-12-24T01:20:28-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-8' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#8" | created 2026-12-24T01:21:17-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-lab-cerberus-the-sovereigns-staff-shaving-brush-9' | "OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#9" | created 2026-12-24T01:22:05-08:00 | avail True | updated 2026-12-29T23:07:32-08:00
+  2026-KNOT/HANDLE 'oumo-x-arno-metal-flower-original-shaving-brush-handle' | 'OUMO X ARNO - Metal Flower - Original shaving brush handle' | created 2026-04-16T22:31:16-07:00 | avail False | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'oumo-x-arno-metal-lighthouse-original-shaving-brush-handle' | 'OUMO X ARNO - Metal Lighthouse - Original shaving brush handle' | created 2026-04-16T22:32:05-07:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'oumo-x-arno-metal-scarab-original-shaving-brush-handle' | 'OUMO X ARNO - Metal Scarab - Original shaving brush handle' | created 2026-04-16T22:33:13-07:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'oumo-x-arno-metal-shark-1-original-shaving-brush-handle' | 'OUMO X ARNO - Metal Shark-1 - Original shaving brush handle' | created 2026-04-16T22:34:02-07:00 | avail True | updated 2026-12-29T23:07:34-08:00
+  2026-KNOT/HANDLE 'zhuquepre-order' | 'ZhuQue(Pre-Order)' | created 2026-02-05T01:35:47-08:00 | avail True | updated 2026-12-29T23:07:34-08:00
+URKUNET: old 19 / new 19
+== bm_products.json: old 98 / new 98
+  flips: 0
+  B&M available (first-variant): 55/98
+  B&M shared updated_at: ['2026-12-30T02:07:43-05:00']
+== cl_products.json: old 12 / new 12
+  flips: 0
+  CL TBD titles: ['Envoi Eau de Toilette - To Be Discontinued', "Can't Stand the Rain Eau de Toilette - To Be Discontinued", 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued', 'Admiral Eau de Toilette - To Be Discontinued']
+== wwbw_products.json: old 118 / new 118
+  flips: 0
+  WWBW available (2): ['Bronze Spring', 'Gokopelli']
+== st_p1.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p2.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p3.json: old 250 / new 250
+  flips: 0
+  Stirling page total: 250
+== st_p4.json: old 100 / new 100
+  flips: 0
+  Stirling page total: 100

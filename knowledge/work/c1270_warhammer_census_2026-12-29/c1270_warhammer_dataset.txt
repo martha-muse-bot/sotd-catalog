@@ -1,0 +1,39 @@
+11 dataset files
+distinct raw Warhammer strings: 17
+total Warhammer brush rows: 178
+  95 rows |  1 authors ['Environmental-Gap380'] | years ['2022', '2023', '2024', '2025', '2026'] | 'oumo passion warhammer 29mm 5th anniversary fan' | first 2022-10-26 last 2026-11-29
+  43 rows |  1 authors ['nofun'] | years ['2026'] | 'oumo warhammer universe st-2' | first 2026-05-03 last 2026-12-13
+  18 rows |  1 authors ['gcgallant'] | years ['2023', '2024', '2025', '2026'] | 'oumo warhammer iceberg 27mm meri-2' | first 2023-03-22 last 2026-07-04
+   4 rows |  1 authors ['Environmental-Gap380'] | years ['2023'] | 'oumo passion warhammer 29mm 5th anniversary fan badger' | first 2023-01-07 last 2023-04-22
+   3 rows |  1 authors ['Environmental-Gap380'] | years ['2022'] | 'oumo passion warhammer 29mm 5th anniversary badger' | first 2022-12-03 last 2022-12-17
+   2 rows |  1 authors ['Key_Sock4870'] | years ['2025'] | 'chisel & hound v27 fanchurian (oumo warhammer ivory white)' | first 2025-08-01 last 2025-08-15
+   2 rows |  1 authors ['Key_Sock4870'] | years ['2025'] | 'chisel & hound v28 fanchurian (oumo warhammer frosted white)' | first 2025-08-03 last 2025-08-06
+   2 rows |  1 authors ['Environmental-Gap380'] | years ['2026'] | 'oumo - passion warhammer 29mm 5th anniversary fan' | first 2026-05-18 last 2026-05-26
+   1 rows |  1 authors ['Environmental-Gap380'] | years ['2022'] | 'oumo warhammer passion 29mm fan 5th anniversary special edition' | first 2022-10-07 last 2022-10-07
+   1 rows |  1 authors ['Environmental-Gap380'] | years ['2022'] | 'oumo passion warhammer29mm 5th ann. se fan' | first 2022-10-14 last 2022-10-14
+   1 rows |  1 authors ['Environmental-Gap380'] | years ['2022'] | 'oumo passion warhammer 29mm 5th anniversary badger fan' | first 2022-12-21 last 2022-12-21
+   1 rows |  1 authors ['Environmental-Gap380'] | years ['2023'] | 'oumo passion warhammer 29mm 5th anniversary' | first 2023-01-28 last 2023-01-28
+   1 rows |  1 authors ['Crossan1983'] | years ['2023'] | 'oumo warhammer boti nc 30mm' | first 2023-04-12 last 2023-04-12
+   1 rows |  1 authors ['Environmental-Gap380'] | years ['2023'] | 'oumo passion warhammer' | first 2023-07-17 last 2023-07-17
+   1 rows |  1 authors ['ChrisVanMeer'] | years ['2023'] | 'oumo - ivory warhammer - shaving society 2023 edition - 26mm fan (synthetic)' | first 2023-11-26 last 2023-11-26
+   1 rows |  1 authors ['Crossan1983'] | years ['2025'] | 'oumo - warhammer 30mm boti nc chubby $shd $frankenbrush $doorknob' | first 2025-06-07 last 2025-06-07
+   1 rows |  1 authors ['Key_Sock4870'] | years ['2025'] | 'chisel & hound v27 fanchurian (oumo warhammer ivory white) :badger:' | first 2025-09-01 last 2025-09-01
+
+feed colourway attestation in dataset strings:
+  'black general': 0 rows, 0 authors, strings: []
+  'defender': 0 rows, 0 authors, strings: []
+  'chinese red': 0 rows, 0 authors, strings: []
+  'olive': 0 rows, 0 authors, strings: []
+  'desert ironwood': 0 rows, 0 authors, strings: []
+  'passion': 109 rows, 1 authors, strings: ['oumo passion warhammer 29mm 5th anniversary fan', 'oumo passion warhammer 29mm 5th anniversary fan badger', 'oumo passion warhammer 29mm 5th anniversary badger', 'oumo - passion warhammer 29mm 5th anniversary fan', 'oumo warhammer passion 29mm fan 5th anniversary special edition', 'oumo passion warhammer29mm 5th ann. se fan', 'oumo passion warhammer 29mm 5th anniversary badger fan', 'oumo passion warhammer 29mm 5th anniversary', 'oumo passion warhammer']
+  'halloween': 0 rows, 0 authors, strings: []
+  'chinese lacquer': 0 rows, 0 authors, strings: []
+  'frosted': 2 rows, 1 authors, strings: ['chisel & hound v28 fanchurian (oumo warhammer frosted white)']
+  'classic black': 0 rows, 0 authors, strings: []
+  'ivory white': 3 rows, 1 authors, strings: ['chisel & hound v27 fanchurian (oumo warhammer ivory white)', 'chisel & hound v27 fanchurian (oumo warhammer ivory white) :badger:']
+  'dusk': 0 rows, 0 authors, strings: []
+  'bingo': 0 rows, 0 authors, strings: []
+  'fortress': 0 rows, 0 authors, strings: []
+  'exceed': 0 rows, 0 authors, strings: []
+
+bare-Warhammer strings: []

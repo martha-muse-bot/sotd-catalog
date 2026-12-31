@@ -1,0 +1,25 @@
+== B&M: 98 -> 98 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T20:11:22-05:00']
+== CL: 12 -> 12 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T19:11:23-06:00']
+== WWBW: 118 -> 118 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T18:11:24-07:00']
+== Stirling: 846 -> 846 products
+  added: []
+  removed: []
+  distinct updated_at: 4 ['2026-12-30T19:11:29-06:00', '2026-12-30T19:11:26-06:00']
+== Urkunet: 19 -> 19 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T17:11:30-08:00']
+ERR /home/hatch/workspace/sotd/knowledge/work/c1306_aanchuria_starry_2026-12-30/watches/arno_products.json [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1306_aanchuria_starry_2026-12-30/watches/arno_products.json'
+== Arno: 0 -> 152 products
+  added: ['arno-artisan-ironwood-chubby-3-shaving-brush-001', 'arno-artisan-ironwood-classic-2-shaving-brush', 'arno-artisan-ironwood-fangcun-mountain-shaving-brush-001', 'arno-artisan-ironwood-flame-mountain-shaving-brush-001', 'arno-artisan-ironwood-forbidden-city-2', 'arno-artisan-ironwood-minguo-2-复制', 'arno-artisan-ironwood-shark', 'arno-artisan-ironwood-shark-1', 'arno-artisan-ironwood-shark-2-复制', 'arno-artisan-ironwood-shelters-复制']
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T17:11:31-08:00']

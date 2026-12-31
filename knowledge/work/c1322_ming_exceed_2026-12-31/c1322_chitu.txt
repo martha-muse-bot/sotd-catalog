@@ -1,0 +1,51 @@
+== /Inscribed/ : 34 ==
+- 'Ding-1 - Classic Black shaving brush handle' | created=2022-10-18T19:58:57-07:00 published=2025-03-26T02:19:32-07:00 | price=['45.00'] | tags=['Classic']
+- 'Olive - Ding - 1 shaving brush handle' | created=2024-04-17T04:52:23-07:00 published=2024-04-17T04:59:30-07:00 | price=['60.00'] | tags=['Wooden Handle']
+- 'Desert Ironwood - Ding - 1 shaving brush handle' | created=2024-04-17T07:14:53-07:00 published=2024-04-20T06:46:35-07:00 | price=['60.00'] | tags=['Wooden Handle']
+- 'Ebonite Limited Customisation Shaving Brush Handle - Ding-1' | created=2024-07-11T02:47:42-07:00 published=2024-07-16T00:05:12-07:00 | price=['119.00', '159.00', '199.00'] | tags=['custom ebonite']
+- 'Flagship Limited Edition - Chinese Lacquer -Ding-2 - ‘玄绛流丹’ -shaving brush handle' | created=2024-11-23T00:23:31-08:00 published=2024-11-23T03:33:44-08:00 | price=['240.00'] | tags=['玄绛流丹']
+- 'Ding-2-Classic Black shaving brush handle' | created=2025-03-20T02:50:11-07:00 published=2025-03-26T02:19:36-07:00 | price=['45.00'] | tags=['Classic']
+- 'Ding-1 - Ivory White shaving brush handle' | created=2025-03-26T02:23:56-07:00 published=2025-03-26T02:54:54-07:00 | price=['45.00'] | tags=['Classic']
+- 'Ding-2-Ivory White shaving brush handle' | created=2025-03-26T02:27:05-07:00 published=2025-03-26T02:54:55-07:00 | price=['45.00'] | tags=['Classic']
+- 'Olive - Ding-2 shaving brush handle' | created=2026-01-26T18:39:58-08:00 published=2026-02-05T06:59:49-08:00 | price=['60.00'] | tags=['Wooden Handle']
+- 'Desert Ironwood - Ding-2 shaving brush handle' | created=2026-01-26T18:44:51-08:00 published=2026-02-05T06:59:49-08:00 | price=['60.00'] | tags=['Wooden Handle']
+- 'Ding - ‘Energy Flow’ shaving brush handle' | created=2026-07-21T01:01:02-07:00 published=2026-07-27T07:59:03-07:00 | price=['40.00'] | tags=['2026.7.Resin']
+- 'Ding - ‘Crimson’ shaving brush handle' | created=2026-07-21T01:01:42-07:00 published=2026-07-27T08:31:41-07:00 | price=['40.00'] | tags=['2026.7.Resin']
+- 'Ding - ‘Fiery’ shaving brush handle' | created=2026-07-21T01:06:53-07:00 published=2026-07-27T07:59:06-07:00 | price=['40.00'] | tags=['2026.7.Resin']
+- 'Ding - ‘Clouds’ shaving brush handle' | created=2026-07-21T01:16:02-07:00 published=2026-07-27T07:59:08-07:00 | price=['40.00'] | tags=['2026.7.Resin']
+- 'Ding - ‘Forest’ shaving brush handle' | created=2026-09-29T18:49:54-07:00 published=2026-09-30T08:00:57-07:00 | price=['50.00'] | tags=['2026.9 Resin']
+- 'Ding - ‘Radiance’ shaving brush handle' | created=2026-09-29T19:06:28-07:00 published=2026-09-30T08:01:04-07:00 | price=['50.00'] | tags=['2026.9 Resin']
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.4' | created=2026-11-26T00:19:00-08:00 published=2026-11-27T06:58:33-08:00 | price=['199.00'] | tags=['chitu-2']
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.6' | created=2026-11-26T00:21:01-08:00 published=2026-11-27T06:58:35-08:00 | price=['199.00'] | tags=['chitu-2']
+- 'Ding - ‘Deep Space’ shaving brush handle' | created=2026-12-22T04:06:45-08:00 published=2026-12-24T07:01:32-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Crimson’ shaving brush handle' | created=2026-12-22T04:10:39-08:00 published=2026-12-24T07:01:33-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘The Gilded Age’ shaving brush handle' | created=2026-12-22T04:12:02-08:00 published=2026-12-24T07:01:34-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Falling Snow’ shaving brush handle' | created=2026-12-22T04:13:07-08:00 published=2026-12-24T07:01:35-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Rainbow Sea’ shaving brush handle' | created=2026-12-22T04:14:12-08:00 published=2026-12-24T07:01:37-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - Glaze -  ‘Karst cave’ shaving brush handle' | created=2026-12-22T04:28:21-08:00 published=2026-12-24T07:01:39-08:00 | price=['60.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Illusion Realm’ shaving brush handle' | created=2026-12-22T04:31:05-08:00 published=2026-12-24T07:01:40-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Blood of God’ shaving brush handle' | created=2026-12-22T04:32:29-08:00 published=2026-12-24T07:01:41-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - Glaze -  ‘Red Sun’ shaving brush handle' | created=2026-12-22T04:35:31-08:00 published=2026-12-24T07:01:43-08:00 | price=['60.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - Glaze -  ‘Wormhole’ shaving brush handle' | created=2026-12-22T04:38:44-08:00 published=2026-12-24T07:01:44-08:00 | price=['60.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Chaos’ shaving brush handle' | created=2026-12-22T04:41:16-08:00 published=2026-12-24T07:01:45-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Lake’ shaving brush handle' | created=2026-12-22T04:44:33-08:00 published=2026-12-24T07:01:46-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Gaseous Star Cluster’ shaving brush handle' | created=2026-12-22T04:49:53-08:00 published=2026-12-24T07:01:47-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Interstellar Travelr’ shaving brush handle' | created=2026-12-22T04:51:24-08:00 published=2026-12-24T07:01:48-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Starry Sky’ shaving brush handle' | created=2026-12-22T04:53:30-08:00 published=2026-12-24T07:01:50-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+- 'Ding - ‘Sandstorm’ shaving brush handle' | created=2026-12-22T04:57:06-08:00 published=2026-12-24T07:01:51-08:00 | price=['50.00'] | tags=['2026.12 Updates - Christmas']
+== /ChiTu/ : 2 ==
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.4' | created=2026-11-26T00:19:00-08:00 published=2026-11-27T06:58:33-08:00 | price=['199.00'] | tags=['chitu-2']
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.6' | created=2026-11-26T00:21:01-08:00 published=2026-11-27T06:58:35-08:00 | price=['199.00'] | tags=['chitu-2']
+== /Seal Edition/ : 2 ==
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.4' | created=2026-11-26T00:19:00-08:00 published=2026-11-27T06:58:33-08:00 | price=['199.00'] | tags=['chitu-2']
+- 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.6' | created=2026-11-26T00:21:01-08:00 published=2026-11-27T06:58:35-08:00 | price=['199.00'] | tags=['chitu-2']
+== /Pigsy/ : 2 ==
+- '“Pigsy” luxurious Bristle knot' | created=2024-10-21T00:39:06-07:00 published=2024-10-23T03:20:09-07:00 | price=['20.70', '23.40', '28.40', '32.30'] | tags=['handtied knot']
+- '“Pigsy - 2” luxurious Bristle knot' | created=2026-05-26T01:45:20-07:00 published=2026-05-27T06:14:06-07:00 | price=['20.70', '23.40', '28.40', '32.30'] | tags=['handtied knot']
+
+### FULL BODY: Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.6
+About Express Delivery 2023.11.23 Alibaba Freight Adjustment Notice Important Purchase Notice When ordering knots and handles together, we will automatically match optimal assembly specifications (default combination). For handle-only orders: ✅ Verify mounting groove dimensions (width & depth) ✅ Specify special requirements in order notes /* 悬停反色效果 */ .omomo-notice-btn:hover { background: #fff !important; } .omomo-notice-btn:hover div { color: #6E5246 !important; } ‘Zhanjiao/ 展角’ shaving brush handle ChiTu · Year of the Horse Commemorative Edition "Among men, Lü Bu; among horses, Red Hare." The Red Hare is the most spirited warhorse in ancient China. It appears in the official histories as the mount of Lü Bu; in the novel Romance of the Three Kingdoms , it later carries Guan Yu into battle and, upon his death, refuses to eat and perishes beside its master — becoming the enduring emblem of loyalty and martial valor. Fierce, faithful, and unstoppable, it is the romantic ideal of masculinity made flesh. That is why we chose the Red Hare as the soul of our Year of the Horse edition. The release comes in two versions, nearly identical at first glance. The differences lie only in the details: The decorative ring: one bears the banana leaf, the other the lotus leaf — easy to miss without a close look. The inscription: one is engraved, the other sealed — and here their true weight is decided. The Inscribed Edition (flagship): a verse is engraved around the ring. An old Chinese principle holds that inscriptions are never lightly bestowed — only a vessel of real consequence deserves one. This is our flagship release. The Seal Edition: bearing only the reign-mark seal, understated and restrained — a quieter form of remembrance. Available November 27. The two arrive in stages. Those who know, will know. Specifications Size 42×67mm (±0.5mm) Hole Size 23/24mm–27/28mm Hole Depth 18mm (±0.5mm)
+options: [('Size', ['23/24mm', '25/26mm', '27/28mm'])]
+  variant: 23/24mm | price: 199.00 | avail: True
+  variant: 25/26mm | price: 199.00 | avail: True
+  variant: 27/28mm | price: 199.00 | avail: True

@@ -1,0 +1,14 @@
+== B&M: 98 -> 98 products
+  added: []
+  removed: []
+== CL: 12 -> 12 products
+  added: []
+  removed: []
+== WWBW: 118 -> 118 products
+  added: []
+  removed: []
+== Stirling: 849 -> 846 products
+  added: []
+  removed: ['agar-shave-soap', 'not-quite-heaven-bath-soap', 'peach-bath-soap']
+  CHANGED: deton8-shave-soap | old: ('Deton-8 - Shave Soap', 3, 3, ['11.95', '14.95', '4.50']) | new: ('Deton-8 - Shave Soap', 2, 3, ['11.95', '14.95', '4.50'])
+  CHANGED: executive-man-bath-soap | old: ('Executive Man - Bath Soap', 1, 1, ['5.35']) | new: ('Executive Man - Bath Soap', 0, 1, ['5.35'])

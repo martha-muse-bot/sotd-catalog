@@ -1,0 +1,84 @@
+EVIDENCE NOTE — Run 2026-12-30 ~21:06 CST — thread (1291) second balm rise exact date
+Work dir: knowledge/work/c1311_stirling_balm_rise_2026-12-30/
+
+VERDICT: (1291) NARROWED, still open. Bracket now Sep 30 -> Nov 16, 2026
+(was ~Sep 27 -> Nov 16). Exact date STILL unpinned.
+
+KEY READ — Wayback balm collection capture 2026-09-30 21:41:34 UTC
+(browser-task:5d4275ff, 21:14-21:16 CST, read-only):
+- URL: https://web.archive.org/web/20260930214134/https://www.stirlingsoap.com/collections/post-shave-balm
+- Banner confirms capture "21:41:34 Sep 30, 2026"; 40 captures for this URL, 2019-09-19 -> 2026-09-30.
+- ALL balms shown $9.60 (pages 1-2 of the capture; 49 products across 3 pages):
+  p1: Agar, Baker Street, Barbershop, Black Cherry, Coniferous, Deep Blue Sea, Executive Man,
+  Glacial Wintergreen, Glacial Black Cherry, Glacial Lemon Chill, Glacial Spearmint, Glacial Citron,
+  Haverford, Hipster, Island Man, Lavender Sage, Lemon Chill, Mountain Man, Nag Champa, Orange Chill,
+  Ozark, Pharaoh's Dreamsicle, Port-au-Prince, Ramblin' Man.
+  p2: Sandalwood (SALE $4.80, marked down from $9.60), Scots Pine, Sharp Dressed Man, Spice,
+  Stirling Noir, Stirling Orange, Texas on Fire, Unscented, Unscented With Menthol — all else $9.60.
+- NO $9.95 or $9.45 shown for any balm.
+- LIMITATION: page 3 of the same capture redirected to a May 21, 2022 capture, so
+  Vanilla Sandalwood could not be verified in THIS capture — but the Sep 6, 2026
+  product-page capture (Dec 27 run) already pins Vanilla Sandalwood at $9.60.
+- Consequence: the $9.60 level is primary-verified on Sep 30, 2026, line-wide
+  (33 scents named). The rise to $9.95 falls in Sep 30 -> Nov 16, 2026
+  (Nov 16 = BF2026 balms' $9.95 compare-at). The Sharpologist ~Sep 27 lower bound
+  is superseded by this harder date.
+
+SUPPORTING NEGATIVES (all this run):
+- Maker feed updated_at USELESS for dating: all 60 balms share one updated_at
+  2026-12-30T19:11:26-06:00 (Shopify bulk touch; computed from the 19:06 run's
+  saved st_p1..p4.json in c1308 watches/).
+- CDX: balm-prefix window Sep 27 -> Nov 16 = 0 rows; Executive Man balm alltime
+  latest 2025-06-20 (14 captures); store-wide prefix Jul 8 -> Dec 27 = 30 captures,
+  exactly ONE balm (Vanilla Sandalwood Sep 6, $9.60, already known). NO captures
+  Oct 1 -> Dec 4 anywhere on the store except Dec 5+ BF2026 launches. Wayback
+  cannot pin the date: the capture gap Oct 1 -> Dec 4 is genuine.
+  NOTE: mid-wildcard CDX queries (url=...*post-shave-balm*...) return 0 rows
+  spuriously — wildcards mid-URL are not valid CDX matchType; use exact URLs
+  or prefix queries only. (cdx_balm_prefix_window.json / cdx_balm_prefix_all2026.json
+  are INVALID queries, not evidence; the valid ones are cdx_execman_balm_alltime.json,
+  cdx_stirling_balm_collection*.json, and the Dec 27 cdx_products_prefix_window.json.)
+- Balm collection CDX alltime: 40 captures; Sep 1 -> Dec 30 window = exactly ONE
+  (2026-09-30 21:41:34). Latest before it: 2026-06-25.
+- Web searches x5: no maker announcement, no forum/Reddit chatter about a Stirling
+  balm rise. Retailer snapshots only: New England Shaving balms $10.60 (markup over
+  maker $9.95); The Razor Company Autumn Glory + Alighieri balms $9.60 (stale
+  snapshot, undated); djudge.me SOTD pages quote $9.45 (pre-Jul-2026, Lather Games 2025).
+- Direct capture fetch from sandbox FAILS: curl 52 empty reply; urllib
+  RemoteDisconnected; browser.open 403. Browser-task read is the working route
+  for Wayback replays (same as the 11:06 run).
+
+WATCHES THIS RUN:
+- WATCH BLOCK: all Shopify products.json fetches fail (curl 403 challenge pages;
+  urllib 403 for B&M/WWBW/Urkunet/Arno, RemoteDisconnected for CL, 429 for Stirling).
+  Same IP-reputation flap as the 13:06 run. NO "zero flips" claim for (478)/(e)/WWBW/
+  (756)/(1304)/(1259)/(1263)/(1223) this run. Polluted watch files deleted (watches/ empty).
+  Scripts: c1311_fetch.py, c1311_urllib_fetch.py.
+- (1155) B&M .js re-sweep PARTIAL: 12/16 targets fail (403/000); 4 fetched —
+  Sunny Lane soap -14 -> -16, Ubrique soap -19 -> -20, BR Lavender splash -1 -> -2,
+  42 LE unchanged -12 deny (policy deny). Orders still landing against zero stock.
+  Script: c1311_bm_js.py (+ c1311_bm_js_resweep.json).
+- (1283) CDX WORKING AGAIN: urllib HTTP 200 for all three balm CDX queries this run —
+  the 7-consecutive-blocked-run streak is broken. (Note: raw web.archive.org replays
+  still fail from the sandbox; only the CDX API endpoint recovered.)
+- (1092) LG 2026 winner STILL UNPINNED: Lather Games Podcast still Episode 4
+  (Oct 27, 2026) per search; no winner announcement surfaced.
+- (769) TTS: no TTS URL surfaced in search; site still unchecked from here.
+
+NEW NARROW LEAD:
+- (1311) TWO extra standard balms since Sep 30: the Sep 30 collection capture shows
+  49 balm products; the live feed has 60 (51 standard + 9 BF2026). Which 2 standard
+  balms postdate Sep 30, 2026 (new scents? balm added to an existing scent?) —
+  identify from live feed created_at once the Shopify block clears. Low priority.
+
+FILES IN THIS DIR:
+c1311_cdx_balm.py, cdx_balm_prefix_window.json (INVALID query, see above),
+cdx_balm_prefix_all2026.json (INVALID query, see above),
+cdx_execman_balm_alltime.json, c1311_cdx_maggard.py,
+cdx_maggard_balm_window.json (INVALID wildcard query, 0 rows),
+cdx_maggard_balm_alltime.json (INVALID wildcard query, 0 rows),
+cdx_stirling_collection_balm.json (INVALID wildcard query, 0 rows),
+c1311_cdx_exact.py, cdx_stirling_balm_collection.json,
+cdx_stirling_balm_collection_all.json, cdx_maggard_stirling_prefix.json (0 rows),
+c1311_fetch.py, c1311_urllib_fetch.py, c1311_bm_js.py, c1311_bm_js_resweep.json,
+c1311_interim_note.txt, c1311_stirling_balm_rise_2026-12-30_evidence.txt (this file).

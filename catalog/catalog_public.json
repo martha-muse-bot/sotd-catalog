@@ -5,10 +5,10 @@
    "attested": 494,
    "corroborated": 3739,
    "needs-review": 16,
-   "verified": 8001
+   "verified": 8004
   },
-  "entries": 12316,
-  "excluded_unverified": 26574
+  "entries": 12319,
+  "excluded_unverified": 26570
  },
  "entries": [
   {
@@ -68363,6 +68363,34 @@
    "product": "Grecian Horse",
    "set_key": "/the club grecian horse",
    "set_siblings": [],
+   "status": "verified"
+  },
+  {
+   "attestation": {
+    "distinct_authors": 1,
+    "uses": 3,
+    "years": [
+     2019
+    ]
+   },
+   "brand": "The Club",
+   "brand_group": "the-club",
+   "brand_status": "validated",
+   "category": "aftershave",
+   "evidence": [
+    {
+     "shows": "sibling soap verified on SOTD label photo; same post lists 'Aftershave: The Club Morning Wood Aftershave' and shows the matching bottle",
+     "sibling": "soap/the-club-morning-wood",
+     "type": "set-cross-validation",
+     "url": "https://i.redd.it/pmflz3ugof141.jpg"
+    }
+   ],
+   "id": "aftershave/the-club-morning-wood-aftershave",
+   "product": "Morning Wood Aftershave",
+   "set_key": "the club/morning wood",
+   "set_siblings": [
+    "soap/the-club-morning-wood"
+   ],
    "status": "verified"
   },
   {
@@ -208904,7 +208932,7 @@
   {
    "attestation": {
     "distinct_authors": 1,
-    "uses": 5,
+    "uses": 7,
     "years": [
      2022
     ]
@@ -208932,6 +208960,12 @@
      "source": "nmrs/sotd-pipeline",
      "target": "Shannon's Soaps \u2014 Oh... To F\u014du!",
      "type": "external-catalog"
+    },
+    {
+     "shows": "announces Oh...ToFou! Tobacco Fougere as the 2022 Ohio Wet Shavers Meetup Soap; tub label reads 'OH... TO FOU! / TOBACCO FOUGERE / Handcrafted Exclusively for Ohio Wet Shavers / October 15, 2022 / SHANNONSSOAPS.COM'",
+     "source_post": "https://www.reddit.com/r/wicked_edge/comments/xtd0c4/sotd_ohio_sotd/",
+     "type": "photo",
+     "url": "https://www.reddit.com/r/wicked_edge/comments/xtd0c4/sotd_ohio_sotd/"
     }
    ],
    "id": "soap/shannon-s-soaps-oh-to-fou",
@@ -229095,6 +229129,34 @@
   },
   {
    "attestation": {
+    "distinct_authors": 1,
+    "uses": 3,
+    "years": [
+     2019
+    ]
+   },
+   "brand": "The Club",
+   "brand_group": "the-club",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "shows": "tub label reads 'THE CLUB / MORNING WOOD / 2 OZ' over a forest scene; aftershave bottle beside it carries the same THE CLUB shield + forest label",
+     "source_post": "https://www.reddit.com/r/wicked_edge/comments/e2ydqj/sotd_nov_28/",
+     "type": "photo",
+     "url": "https://i.redd.it/pmflz3ugof141.jpg"
+    }
+   ],
+   "id": "soap/the-club-morning-wood",
+   "product": "Morning Wood",
+   "set_key": "the club/morning wood",
+   "set_siblings": [
+    "aftershave/the-club-morning-wood-aftershave"
+   ],
+   "status": "verified"
+  },
+  {
+   "attestation": {
     "distinct_authors": 2,
     "uses": 46,
     "years": [
@@ -233486,6 +233548,33 @@
    "id": "soap/west-of-olympia-lust",
    "product": "Lust",
    "set_key": "/west of olympia lust",
+   "set_siblings": [],
+   "status": "verified"
+  },
+  {
+   "attestation": {
+    "distinct_authors": 1,
+    "uses": 5,
+    "years": [
+     2018,
+     2019
+    ]
+   },
+   "brand": "West of Olympia",
+   "brand_group": "west-of-olympia",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "shows": "video thumbnail shows tub label 'Polo Red Shaving Soap Clone / PNW Wet Shavers Meetup / June 2018' with West of Olympia logo",
+     "source_post": "https://www.youtube.com/watch?v=byS-Nt6t79g",
+     "type": "photo",
+     "url": "https://i.ytimg.com/vi/byS-Nt6t79g/maxresdefault.jpg"
+    }
+   ],
+   "id": "soap/west-of-olympia-pnw-meet-up-2018-polo-red",
+   "product": "PNW Meet Up 2018 Polo Red",
+   "set_key": "/west of olympia pnw meet up 2018 polo red",
    "set_siblings": [],
    "status": "verified"
   },

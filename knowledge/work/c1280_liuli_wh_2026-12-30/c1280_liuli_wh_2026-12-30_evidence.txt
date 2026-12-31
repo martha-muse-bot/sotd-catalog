@@ -1,0 +1,81 @@
+# (1280) "Oumo Liuli Warhammer ST-2" — evidence note
+Run 2026-12-30 ~05:06 CST (learner). Thread: backlog (1280).
+
+## The sole attestation (verbatim)
+- B&B thread "ATN - Allergic to Neutrality ' Positive blade razors'" (thread 678863),
+  post #271, user m949, 27 July 2026 (Daily Shave Report 208/365):
+  "Brush: Oumo Liuli Warhammer ST-2" (with photo IMG_7013.jpeg).
+  Read via browser.open, page 14, lines ~300-330, crawled 2026-12-30 11:07 UTC.
+- Exact-phrase web search "\"Liuli Warhammer\" Oumo" returns ONLY that one post.
+  A second search (badgerandblade "Liuli" Oumo brush) returns the same post as the
+  only B&B hit. No second attestation anywhere found.
+
+## Dataset census (full corpus, 25 files: sotd_2016-2026_full.json + matched_2016-2026.json)
+- "liuli" (case-insensitive, whole-row JSON): ZERO rows. (script: inline python,
+  242,991-row corpus, max 2026-12-20 — no new pull.)
+
+## Live Oumo feed (2026-12-30 ~05:06 CST, products.json p1-p3, 591 products)
+- "liuli" in title / body_html / tags: ZERO products.
+- "warhammer" titles: 13 (listed in the run section; none Liuli):
+  Bingo (2026-09-29), Dusk (2026-09-29), Metal Black General (2023-03-08),
+  Metal Defender (2023-03-08), Metal Chinese Red (2024-01-19), Ivory White
+  (2025-03-26), Classic Black (2025-03-20), Frosted (2024-12-24),
+  Flagship LE Chinese Lacquer 'Yanhuang Tuteng' (2024-11-23),
+  2024 Halloween LE (2024-10-16), Ebonite Limited Customisation (2024-07-10),
+  Desert Ironwood (2024-04-17), Olive (2024-04-17).
+- "glaze" titles: 65 — the finish now retails as "Glaze" (incl. a 2026-12-22
+  batch of ~20 Glaze / Glaze X Foil Gilding handles).
+
+## Maker-side definition of Liuli (ESTABLISHED)
+- oumoshavingbrush.com/pages/oumo-chronicles (2024 entry): "Liuli Series –
+  Shattering the physical constraints of traditional resin handles through
+  structural reconfiguration, we ignite a light-transmission revolution."
+- oumoshavingbrush.com/pages/team-introduction (read verbatim 2026-12-30
+  11:08 UTC): "Xing joined OUMO in 2021 and is now one of the four master
+  artisans. He is mainly responsible for polishing and producing the Liuli
+  (colored glaze) series handles..."
+- 琉璃 liúli = "colored glaze; glass; glass-like substance" (Unicode IRG
+  doc, search-result read).
+- Retail-term migration: the Update Log (read verbatim 2026-12-30 11:09 UTC)
+  never says "Liuli" — it says "Glaze series" (2025-04-17), "70+ Glaze
+  handles" (2025-07-25), "Glaze Hybrid" / "Resin/Glaze" (2026-04-17).
+  The 2024 series name "Liuli" survives only in the Chronicles timeline
+  and the Team Introduction page; the store retails the finish as "Glaze".
+
+## CDX (delisted-listing check) — BLOCKED this run
+- CDX query oumoshavingbrush.com/*liuli*: empty reply (curl exit 52,
+  RemoteDisconnected — same failure as 2026-12-29 21:06).
+- CDX query oumoshavingbrush.com/products/*warhammer*: HTTP 429 "Too many
+  requests" (Wayback rate-limit page).
+- No negative recorded; re-probe next run. Residual lead (1283).
+
+## Photo check — BLOCKED
+- m949's photo IMG_7013.jpeg: the B&B attachment URL as rendered in the
+  crawled page returns 25 bytes of ASCII text via curl (not image bytes).
+  A live-browser read of the attachment could confirm the glaze look.
+  Residual lead (1284).
+
+## Standing watches (same run, baseline c1273 2026-12-30 ~01:28)
+- Oumo 591 → 591, 0 flips (shared updated_at bulk touch
+  2026-12-30T03:07:32-08:00, not edits). Cerberus still 29.
+- Urkunet 19 → 19, zero Strix/AC hits.
+- B&M 98/55, 0 flips, shared updated_at 2026-12-30T06:09:43-05:00.
+  .js re-sweep 16 targets, 0 fails — values unchanged vs 01:28
+  (Seville −76, FG −41, Cheshire −23, Leviathan soap −26, First Snow −30,
+  package-protection Tier 2 −1671 / Tier 4 −826); none qty>0.
+  EdT/splash prices: 0 store-wide price changes; Leviathan EdT $59.99.
+- CL 12, same four TBD titles. WWBW 118/2 available (Bronze Spring,
+  Gokopelli). Stirling 850, 0 flips.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4
+  (Oct 27, 2026); web search returns no winner announcement.
+
+## Files in this directory
+- oumo_products_p1.json / p2.json / p3.json (591 products, 2026-12-30)
+- oumo_sitemap.xml (sitemap index, 992 bytes — no liuli/warhammer URLs
+  in the index itself; products sub-sitemap not crawled)
+- c1280_fetch.py / .txt, c1280_watchdiff.py / .txt,
+  c1280_bm_js_resweep_curl.py / .txt / c1270_bm_js_resweep.json,
+  c1280_edt_splash_prices.py / .txt
+- c1280_liuli_wh_2026-12-30_evidence.txt (this file)
+- cdx_liuli.json (missing — curl failed), cdx_wh.json (429 page),
+  img7013.jpg (25-byte non-image response)

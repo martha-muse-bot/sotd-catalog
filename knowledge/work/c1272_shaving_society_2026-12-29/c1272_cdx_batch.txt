@@ -1,0 +1,7 @@
+cdx_oumo_warhammer_iceberg_universe.json: OK 0 rows
+cdx_oumo_shaving_society.json: OK 0 rows
+  (no shaving-society Oumo URL captured — or query failed)
+cdx_389_balm_alltime.json: OK 14 rows
+  cdx_389_balm_alltime: latest 20250620131016; count 14
+cdx_389_oil_alltime.json: OK 16 rows
+  cdx_389_oil_alltime: latest 20250726182658; count 16

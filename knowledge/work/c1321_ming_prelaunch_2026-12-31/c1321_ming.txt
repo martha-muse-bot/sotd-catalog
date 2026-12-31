@@ -1,0 +1,97 @@
+feed products: 590
+products mentioning Ming: 196
+
+== Wusha: 36 products
+  created_at days: {'2026-10-27': 3, '2026-11-10': 2, '2026-11-11': 7, '2026-12-22': 9, '2026-12-23': 15}
+  published_at days: {'2026-10-27': 3, '2026-11-11': 9, '2026-12-24': 24}
+  EARLIEST 2026-10-27T06:19:38-07:00 pub=2026-10-27T07:58:09-07:00 | Ming - Wusha - ‘Ocean’ shaving brush handle | handle=ming-wusha-ocean-shaving-brush-handle-1 | variants=4 prices=['50.00'] avail=4 tags=['2026.10 Updates']
+  EARLIEST 2026-10-27T06:54:39-07:00 pub=2026-10-27T07:18:41-07:00 | Wusha - Classic Black shaving brush handle | handle=wusha-classic-black-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-10-27T06:58:25-07:00 pub=2026-10-27T07:18:43-07:00 | Wusha - Ivory White shaving brush handle | handle=wusha-ivory-white-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-11-10T23:18:49-08:00 pub=2026-11-11T06:57:34-08:00 | Ming - Wusha - Glaze X Foil Gilding ‘绿茵’ shaving brush handle | handle=ming-wusha-glaze-x-foil-gilding-绿茵-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  EARLIEST 2026-11-10T23:32:47-08:00 pub=2026-11-11T06:57:40-08:00 | Ming - Wusha - Glaze X Foil Gilding ‘日冕’ shaving brush handle | handle=ming-wusha-glaze-x-foil-gilding-日冕-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  LATEST   2026-12-23T01:07:44-08:00 pub=2026-12-24T07:03:34-08:00 | Ming - Wusha - ‘Meteor Shower‘ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  LATEST   2026-12-23T01:09:07-08:00 pub=2026-12-24T07:03:36-08:00 | Ming - Wusha - ‘Jungle‘ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  pre-Dec22: 12 | Dec22+: 24
+  early variant counts: Counter({4: 6, 20: 3, 3: 3})
+  early prices: Counter({('50.00',): 7, ('120.00',): 2, ('45.00',): 2, ('60.00',): 1})
+  early published_at == created_at date? Counter({True: 10, False: 2})
+  early avail counts: Counter({3: 5, 4: 3, 12: 3, 2: 1})
+  early updated_at days: {'2026-12-30': 12}
+  bulk variant counts: Counter({4: 18, 3: 6})
+  bulk prices: Counter({('50.00',): 18, ('120.00',): 6})
+
+== Zhanjiao: 28 products
+  created_at days: {'2026-10-27': 2, '2026-11-11': 9, '2026-12-22': 5, '2026-12-23': 12}
+  published_at days: {'2026-10-27': 2, '2026-11-11': 9, '2026-12-24': 17}
+  EARLIEST 2026-10-27T06:50:46-07:00 pub=2026-10-27T07:18:40-07:00 | Zhanjiao - Classic Black shaving brush handle | handle=zhanjiao-classic-black-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-10-27T06:57:24-07:00 pub=2026-10-27T07:18:43-07:00 | Zhanjiao - Ivory White shaving brush handle | handle=zhanjiao-ivory-white-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-11-11T00:03:42-08:00 pub=2026-11-11T06:57:51-08:00 | Ming - ZhanJiao - Glaze X Foil Gilding ‘绿茵’ shaving brush handle | handle=ming-zhanjiao-glaze-x-foil-gilding-绿茵-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  EARLIEST 2026-11-11T00:07:50-08:00 pub=2026-11-11T06:57:54-08:00 | Ming - ZhanJiao - Glaze X Foil Gilding ‘红日’ shaving brush handle | handle=ming-zhanjiao-glaze-x-foil-gilding-红日-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  EARLIEST 2026-11-11T00:26:25-08:00 pub=2026-11-11T06:58:02-08:00 | Ming - ZhanJiao - ‘Fire Beam’ shaving brush handle | handle=ming-zhanjiao-fire-beam-shaving-brush-handle | variants=20 prices=['50.00'] avail=11 tags=['2026.11.11']
+  LATEST   2026-12-23T02:25:13-08:00 pub=2026-12-24T07:03:50-08:00 | Ming - ZhanJiao - ‘Violet’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  LATEST   2026-12-23T02:26:26-08:00 pub=2026-12-24T07:03:51-08:00 | Ming - ZhanJiao - ‘Night Sky’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  pre-Dec22: 11 | Dec22+: 17
+  early variant counts: Counter({4: 5, 3: 3, 20: 3})
+  early prices: Counter({('50.00',): 6, ('120.00',): 2, ('45.00',): 2, ('60.00',): 1})
+  early published_at == created_at date? Counter({True: 11})
+  early avail counts: Counter({4: 5, 3: 3, 12: 2, 11: 1})
+  early updated_at days: {'2026-12-30': 11}
+  bulk variant counts: Counter({4: 12, 3: 5})
+  bulk prices: Counter({('50.00',): 12, ('120.00',): 5})
+
+== Meiping: 22 products
+  created_at days: {'2026-10-27': 2, '2026-11-11': 4, '2026-12-22': 4, '2026-12-23': 12}
+  published_at days: {'2026-10-27': 2, '2026-11-11': 4, '2026-12-24': 16}
+  EARLIEST 2026-10-27T06:53:12-07:00 pub=2026-10-27T07:18:41-07:00 | Meiping - Classic Black shaving brush handle | handle=meiping-classic-black-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-10-27T07:00:29-07:00 pub=2026-10-27T07:18:45-07:00 | Meiping - Ivory White shaving brush handle | handle=meiping-ivory-white-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-11-11T00:14:10-08:00 pub=2026-11-11T06:57:56-08:00 | Ming - Meiping - ‘Calm’ shaving brush handle | handle=ming-meiping-calm-shaving-brush-handle | variants=4 prices=['50.00'] avail=4 tags=['2026.11.11']
+  EARLIEST 2026-11-11T00:17:05-08:00 pub=2026-11-11T06:57:57-08:00 | Ming - Meiping - ‘Blood of God’ shaving brush handle | handle=ming-meiping-blood-of-god-shaving-brush-handle | variants=4 prices=['50.00'] avail=4 tags=['2026.11.11']
+  EARLIEST 2026-11-11T00:18:11-08:00 pub=2026-11-11T06:57:58-08:00 | Ming - Meiping - ‘Silver Bullet’ shaving brush handle | handle=ming-meiping-silver-bullet-shaving-brush-handle | variants=4 prices=['50.00'] avail=4 tags=['2026.11.11']
+  LATEST   2026-12-23T02:52:49-08:00 pub=2026-12-24T07:04:05-08:00 | Ming - Meiping - ‘Purple Nebula’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  LATEST   2026-12-23T02:54:13-08:00 pub=2026-12-24T07:04:06-08:00 | Ming - Meiping - ‘Calm’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  pre-Dec22: 6 | Dec22+: 16
+  early variant counts: Counter({4: 4, 20: 2})
+  early prices: Counter({('50.00',): 4, ('45.00',): 2})
+  early published_at == created_at date? Counter({True: 6})
+  early avail counts: Counter({4: 4, 12: 2})
+  early updated_at days: {'2026-12-30': 6}
+  bulk variant counts: Counter({4: 12, 2: 4})
+  bulk prices: Counter({('50.00',): 12, ('120.00',): 4})
+
+== Dougong: 38 products
+  created_at days: {'2026-09-28': 1, '2026-10-27': 2, '2026-11-10': 3, '2026-11-11': 10, '2026-12-22': 22}
+  published_at days: {'2026-10-27': 2, '2026-11-11': 14, '2026-12-24': 22}
+  EARLIEST 2026-09-28T19:54:42-07:00 pub=2026-11-11T06:57:15-08:00 | Ming-Dougong - Glaze X Foil Gilding -'敦煌' shaving brush handle | handle=ming-dougong-glaze-x-foil-gilding-敦煌-shaving-brush-handle | variants=15 prices=['120.00'] avail=9 tags=['2026.11.11']
+  EARLIEST 2026-10-27T06:49:22-07:00 pub=2026-10-27T07:18:39-07:00 | Dougong - Classic Black shaving brush handle | handle=dougong-classic-black-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-10-27T06:59:24-07:00 pub=2026-10-27T07:18:44-07:00 | Dougong - Ivory White shaving brush handle | handle=dougong-ivory-white-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-11-10T23:35:51-08:00 pub=2026-11-11T06:57:42-08:00 | Ming-Dougong - Glaze X Foil Gilding -'日冕' shaving brush handle | handle=ming-dougong-glaze-x-foil-gilding-日冕-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  EARLIEST 2026-11-10T23:37:48-08:00 pub=2026-11-11T06:57:43-08:00 | Ming-Dougong - Glaze X Foil Gilding -'书法家' shaving brush handle | handle=ming-dougong-glaze-x-foil-gilding-书法家-shaving-brush-handle | variants=3 prices=['120.00'] avail=2 tags=['2026.11.11']
+  LATEST   2026-12-22T22:37:45-08:00 pub=2026-12-24T07:03:12-08:00 | Ming-Dougong -'Fire' shaving brush handle | variants=4 prices=['50.00'] avail=4
+  LATEST   2026-12-22T22:51:26-08:00 pub=2026-12-24T07:03:13-08:00 | Ming-Dougong -'Waves' shaving brush handle | variants=4 prices=['50.00'] avail=4
+  pre-Dec22: 16 | Dec22+: 22
+  early variant counts: Counter({4: 9, 20: 3, 3: 3, 15: 1})
+  early prices: Counter({('50.00',): 10, ('120.00',): 4, ('45.00',): 2})
+  early published_at == created_at date? Counter({True: 12, False: 4})
+  early avail counts: Counter({4: 8, 3: 3, 12: 3, 2: 1, 9: 1})
+  early updated_at days: {'2026-12-30': 16}
+  bulk variant counts: Counter({4: 17, 3: 5})
+  bulk prices: Counter({('50.00',): 17, ('120.00',): 5})
+
+== Yuxi: 33 products
+  created_at days: {'2026-10-27': 4, '2026-11-10': 1, '2026-11-11': 4, '2026-12-22': 7, '2026-12-23': 17}
+  published_at days: {'2026-10-27': 4, '2026-11-11': 5, '2026-12-24': 24}
+  EARLIEST 2026-10-27T05:59:48-07:00 pub=2026-10-27T07:58:04-07:00 | Ming - Yuxi - Glaze - ‘Crimson’ shaving brush handle | handle=ming-yuxi-glaze-crimson-shaving-brush-handle | variants=2 prices=['60.00'] avail=2 tags=['2026.10 Updates']
+  EARLIEST 2026-10-27T06:16:07-07:00 pub=2026-10-27T07:58:08-07:00 | Ming - Yuxi -'Twilight' shaving brush handle | handle=ming-yuxi-glaze-twilight-shaving-brush-handle | variants=4 prices=['50.00'] avail=4 tags=['2026.10 Updates']
+  EARLIEST 2026-10-27T06:45:49-07:00 pub=2026-10-27T07:18:38-07:00 | Yuxi - Classic Black shaving brush handle | handle=yuxi-classic-black-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-10-27T06:56:11-07:00 pub=2026-10-27T07:18:42-07:00 | Yuxi - Ivory White shaving brush handle | handle=yuxi-ivory-white-shaving-brush-handle | variants=20 prices=['45.00'] avail=12 tags=['Classic']
+  EARLIEST 2026-11-10T23:50:20-08:00 pub=2026-11-11T06:57:47-08:00 | Ming - Yuxi - Glaze X Foil Gilding ‘红日’ shaving brush handle | handle=ming-yuxi-glaze-x-foil-gilding-将军-shaving-brush-handle | variants=3 prices=['120.00'] avail=3 tags=['2026.11.11']
+  LATEST   2026-12-23T04:09:12-08:00 pub=2026-12-24T07:04:25-08:00 | Ming - Yuxi - ‘Ocean’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  LATEST   2026-12-23T04:10:36-08:00 pub=2026-12-24T07:04:26-08:00 | Ming - Yuxi - ‘Enchanting Aurora’ shaving brush handle | variants=4 prices=['50.00'] avail=4
+  pre-Dec22: 9 | Dec22+: 24
+  early variant counts: Counter({4: 4, 20: 3, 3: 1, 2: 1})
+  early prices: Counter({('50.00',): 5, ('45.00',): 2, ('120.00',): 1, ('60.00',): 1})
+  early published_at == created_at date? Counter({True: 8, False: 1})
+  early avail counts: Counter({4: 4, 12: 3, 3: 1, 2: 1})
+  early updated_at days: {'2026-12-30': 9}
+  bulk variant counts: Counter({4: 17, 3: 7})
+  bulk prices: Counter({('50.00',): 17, ('120.00',): 7})

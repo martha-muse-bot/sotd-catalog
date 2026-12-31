@@ -1,0 +1,28 @@
+import json, subprocess, os
+WD = os.path.dirname(os.path.abspath(__file__))
+OLD = '/home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/c1308_bm_js_resweep.json'
+UA = 'Mozilla/5.0 (X11; Linux x86_64; rv:128.0) Gecko/20100101 Firefox/128.0'
+HANDLES = ['sunny-lane-aftershave-splash','sunny-lane-shaving-soap','ubrique-shaving-soap',
+ 'barristers-reserve-lavender-aftershave-splash','42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil',
+ 'first-snow-shaving-soap','leviathan-eau-de-toilette-30-ml','leviathan-aftershave-balm-seasonal',
+ 'savedby-package-protection','fougere-gothique-shaving-soap','barristers-reserve-waves-shaving-soap',
+ 'cheshire-shaving-soap','barristers-reserve-spice-shaving-soap','leviathan-shaving-soap-fragrance-oil',
+ 'seville-shaving-soap','bay-rum-shaving-soap-essential-oil-fragrance-oil']
+out = {}
+fails = 0
+for h in HANDLES:
+    url = f'https://barristerandmann.com/products/{h}.js'
+    r = subprocess.run(['curl','-sSL','--compressed','-A',UA,'-H','Referer: https://barristerandmann.com/','-w','\n%{http_code}',url], capture_output=True, timeout=60)
+    body, _, code = r.stdout.decode('utf-8','replace').rpartition('\n')
+    try:
+        d = json.loads(body)
+        out[h] = [[v.get('title'), v.get('available'), v.get('inventory_quantity'), v.get('inventory_policy')] for v in d.get('variants', [])]
+    except Exception as e:
+        print('FAIL', h, 'http', code.strip(), repr(e)[:100]); fails += 1
+json.dump(out, open(os.path.join(WD, 'c1311_bm_js_resweep.json'),'w'), indent=1)
+print('fails:', fails, 'targets:', len(out))
+old = json.load(open(OLD))
+for h in HANDLES:
+    o, n = old.get(h), out.get(h)
+    mark = 'SAME' if o == n else ('CHANGED' if n is not None else 'UNFETCHED')
+    print(f'{mark} {h}: {n}')

@@ -1,0 +1,35 @@
+# Run 2026-12-30 ~01:06 CST — (1273) Shaving Society 2023 organizing thread; watches [catalog]
+## Thread pulled
+- (1273) Shaving Society 2023 organizing thread (forum's own search) — live-browser
+  task browser-task:985b982b-3762-5ebe-9693-fbb71b04c7da dispatched to read
+  https://test.shavingsociety.com/search/?q=OUMO%20Warhammer (browser.open 403).
+  RESULT LANDED (browser-task:985b982b-3762-5ebe-9693-fbb71b04c7da, ran 07:09-07:28 UTC,
+  read-only, no login): NO separate dedicated 2023 organizing topic exists.
+  Organizer Levi, Aug 15, 2023, 08:49, post inside "Scheren slow-chat" (topic 766,
+  started by Marcel Nov 12, 2013) — https://test.shavingsociety.com/topic/766-scheren-slow-chat/page/141/#comment-272350
+  Proposal: synthetic to keep price low; black/ivory handles; logo engravable on
+  underside; pictured handle + 24mm synthetic knot under €15/brush. ChrisVanMeer
+  same day suggested an Inkoopacties poll thread — none found (sub-forum no longer
+  in current forum structure). Knot thread: Levi's "Oumo Super Fiber ST-1"
+  (topic 8955, Sep 12, 2023) — https://test.shavingsociety.com/topic/8955-oumo-super-fiber-st-1/
+  Final brush: "OUMO - Ivory Warhammer - Shaving Society 2023 Edition - 26mm Fan
+  (Syntheet)" (SvdD Nov 14, 2023); knot = ST-1 per Levi (Oct 27, 2024; Oct 31, 2023).
+  Delivered to all by Oct 29, 2023; "Forumkwast week" Oct 30–Nov 5, 2023. No final
+  price, no quantity anywhere found. Forum search "OUMO Warhammer" = 201 results;
+  only 4 OUMO-titled topics, none 2023; no topic has "Warhammer" in its title.
+  Method note: forum search works from live browser (browser.open 403s the search
+  URL); flood control ~30s waits between searches.
+## Watches (vs c1272, 2026-12-29 ~23:06)
+- Oumo 591 -> 591, zero flips; bulk updated_at touch 2026-12-29T23:07:32-08:00 (not edits).
+- Urkunet 19 -> 19, zero Strix/AC hits. Cerberus still 29 listings.
+- Carry Says latest still 2026-12-08 (Suzhou Garden LE). No new post.
+- B&M 98/55, zero flips; shared updated_at 2026-12-30T02:07:43-05:00 (bulk touch).
+- CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle).
+- WWBW 118/2 (Bronze Spring, Gokopelli).
+- Stirling 850, zero flips (Brutish EdT sell-out from 23:06 run stands).
+- B&M .js re-sweep: 0 fails, 16 targets — only package-protection moved (Tier 2 -1670->-1671,
+  Tier 4 -825->-826); soaps FG -41, Cheshire -23, Leviathan soap -26, Seville -76; none qty>0.
+- EdT/splash price census: zero store-wide price changes; Leviathan EdT $59.99 (~47h on).
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026); no winner
+  announcement in web search.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21-28 still missing.

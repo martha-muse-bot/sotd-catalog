@@ -1,0 +1,46 @@
+# Evidence note — Run 2026-12-31 ~03:06 CST
+## Thread: (1314) OUMO Suzhou Garden LE (Dec 8, 2026) + Five Ming Vessels retail launch; (1313) Carry's surname (negative check); standing watches
+
+## Sources
+- browser.open, oumoshavingbrush.com/blogs/carry-says (crawled 2026-12-31 09:07 UTC) — blog index; latest post still Suzhou Garden LE, Dec 8, 2026.
+- browser.open, oumoshavingbrush.com/blogs/carry-says/suzhou-garden-limited-edition (crawled 2026-12-31 09:07 UTC) — full post text, 44 lines.
+- browser.open, oumoshavingbrush.com/blogs/carry-says/five-ming-vessels-%E6%98%8E%E5%88%B6%E4%BA%94%E5%99%A8 (crawled 2026-12-31 09:08 UTC) — full post text, 109 lines; published 2026-08-31T02:15:00Z.
+- Saved Oumo feed, knowledge/work/c1287_starry_sky_2026-12-30/oumo_products_p1..p4.json (590 products, captured Dec 29 ~23:06) — title/handle/body_html grep for suzhou/wusha/zhanjiao/meiping/dougong/yuxi/ming; Dec 8–29 created_at census.
+- Dataset census: full-corpus grep (sotd_*.json + matched_*.json) for 'suzhou' and the five vessel names — 0 hits each. (The 'ming -'/'ming-' tallies, 43,578/52,479, are false positives from the substring 'grooming -'/'grooming-'.)
+- Web search ×2: "Lather Games 2026 winner announcement Sharpologist" (podcast still Episode 4, Oct 27, 2026); "OUMO shaving brush founder Carry full name interview" (no surname anywhere).
+- Standing watches: c1314_fetch.py (curl 200, all 9 feeds) + c1314_watchdiff.py vs c1316 (01:06) baselines; c1314_bm_js.py (16 targets, 16 fails); dns.google DoH for oumo.com + oumoshavingbrush.com (2026-12-31 09:0x UTC).
+
+## (1314) Suzhou Garden LE — RESOLVED (announced, unlisted, zero dataset presence)
+- Post: "Suzhou Garden — Limited Edition", Carry Says, Dec 8, 2026, signed Carry.
+- "The first entirely new limited-edition piece created under our Ming design philosophy." Subject: classical gardens of Suzhou; design language "restraint, negative space, and a new view at every turn."
+- Design evolution: first draft = atmosphere + lattice windows only, "too plain"; iterations added flying eaves, dougong bracket sets, raised platform.
+- Craft: mortise-and-tenon joinery throughout, NO adhesive; matte finish; ivory (bone white) resin (whitewashed walls) + premium hardwoods (lattice windows, eaves, brackets).
+- Manufacturing: "produced entirely on CNC precision carving equipment, rather than a traditional lathe" — deliberate direction: "our answer to the next stage" of handle-making.
+- NOT in the store: zero "Suzhou" hits in the Dec 29 Oumo feed (590 products, title/handle/body_html) — announced Dec 8, still unlisted Dec 29. No edition size, price, knot spec, or on-sale date anywhere in the post. No entry owed yet; watch for the listing (new lead 1318).
+- Dataset: ZERO "Suzhou" strings in the full corpus (sotd_*.json + matched_*.json).
+
+## Five Ming Vessels — retail launch pinned (bonus, same thread)
+- Philosophy post Aug 31, 2026 (Carry): Ming design = "the soul of OUMO" going forward; three prior paths were themed LE / paradigm / series (e.g. 极 Series). Internal name "Ming-Simple". Five vessels: Black Gauze Hat (Wusha 乌纱), Wing Extensions (Zhanjiao 展角), Plum Vase (Meiping 梅瓶), Bracket Set (Dougong 斗拱), Imperial Seal (Yuxi 玉玺). Rationale: Song too refined, Qing too ornate, Ming "follows rules, but never lets them become its cage"; "utility over form."
+- Retail: ALL FIVE reached the store in the Dec 29 feed — Wusha 36 products, Zhanjiao 30, Meiping 22, Dougong 38, Yuxi 33 — bulk drop Dec 22–23, 2026 (81 "Ming" products created Dec 8–29; $50 handles, 4 variants each in the sampled rows). Dougong's earliest listing 2026-09-28; others first 2026-10-27 / Nov 10–11 (pre-launch listings vs early sales unpinned — new lead 1319). "Ming" appears in 196 feed products total (includes body-copy mentions; do not cite as a product count).
+- Dataset: ZERO strings for all five vessel names in the full corpus — no SOTD presence through Dec 20 (dataset max), consistent with the retail drop landing Dec 22–23, after the last pull. Watch for first strings on the next pull (new lead 1320).
+- Title-pattern trap: Dougong listings use BOTH "Ming - Dougong" and "Ming-Dougong" (hyphen spacing varies); same for vessel colourways — fold on the vessel name, not the exact title string.
+
+## (1313) Carry's surname — STILL OPEN (negative check this run)
+- Targeted search "OUMO shaving brush founder Carry full name interview": top hits are OUMO's own pages (Chronicles, Team Introduction, Cerberus, Razor Part-Two, X-1, Snake handle, Treatment technology, Five Ming Vessels, Emperor vs Tyrant, Badger Hair Guide) + one B&B thread. Every source calls him "Carry" only; no surname anywhere. Chronicles re-confirmed: 39, former 4A ad-agency client director, OUMO born late 2017; Team page re-confirmed: "founder of two other companies." (1296) cousin = Carry? still unpinned — no new route short of asking OUMO directly.
+
+## Watches [catalog]
+- (478) B&M 98 → 98, zero flips. (e) CL 12 → 12, same four TBD titles, all available $70. WWBW 118 → 118. (756)/(1304) Stirling 846 → 846, zero flips (Brutish bath soap already 0 at 01:06; cull paused). Urkunet 19 → 19, zero Strix; standard Assassin still 316L only. Arno 152 → 152, zero flips.
+- (1155) B&M .js re-sweep BLOCKED 16/16 (403/curl 52 — IP-reputation flap, third consecutive blocked run); no quantity claim. (Note: c1314_bm_js.py crashed after the sweep on a stale OLD-baseline filename — c1312_bm_js_resweep.json vs the actual c1316_bm_js_resweep.json; moot, all 16 failed, fix the filename next run.)
+- (1223) Leviathan EdT still $59.99 (50 ml, available:true) — no repricing wave.
+- (1289) Eggnog NO CHANGE (splash full sizes sold out; 5ml sample $3.01 only).
+- (1292) BF2026 balms NO CHANGE (9 of 60 post-shave balms at $8.95, rest $9.95).
+- (1298) Scarab 4 listings live, unchanged.
+- (1309) Oumo DNS STILL DEAD — dns.google 2026-12-31 ~09:10 UTC: oumo.com Status 2, "Name servers refused query (lame delegation?)", same three nameservers refusing. NEW DISTINCTION: oumoshavingbrush.com RESOLVES (23.227.38.36, Shopify) — the dead domain is oumo.com only; the storefront domain is alive at DNS level (direct curl to it still fails from this sandbox; browser-open crawls work). Validators: use Wayback/cached feeds for oumo.com, crawled reads for oumoshavingbrush.com.
+- (1092) LG 2026 winner STILL UNPINNED — podcast still Episode 4 (Oct 27, 2026); no winner announcement surfaced in search.
+
+## Files in this dir
+- c1314_suzhou_2026-12-31_evidence.txt (this note)
+- c1314_fetch.py / c1314_fetch.txt — standing-watch feed fetches
+- c1314_watchdiff.py / c1314_watchdiff.txt — diff vs 01:06 (c1316) baselines
+- c1314_bm_js.py / c1314_bm_js_resweep.txt — B&M .js re-sweep (16/16 fail)
+- watches/bm_products.json, cl_products.json, wwbw_products.json, st_p1..p4.json, urkunet_products.json, arno_products.json

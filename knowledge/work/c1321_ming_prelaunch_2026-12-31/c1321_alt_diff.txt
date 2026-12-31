@@ -1,0 +1,11 @@
+alt p1: 250
+alt p2: 250
+alt p3: 14
+alt total: 514 old total: 590
+in old but NOT alt: 76
+in alt but NOT old: 0
+missing created: {'2026-12-22': 20, '2026-12-23': 56}
+missing tags: [('2027.01 Updates', 76)]
+missing sample titles: ['Ming - Yuxi - ‘Enchanting Aurora’ shaving brush handle', 'Ming - Yuxi - ‘Ocean’ shaving brush handle', 'Ming - Yuxi - ‘Deep-Sea Treasures’ shaving brush handle', 'Ming - Yuxi - ‘Secret Realm’ shaving brush handle', 'Ming - Yuxi - ‘Calm’ shaving brush handle', 'Ming - Yuxi - ‘Glacier’ shaving brush handle', 'Ming - Yuxi - ‘Sandstorm’ shaving brush handle', 'Ming - Yuxi - ‘Blood of God’ shaving brush handle']
+alt 2027.01-tagged: 0
+new sample: []

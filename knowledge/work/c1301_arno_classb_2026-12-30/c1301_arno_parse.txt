@@ -1,0 +1,176 @@
+total products: 152
+== knot products (product_type contains knot or title contains Class/Manchuria/SPY/Leader) ==
+- "Tyrant T-11 finest two band badger handtied knot---From OUMO'badger" | handle=tyrant-t-11-finest-two-band-badger-handtied-knot-from-oumobadger | created=2026-12-13 published=2026-12-13 | type='shaving brush knot' | variants=8 avail=8 | prices=['102.32', '118.02', '138.29', '154.56'] | tags=['Finest two band', 'shavingknot']
+- 'Class B-4 finest two band shaving brush knot' | handle=class-b-4-finest-two-band-shaving-brush-knot | created=2026-10-21 published=2026-10-23 | type='shaving brush knot' | variants=4 avail=4 | prices=['108.00', '122.00', '82.50', '96.00'] | tags=['ClassA', 'Finest two band', 'shavingknot']
+- 'Arno Artisan ironwood-Classic-2 shaving brush#001' | handle=arno-artisan-ironwood-classic-2-shaving-brush | created=2026-09-18 published=2026-09-18 | type='Classic' | variants=3 avail=3 | prices=['52.00'] | tags=['Artisan ironwood', 'shaving brush']
+- 'Arno Classic-2 shaving brush #18 Resin' | handle=arno-classic-2-shaving-brush-18-resin | created=2026-09-09 published=2026-09-09 | type='Classic' | variants=4 avail=4 | prices=['40.00'] | tags=['Every Friday', 'shaving brush']
+- 'ARNOxOUMO Glaze Shaving brush Silvery Classic-2-005' | handle=arnoxoumo-glaze-shaving-brush-silvery-classic-2-005 | created=2026-09-03 published=2026-09-03 | type='Classic' | variants=2 avail=2 | prices=['60.00'] | tags=['Every Friday', 'Glaze', 'shaving brush']
+- "Super Fiber-ST-3 shaving brush knot---From OUMO'Synthetic" | handle=super-fiber-st-3-shaving-brush-knot-from-oumosynthetic | created=2026-08-03 published=2026-08-03 | type='shaving brush knot' | variants=14 avail=13 | prices=['29.00', '35.00', '41.00', '47.00'] | tags=['Finest two band', 'shavingknot']
+- '“Pigsy - 2” luxurious Bristle knot---From OUMO' | handle=pigsy-luxurious-bristle-shaving-brush-knot-from-oumo-副本 | created=2026-06-29 published=2026-06-29 | type='shaving brush knot' | variants=8 avail=8 | prices=['20.70', '23.40', '28.40', '32.30'] | tags=['shavingknot']
+- "Super Fiber-ST-1 shaving brush knot---From OUMO'Synthetic" | handle=super-fiber-st-1-shaving-brush-knot-from-oumosynthetic-1 | created=2025-11-18 published=2025-11-18 | type='shaving brush knot' | variants=10 avail=9 | prices=['21.00', '25.00', '29.00', '35.00', '41.00'] | tags=['Finest two band', 'shavingknot']
+- "Super Fiber-ST-1 EX shaving brush knot---From OUMO'Synthetic" | handle=super-fiber-st-1-shaving-brush-knot-from-oumosynthetic | created=2025-11-18 published=2025-11-18 | type='shaving brush knot' | variants=8 avail=8 | prices=['25.00', '29.00', '41.00', '47.00'] | tags=['Finest two band', 'shavingknot']
+- '“Pigsy” luxurious Bristle shaving brush knot---From OUMO' | handle=pigsy-luxurious-bristle-shaving-brush-knot-from-oumo | created=2025-09-02 published=2025-09-02 | type='shaving brush knot' | variants=8 avail=8 | prices=['20.70', '23.40', '28.40', '32.30'] | tags=['shavingknot']
+- 'Titanium color engraving-Classic L lunar surface  brush handle（only handle）' | handle=titanium-color-engraving-classic-l-lunar-surface-brush-handle-only-handle | created=2025-08-25 published=2025-08-25 | type='Titanium' | variants=3 avail=3 | prices=['250.00'] | tags=['25.5夏至未至', 'shaving brush', 'Titanium', 'Titanium color']
+- "Super Fiber-ST-2 shaving brush knot---From OUMO'Synthetic" | handle=super-fiber-st-2-shaving-brush-knot-from-oumo | created=2025-02-20 published=2025-02-20 | type='shaving brush knot' | variants=8 avail=7 | prices=['29.00', '35.00', '41.00', '47.00'] | tags=['Finest two band', 'shavingknot']
+- 'Class A-5 Finest two band shaving brush knot NEW' | handle=class-a-5-finest-two-band-shaving-brush-knot | created=2024-11-27 published=2024-12-02 | type='shaving brush knot' | variants=20 avail=20 | prices=['112.14', '129.20', '154.80', '180.60', '216.12', '238.70', '94.30'] | tags=['Finest two band', 'shavingknot']
+- 'Arno Classic L shaving brush #3 Resin' | handle=arno-classic-l-shaving-brush-3-resin | created=2024-10-17 published=2024-10-17 | type='Classic' | variants=36 avail=36 | prices=['105.00', '110.00', '117.50', '120.00', '129.90', '142.32', '152.40', '169.20', '171.10', '171.70', '194.80', '220.60', '40.00', '79.00', '83.50', '86.00'] | tags=['24.10毛巾', 'shaving brush']
+- 'Arno Classic L shaving brush #2 Resin' | handle=arno-classic-l-shaving-brush-2-resin | created=2024-10-17 published=2024-10-17 | type='Classic' | variants=36 avail=36 | prices=['105.00', '110.00', '117.50', '120.00', '129.90', '142.32', '152.40', '169.20', '171.10', '171.70', '194.80', '220.60', '40.00', '79.00', '83.50', '86.00'] | tags=['24.10毛巾', 'shaving brush']
+- 'Arno-Mulan-1 handtied finest two band shaving brush knot' | handle=arno-manchuria-h-handtied-finest-two-band-shaving-brush-knot-复制 | created=2024-09-24 published=2024-09-24 | type='shaving brush knot' | variants=8 avail=8 | prices=['40.32', '44.86', '48.62', '51.23'] | tags=['Finest two band', 'shavingknot']
+- 'ARNO Silver tip three band shaving brush knot' | handle=arno-silver-tip-three-band-shaving-brush-knot | created=2024-08-07 published=2024-08-07 | type='shaving brush knot' | variants=8 avail=8 | prices=['60.00', '65.00', '70.00', '76.00'] | tags=['Finest two band', 'shavingknot']
+- 'Arno-Manchuria H handtied finest two band shaving brush knot' | handle=manchuria-l-1-handtied-finest-two-band-shaving-brush-knot | created=2024-05-08 published=2024-05-28 | type='shaving brush knot' | variants=8 avail=8 | prices=['40.00', '44.00', '47.50', '49.00'] | tags=['Finest two band', 'shavingknot']
+- 'Class B-3 finest two band shaving brush knot' | handle=class-b-1-finest-two-band-shaving-brush-knot-的副本 | created=2022-08-05 published=2022-10-22 | type='shaving brush knot' | variants=8 avail=7 | prices=['102.32', '112.40', '131.70', '131.71', '147.20', '147.21'] | tags=['ClassA', 'Finest two band', 'shavingknot']
+- 'Class A-4 Finest two band shaving brush knot' | handle=class-a-1-finest-two-band-shaving-brush-knot-的副本 | created=2022-08-26 published=2022-08-26 | type='shaving brush knot' | variants=8 avail=6 | prices=['129.20', '154.80', '180.60', '216.12'] | tags=['Finest two band', 'shavingknot']
+- 'Class C-3 finest two band shaving brush knot' | handle=class-c-1-finest-two-band-shaving-brush-knot-的副本 | created=2022-08-05 published=2022-08-05 | type='shaving brush knot' | variants=8 avail=8 | prices=['105.40', '65.00', '77.50', '89.90'] | tags=['ClassA', 'Finest two band', 'shavingknot']
+== all product titles (first 200 chars each) ==
+2026-12-21 | 'ARNO  Shaving brush Silvery Fangcun Mountain-013' | avail_variants=2/2
+2026-12-10 | 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 08' | avail_variants=2/2
+2026-12-21 | 'Arno Lighthouse shaving brush #32 Resin' | avail_variants=2/2
+2026-12-21 | 'Arno Chubby-3 shaving brush #12 Resin' | avail_variants=4/4
+2026-12-21 | 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 10' | avail_variants=2/2
+2026-12-21 | 'Arno Shark shaving brush #88 Resin' | avail_variants=4/4
+2026-12-16 | 'ARNO  Shaving brush Silvery Fangcun Mountain-012' | avail_variants=2/2
+2026-12-15 | 'Arno Submarine shaving brush #015 Resin' | avail_variants=2/2
+2026-12-15 | 'Arno Scarab shaving brush #015 Resin' | avail_variants=4/4
+2026-12-15 | 'Arno Lighthouse shaving brush #31 Resin' | avail_variants=2/2
+2026-12-13 | "Tyrant T-11 finest two band badger handtied knot---From OUMO'badger" | avail_variants=8/8
+2026-12-07 | 'Arno Cannon M shaving brush #6 Resin' | avail_variants=3/3
+2026-12-07 | 'Arno MINGUO shaving brush #24 Resin' | avail_variants=3/3
+2026-12-07 | 'Arno Submarine shaving brush #014 Resin' | avail_variants=2/2
+2026-11-29 | 'Arno Cannon M shaving brush #5 Resin' | avail_variants=3/3
+2026-11-24 | 'Arno Chubby-3 shaving brush #10 Resin' | avail_variants=4/4
+2026-11-24 | 'Arno Palace-2 shaving brush #024 Resin' | avail_variants=2/2
+2026-11-22 | 'Arno Lighthouse shaving brush #27 Resin' | avail_variants=2/2
+2026-11-19 | 'ARNOxOUMO Glaze Shaving brush Silvery Flame Mountain-003' | avail_variants=2/2
+2026-10-08 | 'Arno Palace-2 shaving brush #21 Resin' | avail_variants=2/2
+2026-11-08 | 'Arno Palace-2 shaving brush #023 Resin' | avail_variants=2/2
+2026-11-01 | 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 07' | avail_variants=2/2
+2024-11-18 | 'Arno Artisan shaving brushes-Shark-2' | avail_variants=3/3
+2026-10-28 | 'Arno Scarab shaving brush #9 Resin' | avail_variants=4/4
+2026-10-20 | 'Arno Chubby-M shaving brush #022 Resin' | avail_variants=4/4
+2026-10-29 | 'Arno Shark-2 shaving brush #69 Resin' | avail_variants=4/4
+2026-10-21 | 'Class B-4 finest two band shaving brush knot' | avail_variants=4/4
+2026-10-21 | 'ARNO Shaving brush Silvery Flame Mountain-017' | avail_variants=2/2
+2026-10-21 | 'Arno Submarine shaving brush #10 Resin' | avail_variants=2/2
+2026-10-21 | 'Arno MINGUO shaving brush #23 Resin' | avail_variants=3/3
+2026-10-15 | 'ARNO Shaving brush Silvery Flame Mountain-016' | avail_variants=2/2
+2026-10-08 | 'ARNO Shaving brush Silvery Flame Mountain-015' | avail_variants=2/2
+2026-09-28 | 'ARNO Shaving brush Silvery Flame Mountain-014' | avail_variants=2/2
+2026-09-28 | 'Arno Shark shaving brush #82 Resin' | avail_variants=4/4
+2026-09-18 | 'Arno Artisan ironwood-Chubby-3 shaving brush#001' | avail_variants=3/3
+2026-09-18 | 'Arno Artisan ironwood-Submarine shaving brush#001' | avail_variants=2/2
+2026-09-18 | 'Arno Artisan ironwood-Flame Mountain Shaving brush #001' | avail_variants=2/2
+2026-09-18 | 'Arno Artisan ironwood-Classic-2 shaving brush#001' | avail_variants=3/3
+2026-09-18 | 'Arno Artisan ironwood-Fangcun Mountain shaving brush #001' | avail_variants=3/3
+2026-09-18 | 'Arno Artisan ironwood-Scarab shaving brush #001' | avail_variants=3/3
+2026-09-15 | 'ARNO Shaving brush Silvery Flame Mountain-012' | avail_variants=2/2
+2026-09-15 | 'Arno Chubby-3 shaving brush #8 Resin' | avail_variants=3/4
+2026-09-10 | 'ARNOxOUMO Glaze Shaving brush  Lighthouse 020' | avail_variants=2/2
+2026-09-10 | 'Arno Chubby shaving brush #4 German Ebonite' | avail_variants=4/4
+2026-09-09 | 'Arno Classic-2 shaving brush #18 Resin' | avail_variants=4/4
+2025-12-18 | 'Arno Halberd shaving brush #24 Acrylic acid' | avail_variants=3/3
+2026-09-03 | 'ARNOxOUMO Glaze Shaving brush Silvery Classic-2-005' | avail_variants=2/2
+2026-08-25 | 'Arno Tomahawk shaving brush #42 Resin' | avail_variants=2/2
+2026-08-24 | 'Arno Lighthouse shaving brush #19 Resin' | avail_variants=2/2
+2026-08-24 | 'Arno Lighthouse shaving brush #18 Resin' | avail_variants=2/2
+2026-08-03 | "Super Fiber-ST-3 shaving brush knot---From OUMO'Synthetic" | avail_variants=13/14
+2026-07-12 | 'ARNOxOUMO Glaze Shaving brush Silvery Shark 042' | avail_variants=2/2
+2026-07-08 | 'Arno Egret shaving brush #4 Resin' | avail_variants=3/3
+2026-07-07 | 'ARNOxOUMO Glaze Shaving brush Silvery Shark-2 056' | avail_variants=2/2
+2026-06-29 | '“Pigsy - 2” luxurious Bristle knot---From OUMO' | avail_variants=8/8
+2026-06-10 | 'Arno Scarab shaving brush #4 Resin' | avail_variants=4/4
+2026-05-19 | 'Arno Chubby shaving brush #1 German Ebonite' | avail_variants=4/4
+2026-05-17 | 'Arno Shark shaving brush #65 Resin' | avail_variants=4/4
+2026-04-29 | 'Arno Egret shaving brush #3 Resin' | avail_variants=3/3
+2026-04-03 | 'Arno Egret shaving brush #1 Resin' | avail_variants=3/3
+2026-01-04 | 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 03' | avail_variants=2/2
+2026-04-23 | 'Arno Lighthouse shaving brush #13' | avail_variants=2/2
+2026-04-23 | 'Arno Shark-2 shaving brush #60 Resin' | avail_variants=3/4
+2026-04-16 | 'Arno Shark M shaving brush #61 Resin' | avail_variants=3/3
+2026-04-07 | 'Arno Shark shaving brush #56 Resin' | avail_variants=3/4
+2026-04-03 | 'Arno Chubby shaving brush #001 Resin' | avail_variants=1/4
+2026-03-19 | 'Arno Shark shaving brush #55 Resin' | avail_variants=3/3
+2026-03-19 | 'Arno Chubby shaving brush #32 Resin' | avail_variants=3/4
+2026-03-19 | 'Arno Chubby shaving brush #31 Resin' | avail_variants=3/4
+2026-03-19 | 'Arno Chubby shaving brush #31 acrylic acid' | avail_variants=4/4
+2025-03-24 | 'Arno Cheongsam shaving brush #17 Resin' | avail_variants=30/30
+2024-09-13 | 'Arno Palace-2 shaving brush #2 Acrylic acid' | avail_variants=18/20
+2026-03-02 | 'ARNOxOUMO Glaze Shaving brush Silvery Shark 037' | avail_variants=2/2
+2025-09-04 | 'Arno Shark shaving brush #43 Resin' | avail_variants=30/30
+2025-12-18 | 'Arno Palace-2 shaving brush #16 Resin' | avail_variants=2/2
+2025-12-18 | 'Arno Tomahawk shaving brush #28 Resin' | avail_variants=4/4
+2025-12-04 | 'Arno Cheongsam shaving brush #21 Resin' | avail_variants=9/9
+2025-11-18 | "Super Fiber-ST-1 shaving brush knot---From OUMO'Synthetic" | avail_variants=9/10
+2025-11-18 | "Super Fiber-ST-1 EX shaving brush knot---From OUMO'Synthetic" | avail_variants=8/8
+2025-11-10 | 'Arno Palace shaving brush #7 Resin' | avail_variants=2/2
+2025-11-09 | 'Arno Palace-2 shaving brush #11 Resin' | avail_variants=2/2
+2025-11-09 | 'Arno MINGUO-2 shaving brush #13 Resin' | avail_variants=3/3
+2025-09-16 | 'Arno Lighthouse  shaving brush #1 Resin Starry Pearl Shell Ring' | avail_variants=2/2
+2025-09-16 | 'Arno Palace-2  shaving brush #1 Resin Starry Pearl Shell Ring' | avail_variants=2/2
+2025-09-16 | 'Arno Battle Song  shaving brush #1 Resin Starry Pearl Shell Ring' | avail_variants=3/3
+2025-09-16 | 'Arno Shark  shaving brush #1 Resin Starry Pearl Shell Ring' | avail_variants=3/3
+2025-09-02 | '“Pigsy” luxurious Bristle shaving brush knot---From OUMO' | avail_variants=8/8
+2025-09-01 | 'Arno Artisan ironwood-Shining Ring Shark-2' | avail_variants=12/12
+2025-08-25 | 'Titanium color engraving-Palace lunar surface  brush handle（only handle）' | avail_variants=3/3
+2025-08-25 | 'Titanium color engraving-Classic L lunar surface  brush handle（only handle）' | avail_variants=3/3
+2025-08-25 | 'Titanium color engraving-Forbidden City lunar surface  brush handle（only handle）' | avail_variants=3/3
+2025-08-25 | 'Titanium color engraving-Forbidden City colored craters brush handle（only handle）' | avail_variants=2/2
+2025-08-10 | 'ARNOxOUMO Collaborative Custom Brass Sandblasted Narwhal Shaving Brush Handle' | avail_variants=3/3
+2025-07-15 | 'Arno Cannon M shaving brush #6 Acrylic acid' | avail_variants=20/20
+2025-07-15 | 'Arno Artisan ironwood-Shark' | avail_variants=30/30
+2025-03-31 | 'Titanium color engraving-MINGUO lunar surface  brush handle（only handle)' | avail_variants=3/3
+2025-03-31 | 'Titanium color engraving-Special version lunar surface  brush handle（only handle）' | avail_variants=3/3
+2025-03-24 | 'Arno Shark shaving brush #27 Resin' | avail_variants=28/30
+2025-03-24 | 'Arno Shark-2 shaving brush #26 Resin' | avail_variants=30/30
+2025-02-20 | "Super Fiber-ST-2 shaving brush knot---From OUMO'Synthetic" | avail_variants=7/8
+2025-02-07 | 'Arno Forbidden City-2 shaving brush #10 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno MINGUO-2 shaving brush #5 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno Cheongsam shaving brush #15 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno MINGUO shaving brush #4 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno Cheongsam shaving brush #14 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno Tomahawk shaving brush #16 Resin' | avail_variants=30/30
+2025-01-14 | 'Arno Shark shaving brush #20 Resin' | avail_variants=30/30
+2024-12-19 | 'Arno Lighthouse shaving brush #13' | avail_variants=28/30
+2024-11-27 | 'Class A-5 Finest two band shaving brush knot NEW' | avail_variants=20/20
+2024-11-18 | 'Arno Artisan shaving brushes-Tomahawk-3' | avail_variants=30/30
+2024-11-18 | 'Arno Artisan shaving brushes-Tomahawk-2' | avail_variants=30/30
+2024-10-24 | 'Arno  Halberd shaving brush #6 Detroit+Acrylic' | avail_variants=20/20
+2024-10-17 | 'Arno Classic L shaving brush #3 Resin' | avail_variants=36/36
+2024-10-17 | 'Arno Classic L shaving brush #2 Resin' | avail_variants=36/36
+2024-10-14 | 'Arno  Buffalo shaving brush #2 Resin' | avail_variants=30/30
+2024-10-14 | 'Arno Forbidden City-2 shaving brush #1 Resin' | avail_variants=30/30
+2024-10-14 | 'Arno Battle Song shaving brush #2 Resin' | avail_variants=30/30
+2024-09-24 | 'Arno-Mulan-1 handtied finest two band shaving brush knot' | avail_variants=8/8
+2024-09-12 | 'Arno Cheongsam shaving brush #4 Resin' | avail_variants=29/30
+2024-09-12 | 'Arno Tomahawk shaving brush #1 Resin' | avail_variants=30/30
+2024-07-31 | 'Arno Lighthouse shaving brush #11 Acrylic acid' | avail_variants=28/30
+2024-09-06 | 'Arno Chubby shaving brush #13 Resin' | avail_variants=36/36
+2024-09-06 | 'Arno Chubby shaving brush #12 Resin' | avail_variants=34/36
+2024-09-06 | 'Arno Chubby shaving brush #11 Resin' | avail_variants=36/36
+2024-09-02 | 'Arno the Forbidden City shaving brush #3' | avail_variants=30/30
+2024-05-29 | 'Arno Artisan shaving brushes-Tomahawk' | avail_variants=30/30
+2024-08-07 | 'ARNO Silver tip three band shaving brush knot' | avail_variants=8/8
+2024-07-06 | 'Arno Tomahawk shaving brush #3 Acrylic - Polishing' | avail_variants=18/30
+2024-07-02 | 'Arno Tomahawk shaving brush #1 Hawksbill turtle' | avail_variants=30/30
+2024-07-02 | 'Arno Lighthouse shaving brush #8 Resin' | avail_variants=2/2
+2024-07-01 | 'Arno Artisan shaving brushes-Chubby-2' | avail_variants=30/30
+2024-06-28 | 'Arno Lighthouse shaving brush #9 Acrylic acid' | avail_variants=26/30
+2024-06-27 | 'Arno Lighthouse shaving brush #3 Hawksbill turtle' | avail_variants=20/20
+2024-06-06 | 'Arno Tomahawk shaving brush #2 Acrylic- Frosted' | avail_variants=25/30
+2024-05-28 | 'Arno Artisan ironwood-Shining Ring Shark' | avail_variants=12/12
+2024-05-28 | 'Arno Artisan ironwood-Forbidden City-2' | avail_variants=28/30
+2024-05-28 | 'Arno Artisan ironwood-黄鹤楼Yellow Crane Tower' | avail_variants=20/20
+2024-05-28 | 'Arno Artisan ironwood-MINGUO-2' | avail_variants=20/20
+2024-05-28 | 'Arno Artisan ironwood-Chubby-2' | avail_variants=30/30
+2024-05-28 | 'Arno Artisan ironwood-Shark-2' | avail_variants=30/30
+2024-05-28 | 'Arno Artisan ironwood-Palace-2' | avail_variants=20/20
+2024-05-08 | 'Arno-Manchuria H handtied finest two band shaving brush knot' | avail_variants=8/8
+2024-05-27 | 'Arno Artisan ironwood-Tomahawk' | avail_variants=2/2
+2024-05-22 | 'Arno Palace-2 shaving brush #7 Acrylic acid' | avail_variants=20/20
+2022-03-24 | 'Smoking Monster - Tallow base shaving soap - Zen Tea' | avail_variants=1/1
+2022-03-23 | 'Smoking Monster - Tallow base shaving soap - Temptation Orange' | avail_variants=1/1
+2022-03-23 | 'Smoking Monster - Tallow base shaving soap - My Old Man' | avail_variants=1/1
+2022-03-23 | 'Smoking Monster - Tallow base shaving soap - Walnut Cookies' | avail_variants=1/1
+2022-03-23 | 'Smoking Monster - Tallow base shaving soap - Bonfire Leather' | avail_variants=1/1
+2022-08-05 | 'Class B-3 finest two band shaving brush knot' | avail_variants=7/8
+2022-08-26 | 'Class A-4 Finest two band shaving brush knot' | avail_variants=6/8
+2022-08-05 | 'Class C-3 finest two band shaving brush knot' | avail_variants=8/8

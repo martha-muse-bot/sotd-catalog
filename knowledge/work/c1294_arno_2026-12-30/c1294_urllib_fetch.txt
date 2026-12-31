@@ -1,0 +1,6 @@
+oumo_products_p1.json: HTTP 403
+bm_products.json: HTTP 403
+cl_products.json: ERR RemoteDisconnected Remote end closed connection without response
+wwbw_products.json: HTTP 403
+st_p1.json: HTTP 429
+arno_products.json: HTTP 403

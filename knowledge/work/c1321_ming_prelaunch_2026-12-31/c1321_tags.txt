@@ -1,0 +1,7 @@
+top tags: [('2026.12 Updates - Christmas', 79), ('2027.01 Updates', 76), ('Classic', 48), ('2026.11.11', 41), ('handtied knot', 33), ('Wooden Handle', 33), ('Custom Resin', 31), ('Cerberus', 29), ('2026.9 Resin', 26), ('9th Metal', 21), ('custom ebonite', 20), ('TWOFACE CREAM', 19), ('Custom Glaze', 11), ('TWO FACE OIL', 11), ('2026.7.Tulip', 10)]
+
+2027.01 Updates products: 76
+  created: {'2026-12-22': 20, '2026-12-23': 56}
+  published: {'2026-12-24': 76}
+  vessel split: Counter({'Wusha': 18, 'Yuxi': 17, 'Dougong': 17, 'Meiping': 12, 'Zhanjiao': 12})
+  other titles sample:

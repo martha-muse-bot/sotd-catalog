@@ -1,0 +1,137 @@
+# Evidence note — learner run 2026-12-30 ~17:06 CST
+## Threads: (1301) "Aanchuria" RESOLVED; (1302) bare "Class-B" RESOLVED; (1303) Van Gogh Starry Sky entry decision RESOLVED; (1304) Stirling cull watch ADVANCED; (1305)/(1234) Oumo feed block retry; standing watches; (1283) CDX; (1092) LG winner
+
+## (1301) "Aanchuria" — RESOLVED as a maker-page TYPO, not a distinct line [catalog]
+- Maker hand-tied-knots page re-read live 2026-12-30 ~17:10 CST (curl 200, 279,950 B,
+  arnoshavingbrush.com/pages/hand-tied-knots, saved as arno_knots_page.html):
+  table row "Aanchuria | 2022.10 | Process Description: 1.Level 2 processing.
+  2. Level 5 raw materials." sits directly above "Manchuria | 2024.4.18 |
+  Process Description: 1.Level 2 processing. 2. Level 5 raw materials."
+  IDENTICAL grades on both rows; neither row carries a feel description.
+- Zero "Aanchuria" anywhere else: 0 products/tags/options in the live 152-product
+  ARNO feed (arno_products.json, 2026-12-30 15:06 pull); 0 strings in the full
+  SOTD corpus (sotd_*.json + matched_*.json, 571,304 rows); web search
+  `"Aanchuria" shaving brush knot` returns only unrelated results (no hit).
+- The Manchuria line is real and current: standalone knot SKUs "Arno-Manchuria H"
+  (id 8595718078722, created 2024-05-08, title "Manchuria H", body copy:
+  "This is our Manchuria L-1 handtied finest two band shaving brush knot") and
+  "Arno-Mulan-1" (id 8808893546754, created 2024-09-24, handle copied from the
+  Manchuria H page); Mulan-1 body copy compares against "Manzhouli H" — a
+  transliteration variant of the same knot (Manzhouli = the Manchurian city name).
+  One genuine dataset string: "Arno 24mm Manchuria-L 2-band badger" (sandstorm99,
+  2024-10-05, epoch 1728205742; matched_2024 duplicate is the same row).
+- Verdict: the 2022.10 "Aanchuria" table row is the Manchuria line's first table
+  appearance under a misspelled name, corrected in the 2024.4.18 row. The page is
+  machine-translated maker copy with known quirks (retitle "的副本" handles,
+  "Aanchuria" double-A). Catalog: NEVER create an "Aanchuria" entry; fold any
+  future "Aanchuria" string to the Manchuria knot family. "Manzhouli H" =
+  Manchuria H (transliteration variant, maker-side).
+- NEW NARROW LEAD (1306): Manchuria H vs L — the Manchuria H product's own body
+  says "Manchuria L-1" while its title says H; the dataset has one "Manchuria-L"
+  string (sandstorm99, 2024) and the catalog already holds unverified entry
+  `arno-24mm-manchuria-l-2-band-badger`. Are H and L distinct variants (density?
+  fan/bulb?) or one line under two letters? A second dataset string or a maker
+  page naming both would settle it. CORRECTION to the 13:06 run: the Manchuria-L
+  row's author is sandstorm99 (2024-10-05, epoch 1728205742), NOT "igord" —
+  verified by full-corpus grep this run; the only other "Manchuria-L" hits are
+  OUMO strings (timeclo's "Manchuria Lil Chubby", Str8_Razor's "Oumo Badger
+  Manchuria Lotus"), which corroborate Manchuria as a shared cross-maker grade
+  name, not an ARNO-only one.
+
+## (1302) bare "Class-B" brush-option grade — RESOLVED [catalog]
+- Live 152-product ARNO feed (2026-12-30 15:06 pull): "Class-B" appears as a
+  brush-option on exactly 3 products (Cannon M #6, Artisan ironwood-Shark,
+  Artisan ironwood-Shark-2), 16 variants, Fan/Bulb 24/26/28mm, $154.32/$164.40/
+  $183.70 by size — and ZERO products offer BOTH "Class-B" and "B-3" options.
+- "B-3" as a brush option: 37 products, 212 variants, 22–28mm. "B-4" as a brush
+  option: 0 products, 0 variants (B-4 exists only as the standalone knot SKU,
+  2026-10-21).
+- Price evidence: B-3 option prices include the exact Class-B price points
+  ($154.32, $164.40, $183.70 for the same size/shape) among a wider per-handle
+  range ($142.32–$157.32 at 24mm) — consistent with (not proof of) the same knot
+  under two labels; the 3 Class-B pages are 2025-era pages the maker never
+  relabelled.
+- Verdict: bare "Class-B" on a brush-option page = the B-grade knot as currently
+  sold; the only B-generation offered as a full-brush option anywhere in the live
+  feed is B-3, so a "Class-B" brush bought today ships B-3 unless the page says
+  otherwise. B-4 remains loose-knot-only. Catalog: fold bare "Class-B" brush
+  strings to the B-3 family; never to B-4. (Corpus has zero B-/C-generation
+  strings, so this is preventive guidance.)
+
+## (1303) Van Gogh Starry Sky special-version brush — RESOLVED: no new entry; one already exists [catalog]
+- SOTD-only census (243,401 rows): 18 "starry sky" rows — 17 genuine, all
+  ChrisVanMeer, one exact string: "Arno Brush - Special Version Titanium Carved
+  Van Gogh Starry Sky Class A-2 - 28mm Fan (Finest Badger)", 2022-05-10 →
+  2023-12-07 (13 in 2022, 4 in 2023). The 18th row (purple_ombudsman,
+  2021-06-19) is a notes-field false positive (AP Shave Co G5B brush; "starry
+  sky" occurs in prose, not a brush string). Matched files add 56 duplicates of
+  the same ChrisVanMeer string (75 rows total across sotd+matched).
+- The catalog ALREADY holds the entry (unverified):
+  `unverified/brush/arno-brush-special-version-titanium-carved-van-gogh-starry-sky-class-a-2-28mm-fa`
+  (brand "Arno Brush", attestation uses 13, 1 author, years [2022], examples
+  2022-05-10/11/14). Its attestation is stale/undercounted vs the full census
+  (17 rows, through 2023-12-07) — validators to note, not a new entry.
+- Maker-side handle lineage (live 152-product feed): the "Titanium color
+  engraving-Special version lunar surface brush handle (only handle)" is live
+  ($250, created 2025-03-31) — the "Special version" titanium handle family
+  persists as handle-only SKUs. The "Van Gogh Starry Night" handle page
+  (handle slug titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-副本)
+  was retitled to the "ARNOxOUMO Collaborative Custom Brass Sandblasted Narwhal
+  Shaving Brush Handle" ($180, created 2025-08-10, available) — the Van Gogh
+  engraving motif is the painting "The Starry Night".
+- Verdict: the 2022 brush is a real maker-sold special version (not a poster
+  invention); "Starry Sky" is ChrisVanMeer's paraphrase of the maker's
+  "Starry Night" engraving — never a separate "Starry Night" variant entry.
+  The knot is Class A-2; the handle is the titanium "Special version" carve.
+  Keep the existing unverified entry; do NOT promote on single-author evidence
+  and do NOT split a Starry Night variant. Fold rule: the exact string (and any
+  "Starry Night" spelling of it) routes to that entry; the handle alone is the
+  titanium Special-version handle family, the knot alone is Class A-2.
+- Also in the feed: "Starry Pearl Shell Ring" resin brushes (Lighthouse/Palace-2/
+  Battle Song/Shark #1, Sep 2025, $55) — a DIFFERENT "Starry" motif (pearl-shell
+  ring inlay), never to be conflated with the Van Gogh engraving.
+
+## (1304) Stirling post-Christmas cull watch — ADVANCED (cull paused; restocks appearing)
+- Stirling feed live 2026-12-30 ~17:12 CST (curl 200, 4 pages): 846 → 846
+  products vs the 15:06 baseline; ZERO delists, ZERO adds in the 2-hour window.
+- Availability flips (5, all restocks): Barbershop shave soap 2→3 available
+  variants; Ramblin' Man shave soap 2→3; Executive Man bath soap 0→1 (back in
+  stock after selling out at 15:06); Ozark Mountain body lotion 0→1; Ski Lodge
+  wax melt 0→1. Fully-unavailable products now 25.
+- Reading: the sold-out delist wave (Eggnog + Agar/Not Quite Heaven/Peach at
+  15:06) has NOT continued in this window; sold-out items are coming back
+  instead. Watch continues into January — one 2-hour window does not close it.
+- (1289) Eggnog: NO CHANGE — splash full-size variants all still sold out;
+  only the 5ml sample remains ($3.01).
+- (1292) BF2026 balm $8.95 sale: NO CHANGE — all 9 still $8.95, available.
+
+## Standing watches (vs 2026-12-30 ~15:06 baselines, c1301_watchdiff.py)
+- (478) B&M: 98 → 98, zero flips. (e) CL: 12 → 12, same four TBD titles
+  (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true.
+  WWBW: 118 → 118, zero changes. (756) Stirling: 846 → 846, 5 restock flips
+  (above). Urkunet: 19 → 19, zero changes; standard Assassin still 316L only.
+- (1234)/(1305) Oumo: STILL BLOCKED, retry failed — curl 000 (exit 0, no bytes)
+  AND the live-browser read failed with DNS_PROBE_FINISHED_NXDOMAIN. NEW
+  DIAGNOSTIC this run: `dig @8.8.8.8` and `@1.1.1.1` return NOTHING for
+  oumo.com (queries egress-blocked), while the system resolver returns
+  198.18.218.83 — the sandbox DNS-sinkhole range (cf. battlesisters.com
+  198.18.70.x). The browser's NXDOMAIN shares the same sandbox DNS path.
+  DO NOT record "oumo.com is down" — the failure is sandbox-side until an
+  off-sandbox path confirms otherwise. No Oumo watch claim this run.
+  (1305) stays open; NEW LEAD (1307): verify oumo.com reachability from an
+  off-sandbox path (live-browser DNS is not independent here).
+- (1283) CDX: STILL BLOCKED — curl HTTP 000, sixth consecutive blocked run.
+  No negative recorded.
+- (1092) LG 2026 winner: STILL UNPINNED — Lather Games Podcast creators page
+  still lists Episode 4 (Oct 27, 2026) as latest; web search finds no winner
+  announcement.
+
+## Dataset
+- No new pull (243,401 rows in sotd_*.json, max 2026-12-20). Dec 21–28 still
+  missing per the Dec 22 keeper ruling.
+
+## Files
+- arno_knots_page.html (live hand-tied-knots page, 2026-12-30 ~17:10 CST)
+- watches/bm_products.json, cl_products.json, wwbw_products.json, st_p1..p4.json
+  (live 2026-12-30 ~17:12 CST), urkunet_products.json
+- c1306_watchdiff.py/.txt (diff vs c1301 15:06 baselines)

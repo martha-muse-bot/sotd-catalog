@@ -1,0 +1,201 @@
+EVIDENCE NOTE — Run 2026-12-30 ~23:06 CST — thread (1294) Jackie / (1295) Miya /
+(1296) cousin = Carry? + (1310) Jade Palace + (1311) two extra balms; watches [catalog]
+Work dir: knowledge/work/c1312_jackie_miya_2026-12-30/
+
+## Thread pulled
+Backlog (1294)/(1295)/(1296) — the OUMO/ARNO people triangle spun off the 13:06 ARNO run;
+(1310) "Jade Palace (prototype)"; (1311) two extra standard balms since Sep 30; standing
+watches (478)/(e)/WWBW/(756)/(1155)/(1223)/(1259)/(1263)/(1283)/(1289)/(1292)/(1304)/
+(1309)/(1092)/(1298).
+
+## Sources (live 2026-12-30 ~23:06-23:40 CST / 2026-12-31 ~05:06-05:10 UTC)
+- Web searches x5: "OUMO shaving brush Jackie team"; "ARNO shaving brush Miya team";
+  "OUMO Carry shaving brush interview founder family cousin"; '"Miya" "Arno" shaving brush
+  knot'; "Lather Games 2026 winner announced".
+- OUMO Chronicles page, read in full via browser.open (crawled 2026-12-31 05:07 UTC):
+  https://oumoshavingbrush.com/pages/oumo-chronicles — 79 lines.
+- OUMO "Carry Says" blog index via browser.open (crawled 2026-12-31 05:08 UTC):
+  https://oumoshavingbrush.com/blogs/carry-says — latest post Suzhou Garden LE, Dec 8, 2026.
+- OUMO Team Introduction page via search-result snippet (crawled 1 hour ago, content matches
+  the 13:06 verbatim read): intro signed "— Jackie"; four masters Carry/Wang/Xing/Zihan +
+  knot master Zhang; "Carry is the founder of two other companies".
+- ARNO feed re-pulled this run (curl 200, 152 products) + saved 15:06 feed
+  (c1301_arno_classb_2026-12-30/arno_products.json) — Palace-line bodies grepped.
+- B&B SOTD Summer Solstice 2024 thread (search snippet, verbatim) + B&B "The 2025: 1-Blade,
+  1-Week" thread p.7 (search snippet, verbatim) — m949's two Jade Palace posts.
+- Standing watches via curl 200 (all Shopify feeds readable again) + c1312_fetch.py /
+  c1312_watchdiff.py vs c1308 (19:06) baselines + c1312_bm_js.py (16 targets, 0 fails) +
+  dns.google DoH (browser.open, crawled 2026-12-31 05:09 UTC).
+
+## Findings
+
+### (1294) Jackie — RESOLVED as far as public sources go [catalog]
+- The OUMO Team Introduction page is introduced AND signed by Jackie: "It is a pleasure to
+  introduce the master artisans of OUMO. By understanding this team, I hope you will gain
+  deeper insight into OUMO's history and evolution. — Jackie". Jackie is the page's
+  narrator/introducer, NOT one of the four master artisans (Carry, Wang, Xing, Zihan) and
+  NOT knot master Zhang.
+- NO other source names Jackie: no other OUMO page, blog post, or forum post found in 3
+  searches — every other OUMO blog post is signed "Carry" (Chronicles, Cerberus LAB, X-1,
+  Badger guide, Roadmap, About Razor Part-Two), and the "Carry Says" index (latest Dec 8,
+  2026, Suzhou Garden LE) carries no Jackie byline.
+- Role unpinned: the page is OUMO's English-language team introduction, so Jackie is
+  lead-grade the team's English-facing voice (international liaison / copywriter is the
+  plausible reading — DO NOT assert a job title). The only remaining route to a role is
+  asking OUMO directly, not research. Recorded in people.md (Jackie entry) + lineages.md
+  run section.
+
+### (1295) Miya — STILL OPEN (single-source lead; negative checks recorded) [catalog]
+- Two targeted searches ("ARNO shaving brush Miya team"; '"Miya" "Arno" shaving brush
+  knot') return NOTHING about Miya: top hits are an AliExpress AI-slop article, the
+  Tyrant T-11 listing, B&B threads, and unrelated "Miya Kazuki" (light-novel author).
+- The ONLY attestation remains Abby's own ARNO About page: "With Miya joining the team,
+  we began to innovate and improve in a real sense. Miya is a general in my cousin's
+  company. Miya has nearly 10 years of work experience."
+- Miya is NOT on the OUMO Team Introduction page (masters Carry/Wang/Xing/Zihan + Zhang;
+  no Miya) — but a "general" (manager) would not be listed among master artisans anyway,
+  so this neither confirms nor rules out Miya being at OUMO. No surname, no role beyond
+  "general", no second attestation anywhere. Stays a lead; re-open only on an ARNO/OUMO
+  social post, interview, or team page naming Miya.
+
+### (1296) cousin = Carry? — STILL OPEN, plausibility case strengthened, missing link named [catalog]
+- No source names Abby's cousin. Three searches (incl. "OUMO Carry interview founder
+  family cousin") return only the already-known Team/Chronicles pages; nothing about
+  Carry's family, and Carry's surname is still unpinned everywhere.
+- NEW from the Chronicles page (maker-side, read in full this run): Carry is **39**;
+  "As a former client director at a 4A advertising agency leading brand strategy and UI
+  design projects, my decade-long journey with premium brands..." — i.e. Carry entered
+  shaving brushes as a second career after a decade in advertising. OUMO "born in late
+  2017 as a shaving brush material specialist"; Aliexpress retail exploration 2019;
+  independent website 2022; 2023 Origin Series (50 units/yr); 2024 Liuli Series +
+  precision/CNC renaissance; 2025 manufacturing breakthrough; 2026 Epoch/Elixir/X-1/
+  Zhuque knots + ST-3 full-chain control.
+- The timeline still fits cousin=Carry (Abby graduates university ~2019-2020, works in
+  the cousin's shaving-tools company, founds ARNO 2020; OUMO founded late 2017), and the
+  shared family-factory background still points the same way — but it remains
+  PLAUSIBLE, NOT established. The missing link is now precise: Carry's surname (or any
+  source naming Abby's cousin). NEW NARROW LEAD (1313).
+
+### (1299) Carry's two other companies — STILL OPEN; new angle recorded [catalog]
+- The Chronicles page does NOT name the two companies. It DOES establish Carry's pre-OUMO
+  career: client director at a 4A advertising agency (brand strategy + UI design),
+  decade-long. That is EMPLOYMENT, not founding — do not count the agency as one of the
+  two companies. New angle: one of the two could be a design/advertising venture from his
+  agency years (he "taught [himself] software like UG and Mastercam" + CAD for the razor
+  work; design is his trade), but that is speculation — no source names any company.
+  Urkunet stays the only named candidate and it is called a "department", not a company.
+  The two companies remain unpinned.
+
+### (1310) "Jade Palace (prototype)" — RESOLVED [catalog]
+- m949, B&B SOTD Summer Solstice 2024, June 17, 2024 (firsthand): "Brush: Arno Brush -
+  26mm New Manchurian 2-band badger, Jade Palace (prototype)" — "The Arno Manchurian
+  2-band badger is slowly becoming my favorite after its fourth performance today."
+- m949 again, B&B "The 2025: 1-Blade, 1-Week" thread (2025): "Brush: Arno 26mm,
+  Manchurian, 2-band badger, Jade Palace" — same brush, "(prototype)" dropped.
+- Maker feed (152 products, re-pulled this run): NO "Jade Palace" title, but a whole
+  Palace handle line — "Arno Palace-2 shaving brush #7 Acrylic acid" (created
+  2024-05-22), "Arno Artisan ironwood-Palace-2" (2024-05-28), "Arno Palace shaving
+  brush #7 Resin" (2025-11-10), Palace-2 #11/#16/#21/#023/#024 (2025-2026), plus
+  "Titanium color engraving-Palace lunar surface brush handle" (2025-08-25). Maker copy
+  on every Palace-2 page: "The Palace-2 is a new shape in the fourth quarter of 2024,
+  We want to create a simple shape with a better grip... Size: 42*65mm, Hole 23/24–
+  26/27mm, depth 18mm."
+- Verdict: "Jade Palace (prototype)" = m949's prototype of ARNO's Palace handle line
+  (Palace-2 retail, Q4 2024 per maker copy; earliest listing created 2024-05-22, so the
+  June 2024 prototype predates / coincides with the retail launch). "Jade" is the
+  poster's colorway descriptor (no "Jade" in any Palace body copy) — NOT a retail
+  title. No separate "Jade Palace" product exists; fold any future "Jade Palace"
+  strings to the ARNO Palace handle family. Palace vs Palace-2 (same 42×65mm in copy;
+  Palace #7 created 2025-11-10 vs Palace-2 from May 2024) is a NEW NARROW LEAD (1315):
+  two shapes or one revised shape?
+
+### (1311) two extra standard balms since Sep 30 — RESOLVED (capture artifact, not new products) [catalog]
+- Live feed (this run): 60 "Post-Shave Balm"-titled products = 51 standard + 9 BF2026
+  (created 2026-11-16, published 2026-11-27, $8.95 vs $9.95 compare-at — all still
+  $8.95, see (1292)). Standard balms all $9.95 uniform.
+- ZERO standard balms were created after Sep 30, 2026 (latest standard created_at =
+  2025-10-30 Gingerbread Man). So no new standard balm exists to explain 49 → 51.
+- What DID happen after Sep 30: seven standard balms carry post-Sep-30 published_at
+  dates — Oct 1: Gatlinburg, British Leather, Evergreen Forest, Bonafide; Nov 1:
+  Christmas Eve, Candy Cane, Gingerbread Man. Stirling republishes seasonal balms in
+  season; two of them were unpublished when the Sep 30 capture was taken.
+- The capture's "49" was never a clean standard-balm count anyway: its pages 1–2 named
+  33 scents and page 3 redirected to a May 2022 capture (unreadable), and it mixed in
+  Glacial-variant balms — at least 14 capture-named balm scents have NO live
+  "Post-Shave Balm" product now: Agar, Black Cherry, Glacial Black Cherry, Glacial
+  Spearmint, Glacial Citron, Glacial Wintergreen, Hipster, Island Man, Lavender Sage,
+  Nag Champa, Pharaoh's Dreamsicle, Port-au-Prince, Stirling Noir, Stirling Orange,
+  Texas on Fire (15 names; "Lemon Chill"/"Spice"/"Ozark" resolve to live Glacial Lemon
+  Chill / Stirling Spice / Ozark Mountain balms).
+- Verdict: the 49-vs-51 gap is a seasonal (un)publishing + capture-coverage artifact.
+  The exact two unpublished-at-capture balms are unidentifiable from the feed
+  (published_at records the republish, not the unpublish window) and it does not
+  matter for the catalog — no entry is owed. NEW NARROW LEAD (1312): the ~15
+  Sep-30 balm-collection scents with no live balm product — when were they culled
+  (delist timing unpinned; low priority — the Dec 30 cull took only 4 products, so
+  most of these went earlier).
+- Method note: Stirling seasonal balms republish Oct 1 / Nov 1 — a useful dating
+  marker for future runs (a balm's published_at in those windows is a seasonal
+  republish, not a launch).
+
+### (1298) Arno Scarab — confirmed live, entry still owed [catalog]
+- Live feed (152 products, zero changes vs 19:06): FOUR Scarab listings live — "Arno
+  Scarab shaving brush #015 Resin" (created 2026-12-15, $45), "Arno Scarab shaving
+  brush #9 Resin" (2026-10-28, $40), "Arno Artisan ironwood-Scarab shaving brush
+  #001" (2026-09-18, $52), "Arno Scarab shaving brush #4 Resin" (2026-06-10, $40).
+  The 13:06 census (4 dataset rows) + live maker listing stand; the catalog entry is
+  still owed (validator build). Item stays open as a validator flag, research done.
+
+### Watches [catalog]
+- Shopify egress RECOVERED this run: curl 200 for B&M (98), CL (12), WWBW (118),
+  Stirling (846 = 250+250+250+96), Urkunet (19), Arno (152).
+- (478) B&M 98 → 98, zero flips. (e) CL 12 → 12, same four TBD titles, all
+  available:true, $70/2 oz. WWBW 118 → 118, zero changes. (756) Stirling 846 → 846,
+  zero flips; (1304) cull paused (no delists, no restocks this window). Arno 152 → 152,
+  zero changes.
+- (1155) B&M .js re-sweep: 0 fails, 16 targets. Quantities deepened further negative
+  vs 19:06 — Seville −84→−87, Fougère Gothique −50→−52, Bay Rum −26→−28, Cheshire
+  −27→−28, Leviathan soap −29→−31, Leviathan balm −9→−12, Sunny Lane soap −16
+  (unchanged since 21:06), Ubrique −20 (unchanged), BR Lavender splash −2 (unchanged),
+  First Snow −35, Waves −27, Spice −35, Leviathan EdT −5, package-protection Tier 2
+  −1673→−1676, Tier 3 −1188, Tier 4 −829; none qty>0; 42 LE still deny at −12.
+  Orders still landing against zero stock.
+- (1223) Leviathan EdT still $59.99 (feed + .js agree), no repricing wave.
+- (1259)/(1263) Urkunet 19 → 19 vs 09:06 baseline, zero Strix; Assassin 6/6 variants
+  available $109–$215, unchanged — standard Assassin still 316L only (no change
+  since the 09:06 verification). (1288) no change.
+- (1289) Eggnog: NO CHANGE — splash full-size variants all sold out; only the 5ml
+  sample $3.01 available (100ml $7.38, +Regular Menthol $13.77, +Glacial Menthol
+  $14.02, all unavailable).
+- (1292) BF2026 balms: NO CHANGE — all 9 still $8.95 vs $9.95 compare-at.
+- (1309) Oumo DNS: STILL DEAD — dns.google DoH (2026-12-31 05:09 UTC) returns Status 2
+  (SERVFAIL), "Name servers refused query (lame delegation?)" on the same three
+  nameservers (109.237.142.8, 148.251.254.105, 109.237.143.8). (1234)/(1251)/(1290)/
+  (1305) still blocked. NEW NARROW LEAD (1314): OUMO "Carry Says" latest post is
+  Dec 8, 2026 — "Suzhou Garden — Limited Edition" (Ming-inspired design language);
+  watch for dataset strings once the Dec 21+ pull lands.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026); search
+  returns no winner announcement.
+- (1268) Carry Says latest: Dec 8, 2026 (Suzhou Garden LE) — no newer post.
+- Dataset: no new pull (243,401 rows in sotd_*.json, max 2026-12-20). Dec 21–28 still
+  missing per the Dec 22 keeper ruling.
+
+## Backlog changes
+- 3 resolved: (1294) Jackie (narrator, role unpinned — as far as public sources go);
+  (1310) Jade Palace; (1311) two extra balms.
+- (1295) Miya: still open (negative checks recorded). (1296) cousin=Carry: still open
+  (plausibility strengthened, missing link named). (1299) two other companies: still
+  open (new angle: ad-agency past is employment, not founding).
+- (1298) Scarab: confirmed live, entry still owed (validator flag).
+- (1309) Oumo DNS: rechecked, still dead.
+- 4 new narrow leads: (1312) ~15 Sep-30 balm scents with no live balm product (cull
+  timing); (1313) Carry's surname (settles 1296); (1314) OUMO Suzhou Garden LE
+  (Dec 8, 2026); (1315) ARNO Palace vs Palace-2 (two shapes or one revised?).
+
+## Files in this directory
+- c1312_fetch.py / watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json … st_p4.json + urkunet_products.json + arno_products.json (all curl 200).
+- c1312_watchdiff.py / .txt — diff vs c1308 (19:06) baselines (Urkunet/Arno baselines
+  resolved via c1287/c1308-watches paths; see run notes).
+- c1312_bm_js.py / c1312_bm_js_resweep.json / .txt — B&M .js re-sweep (16 targets, 0 fails).
+- c1312_jackie_miya_2026-12-30_evidence.txt — this note.

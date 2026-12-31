@@ -1,0 +1,43 @@
+FAIL sunny-lane-aftershave-splash http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL sunny-lane-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL ubrique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL barristers-reserve-lavender-aftershave-splash http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL first-snow-shaving-soap http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL leviathan-eau-de-toilette-30-ml http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL leviathan-aftershave-balm-seasonal http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL savedby-package-protection http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL fougere-gothique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL barristers-reserve-waves-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL cheshire-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL barristers-reserve-spice-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL leviathan-shaving-soap-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL seville-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL bay-rum-shaving-soap-essential-oil-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+fails: 16 targets: 0
+UNFETCHED sunny-lane-aftershave-splash: None
+UNFETCHED sunny-lane-shaving-soap: None
+UNFETCHED ubrique-shaving-soap: None
+UNFETCHED barristers-reserve-lavender-aftershave-splash: None
+UNFETCHED 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil: None
+UNFETCHED first-snow-shaving-soap: None
+UNFETCHED leviathan-eau-de-toilette-30-ml: None
+UNFETCHED leviathan-aftershave-balm-seasonal: None
+UNFETCHED savedby-package-protection: None
+UNFETCHED fougere-gothique-shaving-soap: None
+UNFETCHED barristers-reserve-waves-shaving-soap: None
+UNFETCHED cheshire-shaving-soap: None
+UNFETCHED barristers-reserve-spice-shaving-soap: None
+UNFETCHED leviathan-shaving-soap-fragrance-oil: None
+UNFETCHED seville-shaving-soap: None
+UNFETCHED bay-rum-shaving-soap-essential-oil-fragrance-oil: None
+any qty>0: []

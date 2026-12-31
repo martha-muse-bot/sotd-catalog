@@ -1,0 +1,135 @@
+# Run 2026-12-30 ~03:06 CST — (1277) "OUMO 2025 Limited Edition Warhammer #2/#3" RESOLVED (negative); watches [catalog]
+## Thread pulled
+- (1277) — "OUMO 2025 Limited Edition Warhammer #2/#3" topics: Shaving Society forum
+  editions, or OUMO's own LEs? Spun off the 2026-12-30 01:28 run, which reported
+  "only 4 OUMO-titled topics" from the forum's own search without naming the two
+  2025 candidates.
+## Sources used
+- Shaving Society sitemap index + all 13 Topic sitemap files (fetched live via curl,
+  2026-12-30 ~03:09 CST; sitemap lastmod 2026-12-30T08:30:05Z): 6,055 topic URLs,
+  IDs 3–9707 — the forum's full public topic index (spot-checked: includes topic 766
+  slow-chat 2013, 8955, 9180, 9536, 9619, 9655, 4793 Stirling LE, 2802 Semogue LE).
+- Forum topic pages fetched live via curl (server-rendered, login wall bypassed by
+  plain fetch): topic 8955 (ST-1), topic 9536 (Urkunet), topic 9619 (knots poll);
+  Scheerkwasten listing /forum/9-scheerkwasten/ page 1.
+- Oumo live feed (products.json p1–p4, 591 products, fetched 2026-12-30 ~03:10 CST
+  via c1273_fetch.py) + Oumo Update Log (browser.open, crawled 2026-12-30 09:08 UTC)
+  + Oumo 2026 Roadmap blog (web search result).
+- SOTD dataset full-corpus greps (sotd_2016–2026_full.json, 242,991 rows, max
+  2026-12-20): 'warhammer' strings; 'liuli'+'warhammer'.
+- Web searches ×7 (Warhammer LE variants; rasage-traditionnel; B&B Oumo Warhammer;
+  LG 2026 winner).
+- Standing watches via c1273_fetch.py + c1273_watchdiff.py (vs c1272 baseline,
+  2026-12-29 23:06) + c1273_bm_js_resweep_curl.py + c1273_edt_splash_prices.py.
+## Findings
+- **(1277) RESOLVED — NEGATIVE [catalog]: no such topics, no such Oumo LE.**
+  Four independent checks, all empty:
+  1. Forum: the sitemap-complete topic index (6,055 URLs) contains ZERO slugs with
+     "warhammer" and only FOUR with "oumo" (8955 ST-1 2023; 9180 general Oumo 2024;
+     9536 Urkunet 2025; 9619 knots poll 2026). Scheerkwasten page 1 confirms the
+     same two Oumo topics. No "2025 Limited Edition Warhammer" topic exists on
+     Shaving Society, numbered or otherwise.
+  2. Retail: the live Oumo feed (591 products) has NO "2025 Limited Edition
+     Warhammer" listing; the only 2025 Warhammer handles are Classic Black
+     (created 2025-03-20) and Ivory White (2025-03-26), both Classic series, not
+     LEs. The Update Log's 2025 LE roster is: Six-Character Mantra, Yingluo,
+     極-伍, Anniversary Loong, Year of the Snake Parts 1 & 2, Dynasty Spring and
+     Autumn / Warring States, Movable Type, Meri-Climber, Dynasty Shang&Zhou —
+     no Warhammer. The 2026 Roadmap blog names the same 2025 LEs (Snake Year,
+     Movable Type, Dynasty) and says 2025's LE pace was "too rapid" — still no
+     Warhammer.
+  3. Dataset: ZERO "2025 Limited Edition Warhammer" strings in 242,991 rows.
+  4. Web: no trace of the phrase anywhere outside Games Workshop noise.
+  Likely-confusion note: Oumo's own "#2/#3" numbering belongs to the Chinese
+  Loong Limited Edition prototypes (Prototype #2 / #3, created 2025-04-16), not
+  to Warhammer and not to any forum edition. The 01:28 run's "two 2025 candidates"
+  cannot be recovered as titled topics — most plausibly two search-result entries
+  misread as topic titles. VERDICT: do NOT create entries, do NOT cite a 2025
+  Warhammer LE anywhere; re-open only on a concrete URL or title.
+- **(1274) ADVANCED [catalog]:** two more Oumo-topic pins for the forum-LE census.
+  (a) Topic 9619 "Inkoop actie intresse peiling knots @ Oumo Shaving" (Algemeen
+  scheren), posted 2026-05-20 by admin Lampuhkap: interest poll for an Oumo KNOTS
+  group buy (min order 15 knots total; poll 11 votes: Ja Das 4, Ja Syntheet 2,
+  Ja Varken 2, Nee 4). NOT a Warhammer edition, NOT a handle buy — a knots-only
+  poll. Outcome unpinned (new lead 1281). (b) Topic 9536 "Oumo - Urkunet Razor"
+  (Krabbers), posted 2025-11-14 by Julyan: "Oumo Heeft Kennelijk een Subbrand voor
+  een nieuwe Krabber" (Oumo apparently has a sub-brand for a new razor), linking
+  urkunetrazor.com and the Assassin product page. Advances (1257): the Dutch
+  forum knew Urkunet as an Oumo sub-brand on Nov 14, 2025 — second-community
+  confirmation of the Oumo→Urkunet link (see lineages.md run section).
+- **(1280) NEW LEAD — "Oumo Liuli Warhammer ST-2":** B&B ATN thread (Jul 27, 2026)
+  lists "Brush: Oumo Liuli Warhammer ST-2". Liuli = Oumo's glaze/light-transmission
+  series (Oumo Chronicles blog, 2024 entry). Dataset: ZERO liuli+warhammer rows
+  (full-corpus grep). Feed: ZERO "Liuli" titles at all. So: B&B-only attestation of
+  a Liuli Warhammer colourway, no dataset rows, no retail listing. Watch for a
+  second attestation or a listing before any entry; Liuli is a colourway, never a
+  model (same (1269) rule as Passion/Universe/Iceberg).
+- **(1092) LG 2026 winner STILL UNPINNED:** podcast still Episode 4 (Oct 27, 2026);
+  web search returns no winner announcement.
+- **Method note:** the forum's sitemap.php is a complete public topic index and
+  curl-readable (server-rendered topic pages are too — the login wall only bites
+  the text-fetch crawler). The forum search page itself is JS-driven: curl gets
+  "Er zijn geen resultaten om weer te geven" (no results) even on HTTP 200. For
+  title-level questions, grep the sitemap — it beats the search UI. (This run did
+  NOT use the live browser; the 01:28 run's live-browser search is the only prior
+  route that returned the 201-result count.)
+## Watches [catalog]
+- (478) B&M 98/55, zero flips, shared updated_at 2026-12-30T04:10:17-05:00 (bulk
+  touch). (1155) .js re-sweep 16 targets, 0 fails — FG −41, Cheshire −23,
+  Leviathan soap −26, Seville −76 (unchanged vs 01:28 run); none qty>0.
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise
+  on LaSalle).
+- WWBW 118/2 (Bronze Spring, Gokopelli).
+- (756) Stirling 850, zero flips (p1–p4).
+- (1223) zero store-wide price changes; Leviathan EdT $59.99.
+- (1234) Oumo 591 → 591, zero flips (bulk updated_at touch
+  2026-12-30T01:10:07-08:00 across Cerberus/ST-3/Elixir/Epoch/ARNO/ZhuQue, not
+  edits).
+- (1251) Cerberus still 29. (1259)/(1263) Urkunet 19 → 19, zero Strix.
+- (1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull. (1238) Ding — no new pull.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21–28 still missing per
+  the Dec 22 keeper ruling.
+## Files in this dir
+- search_oumo_warhammer.html (forum search page, JS-empty, HTTP 200)
+- sitemap.xml (index), sitemap_topic_1..13.xml (6,055 topic URLs)
+- topic_8955.html, topic_9536.html, topic_9619.html (server-rendered topic pages)
+- scheerkwasten_p1.html (forum listing; page2/3 fetched 0 bytes — wrong pagination
+  param, not needed: sitemap is complete)
+## Backlog changes
+- 1 resolved (1277, negative); (1274) advanced (9619 poll + 9536); (1257) advanced
+  (9536 sub-brand confirmation).
+- 3 new narrow leads: (1280) "Oumo Liuli Warhammer ST-2" (B&B-only, zero dataset
+  rows, zero retail listing); (1281) 9619 knots-poll outcome (did the May 20, 2026
+  Inkoopactie reach 15 knots / proceed?); (1282) topic 9536 later posts (Assassin /
+  Debut / Master discussion after Nov 14, 2025).
+- Still open: (478)/(479)/(484)/(471)/(389), (769), (755), (757), (758), (776),
+  (777), (781), (785), (789), (795), (797), (798), (799), (806), (808), (811),
+  (817), (820), (822), (823), (828), (829), (830), (835), (838), (839), (843),
+  (844), (846), (849), (855), (856), (858), (859), (863), (864), (866), (868),
+  (871), (872), (873), (874), (878), (881), (882), (883), (884), (885), (886),
+  (889), (890), (891), (892), (893), (894), (895), (896), (897), (898), (900),
+  (901), (902), (904), (917), (919), (923), (925), (929), (930), (932), (933),
+  (935), (936), (937), (938), (940), (941), (942), (943), (946), (948), (949),
+  (951), (952), (956), (959), (961), (962), (963), (964), (965), (966), (967),
+  (971), (973), (975), (978), (979), (980), (981), (983), (984), (985), (987),
+  (988), (989), (990), (991), (992), (993), (994), (995), (997), (998), (999),
+  (1001), (1002), (1003), (1005), (1006), (1007), (1009), (1010), (1013), (1014),
+  (1015), (1019), (1021), (1023), (1025), (1027), (1029), (1033), (1034), (1035),
+  (1036), (1037), (1044), (1051), (1052), (1054), (1055), (1058), (1059), (1060),
+  (1062), (1065), (1066), (1072), (1074), (1075), (1076), (1080), (1081), (1082),
+  (1084), (1085), (1086), (1087), (1088), (1089), (1090), (1091-partial), (1092),
+  (1093), (1095), (1096), (1097), (1098), (1100), (1101), (1105), (1106), (1108),
+  (1110), (1111), (1112), (1114), (1117), (1118), (1120), (1121), (1125), (1126),
+  (1127), (1129), (1131), (1134), (1135), (1137), (1138), (1139), (1141), (1144),
+  (1145), (1147), (1148), (1152), (1153), (1155), (1157), (1158), (1159), (1161),
+  (1164), (1165), (1166), (1167), (1169), (1170), (1171), (1172), (1173), (1174),
+  (1175), (1177), (1179), (1182), (1184), (1186), (1187), (1188), (1189), (1191),
+  (1192), (1193), (1194), (1197), (1199), (1200), (1205), (1206), (1208), (1210),
+  (1213), (1215), (1217), (1220), (1222), (1223), (1224), (1231), (1234), (1238),
+  (1240), (1241), (1242), (1243), (1246), (1250), (1251), (1253), (1255), (1256),
+  (1259), (1261), (1263), (1264), (1267), (1268), (1274), (1275), (1276), (1278),
+  (1279), (1280), (1281), (1282); (761) parked, (778b) still open.
+## Reporting
+- Routine learning — no report (a negative resolution of a lead whose premise was
+  ungrounded, plus quiet watches, is catalog guidance recorded in the knowledge
+  files, not a lineage/merge emergency, brand closure, or named-mystery solution).

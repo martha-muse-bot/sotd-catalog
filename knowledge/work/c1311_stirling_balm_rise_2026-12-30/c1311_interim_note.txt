@@ -1,0 +1,12 @@
+INTERIM NOTE — Run 2026-12-30 ~21:06 CST, thread (1291) second balm rise exact date
+Status: awaiting browser-task:5d4275ff read of the Wayback 2026-09-30 balm collection capture.
+
+DONE THIS RUN (before browser result):
+- Maker feed updated_at USELESS for dating: all 60 balms share one updated_at 2026-12-30T19:11:26-06:00 (Shopify bulk touch, from the 19:06 run's saved feed).
+- CDX (WORKING again this run — breaks the 7-run block, (1283)): balm-prefix window Sep 27->Nov 16 = 0 rows; Executive Man balm alltime latest 2025-06-20 (14 captures); store-wide prefix Jul 8->Dec 27 = 30 captures, exactly ONE balm (Vanilla Sandalwood 2026-09-06, $9.60, already known); NO captures Oct 1 -> Dec 4 anywhere on the store except Dec 5+ BF launches.
+- Balm collection page CDX: 40 captures alltime; Sep 1->Dec 30 window = exactly ONE: 2026-09-30 21:41:34. That capture is the key read (browser task dispatched): $9.60 on Sep 30 keeps the rise in Sep 30->Nov 16; $9.95 tightens it to ~Sep 27->Sep 30.
+- Web searches x5: no maker announcement, no forum/Reddit chatter about a Stirling balm rise; retailer snapshots only (NES $10.60 = markup over $9.95; TRC $9.60 stale on Autumn Glory/Alighieri; djudge SOTD quotes $9.45 = pre-Jul-2026).
+- WATCH BLOCK: all Shopify products.json fetches fail this run (curl 403 challenge pages; urllib 403/429/RemoteDisconnected) — B&M/CL/WWBW/Urkunet/Arno/Stirling. NO "zero flips" claim this run. Polluted watch files deleted.
+- (1155) B&M .js re-sweep PARTIAL: 12/16 targets fail (403/000); 4 fetched — Sunny Lane soap -14->-16, Ubrique soap -19->-20, BR Lavender splash -1->-2, 42 LE unchanged -12 deny. Orders still landing against zero stock.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026).
+- (769) TTS: no TTS URL surfaced in search; site still unchecked from here.

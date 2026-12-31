@@ -1,0 +1,132 @@
+# Evidence note — Run 2026-12-30 ~13:06 CST — (1286)/(1241) Carry's two other companies; ARNO brand resolved
+
+Thread pulled: backlog (1286)/(1241) — OUMO Team Introduction: "Carry is the founder of two
+other companies" (names unpinned). The Arno brand named on the same page (Master Xing
+supports "production and craft integration for the Arno brand") was the investigation route.
+
+## Sources (live 2026-12-30 ~13:06-13:15 CST)
+- OUMO Team Introduction page, read verbatim via browser.open (crawled 2026-12-30 19:07 UTC):
+  https://oumoshavingbrush.com/pages/team-introduction — 71 lines. Signed "— Jackie".
+  Carry: "It is also worth noting that Carry is the founder of two other companies, which has
+  somewhat reduced his focus on OUMO in recent years." Xing: "Another important role Xing plays
+  is supporting the production and craft integration for the Arno brand, introducing some of
+  OUMO's techniques into the Arno product line." Zihan: "recently taken on an important role in
+  the Urkunet razor department". Carry: innovator of the 'Glaze' and 'Foil Gilding' techniques;
+  early knots M-3/4, T-1/2/3, E-1/2, "Origin" series personally tuned/crafted by Carry.
+- ARNO About page ("ARNO History"), read verbatim via browser.open (crawled 2026-12-30 19:07 UTC):
+  https://arnoshavingbrush.com/pages/about-arno — 57 lines. Signed "ABBY". Full text captured
+  in quotes below.
+- Web searches x3: "OUMO shaving brush founder Carry other companies"; "Arno shaving brush
+  brand OUMO"; "ARNO shaving brush Abby Sun Nuo OUMO cousin Carry".
+- ARNO products.json via browser.open (crawled 2026-12-30 19:10 UTC), 6,325 lines:
+  https://arnoshavingbrush.com/products.json?limit=250 — verified via browser.find: "Scarab"
+  (19 matches), "Class A" (4 matches). First products: Fangcun Mountain-013 (created
+  2026-12-21, published 2026-12-28, $40, "Every Friday" tag); ARNOxOUMO Glaze Silvery Chubby
+  08 (created 2026-12-10, published 2026-12-27, $60); Arno Lighthouse #32 Resin (created
+  2026-12-21, $40, "new product color scheme from oumo", Lighthouse launched 2024);
+  Arno Scarab #015 Resin (created 2026-12-15, published 2026-12-17, $45); Scarab #9 Resin
+  (created 2026-10-28, $40); Arno Artisan ironwood-Scarab #001 (created 2026-09-18, $52);
+  Scarab #4 Resin (created 2026-06-10, $40); Class A-5 Finest two band knot NEW; Class A-4
+  Finest two band knot (created 2022-08-05, 24-30mm, SHD+, up to $147.21). All products share
+  updated_at 2026-12-30T11:10:49-08:00 (Shopify bulk touch, not edits).
+- Dataset census c1294_arno_census.py/.txt (full corpus sotd_2016-2026_full.json, 242,991 rows,
+  max 2026-12-20): brush-field "Arno" = 84 rows / 4 authors (sandstorm99 59, ChrisVanMeer 17,
+  igord 6, plokumoner 2), years 2022 (15), 2023 (4), 2024 (1), 2025 (13), 2026 (51).
+  Strings: "Arno Badger 26mm" x47; "Arno Brush - Special Version Titanium Carved Van Gogh
+  Starry Sky Class A-2 - 28mm Fan (Finest Badger)" x17; "Arno Badger brush 24mm" x11;
+  "Arno Scarab" x4; "Arno Shaving - Forbidden City #7" x2; "Arno Clock - Ti, ST-2" x2;
+  "Arno 24mm Manchuria-L 2-band badger" x1. One other-field hit = false positive (Battle of
+  Arno, WWII note, fuckchalzone 2019-06-06).
+- Catalog check: catalog/catalog_merged/brush.json has SIX Arno entries, none verified:
+  arno-24mm-manchuria-l-2-band-badger (unverified), arno-badger-26mm (corroborated),
+  arno-badger-brush-24mm (corroborated), arno-brush-special-version-titanium-carved-van-gogh-
+  starry-sky-class-a-2-28mm-fa (unverified, brand "Arno Brush"), arno-clock-ti-st-2
+  (unverified), arno-shaving-forbidden-city-7 (unverified). "Arno Scarab" (4 rows) has NO
+  entry — gap flagged. (The 7th grep hit "sbs-tarnov-w-tns-v8-tip-28mm" is a false positive:
+  "arno" inside "Tarnov".)
+
+## ARNO About page — verbatim quotes (maker-side primary)
+- "I am ABBY. I am a girl and the owner of ARNO."
+- "I grew up in a factory because at that time the factory was with our family. We lived in
+  the house on the left, and the house on the right was the production factory."
+- "we are a family business and my father is the director of the factory. My mother is the
+  workshop director, responsible for imparting skills to workers and supervising production."
+- "After graduating from university, I went to work in my cousin's company, and shaving tools
+  is also one of the business projects of my cousin's company. He took me into this familiar
+  and unfamiliar field."
+- "So, in 2020, I founded ARNO. The name of ARNO is derived from my name. I am Sun Nuo. When
+  I was young, many people called me arno, so it is logical that ARNO has become the brand name."
+- "With Miya joining the team, we began to innovate and improve in a real sense. Miya is a
+  general in my cousin's company. Miya has nearly 10 years of work experience."
+- "Finally, in May 2021, our first top shaving brush knot that truly belongs to ARNO, Class A
+  finest two band, was born. Unfortunately, Class A can only be supplied to the domestic market
+  because of its scarce production. ... we officially opened the international market in
+  November 2021!"
+
+## Community sources on the OUMO-Arno link (secondary, verbatim)
+- Damn Fine Shave, "Is one-band badger upon us?" (pid 455106): "I think Oumo is somehow
+  affiliated with Arno, they both talk about working in what used to be a brush making factory
+  for 30 years and have similar marketing design" + "ARNO is affiliated with Oumo, afaik it's
+  led by the daughter of the owner or owners of Oumo. It's not a factory on it's own though.
+  See here: https://arnoshavingbrush.com/pages/about-arno" — the "daughter of the Oumo owner"
+  claim is CONTRADICTED by Abby's own page (she worked in her COUSIN's company; her father is
+  the factory director, not named as OUMO's owner). Do not cite the daughter claim.
+- B&B 679578 "3 weeks with the Oumo ST-2": "It is an Arno brush handle, looks like the Minguo
+  shape" + "Oumo like Arno measures knot size at the glue base, that's why the size at the exit
+  of the handle will be 2-3mm more" + "I have a 26mm 2-band badger in fan shape from Arno".
+- B&B 686955 "Help me choose my first badger brush": "In terms of the best value for money,
+  I'd recommend the Silvertip knots from Arno or OUMO."
+- ARNO store sells OUMO knots directly: "Tyrant T-11 finest two band badger handtied
+  knot---From OUMO'badger" ($102.32, sold out) and "Super Fiber-ST-2 / ST-3 shaving brush knot
+  from OUMO" (linked from ARNO handle body copy); ARNOxOUMO joint handles (Narwhal brass
+  collab, published 2025-07-29; Glaze Silvery Chubby 08).
+
+## Verdicts
+- ARNO = real, separate, maker-attested Chinese brush brand (arnoshavingbrush.com), founded
+  2020 by Abby Sun Nuo; own Class A finest two-band knot line (May 2021; A-1..A-5 at least);
+  handles: Scarab, Minguo, Lighthouse (2024), Chubby, Fangcun Mountain, Forbidden City,
+  Clock (Ti); weekly "Every Friday" drops; sells OUMO knots (ST-2/ST-3/Tyrant) and co-brands
+  ARNOxOUMO Glaze handles. OUMO affiliation = family-factory background + craft integration
+  (OUMO Team page) + knot supply + collabs — NOT a subsidiary; ARNO has its own storefront,
+  owner, and knot line. Catalog: 6 brush entries exist (0 verified) + Scarab gap; maker site
+  is now the primary-evidence route to promote them.
+- (1286)/(1241) NARROWED, NOT resolved: Arno is NOT one of Carry's two other companies — it
+  was founded by Abby (Sun Nuo) in 2020. The cousin in Abby's account is UNNAMED; Carry is the
+  plausible candidate (male cousin, shaving-tools company, shared family-factory background)
+  but NOT established — do not assert it. Urkunet is a "department" per the Team page, so it
+  is not clearly a separate company either. The two companies remain unpinned; candidates:
+  Urkunet (if separately incorporated) + one unknown. New leads (1294)-(1300) in backlog.md.
+- New names: "Jackie" (signs the OUMO Team Introduction — role unpinned, lead); "Miya"
+  (Arno team, "a general in my cousin's company", ~10 years experience — lead).
+
+## Watches — SHOPIFY/CLOUDFLARE BLOCK this run (no flips claimed)
+- c1294_fetch.py (curl, 3-attempt watch fetches) + c1294_urllib_fetch.py both failed across
+  ALL Shopify storefronts from this sandbox: Oumo products.json 403 (Cloudflare "Verifying
+  your connection..." challenge page), B&M 403, CL 403 then RemoteDisconnected, WWBW 403/000,
+  Stirling 403/000 + one 429, Arno 403. Urkunet (urkunetrazor.com/products.json via urllib)
+  WORKED: 19 products, zero Strix — the only successful watch fetch. The text-fetch crawler
+  (browser.open) still reads the same stores fine (Team page, ARNO about + products.json all
+  crawled 2026-12-30 19:07-19:10 UTC), so this is a sandbox-egress IP reputation event, not
+  store downtime. Do NOT record any watch as "zero flips" this run — the feeds were unreadable.
+  Next run: retry curl; if still blocked, use the crawler for counts.
+- (1283) CDX re-probe: HTTP 429 "suspected abusive bot traffic" (2 queries, both 429) — fourth
+  consecutive blocked run (Dec 29 21:06 empty-reply, Dec 30 05:06/07:06/09:06 exit 52, now
+  429). Wayback is flagging this egress too. No negative recorded.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026); web search
+  returns no winner announcement.
+- (1290) Ding cull watch: UNCHECKED this run (Oumo feed unreadable). (1288) Assassin
+  materials: Urkunet feed is 19 products (unchanged count) but the materials check needs the
+  Assassin listing body — not re-verified; count-only. (1289) Eggnog: unchecked (Stirling
+  feed unreadable). (478)/(e)/WWBW/(756)/(1155)/(1223)/(1234)/(1251)/(1263): all unchecked.
+- Dataset: no new pull (242,991 rows, max 2026-12-20). Dec 21-28 still missing per Dec 22
+  keeper ruling.
+
+## Files in this directory
+- c1294_arno_census.py / .txt — brush-field + other-field "Arno" census (84 rows / 4 authors).
+- c1294_fetch.py / .txt — curl fetch attempt (all Shopify 403/000; Urkunet 19 OK).
+- c1294_urllib_fetch.py / .txt — urllib retry (same blocks; Stirling 429).
+- c1294_cdx_liuli.json / c1294_cdx_arno.json — CDX 429 bodies (2 queries).
+- oumo_products_p1-4.json — Cloudflare challenge HTML, not feeds (kept as block evidence).
+- urkunet_products.json — live Urkunet feed, 19 products (2026-12-30 ~13:10 CST).
+- watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1-4.json — challenge
+  HTML / empty (block evidence, NOT baselines — do not diff against these).

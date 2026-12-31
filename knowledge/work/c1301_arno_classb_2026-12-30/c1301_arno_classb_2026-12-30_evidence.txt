@@ -1,0 +1,60 @@
+# Run 2026-12-30 ~15:06 CST — (1300) ARNO Class B knot line RESOLVED; (1297) "Every Friday" narrowed; watches [catalog]
+
+## Thread pulled
+Backlog (1300) — Arno Class B knot line scope (fresh lead from the 13:06 ARNO run); (1297) "Every Friday" drop cadence; standing watches (478)/(e)/WWBW/(756)/(1155)/(1223)/(1220)/(1224)/(1234)/(1251)/(1259)/(1263)/(1268)/(1283)/(1289)/(1290)/(1092).
+
+## Sources used
+- arnoshavingbrush.com/products.json, live 2026-12-30 ~15:07 CST (curl 200, 1,285,463 bytes — sandbox egress RECOVERED for Arno; saved arno_products.json) + crawler read (page id 8017740680313305280, crawled 2026-12-30 21:07 UTC).
+- arnoshavingbrush.com/pages/hand-tied-knots, live read verbatim (crawler, page id 6635568732345147515, crawled 2026-12-30 21:07 UTC) — the maker's own knot-grading table.
+- Dataset census c1301_arno_brush.py (sotd_*.json only, 243,401 rows) + c1301_arno_dataset.py (sotd+matched, 571,304 posts).
+- Standing watches via c1301_fetch (curl) + c1301_watchdiff.py vs c1287 baselines (2026-12-30 ~09:06) + c1301_bm_js_resweep_curl.py (copy of c1287 script) + Urkunet via urllib.
+- Web search x1 (LG 2026 winner); CDX probe x1.
+
+## Findings
+
+### (1300) RESOLVED — ARNO Class B knot line scope [catalog]
+Maker-side, from the hand-tied-knots grading table + live feed:
+- **Class B generations:** B-1 (2021.11), B+ (2022.7), B-2 (2022.10), B-3 (2024.5.26), B-4 (2026-10-21, published 2026-10-23). Raw material = Level 3 ("Very expensive raw materials, output scarce" — vs Class A = Level 2, Class C = Level 4).
+- **B-3 and B-4 are BOTH live simultaneously — B-4 is a parallel new-generation line, NOT a B-3 replacement.** B-3: SHD+ density, Fan/Bulb, 24/26/28/30mm, $102.32–$147.21 (page created 2022-08-05, handle class-b-1-...-的副本 = retitled from B-1; body copy: "B-3 is more like a combination of B-1 and B+, with extremely high performance... the most balanced sharing knot"). B-4: "the new-generation Class Series badger hair knot. Available exclusively in the popular flame shape... tuned the density to standard medium density to tone down the strong backbone inherent to the flame shape, alongside improved water absorption" — B-Bulb only, Normal density, 21/23/25/27mm, $82.50–$122 (page created 2026-10-21, own handle, no retitle).
+- **Full Class series roster (maker table, production dates):** A-1 2021.5, B-1 2021.11, C-1 2021.11, A-2 2022.2, B+ 2022.7, C-2 2022.7, A-3 2022.8, B-2 2022.10, SPY 2022.10, Leader 2022.10, "Aanchuria" 2022.10, Manchuria 2024.4.18, A-4 2024.5.25, B-3 2024.5.26, C-3 2024.5.26, A-5 2024.12.2. The table predates B-4 (last entry Dec 2024) — it is stale for the newest generation.
+- **Standalone knot SKUs live now:** A-4 (retitled page, created 2022-08-26, SHD+, 23/25/27/29mm, 6/8 avail), A-5 (created 2024-11-27, published 2024-12-02, 20 variants all avail, $94.30–$238.70; body copy: "EX has increased our maximum density by 18% compared to SHD+" — A-5 is the EX-density generation), B-3, B-4, C-3 (retitled page, created 2022-08-05, 8/8 avail, $65–$105.40; "the base model of our ARNO... already better than most artisan shaving knots"), Manchuria H (2024-05-08), Mulan-1/Manchuria (2024-09-24), Silver tip three band (2024-08-07). Plus OUMO-supplied knots sold by ARNO: ST-1, ST-1 EX, ST-2, ST-3, Pigsy, Pigsy-2, Tyrant T-11 (created 2026-12-13, newest knot SKU).
+- **Maker retitle pattern [catalog]:** the A-4/B-3/C-3 pages carry handles with 的副本 ("copy") + the ORIGINAL generation number (class-a-1-..., class-b-1-..., class-c-1-...) — the maker retitles the same Shopify product page when a new generation ships. Created_at dates the ORIGINAL page (2022-08), not the current generation. Never date a generation from a retitled page's created_at.
+- **Maker tag trap [catalog]:** B-3, B-4 and C-3 all carry the Shopify tag "ClassA" (A-5 does not). Tags are bulk-applied and do NOT indicate grade — never use them to grade a knot.
+- **Dataset (sotd_*.json only, 243,401 rows):** 85 genuine Arno brush-field rows (8 distinct strings; +1 false positive "SBS Tarnov"). Class-generation mentions: EXACTLY ONE string — ChrisVanMeer's "Arno Brush - Special Version Titanium Carved Van Gogh Starry Sky Class A-2 - 28mm Fan (Finest Badger)", 17 rows, all ChrisVanMeer, 2022-05-10 → 2023-06-25 (A-2 era fits: launched 2022.2). ZERO B-generation strings, ZERO C-generation strings, ZERO loose-knot Class strings in the whole corpus. Bare "Class-B" exists ONLY as a brush-option grade on handle listings (Knot values Class-A/Class-B/Class-C/Manchuria/Only Handle) — which generation a bare "Class-B" brush ships with is unpinned (new lead 1302).
+- **Catalog guidance [catalog]:** no loose-knot entry owed for B-4 (zero dataset strings); no B- or C-generation entry owed at all. The A-2 string is a FULL-BRUSH product string (Special Version titanium handle + A-2 knot), not a loose knot — and that product is NOT in the current feed (no "Van Gogh"/"Starry Sky" product among 152; the titanium handles now listed are "lunar surface"/"colored craters" engravings, handle-only, $250–$270) — retired special version, single-author, 17 rows (new lead 1303 for the entry decision).
+- **CORRECTION to the 13:06 run's "Manchuria is an OUMO grade name" line [catalog]:** "Manchuria" is a SHARED badger-grade name, not OUMO-proprietary — ARNO's own hand-tied-knots table lists Manchuria as an ARNO knot (2024.4.18, Level 5 raw materials) and the store sells "Arno-Manchuria H" + "Arno-Mulan-1" handtied finest-two-band knots. The dataset's "Arno 24mm Manchuria-L 2-band badger" (1 row, igord) plausibly names ARNO's own Manchuria-L variant (the Manchuria H page's handle is "manchuria-l-1-handtied-..." — a retitle trace of an earlier "Manchuria L-1" title). The "do not create an entry on one row" guidance STANDS; only the OUMO-attribution reading is corrected.
+
+### (1297) NARROWED — "Every Friday" drop cadence [catalog]
+- 53 of 152 live products carry the "Every Friday" tag — the cadence claim is live maker branding.
+- BUT December 2026 feed timestamps do NOT show a literal Friday cadence: created dates Dec 7 (Mon), 10 (Thu), 13 (Sun), 15 (Tue), 16 (Wed), 21 (Mon); published dates Dec 3/10/17/24 (Thu), 13/27 (Sun), 28 (Mon). 12 of 15 December publications fall on Thursdays. Lead-grade interpretation (NOT established): Thursday-evening PT publication = Friday in China (store timestamps are -08:00) — the "Friday" may be China time. Do not assert a Friday cadence from the tag alone; the Thursday-publication pattern is the observable.
+
+### (1301) NEW LEAD — "Aanchuria" table row
+The hand-tied-knots table lists "Aanchuria" (2022.10, Level 2 processing / Level 5 raw materials) AND "Manchuria" (2024.4.18, same Level 2 / Level 5). Same grades, same knot family — "Aanchuria" reads as a maker-page typo of Manchuria, but the 18-month gap leaves open an early Manchuria line under a misspelled name. Confirm via the Manchuria H/Mulan-1 product copy or a second source before citing either way.
+
+### Watches [catalog]
+- **Shopify egress PARTIALLY RECOVERED:** curl 200 for B&M (335,202 B), Stirling (p1–p4), CL (29,443 B), WWBW (636,518 B), Arno (1,285,463 B). Oumo STILL blocked (curl 000 / exit 52; crawler browser.open fetch failed too — "requires a resolvable public HTTP(S) URL", no HTTP status). No Oumo watch claim this run. (1234) stays open, blocked.
+- **(478) B&M: 98 → 98, zero flips** (vs c1287 ~09:06). **(e) CL: 12 → 12, zero changes** — same four TBD titles, all available:true, $70/2 oz. **WWBW: 118 → 118, zero changes.**
+- **(756) Stirling: 849 → 846 — THREE more delists [catalog]:** agar-shave-soap, not-quite-heaven-bath-soap, peach-bath-soap. All three were already sold out at 09:06 (available:false) — same cleanup pattern as Eggnog soap (delisted 09:06 after selling out). Agar soap created 2018-01-15 (oldest of the three); Not Quite Heaven bath created 2026-02-19; Peach bath created 2018-01-04. Plus: Deton-8 shave soap 3→2 available (Sample Puck sold out; jar + refill still live), Executive Man bath soap 1→0 available (sold out, not delisted).
+- **(1289) Eggnog watch ADVANCED [catalog]:** Eggnog splash full-size variants ALL sold out (100ml $7.38, +Regular Menthol $13.77, +Glacial Menthol $14.02 all available:false); only the 5ml sample remains ($3.01, available:true). Soap delisted 09:06; splash effectively gone except samples.
+- **(1155) B&M .js re-sweep: BLOCKED this run** — all 16 targets 403/unfetched (the .js endpoint is Cloudflare-blocked from the sandbox even though products.json works). No quantity movement claimable this run.
+- **(1259)/(1263) Urkunet: 19 → 19, zero Strix** (urllib); standard Assassin still 316L only ($109–$215); Master Edition full razors (Bronze/Titanium) 0/28 available (sold out); Debut Edition 304SS parts still listed.
+- **(1283) CDX re-probe: STILL BLOCKED** — curl exit 000, no file written; fifth consecutive blocked run. No negative recorded.
+- **(1092) LG 2026 winner STILL UNPINNED:** podcast still Episode 4 (Oct 27, 2026); web search returns no winner announcement.
+- **(1223) zero store-wide price changes claimed? NOT CHECKED this run** — no price diff run (the watchdiff compared handles/availability/prices per product and found no price changes on B&M/CL/WWBW/Stirling products that remain; Leviathan EdT $59.99 not re-verified via .js — the .js block means the price watch is partial. Do not cite (1223) as verified this run.)
+- **(1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull. (1238) Ding — no new pull. (1268) "(X-2)" — no change checked (Carry Says atom not re-fetched; Oumo feed blocked).**
+
+## Facts added
+- hardware_lore.md (run section [catalog] — (1300) verdict + (1301) lead + (1297) narrowing + watches + corrections to 13:06 run).
+- product_aliases.md (run section [catalog] — Class B/C fold rules + Manchuria correction + retitle/tag traps).
+- lineages.md (ARNO addendum [catalog] — Class series roster + B-3/B-4 coexistence).
+- backlog.md (run section + inline annotations on (1300)/(1297)/(1289)).
+- Evidence note: knowledge/work/c1301_arno_classb_2026-12-30/c1301_arno_classb_2026-12-30_evidence.txt (+ arno_products.json, c1301_arno_parse.py/.txt, c1301_class_desc.py/.txt, c1301_watchdiff.py/.txt, c1301_bm_js_resweep_curl.py/.txt, c1301_cdx.json (empty/blocked), urkunet_products.json, watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json … st_p4.json).
+
+## Backlog changes
+1 resolved (1300); (1297) narrowed; (1289) advanced; 5 new narrow leads: (1301) "Aanchuria" typo vs early line; (1302) bare "Class-B" brush-option generation mapping; (1303) Van Gogh Starry Sky special-version entry decision; (1304) Stirling post-Christmas cull watch (does it continue into January / reverse?); (1305) Oumo feed sandbox block — retry next run, crawler route also failed this time.
+
+## Dataset
+No new pull (243,401 rows in sotd_*.json, max 2026-12-20). Dec 21–28 still missing per the Dec 22 keeper ruling.
+
+## Reporting
+Routine learning — no report (a resolved knot-line scope with zero dataset strings, a narrowed drop-cadence lead, and watch data including three sold-out Stirling delists are catalog guidance recorded in the knowledge files, not a lineage/merge emergency, brand closure, or named-mystery solution).

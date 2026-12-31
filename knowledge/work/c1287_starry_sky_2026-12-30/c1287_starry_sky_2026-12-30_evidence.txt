@@ -1,0 +1,104 @@
+# Evidence note — Run 2026-12-30 ~09:06 CST
+## (1287) Ding "Starry Sky" delist — RESOLVED (pulled, not relisted); (1283) CDX re-probe still blocked; watches [catalog]
+
+## Thread pulled
+Backlog (1287) — Ding "Starry Sky" handle delist, fresh lead from the 07:06 run ("pulled vs relist?").
+Plus the (1283) CDX re-probe left by the 05:06 run, and the standing watches.
+
+## (1287) RESOLVED — Ding "Starry Sky" is PULLED, not relisted [catalog]
+- Oumo live feed 2026-12-30 ~09:10 CST (oumo_products_p1-3.json, 590 products):
+  NO `ding-starry-sky-shaving-brush-handle` anywhere. Total 590 = same as 07:06,
+  zero adds, zero flips (c1287_watchdiff vs c1281).
+- Identity of the delisted item, pinned from the c1280 feed (05:06, 591 products):
+  `ding-starry-sky-shaving-brush-handle` | "Ding - 'Starry Sky' shaving brush handle"
+  | created 2026-12-22T04:53:30-08:00 | $50.00 | 20 variants (Hole Size 23/24, 25/26,
+  27/28, 29/30mm knot x Coins 1-5) | 12 of 20 available at last sight.
+- The sibling is UNTOUCHED: `compass-starry-sky-shaving-brush-handle` ("Compass -
+  'Starry Sky'", created 2026-12-22T06:02:08-08:00, $50, same 20-variant grid,
+  same 12-of-20 availability pattern) is still listed. The pull was Ding-specific,
+  not a "Starry Sky" name-wide pull.
+- Duplicate-listing hypothesis KILLED by the photo check: the two listings share
+  the variant grid but have DIFFERENT product photos (Ding DSC7384, Compass
+  DSC7436) — two distinct handle-shape listings in the same glaze colourway,
+  not a copy-paste duplicate. The Ding pull is a genuine product pull (or a
+  shape-line cull), not a dedup.
+- Catalog guidance: the Ding Starry Sky WAS a genuine short-lived retail listing
+  (live ~Dec 22-29, sold with stock), but NO entry is owed — the SOTD dataset
+  maxes at 2026-12-20, before the listing existed, so zero dataset strings can
+  attest it. Re-open only if relisted under any handle, or a dataset string
+  appears. Never create a Ding Starry Sky entry on the Dec 22 listing alone.
+- New narrow lead (1290): watch whether other Dec-22 Ding handles get pulled —
+  a second Ding delist would confirm a shape-line cull pattern (14 other Ding
+  handles from the batch remain listed as of this run).
+
+## (1283) CDX re-probe — STILL BLOCKED
+- Both CDX queries retried this run, both curl exit 52 empty reply (HTTP 000,
+  0 bytes): `oumoshavingbrush.com/*liuli*` and
+  `oumoshavingbrush.com/products/*warhammer*` (output=json, limit=20).
+  Same failure as the 05:06 run (empty reply + HTTP 429) and the 07:06 run.
+  No negative recorded; re-probe next run. CDX has been unreachable from this
+  sandbox since Dec 29 ~21:06 (it worked again briefly Dec 29 evening per
+  MEMORY.md, then blocked again).
+
+## (1288) Assassin materials watch — NO CHANGE
+- Urkunet products.json live ~09:10 CST: 19 products, zero Strix/AC hits.
+- Standard 'Assassin' (created 2026-11-17): still 316L only, 6 variants all
+  available, $109-$215. No non-316L standard material yet; the "additional
+  materials will follow" line is still unfulfilled.
+- Dec 23 parts roster unchanged; Master Edition razors (bronze + titanium)
+  still all variants sold out; Debut 2.0mm gap variants still all sold out
+  (1.5/2.5 available).
+
+## (756) Stirling — ONE DELIST: Eggnog shave soap [catalog]
+- Stirling feed 850 -> 849 (st_p1-4.json, 250+250+250+99).
+- `eggnog-shave-soap` ("Eggnog - Shave Soap") is GONE from the feed. Last sight
+  c1281 (07:06): listed with all 3 variants unavailable (sold out) — so this is
+  sold-out -> delisted within ~2h, a seasonal retirement after Christmas, not a
+  restock failure.
+- `eggnog-aftershave-splash` remains listed (1 of 4 variants available).
+- The two other per-page moves are pagination noise, NOT changes:
+  'Ramblin' Man - Conditioner Bar' p2 -> p3; 'Lemongrass - Heel & Palm Balm'
+  p3 -> p4.
+- New narrow lead (1289): Eggnog soap seasonal watch — does it return for
+  Christmas 2027, and does the splash follow it into delist or survive the
+  season? Catalog: the Eggnog soap entry (if verified) now points at a delisted
+  seasonal; validators use Wayback/retailer captures for evidence, not the
+  live store.
+
+## (1092) LG 2026 winner — STILL UNPINNED
+- Web search 2026-12-30 ~09:2x CST: podcast still Episode 4 (Oct 27, 2026);
+  no winner announcement anywhere.
+
+## Standing watches [catalog]
+- (478) B&M 98/55, zero flips, shared updated_at 2026-12-30T10:07:55-05:00
+  (bulk touch). .js re-sweep 16 targets, 0 fails — quantities deepened vs 07:06
+  (Seville -76 -> -77, Sunny Lane soap -2 -> -13, FG -41 -> -45, Waves -17 -> -20,
+  Cheshire -23 -> -24, Spice -28 -> -31, Leviathan soap -26 -> -27, First Snow
+  -30 -> -31, Bay Rum -3 -> -19, package-protection Tier 2 -1671 (same),
+  Tier 3 -1177 -> -1184, Tier 4 -826 (same)); none qty>0. (1223) zero
+  store-wide price changes; Leviathan EdT $59.99.
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available.
+- WWBW 118/2 (Bronze Spring, Gokopelli).
+- (1234) Oumo 590, zero flips (bulk updated_at touch 2026-12-30T07:07:45-08:00,
+  not edits). (1251) Cerberus still 29 (17 Beacon Tower + 12 Sovereign's Staff).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix. (1268) "(X-2)" — no change
+  (Carry Says latest 2026-12-08).
+- (1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull. (1238) Ding — no new
+  pull. (389) not rechecked (CDX down; the only CDX-dependent question pending
+  is (1283), attempted and blocked above).
+
+## Dataset
+No new pull (242,991 rows, max 2026-12-20). Dec 21-28 still missing per the
+Dec 22 keeper ruling.
+
+## Files in this directory
+- c1287_fetch.py / .txt, c1287_watchdiff.py / .txt, c1287_bm_js_resweep_curl.py /
+  .txt, c1287_edt_splash_prices.py / .txt
+- oumo_products_p1.json / p2.json / p3.json (590 products, 2026-12-30)
+- oumo_sitemap.xml, carry_says_atom.xml, update_log_atom.xml (404, pre-existing)
+- urkunet_products.json (19 products)
+- watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json
+  ... st_p4.json
+- cdx_liuli.json / cdx_wh.json — MISSING (curl empty reply; no files written)
+- c1287_starry_sky_2026-12-30_evidence.txt (this file)

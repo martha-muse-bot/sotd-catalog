@@ -1,0 +1,6 @@
+cdx_oumo_warhammer_iceberg_universe.json attempt 1 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_warhammer_iceberg_universe.json attempt 2 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_warhammer_iceberg_universe.json attempt 3 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_warhammer_iceberg_universe.json attempt 4 FAIL RemoteDisconnected('Remote end closed connection without response')
+cdx_oumo_warhammer_iceberg_universe.json FAILED all attempts
+  (no iceberg/universe warhammer URLs captured — or query failed)

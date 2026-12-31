@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verifying your connection...</title>
+
+    <style type="text/css">
+        *{box-sizing:border-box;margin:0;padding:0}html{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}body{padding:0;margin:0;line-height:2.7rem}a{color:#303030;border-bottom:1px solid #303030;text-decoration:none;padding-bottom:1rem;transition:border-color 0.2s ease-in}svg{width:40%}a:hover{border-bottom-color:#A9A9A9}h1{font-weight:400;margin:0 0 1.4rem 0}p{font-size:1.5rem;margin:0}.page{padding:4rem 3.5rem;margin:0;display:flex;min-height:100vh;flex-direction:column}.text-container--main{flex:1;display:flex;align-items:start;margin-bottom:1.6rem;margin:auto}.action{border:1px solid #A9A9A9;padding:1.2rem 2.5rem;border-radius:6px;text-decoration:none;margin-top:1.6rem;display:inline-block;font-size:1.5rem;transition:border-color 0.2s ease-in}.action:hover{border-color:#000}@media all and (min-width:500px){.text-container--main{align-items:start}.page{padding:7.5rem 10.5rem}}
+    </style>
+<meta http-equiv="refresh" content="360"></head>
+
+<body>
+  <div class="page">
+    <div class="text-container text-container--main">
+      <div>
+        <h1 data-i18n="content-title">Your connection needs to be verified before you can proceed</h1>
+        <div class="cf-injected-html"><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script>(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'CnakYpIn1Yx7t2cQFYGGAM0ae5yN8s1WpLhy4LfmvY2Zfw7j-Uq94-5wlHdgAReyIopDuYTBthCab2tb1tjK7gV1VnSAJ1ws0axltrUGAidW1CmFuHcymhYBDtzZORWd',cITimeS: '1798657791',cRay: 'a723575bdd01b249',cTplC:1,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/products.json?limit=250\u0026page=2\u0026__cf_chl_tk=CsazK9BqDSijh0UiMqVFiWcOoL_eyYZUBOzKHsEu4Z75sw9wTAmyawAamNE-Y1qSkvUvRDlK4-2Bnfp-L9DMlx6ex2suWNrLK_tpBGnX0EIB3qNvxK9TmohHvYZtgBo0yz3f1n8UBHxltDgPiO7dA0s54m9cissNi5CTQiNhi3BiCDP5bnL65Y0YJXpz54Ha5Q3OouXd",cvId: '3',cZone: 'oumoshavingbrush.com',fa:"/products.json?limit=250\u0026page=2\u0026__cf_chl_f_tk=CsazK9BqDSijh0UiMqVFiWcOoL_eyYZUBOzKHsEu4Z75sw9wTAmyawAamNE-Y1qSkvUvRDlK4-2Bnfp-L9DMlx6ex2suWNrLK_tpBGnX0EIB3qNvxK9TmohHvYZtgBo0yz3f1n8UBHxltDgPiO7dA0s54m9cissNi5CTQiNhi3BiCDP5bnL65Y0YJXpz54Ha5Q3OouXd",md: 'CkAVjj58uldzpHzIq37i0uHWEUs3k15I71cpv2liZO4uzqKayguj0nYiprTvHkgS51GqgX2-vUnY_eFyhB55uP6aMwt0fWF49G6dlgX4YC7_oc4n1pjiGdGV12gwCOs2_iLweeVTu8UAU3CuJvVKewtkpNnglFlx3OU-LuAB8sPwaZ__BogOPDinXH5NkafH6jtTzij4wI2kH40JeGs5hfj4MY1QZmLYu1YDyFsEmXGOxV73HpV68sKNkgQPEjhKacZOTfZUVeoF-BZL-hAGBL6-Xwb_P1bQRJxd25PdAWOw8ftWRunby92TFmCAqdV9LPAlLIHcQp8Vrgm1wlnHL9_ekTA1BSdlpaYg0NAqrzrJSAyZ1t4jhLzzOiIbsI7BlvemLQRFJ8x5LIYK0gJqvDO-bXqYFyZhD5fN_aSUbSZdx5Es_wVA7pK_FVccoF8uLbOcZ95paszlnkmPIhSEibWBV5rQYw0bX3KfyRULB24HVrLTmNWj__lk2wG8AWJyzVghZESutpGsykRYDc56TlYXTWZkeE5_9GIqfhKHFRXfg3-l8lGl14qnpC4mbNxEMDXzdxNdGS4ATps',mdrd: '',};var a = document.createElement('script');a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a723575bdd01b249';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/products.json?limit=250\u0026page=2\u0026__cf_chl_rt_tk=CsazK9BqDSijh0UiMqVFiWcOoL_eyYZUBOzKHsEu4Z75sw9wTAmyawAamNE-Y1qSkvUvRDlK4-2Bnfp-L9DMlx6ex2suWNrLK_tpBGnX0EIB3qNvxK9TmohHvYZtgBo0yz3f1n8UBHxltDgPiO7dA0s54m9cissNi5CTQiNhi3BiCDP5bnL65Y0YJXpz54Ha5Q3OouXd"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    var t = {
+  "bg": {
+    "content-title": "Връзката �

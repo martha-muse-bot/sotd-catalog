@@ -1,0 +1,6 @@
+fails: 0 targets: 16
+Traceback (most recent call last):
+  File "/home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/c1308_bm_js_resweep_curl.py", line 26, in <module>
+    old = json.load(open(OLD))
+                    ^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1270_warhammer_census_2026-12-29/c1308_bm_js_resweep.json'

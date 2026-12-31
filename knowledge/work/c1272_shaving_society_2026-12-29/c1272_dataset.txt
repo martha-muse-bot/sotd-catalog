@@ -1,0 +1,33 @@
+TOTAL rows: 242991  max thread_date: 2026-12-20
+Shaving Society rows: 21
+  authors: {'ChrisVanMeer': 18, 'cakelorldeath': 1, 'Impressive_Donut114': 1, 'SaintBandicoot': 1}
+  1x brush=Bristle Brushworks w/ Maggard’s SHD
+  1x brush=Declaration Grooming - The Jefferson Matte Unicorn Bone B7 - 28mm Fan (Finest Badger)
+  1x brush=DS Cosmetic Barberpole Silvertip Badger 24mm
+  1x brush=OUMO - Ivory Warhammer - Shaving Society 2023 Edition - 26mm Fan (Synthetic)
+  1x brush=TnS Sparkling Water Skew H5 Hybrid
+  notes-only rows: 15
+    2018-06-10 ChrisVanMeer | rush** - Shavemac - 2018 LE 24mm D01 2-Band Flat Amethyst - Shaving Society (Silvertip Badger)
+    2018-06-17 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE 24mm Fan Jungle Moss - Shaving Society (Silvertip Badger)
+    2018-06-24 ChrisVanMeer | ** - Shavemac - 2018 LE 26mm D01 2-Band Fan Royal Harvest - Shaving Society (Silvertip Badger)
+    2018-07-08 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE 24mm Fan Jungle Moss - Shaving Society (Silvertip Badger)
+    2018-08-07 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE D01 2-Band Amethyst - Shaving Society - 24mm Flat (Silvertip Badger)
+    2018-10-11 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE Jungle Moss - Shaving Society - 24mm Fan (Silvertip Badger)
+    2018-10-28 ChrisVanMeer | Shaving Bowl** - M Keramiek - Shaving Society
+    2018-11-11 ChrisVanMeer | Shaving Bowl** - M Keramiek - Shaving Society
+    2018-11-20 ChrisVanMeer | ing Brush** - Shavemac - 2018 LE D01 2-Band Royal Harvest - Shaving Society - 26mm Fan (Silvertip Badger)
+    2019-01-27 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE D01 2-Band Amethyst - Shaving Society - 24mm Flat (Silvertip Badger)
+    2019-03-14 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE Jungle Moss - Shaving Society - 24mm Fan (Silvertip Badger)
+    2019-04-02 ChrisVanMeer | Shaving Bowl** - M Keramiek - Shaving Society
+    2019-05-19 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE Jungle Moss - Shaving Society - 24mm Fan (Silvertip Badger)
+    2020-04-19 ChrisVanMeer | Shaving Bowl** - M Keramiek - Shaving Society
+    2020-10-01 ChrisVanMeer | Shaving Brush** - Shavemac - 2018 LE Jungle Moss - Shaving Society - 24mm Fan (Silvertip Badger)
+TFS 80th aftershave-field rows: 7
+   2020-01-03 ckisgen | [Barrister and Mann - Vespers - Aftershave](https://trythatsoap.com/collection/1135/?product_type=aftershave)
+   2021-04-03 scribe__ | [Abbate y La Mantia - Laureato - Aftershave](https://trythatsoap.com/collection/1803/?product_type=aftershave)
+   2022-09-15 Sensitive-Jump-3041 | Proraso - Alum Block | Nivea - Men - Herstellend - Aftershave Balm
+   2022-10-13 Sensitive-Jump-3041 | De Vergulde Hand - Alum Block | Nivea - Men - Herstellend - Aftershave Balm
+   2023-04-03 VenkHeerman | Moisturizer, alum block, TOBS Bay Rum aftershave
+   2024-04-08 Environmental-Gap380 | TFS - NASA Marte Aftershave
+   2026-04-15 Gerry7070 | Figaro Monsieur - Tobacco Woods Aftershave.
+TFS 75th aftershave-field rows: 0

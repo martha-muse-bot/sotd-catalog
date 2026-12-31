@@ -1,0 +1,33 @@
+FAIL sunny-lane-aftershave-splash http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL sunny-lane-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL ubrique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL barristers-reserve-lavender-aftershave-splash http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL first-snow-shaving-soap http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL leviathan-eau-de-toilette-30-ml http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL leviathan-aftershave-balm-seasonal http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL savedby-package-protection http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL fougere-gothique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL barristers-reserve-waves-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL cheshire-shaving-soap http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL barristers-reserve-spice-shaving-soap http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL leviathan-shaving-soap-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL seville-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL bay-rum-shaving-soap-essential-oil-fragrance-oil http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+fails: 16 targets: 0
+Traceback (most recent call last):
+  File "/home/hatch/workspace/sotd/knowledge/work/c1314_suzhou_2026-12-31/c1314_bm_js.py", line 26, in <module>
+    old = json.load(open(OLD))
+                    ^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1316_palace_2026-12-31/c1312_bm_js_resweep.json'

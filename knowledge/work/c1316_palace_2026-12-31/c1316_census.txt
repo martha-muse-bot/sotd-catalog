@@ -1,0 +1,3 @@
+rows: 571304
+rows mentioning palace: 195
+Counter({'other-field-only': 195})

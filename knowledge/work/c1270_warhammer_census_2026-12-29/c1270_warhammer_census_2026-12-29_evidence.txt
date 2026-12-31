@@ -1,0 +1,71 @@
+# Evidence note — Run 2026-12-29 ~21:06 CST
+## Thread: (1269) Warhammer handle-shape family census [catalog]
+
+### Sources
+- Oumo live feed `oumoshavingbrush.com/products.json` p1–p4, fetched 2026-12-29 ~21:10 CST (591 products, 0 flips vs c1266 19:06 baseline) — scripts `c1270_fetch.py`, `c1270_warhammer_feed.py` (+ `.txt`, `c1270_warhammer_feed.json`).
+- Dataset census over `~/workspace/sotd/sotd_*_full.json` (11 files, 242,991 rows, max 2026-12-20), brush-field grep for 'warhammer' — `c1270_warhammer_dataset.py` (+ `.txt`, `c1270_warhammer_dataset.json`).
+- Prior knowledge-file entries: hardware_lore.md lines 6171 (Dec 12 handle-model list; Warhammer first 2022-10-07, 177 rows), 7198 (Dec 12 audit correction), 7211 (Passion single-author), 7213 (Universe cross-model colorway), 7324 ((1232) Passion/Warhammer CDX resolution).
+- CDX probe for warhammer-iceberg / warhammer-universe URLs — `c1270_cdx_batch.py` (+ `.txt`): BLOCKED, RemoteDisconnected ×4 (IA down again; proves nothing).
+- Web search ×1: Lather Games 2026 winner — still unpinned (podcast still Episode 4, Oct 27, 2026).
+- Carry Says atom (30 entries, latest 2026-12-08 Suzhou Garden) — no X-2 clarification; (1268) stays open.
+
+### Feed census — 15 Warhammer listings (live feed, 2026-12-29 ~21:10)
+Real handle titles (12):
+- Metal Warhammer - Black General, created 2023-03-08, $39, avail False
+- Metal Warhammer - Defender, created 2023-03-08, $39, avail False
+- Metal Warhammer - Chinese Red, created 2024-01-19, $39, avail False; handle slug is
+  `metal-warhammer-black-general-shaving-brush-handle-的副本` (的副本 = "copy of") — duplicated listing
+- Olive - Warhammer, created 2024-04-17, $60, avail True
+- Desert Ironwood - Warhammer, created 2024-04-17, $60, avail True
+- 2024 Halloween Limited Edition shaving brush - Warhammer, created 2024-10-16, $50, avail True
+- Flagship Limited Edition - Chinese Lacquer - Warhammer - '炎黄图腾', created 2024-11-23, $260, avail True
+- Frosted - Warhammer, created 2024-12-24, $35, avail True; Handle Colors: Noble Black / Chinese Red / Flawless White
+- Warhammer - Classic Black, created 2025-03-20, $45, avail True
+- Warhammer - Ivory White, created 2025-03-26, $45, avail True
+- Warhammer - 'Dusk', created 2026-09-29, $50, avail True
+- Warhammer - 'Bingo', created 2026-09-29, $50, avail True
+Slug fossils (3 ebonite limited-customisation pages, handles contain 'warhammer', titles are NOT Warhammer):
+- `2023-halloween-limited-edition-shaving-brush-ghost-复制` — title 'Ebonite Limited Customisation Shaving Brush Handle-Warhammer' (2024-07-10)
+- `ebonite-limited-handles-custom-page-warhammer` — title '...-Exceed-1' (2024-07-10)
+- `ebonite-limited-handles-custom-page-warhammer-复制` — title '...-Fortress' (2024-07-11)
+Body-copy quirk: the Frosted Warhammer listing's body begins "Fortress was designed by OUMO in March 2023, just li..." — copy-paste body; NOT a Warhammer–Fortress lineage claim.
+No `warhammer-passion` handle in the live feed (delisted; captured 2023-11-28 per (1232)).
+No `warhammer-universe` or `warhammer-iceberg` handle in the live feed.
+
+### Dataset census — 178 Warhammer brush rows, 17 distinct strings, ALL single-author
+- Passion: 109 rows, 1 author (Environmental-Gap380), 2022-10-07 → 2026-11-29; 'oumo passion warhammer 29mm 5th anniversary fan' ×95 + 8 variants. First row 2022-10-07: 'oumo warhammer passion 29mm fan 5th anniversary special edition'.
+- Universe: 43 rows, 1 author (nofun), 2026-05-03 → 2026-12-13; 'oumo warhammer universe st-2'.
+- Iceberg: 18 rows, 1 author (gcgallant), 2023-03-22 → 2026-07-04; 'oumo warhammer iceberg 27mm meri-2'.
+- Ivory White: 3 rows, Key_Sock4870, 2025-08/09; C&H v27 Fanchurian knot set in an Oumo Warhammer Ivory White handle (frankenbrush/handle reuse).
+- Frosted White: 2 rows, Key_Sock4870, 2025-08; C&H v28 Fanchurian in a Warhammer Frosted handle = Flawless White color choice.
+- BOTI NC: 2 rows, Crossan1983, 2023-04-12 + 2025-06-07; Warhammer handle with BOTI NC knot (frankenbrush).
+- 'Shaving Society 2023 edition' ivory: 1 row, ChrisVanMeer, 2023-11-26; 'oumo - ivory warhammer - shaving society 2023 edition - 26mm fan (synthetic)'.
+- Zero bare-'Warhammer' strings. Zero multi-author colourways.
+- 170 of 178 rows (96%) name the three delisted colourways (Passion/Universe/Iceberg); the 12 live-feed colourways have ~0 dataset rows (Ivory White 3 + Frosted 2 only via handle reuse).
+
+### Verdicts
+- (1269) RESOLVED: Warhammer is a maker-established handle SHAPE line (15 live listings 2023-03-08 → 2026-09-29 + 3 delisted colourways attested only in the dataset). NO colourway-level handle entries warranted — zero colourways pass the multi-owner rule; the shape line is the entry unit (P-26 model treatment), colourways as attributes. Fold rules: 'oumo warhammer frosted white' → Frosted Warhammer, Flawless White color choice; 'oumo warhammer iceberg ...' → Warhammer handle, Iceberg colourway (dataset-only, delisted/never-listed unpinned — CDX blocked); 'oumo warhammer universe st-2' → Warhammer handle, Universe colourway + ST-2 knot (Universe is a cross-model resin colourway, never a model — see (1229) resolution).
+- CORRECTION to (1232): "NO 2022-dated evidence anywhere / Do not cite 2022 for any Warhammer handle" holds ONLY for Wayback captures (earliest capture 2023-11-28 = the store's early coverage floor). The dataset first-attests a Warhammer handle 2022-10-07 (Passion 5th Anniversary), and the maker-side 5th Anniversary knot listing was created 2022-04-18. Cite 2022-10-07 as dataset first-attestation, never as a maker-listing date. Row count 177 → 178 (one additional row vs the Dec 12 census).
+
+### New leads
+- (1270) "Shaving Society 2023 edition" ivory Warhammer (ChrisVanMeer 2023-11-26, 1 row) — whose edition? Retailer/community group buy?
+- (1271) CDX re-probe: `warhammer-iceberg` / `warhammer-universe` product URLs when IA recovers (blocked this run, RemoteDisconnected ×4).
+
+### Watches (all [catalog])
+- (478) B&M 98/55, zero flips, shared updated_at 2026-12-29T22:07:34-05:00 (another Shopify bulk touch).
+- (e) CL 12, same four TBD titles. WWBW 118/2 (Bronze Spring, Gokopelli). (756) Stirling 850, zero flips.
+- (1155) B&M .js re-sweep, 16 targets, 0 fails — deltas vs 19:06: Seville soap −73→−75, Spice −29→−30, Cheshire −21→−22, Waves −18→−19, Bay Rum −17→−18, Sunny Lane soap −11→−12, package-protection Tier 2 −1663→−1670, Tier 4 −822→−825; all else SAME; none qty>0.
+- (1223) zero store-wide price changes (0 variant price changes); Leviathan EdT $59.99 (~43h on).
+- (1220) rush still trickling (~1 order per product per ~2h window).
+- (1224) orderable-zero-stock count NOT recounted (16-target sweep only — do not cite 14 as current).
+- (1234) Oumo feed 591 → 591, zero churn, zero flips. Compass-Glaze 'Universe' Hybrid STILL listed (created 2026-04-09, avail False) — the Ocean delist has not spread to Universe this window.
+- (1251) Cerberus still 29 listings. (1259)/(1263) Urkunet 19 → 19, zero Strix. (1231)/(1240)/(1243)/(1250)/(1253) no new dataset pull. (1238) Ding — no new pull.
+- (1268) "(X-2)" suffix: no new Carry Says post since Dec 8; no maker clarification.
+- (1092) LG 2026 winner still unpinned (podcast still Episode 4, Oct 27, 2026).
+
+### Files in this run dir
+c1270_fetch.py/.txt, c1270_watchdiff.py/.txt, c1270_bm_js_resweep_curl.py/.txt/.json,
+c1270_edt_splash_prices.py/.txt, c1270_warhammer_feed.py/.txt, c1270_warhammer_feed.json,
+c1270_warhammer_dataset.py/.txt, c1270_warhammer_dataset.json, c1270_cdx_batch.py/.txt,
+oumo_products_p1..p4.json, oumo_sitemap.xml, carry_says_atom.xml, update_log_atom.xml (404, 0 bytes — pre-existing),
+urkunet_products.json, watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json … st_p4.json.

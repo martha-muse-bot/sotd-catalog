@@ -1,0 +1,25 @@
+== B&M: 98 -> 98 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-31T02:07:21-05:00']
+== CL: 12 -> 12 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-31T01:07:23-06:00']
+== WWBW: 118 -> 118 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-31T00:07:24-07:00']
+== Stirling: 846 -> 846 products
+  added: []
+  removed: []
+  CHANGED: brutish-bath-soap | old: ('Brutish - Bath Soap', 1, 1, ['4.35']) | new: ('Brutish - Bath Soap', 0, 1, ['4.35'])
+  distinct updated_at: 4 ['2026-12-31T01:07:29-06:00', '2026-12-31T01:07:31-06:00']
+== Urkunet: 19 -> 19 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T23:07:26-08:00']
+== Arno: 152 -> 152 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T23:07:27-08:00']

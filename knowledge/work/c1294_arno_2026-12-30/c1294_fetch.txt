@@ -1,0 +1,44 @@
+oumo_products_p1.json: HTTP 403 11080 bytes
+  page 1: PARSE FAIL Expecting value: line 1 column 1 (char 0)
+oumo_products_p2.json: HTTP 403 4260 bytes
+  page 2: PARSE FAIL Expecting value: line 1 column 1 (char 0)
+oumo_products_p3.json: HTTP 403 4292 bytes
+  page 3: PARSE FAIL Expecting value: line 1 column 1 (char 0)
+oumo_products_p4.json: HTTP 403 11072 bytes
+  page 4: PARSE FAIL Expecting value: line 1 column 1 (char 0)
+OUMO TOTAL: 0 products
+oumo_sitemap.xml: HTTP 403 4275 bytes
+carry_says_atom.xml: HTTP 403 11019 bytes
+update_log_atom.xml: HTTP 403 11017 bytes
+urkunet_products.json: 19 products
+  Strix/AC scan done (none printed = zero)
+bm_products.json attempt 1: HTTP 403 json=False n=?
+bm_products.json attempt 2: HTTP 403 json=False n=?
+bm_products.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/bm_products.json
+cl_products.json attempt 1: HTTP 403 json=False n=?
+cl_products.json attempt 2: HTTP 403 json=False n=?
+cl_products.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/cl_products.json
+wwbw_products.json attempt 1: HTTP 000 json=False n=?
+wwbw_products.json attempt 2: HTTP 403 json=False n=?
+wwbw_products.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/wwbw_products.json
+st_p1.json attempt 1: HTTP 403 json=False n=?
+st_p1.json attempt 2: HTTP 403 json=False n=?
+st_p1.json attempt 3: HTTP 000 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/st_p1.json
+st_p2.json attempt 1: HTTP 403 json=False n=?
+st_p2.json attempt 2: HTTP 403 json=False n=?
+st_p2.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/st_p2.json
+st_p3.json attempt 1: HTTP 403 json=False n=?
+st_p3.json attempt 2: HTTP 000 json=False n=?
+st_p3.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/st_p3.json
+st_p4.json attempt 1: HTTP 000 json=False n=?
+st_p4.json attempt 2: HTTP 403 json=False n=?
+st_p4.json attempt 3: HTTP 403 json=False n=?
+FAILED: /home/hatch/workspace/sotd/knowledge/work/c1294_arno_2026-12-30/watches/st_p4.json
+arno_products.json: HTTP 000 0 bytes
+ARNO PARSE FAIL Expecting value: line 1 column 1 (char 0)

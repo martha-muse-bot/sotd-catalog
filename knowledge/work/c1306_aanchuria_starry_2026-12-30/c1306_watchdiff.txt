@@ -1,0 +1,17 @@
+== B&M: 98 -> 98 products
+  added: []
+  removed: []
+== CL: 12 -> 12 products
+  added: []
+  removed: []
+== WWBW: 118 -> 118 products
+  added: []
+  removed: []
+== Stirling: 846 -> 846 products
+  added: []
+  removed: []
+  CHANGED: barbershop-shave-soap | old: ('Barbershop - Shave Soap', 2, 3, ['11.95', '14.95', '4.50']) | new: ('Barbershop - Shave Soap', 3, 3, ['11.95', '14.95', '4.50'])
+  CHANGED: executive-man-bath-soap | old: ('Executive Man - Bath Soap', 0, 1, ['5.35']) | new: ('Executive Man - Bath Soap', 1, 1, ['5.35'])
+  CHANGED: ozark-mountain-body-lotion | old: ('Ozark Mountain - Body Lotion', 0, 1, ['9.95']) | new: ('Ozark Mountain - Body Lotion', 1, 1, ['9.95'])
+  CHANGED: ramblin-man-shave-soap | old: ("Ramblin' Man - Shave Soap", 2, 3, ['11.95', '14.95', '4.50']) | new: ("Ramblin' Man - Shave Soap", 3, 3, ['11.95', '14.95', '4.50'])
+  CHANGED: ski-lodge-wax-melt | old: ('Ski Lodge - Wax Melt', 0, 1, ['4.95']) | new: ('Ski Lodge - Wax Melt', 1, 1, ['4.95'])

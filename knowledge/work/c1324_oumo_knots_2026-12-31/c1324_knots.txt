@@ -1,0 +1,176 @@
+total alt products: 531
+
+== standalone knot listings (title has 'knot') ==
+- 'Vintage Badger Shaving Brush Knot' | created 2026-12-29T18:35:59-08:00 | published 2026-12-31T06:59:12-08:00 | price 112.56 | variants 4 avail 4 | tags []
+- 'Golden Tip (X-2) Shaving brush knot' | created 2026-12-24T00:32:34-08:00 | published 2026-12-24T07:04:30-08:00 | price 52.40 | variants 8 avail 8 | tags []
+- 'Silk-3 shaving brush knot' | created 2026-12-24T00:10:17-08:00 | published 2026-12-24T07:04:28-08:00 | price 49.60 | variants 8 avail 8 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- 'Manchuria M-10 finest two band badger handtied knot' | created 2026-11-11T00:52:20-08:00 | published 2026-11-11T06:58:12-08:00 | price 40.25 | variants 8 avail 8 | tags ['2026.11.11 knots', 'handtied knot']
+- 'Tyrant T-11 finest two band badger handtied knot' | created 2026-11-11T00:30:12-08:00 | published 2026-11-11T06:58:03-08:00 | price 102.32 | variants 8 avail 8 | tags ['2026.11.11 knots', 'handtied knot']
+- 'Emperor E-7 shaving brush knot' | created 2026-11-11T00:21:47-08:00 | published 2026-11-11T06:58:00-08:00 | price 87.20 | variants 8 avail 8 | tags ['2026.11.11 knots', 'handtied knot']
+- 'Super Fiber ST-3 shaving brush knot' | created 2026-07-24T00:38:40-07:00 | published 2026-07-27T07:59:47-07:00 | price 25.00 | variants 16 avail 14 | tags []
+- '“Pigsy - 2” luxurious Bristle knot' | created 2026-05-26T01:45:20-07:00 | published 2026-05-27T06:14:06-07:00 | price 20.70 | variants 8 avail 8 | tags ['handtied knot']
+- 'Epoch-2 two band badger handtied knot' | created 2026-04-14T01:30:23-07:00 | published 2026-04-17T07:58:27-07:00 | price 157.50 | variants 3 avail 0 | tags ['9th knots']
+- 'Emperor E-6 shaving brush knot' | created 2026-04-14T01:16:00-07:00 | published 2026-04-17T07:58:26-07:00 | price 87.20 | variants 8 avail 7 | tags ['9th knots', 'handtied knot']
+- 'Tyrant T-10 finest two band badger handtied knot' | created 2025-12-22T00:41:31-08:00 | published 2025-12-24T06:59:57-08:00 | price 102.32 | variants 8 avail 3 | tags ['handtied knot']
+- 'Manchuria M-9 finest two band badger handtied knot' | created 2025-12-22T00:40:25-08:00 | published 2025-12-24T06:59:56-08:00 | price 40.25 | variants 8 avail 2 | tags ['handtied knot']
+- 'Elixir-1 Finest Two-band shaving brush knot' | created 2025-11-27T01:37:26-08:00 | published 2025-11-28T06:59:59-08:00 | price 112.32 | variants 4 avail 1 | tags ['handtied knot']
+- 'Silk-2 shaving brush knot' | created 2025-05-29T03:05:08-07:00 | published 2025-06-28T19:24:15-07:00 | price 43.10 | variants 8 avail 4 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- 'Manchuria M-8 finest two band badger handtied knot' | created 2025-05-29T03:01:13-07:00 | published 2025-06-28T19:24:15-07:00 | price 40.25 | variants 8 avail 4 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- "'Kirin-2' - Natural super badger hair knot" | created 2025-05-29T03:08:41-07:00 | published 2025-06-19T07:04:40-07:00 | price 82.20 | variants 8 avail 8 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- 'Emperor E-5 shaving brush knot' | created 2025-05-29T03:03:10-07:00 | published 2025-06-19T07:04:39-07:00 | price 87.20 | variants 8 avail 5 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- 'Tyrant T-9 finest two band badger handtied knot' | created 2025-05-29T02:38:15-07:00 | published 2025-06-19T07:04:39-07:00 | price 102.32 | variants 8 avail 5 | tags ['2025 Knots', '2025.6 Knots', 'handtied knot']
+- 'Ace A-2 finest two band badger handtied knot' | created 2025-01-15T01:48:08-08:00 | published 2025-01-20T02:41:46-08:00 | price 25.30 | variants 10 avail 5 | tags ['2025 Knots', 'handtied knot']
+- 'Manchuria M-7  finest two band badger handtied knot' | created 2025-01-15T01:46:30-08:00 | published 2025-01-20T02:41:45-08:00 | price 34.18 | variants 10 avail 7 | tags ['2025 Knots', 'handtied knot']
+- 'Tyrant T-8 finest two band badger handtied knot' | created 2025-01-15T01:44:11-08:00 | published 2025-01-20T02:41:45-08:00 | price 97.63 | variants 10 avail 8 | tags ['2025 Knots', 'handtied knot']
+- 'G5 Synthetic hair knot' | created 2023-04-16T19:21:48-07:00 | published 2024-11-05T18:56:34-08:00 | price 15.30 | variants 10 avail 8 | tags ['2026 spring', 'handtied knot']
+- '“Pigsy” luxurious Bristle knot' | created 2024-10-21T00:39:06-07:00 | published 2024-10-23T03:20:09-07:00 | price 20.70 | variants 8 avail 6 | tags ['handtied knot']
+- 'Super Fiber-ST-2 shaving brush knot' | created 2024-10-21T00:30:33-07:00 | published 2024-10-23T03:20:09-07:00 | price 29.00 | variants 8 avail 8 | tags ['handtied knot']
+- 'Emperor E-4 shaving brush knot' | created 2024-10-21T00:36:51-07:00 | published 2024-10-23T03:18:23-07:00 | price 87.20 | variants 8 avail 5 | tags ['handtied knot']
+- 'The Unsullied - Nature Two band badger hair knot' | created 2024-03-27T19:55:02-07:00 | published 2024-04-17T04:59:08-07:00 | price 31.70 | variants 8 avail 7 | tags ['handtied knot']
+- '7th Anniversary Special Edition Handtie badger knot' | created 2024-04-14T20:12:13-07:00 | published 2024-04-17T04:58:09-07:00 | price 16.50 | variants 10 avail 5 | tags ['2026 spring', 'handtied knot']
+- "'Kirin' - Natural super badger hair knot" | created 2024-03-27T19:40:59-07:00 | published 2024-04-17T04:58:08-07:00 | price 82.20 | variants 8 avail 4 | tags ['handtied knot']
+- 'Emperor E-2 shaving brush knot' | created 2022-12-23T23:39:00-08:00 | published 2024-01-16T23:28:33-08:00 | price 97.60 | variants 6 avail 1 | tags ['handtied knot']
+- 'EX Density ST-1 shaving brush knot' | created 2023-12-23T00:49:11-08:00 | published 2023-12-23T07:53:44-08:00 | price 25.00 | variants 10 avail 8 | tags ['handtied knot']
+- '‘Rorschach’ Traditional craft finest two band shaving knot' | created 2023-11-10T22:27:18-08:00 | published 2023-11-10T22:46:16-08:00 | price 25.20 | variants 8 avail 6 | tags ['2026 spring', 'handtied knot']
+- 'Super Fiber - ST-1 shaving brush knot' | created 2023-09-11T00:56:49-07:00 | published 2023-09-11T00:56:48-07:00 | price 21.00 | variants 10 avail 9 | tags ['handtied knot']
+- 'Origin（Pre-order） - Collectible Grade luxury badger knot' | created 2023-08-30T20:13:58-07:00 | published 2023-09-05T19:11:03-07:00 | price 334.50 | variants 20 avail 20 | tags []
+- 'ChongQin Bristles shaving brush knot' | created 2023-08-22T20:08:28-07:00 | published 2023-08-22T20:08:28-07:00 | price 10.40 | variants 10 avail 3 | tags ['handtied knot']
+- 'Sparrow S-1 handtied shaving knot' | created 2022-12-24T00:14:08-08:00 | published 2022-12-24T23:23:11-08:00 | price 12.60 | variants 10 avail 10 | tags ['2026 spring', 'handtied knot']
+- 'Meri-2 Badger knot' | created 2022-10-18T20:26:08-07:00 | published 2022-10-19T19:05:54-07:00 | price 49.70 | variants 10 avail 0 | tags ['handtied knot']
+- 'Lotus Manchuria LM-1 handtied finest two band badger knot' | created 2022-04-18T20:52:40-07:00 | published 2022-04-19T00:10:09-07:00 | price 37.80 | variants 8 avail 4 | tags ['handtied knot']
+- '5th Anniversary Special Edition Handtie badger knot' | created 2022-04-18T23:37:28-07:00 | published 2022-04-19T00:10:04-07:00 | price 20.40 | variants 8 avail 1 | tags ['2026 spring', 'handtied knot']
+
+== knot-name mentions anywhere (title/body/tags) ==
+T-11: 1 products
+    Tyrant T-11 finest two band badger handtied knot
+T-10: 2 products
+    Tyrant T-11 finest two band badger handtied knot
+    Tyrant T-10 finest two band badger handtied knot
+T-9: 2 products
+    Tyrant T-10 finest two band badger handtied knot
+    Tyrant T-9 finest two band badger handtied knot
+T-8: 2 products
+    Tyrant T-9 finest two band badger handtied knot
+    Tyrant T-8 finest two band badger handtied knot
+M-10: 1 products
+    Manchuria M-10 finest two band badger handtied knot
+M-9: 2 products
+    Manchuria M-10 finest two band badger handtied knot
+    Manchuria M-9 finest two band badger handtied knot
+M-8: 4 products
+    Manchuria M-9 finest two band badger handtied knot
+    Manchuria M-8 finest two band badger handtied knot
+    Tyrant T-9 finest two band badger handtied knot
+    Ace A-2 finest two band badger handtied knot
+M-7: 5 products
+    Manchuria M-7  finest two band badger handtied knot
+    TWOFACE BORTHERS SHAVING CREAM - Snowy Mountain (180g/6.4OZ)
+    TWOFACE BORTHERS SHAVING CREAM - Rum（180g/6.4OZ）
+    TWOFACE BORTHERS SHAVING CREAM - Tobacco（180g/6.4OZ）
+    TWOFACE BORTHERS SHAVING CREAM - Classic （180g/6.4OZ）
+E-7: 1 products
+    Emperor E-7 shaving brush knot
+E-6: 2 products
+    Emperor E-7 shaving brush knot
+    Emperor E-6 shaving brush knot
+E-5: 2 products
+    Emperor E-6 shaving brush knot
+    Emperor E-5 shaving brush knot
+Elixir-2: 0 products
+Elixir: 2 products
+    Elixir-1 Finest Two-band shaving brush knot
+    Flagship Limited Edition - Chinese Lacquer -Ding-2 - ‘玄绛流丹’ -shaving brush handle
+X-2: 1 products
+    Golden Tip (X-2) Shaving brush knot
+Silk-3: 1 products
+    Silk-3 shaving brush knot
+Silk-2: 1 products
+    Silk-2 shaving brush knot
+Vintage Badger: 1 products
+    Vintage Badger Shaving Brush Knot
+ST-3 SHD: 1 products
+    Super Fiber ST-3 shaving brush knot
+ST-3: 1 products
+    Super Fiber ST-3 shaving brush knot
+ST-1 EX: 0 products
+ST-1: 3 products
+    Super Fiber ST-3 shaving brush knot
+    EX Density ST-1 shaving brush knot
+    Super Fiber - ST-1 shaving brush knot
+Pigsy-2: 1 products
+    “Pigsy - 2” luxurious Bristle knot
+Pigsy: 2 products
+    “Pigsy - 2” luxurious Bristle knot
+    “Pigsy” luxurious Bristle knot
+Epoch: 2 products
+    Epoch-2 two band badger handtied knot
+    Elixir-1 Finest Two-band shaving brush knot
+Kirin: 32 products
+    OUMO Lab - Cerberus - Beacon Tower Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#12
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#9
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#8
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#7
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#6
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#5
+ACE A-2: 1 products
+    Ace A-2 finest two band badger handtied knot
+TWOFACE: 31 products
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK
+    TWOFACE HANDMADE ARTISAN SHAVING SOAP - 悲喜（115g/4OZ）
+    TWOFACE BROTHERS GOLDEN SUPREME -PRE-SHAVING CREAM - Ebony Coconut (120g/4.0OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK - 西沙之夜 (40g/1.5OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK - 苍茫柔然 (40g/1.5OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK - 蔷薇荔枝 (40g/1.5OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK - 意式苦橙 (40g/1.5OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - SHAVING STICK - 宝岛凤梨 (40g/1.5OZ)
+    TWOFACE BROTHERS GOLDEN SUPREME - AFTER SHAVE LOTION - SNOWY MOUNTAIN - 100ml
+    TWOFACE BROTHERS GOLDEN SUPREME - AFTER SHAVE LOTION - ALASSIC - 100ml
+    TWOFACE BROTHERS GOLDEN SUPREME - MOISTURIZNG BALM - RUM - 100ml
+    TWOFACE BROTHERS GOLDEN SUPREME - AFTER SHAVE LOTION - RUM - 100ml
+The Unsullied: 1 products
+    The Unsullied - Nature Two band badger hair knot
+Tyrant: 37 products
+    OUMO Lab - Cerberus - Beacon Tower Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#12
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#9
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#8
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#7
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#6
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#5
+Manchuria: 35 products
+    OUMO Lab - Cerberus - Beacon Tower Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#12
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#9
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#8
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#7
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#6
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#5
+Emperor: 71 products
+    OUMO Lab - Cerberus - Beacon Tower Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#18
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#17
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#15
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#14
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#13
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#12
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#9
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#8
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#7
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#6
+    OUMO Lab - Cerberus - The Sovereign's Staff Shaving Brush#5

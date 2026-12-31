@@ -1,0 +1,121 @@
+rows: 242991 max thread_date: 2026-12-20
+T-11: brush-field 0 rows
+T-10: brush-field 0 rows
+T-9: brush-field 9 rows / 1 authors / 2019-10-08..2020-06-22
+    2019-10-08 benjammin_t_g: 'Zenith T9 Best Badger'
+    2019-10-10 benjammin_t_g: 'Zenith T9 Best Badger'
+    2019-10-11 benjammin_t_g: 'Zenith T9 Best Badger'
+    2019-10-12 benjammin_t_g: 'Zenith T9 Best Badger'
+    2019-10-14 benjammin_t_g: 'Zenith T9 Best Badger'
+    2019-10-15 benjammin_t_g: 'Zenith T9 Best Badger'
+T-8: brush-field 0 rows
+M-10: brush-field 0 rows
+M-9: brush-field 0 rows
+M-8: brush-field 86 rows / 9 authors / 2024-04-26..2026-10-19
+    2024-04-26 J33pGuy13: 'TnShavemac M8'
+    2024-07-30 archsoup1: 'Dogwood Handcrafts w/ TnS M8 Fan'
+    2024-08-13 Gaidin23: 'Chisel & Hound Strata TnS M8 Fan Badger'
+    2024-08-16 SaintBandicoot: 'Custom Turn-N-Shave 30mm M8 Hybrid "Endure" Carverine'
+    2024-08-21 Gaidin23: 'Chisel & Hound Strata TnS M8 Fan Badger'
+    2024-08-27 Gaidin23: 'Chisel & Hound Strata TnS M8 Fan Badger'
+M-7: brush-field 196 rows / 13 authors / 2016-05-02..2026-05-31
+    2016-05-02 praise_the_fireborn: 'Molten Metal M7 Synthetic'
+    2016-05-04 praise_the_fireborn: 'Molten Metal M7 Synthetic'
+    2016-05-05 praise_the_fireborn: 'Molten Metal M7 Synthetic'
+    2016-05-11 praise_the_fireborn: 'Mozingo Molten Metal M7 Synthetic'
+    2016-05-12 praise_the_fireborn: 'Mozingo Molten Metal M7 Synthetic'
+    2016-05-13 drivenlegend: 'Simpson M7 2-Band'
+E-7: brush-field 6 rows / 2 authors / 2021-04-21..2022-03-20
+    2021-04-21 hairykopite: '28mm E7 2XL satin butterscotch - Paladin'
+    2021-06-06 hairykopite: 'Paladin - 2xl 28mm Satin E7'
+    2021-07-13 hairykopite: 'Paladin - 2xl 28mm Satin E7'
+    2021-07-27 hairykopite: 'Paladin - 2xl 28mm Satin E7'
+    2021-07-27 hairykopite: 'Paladin - 2xl 28mm Satin E7'
+    2022-03-20 ChrisVanMeer: 'Paladin - 2XL E7 Satin Lavender - 28mm Fan (Finest Badger)'
+E-6: brush-field 1 rows / 1 authors / 2021-11-05..2021-11-05
+    2021-11-05 sudslinger_: 'Zenith Extra soft horse E6'
+E-5: brush-field 0 rows
+Elixir: brush-field 0 rows
+Elixir-2: brush-field 0 rows
+X-2/Golden Tip: brush-field 20 rows / 7 authors / 2016-05-08..2026-11-13
+    2016-05-08 Huckleberryking: "Simpson's Commodore X2"
+    2016-05-22 Huckleberryking: "Simpson's Commodore X2"
+    2016-05-23 Huckleberryking: "Simpson's Commodore X2"
+    2016-05-31 Huckleberryking: "Simpson's Commodore X2"
+    2016-06-03 Huckleberryking: "Simpson's Commodore X2"
+    2016-06-11 Huckleberryking: "Simpson's Commodore X2"
+Silk-3: brush-field 0 rows
+Silk-2: brush-field 0 rows
+Vintage Badger: brush-field 9 rows / 4 authors / 2017-02-22..2026-07-24
+    2017-02-22 EverybodyCalmD0wn: 'Vintage badger. Literally a rabid old badger.'
+    2017-03-01 EverybodyCalmD0wn: 'Vintage badger'
+    2018-01-01 [deleted]: 'vintage badger refurb'
+    2022-02-20 Historical_Acadia666: 'No branding wooden handle, vintage badger'
+    2025-01-03 anchovie7468: 'Ever-Ready K40 Vintage BADGER'
+    2025-04-24 anchovie7468: 'Ever-Ready K40 Vintage Badger'
+ST-3: brush-field 22 rows / 4 authors / 2026-09-08..2026-12-16
+    2026-09-08 Just_Bit2698: 'Oumo  ST3'
+    2026-09-15 Just_Bit2698: 'Oumo  ST3'
+    2026-09-16 Just_Bit2698: 'Oumo  ST3'
+    2026-09-17 Just_Bit2698: 'Oumo  ST3'
+    2026-10-03 RenegadeLamp: 'Oumo ST-3 25mm Fan'
+    2026-10-07 Just_Bit2698: 'Oumo - ST3'
+ST-3 SHD: brush-field 9395 rows / 265 authors / 2019-02-24..2026-12-20
+    2019-02-24 ahjoyc2: 'JohnB/Dogwood w/ Maggard 24mm SHD'
+    2019-02-27 EavestheGiant: 'Wild West Bearcat 26mm maggard shd badger'
+    2019-02-28 EavestheGiant: 'Wild West Bearcat 26mm maggard shd badger'
+    2019-03-01 EavestheGiant: 'Wild West Bearcat 26mm maggard shd badger'
+    2019-03-03 EavestheGiant: 'Wild West Bearcat 26mm maggard shd badger'
+    2019-03-05 EavestheGiant: 'Wild West Bearcat 26mm maggard shd badger'
+ST-1: brush-field 204 rows / 9 authors / 2023-10-22..2026-11-04
+    2023-10-22 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+    2023-10-23 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+    2023-10-24 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+    2023-10-25 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+    2023-10-26 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+    2023-10-27 ischiapp: 'Oumo Fortress L Aurora, Super Fiber ST1 Silvertip, 26x52x120mm, 106g'
+Pigsy-2: brush-field 73 rows / 4 authors / 2026-08-01..2026-12-20
+    2026-08-01 EldrormR: 'Rubberset 400-unnumbered w/ Oumo 25mm Pigsy-2 bulb'
+    2026-08-01 domjcroce: 'Pigsy-2 29mm Fan / AP Shave Co Beehive'
+    2026-08-02 EldrormR: 'Rubberset 400-unnumbered w/ Oumo 25mm Pigsy-2 bulb'
+    2026-08-02 domjcroce: 'Pigsy-2 29mm Fan / AP Shave Co Beehive'
+    2026-08-03 EldrormR: 'Rubberset 400-unnumbered w/ Oumo 25mm Pigsy-2 bulb'
+    2026-08-03 domjcroce: 'Pigsy-2 29mm Fan / AP Shave Co Beehive'
+Pigsy: brush-field 123 rows / 7 authors / 2025-03-14..2026-12-20
+    2025-03-14 gilf187: 'Oumo Pigsy'
+    2025-03-14 gilf187: 'Oumo Pigsy'
+    2025-05-13 psychonaut7343: 'Oumo Pigsy Boar'
+    2025-05-16 psychonaut7343: 'Oumo Pigsy Boar'
+    2025-06-03 psychonaut7343: 'Oumo Pigsy Boar in Toxic Gas handle'
+    2025-06-12 psychonaut7343: 'Oumo Pigsy Boar'
+Epoch: brush-field 0 rows
+Kirin: brush-field 32 rows / 10 authors / 2019-10-07..2026-10-04
+    2019-10-07 sheba716: 'Brad Sears 2XXL Oyster Kirinite acrylic with 28mm Estate 2-band badger knot'
+    2020-01-02 sapat1: 'Brad Sears 2XL, Estate Series, Oyster Kirinite'
+    2020-01-02 sapat1: 'Brad Sears 2XL, Estate Series, Oyster Kirinite'
+    2020-06-22 sapat1: 'Brad Sears 2XL, Estate Series, Oyster Kirinite'
+    2020-09-12 sapat1: 'Brad Sears 2XL, Estate Series, Oyster Kirinite'
+    2021-10-03 sapat1: 'Brad Sears 2XL, Estate Series, Oyster Kirinite'
+ACE A-2: brush-field 0 rows
+TWOFACE: brush-field 10 rows / 3 authors / 2025-04-07..2025-06-23
+    2025-04-07 pridetwo: 'Oumo x Twoface w/ 26mm Maggard SHD Badger'
+    2025-04-11 pridetwo: 'Oumo x Twoface w/ 26mm Maggard SHD Badger'
+    2025-04-18 pridetwo: 'Twoface Brothers x Oumo w/ Maggard SHD 26mm Badger'
+    2025-04-22 pridetwo: 'Oumo x Twoface w/ 26mm Maggard SHD Badger'
+    2025-06-05 pridetwo: 'Oumo x Twoface w/ Maggard SHD 26mm Badger'
+    2025-06-12 ChrisDaBombz: 'Oumo X Twoface Brothers 26mm Badger'
+Unsullied: brush-field 9 rows / 2 authors / 2024-06-22..2026-08-13
+    2024-06-22 wallygator88: 'Ouomo Unsullied 25mm'
+    2024-06-23 wallygator88: 'Ouomo Unsullied 25mm'
+    2024-06-24 wallygator88: 'Ouomo Unsullied 25mm'
+    2024-06-26 wallygator88: 'Ouomo Unsullied 25mm'
+    2024-06-28 wallygator88: 'Ouomo Unsullied 25mm'
+    2024-06-30 wallygator88: 'Ouomo Unsullied 25mm'
+Oumo (any brush): brush-field 3124 rows / 117 authors / 2019-04-09..2026-12-20
+    2019-04-09 mrjoshuawsmith: 'Dogwood Handcrafts + Oumobrush'
+    2019-04-10 mrjoshuawsmith: 'Grizzly Bay + Oumobrush'
+    2019-04-11 mrjoshuawsmith: 'Elite Razor + Oumobrush'
+    2019-04-13 mrjoshuawsmith: 'Cadman + Oumobrush'
+    2019-04-15 mrjoshuawsmith: 'Cadman + Oumobrush'
+    2019-04-17 mrjoshuawsmith: 'Dogwood Handcrafts + Oumobrush HMW'
+Suzhou: brush-field 0 rows

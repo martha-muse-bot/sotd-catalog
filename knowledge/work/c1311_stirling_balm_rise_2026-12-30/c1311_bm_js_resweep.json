@@ -1,0 +1,34 @@
+{
+ "sunny-lane-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -16,
+   "continue"
+  ]
+ ],
+ "ubrique-shaving-soap": [
+  [
+   "Default Title",
+   true,
+   -20,
+   "continue"
+  ]
+ ],
+ "barristers-reserve-lavender-aftershave-splash": [
+  [
+   "Default Title",
+   true,
+   -2,
+   "continue"
+  ]
+ ],
+ "42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil": [
+  [
+   "Default Title",
+   false,
+   -12,
+   "deny"
+  ]
+ ]
+}

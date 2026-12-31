@@ -1,0 +1,104 @@
+Run 2026-12-31 ~01:06 CST — (1315) ARNO Palace vs Palace-2; standing watches
+=====================================================================
+Thread pulled: backlog (1315) — ARNO Palace vs Palace-2: two shapes or one revised shape?
+Standing watches: (478) B&M, (e) CL, WWBW, (756)/(1304) Stirling, (1155) B&M .js,
+(1223) Leviathan EdT, (1259)/(1263) Urkunet, (1289) Eggnog, (1292) BF2026 balms,
+(1298) Scarab, (1309) Oumo DNS, (1092) LG 2026 winner.
+
+Sources used:
+- ARNO live products.json, re-pulled this run (curl 200, 152 products, 2026-12-31 ~01:07 CST)
+- Maker product photos, downloaded + visually read this run:
+  * Palace #7 Resin DSC8680/DSC8681 (cdn.shopify.com .../DSC8680.jpg?v=1762762654)
+  * Palace-2 #16 Resin DSC9990 (DSC9990.jpg?v=1766111592)
+  * Palace-2 #2 Acrylic acid IMG_9149 (IMG_9149.jpg?v=1726211664)
+- Dataset census c1316_census2.py (sotd_*.json + matched_*.json, 571,304 rows)
+- ARNO titanium handle-shape page via browser.open (2026-12-31 07:08 UTC — returned only
+  the currency-picker list; page content did not render, no shape data extracted)
+- dns.google DoH for oumo.com type A (2026-12-31 07:12 UTC)
+- Web search x1 (LG 2026 winner)
+
+(1315) PALACE vs PALACE-2 — RESOLVED: ONE SHAPE [catalog]
+- Maker feed (152 products): 11 Palace-titled products — TEN titled "Palace-2"
+  (#2 Acrylic acid 2024-09-13; #7 Acrylic acid 2024-05-22; ironwood-Palace-2 2024-05-28;
+  #1 Resin Starry Pearl Shell Ring 2025-09-16; #11 Resin 2025-11-09; #16 Resin 2025-12-18;
+  #21 Resin 2026-10-08; #023 Resin 2026-11-08; #024 Resin 2026-11-24; + the titanium
+  "Palace lunar surface" handle 2025-08-25) and exactly ONE titled bare "Palace":
+  "Arno Palace shaving brush #7 Resin" (created 2025-11-10, published same day,
+  tags ['25.10秋', 'palace', 'shaving brush'], 2 variants, $40).
+- Identical dimensions in maker copy on BOTH names: Size 42*65mm (+-0.5mm),
+  Hole 23/24mm-26/27mm, Hole Depth 18mm (+-0.5mm). The titanium page likewise lists
+  "'Palace': Size:42*65mm" (supported opening 25-30mm, depth 16-20mm).
+- Identical photographed silhouette across three listings spanning May 2024–Dec 2025:
+  tall tapered base flaring slightly at the bottom, a pinched waist ring, a rounded
+  top collar with flat top. Palace #7 Resin (translucent blue), Palace-2 #16 Resin
+  (turquoise marbled), Palace-2 #2 Acrylic acid (cream, knotted, with a cat decal) —
+  same profile in every shot, different colorways/materials only. Photos saved in
+  this run's photos/ subdir.
+- Identical variant structure: Palace #7 Resin and Palace-2 #11/#16 Resin all offer
+  exactly "For 23/24mm knot" / "For 25/26mm knot", $40.00, both available.
+- The bare-Palace #7 listing's body copy is the Palace-2 copy with two edits: the
+  sentence "The Palace-2 is a new shape in the fourth quarter of 2024," is REMOVED,
+  and the size-block label reads "Palace" instead of "Palace-2". It was created
+  Nov 10, 2025 in the same autumn drop as Palace-2 #11 Resin (Nov 9, 2025, same
+  tag '25.10秋') — one listing in a batch dropped the "-2".
+- Maker-listing sloppiness corroborates the typo reading: the "Arno Artisan
+  ironwood-Tomahawk" product reuses the handle slug
+  "arno-palace-2-shaving-brush-1-acrylic-acid" — duplicated/retitled listings are
+  normal for this store.
+- Dataset: ZERO brush-field "Palace" strings in 571,304 rows (all 195 corpus "palace"
+  hits are notes — Caravan Palace band, "Brokedown Palace" song — fragrance
+  "Midnight in the Palace Garden", or soap-field strings; none is an ARNO handle).
+  No poster usage to adjudicate; no entry is currently owed on either name.
+- DATE CORRECTION (supersedes the 23:06 "Palace-2 retail, Q4 2024 per maker copy"
+  phrasing): the "new shape in the fourth quarter of 2024" line is boilerplate, NOT
+  a launch date. Palace-2 listings exist from 2024-05-22 (#7 Acrylic acid) and
+  2024-05-28 (ironwood), and m949 had the prototype in hand by 2024-06-17
+  ("Jade Palace (prototype)"). The shape was retail by May 2024 at the latest;
+  never cite Q4 2024 as the launch.
+- VERDICT: ONE handle shape. "Palace" is the shape's short/working name (the
+  prototype-era name, cf. m949's June 2024 "Jade Palace (prototype)"); "Palace-2"
+  is the canonical retail name (10 titled products, May 2024–Nov 2026). Catalog:
+  fold bare "Palace" (ARNO-qualified) to the Palace-2 handle family; never create
+  a separate "Palace" handle entry; the titanium "'Palace'" line is the same shape.
+  Residual: the titanium handle-shape page did not render via text fetch — a
+  live-browser read could confirm Palace appears once (not twice) in the shape
+  gallery (new lead 1317, low value).
+
+WATCHES [catalog]
+- (478) B&M: 98 -> 98 products, zero flips, zero adds/removes. Shared updated_at
+  2026-12-31T02:07:21-05:00 (Shopify bulk touch).
+- (e) CL: 12 -> 12 products, zero changes. Same four TBD titles, all available $70/2 oz:
+  Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle. Confluence $75/60 mL,
+  La Petite Prairie $75.
+- WWBW: 118 -> 118 products, zero changes.
+- (756)/(1304) Stirling: 846 -> 846 products, zero adds/removes. ONE change:
+  Brutish bath soap 1 -> 0 available (sold out, NOT delisted). Cull paused.
+- (1155) B&M .js re-sweep BLOCKED: 16/16 targets fail (403 challenge / curl 52 empty
+  reply) — same IP-reputation flap as the 21:06 run. NO quantity claim this run.
+  (Script repaired: errors='replace' on curl decode after a UnicodeDecodeError crash.)
+- (1223) Leviathan EdT still $59.99 (50 ml, available:true) — no repricing wave.
+- (1259)/(1263) Urkunet: 19 -> 19 products, zero Strix; standard Assassin still 316L
+  only ($109-$215).
+- (1289) Eggnog NO CHANGE: splash only (1 of 4 variants available — the 5ml sample
+  $3.01); soap still delisted.
+- (1292) BF2026 balms NO CHANGE: all 9 still $8.95, each 1 variant available.
+- (1298) Scarab CONFIRMED LIVE, unchanged: 4 listings (#015 Resin Dec 15, 2026 $45;
+  #9 Resin Oct 28, 2026 $40; ironwood #001 Sep 18, 2026 $52; #4 Resin Jun 10, 2026 $40).
+- (1309) Oumo DNS STILL DEAD: dns.google Status 2 SERVFAIL, same three nameservers
+  refusing (148.251.254.105, 109.237.142.8, 109.237.143.8), 2026-12-31 07:12 UTC.
+- (1092) LG 2026 winner STILL UNPINNED: podcast still Episode 4 (Oct 27, 2026).
+
+Backlog changes:
+- 1 resolved: (1315).
+- 2 new narrow leads: (1316) Palace Q4-2024 copy-date discrepancy — is there any
+  earlier "Palace" (no "-2") retail listing in Wayback, or was "-2" in the name from
+  the first listing? (low value; the May 2024 listings already carry "Palace-2");
+  (1317) titanium handle-shape page live-browser read — confirm Palace appears once
+  in the shape gallery (low value; text fetch returns only the currency picker).
+- (1314) OUMO Suzhou Garden LE (Dec 8, 2026) still open for a future run.
+
+Files in this run dir:
+- c1316_fetch.py, c1316_watchdiff.py (+ .txt), c1316_bm_js.py (+ .json/.txt),
+  c1316_palace.py (+ .txt), c1316_palace2.py, c1316_census.py (+ .txt),
+  c1316_census2.py (+ .txt), photos/ (5 JPGs), watches/ (bm/cl/wwbw/urkunet/arno/
+  st_p1..p4 products.json).

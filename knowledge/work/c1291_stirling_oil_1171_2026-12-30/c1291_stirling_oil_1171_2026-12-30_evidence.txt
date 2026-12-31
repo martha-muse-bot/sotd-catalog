@@ -1,0 +1,118 @@
+# Evidence note — (389)/(1171)/(1172) Stirling balm/oil price timing recheck
+Run 2026-12-30 ~11:06 CST (learner run). Thread: backlog's oldest open item (389)
+— Stirling balm/oil price-change timing — via its open sub-items (1171) oil
+timing still unpinned and (1172) balm scent-specific price ladder.
+
+## CDX queries (c1291_cdx_check.py + c1291_cdx_retry.py; scripts in this dir)
+Handles: Executive Man post-shave balm
+  (stirlingsoap.com/products/executive-man-post-shave-balm) and Executive Man
+  beard & pre-shave oil
+  (stirlingsoap.com/products/executive-man-beard-pre-shave-oil).
+Window: 2026-07-08 → 2026-12-30. CDX flapped mid-batch (oil_window urllib
+RemoteDisconnected, curl exit 52; products_prefix_window urllib 503 then
+RemoteDisconnected) — both recovered on retry, so the negatives below are
+genuine, not transport artifacts.
+
+- cdx_oil_window.json: exact-handle oil window → 0 rows (retry attempt 1).
+- cdx_balm_window.json: exact-handle balm window → 0 rows.
+- cdx_oil_alltime.json: oil all-time 17 rows uncollapsed (16 deduped — cite 16,
+  per the Dec 26 run note), latest STILL 2025-07-26 18:26:58. Unchanged.
+- cdx_products_prefix_window.json: store-wide products/* window,
+  collapse=urlkey → 29 rows, BYTE-IDENTICAL SET to the Dec 27 file
+  (cdx_products_prefix_window.json in c389b_stirling_cdx_2026-12-27): no new
+  captures Dec 27–30. Zero oil-handle rows (the only "oil" matches in the
+  oil_any_window query are the two eau-de-toilette false positives,
+  christmas-eve-eau-de-toilette.json 2026-12-09 and stirling-black-eau-de-toilette
+  2026-09-06 — "oil" inside "toilette"). One balm row: Vanilla Sandalwood
+  post-shave balm 2026-09-06 11:11:42 (already read Dec 27).
+- cdx_oil_any_window.json: filter=original:.*oil.* over the window → exactly
+  the 2 toilette false positives above. No genuine oil-handle capture
+  Jul 8 → Dec 30, 2026 anywhere in the store.
+
+## Live Stirling feed (reused the 09:06 run's fetch,
+## ../c1287_starry_sky_2026-12-30/watches/st_p1..p4.json, 849 products, fetched
+## 2026-12-30 ~09:10 CST)
+- ALL 36 live beard-pre-shave-oil products: $14.95, uniform, no compare-at.
+  Executive Man oil $14.95, available, SKU 1022-BPSO, 227g.
+- ALL 60 live post-shave balms: standard $9.95. 51 scents at $9.95 flat;
+  the 9 Nov 16, 2026 BF2026 balms (Brutish, Goron Spice, Liguria, Mellon,
+  Peffercorn, Rejuvenation, Senescence, Verbena, Yue) at $8.95 SALE with
+  compare_at_price $9.95 (e.g. Liguria SKU 1243-PSB, 227g). The $8.95 is a
+  sale tier, not a lower list price.
+- Vanilla Sandalwood post-shave balm NOW $9.95, same SKU 1088-PSB, 227g —
+  up from $9.60 in the Sep 6, 2026 capture. The Dec 27 "scent-specific
+  pricing" note is SUPERSEDED: balm prices have converged to uniform $9.95.
+- Jul 8, 2026 creation cluster = EXACTLY 5 products, ALL beard-pre-shave
+  oils, all $14.95 from birth: cool-blue, duke, friends-to-the-end,
+  i-rich-moose, stirling-clubman. Their scents pre-date Jul 8 in other
+  formats (EdTs 2020–2025), so Jul 8 = five NEW oil listings, not
+  re-creations. The "Jul 8 bulk re-publish" is now characterized precisely:
+  5 new oil listings created that day + formula edit on the existing oils
+  (established (386)). The Sep 17, 2026 'Beard Balm Expansion' batch (9
+  beard balms incl. the same five scents) is a SEPARATE later event — do not
+  conflate with Jul 8.
+
+## Balm second-rise bracket (lead-grade)
+- Sharpologist "The Best Aftershave Balm For Men In 2026"
+  (https://sharpologist.com/what-is-the-best-aftershave/, read 2026-12-30):
+  "The current price is approximately $9.60 for four ounces", with the NEW
+  INCI ingredient list. Search index says last updated ~94 days before
+  Dec 30, 2026 (~Sep 27, 2026); article images carry 2026/09 upload paths.
+  So the balm price was ~$9.60 in late Sep 2026 — independent second source
+  for the $9.60 level, after the Sep 6 capture.
+- Second rise ($9.60 → $9.95) therefore falls ~Sep 27 → Nov 16, 2026
+  (Nov 16 = BF2026 balms' $9.95 compare-at; Nov 24 = Executive Man live
+  $9.95 read). LEAD-GRADE only: the Sharpologist update date is approximate
+  and the price may have been read before the update. Two rises, not one:
+  $9.45 → $9.60 at/around Jul 8, then $9.60 → $9.95 in the autumn.
+- Retailer cross-check (search results, not a primary read): New England
+  Shaving lists Stirling balms at $10.60 and oils at $15.90 — consistent
+  with maker $9.95 / $14.95 plus retailer markup. aifindme.com read of the
+  maker shop Nov 29, 2026 shows the $8.95 BF2026 balms in stock.
+
+## Wayback 2025-07-26 oil capture — price read (DONE via curl, browser timed out)
+- Text fetch of the capture URL returned HTTP 403; the live-browser read
+  (browser-task:1d2676e0-e85b-5a93-b6a9-178a90704f7c, 11:16–11:19 CST) failed
+  with web.archive.org ERR_TIMED_OUT on every attempt (site timeout, not a
+  bot check or a page error).
+- RECOVERY: direct curl of the raw capture
+  (web/20250726182658id_/...) from the sandbox returned HTTP 200 first
+  attempt, 90,206 bytes compressed / 465,134 decompressed
+  (oil_20250726_capture.html in this dir). VERBATIM from that capture:
+  - Title: "Executive Man - Beard & Pre-Shave Oil – Stirling Soap Company".
+  - Variants: 3oz Full-Size $12.55 sale / $13.95 REGULAR (compare_at_price
+    1395), SKU 1022-BPSO, inventory_quantity 0 at capture; 1oz Sample
+    $6.30, SKU 1022-BPSOS. The $13.95 old oil REGULAR price asserted in the
+    Dec 27 note is now PRIMARY-VERIFIED from the capture itself.
+  - Old 14-ingredient blend, plain-English list verbatim: "Castor Oil,
+    Jojoba Oil, Almond Oil, Meadowfoam Seed Oil, Olive Oil, Sunflower Oil,
+    Grapeseed Oil, Babassu Oil, Fragrance Oil, Soy Lecithin, Vitamin E,
+    Panthenol, Silk Protein, Optiphen." — corroborates the (386) old-blend
+    finding from the same capture.
+  - Live-feed cross-check (09:06 run fetch): the SAME variant id
+    46919873527976, same SKU 1022-BPSO, now single variant "Default Title"
+    $14.95, grams 227. The 1oz sample variant is GONE (no oil has >1 variant
+    now); the option title collapsed. Do NOT cite a size change: grams 227
+    is the variant's shipping weight, and the 3oz fill is the 2025 option
+    title, not a live field.
+
+## Verdicts this run
+- (1171) oil timing: NARROWED, still open. No capture in-window for ANY oil
+  handle (exact-handle 0 rows + filter query 2 toilette false positives +
+  identical 29-row prefix set). The Jul 8 attribution is now corroborated
+  by a dated oil-line event (5 new oil listings created Jul 8 at $14.95),
+  but the price change on the pre-existing oils is still inferred, not
+  directly observed. Re-open route: a capture appearing, or a dated maker
+  announcement of the Jul 8 oil expansion / price change.
+- (1172) balm price ladder: RESOLVED. There is no scent ladder: uniform
+  $9.95 standard across all 60 PSB scents; the $9.60 was a transitional
+  level (Sep 2026), the $8.95 is a sale tier on the 9 newest balms
+  (compare-at $9.95). The Dec 27 "scent-specific" reading is retired.
+- (389) overall: RECHECKED, still open (oil half). Window extended to
+  Dec 30, 2026; bracket stands (2025-06-20 → 2026-12-30).
+- New narrow leads: (1291) second balm rise exact date (~Sep 27 → Nov 16,
+  2026 bracket; routes: maker email/social announcement, Reddit price
+  thread, retailer price-change logs); (1292) BF2026 balm $8.95 sale-end
+  watch (when do the 9 newest balms return to $9.95?); (1293) Jul 8 oil
+  expansion announcement hunt (maker email/social Jul 8, 2026 — would pin
+  the oil price change to the announcement).

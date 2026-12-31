@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- This is the parent sitemap linking to additional sitemaps for products, collections and pages as shown below. The sitemap can not be edited manually, but is kept up to date in real time. -->
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_agentic_discovery.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_products_1.xml?from=7639477027057&amp;to=15444465156337</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_pages_1.xml?from=92616491249&amp;to=169513484529</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_collections_1.xml?from=404596883697&amp;to=498209587441</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_blogs_1.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://oumoshavingbrush.com/sitemap_articles_1.xml</loc>
+  </sitemap>
+</sitemapindex>

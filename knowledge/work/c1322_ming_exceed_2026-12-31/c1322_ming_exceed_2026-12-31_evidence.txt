@@ -1,0 +1,169 @@
+# Run 2026-12-31 ~07:06 CST — (1321) "Ming Exceed-壹" Master Edition RESOLVED; watches [catalog]
+
+Thread pulled: backlog (1321) — "Ming Exceed-壹" Master Edition stabilized-wood handles
+(created Nov 10, 2026): a separate "Ming" line, not a vessel — what is it?
+Standing watches: (478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/
+(1292)/(1298)/(1309)/(1092)/(1283)/(1318)/(1320).
+
+## Sources used
+- Saved Dec 29 Oumo feed (knowledge/work/c1229_oumo_handles_2026-12-29/oumo_products_p1..p4.json,
+  592 products as loaded here): title/tag/body mining scripts c1322_ming.py, c1322_ming2.py,
+  c1322_horse.py, c1322_chitu.py (this dir).
+- OUMO Update Log, maker-side chronology page, read verbatim via browser.open
+  (https://oumoshavingbrush.com/blogs/update-log-1/update-log, crawled 2026-12-31 13:10 UTC).
+- Live alt-domain feed oumoshavingbrush.com/products.json p1–p3 (curl 200, 514 products)
+  + standing-watch feeds via c1322_fetch.py; watchdiff c1322_watchdiff.py vs 05:06 (c1321) baselines.
+- Dataset full-corpus census (243,401 rows, sotd_*.json, max 2026-12-20) via /tmp/c1322_ds2.py.
+- Web searches x2 (OUMO "Ming Exceed" Year of the Horse; Lather Games 2026 winner).
+- dns.google DoH (oumo.com NS) + CDX probe (curl 429; urllib HTTP 200).
+- B&M .js re-sweep c1322_bm_js.py (16 targets).
+
+## (1321) RESOLVED — "Ming" is a design idiom, not a line; the product is a Year-of-the-Horse Master Edition [catalog]
+- "Ming Exceed-壹" = the Exceed-1 handle shape re-forged in OUMO's Ming design idiom.
+  Maker body copy (identical on all three listings, verbatim): "Ming Exceed-1 | A Year of
+  the Horse Commemorative Handle. The Exceed-1 is one of OUMO's most defining handle
+  profiles. We re-forged its bones in the Ming idiom: the edges run sharper, the presence
+  runs keener, and a martial intensity commands without ever raising its voice — drawing
+  closer to the ideal of 'the extreme.' ... This Ming Exceed-1 is built primarily in
+  stabilized wood, with a quiet, composed grain and a warm, smooth feel in the hand.
+  Engraved upon the handle is the exclusive Year of the Horse commemorative logo...
+  It is the other handle in our Year of the Horse series: one made to be held, and to be kept."
+  Specs: 42x60mm (+/-0.2mm), hole 23/24-29/30mm, depth 18mm (+/-0.5mm).
+- Listings (Dec 29 feed + live alt feed, identical): exactly THREE numbered pieces, all
+  "Master Edition — Stabilized Wood — 'Ming Exceed-壹' shaving brush handle":
+  No.1 (created 2026-11-10T19:08:07-08:00, published 2026-11-19), No.6 (created
+  2026-11-10T19:20:01, published 2026-11-26), No.13 (created 2026-11-10T19:27:59,
+  published 2026-11-11). All $159.00, 4 variants (hole sizes 23/24, 25/26, 27/28,
+  29/30mm), all available. Tag: 'HorseExceed-1' (only these 3 products carry it).
+  Edition size unpinned: numbers 1/6/13 only — gaps may be sold/delisted pieces or
+  never-listed numbers; do not cite a 13-piece edition.
+- Announced in the maker's Update Log 2026.10 entry ("New 'Ming' Exceed-1 and Ming
+  handles") and listed again in the 2026.11 entry ("Master Edition — Stabilized Wood —
+  'Ming Exceed-1'"). Listings created Nov 10, 2026; first published Nov 11.
+- The "other handle in our Year of the Horse series" = ChiTu (see below). The series
+  is two handles: ChiTu (Zhanjiao shape, Red Hare theme, $199) + Ming Exceed-1
+  (Exceed-1 shape, stabilized wood, $159).
+
+## The Exceed handle family (feed census, Dec 29 feed) [catalog]
+- Numbered shape line, Classic Black $69 standard: Exceed-壹 (1) Classic (created
+  2022-04-18, published 2024-03-26 — earliest Exceed listing; the created/published gap
+  is the maker's relist pattern, not a launch date), Exceed-肆 (4) Classic (2023-11-11),
+  Exceed-伍 (5) Classic (2025-01-19), Exceed-贰 (2) + 叁 (3) Classic (2025-03-20),
+  Exceed-陆 (6) Classic (2026-01-26), Exceed-玖 (9) Glaze LE (Apr 2026, $99, 15 variants).
+  Metal Exceed-壹/伍 (Apr 2026, $89, tag '9th Metal'). Exceed-Honeycomb (Jul 2025,
+  $140-180, 80 variants). Exceed-伍 Concept Design + Exceed-1 Prototype (Apr 2025,
+  $999 placeholder prices). Ebonite Limited Customisation Exceed-1/2/3 (Jul 2024).
+- Exceed-7: Update Log 2025.11.11 says "Exceed - 7 on sale" — but ZERO Exceed-7
+  listings (title/handle/body) in the Dec 29 feed (grep 0 across p1-p4). Sold out or
+  delisted within a year; new lead (1322). Exceed-8: never mentioned anywhere (log,
+  feed, web) — no evidence it exists.
+- Dataset: exactly 51 brush-field rows, ONE distinct string, ONE author (pi-rho):
+  "Oumo - Exceed 壹 Classic w/ PIGSY-2 29mm Boar", 2026-10-31 -> 2026-12-20.
+  Zero "Ming" (word-boundary) brush-field rows; zero "ChiTu" rows.
+  Catalog: ZERO "exceed" hits in catalog/catalog_merged/brush.json — NO OUMO Exceed
+  entry exists at all. The Exceed-1 Classic is owed (51 rows; validator build).
+- PIGSY-2 side find: OUMO's second-generation boar ("luxurious Bristle") knot —
+  "Pigsy-2" loose-knot SKU created 2026-05-26 ($20.70-32.30), announced in the Update
+  Log 2026.5 entry; Pigsy (1st gen) SKU created 2024-10-21. pi-rho's 51 rows are the
+  first dataset attestation of PIGSY-2 (from Oct 31, 2026). New lead (1325): census
+  Pigsy-1 dataset strings.
+
+## ChiTu — the other Year-of-the-Horse handle [catalog]
+- "Year of the Horse Limited Edition — 'ChiTu' — Seal Edition - No.4 / No.6"
+  (created 2026-11-26, published 2026-11-27, $199, tag 'chitu-2'; 3 variants
+  23/24-27/28mm, all available; 42x67mm, depth 18mm). Zhanjiao-shape handle.
+- Maker body copy (verbatim, abridged): "'Zhanjiao/展角' shaving brush handle
+  ChiTu · Year of the Horse Commemorative Edition. 'Among men, Lü Bu; among horses,
+  Red Hare.' The Red Hare is the most spirited warhorse in ancient China... That is
+  why we chose the Red Hare as the soul of our Year of the Horse edition. The release
+  comes in two versions, nearly identical at first glance... The decorative ring: one
+  bears the banana leaf, the other the lotus leaf... The inscription: one is engraved,
+  the other sealed... The Inscribed Edition (flagship): a verse is engraved around the
+  ring... This is our flagship release. The Seal Edition: bearing only the reign-mark
+  seal, understated and restrained... Available November 27. The two arrive in stages."
+- The Inscribed Edition (flagship, banana-leaf ring, engraved verse) has NO listing in
+  the Dec 29 feed and none on the live alt feed — tag 'chitu-2' exists, 'chitu-1'
+  does not. Sold out before the Dec 29 capture, or staged arrival still pending.
+  New lead (1323): watch the alt feed for a chitu-1 / Inscribed listing.
+- ChiTu = 赤兔 (Red Hare), Lü Bu's / Guan Yu's horse (Romance of the Three Kingdoms).
+  "ChiTu" is the maker's romanization — record it; never "correct" to Chitu/Red Hare
+  in a fold rule.
+
+## OUMO Update Log as a chronology source [catalog]
+- The maker's own update-log page (oumoshavingbrush.com/blogs/update-log-1/update-log,
+  published 2025-03-21, updated through Dec 2026) is a first-class chronology source.
+  Entries relevant this run:
+  - 2026.12: Suzhou Gardens LE; OUMO LAB Cerberus; 150+ handles; Vintage Badger knot;
+    X-2 knots; Silk-3 knots.
+  - 2026.11: ChiTu Inscribed + ChiTu Seal (2026.11.27); Master Edition Ming Exceed-1;
+    100+ handles; Tyrant T-11, Manchuria M-10, Emperor E-7 knots.
+  - 2026.10: "New 'Ming' Exceed-1 and Ming handles"; Super fiber ST-3 SHD knot.
+  - 2026.9: Five Ming Vessels; 50+ handles.
+  - 2026.7: 200+ handles; Honeycomb Master; Lattice-Labyrinth Master Edition;
+    The Sovereign's Staff Master Edition; ST-3.
+  - 2026.5: 50+ handles; Pigsy-2 knot; Honeycomb handles.
+  - 2026.4.17 (9th Anniversary): Exceed-玖; Glaze Hybrid; Resin/Glaze; Limited Metal;
+    9th Loong; Epoch-2 & E-6; OUMO shaving brush lab.
+  - 2026.2.5 (CNY): Classic Honeycomb; 120+ handles; ZhuQue update.
+  - 2025.12.24: 'Movable Type' LE; new 'Tulip' shape; Meri-Climber LE; M-9, T-10 knots.
+  - 2025.11.28: Elixir knot; Dynasty: Shang & Zhou LE.
+  - 2025.11.11: Year of the Snake LE Part 2; Exceed-7 on sale; Double 11 (200+ handles).
+  - 2025.10.27: Year of the Snake LE Part 1.
+  - 2025.7.25: Exceed-Honeycomb customized page; 100+ resin / 50+ splicing / 70+ glaze.
+  - 2025.6.19: New Exceed Handles; Tyrant-9, Emperor-5, Kirin-2 knots; 6.28 Manchuria-8,
+    Silk-2 knots.
+  - 2025.4.3: ST-1, ST-1 EX, Pigsy knot quantities added.
+  - 2025.3.21: TWOFACE launch; Kirin + The Unsullied restock; OUMO-Classic Series.
+- "Master Edition" = OUMO's numbered premium tier (Honeycomb Master Jul 2026 $149;
+  Lattice-Labyrinth Master; Sovereign's Staff Master; Ming Exceed Master Nov 2026 $159),
+  NOT a product line. Numbered pieces (#5/#7/#8/#10/#11/#14 Honeycomb; No.1/6/13 Ming Exceed).
+- New lead (1324): mine the log's knot entries (Tyrant T-11, Manchuria M-10, Emperor E-7,
+  Elixir-2, X-2, Silk-3, Vintage Badger, ST-3 SHD) against the feed/dataset knot census.
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips; shared updated_at 2026-12-31T08:11:58-05:00 (bulk touch).
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on
+  LaSalle), all available:true, $70/2 oz.
+- WWBW 118 -> 118, zero changes.
+- (756)/(1304) Stirling 846 -> 846, zero flips; cull paused.
+- (1155) B&M .js re-sweep BLOCKED 15/16 (403/curl 52 — fifth consecutive blocked run);
+  one fetched: Bay Rum soap -33 (was -28 at Dec 30 23:06; deepened, policy continue).
+  No quantity claim beyond that single fetch.
+- (1223) Leviathan EdT still $59.99 (50 ml title), no repricing wave.
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; standard Assassin still 316L only.
+- Arno 152 -> 152, zero changes.
+- (1289) Eggnog NO CHANGE (splash full sizes sold out; 5ml sample $3.01 only).
+- (1292) BF2026 balms NO CHANGE (all 9 Nov-16 balms still listed/available; no price flips).
+- (1298) Scarab 4 listings live, unchanged (per Arno feed diff — zero changes).
+- (1318) Suzhou Garden STILL UNLISTED on the live alt-domain feed (0 hits, 514 products),
+  23 days after the Dec 8 announcement. Alt feed still 514 = Dec 29 feed minus the 76
+  staged '2027.01 Updates' products; Ming Exceed 3/3 listings live (4/4 variants avail);
+  ChiTu Seal Edition 2/2 live (3/3 avail); Cerberus still 29 listings.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, lame delegation — all four nameservers
+  refuse: 109.237.143.8, 109.237.142.8, 2a01:4f8:2b02:a88::105, 148.251.254.105;
+  2026-12-31 13:xx UTC). oumo.com outage unchanged; alt domain remains the live route.
+- (1283) CDX: curl 429 "suspected abusive bot traffic" again, BUT urllib HTTP 200 with
+  real rows — CDX works via urllib (same as Dec 30 21:06); the curl 429 is a per-client
+  flap, not a CDX outage. Method note: use urllib for CDX from this sandbox.
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27, 2026; search
+  returns no winner announcement).
+- (1320) Ming-vessel first dataset strings: no new pull (243,401 rows, max 2026-12-20);
+  cannot check yet. Dec 21-28 still missing per the Dec 22 keeper ruling.
+
+## Backlog changes
+- 1 resolved (1321); (1318) advanced (still unlisted, 23 days on); (1309) rechecked, still
+  dead; (1283) advanced (CDX works via urllib); (1092) rechecked, still unpinned;
+  (1155) rechecked, still blocked 15/16 (Bay Rum -33 single fetch).
+- 4 new narrow leads: (1322) Exceed-7/8 retail status; (1323) ChiTu Inscribed Edition
+  (chitu-1?) listing watch; (1324) Update Log knot census (T-11, M-10, E-7, Elixir-2,
+  X-2, Silk-3, Vintage Badger, ST-3 SHD); (1325) Pigsy vs Pigsy-2 dataset census.
+
+## Files in this dir
+c1322_ming.py/.txt (Ming/Exceed/Suzhou feed mining), c1322_ming2.py/.txt (Ming Exceed
+bodies + Master Edition census + HorseExceed tag + Exceed-number roster),
+c1322_horse.py/.txt (Horse/Year-of-the-Horse feed hits), c1322_chitu.py/.txt
+(Inscribed/ChiTu/Seal/Pigsy feed hits + full ChiTu body), c1322_fetch.py/.txt
+(standing-watch + alt-domain fetches), c1322_watchdiff.py/.txt (diffs vs c1321),
+c1322_bm_js.py/.txt + c1322_bm_js_resweep.json (.js re-sweep),
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1..p4.json +
+urkunet_products.json + arno_products.json + oumo_alt_p1..p3.json.

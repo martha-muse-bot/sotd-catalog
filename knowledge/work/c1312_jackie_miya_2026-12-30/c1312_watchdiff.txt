@@ -1,0 +1,26 @@
+== B&M: 98 -> 98 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-31T00:08:36-05:00']
+== CL: 12 -> 12 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T23:08:37-06:00']
+== WWBW: 118 -> 118 products
+  added: []
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T22:08:38-07:00']
+== Stirling: 846 -> 846 products
+  added: []
+  removed: []
+  distinct updated_at: 4 ['2026-12-30T23:08:43-06:00', '2026-12-30T23:08:45-06:00']
+ERR /home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/urkunet_products.json [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/urkunet_products.json'
+== Urkunet: 0 -> 19 products
+  added: ['assassin', 'assassin-base-plate-ss', 'assassin-master-edition-razor-base-plate-bronze', 'assassin-master-edition-razor-base-plate-titanium-alloy', 'assassin-master-edition-razor-handles-bronze', 'assassin-master-edition-razor-handles-titanium-alloy', 'assassin-master-edition-razor-stand-bronze', 'assassin-master-edition-razor-stand-titanium-alloy', 'assassin-master-edition-razor-top-cap-bronze', 'assassin-master-edition-razor-top-cap-titanium-alloy']
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T21:08:40-08:00']
+ERR /home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/arno_products.json [Errno 2] No such file or directory: '/home/hatch/workspace/sotd/knowledge/work/c1308_manchuria_hl_2026-12-30/arno_products.json'
+== Arno: 0 -> 152 products
+  added: ['arno-artisan-ironwood-chubby-3-shaving-brush-001', 'arno-artisan-ironwood-classic-2-shaving-brush', 'arno-artisan-ironwood-fangcun-mountain-shaving-brush-001', 'arno-artisan-ironwood-flame-mountain-shaving-brush-001', 'arno-artisan-ironwood-forbidden-city-2', 'arno-artisan-ironwood-minguo-2-复制', 'arno-artisan-ironwood-shark', 'arno-artisan-ironwood-shark-1', 'arno-artisan-ironwood-shark-2-复制', 'arno-artisan-ironwood-shelters-复制']
+  removed: []
+  distinct updated_at: 1 ['2026-12-30T21:08:41-08:00']
