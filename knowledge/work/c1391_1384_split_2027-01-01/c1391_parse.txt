@@ -1,0 +1,57 @@
+json_products=14
+grid_links: 14 ['titanium-clock-shaving-brush-handle', 'titanium-special-version-shaving-brush-handle', 'titanium-color-engraving-classic-m-lunar-surface-brush-handle-only-handle-%E5%A4%8D%E5%88%B6', 'titanium-color-engraving-minguo-lunar-surface-brush-handle-only-handle', 'titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', 'titanium-classic-l-shaving-brush-handle', 'titanium-chubby-shaving-brush-handle', 'titanium-color-engraving-brush-handle-only-handle-1', 'titanium-palace-shaving-brush-handle', 'titanium-forbidden-city-shaving-brush-handle', 'titanium-min-guo-shaving-brush-handle', 'titanium-tomahawk', 'titanium-classic-narrow-version-shaving-brush-handle', 'titanium-halberd-shaving-brush-handle']
+grid_titles: 0 []
+grid_froms: ['120.00', '120.00', '120.00', '120.00', '120.00', '120.00', '110.00', '110.00', '120.00', '120.00']
+
+[1] title='?' handle=titanium-clock-shaving-brush-handle grid_From=$120.00 variants=3 vendor='ARNO' created=None published=None
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[2] title='?' handle=titanium-special-version-shaving-brush-handle grid_From=$120.00 variants=3 vendor='ARNO' created=None published=None
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[3] title='?' handle=titanium-color-engraving-classic-m-lunar-surface-brush-handle-only-handle-%E5%A4%8D%E5%88%B6 grid_From=$120.00 variants=3 vendor='ARNO x Titan.VIP' created=None published=None
+    $250.00 x3: ['25*20mm For23/24 kont', '27*20mm For25/26 kont', '29*20mm For27/28 kont']
+
+[4] title='?' handle=titanium-color-engraving-minguo-lunar-surface-brush-handle-only-handle grid_From=$120.00 variants=3 vendor='ARNO x Titan.VIP' created=None published=None
+    $250.00 x3: ['25*20mm For23/24 kont', '27*20mm For25/26 kont', '29*20mm For27/28 kont']
+
+[5] title='?' handle=titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle grid_From=$120.00 variants=3 vendor='ARNO x Titan.VIP' created=None published=None
+    $250.00 x3: ['25*20mm For23/24 kont', '27*20mm For25/26 kont', '29*20mm For27/28 kont']
+
+[6] title='?' handle=titanium-classic-l-shaving-brush-handle grid_From=$120.00 variants=3 vendor='ARNO' created=None published=None
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[7] title='?' handle=titanium-chubby-shaving-brush-handle grid_From=$110.00 variants=3 vendor='ARNO' created=None published=None
+    $160.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[8] title='?' handle=titanium-color-engraving-brush-handle-only-handle-1 grid_From=$110.00 variants=3 vendor='ARNO x Titan.VIP' created=None published=None
+    $300.00 x3: ['25*20mm For23/24 kont', '27*20mm For25/26 kont', '29*20mm For27/28 kont']
+
+[9] title='?' handle=titanium-palace-shaving-brush-handle grid_From=$120.00 variants=3 vendor='ARNO' created=None published=None
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[10] title='?' handle=titanium-forbidden-city-shaving-brush-handle grid_From=$120.00 variants=6 vendor='ARNO' created=None published=None
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[11] title='?' handle=titanium-min-guo-shaving-brush-handle grid_From=$? variants=6 vendor='ARNO' created=None published=None
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[12] title='?' handle=titanium-tomahawk grid_From=$? variants=6 vendor='ARNO' created=None published=None
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[13] title='?' handle=titanium-classic-narrow-version-shaving-brush-handle grid_From=$? variants=6 vendor='ARNO' created=None published=None
+    $110.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[14] title='?' handle=titanium-halberd-shaving-brush-handle grid_From=$? variants=6 vendor='ARNO' created=None published=None
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $160.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+--- targeted ---
+old single engraving handle present in grid links: False
+old single engraving handle present anywhere in file: True
+Van Gogh anywhere: True | van-gogh handle: False
+engraving handles in grid: ['titanium-color-engraving-classic-m-lunar-surface-brush-handle-only-handle-%E5%A4%8D%E5%88%B6', 'titanium-color-engraving-minguo-lunar-surface-brush-handle-only-handle', 'titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', 'titanium-color-engraving-brush-handle-only-handle-1']

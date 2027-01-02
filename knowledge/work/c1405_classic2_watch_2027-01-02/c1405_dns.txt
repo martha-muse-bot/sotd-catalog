@@ -1,0 +1,8 @@
+=== Oumo DNS (dns.google DoH) ===
+{"Status":2,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"oumo.com.","type":2}],"Comment":"Name servers refused query (lame delegation?) [148.251.254.105, 109.237.143.8, 109.237.142.8].","extended_dns_errors":[{"info_code":23,"extra_text":"[148.251.254.105] rcode=REFUSED for oumo.com/ns"},{"info_code":23,"extra_text":"[109.237.143.8] rcode=REFUSED for oumo.com/ns"},{"info_code":23,"extra_text":"[109.237.142.8] rcode=REFUSED for oumo.com/ns"},{"info_code":22,"extra_text":"At delegation oumo.com for oumo.com/ns"}]}
+{"Status":2,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"oumo.com.","type":1}],"Comment":"Name servers refused query (lame delegation?) [109.237.142.8, 148.251.254.105, 109.237.143.8, 2a01:64c0:0:5000::8].","extended_dns_errors":[{"info_code":23,"extra_text":"[109.237.142.8] rcode=REFUSED for oumo.com/a"},{"info_code":23,"extra_text":"[148.251.254.105] rcode=REFUSED for oumo.com/a"},{"info_code":23,"extra_text":"[109.237.143.8] rcode=REFUSED for oumo.com/a"},{"info_code":23,"extra_text":"[2a01:64c0:0:5000::8] rcode=REFUSED for oumo.com/a"},{"info_code":22,"extra_te
+=== titan.vip ===
+https 000
+http 000
+=== arno control ===
+https 200

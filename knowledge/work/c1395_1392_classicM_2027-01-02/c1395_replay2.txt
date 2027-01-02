@@ -1,0 +1,4 @@
+classicM_craters_20251008 attempt 1 200 247794 size 247794
+palace_lunar_20251008 attempt 1 200 247611 size 247611
+special_plain_20250326 attempt 1 000 0 size 0
+special_plain_20250326 attempt 2 200 257212 size 257212

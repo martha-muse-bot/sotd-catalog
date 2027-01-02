@@ -1,0 +1,59 @@
+# Run 2027-01-02 ~07:06 CST — (1403) Classic-2 vs Classic L visual distinctness RESOLVED; (1396) (副本) Chubby 10 = second physical brush; watches
+
+## Thread pulled
+- Backlog (1403): Classic-2 vs Classic L visual distinctness — compare maker product photos side by side (or watch for a Classic-2 diagram on the maker shape page).
+- Backlog (1396) sub-question: is the ARNOxOUMO Glaze Silvery Chubby 10（副本） a second physical brush or a duplicate listing of the first?
+- Standing watches: (478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/(1292)/(1309)/(1092)/(1322)/(1323)/(1326)/(1327)/(1328)/(1298)/(1335)/(1337)/(1349)/(1354)/(1368)/(1380)/(1389)/(1390)/(1393)/(1394)/(1396)/(1397)/(1398)/(1401)/(1402).
+
+## Sources used
+- Live Shopify feeds via c1404_fetch.py (14 targets, 0 fails) + c1404_watchdiff.py vs c1400 (05:06) baselines; B&M .js re-sweep c1404_bm_js.py (16 targets, 0 fails).
+- Maker CDN product photos, downloaded (width=1024) and viewed: Classic-2 #18 Resin DSC5376/DSC5375; Classic-2 ironwood #001 DSC5362; Classic-2 Glaze Silvery-005 DSC4987/DSC4988; Classic L #3 Resin IMG_1164/IMG_1165; Classic L #2 Resin IMG_1160.
+- Live ARNO feed (c1404 watches/arno_products.json, 158 products) for the Chubby 10 pair: titles, handles, created_at, images, body_html.
+- Saved maker shape page (c1396 titan_shape_page.html) re-grepped for Classic-2.
+- dns.google DoH (oumo.com NS); curl probes titan.vip (https+http) vs arnoshavingbrush.com control; web search (Lather Games 2026 winner).
+
+## (1403) RESOLVED — Classic-2 is visibly a redesigned shape, NOT a 1mm-shorter reissue of Classic L [catalog]
+Eight maker photos viewed (files in photos/). Three Classic-2 materials (resin #18, ironwood #001, glaze -005) all show the SAME silhouette; two Classic L resin listings (complete brushes, #2 and #3) show a consistently different one. Distinguishing features, present in every Classic-2 photo and absent from every Classic L photo:
+1. UPPER BULB: Classic-2 is a broad, flat-topped cylinder — near-vertical side walls, squared shoulder, widest at the flat top edge (DSC5376, DSC5362, DSC4987 all read this way). Classic L is a domed barrel — widest mid-bulb, curving inward toward the knot (IMG_1164, IMG_1160 trio).
+2. WAIST: Classic-2 has a sharp, thin, protruding flange — a distinct disc edge casting a hard line at the waist in all three materials (clearest on the ironwood DSC5362 and the angled resin shot DSC5375). Classic L has a soft, rounded ridge that blends into the bulbs.
+3. LOWER BULB: Classic-2 is plump and squat — widest low, broad flat base. Classic L is slimmer and longer, tapering gently to a narrower base.
+4. OVERALL PROPORTION: Classic-2 reads squatter/wider; Classic L reads taller/slimmer — consistent with 42x64 vs 42x65 but the silhouette difference is a redesign of the curves, not a 1mm trim.
+CAVEATS (recorded, do not weaken the verdict): the Classic L photos are complete brushes (with knot) while all three Classic-2 listings are handle-only, and framing/lighting differ (black vs white backgrounds) — but the three features above are shape features (flat-top cylinder vs domed barrel; sharp flange vs soft ridge), not framing artifacts, and they repeat across all three Classic-2 materials. The maker shape page carries NO Classic-2 diagram (grep: only "Classic Works Previous Series" / Classic-Narrow) — the photo comparison is the evidence; the diagram route stays open as a future confirmation.
+CATALOG: Classic-2 stays a DISTINCT shape, closest to Classic L but never a Classic L variant — the (1400) ruling now has visual confirmation. The (1400) zero-dataset-strings finding stands (no entry owed on dataset evidence).
+
+## (1396) ADVANCED — the （副本） Chubby 10 is a SECOND physical Silvery Chubby 10 [catalog]
+Live feed, both listings $60.00, avail [True, True]:
+- Original: 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 10', handle ...-silvery-chubby-10, created 2026-12-21T18:51:32-08:00, images DSC6963/DSC6965/DSC6966/DSC6964.
+- Copy: 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 10（副本）', handle ...-silvery-chubby-10-副本, created 2026-12-28T00:35:38-08:00, images DSC6911/DSC6912/DSC6913/DSC6914.
+Same body template (same Taobao link id 841839601528) — the （副本） suffix is the same Shopify duplicate-action fingerprint as the Classic-M lunar copy — but the photo sets are entirely distinct (DSC6911–6914 vs DSC6963–6966). A duplicate listing of the SAME physical brush would have no reason to carry a fresh photo batch; two distinct photo sets = two distinct physical brushes, each listed individually (the maker's numbered-resin pattern: one listing per physical brush). Contrast with the Classic-M lunar copy, where the photos were per-shape but the listing was template-only — here the photos are per-UNIT.
+CAVEAT / METHOD NOTE: the copy's DSC numbers (6911–6914) are LOWER than the original's (6963–6966) although the copy was created a week later — DSC batch order does NOT follow listing creation order (photos may predate listing, or batches interleave). Never date an ARNO listing by DSC number alone. New narrow lead (1404): Classic-2 complete-brush watch — all three Classic-2 listings are handle-only (hole 23/24–27/28mm) while the Classic L resin listings are complete brushes with knots; watch whether a complete Classic-2 brush ever lists (a knot pairing would pin the intended knot).
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk touch only — all 98 "changed" via updated_at 06:07 -> 08:07, prices identical).
+- (1155) .js re-sweep 16/16, 0 fails: FOUR movements vs c1400 resweep — First Snow -48 -> -49, Fougere Gothique -70 -> -71, Leviathan soap -46 -> -47, Seville -113 -> -114; package protection Tier 3 -1197 -> -1198; all else SAME (Sunny Lane AS -5, Sunny Lane soap -18, Ubrique -23, Lavender AS -3, 42 LE -12 deny, Leviathan EdT -7, Leviathan balm -15, Waves -46, Cheshire -37, Spice -47, Bay Rum -43; none qty>0). Seventh flat window in a row; the backorder flow continues (orders landing against zero stock).
+- (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite Prairie $75.
+- WWBW 118 -> 118.
+- (756)/(1304) Stirling 846 -> 846, zero price changes, zero availability flips.
+- (1354) Executive Man Body Butter STILL sold out; (1368) Yue EdT STILL sold out.
+- (1289) Eggnog NO CHANGE (splash $7.38 only).
+- (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix.
+- Arno 158 -> 158, no adds/removes; (1396) Fangcun Mountain-012 present; (1397) Scarab still 3 live, no further removals; Titan.VIP 6 live.
+- Oumo alt 512 -> 512, zero churn; Cerberus 27; Suzhou same 10 numbers (#6, #7, #15, #18–#24); (1323) ChiTu Inscribed STILL NO LISTING (2 Seal Edition only); (1322) Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty Shang&Zhou present (3).
+- (1337) TRC SM products.json STILL empty (0 products). TRC TwoFace 17 -> 17, identical titles. TWOFACE 31.
+- (1309) Oumo DNS STILL DEAD (dns.google: Status 2 SERVFAIL, lame delegation — same three nameservers 148.251.254.105 / 109.237.142.8 / 109.237.143.8 refusing).
+- (1372) titan.vip retried: HTTPS 000 AND HTTP 000 from this sandbox; arnoshavingbrush.com control 200 — live-browser job only.
+- (1092) LG 2026 winner STILL UNPINNED (web search: podcast still Episode 4 "S Gritty", Oct 27, 2026; no winner announcement; lathergames.com results are 2025/2023 threads).
+- (1389)/(1390) rechecked: no further Ming or Cerberus removals.
+- (1393) Van Gogh creation date still unpinned. (1394) Oct 2025 page-2 products still unidentified, no new capture.
+- (1401) "M = Medium" not rechecked this run (routes are ARNO IG / Titan.VIP, both live-browser). (1402) engraving-blank diameter 42 vs 43 not rechecked (needs physical measurement or Titan.VIP live read).
+
+## Dataset
+No new pull (sotd_2026_full.json: 18,991 records, max thread_date 2026-12-20). Dec 21–31 now ELEVEN days missing.
+
+## Reporting
+Routine learning — no report (one resolved narrow lead + one advanced resin-drop question + watch movements are catalog guidance recorded in the knowledge files, not a lineage/merge emergency, brand closure, or named-mystery solution; Classic-2 has zero dataset strings, so no catalog entry changes follow from it; the Chubby 10 finding concerns two listings of a shape with zero dataset strings).
+
+## Files in this run dir
+c1404_fetch.py/.txt, c1404_watchdiff.py/.txt, c1404_bm_js.py/.txt, c1404_bm_js_resweep.json, photos/c2_resin18.jpg, photos/c2_resin18b.jpg, photos/c2_ironwood.jpg, photos/c2_glaze005.jpg, photos/c2_glaze005b.jpg, photos/cL_resin3.jpg, photos/cL_resin3b.jpg, photos/cL_resin2.jpg, watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json … st_p4.json + urkunet_products.json + arno_products.json + oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json + trc_sm.json.

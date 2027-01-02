@@ -1,0 +1,105 @@
+B&M: 98 -> 98 | added 0 [] | removed 0 [] | changed 98
+   ~ 'Sunny Lane Aftershave Splash' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Sunny Lane Shaving Soap' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Ubrique Shaving Soap' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Lavender Aftershave Splash' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ '42 Shaving Soap (Limited Edition)' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'First Snow Shaving Soap' price 24.99 -> 24.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Leviathan Eau de Toilette, 50 ml' price 59.99 -> 59.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Leviathan Aftershave Balm' price 21.99 -> 21.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Dorco Stainless Barber Blades, 100 ct' price 6.49 -> 6.49 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+   ~ 'Derby Premium Barber Blades, 100 ct' price 7.99 -> 7.99 updated 2027-01-01T06:07:23-05:00 -> 2027-01-01T08:08:09-05:00
+CL: 12 -> 12 | added 0 [] | removed 0 [] | changed 12
+   ~ 'Lost Valley Eau de Toilette' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Envoi Eau de Toilette - To Be Discontinued' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ "Can't Stand the Rain Eau de Toilette - To Be Discontinued" price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Treget Eau de Toilette' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Sunrise on LaSalle Eau de Toilette - To Be Discontinued' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Confluence Eau de Toilette' price 75.00 -> 75.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'La Petite Prairie Eau de Toilette' price 75.00 -> 75.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Gift Card' price 10.00 -> 10.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Weinstrasse Eau de Toilette' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+   ~ 'Rose Santal Eau de Toilette' price 70.00 -> 70.00 updated 2027-01-01T05:07:40-06:00 -> 2027-01-01T07:08:26-06:00
+WWBW: 118 -> 118 | added 0 [] | removed 0 [] | changed 118
+   ~ 'PBJ' price 70.00 -> 70.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Bronze Spring' price 80.00 -> 80.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Green Pearl' price 65.00 -> 65.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Pink Marble' price 80.00 -> 80.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Copper Duel' price 65.00 -> 65.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Pink Marble' price 80.00 -> 80.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'LVR' price 65.00 -> 65.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'PBJ' price 70.00 -> 70.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Gold Spring' price 75.00 -> 75.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+   ~ 'Golden Hour' price 75.00 -> 75.00 updated 2027-01-01T04:07:57-07:00 -> 2027-01-01T06:08:43-07:00
+Urkunet: 19 -> 19 | added 0 [] | removed 0 [] | changed 19
+   ~ 'Assassin Razor Base Stand - 316L' price 45.00 -> 45.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Razor Top cap - 316L' price 39.00 -> 39.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Razor Base Plate - 316L' price 39.00 -> 39.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Razor Handle - 316L' price 39.00 -> 39.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Handle - Titanium Alloy' price 109.00 -> 109.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Top cap - Titanium Alloy' price 99.00 -> 99.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Base Plate - Titanium Alloy' price 89.00 -> 89.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Stand - Titanium Alloy' price 89.00 -> 89.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Stand - Bronze' price 79.00 -> 79.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+   ~ 'Assassin Master Edition Razor Base Plate - Bronze' price 79.00 -> 79.00 updated 2027-01-01T03:08:14-08:00 -> 2027-01-01T05:09:00-08:00
+Arno: 152 -> 152 | added 0 [] | removed 0 [] | changed 152
+   ~ 'ARNO  Shaving brush Silvery Fangcun Mountain-013' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 08' price 60.00 -> 60.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Lighthouse shaving brush #32 Resin' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Chubby-3 shaving brush #12 Resin' price 45.00 -> 45.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'ARNOxOUMO Glaze Shaving brush Silvery Chubby 10' price 60.00 -> 60.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Shark shaving brush #88 Resin' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'ARNO  Shaving brush Silvery Fangcun Mountain-012' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Submarine shaving brush #015 Resin' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Scarab shaving brush #015 Resin' price 45.00 -> 45.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+   ~ 'Arno Lighthouse shaving brush #31 Resin' price 40.00 -> 40.00 updated 2027-01-01T03:08:31-08:00 -> 2027-01-01T05:09:09-08:00
+TRC TwoFace: 17 -> 17 | added 0 [] | removed 0 [] | changed 17
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Greenland Intense Cooling 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Atlantis Mild Cooling 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Handmade Artisan Shave Soap Vanquish the Invaders 4oz' price 31.99 -> 31.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Handmade Artisan Shave Soap Sorrow & Joy 4oz' price 31.99 -> 31.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Soap Xisha Night 3.5oz' price 17.99 -> 17.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Xisha Night 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Vast and Soft 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Rose Lychee' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Italian Bitter Orange 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+   ~ 'TwoFace Brothers Golden Supreme Shaving Stick Baodao Pineapple 1.5oz' price 6.99 -> 6.99 updated 2027-01-01T06:08:49-05:00 -> 2027-01-01T08:09:28-05:00
+Stirling: 846 -> 846
+  added: []
+  removed: []
+  price changes: []
+  availability flips: []
+B&M 'Shaving Soap Sample: Seville': qty 0 avail [False] price 3.99
+B&M 'Seville Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Shaving Soap Sample: Fougère Gothique': qty 0 avail [False] price 3.99
+B&M 'Fougère Gothique Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Shaving Soap Sample: Bay Rum': qty 0 avail [False] price 3.99
+B&M 'Bay Rum Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Leviathan Eau de Toilette, 50 ml': qty 0 avail [True] price 59.99
+B&M 'Leviathan Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Shaving Soap Sample: Spice': qty 0 avail [False] price 3.99
+B&M 'Spice Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Shaving Soap Sample: Cheshire': qty 0 avail [False] price 3.99
+B&M 'Cheshire Aftershave Balm': qty 0 avail [True] price 21.99
+B&M 'Shaving Soap Sample: Waves': qty 0 avail [False] price 3.99
+B&M 'Waves Aftershave Balm': qty 0 avail [True] price 21.99
+Leviathan EdT: [('Leviathan Eau de Toilette, 50 ml', '59.99')]
+Oumo alt: 517 -> 517
+  added: []
+  removed: []
+  Cerberus listings: 28
+  Suzhou Garden listings: [('Suzhou Garden — Limited Edition shaving brush handle - #24', '2026-12-31T06:59:27-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #23', '2026-12-31T06:59:27-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #22', '2026-12-31T06:59:26-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #21', '2026-12-31T06:59:25-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #20', '2026-12-31T06:59:25-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #19', '2026-12-31T06:59:24-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #18', '2026-12-31T06:59:23-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #15', '2026-12-31T06:59:22-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #7', '2026-12-31T06:59:17-08:00'), ('Suzhou Garden — Limited Edition shaving brush handle - #6', '2026-12-31T06:59:17-08:00')]
+  Suzhou numbers present: [6, 7, 15, 18, 19, 20, 21, 22, 23, 24] | missing 1-24: [1, 2, 3, 4, 5, 8, 9, 10, 11, 12, 13, 14, 16, 17]
+  ChiTu listings: ['Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.6', 'Year of the Horse Limited Edition — "ChiTu" — Seal Edition - No.4']
+  Dynasty Shang&Zhou present: ['Dynasty - Shang&Zhou - 普贤真人 Limited Edition shaving brush handle', 'Dynasty - Shang&Zhou - 文殊广法天尊 Limited Edition shaving brush handle', 'Dynasty - Shang&Zhou - 广成子 Limited Edition shaving brush handle']
+  Exceed-7 present: False
+  TWOFACE products: 31
+  Elixir-2 present (word boundary): []
+  Smoking Monster products: []
+Arno Scarab listings: ['Arno Scarab shaving brush #015 Resin', 'Arno Scarab shaving brush #9 Resin', 'Arno Artisan ironwood-Scarab shaving brush #001', 'Arno Scarab shaving brush #4 Resin']
+Arno Titan.VIP listings: [('Titanium color engraving-Palace lunar surface  brush handle（only handle）', '2025-08-25T02:47:50-07:00'), ('Titanium color engraving-Classic L lunar surface  brush handle（only handle）', '2025-08-25T02:43:31-07:00'), ('Titanium color engraving-Forbidden City lunar surface  brush handle（only handle）', '2025-08-25T02:39:28-07:00'), ('Titanium color engraving-Forbidden City colored craters brush handle（only handle）', '2025-08-25T02:36:42-07:00'), ('Titanium color engraving-MINGUO lunar surface  brush handle（only handle)', '2025-03-31T02:34:16-07:00'), ('Titanium color engraving-Special version lunar surface  brush handle（only handle）', '2025-03-31T02:32:55-07:00')]
+Stirling Eggnog listings: [('Eggnog - Aftershave Splash', '7.38')]
+Stirling Yue EdT avail: [('Yue - Eau de Toilette (Cologne)', [False])]
+Stirling Executive Man Body Butter avail: [('Executive Man - Body Butter', [False])]
+TRC TwoFace count new: 17 | old: 17
+TRC SM products.json: 0

@@ -1,0 +1,62 @@
+ARNO products: 152
+vendors: Counter({'ARNO': 141, 'ARNO x Titan.VIP': 6, 'Smoking Monster': 5})
+product_types: Counter({'': 68, 'Chubby': 20, 'shark': 18, 'shaving brush knot': 15, 'MINGUO': 6, 'Titanium': 6, 'Classic': 5, 'cheongsam': 5, 'Forbidden City': 4, 'palace': 3, 'Cannon': 2})
+
+== hags: 0
+
+== smoking: 5
+   'Smoking Monster - Tallow base shaving soap - Zen Tea' handle=smoking-monster-tallow-base-shaving-soap-temptation-orange-的副本-1 created=2022-03-24T01:47:18-07:00 published=2023-11-10T02:37:27-08:00 price=100.00 avail=[True] vendor=Smoking Monster
+   'Smoking Monster - Tallow base shaving soap - Temptation Orange' handle=smoking-monster-tallow-base-shaving-soap-smoked-pineapple-的副本 created=2022-03-23T19:35:57-07:00 published=2023-11-10T02:37:26-08:00 price=100.00 avail=[True] vendor=Smoking Monster
+   'Smoking Monster - Tallow base shaving soap - My Old Man' handle=smoking-monster-tallow-base-shaving-soap-bonfire-leather-的副本-1 created=2022-03-23T19:28:33-07:00 published=2023-11-10T02:37:25-08:00 price=100.00 avail=[True] vendor=Smoking Monster
+   'Smoking Monster - Tallow base shaving soap - Walnut Cookies' handle=smoking-monster-tallow-base-shaving-soap-bonfire-leather-的副本 created=2022-03-23T19:26:00-07:00 published=2023-11-10T02:37:25-08:00 price=100.00 avail=[True] vendor=Smoking Monster
+   'Smoking Monster - Tallow base shaving soap - Bonfire Leather' handle=smoking-monster-tallow-base-shaving-soap-bonfire-leather created=2022-03-23T19:25:20-07:00 published=2023-11-10T02:37:25-08:00 price=100.00 avail=[True] vendor=Smoking Monster
+
+== twoface: 0
+
+== two-face: 0
+
+== montami: 0
+
+== oumo: 18
+   'ARNOxOUMO Glaze Shaving brush Silvery Chubby 08' handle=arnoxoumo-glaze-shaving-brush-silvery-chubby-08 created=2026-12-10T17:53:23-08:00 published=2026-12-27T16:29:19-08:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Chubby 10' handle=arnoxoumo-glaze-shaving-brush-silvery-chubby-10 created=2026-12-21T18:51:32-08:00 published=2026-12-24T17:07:43-08:00 price=60.00 avail=[True, True] vendor=ARNO
+   "Tyrant T-11 finest two band badger handtied knot---From OUMO'badger" handle=tyrant-t-11-finest-two-band-badger-handtied-knot-from-oumobadger created=2026-12-13T17:55:29-08:00 published=2026-12-13T18:04:21-08:00 price=102.32 avail=[True, True, True, True, True, True, True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Flame Mountain-003' handle=arnoxoumo-glaze-shaving-brush-silvery-flame-mountain-3 created=2026-11-19T17:47:33-08:00 published=2026-11-19T19:26:21-08:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Chubby 07' handle=arnoxoumo-glaze-shaving-brush-silvery-chubby-07 created=2026-11-01T22:23:42-08:00 published=2026-11-05T17:21:33-08:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush  Lighthouse 020' handle=arnoxoumo-glaze-shaving-brush-lighthouse-020 created=2026-09-10T20:35:13-07:00 published=2026-09-10T23:55:14-07:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Classic-2-005' handle=arnoxoumo-glaze-shaving-brush-silvery-classic-2-005 created=2026-09-03T01:39:49-07:00 published=2026-09-03T19:44:24-07:00 price=60.00 avail=[True, True] vendor=ARNO
+   "Super Fiber-ST-3 shaving brush knot---From OUMO'Synthetic" handle=super-fiber-st-3-shaving-brush-knot-from-oumosynthetic created=2026-08-03T23:34:41-07:00 published=2026-08-03T23:40:56-07:00 price=29.00 avail=[False, True, True, True, True, True, True, True, True, True, True, True, True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Shark 042' handle=arnoxoumo-glaze-shaving-brush-silvery-shark-42 created=2026-07-12T18:48:15-07:00 published=2026-07-12T18:49:58-07:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Shark-2 056' handle=arnoxoumo-glaze-shaving-brush-silvery-shark-2-056 created=2026-07-07T23:43:21-07:00 published=2026-07-09T19:39:37-07:00 price=65.00 avail=[True, True] vendor=ARNO
+   '“Pigsy - 2” luxurious Bristle knot---From OUMO' handle=pigsy-luxurious-bristle-shaving-brush-knot-from-oumo-副本 created=2026-06-29T18:34:39-07:00 published=2026-06-29T18:44:04-07:00 price=20.70 avail=[True, True, True, True, True, True, True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Chubby 03' handle=arnoxoumo-glaze-shaving-brush-silvery-chubby-03 created=2026-01-04T21:55:12-08:00 published=2026-04-24T00:58:07-07:00 price=60.00 avail=[True, True] vendor=ARNO
+   'ARNOxOUMO Glaze Shaving brush Silvery Shark 037' handle=arnoxoumo-glaze-shaving-brush-silvery-shark-037 created=2026-03-02T18:53:20-08:00 published=2026-03-02T18:54:01-08:00 price=60.00 avail=[True, True] vendor=ARNO
+   "Super Fiber-ST-1 shaving brush knot---From OUMO'Synthetic" handle=super-fiber-st-1-shaving-brush-knot-from-oumosynthetic-1 created=2025-11-18T19:09:21-08:00 published=2025-11-18T19:14:16-08:00 price=21.00 avail=[True, True, True, True, False, True, True, True, True, True] vendor=ARNO
+   "Super Fiber-ST-1 EX shaving brush knot---From OUMO'Synthetic" handle=super-fiber-st-1-shaving-brush-knot-from-oumosynthetic created=2025-11-18T19:03:41-08:00 published=2025-11-18T19:08:48-08:00 price=25.00 avail=[True, True, True, True, True, True, True, True] vendor=ARNO
+   '“Pigsy” luxurious Bristle shaving brush knot---From OUMO' handle=pigsy-luxurious-bristle-shaving-brush-knot-from-oumo created=2025-09-02T01:36:50-07:00 published=2025-09-02T01:39:19-07:00 price=20.70 avail=[True, True, True, True, True, True, True, True] vendor=ARNO
+   'ARNOxOUMO Collaborative Custom Brass Sandblasted Narwhal Shaving Brush Handle' handle=titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-副本 created=2025-08-10T18:43:38-07:00 published=2025-08-10T20:05:57-07:00 price=180.00 avail=[True, True, True] vendor=ARNO
+   "Super Fiber-ST-2 shaving brush knot---From OUMO'Synthetic" handle=super-fiber-st-2-shaving-brush-knot-from-oumo created=2025-02-20T17:49:16-08:00 published=2025-02-20T17:52:41-08:00 price=29.00 avail=[True, True, False, True, True, True, True, True] vendor=ARNO
+
+== griffith: 0
+
+== razor company: 0
+
+== smoking-monster handles live: 5
+   'Smoking Monster - Tallow base shaving soap - Zen Tea' price=['100.00'] avail=[True] created=2022-03-24T01:47:18-07:00 updated=2027-01-01T03:08:31-08:00
+   'Smoking Monster - Tallow base shaving soap - Temptation Orange' price=['100.00'] avail=[True] created=2022-03-23T19:35:57-07:00 updated=2027-01-01T03:08:31-08:00
+   'Smoking Monster - Tallow base shaving soap - My Old Man' price=['100.00'] avail=[True] created=2022-03-23T19:28:33-07:00 updated=2027-01-01T03:08:31-08:00
+   'Smoking Monster - Tallow base shaving soap - Walnut Cookies' price=['100.00'] avail=[True] created=2022-03-23T19:26:00-07:00 updated=2027-01-01T03:08:31-08:00
+   'Smoking Monster - Tallow base shaving soap - Bonfire Leather' price=['100.00'] avail=[True] created=2022-03-23T19:25:20-07:00 updated=2027-01-01T03:08:31-08:00
+
+== titles with no arno/oumo/smoking/hags/twoface: 11
+   'Class B-4 finest two band shaving brush knot' handle=class-b-4-finest-two-band-shaving-brush-knot
+   'Titanium color engraving-Palace lunar surface  brush handle（only handle）' handle=titanium-color-engraving-palace-lunar-surface-brush-handle-only-handle
+   'Titanium color engraving-Classic L lunar surface  brush handle（only handle）' handle=titanium-color-engraving-classic-l-lunar-surface-brush-handle-only-handle
+   'Titanium color engraving-Forbidden City lunar surface  brush handle（only handle）' handle=titanium-color-engraving-forbidden-city-lunar-surface-brush-handle-only-handle
+   'Titanium color engraving-Forbidden City colored craters brush handle（only handle）' handle=titanium-color-engraving-forbidden-city-colored-craters-brush-handle-only-handle
+   'Titanium color engraving-MINGUO lunar surface  brush handle（only handle)' handle=titanium-color-engraving-minguo-lunar-surface-brush-handle-only-handle
+   'Titanium color engraving-Special version lunar surface  brush handle（only handle）' handle=titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle
+   'Class A-5 Finest two band shaving brush knot NEW' handle=class-a-5-finest-two-band-shaving-brush-knot
+   'Class B-3 finest two band shaving brush knot' handle=class-b-1-finest-two-band-shaving-brush-knot-的副本
+   'Class A-4 Finest two band shaving brush knot' handle=class-a-1-finest-two-band-shaving-brush-knot-的副本
+   'Class C-3 finest two band shaving brush knot' handle=class-c-1-finest-two-band-shaving-brush-knot-的副本

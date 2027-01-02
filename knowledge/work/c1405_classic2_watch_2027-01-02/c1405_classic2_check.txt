@@ -1,0 +1,46 @@
+=== Classic-2 listings in live feed ===
+- 'Arno Artisan ironwood-Classic-2 shaving brush#001' | created 2026-09-18T00:14:04-07:00 | price 52.00 | avail [True, True, True] | knot-mention in body: True
+  body: Shaving Brush Knot     
+   A-5 Loft recommends   
+  Super Fiber-ST-2  
+   Super Fiber-ST-3   
+  Classic-2 style renewed.Completely redesigned handle shape with refined lines and improved ergonomics for a more comfortable grip.  
+ ---------------------- 
+ Classic-2   
+ 
+ Size： 
+ 42*64mm（+-0.5mm） 
+ Ho
+- 'Arno Classic-2 shaving brush #18 Resin' | created 2026-09-09T00:18:27-07:00 | price 40.00 | avail [True, True, True, True] | knot-mention in body: True
+  body: Shaving Brush Knot     
+   A-5 Loft recommends   
+  Super Fiber-ST-2  
+   Super Fiber-ST-3   
+  Classic-2 style renewed.Completely redesigned handle shape with refined lines and improved ergonomics for a more comfortable grip.  
+ ---------------------- 
+ Classic-2   
+ 
+ Size： 
+ 42*64mm（+-0.5mm） 
+ Ho
+- 'ARNOxOUMO Glaze Shaving brush Silvery Classic-2-005' | created 2026-09-03T01:39:49-07:00 | price 60.00 | avail [True, True] | knot-mention in body: True
+  body: Shaving Brush Knot     
+   A-5 Loft recommends   
+  Super Fiber-ST-2  
+   Super Fiber-ST-3   
+ 
+  Classic-2 style renewed.Completely redesigned handle shape with refined lines and improved ergonomics for a more comfortable grip.  
+ ---------------------- 
+ Classic-2   
+ 
+ Size： 
+ 42*64mm（+-0.5mm） 
+ 
+
+=== Classic L resin listings (complete-brush comparison) ===
+- 'Titanium color engraving-Classic L lunar surface  brush handle（only handle）' | created 2025-08-25T02:43:31-07:00 | price 250.00 | knot-mention: False
+- 'Arno Classic L shaving brush #3 Resin' | created 2024-10-17T01:11:15-07:00 | price 169.20 | knot-mention: True
+- 'Arno Classic L shaving brush #2 Resin' | created 2024-10-17T01:09:50-07:00 | price 169.20 | knot-mention: True
+
+=== any Classic-2 handle in variants/titles beyond the 3 known? ===
+total classic-2: 3

@@ -1,0 +1,8 @@
+titan_vip_wildcard -1 rows
+titan_vip_root 1 rows
+    ['vip,titan)/', '20211225201847', 'http://titan.vip/', 'text/html']
+arno_special_complete -1 rows
+arno_engraving_special 3 rows
+    ['com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', '20250419173519', 'https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', 'text/html']
+    ['com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', '20251008095504', 'https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', 'text/html']
+    ['com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', '20260607105337', 'https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle', 'text/html']

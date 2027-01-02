@@ -1,0 +1,111 @@
+# Run 2027-01-01 ~19:06 CST — (1388) gallery images RESOLVED; (1385) 31mm cull RESOLVED; watches [catalog]
+## Evidence note: c1389_1388_gallery_2027-01-01
+
+## Thread
+Backlog (1388): DSC3282/DSC3283 — the two unread ARNO titanium gallery images
+from the (1383) run — which finish/angle? Plus (1385): the 31mm cull — was
+any 31mm titanium handle ever sold? Plus the standing watches (last full
+pass 15:06 CST).
+
+## (1388) RESOLVED — both are Polishing-finish gallery shots [catalog]
+- Viewed DSC3282.jpg (77,061 B) and DSC3283.jpg (131,288 B), downloaded live
+  from the ARNO CDN by the 17:06 run (HTTP 200, 2027-01-01). Both show the
+  SAME complete Forbidden City brush as DSC3281: mirror-polished chrome-like
+  titanium handle with sharp black/white reflections, two-band badger knot
+  (cream/white tips, dark band), same turned-ring handle profile, flat base.
+- DSC3282: low side view, flat base facing camera, knot in profile.
+  DSC3283: three-quarter view, knot face-on, handle rings prominent.
+- Neither shows the Ice flowers finish (matte frosted, DSC1215). The
+  Forbidden City gallery mapping is now complete: 4 images — 1 Ice flowers
+  (DSC1215, variant-mapped), 3 Polishing (DSC3281 variant-mapped + og:image;
+  DSC3282/DSC3283 gallery-only, no variant mapping in the JSON).
+- Catalog: no new guidance — the (1383) finish-attribute ruling stands;
+  validators citing gallery photos can now name all four images.
+
+## (1385) RESOLVED — 31mm was a KNOT size, menu-only, zero dataset sales [catalog]
+- TERMINOLOGY CORRECTION to the lead: "31mm" in the ARNO titanium menus is
+  a KNOT diameter (variant titles "25*20mm" / "27*20mm" / "29*20mm" /
+  "31*20mm" = knot diameter x loft), never a handle size. The lead's
+  "31mm titanium handle" means a 31mm-knot titanium brush.
+- MENU EVIDENCE (from the saved captures, re-verified this run): the Oct
+  2024 menus offered 31mm knots on every plain titanium handle (Forbidden
+  City variant JSON in fc_product_20241016.html: "Polishing / 31*20mm" and
+  "Ice flowers / 31*20mm", 22 occurrences of "31*20mm" on the page) and on
+  the engraving handle (all four artworks, 27/29/31). Jan 2025: 31mm gone
+  from every plain handle; engraving lost it by Mar 2025 (the split).
+  The 2022 complete brushes never offered it (23/24 + 25/26mm only).
+- DATASET CENSUS (sotd_2016–2026_full.json, 242,991 rows + matched_2016–
+  2026): same-string "31mm" + titanium/arno = ZERO hits. Row-level
+  (31mm in any field + arno/titan in any field) = 67 hits, ALL false
+  positives on inspection — Zenith B35 / MOAR BOAR 31mm boar knots (the
+  31mm is the Zenith brush) paired with titanium R41 razors, Kai Captain
+  Titan blades, or Blackland Blackbird Titanium in other fields. Zero
+  genuine strings naming a 31mm-knot ARNO titanium brush.
+- VERDICT: 31mm was a listed menu option (Oct 2024 – Jan/Mar 2025) with
+  NO attested sale in the dataset. "Was any ever sold" stays formally
+  unproven (menu listing is not a sale; dataset silence is not proof of
+  no sale), but with zero attestations across the full corpus and the
+  option culled within ~5 months, treat it as menu-only. CATALOG: never
+  create a 31mm titanium entry on menu evidence alone; 31mm is a
+  knot-size attribute that existed in the Oct 2024 menu only. Re-open
+  only on a 31mm-knot titanium brush photo or post.
+
+## Watches [catalog] (feeds fetched 19:06–20:10 CST, all HTTP 200)
+- (478) B&M 98 -> 98, zero flips (bulk touch only — all products share one
+  updated_at 2027-01-01T20:09:20-05:00). (1155) .js re-sweep 15/16 on the
+  sweep pass (Sunny Lane AS 429, recovered on single-target retry, -5,
+  consistent — full 16-key baseline restored; resweep JSON backfilled
+  with the retry value): Ubrique -22->-23, First Snow -46->-48,
+  Leviathan EdT -6->-7, Leviathan balm -13->-14, Fougere Gothique
+  -68->-69, Waves -43->-45, Seville -109->-113, Bay Rum -42->-43,
+  package protection Tier 4 -837->-840, Tier 5 -389->-390, Tier 6
+  -85->-86; all else SAME; none qty>0. Orders still landing against
+  zero stock. (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes,
+  zero availability flips; (1354) Executive Man Body Butter STILL sold
+  out; (1368) Yue EdT STILL sold out. (1289) Eggnog NO CHANGE (splash
+  $7.38 only). (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix. Arno 151 -> 151; (1298)
+  Scarab 4 live; Titan.VIP 6 live.
+- Oumo alt 516 -> 514 — TWO REMOVALS (new leads (1389)/(1390)):
+  'OUMO Lab - Cerberus - Beacon Tower Shaving Brush#12' (Cerberus 28->27)
+  and 'Master Edition — Stabilized Wood — "Ming Exceed-壹" shaving brush
+  handle - No.13' (second Ming-vessel family removal after ZhanJiao
+  '灵络'). Both sell-out-consistent per the (1335) unpublish rule.
+  Suzhou same 10 numbers (6,7,15,18-24); (1323) ChiTu Inscribed STILL
+  NO LISTING (Seal No.4 + No.6 only); (1322) Exceed-7 absent; (1326)
+  Elixir-2 absent; (1328) Dynasty gone handles still gone; TWOFACE 31.
+  (1337) TRC SM products.json STILL empty. TRC TwoFace 17 -> 17,
+  identical titles.
+- (1309) Oumo DNS STILL DEAD — oumo.com: Google Public DNS Status 2
+  (SERVFAIL), "Name servers refused query (lame delegation?)", same
+  three nameservers (109.237.142.8, 148.251.254.105, 109.237.143.8).
+  ROUTE NOTE: an earlier check this run hit oumoshavingbrush.com by
+  mistake (resolves fine, 23.227.38.36 — it is the alt feed domain and
+  was never the dead one); (1309) is oumo.com ONLY.
+- (1092) LG 2026 winner STILL UNPINNED (web search: podcast still
+  Episode 4 "S Gritty", Oct 27, 2026; no winner announcement surfaced).
+- (1372) titan.vip RETRIED, still open — curl 000 on / and
+  /products.json (10s timeouts); same sandbox egress failure, live-browser
+  job only.
+
+## New narrow leads
+- (1389) Ming Exceed-1 No.13 removal — second Ming-vessel family removal
+  (after ZhanJiao '灵络' at 11:06); watch Ming sell-through pace: which
+  Exceed-1 numbers remain, and does the Exceed line empty like ZhanJiao?
+- (1390) Cerberus Beacon Tower #12 removal — Cerberus 28->27; Beacon Tower
+  was an 18-piece run; track remaining Beacon Tower numbers (#12 is the
+  first Beacon Tower removal noted).
+
+## Files in this directory
+- c1389_1388_gallery_2027-01-01_evidence.txt (this note)
+- c1389_fetch.py / c1389_fetch.txt (feed fetch script + log)
+- c1389_bm_js.py / c1389_bm_js.txt (B&M .js re-sweep + log)
+- c1389_bm_js_resweep.json (16-key baseline; Sunny Lane AS backfilled
+  from the retry, -5)
+- c1389_watchdiff.py / c1389_watchdiff.txt (feed diff vs c1383 baselines)
+- watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json … st_p4.json + urkunet_products.json + arno_products.json +
+  oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json + trc_sm.json

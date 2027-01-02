@@ -1,0 +1,115 @@
+# Run 2027-01-01 ~07:06 CST — (1369) Titan.VIP identity RESOLVED
+## Evidence note: c1372_titanvip_2027-01-01
+
+## Thread
+Backlog (1369): "Titan.VIP" appears ONLY as the Shopify vendor string
+"ARNO x Titan.VIP" on 6 ARNO titanium-color-engraving handles; zero web
+attestation in the 05:06 run's search. Resolve: company, collaborator, or
+material supplier?
+
+## Method
+1. Re-read the 6 products' full body_html from the 05:06 baseline
+   (work/c1369_hags_arno_audit_2027-01-01/watches/arno_products.json).
+   Every body links TWO pages:
+   - https://arnoshavingbrush.com/pages/titanium-handle-shape
+   - https://arnoshavingbrush.com/blogs/%E6%96%B0%E9%97%BB/titan-tianzun-%E6%B3%B0%E5%9D%A6%E5%A4%A9%E5%B0%8A-studio-introduce
+   ("Titan Tianzun （泰坦天尊）Studio introduce", ARNO blog, March 25, 2022)
+2. Fetched both pages live (HTTP 200; /tmp/titan_blog.html 267,813 bytes;
+   /tmp/titan_page.html 257,231 bytes; text-extracted, scripts stripped).
+3. Fetched both titanium collections' products.json (identical 6 products).
+4. DNS for titan.vip via dns.google DoH (resolves; HTTPS fetch from this
+   sandbox fails HTTP 000 — egress, not evidence of non-existence).
+5. Web searches: "Titan.VIP" (EN), "Titan Tianzun" studio (EN),
+   泰坦天尊 钛 雕刻 剃须刷 (ZH) — no independent source names the studio;
+   results are unrelated (Titaner razors, laser-engraving guides, Dovo
+   Shavette Titan). Do NOT conflate Titan Tianzun with Titaner.
+
+## Source text (verbatim, ARNO's own blog, 2022-03-25)
+Title: "Titan Tianzun （泰坦天尊）Studio introduce"
+> "We salute those pioneers of great craftsmanship!
+> Titan Tianzun （泰坦天尊）Studio is the pioneer of titanium color
+> engraving technology.
+> Titanium color engraving technology is to use engraving tools to carve
+> the surface of titanium metal products, then use various techniques for
+> coloring. Different temperatures and times produce different colors, so
+> as to make a world famous work on the surface of titanium metal products.
+> The whole process is manual, and it requires a master with rich carving
+> experience to design and create, and each ordinary titanium product
+> becomes a collectible artwork after their processing.
+> The processing of each of titanium shaving handle requires more than 30
+> hours of work, and the artisan's painstaking efforts have been injected
+> into it.
+> Titan Tianzun （泰坦天尊）Studio is currently developing other color
+> schemes, we will keep pace, I believe that in the near future, Titan
+> Tianzun （泰坦天尊）can create more shocking works.
+> Titan Tianzun（泰坦天尊） Studios is the pioneer and promoter of this
+> technology, and we are honored to work with such a great studio to
+> promote this art to the world."
+
+## The six live listings (both collections identical)
+Collection /collections/titanium-color-engraving AND
+/collections/titanium-shaving-brush — same 6 products, live 2027-01-01:
+| title | created | price | avail |
+| Titanium color engraving-Palace lunar surface brush handle (only handle) | 2025-08-25 | $250.00 | True |
+| Titanium color engraving-Classic L lunar surface brush handle (only handle) | 2025-08-25 | $250.00 | True |
+| Titanium color engraving-Forbidden City lunar surface brush handle (only handle) | 2025-08-25 | $250.00 | True |
+| Titanium color engraving-Forbidden City colored craters brush handle (only handle) | 2025-08-25 | $270.00 | True |
+| Titanium color engraving-Special version lunar surface brush handle (only handle) | 2025-03-31 | $250.00 | True |
+| Titanium color engraving-MINGUO lunar surface brush handle (only handle) | 2025-03-31 | $250.00 | True |
+All vendor "ARNO x Titan.VIP", product_type "Titanium",
+tags include 'Titanium', 'Titanium color' (+ '25.5夏至未至' on the Aug 25
+four). Bodies: shape size blocks (Palace 42*65mm, Tomahawk 42*65mm,
+Forbidden City 43*55mm, Special version 42*60mm/42*65mm), hole 25–30mm,
+depth 16–20mm, handle-only. Zero "titan.vip" string in any body.
+
+## Resolution
+- "Titan.VIP" = Titan Tianzun （泰坦天尊） Studio — a titanium
+  color-engraving studio; ARNO's collaborator. The vendor string
+  "ARNO x Titan.VIP" is ARNO's rendering of the studio's name/handle
+  (titan.vip is its domain handle; the domain resolves in DNS to
+  47.111.249.151, Alibaba Cloud — site content NOT read from this
+  sandbox, so the domain→studio link is a strong inference from the
+  vendor string, not a verified site read).
+- ESTABLISHED (maker-side primary: ARNO's own blog + live feed).
+- CORRECTION to the 05:06 run's reading: "Titanium color" is NOT a
+  resin finish colour. The handles ARE titanium metal — hand-engraved
+  and heat-coloured, >30 hours of hand work each. The 05:06 line
+  ("'Titanium color' reads as a finish, not a material claim") is
+  SUPERSEDED. Catalog: these are titanium-metal handles; never file
+  them as resin/acrylic colourways.
+- Timeline: collab announced on ARNO's blog 2022-03-25; the dataset's
+  earliest titanium ARNO brush is ChrisVanMeer's "Arno Brush - Special
+  Version Titanium Carved Van Gogh Starry Sky Class A-2" (first use
+  2022-05-10, 17 rows to 2023-12-07) — the collab was retailing complete
+  titanium brushes within ~6 weeks of the blog intro. The six live
+  listings are the 2025 handle-only SKU generation, not the collab's
+  start. The Van Gogh Starry Night handle page was later repurposed for
+  the ARNOxOUMO brass Narwhal collab handle (vendor ARNO, $180, created
+  2025-08-10) — a DIFFERENT collab on a recycled slug; never fold the
+  Narwhal into Titan.VIP.
+- "Classic L" in the titanium line = the Tomahawk shape (body size block
+  reads "'Tomahawk': Size:42*65mm") — the L/Tomahawk naming overlap is a
+  listing quirk, noted for validators, not a separate shape claim.
+- No other Titan.VIP / Titan Tianzun product exists on ARNO's store
+  (vendor census 152: ARNO 141, ARNO x Titan.VIP 6, Smoking Monster 5).
+
+## Residual leads
+- (1372) titan.vip site read — live-browser job: confirm the domain
+  serves the Titan Tianzun Studio site (About/contact naming the studio)
+  vs a parked/generic page; also whether the studio sells direct.
+- (1373) 2022–2024 titanium retail gap — the blog is Mar 2022 and the
+  Van Gogh brush attests May 2022, but the live feed's titanium SKUs all
+  date 2025-03-31+. Were there 2022–2024 titanium handle listings now
+  delisted (CDX was 429-blocked this run; retry later), or was the line
+  complete-brush-only until 2025?
+- (1374) "Titanium color engraving" vs "Titanium Carved" wording — the
+  dataset's 2022 string says "Titanium Carved"; the store says "Titanium
+  color engraving". Same technique, two wordings (poster paraphrase vs
+  maker title) — fold rule already implied; validators to note.
+- (1317) titanium handle-shape page live-browser read — still open
+  (text fetch returns only the currency picker; gallery images untested).
+
+## Files
+- /tmp/titan_blog.html, /tmp/titan_page.html (raw fetches; ephemeral)
+- /tmp/arno_titanium-color-engraving.json, /tmp/arno_titanium-shaving-brush.json
+- This note: knowledge/work/c1372_titanvip_2027-01-01/c1372_titanvip_2027-01-01_evidence.txt

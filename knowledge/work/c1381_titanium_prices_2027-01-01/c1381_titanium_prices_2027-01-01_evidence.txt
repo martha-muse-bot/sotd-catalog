@@ -1,0 +1,157 @@
+# Run 2027-01-01 ~13:06 CST — (1377) Titan.VIP price history; (1378) Bonfire replay retry; watches
+
+Thread pulled: backlog (1377) Titan.VIP handle price history ($300 variant in
+Oct 2024 / Jan 2025 captures vs $250/$270 live); (1378) retry the Bonfire
+Leather 2025-04-19 / 2025-07-18 Wayback replays; (1379) ARNO Silvery Fangcun
+Mountain-012 delist mechanism; standing watches.
+
+## (1377) ARNO titanium price history — RESOLVED [catalog]
+
+Sources: saved Wayback captures in
+knowledge/work/c1377_titanium_replay_2027-01-01/ (coll_ti_20220404.html,
+coll_ti_20241013.html, coll_ti_20250118.html) re-parsed this run + live
+arnoshavingbrush.com/products.json (c1381 fetch, 151 products).
+
+### 2022-04-04 — five complete 28mm brushes (collection meta JSON decoded)
+window.ShopifyAnalytics.meta "products" lists exactly 5 products, vendor ARNO:
+- 7444380090626 Special customized version (type 剃须刷)
+- 7444329169154 Forbidden City
+- 7444328513794 Classic (type "Candied haws" — the -副本 title-shuffle trap, (1376))
+- 7444322025730 Palace
+- 7444073873666 Chubby
+Variant menu (identical on all five):
+- "28mm / SHD Class C-1 / Bulb" $244.20; "28mm / SHD Class C-1 / Fan" $244.20
+- "28mm / Extreme density Class C-1 / Bulb" $249.70; "... / Fan" $249.70
+- "28mm / None / None" $160.00
+Grid shows "From $160.00" (×10 = 5 products × 2 renders).
+CORRECTION to Run 2027-01-01 ~09:06 (1373): the complete brushes were
+$244.20 (SHD C-1 knot) / $249.70 (Extreme density C-1 knot), NOT "$160 each".
+$160 was the None/None variant — no knot selected = handle-only price, read
+against the knot-named variants. The 09:06 run also said "FOUR" complete
+brushes; the meta JSON proves FIVE (Forbidden City was missed). The 11:06
+run's "three complete brushes" counted only the -副本 copies visible in its
+parse.
+CORRECTION to (1373) on the engraving handle: the generic "Titanium color
+engraving brush handle (only handle)" was NOT in the 2022-04-04 collection's
+product list (meta JSON = 5 brush products only). It existed site-wide by
+then: the capture's announcement bar reads "Titanium color engraving will be
+available at 2022.4.1 08:00 PST" and the site nav links
+/products/titanium-color-engraving-brush-handle-only-handle. Its launch price
+is unpinned from this capture (nav carries no price) — new lead (1382).
+
+### 2024-10-13 — 9 products, ALL handle-only
+Grid "From" price (lowest variant) + structured-blob variant ("Polishing / 25*20mm"):
+- Classic narrow: From $90.00; Polishing $130.00
+- Forbidden City: From $105.00; Polishing $145.00
+- MIN GUO: From $105.00; Polishing $145.00
+- Tomahawk: From $110.00; Polishing $150.00
+- Halberd: From $120.00; Polishing $160.00
+- Palace: $150.00 (single variant, Polishing)
+- Special version: $150.00 (single variant, Polishing)
+- Generic engraving handle (ARNO x Titan.VIP, id 7633839227138): From $200.00;
+  structured variant "Special version / Van Gogh starry sky / 27*20mm" $300.00
+- Van Gogh Starry Night standalone (id 8804810981634): $300.00 (single variant 25*20mm)
+Caveat: the capture's structured JSON carries only ONE variant per product
+(the Polishing one); the cheaper variants behind the "From" prices are
+unpinned (finish names unknown) — new lead (1381).
+
+### 2025-01-18 — 12 products, ALL handle-only
+Adds: Chubby $160.00, Classic L $150.00, Clock $150.00 (all single-variant).
+Price rises vs Oct 2024:
+- Classic narrow: From $90 → $110; Polishing $130 → $150
+- Forbidden City: From $105 → $120; Polishing $145 → $150
+- MIN GUO: From $105 → $120; Polishing $145 → $150
+- Tomahawk: From $110 → $120; Polishing $150 → $150 (unchanged)
+Unchanged: Halberd (From $120 / Polishing $160), Palace $150, Special $150,
+engraving generic From $200, Van Gogh variant $300, Van Gogh standalone $300.
+
+### Live 2027-01-01 (c1381 fetch, 151 products) — 6 Titan.VIP engraving handles only
+- Lunar surface $250.00: Palace, Classic L, Forbidden City (created 2025-08-25),
+  MINGUO, Special version (created 2025-03-31)
+- Colored craters $270.00: Forbidden City (created 2025-08-25)
+All plain ARNO titanium handles ($90–$160 era) are delisted; the $300 Van Gogh
+standalone and the generic engraving handle are both gone.
+Answer to (1377)'s question: the $300 belonged to the Van Gogh Starry Sky
+artwork line — the generic engraving handle's Van Gogh variant AND the
+standalone Van Gogh handle, both $300 in Oct 2024 and Jan 2025. No current
+$250/$270 handle was ever $300 (lunar-surface handles were created Mar/Aug
+2025 at $250; no earlier price evidence for them). The second-generation
+engraving line tops out at $270 — $30 below the first generation's $300 top.
+
+## (1378) Bonfire Leather replays — RESOLVED (bracket narrowed) [catalog]
+c1381_replay.py, exact timestamps from c1377 (id_ replay URLs). Both landed
+first attempt (HTTP 200, ~246 KB each) — the 000/302 failures of the 11:06 run
+did not recur.
+- bonfire_20250419.html (20250419170128): $20.90 (price field 2090), single $ amount
+- bonfire_20250718.html (20250718160641): $20.90 (price field 2090), single $ amount
+(1370) bracket now 2025-07-18 → 2025-10-08 (was 2025-01-18 → 2025-10-08).
+Full Bonfire price line: $20.90 on 2025-01-18, 2025-04-19, 2025-07-18;
+$100.00 on 2025-10-08, 2026-06-07, live. Other four SM scents still unpinned
+(Zen Tea has zero CDX captures; Bonfire bracket = proxy).
+
+## (1379) ARNO unpublish mechanism — RESOLVED [catalog]
+Live ARNO feed (151 products, c1381 fetch): ZERO unavailable listings — every
+product available:true. 67 numbered listings, none unavailable. Fangcun
+Mountain live: -013 (created 2026-12-21, available) + ironwood #001
+(2026-09-18, available). "Silvery Flame Mountain-012" exists (different
+mountain — Flame, not Fangcun); no Fangcun -012 anywhere. So ARNO unpublishes
+sold-out products rather than listing them unavailable — the (1335) Oumo
+unpublish rule holds for ARNO too. Silvery Fangcun Mountain-012's removal is
+therefore consistent with a sell-out; "pulled" remains possible but has no
+positive evidence, and the store's pattern is unpublish-on-sellout. (1379)
+closed as mechanism-established; the sold-out-vs-pulled distinction for -012
+itself is unresolvable from feed data alone.
+
+## (1372) titan.vip — RETRY, still open [catalog]
+dns.google DoH: titan.vip A = 47.111.249.151 (unchanged). HTTPS 000, HTTP 000
+from this sandbox (arnoshavingbrush.com control 200). Live-browser job only.
+
+## (1309) Oumo DNS — STILL DEAD
+dns.google DoH oumo.com NS: Status 2, "Name servers refused query (lame
+delegation?)" — same three nameservers refusing (109.237.143.8,
+109.237.142.8, 148.251.254.105). oumoshavingbrush.com resolves fine (control,
+not re-probed this run — see c1377).
+
+## Watches [catalog] (c1381_fetch.py + c1381_watchdiff.py vs c1377 11:06 baseline)
+All 14 feeds fetched (first-attempt 429s on bm/cl/urkunet/arno/trc_twoface/
+st_p1/oumo_alt_p1, all recovered on retry; final HTTP 200 throughout).
+Zero adds / removes / price changes / availability flips on every feed:
+- (478) B&M 98 → 98, zero flips (bulk updated_at touch only, 2027-01-01T14:12:44-05:00)
+- (e) CL 12 → 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all $70/2 oz; Confluence $75, La Petite Prairie $75
+- WWBW 118 → 118; Urkunet 19 → 19, zero Strix; Arno 151 → 151; TRC TwoFace 17 → 17
+- (756)/(1304) Stirling 846 → 846, zero changes; (1354) Executive Man Body
+  Butter STILL sold out; (1368) Yue EdT STILL sold out; (1289) Eggnog splash
+  $7.38 only; (1292) BF2026 balms NO CHANGE (all 9 $8.95)
+- Oumo alt 516 → 516, zero churn; Cerberus 28; Suzhou same 10 numbers live
+  (6,7,15,18–24); ChiTu Seal only (No.4, No.6 — Inscribed STILL NO LISTING,
+  (1323)); Exceed-7 absent (1322); Elixir-2 absent (1326); Dynasty Shang&Zhou
+  same 3; TWOFACE 31; (1298) Scarab 4 live; Titan.VIP 6 live
+- (1337) TRC SM products.json STILL {"products":[]}
+- (1335)/(1380) Ming ZhanJiao '灵络' STILL gone, no further Ming removals
+- (1092) LG 2026 winner STILL UNPINNED (not re-searched this run — podcast
+  still Episode 4 per c1377; recheck next run if time permits)
+
+## (1155) B&M .js re-sweep (c1381_bm_js.py, 16 targets, 1 fail)
+- Sunny Lane AS .js FAILED (HTTP 429 then empty replies ×3 retries) — UNFETCHED
+  this run; old baseline −5 stands, but the c1381 resweep JSON has NO key for
+  it: next run must treat it as NO-BASELINE, not a change.
+- Deltas vs c1377 baseline: Ubrique −21→−22; First Snow −45→−46; Fougère
+  Gothique −67→−68; Waves −40→−42; Seville −107→−108; package protection
+  Tier 2 −1688→−1690, Tier 3 −1197→−1198, Tier 5 −388→−389.
+- SAME: Sunny Lane soap −18, Lavender AS −3, 42 LE −12 (deny), Leviathan EdT
+  −6, Leviathan balm −13, Cheshire −36, Spice −47, Leviathan soap −45,
+  Bay Rum −42. None qty>0.
+- (1223) Leviathan EdT still $59.99.
+
+## Dataset
+No new pull (sotd_2026_full.json re-verified in c1377: 18,991 records, max
+thread_date 2026-12-20). Dec 21–31 now ELEVEN days missing.
+
+## Files in this run dir
+c1381_replay.py/.txt, bonfire_20250419.html, bonfire_20250718.html,
+c1381_fetch.py/.txt, c1381_watchdiff.py/.txt, c1381_bm_js.py/.txt,
+c1381_bm_js_resweep.json, watches/bm_products.json + cl_products.json +
+wwbw_products.json + st_p1.json … st_p4.json + urkunet_products.json +
+arno_products.json + oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json +
+trc_sm.json, this evidence note.

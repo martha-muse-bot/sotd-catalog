@@ -1,0 +1,46 @@
+field x year:
+  ('aftershave', '2018') 4
+  ('aftershave', '2019') 3
+  ('aftershave', '2020') 1
+  ('aftershave', '2022') 1
+  ('brush', '2017') 1
+  ('brush', '2018') 1
+  ('brush', '2024') 18
+  ('brush', '2025') 18
+  ('brush', '2026') 7
+  ('razor', '2020') 1
+  ('soap', '2017') 1
+  ('soap', '2018') 3
+  ('soap', '2019') 6
+  ('soap', '2020') 5
+  ('soap', '2021') 3
+  ('soap', '2022') 4
+  ('soap', '2023') 2
+
+('aftershave', 'Executive Man Mentholated Splash, Classic 24 Balm') -> [('2018-07-21', 'spazztik88')] n= 1
+('aftershave', 'Executive Man Splash, Classic 24 Balm') -> [('2019-04-02', 'spazztik88')] n= 1
+('aftershave', 'Executive Man mentholated Splash, Classic 24 Balm') -> [('2018-08-09', 'spazztik88')] n= 1
+('aftershave', 'Lemon Witch Hazel, Classic 24 balm') -> [('2018-10-09', 'spazztik88')] n= 1
+('aftershave', 'Stirling Executive Man Splash, Classic 24 Balm') -> [('2019-02-22', 'spazztik88')] n= 1
+('aftershave', 'Stirling Executive Man, Classic 24 balm') -> [('2019-06-15', 'spazztik88')] n= 1
+('aftershave', 'Stirling Soap Co. MITA / MITA Witch Hazel & Aloe | Wickham Soap Co. - 1912 Class') -> [('2018-02-23', 'Johnnedefrakroen')] n= 1
+('aftershave', 'Wickham 1912 - Classic 24 - Balm') -> [('2022-06-08', 'spazztik88')] n= 1
+('aftershave', '[Ariana & Evans - Spartacus - Aftershave](https://trythatsoap.com/collection/120') -> [('2020-06-09', 'k33lBo55a')] n= 1
+('brush', 'Chisel & Hound Classic 26mm V23 Fanchurian') -> [('2024-03-12', 'gcgallant'), ('2024-03-13', 'gcgallant'), ('2024-03-14', 'gcgallant')] n= 34
+('brush', 'Chisel & Hound Classic 26mm V23 Fanchurian $COMPOSITE') -> [('2025-06-10', 'gcgallant')] n= 1
+('brush', 'Envy Alluminati classic 25mm badger') -> [('2018-05-30', 'jmoney_84')] n= 1
+('brush', 'Fine Classic 20mm') -> [('2017-08-22', '1Raizen')] n= 1
+('brush', 'Trotter Handcrafts Nocturnal Classic 26mm T1 Manchurian  Badger') -> [('2025-01-18', 'brokenjaw622'), ('2025-02-12', 'brokenjaw622'), ('2025-03-04', 'brokenjaw622')] n= 8
+('razor', 'Wilkinson Classic 2-piece') -> [('2020-10-12', 'Ironbeard_SYS')] n= 1
+('soap', 'T+S - Classic 2') -> [('2021-09-18', 'Ali4451')] n= 1
+('soap', 'Whickam Classic 24') -> [('2018-08-09', 'spazztik88')] n= 1
+('soap', 'Whickhams Soap Co Classic 24') -> [('2020-06-09', 'LathaLife')] n= 1
+('soap', 'Wickham 1912 "Classic 24" (Sample)') -> [('2019-01-17', 'jpq3366')] n= 1
+('soap', 'Wickham 1912 - Classic 24') -> [('2019-04-23', 'sgrdddy'), ('2019-10-17', 'hellacat'), ('2022-07-15', 'rDuck85')] n= 3
+('soap', 'Wickham 1912 - Classic 24 - Aventus scented soap') -> [('2022-06-08', 'spazztik88')] n= 1
+('soap', 'Wickham 1912 - Classic 24 | 15') -> [('2019-06-15', 'spazztik88')] n= 1
+('soap', 'Wickham 1912 Vegetal - Classic 24') -> [('2019-10-15', 'hellacat')] n= 1
+('soap', 'Wickham Classic 24') -> [('2018-07-21', 'spazztik88'), ('2018-10-09', 'spazztik88'), ('2019-04-06', 'relided')] n= 5
+('soap', 'Wickham Soap Co. Classic 24') -> [('2017-06-17', 'Ca11_Me_Sir')] n= 1
+('soap', 'Wickham Soaps Classic 24') -> [('2021-11-28', 'Reetgeist'), ('2022-01-23', 'Reetgeist'), ('2022-03-02', 'Reetgeist')] n= 3
+('soap', '[Wickham Soap Co. - Classic 24 - Soap](https://trythatsoap.com/collection/1282/?') -> [('2020-07-07', 'Enndeegee'), ('2020-07-09', 'Enndeegee'), ('2020-07-11', 'Enndeegee')] n= 5

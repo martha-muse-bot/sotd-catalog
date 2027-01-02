@@ -1,0 +1,19 @@
+FAIL sunny-lane-aftershave-splash http 429 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+fails: 1 targets: 15
+UNFETCHED sunny-lane-aftershave-splash: None
+SAME sunny-lane-shaving-soap: [['Default Title', True, -18, 'continue']]
+CHANGED ubrique-shaving-soap: [['Default Title', True, -23, 'continue']]
+SAME barristers-reserve-lavender-aftershave-splash: [['Default Title', True, -3, 'continue']]
+SAME 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil: [['Default Title', False, -12, 'deny']]
+CHANGED first-snow-shaving-soap: [['Default Title', True, -48, 'continue']]
+CHANGED leviathan-eau-de-toilette-30-ml: [['Default Title', True, -7, 'continue']]
+CHANGED leviathan-aftershave-balm-seasonal: [['Default Title', True, -14, 'continue']]
+CHANGED savedby-package-protection: [['Tier 1', True, -581, 'continue'], ['Tier 2', True, -1690, 'continue'], ['Tier 3', True, -1198, 'continue'], ['Tier 4', True, -840, 'continue'], ['Tier 5', True, -390, 'continue'], ['Tier 6', True, -86, 'continue'], ['Tier 7', True, -23, 'continue'], ['Tier 8', True, -10, 'continue'], ['Tier 9', True, -8, 'continue'], ['Tier 10', True, -1, 'continue'], ['Tier 11', True, -1, 'continue'], ['Tier 12', True, 0, 'continue'], ['Tier 13', True, 0, 'continue'], ['Tier 14', True, 0, 'continue'], ['Tier 15', True, 0, 'continue'], ['Tier 16', True, 0, 'continue'], ['Tier 17', True, -1, 'continue'], ['Tier 18', True, 0, 'continue'], ['Tier 19', True, 0, 'continue'], ['Tier 20', True, -1, 'continue'], ['Tier 21', True, 0, 'continue'], ['Tier 22', True, 0, 'continue'], ['Tier 23', True, 0, 'continue'], ['Tier 24', True, 0, 'continue'], ['Tier 25', True, 0, 'continue'], ['Tier 26', True, 0, 'continue']]
+CHANGED fougere-gothique-shaving-soap: [['Default Title', True, -69, 'continue']]
+CHANGED barristers-reserve-waves-shaving-soap: [['Default Title', True, -45, 'continue']]
+SAME cheshire-shaving-soap: [['Default Title', True, -37, 'continue']]
+SAME barristers-reserve-spice-shaving-soap: [['Default Title', True, -47, 'continue']]
+SAME leviathan-shaving-soap-fragrance-oil: [['Default Title', True, -45, 'continue']]
+CHANGED seville-shaving-soap: [['Default Title', True, -113, 'continue']]
+CHANGED bay-rum-shaving-soap-essential-oil-fragrance-oil: [['Default Title', True, -43, 'continue']]
+any qty>0: []

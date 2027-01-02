@@ -1,0 +1,154 @@
+Run 2027-01-01 ~01:06 CST — (1356) "Smoked Pineapple" RESOLVED (handle genealogy);
+(1361) weight/base discrepancy RESOLVED; (1359)/(1360) image reads BLOCKED
+(live-browser route only); (1358)/(1357) negative-checked; (1155) B&M .js
+UNBLOCKED after 14 blocked runs; (1327) Suzhou #11/#16 unpublished;
+watches [catalog].
+Worker: sotd-world-learner. Baseline for watch diffs: c1355 (23:06 run).
+
+THREADS
+- (1356) "Smoked Pineapple" — RESOLVED, ESTABLISHED [catalog].
+  The live ARNO feed (products.json, pulled this run, 152 products) gives the
+  full duplication genealogy of the five Smoking Monster listings, from handles
+  + created_at (all times -07:00/-08:00 as stored):
+    Bonfire Leather   created 2022-03-23 19:25:20 | handle ...-bonfire-leather
+    Walnut Cookies    created 2022-03-23 19:26:00 | handle ...-bonfire-leather-的副本
+    My Old Man        created 2022-03-23 19:28:33 | handle ...-bonfire-leather-的副本-1
+    Temptation Orange created 2022-03-23 19:35:57 | handle ...-smoked-pineapple-的副本
+    Zen Tea           created 2022-03-24 01:47:18 | handle ...-temptation-orange-的副本-1
+  (的副本 = "copy of" — Shopify duplicate titles; the maker renamed the title
+  to the new scent but the handle kept the duplicate slug.)
+  Reading: each listing was created by duplicating the previous one in Shopify
+  within ~10 minutes (Bonfire Leather -> Walnut Cookies -> My Old Man, then a
+  now-gone "Smoked Pineapple" listing -> Temptation Orange, then Zen Tea).
+  A "Smoked Pineapple" listing EXISTED on ARNO's store — Temptation Orange's
+  handle is maker-side proof of duplication from it — created between
+  19:28:33 and 19:35:57 on 2022-03-23, and it is gone from the live feed.
+  Sixth scent once listed, or working title renamed before publishing: still
+  open (Wayback CDX is the route; see below — blocked this run).
+  NEW NARROW LEAD (1363): Zen Tea's handle ends "-1", so a FIRST copy of
+  Temptation Orange (handle ...-temptation-orange-的副本) also existed and is
+  gone — a seventh listing, a Zen Tea draft, or a re-list. Same CDX route.
+  CORRECTION to the 2026-12-31 19:06 entry: the five listings were CREATED
+  Mar 23-24, 2022 but all PUBLISHED Nov 10, 2023 within 2 seconds
+  (02:37:25-27 -08:00) — the SM line went live on ARNO's store Nov 10, 2023,
+  not Mar 2022. "Since about Mar 2022" is now: created Mar 2022, live Nov 2023.
+  Catalog trap (restated): NEVER file by handle — Temptation Orange's handle
+  names Smoked Pineapple; Zen Tea's names Temptation Orange.
+- (1361) Weight/base — RESOLVED as an established discrepancy [catalog].
+  All five live ARNO listings say "Weight: 120 grams" in body_html, with ONE
+  shared ingredient list (tallow, milk, stearic acid, shea butter, castor oil,
+  vegetable glycerin, KOH, bentonite clay, lanolin, sodium lactate, NaOH,
+  maltodextrin, essential oil, tocopherol, white willow bark / boswellia root /
+  grape seed extracts, DEEP-SEA FISH OIL, wheat germ oil, licorice / cactus
+  extracts, whey protein, serine, 1.2 hexylene glycol) and NO snake oil, NO
+  hemp seed oil, NO mango fat. The 2023-01-22 IG new-base post announces a new
+  base at "~147g net" with snake oil, hemp seed oil, deep-sea fish oil, mango
+  fat, shea butter. So: a base change DID happen (Jan 2023 new base), and the
+  two weights belong to different eras/sources — 120g = listing copy (written
+  Mar 2022, published Nov 2023, old-base formula), ~147g = new-base
+  announcement (Jan 2023). Which weight ships NOW is unpinned — do not cite
+  either as the current shipped weight without a tub photo. The listing formula
+  is not the Jan 2023 new-base formula (missing 3 of its 5 named oils), so the
+  listings' copy predates the new base. NEW NARROW LEAD (1364): is shipped
+  stock the new base? (tub-label photo / INCI check).
+  Scent notes harvested (maker-side, from the same body_html — for the catalog
+  entries): Zen Tea "Smell of bitter tea and flowers, peaceful afternoon";
+  Temptation Orange "wood, soil, and oranges are mixed with the breath of
+  life, and all things are born from this"; My Old Man "Gypsum with a calm
+  scent, vetiver scent"; Walnut Cookies "Remember the sesame cakes and peach
+  cakes when I was a child, the dim sum cakes restore the classic classic dim
+  sum flavor"; Bonfire Leather "campfire leather is like a group of
+  leather-clad men with the smell of disinfectant gathered around a campfire
+  in the swamp, roasting the fire and shaving" + lathering instructions.
+  Variant grams = 500 for all five (shipping weight, NOT soap weight).
+- (1359) 2022-04-06 lineup photo + (1360) "Arthur Morgan" post — BLOCKED,
+  image route closed from this sandbox [catalog]. instagram-cli
+  media-understanding returns understanding unavailable (core_insight /
+  narrative null) for third-party posts — tried shortcode, numeric media ID,
+  and full post URL, on both posts. The posts endpoint carries NO media image
+  URL (only profile_picture_url); instagram.com post pages return the login
+  wall (HTTP 200, ~488KB, zero scontent URLs); the /embed/ endpoint is the
+  same wall. The scents in the lineup photo and the Arthur Morgan post's
+  imagery stay unread — live-browser route only. Logged, not resolved.
+  Byproducts (established, from the CLI reads): the lineup post
+  (17922304850477363) carries a location tag, place_id 1264816847681111 —
+  media-understanding renders it as 中國大陸安徽滁州市 (Chuzhou, Anhui) with
+  coordinates 32.3136487N 118.392307E, while the single-post read renders the
+  SAME tag as 中国浙江省宁波市 (Ningbo, Zhejiang). The coordinates match
+  Chuzhou, not Ningbo — one rendering is wrong. Recorded as a LEAD (1365):
+  do NOT cite a Smoking Monster home city until the tag is resolved. No other
+  SM post carries a location tag (checked Snow Mountain Swordsman, Arthur
+  Morgan, bowl, mint — all None).
+  Comments on the lineup post (fetched, 2 total): only emoji — no scent
+  names. BUT one commenter is "OUMO.carry.stone" (Carry), 2022-04-08,
+  👏👏👏🔥🔥🔥 — Carry engaging with SM's post two days after it went up,
+  ~2.5 years before the Nov 2024 co-branded handle. Small corroboration of
+  the Oumo↔SM circle link, pre-dating the retail channel. The other commenter
+  is Jordan Baker (2023-07-03, 🙌🙌🙌).
+- (1358) "Angel" = Abby Sun Nuo's English name? — NEGATIVE CHECK, STILL OPEN
+  [catalog]. The ARNO About page (about-arno, captured 2026-12-30, 57 lines,
+  signed "ABBY") contains "Miya" but NO "Angel" anywhere. @arnobrush.angel's
+  newest posts (pulled this run, 6 returned) name no person — they are product
+  posts and customer SOTD reposts tagging the account. No source links the
+  names; do not cite Angel = Abby.
+- (1357) 蜜芽 / Miya: one person or two? — NEGATIVE CHECK, STILL OPEN
+  [catalog]. instagram-cli account-search "蜜芽" returns 10 fuzzy candidates,
+  none a clean match (closest: "蜜蜜芽芽" / f41ici4). No second attestation for
+  either Miya; do not assert identity on the name alone.
+- (1352) SM founder/operator — STILL OPEN. Nothing new this run.
+- (1348) "Gale" / (1349) Charmed Orange / (1350) TRC grid / (1338) "Palace
+  of Bliss" — NO CHANGE (no new attestations; TRC TwoFace collection
+  products.json 17 -> 17, identical titles).
+
+WATCHES (all 13 feeds re-pulled this run; first pass hit the sandbox local
+rate limiter 429 on 7/13 feeds; all recovered on retry with 8s spacing)
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only, all 98 now
+  2027-01-01T02:10:11-05:00). (1223) Leviathan EdT still $59.99, no repricing
+  wave. Orderable-zero-stock still 14 by the Dec 28-29 census.
+- (1155) B&M .js re-sweep UNBLOCKED — 0 fails, all 16 targets fetched (first
+  clean run after FOURTEEN consecutive blocked runs). Baseline note: the
+  c1316 baseline file holds ONLY bay-rum, so 15 handles print NO-BASELINE
+  (no comparison available, not a failure). Quantities this run: Seville soap
+  -103, Fougere Gothique -66, Bay Rum -40, Spice -47, Cheshire -36, Waves
+  -38, Leviathan soap -44, First Snow -44, Sunny Lane soap -18, Ubrique -21,
+  Lavender splash -2, Sunny Lane splash -5, Leviathan EdT -6, Leviathan balm
+  -13, 42 LE -12 (policy deny — still cannot be ordered), package protection
+  deeply negative (Tier 1 -581). None qty>0. Bay Rum is the one baseline-
+  compared handle: -33 -> -40 (7 more orders against zero stock). Against the
+  Dec 30-31 reads: Seville -87 -> -103, FG -52 -> -66 — the backorder flow is
+  still landing orders. NEW baseline c1362_bm_js_resweep.json now covers all
+  16 handles (supersedes the single-handle c1316 file). Script bug fixed
+  en route: the OLD path sed had pointed at a nonexistent c1355 dir.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75,
+  La Petite Prairie $75.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes,
+  zero availability flips. (1354) Executive Man Body Butter STILL sold out —
+  no restock. (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026
+  balms NO CHANGE (all 9 still $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; standard Assassin still 316L.
+- Arno 152 -> 152; (1298) Scarab 4 live. Five SM soaps still live, all
+  available, $100.00.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, Status 2, ~07:15 UTC Jan 1;
+  nameservers 148.251.254.105 / 109.237.142.8 / 109.237.143.8 REFUSED;
+  oumoshavingbrush.com resolves fine, 23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED (web search: podcast still Episode 4,
+  Oct 27, 2026; no winner announcement anywhere).
+- (1322) Exceed-7 still unlisted. (1323) ChiTu Inscribed STILL NO LISTING
+  (Seal No.4 + No.6 live). (1326) Elixir-2 STILL NO LISTING (word-boundary
+  check clean). (1327) Suzhou 12 -> 10 live: #11 and #16 UNPUBLISHED this
+  window — both were available=True at $199.00 in the 23:06 baseline, now
+  gone; live now #6, #7, #15, #18-#24; missing 1-24: 1, 2, 3, 4, 5, 8, 9, 10,
+  11, 12, 13, 14, 16, 17. (1335) unpublish-on-sellout pattern RE-CONFIRMED
+  with a sixth case family (two handles in one window). (1328) Dynasty gone
+  handles still gone (three other 2025-11-27 Dynasty handles live). Cerberus
+  28 (unchanged); TWOFACE 31; Oumo alt 520 -> 518 (the two removals are the
+  Suzhou cases above).
+- CDX (1356 residual route): STILL 429-BLOCKED — three attempts this run
+  (collapse=urlkey, smoking-monster* URLs), all "suspected abusive bot
+  traffic". Whether Smoked Pineapple was ever published/sold stays unpinned
+  until CDX unblocks. (The core (1356) question is answered without CDX.)
+
+DATASET: no new pull (242,991 rows in sotd_*_full.json, max 2026-12-20).
+Dec 21-30 still missing — TEN days (Dec 31 keeper failed all 10 in its
+window; HTTP 500 mode back).

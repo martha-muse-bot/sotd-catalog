@@ -3,12 +3,12 @@
   "by_status": {
    "anecdotal": 66,
    "attested": 494,
-   "corroborated": 3739,
+   "corroborated": 3737,
    "needs-review": 16,
-   "verified": 8004
+   "verified": 8009
   },
-  "entries": 12319,
-  "excluded_unverified": 26570
+  "entries": 12322,
+  "excluded_unverified": 26564
  },
  "entries": [
   {
@@ -43730,6 +43730,34 @@
    "set_key": "macduffs soap company/prairie blooms",
    "set_siblings": [
     "soap/macduffs-soap-company-prairie-blooms"
+   ],
+   "status": "verified"
+  },
+  {
+   "attestation": {
+    "distinct_authors": 1,
+    "uses": 1,
+    "years": [
+     2026
+    ]
+   },
+   "brand": "MacDuffs Soap Company",
+   "brand_group": "macduffs-soap-company",
+   "brand_status": "validated",
+   "category": "aftershave",
+   "evidence": [
+    {
+     "shows": "Same maker+scent as the verified soap sibling; the video thumbnail shows the aftershave splash bottle with the same label design beside the soap tub, and the description names the Royal Earl Grey aftershave splash.",
+     "sibling": "soap/macduffs-soap-company-royal-earl-grey",
+     "type": "set-cross-validation",
+     "url": "https://www.youtube.com/watch?v=wv2db-efPiQ"
+    }
+   ],
+   "id": "aftershave/macduffs-soap-company-royal-earl-grey",
+   "product": "Royal Earl Grey",
+   "set_key": "/macduffs co royal earl grey",
+   "set_siblings": [
+    "soap/macduffs-soap-company-royal-earl-grey"
    ],
    "status": "verified"
   },
@@ -142685,6 +142713,11 @@
      "shows": "IAMCDB review 'Asylum Shave Works Colonia | Rockwell 6S | WCS Honeycomb | Stirling Piacenza' (~0:01, 'Introduction to products'): presenter holds the Colonia tin in his left hand up to the camera, label fully readable (verified on enlarged crop). Lid reads: top arc COLONIA; diamond SV logo, ASYLUM / SHAVE WORKS; red band crest '1945' | 'SAPONIFICIO VARESINO Beta 4.3' | 'Enriched with Argan and Camellia Oil'; 'Net Wt 5.3 Oz. 150g e'; '100% Vegetable & Triple Milled'; bottom arc SHAVING SOAP. Presenter names Colonia on camera, says made by Saponificio Varesino, triple-milled, bought at Bullgoose for $28.",
      "type": "youtube",
      "url": "https://www.youtube.com/watch?v=tNN8FtllQP8"
+    },
+    {
+     "shows": "Damn Fine Shave review 'Asylum Shave Works/Saponificio Varesino Colonia Beta 4.3' (reviewed 2018-12-15, $36.95): full-size photo shows the tin lid reading 'COLONIA' / 'ASYLUM SHAVE WORKS' / 'SAPONIFICIO VARESINO Beta 4...' / 'Net Wt 5,3 Oz. 150g e', and the matching aftershave 'made in Italy by SAPONIFICIO VARESINO'; second photo shows side label '4.3 Colonia'.",
+     "type": "review-photo",
+     "url": "https://damnfineshave.com/reviews-product-120-asylum-shave-works-saponificio-varesino-colonia-beta-4"
     }
    ],
    "id": "soap/asylum-shave-works-colonia",
@@ -179489,6 +179522,38 @@
   },
   {
    "attestation": {
+    "distinct_authors": 4,
+    "uses": 4,
+    "years": [
+     2019,
+     2020,
+     2023
+    ]
+   },
+   "brand": "Grooming Dept",
+   "brand_group": "aion-skincare",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "shows": "Maker store catalog: 'Chypre Vert - DFS 2018 Tallow + Jersey Cow Milk Shaving Soap', $26.00, available; Limited Edition LUSSO base, Movember collaboration with Damn Fine Shave Forum, ships Nov 20, 2018",
+     "type": "store-product-page",
+     "url": "https://groomingdept.com/?s=Chypre+Vert"
+    },
+    {
+     "shows": "Maker store catalog label image reads 'Grooming Dept' / 'Chypre Vert' / 'dfs 2018'",
+     "type": "store-product-page",
+     "url": "https://cdn.shopify.com/s/files/1/1951/5499/products/chypre_vert.jpg?v=1540830843"
+    }
+   ],
+   "id": "soap/grooming-dept-chypre-vert",
+   "product": "Chypre Vert",
+   "set_key": "grooming dept/chypre vert",
+   "set_siblings": [],
+   "status": "verified"
+  },
+  {
+   "attestation": {
     "distinct_authors": 1,
     "uses": 14,
     "years": [
@@ -187425,6 +187490,36 @@
   },
   {
    "attestation": {
+    "distinct_authors": 1,
+    "uses": 1,
+    "years": [
+     2022
+    ]
+   },
+   "brand": "La Savonni\u00e8re du Moulin",
+   "brand_group": "savonniere-du-moulin",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "shows": "Retailer product page: 'Moulin Pt'i Meusien Butter Scotch Rasierseife' (shaving soap); description names the 'Butter Scotch' scent (butter, Scotch, honey, cedarwood); variants '100g Butter Scotch Scent' $26.00 available and '200g Refill Butter Scotch Scent' $46.00 available. Retailer spells the scent 'Butter Scotch' (two words); dataset strings use 'Butterscotch'.",
+     "type": "store-product-page",
+     "url": "https://soulobjects.de/products/savonniere-du-moulin-pti-meusien-butter-scotch-rasierseife"
+    },
+    {
+     "shows": "B&B post #2,037 (ChriWilson, Jun 19, 2022): 'Fathers Day exemption: Savonniere du Moulin - Butterscotch' \u2014 corroborates the scent name in use in 2022; attached photo shows only a plain puck, no readable scent label.",
+     "type": "forum",
+     "url": "https://www.badgerandblade.com/forum/threads/soap-of-the-month-club-sotmc.397104/page-102#post-11790834"
+    }
+   ],
+   "id": "soap/la-savonniere-du-moulin-butter-scotch",
+   "product": "Butter Scotch",
+   "set_key": "la savonniere du moulin/butter scotch",
+   "set_siblings": [],
+   "status": "verified"
+  },
+  {
+   "attestation": {
     "distinct_authors": 5,
     "uses": 23,
     "years": [
@@ -189865,6 +189960,44 @@
   },
   {
    "attestation": {
+    "distinct_authors": 1,
+    "uses": 5,
+    "years": [
+     2024,
+     2026
+    ]
+   },
+   "brand": "Los Jabones de Joserra",
+   "brand_group": "los-jabones-de-joserra",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "commit": "814c109be265cf846540cebe0d329486206cdc2b",
+     "matched_string": "los jabones de joserra orris root",
+     "source": "nmrs/sotd-pipeline",
+     "target": "Los Jabones de Joserra \u2014 Orris Root",
+     "type": "external-catalog"
+    },
+    {
+     "shows": "Retailer product page: Los Jabones De Joserra Orris Root Artisan Shaving Soap 125g, 28.90 EUR; product photo label reads 'LOS JABONES DE JOSERRA' / 'Orris Root' / 'JAB\u00d3N DE AFEITAR ARTESANO / ARTISAN SHAVING SOAP'",
+     "type": "store-product-page",
+     "url": "https://kosmosman.gr/en/product/los-jabones-de-joserra-orris-root-artisan-shaving-soap-125g/"
+    },
+    {
+     "shows": "Second retailer product page, same tub and label (120.00 zl, unavailable)",
+     "type": "store-product-page",
+     "url": "https://dzikiborsuk.pl/pl/products/los-jabones-de-joserra-orris-root-mydlo-do-golenia-125-g-1168.html"
+    }
+   ],
+   "id": "soap/los-jabones-de-joserra-orris-root",
+   "product": "Orris Root",
+   "set_key": "/los jabones de joserra orris root",
+   "set_siblings": [],
+   "status": "verified"
+  },
+  {
+   "attestation": {
     "distinct_authors": 4,
     "uses": 35,
     "years": [
@@ -191882,6 +192015,41 @@
    "set_key": "macduffs soap company/prairie blooms",
    "set_siblings": [
     "aftershave/macduffs-soap-company-prairie-blooms"
+   ],
+   "status": "verified"
+  },
+  {
+   "attestation": {
+    "distinct_authors": 1,
+    "uses": 5,
+    "years": [
+     2022,
+     2026
+    ]
+   },
+   "brand": "MacDuffs Soap Company",
+   "brand_group": "macduffs-soap-company",
+   "brand_status": "validated",
+   "category": "soap",
+   "evidence": [
+    {
+     "commit": "80f4711bed81939255b03ffeeddf54dede24a9e7",
+     "matched_string": "macduffs soap co royal earl grey",
+     "source": "nmrs/sotd-pipeline",
+     "target": "MacDuff's Soap Company \u2014 Royal Earl Grey",
+     "type": "external-catalog"
+    },
+    {
+     "shows": "Shaving Downunder, 'MacDuff's Royal Earl Grey Shaving Soap' (posted Dec 4, 2020): video thumbnail at full size shows the black tub with readable label 'ROYAL EARL GREY' / 'MACDUFFS SOAP CO.' / '120 g' beside the aftershave splash bottle; description confirms tea-scented shaving soap and aftershave splash, links macduffssoapcompany.com",
+     "type": "youtube",
+     "url": "https://www.youtube.com/watch?v=wv2db-efPiQ"
+    }
+   ],
+   "id": "soap/macduffs-soap-company-royal-earl-grey",
+   "product": "Royal Earl Grey",
+   "set_key": "/macduffs co royal earl grey",
+   "set_siblings": [
+    "aftershave/macduffs-soap-company-royal-earl-grey"
    ],
    "status": "verified"
   },
@@ -348931,34 +349099,6 @@
   },
   {
    "attestation": {
-    "distinct_authors": 1,
-    "uses": 5,
-    "years": [
-     2024,
-     2026
-    ]
-   },
-   "brand": "Los Jabones de Joserra",
-   "brand_group": "los-jabones-de-joserra",
-   "brand_status": "unverified",
-   "category": "soap",
-   "evidence": [
-    {
-     "commit": "814c109be265cf846540cebe0d329486206cdc2b",
-     "matched_string": "los jabones de joserra orris root",
-     "source": "nmrs/sotd-pipeline",
-     "target": "Los Jabones de Joserra \u2014 Orris Root",
-     "type": "external-catalog"
-    }
-   ],
-   "id": "unverified/soap/los-jabones-de-joserra-orris-root",
-   "product": "Orris Root",
-   "set_key": "/los jabones de joserra orris root",
-   "set_siblings": [],
-   "status": "corroborated"
-  },
-  {
-   "attestation": {
     "distinct_authors": 3,
     "uses": 4,
     "years": [
@@ -349228,36 +349368,6 @@
    "product": "Little Caribbean",
    "set_key": "/macduffs co little carribean",
    "set_siblings": [],
-   "status": "corroborated"
-  },
-  {
-   "attestation": {
-    "distinct_authors": 1,
-    "uses": 5,
-    "years": [
-     2022,
-     2026
-    ]
-   },
-   "brand": "MacDuff's Soap Company",
-   "brand_group": "macduffs-soap-company",
-   "brand_status": "validated",
-   "category": "soap",
-   "evidence": [
-    {
-     "commit": "80f4711bed81939255b03ffeeddf54dede24a9e7",
-     "matched_string": "macduffs soap co royal earl grey",
-     "source": "nmrs/sotd-pipeline",
-     "target": "MacDuff's Soap Company \u2014 Royal Earl Grey",
-     "type": "external-catalog"
-    }
-   ],
-   "id": "unverified/soap/macduffs-soap-co-royal-earl-grey",
-   "product": "Royal Earl Grey",
-   "set_key": "/macduffs co royal earl grey",
-   "set_siblings": [
-    "unverified/aftershave/macduffs-soap-co-royal-earl-grey"
-   ],
    "status": "corroborated"
   },
   {

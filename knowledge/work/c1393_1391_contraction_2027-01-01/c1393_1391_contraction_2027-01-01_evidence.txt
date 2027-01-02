@@ -1,0 +1,127 @@
+# (1391) ARNO titanium engraving-line contraction bracket — evidence note
+Run 2027-01-01 ~23:06 CST. Thread: backlog (1391) — which of the 7 engraving
+products gone since Oct 2025 left when, via the 2026-06-07 titanium-collection
+capture (CDX found it in the 21:06 run; the earlier 5-capture list missed it).
+
+## Source captures (Wayback, id_ raw replays via curl)
+- 2025-01-18 13:08:50 (M5N5IGQ7R224STZDYFBAQ5HXYSBJQFPU) — coll_ti_20250118.html
+  (in c1377_titanium_replay_2027-01-01/)
+- 2025-05-18 09:40:53 (KU22GFE2362G36PLYEDOQ55CAL2XJLNS) — coll_ti_20250518.html
+  (in c1391_1384_split_2027-01-01/)
+- 2025-10-08 09:36:52 (RSDYV3M56LVPCLH7FQVUHSRZFO2ASWB7) — coll_ti_20251008.html
+  (in c1391_1384_split_2027-01-01/)
+- 2026-06-07 10:30:49 (BFG3CSLM56NW3WN6AJZB53MXXQRMNC47) — coll_ti_20260607.html
+  (this dir; replay attempt 1: 000, attempt 2: HTTP 200, 319,016 bytes)
+- Live products.json 2027-01-01 ~23:06 (arno_products_live.json, 151 products)
+
+## The June 2026 capture — 13 products, COMPLETE
+ProductCount "13 products", "In stock (13 products)", zero pagination markers.
+Grid titles via full-unstyled-link (each title twice, consecutive pairs):
+1. titanium-color-engraving-brush-handle-only-handle-1 — Van Gogh Starry Night ($300, 3 var)
+2. titanium-classic-narrow-version-shaving-brush-handle — Classic Narrow plain ($110/$150, 6 var)
+3. titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-1 — MINGUO colored craters ($270, 2 var)
+4. titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-2 — Palace Van Gogh Starry Night ($300, 3 var) — FIRST ATTESTATION
+5. titanium-color-engraving-palace-lunar-surface-brush-handle-only-handle — Palace lunar ($250)
+6. titanium-color-engraving-classic-l-lunar-surface-brush-handle-only-handle — Classic L lunar ($250)
+7. titanium-color-engraving-forbidden-city-lunar-surface-brush-handle-only-handle — FC lunar ($250)
+8. titanium-color-engraving-forbidden-city-colored-craters-brush-handle-only-handle — FC craters ($270)
+9. titanium-color-engraving-classic-m-colored-craters-brush-handle-only-handle — Classic-M craters ($270)
+10. titanium-color-engraving-minguo-lunar-surface-brush-handle-only-handle — MINGUO lunar ($250)
+11. titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle — SV lunar ($250)
+12. titanium-color-engraving-special-version-colored-craters-brush-handle-only-handle — SV craters ($270)
+13. titanium-tomahawk — Tomahawk plain ($120/$150, 6 var)
+Caveat: the June capture's embedded products-JSON shows title=None /
+created_at=None / all variants available=False — a replay artifact, NOT stock
+evidence (the live feed shows the same handles available:true). Do not cite
+June availability from the JSON. Facet text says "Out of stock (1 products)"
+but no per-product badge resolves which one; not pursued.
+
+## (1391) RESOLVED — contraction bracket for the 7 gone engraving products
+Oct 2025 page-1 baseline (16) vs June 2026 complete (13) vs live (6 Titan.VIP):
+GONE by 2026-06-07 (left 2025-10-08 → 2026-06-07) — 3 of 7:
+- Tomahawk lunar (handle ...tomahawk-lunar-surface...; only product-page capture ever: 2025-10-08 09:26:40)
+- Classic-M lunar "-复制" (handle ...classic-m-lunar-surface...-%E5%A4%8D%E5%88%B6; "复制" 0 occurrences in June file; only product-page capture ever: 2025-04-19)
+- Palace colored craters (handle ...palace-colored-craters...; only product-page capture ever: 2025-10-08 10:54:39)
+STILL THERE June 2026, gone by live 2027-01-01 (left 2026-06-07 → 2027-01-01) — 4 of 7:
+- Classic-M colored craters ($270 June) — live: absent
+- Special version colored craters ($270 June) — live: absent
+- MINGUO colored craters ($270 June, van-gogh...-handle-1) — live: absent
+- Van Gogh standalone ($300 June, handle-1) — live: absent
+Live Titan.VIP 6 (all created 2025-03-31 or 2025-08-25, all available:true):
+Palace lunar, Classic L lunar, FC lunar, FC colored craters, MINGUO lunar, SV lunar.
+Plain line: Clock plain + Classic L plain gone by June 2026 (Oct p1 → absent
+June); Classic Narrow + Tomahawk plain still there June 2026; ZERO plain
+titanium handles live → plain line died 2026-06-07 → 2027-01-01.
+
+## BONUS CORRECTION — the Oct 2025 baseline was page-1-only
+The 21:06 run's "16 products" / "line peaked at 13 engraving products (Oct
+2025)" is a FLOOR, not a total. The Oct 2025 capture's own count text reads
+"21 products" / "In stock (21 products)" with a real page-2 link
+(/collections/titanium-shaving-brush?page=2); the capture holds only the 16
+page-1 handles. CDX (collapsed + uncollapsed) shows exactly 4 collection
+captures ever (2025-01-18 / 2025-05-18 / 2025-10-08 / 2026-06-07) — NO page-2
+capture exists, and NO arnoshavingbrush.com/products.json capture exists
+(CDX products.json* = 0 rows). The 5 Oct page-2 products are unidentified.
+Consequences:
+- "Gone since Oct 2025" still holds for the 7 (all were ON Oct page 1), but
+  the Oct peak count is ≥13 engraving, and any product absent from Oct page 1
+  may have been on page 2 rather than delisted.
+- Tomahawk plain: present May 2025, absent Oct p1, present June 2026 — its
+  product page has an Oct 8 2025 capture (09:21:56, 15 min before the
+  collection capture), so it was live that day and most likely sat on Oct
+  page 2; do NOT read it as delisted-then-restored.
+- Palace Van Gogh Starry Night (handle-2, $300): absent Jan 2025 (complete
+  12), absent Oct p1, present June 2026; ZERO product-page captures ever —
+  creation date unpinned: either on Oct page 2 or created Oct 2025 → June
+  2026. NEW LEAD (1393).
+- Jan 2025 capture re-verified complete: 12 products, "12 products" count,
+  no pagination; handles = old single engraving product (no suffix) + handle-1
+  (Van Gogh standalone) + 10 plain. Neither van-gogh...-handle-1 nor -2
+  existed then.
+
+## New leads
+- (1393) Palace Van Gogh Starry Night creation date — no Wayback product-page
+  capture exists; routes: ARNO IG / Titan.VIP site (1372, live-browser only)
+  or a later collection capture (none exists after 2026-06-07 in CDX).
+- (1394) The 5 Oct 2025 page-2 products — unidentified; no Wayback route
+  (no page-2 capture, no products.json capture). Re-open only if a new
+  collection capture surfaces or a dated product-page cluster pins them.
+- (1392) still open (Classic-M lunar "-复制" duplicate original unpinned).
+
+## Scripts (this dir)
+c1393_replay.py/.txt (June 2026 replay), c1393_parse.py/.txt (JSON products),
+c1393_grid.py/.txt (grid links/titles/prices), c1393_titles.py/.txt (title
+markup hunt), c1393_compare.py/.txt (title↔handle pairing + pagination check),
+c1393_cdx.py/.txt + c1393_cdx.json (page-2 / wildcard CDX),
+c1393_cdx2.py/.txt + c1393_cdx2.json (products.json CDX, 0 rows),
+c1393_live.py/.txt (429), c1393_live2.py/.txt + arno_products_live.json (live
+151 products), c1393_fetch.py/.txt + c1393_watchdiff.py/.txt (standing watches),
+watches/ (this run's feed baselines).
+
+## Standing watches — 2027-01-01 ~23:06 (vs 21:06 c1391 baselines)
+- Feeds (c1393_fetch.py/.txt, c1393_watchdiff.py/.txt): B&M 98 -> 98, zero flips
+  (all 98 "changed" via updated_at only); CL 12 -> 12, same four TBD titles;
+  WWBW 118 -> 118; Urkunet 19 -> 19, zero Strix; Arno 151 -> 151, Scarab 4,
+  Titan.VIP 6; Stirling 846 -> 846, zero price changes, ONE availability flip
+  (Haverford - Candle True -> False, non-shaving); Eggnog splash $7.38 only;
+  Yue EdT still sold out; Executive Man Body Butter still sold out; BF2026
+  balms all 9 $8.95; Oumo alt 514 -> 513 (Destiny 'Mysterious Night' removed);
+  Cerberus 27; Suzhou same 10 numbers; ChiTu Inscribed still no listing;
+  Exceed-7 absent; Elixir-2 absent; Dynasty gone handles still gone; TRC SM
+  products.json still empty (0); TRC TwoFace 17 -> 17, identical titles;
+  TWOFACE 31.
+- B&M .js re-sweep (c1393_bm_js.py/.txt, c1393_bm_js_resweep.json): 16/16
+  (Sunny Lane AS 429 on sweep pass, recovered on retry, -5 SAME). Only ONE
+  movement vs the 21:06 resweep: Waves -45 -> -46. All else SAME: Seville
+  -113, FG -69, Bay Rum -43, First Snow -48, Ubrique -23, Leviathan EdT -7,
+  balm -14, package protection T2 -1690, T4 -840, T5 -390, T6 -86; none qty>0.
+  Third flat window in a row. Leviathan EdT still $59.99.
+- Oumo DNS (1309): STILL DEAD — dns.google Status 2 SERVFAIL, nameservers
+  refuse queries (lame delegation), NS + A both.
+- LG 2026 winner (1092): STILL UNPINNED — web search: Lather Games Podcast
+  still Episode 4 "S Gritty" (Oct 27, 2026); no winner announcement.
+- titan.vip (1372): retried — / and /products.json both 000 from this
+  sandbox; arnoshavingbrush.com control 200. Live-browser job only.
+- (1389)/(1390): no further Ming or Cerberus removals.
+- Dataset: sotd_2026_full.json re-verified 18,991 records, max thread_date
+  2026-12-20. Dec 21–31 eleven days missing.

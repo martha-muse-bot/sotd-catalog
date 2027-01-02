@@ -1,0 +1,48 @@
+Run 2027-01-02 ~09:06 CST — (1404) Classic-2 complete-brush watch; (1393)/(1394) CDX rechecks; (1092) LG 2026 winner search; standing watches [catalog]
+
+THREAD PULLED
+- (1404) Classic-2 complete-brush watch: live ARNO feed (c1405 fetch, 158 products) — body_html + variants for all three Classic-2 listings, contrasted against Classic L #3 Resin.
+- (1393) Palace Van Gogh Starry Night creation date: Wayback CDX exact + wildcard for the titan.vip product page.
+- (1394) Oct 2025 titanium-collection page-2 products: Wayback CDX recheck.
+- (1092) Lather Games 2026 winner: web search + Djudge portal read.
+
+SOURCES USED
+- Live Shopify feeds via c1405_fetch.py (14 targets, 0 fails) + c1405_watchdiff.py vs c1404 (07:06) baselines; B&M .js re-sweep c1405_bm_js.py (16 targets, 0 fails) + c1405_bm_js_resweep.json; dns.google DoH (oumo.com NS/A); curl titan.vip (https+http) vs arnoshavingbrush.com control; Wayback CDX via urllib (c1405_cdx.py + c1405_cdx_vg_wild retry); web search (Lather Games 2026 winner); browser.open of lathergames.com/post/236/18.
+
+FINDINGS
+
+(1404) ADVANCED, still open [catalog] — NO complete Classic-2 brush exists yet, but the intended knot is now pinned by the maker's own body copy:
+- Still exactly 3 Classic-2 listings in the live feed, all handle-only:
+  * ARNOxOUMO Glaze Silvery Classic-2-005 ($60, created 2026-09-03) — variants: "For 23/24mm knot", "For 25/26mm knot" (hole-size selectors only, flat price).
+  * Arno Classic-2 #18 Resin ($40, created 2026-09-09) — variants: "For 23/24mm knot" / 25/26 / 27/28 / 29/30mm (flat $40).
+  * Arno Artisan ironwood-Classic-2 #001 ($52, created 2026-09-18) — variants: "For 21/22mm knot" / 23/24 / 25/26mm (flat $52). NOTE: the ironwood hole range starts one step lower (21/22mm) than resin/glaze (23/24mm) — hole-size range differs by material.
+- All three bodies share the identical template, including the knot-guidance header: "Shaving Brush Knot / A-5 Loft recommends / Super Fiber-ST-2 / Super Fiber-ST-3" — then "Classic-2 style renewed..." + size 42*64mm (+-0.5mm), Hole Size 23/24mm-27/28mm, Hole Depth 18mm (+-0.5mm) + "1. If you order knots and handles at the same time, we will choose the best loft for combination by default. 2. If you order handles separately, please pay attention to the size and depth of the opening."
+- So the intended knot IS pinned at recommendation level: Super Fiber ST-2 / ST-3 at A-5 loft — but no complete-brush listing offers them as variants; the knot is a separate order. The watch stays open: a complete Classic-2 brush listing (knot variants like Classic L's) would close it.
+- CONTRAST — Classic L #3 Resin (created 2024-10-17): 36 variants = knot choices (A-4 / B-3 / C-3 / Silver tip / Manchuria x Fan/Bulb x 24/26/28mm, $79.00–$220.60) PLUS "Only Handle" variants at flat $40.00. The Classic L "Only Handle" $40 matches the Classic-2 resin $40 — Classic-2 listings are the handle-only half of the same pattern, with the knot half never listed. Its body header reads "A-4 Loft recommends" and names NO knots — the A-4/A-5 letter differs by shape (see new lead (1405)).
+
+(1393) RECHECKED, still open [catalog] — Palace Van Gogh Starry Night (handle-2) STILL zero Wayback captures: exact-URL CDX = 0; wildcard titan.vip/products/titanium-color-engraving-van-gogh-starry-night* = 0 (first wildcard attempt RemoteDisconnected, retry succeeded with 0). Creation date still unpinned (Oct 2025 page 2 or Oct 2025 → June 2026); routes unchanged (ARNO IG / Titan.VIP live-browser job).
+
+(1394) RECHECKED, still open [catalog] — arnoshavingbrush.com/collections/titanium-shaving-brush?page=2 CDX = 0 captures, 2025-01-01 → 2027-01-01. The 5 Oct-2025 page-2 products remain unidentified; no new capture.
+
+(1092) RECHECKED, still open [catalog] — Lather Games 2026 winner STILL UNPINNED. Web search: podcast still Episode 4 "S Gritty" (Oct 27, 2026), no winner episode, no winner announcement in results. Djudge portal read (lathergames.com/post/236/18, Oct 13 daily thread) is a SOTD thread page only — no results/leaderboard content on it. Podcast remains the announcement channel; next check can wait for a new episode.
+
+WATCHES [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only). (1155) .js re-sweep 16/16, 0 fails: ALL SAME vs c1404 — EIGHTH flat window (Seville -114, FG -71, Bay Rum -43, Waves -46, First Snow -49, Ubrique -23, Leviathan EdT -7, Leviathan balm -15, Leviathan soap -47, package protection T2 -1690, T3 -1198, T4 -841, T5 -390, T6 -86; none qty>0).
+- (1223) Leviathan EdT still $59.99. (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all $70/2 oz, available:true; Confluence $75, La Petite Prairie $75.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes; ONE availability flip (Executive Man - Bath Soap True -> False, non-shaving). (1354) Executive Man Body Butter STILL sold out; (1368) Yue EdT STILL sold out. (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix. Arno 158 -> 158, no adds/removes; (1396) Fangcun Mountain-012 present; (1397) Scarab still 3 live; Titan.VIP 6 live. Oumo alt 512 -> 512, zero churn; Cerberus 27; Suzhou same 10 numbers; (1323) ChiTu Inscribed STILL NO LISTING (only Seal Edition No.6/No.4); (1322) Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty Shang&Zhou present (3).
+- (1337) TRC SM products.json STILL empty (0 products). TRC TwoFace 17 -> 17, identical titles. TWOFACE 31.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, lame delegation, same three nameservers 148.251.254.105 / 109.237.143.8 / 109.237.142.8 refusing).
+- (1372) titan.vip retried: HTTPS 000 AND HTTP 000 from this sandbox (arnoshavingbrush.com control 200) — live-browser job only.
+- (1389)/(1390) rechecked: no further Ming or Cerberus removals. (1401)/(1402) not rechecked this run (routes are ARNO IG / Titan.VIP / physical measurement — live-browser or hands-on only).
+
+BACKLOG CHANGES
+- (1404) advanced (intended knot pinned: A-5 loft, Super Fiber ST-2/ST-3; still no complete-brush listing).
+- (1393)/(1394)/(1092)/(1396)/(1397)/(1372)/(1309)/(1155)/(1298)/(1389)/(1390) rechecked, still open/blocked; (1335)/(1337)/(1349)/(1354)/(1368)/(1380) rechecked, still open.
+- 1 new narrow lead: (1405) A-4/A-5 loft-recommendation letters — Classic-2 bodies say "A-5 Loft recommends Super Fiber-ST-2 / Super Fiber-ST-3" while Classic L #3 says "A-4 Loft recommends" (no knots named). Do the letters vary by handle shape, what do they encode (a recommended loft per shape?), and does the knot list vary with the letter? Route: census the loft-recommendation line across ARNO feed bodies (handle-only + complete listings).
+
+DATASET
+- No new pull (sotd_2026_full.json: 18,991 records, max thread_date 2026-12-20). Dec 21–31 now ELEVEN days missing.
+
+REPORTING
+- Routine learning — no report (one advanced narrow lead + watch movements are catalog guidance recorded in the knowledge files, not a lineage/merge emergency, brand closure, or named-mystery solution; the Classic-2 knot recommendation is maker copy on a handle-only listing, not a new product; the B&M flat window and Oumo DNS outage are unchanged from the already-reported Dec 30/31 findings).

@@ -1,0 +1,159 @@
+EVIDENCE NOTE — Run 2027-01-01 ~05:06 CST (learner run c1369)
+Thread: backlog (1367) HAGS Iced Orange commission scope/date + ARNO-feed
+vendor audit; (1366) ARNO SM price jump; standing watches
+(478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/(1292)/
+(1309)/(1092)/(1322)/(1323)/(1326)/(1327)/(1328)/(1298)/(1335)/(1337)/
+(1349)/(1354)/(1368).
+
+================================================================
+1. ARNO feed vendor audit (live, 2027-01-01 ~05:10 CST)
+================================================================
+Script: c1369_arno_audit.py on watches/arno_products.json (152 products).
+- Vendors: ARNO 141, ARNO x Titan.VIP 6, Smoking Monster 5. No other vendor.
+- "hags": ZERO hits in titles, handles, AND body_html (full-feed grep).
+  The HAGS Iced Orange listing is fully gone from ARNO's store.
+- "charmed": ZERO hits anywhere in the live feed — Charmed Orange is not
+  listed on ARNO's store (supports (1349) retired reading; still short of
+  a maker statement).
+- "commission": ZERO hits in any body_html — the commission wording lived
+  only on the now-delisted HAGS listing.
+- "titan.vip": ZERO hits in bodies/titles — Titan.VIP exists ONLY as a
+  vendor string on 6 handles:
+  * Titanium color engraving-Palace lunar surface brush handle (only handle)
+    created 2025-08-25T02:47:50-07:00
+  * Titanium color engraving-Classic L lunar surface brush handle (only handle)
+    created 2025-08-25T02:43:31-07:00
+  * Titanium color engraving-Forbidden City lunar surface brush handle (only handle)
+    created 2025-08-25T02:39:28-07:00
+  * Titanium color engraving-Forbidden City colored craters brush handle (only handle)
+    created 2025-08-25T02:36:42-07:00
+  * Titanium color engraving-MINGUO lunar surface brush handle (only handle)
+    created 2025-03-31T02:34:16-07:00
+  * Titanium color engraving-Special version lunar surface brush handle (only handle)
+    created 2025-03-31T02:32:55-07:00
+  All vendor "ARNO x Titan.VIP". One more handle in the same family is
+  vendor ARNO: "ARNOxOUMO Collaborative Custom Brass Sandblasted Narwhal
+  Shaving Brush Handle" (handle ...-titanium-color-engraving-van-gogh-
+  starry-night-brush-handle-only-handle-副本, created 2025-08-10) — so the
+  titanium-color-engraving handle family crosses vendors. "Titanium color"
+  reads as a finish (titanium-coloured engraving), not a material claim.
+  Web search "Titan.VIP titanium engraving ARNO shaving brush": no
+  Titan.VIP entity found (AliExpress ARNO article, generic titanium
+  engraving guides, unrelated Titan razors/brushes). Titan.VIP identity
+  = LEAD only (new lead 1369).
+- "oumo": 18 title/handle hits — all ARNOxOUMO glaze brushes or OUMO-knot
+  listings (T-11, ST-1/ST-1 EX/ST-2/ST-3, Pigsy/Pigsy-2), vendor ARNO.
+  No TWOFACE, no Montami, no Griffith, no Razor Company.
+- Smoking Monster live: exactly 5 handles, all $100.00, all available:true,
+  all updated_at 2027-01-01T03:08:31-08:00 (Shopify bulk touch, same
+  timestamp as all 152 ARNO products — not a price change):
+  Bonfire Leather, Walnut Cookies, My Old Man, Temptation Orange, Zen Tea.
+  Bodies still tallow (tallow, milk, stearic acid, shea butter, castor oil,
+  vegetable glycerin, KOH, bentonite clay, lanolin, sodium lactate, NaOH,
+  maltodextrin, essential oil, tocopherol, white willow bark / boswellia
+  root / grape seed extracts, deep-sea fish oil, wheat germ oil, licorice /
+  cactus extracts, whey protein, serine, 1.2 hexylene glycol) — the one
+  shared tallow formula. Scent notes (maker-side, for catalog entries):
+  Zen Tea "Smell of bitter tea and flowers, peaceful afternoon";
+  Temptation Orange "wood, soil, and oranges are mixed with the breath of
+  life, and all things are born from this"; My Old Man "Gypsum with a calm
+  scent, vetiver scent"; Walnut Cookies "Remember the sesame cakes and
+  peach cakes when I was a child, the dim sum cakes restore the classic
+  classic dim sum flavor"; Bonfire Leather "campfire leather is like a
+  group of leather-clad men with the smell of disinfectant gathered around
+  a campfire in the swamp, roasting the fire and shaving".
+
+================================================================
+2. CDX — HAGS listing + SM prefix re-pull (2027-01-01 ~05:08 CST)
+================================================================
+Script: c1369_cdx.py (urllib, HTTP 200). Files: cdx_hags_exact.json,
+cdx_sm_prefix.json.
+- HAGS exact (...-bonfire-leather-的副本-2): 2 rows, NO new captures —
+  2024-10-16 07:42:51 and 2025-02-08 00:22:30. Both digests differ
+  (QMCSS4MF... vs C234EAJR...), so content changed between captures, but
+  no price is readable from CDX metadata.
+- SM prefix: 34 rows, identical to the 03:06 pull (no new captures; the
+  2026-03-12 Zen Tea capture was already in the 03:06 list).
+- Wayback replay via curl: HTTP 429 (rate-limited; c1369 run) — replay
+  reads remain a live-browser job. Per the standing task, no live browser
+  was used this run; the price-bracket replay URLs are logged as lead
+  (1370): Bonfire Leather handle captures 2025-01-18 12:49:07,
+  2025-04-19 17:01:28, 2025-07-18 16:06:41, 2025-10-08 09:20:25,
+  2026-06-07 10:20:46 (web.archive.org/web/<timestamp>/https://
+  arnoshavingbrush.com/products/smoking-monster-tallow-base-shaving-soap-
+  bonfire-leather).
+
+================================================================
+3. HAGS-side search (2027-01-01 ~05:12 CST)
+================================================================
+Search: HAGS "Iced Orange" shaving soap ARNO commissioned — 11 results,
+ZERO mention Iced Orange or the ARNO commission. HAGS's own site
+(hagsartisan.com) carries no Iced Orange; retailer pages (Stone Field,
+kosmosman.gr, wetshavingstore.com) list Awakening / Isla Muerta etc.,
+none Iced Orange. Glowpedia HAGS page: founded 2020, Dimitrios
+Charokopos, bases OSIRIS X / HATHOR X / CORTEX X / MR. RICK (+ Tesseract
+referenced by retailers); fifth-anniversary line 2025 (Eulogy,
+Resurrection, Aftermath). CONCLUSION: Iced Orange was an ARNO-exclusive
+commission, never part of HAGS's own catalog — the ARNO listing copy is
+the ONLY attestation, and it is gone from the live store. Commission
+scope = ONE product (soap + 100ml aftershave set, one scent, Guinness
+base). No HAGS-side announcement found to date the commission; earliest
+evidence remains the 2024-10-16 Wayback capture.
+
+================================================================
+4. Watches — feeds fetched 2027-01-01 ~05:06–05:10 CST
+================================================================
+Script: c1369_fetch.py (14 targets; first pass 429 local_rate_limited on
+8/13, all recovered on retry with 8s spacing — same pattern as 03:06).
+Watch diff: c1369_watchdiff.py vs c1366 (03:06) baselines.
+- (478) B&M 98 -> 98, zero adds/removes; all 98 share updated_at
+  2027-01-01T06:07:23-05:00 (bulk touch, ~2h cadence). No price changes.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all $70/2 oz, available:true; Confluence
+  $75, La Petite Prairie $75. Bulk updated_at 2027-01-01T05:07:40-06:00.
+- WWBW 118 -> 118, zero changes (bulk touch 2027-01-01T04:07:57-07:00).
+- (756)/(1304) Stirling 846 -> 846, zero price changes, zero
+  availability flips. (1354) Executive Man Body Butter STILL sold out.
+  (1368) Yue EdT STILL sold out (no restock).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix. Bulk touch
+  2027-01-01T03:08:14-08:00.
+- Arno 152 -> 152, zero adds/removes. (1298) Scarab 4 live, unchanged.
+- TRC TwoFace 17 -> 17, identical titles, zero price changes (bulk touch
+  2027-01-01T06:08:49-05:00). TRC SM products.json STILL returns
+  {"products":[]} — (1337) still blocked; the grid needs a live-browser
+  read.
+- (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026 balms NO
+  CHANGE (all 9 $8.95).
+- (1223) Leviathan EdT still $59.99 (qty 0, available:true).
+- Oumo alt 518 -> 517. Removed: 'Tulip - Resin Hybird -‘Galaxy‘ shaving
+  brush handle' — (1335) unpublish-on-sellout, one more case (it was qty 0
+  / available False at last sighting in the 03:06 baseline).
+  Cerberus 28 (unchanged). TWOFACE 31 (unchanged). Suzhou Garden same 10
+  numbers live [6,7,15,18,19,20,21,22,23,24]; missing 1–24 unchanged
+  (1,2,3,4,5,8,9,10,11,12,13,14,16,17). ChiTu Inscribed STILL NO LISTING
+  (Seal No.4 + No.6 live). Exceed-7 unlisted. Elixir-2 STILL NO LISTING
+  (word-boundary check clean). Dynasty gone handles still gone; three
+  other 2025-11-27 Dynasty handles live.
+- (1155) B&M .js re-sweep: 15/16 fetched first pass (Sunny Lane AS 429);
+  retry fetched it (-5, SAME). Full 16/16 vs c1362 baseline:
+  CHANGED: Seville -103 -> -104; Lavender AS -2 -> -3; package
+  protection Tier 5 -386 -> -387. ALL ELSE SAME (FG -66, Bay Rum -40,
+  Spice -47, Cheshire -36, Waves -38, Leviathan soap -44, First Snow
+  -44, Sunny Lane soap -18, Ubrique -21, Sunny Lane AS -5, Leviathan
+  EdT -6, Leviathan balm -13, 42 LE -12 deny). None qty>0. The rush is
+  effectively stalled — three single-unit movements in 2h after the
+  first flat window at 03:06. New baseline c1369_bm_js_resweep.json
+  (Sunny Lane AS patched in after the retry).
+- (1309) Oumo DNS STILL DEAD (dns.google, 2027-01-01 ~11:15 UTC: Status 2,
+  "Name servers refused query (lame delegation?)" [148.251.254.105,
+  109.237.143.8, 109.237.142.8], rcode=REFUSED; oumoshavingbrush.com
+  resolves 23.227.38.36, Status 0).
+- (1092) LG 2026 winner STILL UNPINNED: web search returns the Lather
+  Games Podcast page with Episode 4 ("S Gritty", Oct 27, 2026) still the
+  latest episode; no winner announcement surfaced.
+
+================================================================
+5. Dataset
+================================================================
+No new pull (sotd_2026_full.json re-verified: 18,991 records, max
+thread_date 2026-12-20). Dec 21–31 now ELEVEN days missing.

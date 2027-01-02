@@ -1,0 +1,9 @@
+files: ['/home/hatch/workspace/sotd/sotd_2016_full.json', '/home/hatch/workspace/sotd/sotd_2017_full.json', '/home/hatch/workspace/sotd/sotd_2018_full.json', '/home/hatch/workspace/sotd/sotd_2019_full.json', '/home/hatch/workspace/sotd/sotd_2020_full.json', '/home/hatch/workspace/sotd/sotd_2021_full.json', '/home/hatch/workspace/sotd/sotd_2022_full.json', '/home/hatch/workspace/sotd/sotd_2023_full.json', '/home/hatch/workspace/sotd/sotd_2024_full.json', '/home/hatch/workspace/sotd/sotd_2025_full.json', '/home/hatch/workspace/sotd/sotd_2026_full.json']
+total rows: 242991
+arno+classic hits: 6
+('2016-06-15', 'macG70', 'Virginia Sheng Frankenbrush')
+('2022-02-06', 'Teufelskraft', 'AP Shave Co. 30 mm Tuxedo fan w/ Black & Clear handle')
+('2022-06-21', 'RedMosquitoMM', 'Trotter Handcrafts “Sea Glass No.3” 28mm SynBad #BICOLOR')
+('2023-07-07', 'Madflava81', 'Semogue - SOC Taj resin boar 24mm')
+('2023-08-27', 'Sensitive-Jump-3041', None)
+('2026-05-20', 'sandstorm99', 'Arno Badger 26mm')

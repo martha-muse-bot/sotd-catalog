@@ -1,0 +1,176 @@
+# Run 2027-01-02 ~03:06 CST — (1395) 2022 "Classic" vs later "Classic-M" RESOLVED; watches
+## Evidence note: c1396_1395_classic_2027-01-02
+
+Backlog (1395): 2022 "Classic" complete brush (id 7444328513794, type "Candied
+haws") vs later "Classic-M" engraving shape — same shape renamed, or a
+distinct shape that vanished? Routes tried: replay the 2022 "Classic" product
+page (CDX) and compare its photos against the Classic-M lunar DSC3498 gourd
+silhouette.
+
+## 1. The 2022 product page is uncapturable; its photos are gone (NEGATIVE)
+- CDX exact-URL queries (urllib, this run, c1396_cdx.py/.txt/.json): ZERO
+  captures for arno-28mm-candied-haws-titanium-shaving-brush, its .js, and
+  the "-"-suffixed handle variant — same for the 2022 Chubby and Palace
+  pages (one chubby query hit "Remote end closed connection", retried to 0).
+  Consistent with the (1373) finding: the 2022 complete-brush product pages
+  have ZERO CDX captures ever; only the 2022-04-04 collection page proves
+  them.
+- The 2022 Classic's card images (from the 2022-04-04 collection capture,
+  c1396_cards.py/.txt): DSC5780.jpg?v=1648003424 (primary) and
+  DSC5781.jpg?v=1648003424 (hover). Direct CDN fetch returns Shopify 404
+  ("404: Page not found") — the files are gone from the live CDN. CDX for
+  the image URLs (bare, ?v=, ?v=&width=533, wildcard): ZERO captures.
+  The 2022 Classic's own photos are unrecoverable from every route tried.
+  The photo-comparison route as originally framed is DEAD.
+
+## 2. The maker's own shape page settles the shape question instead
+- Live fetch this run (HTTP 200, 257,234 bytes, titan_shape_page.html):
+  https://arnoshavingbrush.com/pages/titanium-handle-shape — the page every
+  engraving product links as "Please check here for handle styles".
+- It carries 7 shape-diagram images (all uploaded 2023-05-05,
+  v=1683357xxx — the plain-handle launch set): Special-version, MIN-GUO,
+  Tomahawk, Palace, Forbidden-city, Halberd, Classic-Narrow. All 7
+  downloaded at full res (2500x2500) and viewed this run.
+- The Classic diagram (classic_narrow_diagram.jpg): title
+  "'ARNO CLASSIC'-NARROW VERSION", subtitle "THE FIRST HANDLE DESIGNED BY
+  ARNO!", silhouette = gourd/double-bulb with a single pinched waist ring
+  and rounded base bulb; specs Material GR5/TC4, Height 65mm, Maximum
+  Diameter 38mm, Weight 150g.
+- Full diagram table (maker-side, all GR5/TC4):
+  - Classic-Narrow: 65 tall / 38 dia / 150g — "THE FIRST HANDLE DESIGNED BY ARNO!"
+  - Special version: 62 / 43 / 151g
+  - MIN GUO: 60 / 43 / 160g — "Young Female Students from the Republic of China!"
+  - Palace: 65 / 43 / 170g — "The charm of cornice arch of wooden architecture!"
+  - Forbidden City: 55 / 43 / 166g
+  - Tomahawk: 65 / 43 / 155g
+  - Halberd: 75 / 43 / 157g
+- The Classic-M lunar og-image DSC3498 (viewed again this run, from the
+  c1395 dir): gourd/double-bulb with pinched waist ring and rounded base
+  bulb — the same gourd family as the Classic-Narrow diagram, and a closer
+  match to it than to the Special diagram (Special's top bulb is flatter /
+  wider, its waist is a double groove, its base flares flat; Classic-M's
+  waist is a single ring and its base is rounded, like Classic-Narrow's).
+  Silhouette alone cannot separate a 60mm gourd from a 65mm gourd — the
+  size lines do that (see §3).
+
+## 3. Size-line rule REFINED (correction to the (1392) caution)
+The (1392) run cautioned "never cite an engraving size line as a plain
+handle's dimensions" from Special (42*65 vs plain 62 tall / 43 dia) and
+MINGUO (42*60 vs plain 60 tall / 43 dia). Testing every engraving size
+line against the maker diagrams this run:
+  - MINGUO lunar: "'Special version': Size:42*60mm" — height 60 = diagram 60 ✓ (dia 42 vs 43)
+  - Palace lunar: "'Palace': Size:42*65mm" — height 65 = diagram 65 ✓ (dia 42 vs 43)
+  - Forbidden City lunar/craters: "'Forbidden City': Size:43*55mm" — 43 dia AND 55 height = diagram EXACT ✓✓
+  - Tomahawk (fossil in the Classic L lunar line): "'Tomahawk': Size:42*65mm" — height 65 = diagram 65 ✓ (dia 42 vs 43)
+  - Special lunar: "'Special version': Size:42*65mm" — height 65 vs diagram 62 ✗ (SOLE mismatch)
+  - Classic-M lunar + craters: "'Classic M': Size:42*60mm" (own-name line in the Aug 2025 craters product; fossil "'Special version'" name in the Mar 2025 copy, same 42*60) — no Classic-M diagram exists; this IS the size evidence: 60mm tall.
+  - Classic L lunar: fossil "'Tomahawk'" name, size unusable from that line; Classic L resin brush (live feed, created 2024-10-17): "Size: 42*65mm" — 65 tall.
+REFINED RULE: the size line's SECOND number equals the shape's diagram
+height in 4 of 5 testable cases (MINGUO, Palace, Forbidden City, Tomahawk);
+the FIRST number is usually 42 where the diagram says 43 (Forbidden City
+is the exact exception, 43 = 43). Special's 65-vs-62 is the single
+unexplained exception — new lead (1399). Never cite a size line as a plain
+handle's dimensions WITHOUT the diagram check; the diameter number is
+unreliable (off by one), and Special breaks the height pattern.
+
+## 4. The Classic family verdict (1395 RESOLVED)
+- The 2022 "Classic" complete brush (id 7444328513794, type "Candied haws",
+  title "ARNO 28mm Classic Titanium shaving brush", 28mm knot, SHD Class
+  C-1 / Extreme density Bulb+Fan variants $244.20/$249.70, handle-only
+  None/None $160) is the gourd shape: its Shopify type "Candied haws"
+  (tanghulu — bulbs on a stick) IS the gourd descriptor, and the maker's
+  own diagram names the gourd "'ARNO CLASSIC'-NARROW VERSION" and calls it
+  "THE FIRST HANDLE DESIGNED BY ARNO!" — the 2022 Classic is the first
+  handle; the plain-handle line carried it forward as "Classic-Narrow"
+  (65 tall / 38 dia), live Oct 2024 → June 2026 (delisted by Jan 2027).
+- "Classic-M" is NOT a rename of the 2022 Classic. It is a distinct,
+  shorter and wider variant of the same gourd family: 60 tall / ~42 dia
+  (both Classic-M products agree on 42*60), engraving-only (Mar 2025
+  lunar + Aug 2025 colored craters; no plain handle ever — it is also
+  absent from the Oct 2024 84-variant engraving menu's 7 shapes:
+  Special version, Classic-Narrow version, Clock, Chubby, MIN GUO,
+  Tomahawk, Halberd — see (1381)).
+- "Classic L" is the third variant: 65 tall / 42 dia (resin brush size
+  line 42*65, created 2024-10-17; plain titanium handle in the Jan 2025
+  capture; engraving lunar Aug 2025, still live). So the gourd comes in
+  three sizes: Narrow (38 dia × 65), M (42 × 60), L (42 × 65). "M" =
+  Medium vs "L" = Large is the working letter reading (LEAD — no maker
+  statement found; new lead (1401)).
+- "Classic-2" (resin, Sep 2026: "Arno Classic-2 shaving brush #18 Resin",
+  created 2026-09-09; "Arno Artisan ironwood-Classic-2 #001", 2026-09-18)
+  is a separate resin shape name, dimensions unpinned — new lead (1400).
+- CATALOG GUIDANCE: the 2022 Classic's direct continuation is
+  Classic-Narrow, never Classic-M; the three Classic variants (Narrow /
+  M / L) are distinct shapes — never fold on the shared "Classic" token.
+  No dataset strings exist for ANY of them (see §5), so no entries are
+  owed on dataset evidence.
+
+## 5. Dataset census (full corpus sotd_2016–2026_full.json, 242,991 rows)
+- Brush-field "classic" + ("arno" or "titan"): ZERO hits.
+- Brush-field "classic-m" / "classic m" / "classic l" / "classic narrow" /
+  "classic-2" / "classic 2": 59 hits, ALL false positives — MÜHLE
+  Classic L (dgerasimov, 2024–2025, ×11), Chisel & Hound Classic 26mm
+  V23 Fanchurian (gcgallant, ×30+), Trotter Nocturnal Classic (×7),
+  Fine Classic, Envy Alluminati classic, Mojo Classic Layered Swirl.
+- TRAP RECORDED: "Classic L" brush strings in the corpus are MÜHLE
+  Classic L — never fold a "Classic L" string to ARNO without an ARNO
+  qualifier (product_aliases.md).
+
+## 6. Watches (live feeds via c1396_fetch.py, 14 targets, 0 fails; diff vs c1395 01:06 baselines)
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only).
+- (1155) .js re-sweep 16/16, 0 fails: only Leviathan balm -14 -> -15,
+  Fougère Gothique soap -69 -> -70, package protection T4 -840 -> -841
+  moved vs c1395 — fifth flat window (Seville -113, FG -70, Bay Rum -43,
+  Waves -46, First Snow -48, Ubrique -23, Leviathan EdT -7, balm -15,
+  package protection T2 -1690, T4 -841, T5 -390, T6 -86; none qty>0).
+- (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle).
+- WWBW 118 -> 118.
+- (756)/(1304) Stirling 846 -> 846, zero price changes, zero
+  availability flips. (1354) Executive Man Body Butter STILL sold out;
+  (1368) Yue EdT STILL sold out. (1289) Eggnog NO CHANGE (splash $7.38
+  only). (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix.
+- Arno 157 -> 158 — ONE ADDED: 'ARNO Shaving brush Silvery Fangcun
+  Mountain-012' (created 2026-12-16T22:15:18-08:00, $40, avail True) —
+  created Dec 16 but first surfaced in the feed this run: staggered
+  publication (012 completes the 012/013/014 trio; 013/014 were already
+  live). (1396) update. Scarab still 3 live (no further removals).
+  Titan.VIP 6 live.
+- Oumo alt 513 -> 512 — ONE REMOVED: "Ming-Dougong - Glaze X Foil
+  Gilding -'书法家' shaving brush handle" (created 2026-11-10T23:37:48-08:00,
+  $120, avail [True, False, True] at last sighting, quantities untracked)
+  — removal NOT sell-out-evidenced; THIRD Ming-vessel-family
+  pattern-break removal (after ZhanJiao '灵络' and Ming Exceed-1 No.13)
+  — new lead (1398). Cerberus 27; Suzhou same 10 numbers; (1323) ChiTu
+  Inscribed STILL NO LISTING (only Seal Edition No.4/No.6); (1322)
+  Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty Shang&Zhou
+  present (3).
+- (1337) TRC SM products.json STILL empty. TRC TwoFace 17 -> 17.
+  TWOFACE 31.
+- (1309) Oumo DNS STILL DEAD (dns.google: Status 2 SERVFAIL, "Name
+  servers refused query (lame delegation?)", same three nameservers
+  109.237.143.8 / 109.237.142.8 / 148.251.254.105).
+- (1372) titan.vip DNS resolves (A 47.111.249.151) but curl still 000
+  from this sandbox — live-browser job only.
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4
+  "S Gritty", Oct 27, 2026; search this run surfaced no winner
+  announcement).
+
+## 7. Files in this run dir
+c1396_cdx.py/.txt/.json (2022 product-page CDX, all zero), c1396_parse.py/
+.txt (2022 collection products JSON), c1396_cards.py/.txt (per-card
+images: Classic DSC5780/DSC5781, Forbidden City copy DSC5776/DSC5778,
+Special copy DSC5783/DSC5784, Palace copy DSC5789/DSC5790, Chubby
+DSC5786/DSC5787), DSC5780_2022classic.jpg + DSC5781_2022classic.jpg
+(Shopify 404 HTML, kept as the negative evidence), DSC5780_wayback.jpg
+(Wayback 404 HTML), c1396_imgcdx.txt, titan_shape_page.html (live
+2027-01-02), classic_narrow_diagram.jpg, special_diagram.jpg,
+diagram_MIN-GUO.jpg, diagram_Palace.jpg, diagram_Forbidden-city.jpg,
+diagram_Tomahawk.jpg, diagram_Halberd.jpg (all 7 maker shape diagrams,
+2500x2500), c1396_census.txt, c1396_census2.txt, c1396_fetch.py/.txt,
+c1396_watchdiff.py/.txt, c1396_bm_js.py/.txt, c1396_bm_js_resweep.json,
+watches/bm_products.json + cl_products.json + wwbw_products.json +
+st_p1.json … st_p4.json + urkunet_products.json + arno_products.json +
+oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json + trc_sm.json.

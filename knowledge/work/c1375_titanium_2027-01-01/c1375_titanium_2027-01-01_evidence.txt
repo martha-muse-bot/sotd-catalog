@@ -1,0 +1,157 @@
+# Run 2027-01-01 ~09:06 CST — (1373) titanium retail gap RESOLVED; (1374) "Titanium Carved" fold rule RESOLVED
+## Evidence note: c1375_titanium_2027-01-01
+
+Backlog (1373): 2022–2024 titanium retail gap — were there titanium handle
+listings now delisted (CDX was 429-blocked in the 07:06 run), or was the line
+complete-brush-only until 2025?
+Backlog (1374): "Titanium color engraving" (store) vs "Titanium Carved"
+(dataset 2022 string) — same technique, two wordings; fold rule.
+Backlog (1371): HAGS retitle/delist announcement hunt.
+Backlog (1372): titan.vip site read (retry).
+
+## 1. The 2022 titanium generation — Wayback replay read (THIS RUN)
+Wayback replay of the /collections/titanium-shaving-brush capture
+2022-04-04 09:30:51 fetched live this run via curl (HTTP 200, 242,076 bytes,
+/tmp/titan2022.html — replay 429s did NOT recur this run):
+https://web.archive.org/web/20220404093051id_/https://arnoshavingbrush.com/collections/titanium-shaving-brush
+
+Grid contents verbatim (handle slug -> grid title; all $160.00):
+- arno-28mm-candied-haws-titanium-shaving-brush -> "ARNO 28mm Classic Titanium shaving brush"
+- arno-28mm-candied-haws-titanium-shaving-brush-的副本 -> "ARNO 28mm Forbidden City Titanium shaving brush"
+- arno-28mm-chubby-titanium-shaving-brush -> "ARNO 28mm Chubby Titanium shaving brush"
+- arno-28mm-chubby-titanium-shaving-brush-的副本 -> "ARNO 28mm Palace Titanium shaving brush"
+- arno-28mm-palace-titanium-shaving-brush-的副本 -> "Special customized version Titanium shaving brush"
+- titanium-color-engraving-brush-handle-only-handle -> "Titanium color engraving brush"
+
+So by 2022-04-04 (10 days after the 2022-03-25 Titan Tianzun blog intro) the
+line was retailing as FOUR complete 28mm titanium brushes at $160
+(Classic / Chubby / Palace / Special customized version) PLUS a generic
+handle-only listing. The -副本 (copy) duplication pattern already existed in
+April 2022, and the copy TITLES are shuffled vs their slugs (Candied-Haws copy
+titled "Forbidden City"; Chubby copy titled "Palace") — never cite a -副本
+title as the shape; the slug is the stable identifier. The 2022 generation is
+entirely delisted from the live feed (zero "titanium-shaving-brush" handles
+among the 152 live ARNO products this run; the generic handle-only listing is
+also gone).
+
+## 2. CDX capture lists (urllib, this run)
+- /collections/titanium-shaving-brush: 20220404093051, 20241013125547,
+  20250118130850, 20250518094053, 20251008093652, 20260607103049.
+- /collections/titanium-color-engraving: 20250419170925, 20251008093452,
+  20260607102902.
+- titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle:
+  ONE capture, 20250419173049 (proves the Van Gogh handle listing was live by
+  Apr 19, 2025; it was repurposed 2025-08-10 for the ARNOxOUMO Narwhal — see
+  07:06 run).
+- titanium-color-engraving-brush-handle-only-handle (generic): 20241013133824,
+  20250118135843 — live at least through Jan 18, 2025.
+- titanium-color-engraving-minguo-...: 20250419171638, 20250718161737.
+- titanium-color-engraving-special-version-...: 20250419173519, 20251008095504,
+  20260607105337.
+- titanium-color-engraving-palace-...: 20251008104900, 20260607113829.
+- titanium-color-engraving-classic-l-...: 20251008105405 (single capture).
+- titanium-color-engraving-forbidden-city-lunar-surface-...: 20251008105650
+  (single capture).
+- titanium-color-engraving-forbidden-city-colored-craters-...: 20251008090406
+  (single capture).
+- arno-28mm-candied-haws-titanium-shaving-brush: ZERO captures (CDX has no
+  capture of the individual 2022 product pages — only the 2022 collection
+  page proves them).
+- arno-28mm-chubby-titanium-shaving-brush: ZERO captures (same).
+- Prefix queries (arnoshavingbrush.com/*, products/titanium*) return 0 rows
+  spuriously on this host (same as the 03:06 run) — exact-URL queries only.
+  Two exact queries hit "Remote end closed connection" on first attempt and
+  succeeded on retry — CDX flapping, not absence.
+
+## 3. Dataset census (full corpus sotd_2016–2026_full.json, 242,991 rows)
+- "Titanium Carved" / Titan Tianzun strings: exactly ONE genuine family —
+  ChrisVanMeer's "Arno Brush - Special Version Titanium Carved Van Gogh
+  Starry Sky Class A-2 - 28mm Fan (Finest Badger)", 17 rows, 2022-05-10 ->
+  2023-12-07, single author. (The one other "titan" hit is a notes-field
+  false positive, djanovshaving 2024-06-09.)
+- "Titanium color" / "Titan.VIP" / "Tianzun": ZERO dataset strings.
+- 2026 file re-verified: 18,991 records, max thread_date 2026-12-20.
+  Dec 21–31 now ELEVEN days missing.
+
+## 4. (1374) wording verdict — same technique, two wordings
+Maker blog (ARNO, 2022-03-25, read verbatim 07:06): "Titanium color
+engraving technology is to use engraving tools to carve the surface of
+titanium metal products, then use various techniques for coloring" — the
+maker's own definition of "color engraving" IS carving. Poster wording
+"Titanium Carved" (2022) and store wording "Titanium color engraving" (2022
+collection title "Titanium color engraving brush"; 2025 handle titles) name
+the SAME Titan Tianzun technique. Fold rule recorded in product_aliases.md.
+CAVEAT (product identity, not wording): the 2022 complete brush was the Van
+Gogh Starry Sky artwork; the 2025 handle-only "Special version" is the lunar
+surface artwork — same "Special version" family name, DIFFERENT artwork
+generation. Fold the WORDING, never the 2022 Van Gogh brush into a 2025
+lunar-surface handle entry.
+
+## 5. (1371) HAGS Iced Orange announcement hunt — NEGATIVE CHECK
+- Web searches (EN): "HAGS Iced Orange commission" / "\"Iced Orange\" HAGS
+  shaving soap" / "ARNO \"Iced Orange\" HAGS" — zero hits for a HAGS/ARNO
+  Iced Orange product or announcement anywhere.
+- hagsartisan.com/products.json -> HTTP 404 (WordPress/WooCommerce, not
+  Shopify) — no feed route; the live site (Release Edit Vol. 01, Return Of
+  The Mean One III Christmas special) carries no Iced Orange.
+- The ONLY "Iced Orange" in the wetshaving world found: a 2021 B&B home-brew
+  aftershave ("Iced Orange (home brew)", FFFMM 2021, Cal's journal) —
+  unrelated to HAGS/ARNO.
+- The commission was ARNO-exclusive (listed on ARNO's store only, never in
+  HAGS's own catalog per the 05:06 run), so a HAGS-side announcement may
+  never have existed. Remaining routes: ARNO blog/IG around the 2024-10-16
+  listing / 2025-02-08–2027-01-01 delist window, or HAGS socials (live-
+  browser/IG job). (1371) STAYS OPEN.
+
+## 6. (1372) titan.vip retry
+- DNS still resolves (A 47.111.249.151, Alibaba Cloud, dns.google DoH).
+- HTTPS fetch still 000 from this sandbox. Stays a live-browser job.
+
+## 7. Standing watches (feeds fetched c1375_fetch.py, 14 targets, 8s spacing;
+first pass 429s on 7/14, all recovered on retry)
+- B&M 98 -> 98, zero adds/removes/price changes (bulk updated_at touch only).
+  (1155) .js re-sweep 16/16 (Sunny Lane AS 429 first pass, recovered on
+  retry, -5 SAME): Seville -106 -> -107, Bay Rum -40 -> -41, Waves -38 ->
+  -40, package protection Tier 2 -1685 -> -1687, Tier 5 -387 -> -388; all
+  else SAME (FG -66, Cheshire -36, Spice -47, Leviathan soap -45, First
+  Snow -44, Lavender AS -3, Leviathan EdT -6, Leviathan balm -13, 42 LE
+  -12 deny). None qty>0. New baseline c1375_bm_js_resweep.json.
+- (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75,
+  La Petite Prairie $75.
+- WWBW 118 -> 118, zero changes.
+- (756)/(1304) Stirling 846 -> 846, zero price changes, zero availability
+  flips. (1354) Executive Man Body Butter STILL sold out. (1368) Yue EdT
+  STILL sold out. (1289) Eggnog splash $7.38 only. (1292) BF2026 balms NO
+  CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix.
+- Arno 152 -> 152; (1298) Scarab 4 live; Titan.VIP 6 live.
+- Oumo alt 517 -> 517, zero adds/removes. Cerberus 28. Suzhou same 10
+  numbers live [6,7,15,18,19,20,21,22,23,24]. ChiTu Seal No.4/No.6 only.
+  Dynasty Shang&Zhou: the same three 2025-11-27 handles live. Exceed-7
+  absent. Elixir-2 absent (word-boundary check clean). TWOFACE 31.
+- TRC TwoFace 17 -> 17, identical titles. (1337) TRC SM products.json
+  STILL {"products":[]} — grid still needs a live-browser read.
+- (1309) Oumo DNS STILL DEAD (dns.google DoH: SERVFAIL, all nameservers
+  REFUSED, lame delegation; oumoshavingbrush.com resolves fine).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27,
+  2026; web search finds no winner announcement).
+
+## 8. New narrow leads
+- (1375) Replay-read the 2024-10-13 titanium-shaving-brush collection
+  capture (and 2025-01-18) to bracket when the 2022 complete brushes were
+  delisted (live in Apr 2022; gone from the live feed; generic handle-only
+  listing live through Jan 18, 2025).
+- (1376) The 2022 -副本 title shuffle (copy titles misassigned vs slugs) is
+  a general ARNO catalog trap: never cite a -副本 listing's TITLE as the
+  shape/scent — cite the slug. Audit other ARNO -副本 listings for the same
+  pattern if validators hit one.
+
+## Files
+- c1375_fetch.py/.txt, c1375_watchdiff.py/.txt, c1375_bm_js.py/.txt,
+  c1375_bm_js_resweep.json, c1375_cdx.txt, watches/bm_products.json +
+  cl_products.json + wwbw_products.json + st_p1.json … st_p4.json +
+  urkunet_products.json + arno_products.json + oumo_alt_p1.json …
+  oumo_alt_p3.json + trc_twoface.json + trc_sm.json
+- /tmp/titan2022.html (2022-04-04 collection replay, 242,076 bytes)

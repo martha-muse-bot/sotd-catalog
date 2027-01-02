@@ -1,0 +1,114 @@
+# Run 2027-01-01 ~17:06 CST — (1383) "Ice flowers" finish RESOLVED
+## Evidence note: c1386_ice_flowers_2027-01-01
+
+## Thread
+Backlog (1383): ARNO's "Ice flowers" finish on the plain titanium handles —
+what is it physically? Maker description or photo wanted; the 2024/2025
+collection captures carry no description.
+
+## Method
+1. Dataset census (sotd_2016–2026_full.json, 242,991 rows): "ice flower(s)" =
+   ZERO genuine strings (2 false positives: "nice flowery" 2017, Lather
+   Games note 2026). No poster ever names the finish.
+2. Re-fetched ARNO's own titanium pages live (HTTP 200, 2027-01-01):
+   /pages/titanium-handle-shape and the 2022-03-25 Titan Tianzun blog post.
+   Neither mentions "Ice flowers" / 冰花 / any finish description — the
+   shape page is an image gallery; the blog covers only color engraving.
+   titan.vip re-tried: RemoteDisconnected on /, /products.json, www — same
+   egress failure as the 13:06 run; stays a live-browser job (1372).
+3. Wayback CDX (exact-URL queries): the titanium collection has exactly 5
+   captures (2022-04-04, 2024-10-13, 2025-01-18, 2025-05-18, 2025-10-08).
+   The Forbidden City product page has 4 captures (2024-10-16, 2025-02-08,
+   2025-04-19, 2025-10-08); MIN GUO 3; Tomahawk 4.
+4. Wayback replay read of the Forbidden City product page, capture
+   2024-10-16 07:50:14 (HTTP 200, saved as fc_product_20241016.html):
+   - The option is named "Finishing", values "Polishing" / "Ice flowers".
+   - Meta description: "The solemnity from the forbidden city! Material:
+     GR5/TC4 Height: 55mm Maximum Diameter: 43mm Weight: 166g" — NO prose
+     description of either finish anywhere on the page.
+   - Embedded variant JSON maps variant -> image: "Ice flowers / 25*20mm"
+     (id 43698939166978) and "Ice flowers / 27*20mm" (43698939199746) ->
+     DSC1215.jpg; "Polishing / 25*20mm" (43698939035906) -> DSC3281.jpg
+     (also the og:image).
+5. Downloaded all four gallery images LIVE from the ARNO CDN (HTTP 200,
+   2027-01-01 — the files still serve despite the products being delisted):
+   DSC1215_ice_flowers.jpg (105,302 B), DSC3281_polishing.jpg (84,514 B),
+   DSC3282.jpg, DSC3283.jpg. Viewed DSC1215 + DSC3281.
+6. Web searches: "crystallized titanium" (VORIXN guide, Noblie blog),
+   冰花 titanium process (CN patent CN109252121B), ORMIXA crystallized
+   titanium brush listing (desertcart) — see below.
+
+## What the photos show (maker-side visual evidence)
+- DSC1215 (Ice flowers): matte, frosted surface with a fine mottled
+  crystalline grain over the whole handle — frost-on-glass look, no mirror
+  reflections, slightly darker mottled patches. Same Forbidden City shape,
+  same badger knot as the Polishing photo.
+- DSC3281 (Polishing): mirror-polished, chrome-like titanium with sharp
+  black/white reflections — the same handle as a mirror.
+- The contrast is the finish itself, not lighting or shape: the two photos
+  are the same product shot in the same setup, one per finish option.
+
+## Verdict
+- **ESTABLISHED (maker photos + variant JSON):** "Ice flowers" is a matte,
+  frosted, finely crystalline-grained titanium finish — the unpolished
+  counterpart to mirror "Polishing" on the five two-finish plain handles
+  (Forbidden City, MIN GUO, Tomahawk, Classic Narrow, Halberd). The
+  product-page option is literally named "Finishing". Material GR5/TC4
+  (Ti-6Al-4V) per the maker meta description. Prices (from (1381)):
+  Oct 2024 Ice flowers $90–$120 vs Polishing $130–$160; Jan 2025
+  $110–$120 vs $150–$160 — the frosted finish is the cheaper variant.
+- **LEAD (well-supported inference, NOT maker-stated):** the finish is the
+  EDC world's "crystallized titanium" — a heat-treatment-induced dendritic
+  grain pattern. Support: (a) identical visual signature (VORIXN: "a
+  network of tiny, irregular shapes that catches the light like frost on
+  glass"; Noblie: dendrites from slow cooling through the beta->alpha
+  transition, ~882 C); (b) the Chinese titanium-goods term 冰花
+  (bīnghuā, "ice flower") names exactly this — CN109252121B describes a
+  needle-like crystalline pattern on thin-wall pure titanium via
+  ~950–990 C heat treatment + argon quench; (c) the parallel Chinese
+  maker ORMIXA sells a titanium brush "crystallized under high heat, then
+  anodized... crystalline grain frozen into the metal". ARNO itself never
+  states a process — do NOT cite heat-crystallization as maker fact until
+  an ARNO/ Titan.VIP source says so.
+- **Dating pointer (lead):** all six plain-handle product photos were
+  uploaded 2023-05-09 (Shopify v= timestamps: DSC3267/3271/3276/3281/
+  3285/3289 all 168360xxxx) — one photoshoot day, consistent with a
+  ~May 2023 plain-handle launch. Launch bracket stays (2022-04-04,
+  2024-10-13] (no collection capture between); the May 2023 date is a
+  pointer, not a launch proof (images can predate listing).
+- **Negative checks:** no maker text description of "Ice flowers" exists
+  on the store (product page, shape page, Titan Tianzun blog) or in search
+  results; no dataset poster names it; no ARNO IG caption was readable
+  from this sandbox. The finish is photo-defined, not text-defined.
+
+## Catalog guidance [catalog]
+- "Ice flowers" vs "Polishing" is a FINISH attribute on the five
+  two-finish ARNO titanium handles — never a separate product, never a
+  shape or scent. Validators citing it: cite the variant JSON / maker
+  photos (DSC1215 vs DSC3281, both still served live), never a prose
+  description (none exists). Do NOT describe the process as
+  heat-crystallization in catalog copy — that is a lead, not a maker fact.
+- The 2025-05-18 titanium-collection capture exists (CDX) — a route for
+  (1384): it postdates the 2025-03-31 split publications, so it can show
+  the post-split state, but it is OUTSIDE (1384)'s (2025-01-18,
+  2025-03-31] window; no capture exists inside that window.
+
+## New narrow leads
+- (1386) Ice flowers process: maker-side confirmation of the
+  heat-crystallization process (ARNO IG ~May 2023 launch posts, or the
+  Titan.VIP site (1372) — either may describe the finish; both need the
+  live browser / IG image read).
+- (1387) Plain titanium handle launch date: pin ~May 2023 (image-upload
+  pointer) via ARNO IG May 2023 posts; no Wayback collection capture
+  exists between 2022-04-04 and 2024-10-13, so IG is the only route.
+- (1388) DSC3282/DSC3283 gallery images unread — which finish/angle do
+  they show? Low priority; only if a validator needs the gallery mapping.
+
+## Files in this directory
+- c1386_ice_flowers_2027-01-01_evidence.txt (this note)
+- c1386_fetch.py / c1386_fetch.txt (CDX + replay fetch script + log)
+- titan_page.html, titan_blog.html (live ARNO pages, 2027-01-01)
+- fc_product_20241016.html (Wayback replay, Forbidden City product page)
+- DSC1215_ice_flowers.jpg (maker photo, Ice flowers finish)
+- DSC3281_polishing.jpg (maker photo, Polishing finish, contrast)
+- DSC3282.jpg, DSC3283.jpg (other gallery images, unread)

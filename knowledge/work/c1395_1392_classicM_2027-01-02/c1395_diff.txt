@@ -1,0 +1,67 @@
+================================================================================
+classicM_copy_20250419 desc lines: 15
+  00 The available options are all products in stock. If you need to customize other handle shapes and craftsmanship combinations, please contact customer service and leave an email
+  01 ---------------------------------------------
+  02 'Special version':     Size:42*60mm
+  03 Please check here for handle styles
+  04 ----------------------------------------------
+  05 The supported opening size is:     25-30mm
+  06 Supported hole depth:     16-20mm
+  07 (if you need to change it, please note, and we will also send you an email confirmation when we receive your order.)
+  08 PS: If you want other sizes of brush holes, please leave us a note or message
+  09 Titan Tianzun （泰坦天尊）Studio introduce
+  10 We provide three different patterns, among which the Van Gogh starry sky is the most difficult, time-consuming and expensive to make, the production time of three different surface treatment processes:
+  11 -----------------------------------------------
+  12 lunar surface
+  13 : 5-7 days for shipment
+  14 We sort and make according to the order time.
+  VARIANTS: []
+================================================================================
+minguo_20250419 desc lines: 15
+  00 The available options are all products in stock. If you need to customize other handle shapes and craftsmanship combinations, please contact customer service and leave an email
+  01 ---------------------------------------------
+  02 'Special version':     Size:42*60mm
+  03 Please check here for handle styles
+  04 ----------------------------------------------
+  05 The supported opening size is:     25-30mm
+  06 Supported hole depth:     16-20mm
+  07 (if you need to change it, please note, and we will also send you an email confirmation when we receive your order.)
+  08 PS: If you want other sizes of brush holes, please leave us a note or message
+  09 Titan Tianzun （泰坦天尊）Studio introduce
+  10 We provide three different patterns, among which the Van Gogh starry sky is the most difficult, time-consuming and expensive to make, the production time of three different surface treatment processes:
+  11 -----------------------------------------------
+  12 lunar surface
+  13 : 5-7 days for shipment
+  14 We sort and make according to the order time.
+  VARIANTS: []
+================================================================================
+special_20250419 desc lines: 15
+  00 The available options are all products in stock. If you need to customize other handle shapes and craftsmanship combinations, please contact customer service and leave an email
+  01 ---------------------------------------------
+  02 'Special version':     Size:42*65mm
+  03 Please check here for handle styles
+  04 ----------------------------------------------
+  05 The supported opening size is:     25-30mm
+  06 Supported hole depth:     16-20mm
+  07 (if you need to change it, please note, and we will also send you an email confirmation when we receive your order.)
+  08 PS: If you want other sizes of brush holes, please leave us a note or message
+  09 Titan Tianzun （泰坦天尊）Studio introduce
+  10 We provide three different patterns, among which the Van Gogh starry sky is the most difficult, time-consuming and expensive to make, the production time of three different surface treatment processes:
+  11 -----------------------------------------------
+  12 lunar surface
+  13 : 5-7 days for shipment
+  14 We sort and make according to the order time.
+  VARIANTS: []
+
+DIFF classicM_copy vs minguo:
+DIFF classicM_copy vs special:
+  --- 
+  +++ 
+  @@ -1,6 +1,6 @@
+   The available options are all products in stock. If you need to customize other handle shapes and craftsmanship combinations, please contact customer service and leave an email
+   ---------------------------------------------
+  -'Special version':     Size:42*60mm
+  +'Special version':     Size:42*65mm
+   Please check here for handle styles
+   ----------------------------------------------
+   The supported opening size is:     25-30mm

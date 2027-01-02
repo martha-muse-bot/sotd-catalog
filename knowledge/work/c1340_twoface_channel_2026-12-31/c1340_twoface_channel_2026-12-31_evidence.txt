@@ -1,0 +1,56 @@
+# Run 2026-12-31 ~15:06 CST — (1332) TWOFACE own direct channel; (1333) TWOFACE US retail scope; (1334) Suzhou missing numbers; watches [catalog]
+
+## Thread pulled
+- (1332) TWOFACE own direct channel (Taobao/Tmall/WeChat store?) — NEW in 11:06 run.
+- (1333) TWOFACE US retail scope (Razor Company 17 products — full list, any other US retailer?) — NEW in 11:06 run.
+- (1334) Suzhou Garden missing numbers #1/#2/#4/#5/#10/#14/#17 — ever published, or held back? — NEW in 11:06 run.
+- Standing watches: (478) B&M, (e) CL, WWBW, (756)/(1304) Stirling, (1155) B&M .js, (1223) Leviathan EdT, (1259)/(1263) Urkunet, (1289) Eggnog, (1292) BF2026 balms, (1309) Oumo DNS, (1092) LG 2026 winner, (1322) Exceed-7, (1323) ChiTu Inscribed, (1326) Elixir-2, (1327) Suzhou, (1328) Dynasty, (1298) Scarab.
+
+## (1332) TWOFACE direct channel — RESOLVED (partial: official channel pinned, sales platform unpinned)
+- Barbershop Awards' Sanlitun dossier (checked Sep 29, 2026) links its "official branch information" to a Weibo profile: https://www.weibo.com/u/2848741337 (found by reading the page HTML via curl; the browser.open text extract hides the href).
+- Live-browser read-only read of that profile (browser-task:6b0ab706, 2026-12-31 15:08–15:09 CST, no login): display name "TWOFACE双面复古理发馆", blue verified V badge, 3,848 followers / 162 following / 4,144 reposts-comments-likes, 537 cumulative video views. Bio (verbatim, translated): "线下门店：剪发修面烫染护理，线上销售理容造型洗护产品" — offline shops: haircuts, shaving, perms/dyeing, hair care; ONLINE SALES of grooming, styling and hair-care products. A post image shows a "TWOFACE HAIR DRESSING" shopfront. Posts feed below the header was login-gated ("前方有点拥堵，请登录后使用"), so no post-level read.
+- VERDICT: TWOFACE's official brand channel is its verified Weibo account, and the bio confirms it sells products online — but the PLATFORM is unpinned (Weibo's own shop? a WeChat mini-program? Taobao? — no storefront link was visible in the profile header). No standalone TWOFACE web storefront, Taobao shop, or Tmall flagship surfaced in 5 searches (EN + ZH, incl. 淘宝/天猫/微店/有赞/小红书). Caveat: Taobao is poorly indexed by general search, so absence there is NOT proof of no Taobao store. New narrow lead (1340): which platform hosts TWOFACE's online sales — needs a logged-in Weibo read or a live-browser Taobao search.
+- Bonus (people.md, LEAD — single secondary source): the Shanghai Bendibao 2018 barbershop-map article names the founder as 陈萌 (Chen Meng) — "创始人陈萌" — and calls TWOFACE "在北京创立的国内第一家复古理发店" (China's first vintage barbershop, founded in Beijing). It also pins a Shanghai branch: 189 Changshou Road, 021-60831002, 260 RMB, phone booking. Corroboration still wanted (new lead 1341); until then "Chen Meng" is a lead, not established — Mr. Chen remains the safe citation.
+
+## (1333) TWOFACE US retail scope — RESOLVED
+- TRC collection feed (therazorcompany.com/collections/twoface-brothers/products.json, live 2026-12-31): exactly 17 products, vendor "TwoFace Brothers" — full list saved in watches/trc_twoface.json. Created 2026-05-18 (12 products) and 2026-08-07/08 (handmade soaps + 2 cooling sticks). Prices: GS sticks $6.99, GS hard soaps $17.99, handmade artisan soaps $31.99, Witch Hazel splash 150ml $66.99 / 75ml $42.99, GS aftershaves $22.99.
+  - NEW SCENTS (not in the 11:06 line list): GS sticks "Greenland Intense Cooling" and "Atlantis Mild Cooling" (created 2026-08-08, both sold out at TRC). GS stick scents now at least 7: Xisha Night, Vast & Soft, Rose Lychee, Italian Bitter Orange, Baodao Pineapple + the two cooling sticks.
+  - Handmade artisan soaps at TRC are "Vanquish the Invaders" and "Sorrow & Joy" (4oz, $31.99, available). 悲喜 = "Sorrow & Joy" (悲 sorrow + 喜 joy); 破虏 = "Vanquish the Invaders" (破 defeat + 虏 captives/invaders) — i.e. TRC's English titles for the Conquer 破虏 and 悲喜 soaps. 征程 (Journey) is NOT at TRC.
+- SECOND US RETAILER FOUND: Griffith Shaving Goods (griffithshavinggoods.com, Foster, Rhode Island — small family-run shop, Matt and Allyson Wojtaszek, since 2010; B&B vendor, matt@griffithshavinggoods.com). Collection feed: 24 TWOFACE products (griffith_tf.json). It carries what TRC lacks — the four shaving creams (Classic/Rum/Tobacco/Snowy Mountain, $27.99), more lotions (Tobacco, Citrus Aurantium, Snowy Mountain), Silk Milk balm, Witch Hazel lotion 75ml — but NOT the handmade artisan soaps or the cooling sticks. Prices differ sharply from TRC: GS sticks $12.99 (vs TRC $6.99), GS hard soaps $16.99 (vs TRC $17.99). New narrow lead (1342): why the GS-stick price gap — TRC sale vs Griffith markup (watch).
+- BazaarSpot (bazaarspot.net) mirrors TRC product pages verbatim, including the "Why Buy From The Razor Company?" block — an aggregator/mirror, NOT a distinct retailer. Do not count it as a third US retailer.
+- RETAILER-NAMING VARIANTS [catalog]: Griffith "Taiwan Pineapple" = TRC "Baodao Pineapple" (宝岛 = "treasure island" = Taiwan — same GS scent, two retailer translations; never split). Griffith "Xisha Island Night" = TRC "Xisha Night" (same scent). Griffith "Citrus Aurantium" lotion vs TRC "Citrus Grandis" balm — DIFFERENT products (aurantium = bitter orange; grandis = pomelo), not a naming variant; new narrow lead (1343) to confirm both are real distinct TWOFACE SKUs.
+- Oumo store TWOFACE count still 31 (alt feed this run) — Oumo remains the widest TWOFACE range (incl. the co-brand handle and salon-exclusive lines neither US retailer carries).
+
+## (1334) Suzhou missing numbers — ADVANCED, still open
+- Maker blog post "Suzhou Garden — Limited Edition" (oumoshavingbrush.com/blogs/carry-says/suzhou-garden-limited-edition, fetched live this run, saved suzhou_blog.html): long design essay (Ming design philosophy, mortise-and-tenon, CNC-carved not lathe-turned, wood + ivory resin) but states NO edition size and NO numbering scheme. The Update Log sitemap lists only its index page (no per-entry articles), so no maker count exists there either.
+- Feed: same 13 numbers live (3, 6, 7, 11, 15, 16, 18, 19, 20, 21, 22, 23, 24), all published 2026-12-31 ~06:59 -08:00; missing 1, 2, 4, 5, 8, 9, 10, 12, 13, 14, 17 — unchanged from the 09:06/11:06/13:06 runs. The seven were absent from EVERY feed snapshot from launch morning, so early sell-out (before the first 09:06 snapshot) vs hold-back is still indistinguishable on feed evidence alone. Re-open only on a maker statement of the edition size or a snapshot showing one of the seven live.
+
+## Watches [catalog]
+- (478) B&M 98 → 98, zero flips; all "changed" are the recurring Shopify bulk updated_at touch (2026-12-31T14:10:06-05:00 → 16:09:08-05:00), prices unchanged. (1223) Leviathan EdT still $59.99.
+- (e) CL 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all $70; Confluence $75, La Petite Prairie $75. Bulk touch only.
+- WWBW 118 → 118, zero flips (bulk touch only).
+- (756)/(1304) Stirling 846 → 846, zero price changes, zero availability flips (the 13:06 flips — Deep Blue Sea balm out, 3 body lotions back — are the new baseline; nothing moved since).
+- (1155) B&M .js re-sweep BLOCKED 16/16 — NINTH consecutive blocked run (403 ×15, 000 ×1); no quantity claim. Baseline NOT overwritten (all-fail guard added this run; last good baseline remains the c1322 file, Bay Rum −33 only — note: the file c1336_bm_js_resweep.json does NOT exist in c1322 dir; the surviving resweep file there is c1316_bm_js_resweep.json).
+- (1259)/(1263) Urkunet 19 → 19, zero Strix (bulk touch only).
+- Arno 152 → 152; (1298) Scarab 4 listings live.
+- (1289) Eggnog NO CHANGE (splash $7.38 only).
+- (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1309) Oumo DNS STILL DEAD (dns.google DoH 2026-12-31 ~21:15 UTC: Status 2, nameservers refusing — same three; oumoshavingbrush.com resolves fine, 23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27, 2026; Spotify Creators page).
+- (1323) ChiTu Inscribed STILL NO LISTING (Seal No.4 + No.6 live, unchanged).
+- (1322) Exceed-7 still unlisted.
+- (1326) Elixir-2 STILL NO LISTING (word-boundary check clean this run).
+- (1327) Suzhou same 13 numbers live; missing 1–24 unchanged (see (1334) above).
+- (1328) Dynasty: the two gone handles still gone; three other 2025-11-27 Dynasty handles live — per-handle delist, not per-line.
+- Cerberus 29; TWOFACE 31; Oumo alt 525 → 525, zero changes.
+- Fetch note: first pass hit the sandbox local rate limiter (429) on 7/13 feeds; all recovered on retry with 8s spacing (same flap as the 13:06 run).
+
+## Files in this run dir
+- c1340_fetch.py/.txt, c1340_watchdiff.py/.txt, watches/ (bm/cl/wwbw/urkunet/arno/trc_twoface/st_p1-4/oumo_alt_p1-3 .json), griffith_tf.json, suzhou_blog.html, oumo_sitemap.xml, sm_articles.xml, c1340_twoface_channel_2026-12-31_evidence.txt (this file).
+- NOTE: c1340_bm_js_resweep.json was NOT written (all-fail run; guard held). Do not mistake its absence for a baseline.
+
+## Backlog changes
+- RESOLVED: (1332) official channel = verified Weibo (sales platform unpinned → new lead 1340); (1333) TRC 17 full list + Griffith 24 as second US retailer; BazaarSpot = TRC mirror.
+- ADVANCED: (1334) maker blog gives no edition size; seven numbers absent from every launch-morning snapshot.
+- NEW NARROW LEADS: (1340) TWOFACE online-sales platform (Weibo shop? WeChat mini-program? Taobao?); (1341) founder "Chen Meng" corroboration (second source); (1342) GS-stick price gap TRC $6.99 vs Griffith $12.99; (1343) "Citrus Aurantium" lotion vs "Citrus Grandis" balm — distinct SKUs?; (1344) GS cooling sticks (Greenland/Atlantis) Oumo-store first-listing date (TRC created 2026-08-08 only).
+- Still open/blocked: (1335) Oumo unpublish-on-sellout confirm; (1336) MONTAMI; (1337) TRC Smoking Monster grid; (1338) "Palace of Bliss"; (1339) Smoking Monster founding date; (1155) B&M .js blocked ×9; (1309) Oumo DNS dead; (1092) LG winner; (1322)/(1323)/(1326)/(1327)/(1328) Oumo watches.

@@ -1,0 +1,10 @@
+generic_engraving_20241016.html attempt 1 000 0
+   read fail [Errno 2] No such file or directory: 'generic_engraving_20241016.html'
+generic_engraving_20241016.html attempt 2 000 0
+   read fail [Errno 2] No such file or directory: 'generic_engraving_20241016.html'
+generic_engraving_20241016.html attempt 3 200 276376
+   has Size text, bytes 276304
+special_lunar_20260607.html attempt 1 000 0
+   read fail [Errno 2] No such file or directory: 'special_lunar_20260607.html'
+special_lunar_20260607.html attempt 2 200 255077
+   has Size text, bytes 254879

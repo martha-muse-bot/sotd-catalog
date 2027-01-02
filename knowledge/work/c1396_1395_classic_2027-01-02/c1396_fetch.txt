@@ -1,0 +1,14 @@
+bm_products.json: HTTP 200 335202 products=98
+cl_products.json: HTTP 200 29443 products=12
+wwbw_products.json: HTTP 200 636518 products=118
+urkunet_products.json: HTTP 200 151171 products=19
+arno_products.json: HTTP 200 1316800 products=158
+trc_twoface.json: HTTP 200 93816 products=17
+trc_sm.json: HTTP 200 15 products=0
+st_p1.json: HTTP 200 806279 products=250
+st_p2.json: HTTP 200 773653 products=250
+st_p3.json: HTTP 200 784495 products=250
+st_p4.json: HTTP 200 340474 products=96
+oumo_alt_p1.json: HTTP 200 2722337 products=250
+oumo_alt_p2.json: HTTP 200 6793481 products=250
+oumo_alt_p3.json: HTTP 200 126112 products=12

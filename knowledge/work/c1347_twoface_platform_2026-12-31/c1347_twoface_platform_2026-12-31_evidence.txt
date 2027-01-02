@@ -1,0 +1,152 @@
+Run 2026-12-31 ~19:06 CST — TWOFACE retail pricing (1342)/(1343), cooling-stick channel (1344),
+Smoking Monster x ARNO channel (1345)/(1339), superlative third-source check (1346),
+Oumo unpublish-on-sellout confirmation (1335), Suzhou #3 sell-out (1327); standing watches.
+Worker: sotd-world-learner. Baseline for watch diffs: c1345 (17:06 run).
+
+THREADS
+- (1346) "China's first vintage barbershop" superlative — NEGATIVE CHECK, STAYS OPEN.
+  Exact-phrase search "第一家复古理发店" TWOFACE returns ONLY the two already-known
+  sources: (1) sh.bendibao.com 2018-07-17 "在北京创立的国内第一家复古理发店TWOFACE"
+  (explicit "China's first"); (2) Wenhui Daily 2018-11-06 (why.com.cn PDF, 蔡娴)
+  "最早在京津等地火起来的TWOFACE双面理发馆" (softer: earliest to catch on in
+  Beijing/Tianjin — consistent, not the same claim). No third source. Barbershop Awards
+  profiles (Sanlitun/Lido, checked Sep 29, 2026) say "vintage format founded in 2010"
+  / "long-running vintage-barber specialist" — no "first". The Beijinger/China Expats
+  2017 piece likewise makes no first-claim. Do NOT cite the superlative as established;
+  it stands on Bendibao alone. Re-open only on a third explicit attestation.
+- (1342) GS-stick price gap — RESOLVED. Same SKU, pure retailer markup.
+  TRC (watches/trc_twoface.json, live 2026-12-31): all five GS sticks $6.99, 1.5oz/40g,
+  created 2026-05-18 (Xisha Night, Vast and Soft, Rose Lychee, Italian Bitter Orange,
+  Baodao Pineapple — Baodao now sold out). Griffith (griffith_twoface_collection.json,
+  collections/twoface-brothers/products.json, live 2026-12-31): the same five sticks
+  $12.99, 1.5oz/40g. $6.99 vs $12.99 = ~86% markup at Griffith, same size. Side note:
+  GS hard soaps are $17.99 TRC vs $16.99 Griffith — the gap REVERSES on soaps, so this
+  is per-SKU retailer pricing, not a blanket Griffith premium. Cooling sticks
+  (Greenland Intense Cooling / Atlantis Mild Cooling, created 2026-08-08, $6.99) are
+  now sold out at TRC (avail False).
+- (1343) "Citrus Aurantium" lotion vs "Citrus Grandis" balm — RESOLVED, DISTINCT SKUs.
+  Griffith lists BOTH: "Twoface Brothers - Citrus Aurantium After Shave Lotion
+  (3.4oz/100ml)" $22.99 AND "Twoface Brothers - Citrus Grandis After Shave Balm
+  (3.4oz/100ml)" $22.99. Different product type (lotion vs balm) AND different citrus
+  species (aurantium = bitter orange; grandis = pomelo). TRC carries the Grandis balm
+  ($22.99, created 2026-05-18, avail True) but NOT the Aurantium lotion. Never fold
+  one into the other; catalog needs two entries.
+- (1344) GS cooling sticks, Oumo-store first-listing date — ADVANCED, still open.
+  Oumo alt feed (521 products, re-pulled this run) has 31 TWOFACE products and ZERO
+  cooling sticks (no Greenland/Atlantis/cooling handles). TRC first-listed them
+  2026-08-08 (created_at). No Oumo listing as of now — they may be a TRC exclusive,
+  or simply not yet carried by Oumo. Re-open on an Oumo listing or a TRC/Oumo
+  exclusivity statement.
+- (1335) Oumo unpublish-on-sellout — RESOLVED (confirmed on four more cases).
+  Oumo alt feed 525 -> 521 in the 17:06 -> 19:06 window; removed: Suzhou Garden #3,
+  Destiny "The Gilded Age", Ming Wusha "Chaos", Tulip "Green algae". All four were
+  live at 17:06 with inventory_quantity 0 (checked in the c1345 baseline):
+  Suzhou #3 (created 2026-12-29, avail [True,True], $199); Destiny Gilded Age
+  (created 2026-12-22, mixed avail, $50); Ming Wusha Chaos (created 2026-11-11,
+  mixed avail, $50); Tulip Green algae (handle tulip-green-algae-shaving-brush-handle).
+  All gone by 19:06. Combined with the Dynasty cases (1328) and Suzhou #8/#9/#12/#13
+  (1327, 11:06 run), the pattern is now confirmed on 10+ handles: Oumo UNPUBLISHES
+  sold-out LE handles, so feed absence = sold out (or pulled — still indistinguishable
+  per-handle, but sell-out is now the established default reading for LE handles that
+  were qty 0 at last sighting). Validators: a missing LE handle with a last-seen qty 0
+  reads as sold out, not delisted.
+- (1339) Smoking Monster founding / Charmed Orange launch scent — ADVANCED (partial).
+  Dataset census (sotd_*.json, 243,401 rows): exactly 9 Smoking Monster rows, ALL
+  Charmed Orange(s), Oct 23 2021 – Jan 12 2022, 3 authors (wallygator88 5, wyze0ne 3,
+  _walden_ 1); earliest 2021-10-23 (wallygator88, "Smoking Monster Charmed Oranges").
+  Charmed Orange is the ONLY scent in the launch window across 3 authors — the
+  launch-scent reading is now dataset-supported (not just the 13:06 "2021 SOTD sample"
+  note). Founding date still unpinned (before Oct 23, 2021; sample reached SOTD via
+  u/undream22, "the vendor in China" per the 13:06 run). CORRECTION to any dormancy
+  reading: B&B firsthand posts attest CONTINUED 2024–2025 use (Phoenix Mountain,
+  Red Dragon, Golden Dragon, Zen Tea — B&B threads 494998, 652227, 645865, 654359,
+  650216, 662118, 643299, 619718, all crawled Dec 2026). The zero SOTD rows 2023–2026
+  are poster-coverage, not brand death. New narrow lead (1349): is Charmed Orange
+  retired? It is NOT among ARNO's five Smoking Monster soaps (below) and not on TRC's
+  current grid.
+- (1345) MONTAMI / @smoking.monster IG bio — ADVANCED, still open; BIG ARNO FIND.
+  Instagram profile @smoking.monster read via text fetch 2026-12-31: business account,
+  500 followers / 921 following, website field = http://arnoshavingbrush.com/ — NO bio
+  text was extracted, NO MONTAMI mention anywhere in the extracted profile. MONTAMI
+  stays lead-only (TRC copy sole source). BUT the website link is the thread's payoff:
+  ARNO's own store (arnoshavingbrush.com/products.json, 152 products, re-pulled this
+  run) lists FIVE Smoking Monster tallow shaving soaps, all created 2022-03-23/24,
+  price 100.00, avail True: Zen Tea, Temptation Orange, My Old Man, Walnut Cookies,
+  Bonfire Leather. (Handles are sloppy Shopify copies with "的副本" suffixes and
+  mismatched slugs — e.g. Zen Tea's handle reads "...-temptation-orange-的副本-1" —
+  never cite a slug as the scent.) So ARNO is Smoking Monster's direct channel since
+  ~March 2022, five months after the first SOTD sighting. New lead (1347): pin the
+  ARNO↔Smoking Monster relationship — house soap line of ARNO? same operator (Abby)?
+  distribution deal? The IG website link + the ARNO store listing together make
+  "ARNO sells Smoking Monster" ESTABLISHED; the nature of the relationship is the
+  open question. Catalog: the five ARNO-listed scents are maker-side evidence for
+  entries (Zen Tea already B&B-attested; Temptation Orange / My Old Man / Walnut
+  Cookies / Bonfire Leather need a second attestation each before filing — B&B
+  search this run surfaced Phoenix Mountain / Red Dragon / Golden Dragon instead).
+  "Palace of Bliss" (1338): still spreadsheet-only, BUT the sheet's "Oumo/Smoking
+  Monster" pairing now reads differently — Zen Tea (the sheet's other row) IS a real
+  ARNO-listed Smoking Monster scent, so the sheet's artisan column is not nonsense;
+  still no entry on the spreadsheet alone. New lead (1348): Smoking Monster "Gale" —
+  YouTube review (djjarule_2163, SOTD 2026-11-14, bought at TRC) — a scent NOT on
+  TRC's current 4-soap grid (Clear Breeze / Misty Mountain Green Tea / Citrus
+  Blossom / Swift Wind); is Gale a new 2026 scent, sold out, or a limited run?
+  TRC's smoking-monster collection products.json returns EMPTY (200, 15 bytes) —
+  the grid needs a live-browser read (see 1337).
+- (1340) TWOFACE online-sales platform — STILL OPEN, text routes exhausted.
+  Weibo profile (weibo.com/u/2848741337) returns no extractable text via browser.open
+  (JS-heavy); 6+ EN/ZH searches (incl. exact "淘宝店" phrasing) surface no Taobao shop,
+  Tmall flagship, WeChat mini-program, or standalone store. Remaining route: live-
+  browser Weibo profile read (shop link in header/bio) — learner cannot do this;
+  log as live-browser job. Taobao's poor indexing means absence is still not proof.
+
+WATCHES (all feeds re-pulled this run; first pass hit the sandbox local rate limiter
+429 on 7/13 feeds; all recovered on retry with 8s spacing)
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only — all 98 share
+  2026-12-31T20:07:37-05:00). (1223) Leviathan EdT still $59.99, no repricing wave.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all variants available:true, $70/2 oz; Confluence $75,
+  La Petite Prairie $75. Wind-down slow, not stuck.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes, zero
+  availability flips. (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026
+  balms NO CHANGE (all 9 still $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; Assassin parts $39–$109, still 316L only.
+- Arno 152 -> 152; (1298) Scarab 4 live (#015/#9/#4 Resin + ironwood #001).
+- (1155) B&M .js re-sweep BLOCKED 16/16 — eleventh consecutive blocked run; no
+  quantity claim. NOTE: this run's script wrote c1345_bm_js_resweep.json = {} into
+  the run dir (all-fail artifact, inherited filename from the copied script) — DELETED
+  immediately; last good baseline remains c1322 (c1316_bm_js_resweep.json, Bay Rum -33).
+  Future runs: the all-fail guard (do not write/overwrite a baseline after an all-fail
+  run) must be enforced in the script itself, not by hand afterward.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, all three nameservers REFUSED,
+  lame delegation, 2026-12-31 ~01:13 UTC Jan 1; oumoshavingbrush.com resolves fine,
+  23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27, 2026; no
+  winner announcement in search).
+- (1322) Exceed-7 still unlisted. (1323) ChiTu Inscribed STILL NO LISTING (Seal No.4
+  + No.6 live). (1326) Elixir-2 STILL NO LISTING (word-boundary check clean).
+- (1327) Suzhou Garden: #3 SOLD OUT this window (was live 17:06, gone 19:06) — 12 live
+  now (#6, #7, #11, #15, #16, #18–#24); missing 1–24: 1, 2, 3, 4, 5, 8, 9, 10, 12,
+  13, 14, 17. All live listings published 2026-12-31T06:59-08:00.
+- (1328) Dynasty: the two gone handles still gone; three other 2025-11-27 Dynasty
+  handles live. Cerberus 29; TWOFACE 31 on Oumo alt; Oumo alt 525 -> 521.
+- Smoking Monster: 0 products on the Oumo alt feed (re-confirmed) — the brand is NOT
+  Oumo-listed; the sheet's "Oumo/Smoking Monster" pairing is an artisan-column label,
+  not a listing.
+
+RETAIL MISC (Griffith twoface-brothers collection, 24 products, live 2026-12-31)
+- Creams $27.99 (Classic/Rum/Tobacco/Snowy Mountain, 6.4oz/180g); lotions $22.99
+  (Classic/Rum/Tobacco/Snowy Mountain/Citrus Aurantium/Lemon, 3.4oz/100ml); GS hard
+  soaps $16.99 (Xisha Island Night/Taiwan Pineapple/Rose Lychee/Italian Bitter Orange/
+  Vast & Soft, 3.54oz/100g); GS sticks $12.99 (same five scents, 1.5oz/40g); Rum balm
+  $22.99; Citrus Grandis balm $22.99; Silk Milk balm $42.99 (2.5oz/75ml); Witch Hazel
+  lotion $42.99 (2.5oz/75ml). Griffith does NOT carry the handmade soaps or the
+  cooling sticks. TRC-only items: handmade soaps ($31.99), cooling sticks ($6.99,
+  sold out), Witch Hazel 150ml ($66.99, sold out), Rum moisturizing balm ($22.99).
+  Naming variants confirmed: Baodao Pineapple = Taiwan Pineapple; Xisha Night =
+  Xisha Island Night.
+
+FILES
+- knowledge/work/c1347_twoface_platform_2026-12-31/c1347_fetch.py/.txt,
+  c1347_watchdiff.py/.txt, c1347_bm_js.py/.txt, watches/*.json (bm/cl/wwbw/urkunet/
+  arno/trc_twoface/st_p1-4/oumo_alt_p1-3), griffith_twoface_collection.json,
+  griffith_products_p1.json, griffith_products_p2.json.

@@ -1,0 +1,157 @@
+Learner run 2027-01-01 ~11:06 CST — (1375) titanium complete-brush delist bracket;
+(1370) SM $100 repricing bracket; (1372) titan.vip retry; standing watches.
+================================================================
+1. (1375) — Wayback replay reads, /collections/titanium-shaving-brush
+================================================================
+Method: curl, web.archive.org/web/<ts>id_/https://arnoshavingbrush.com/collections/titanium-shaving-brush.
+Replay 429s did NOT recur this run (first attempt 000 on most URLs, recovered on retry).
+
+- 2022-04-04 09:30:51 (coll_ti_20220404.html, 242,148 bytes, HTTP 200):
+  6 product slugs. Complete 28mm brushes, titled as shaving brushes with
+  knots ("28mm" x98, "knot" x14, "only handle" x0):
+  * arno-28mm-candied-haws-titanium-shaving-brush (+ -副本 copy) —
+    card title "ARNO 28mm Forbidden City Titanium shaving brush"
+  * arno-28mm-chubby-titanium-shaving-brush (+ -副本 copy) —
+    card title "ARNO 28mm Palace Titanium shaving brush"
+  * arno-28mm-palace-titanium-shaving-brush-副本 —
+    card title "Special customized version Titanium shaving brush"
+  * titanium-color-engraving-brush-handle-only-handle (the ONE handle-only
+    product in the collection at this date)
+  This is the (1376) -副本 title-shuffle trap in the wild: the copy titles
+  were already misassigned at launch (Candied-Haws copy titled "Forbidden
+  City"; Chubby copy titled "Palace") — cite the slug, never the title.
+- 2024-10-13 12:55:47 (coll_ti_20241013.html, 323,260 bytes, HTTP 200):
+  9 product slugs, ALL handle-only:
+  titanium-classic-narrow-version-shaving-brush-handle,
+  titanium-color-engraving-brush-handle-only-handle,
+  titanium-color-engraving-brush-handle-only-handle-1,
+  titanium-forbidden-city-shaving-brush-handle,
+  titanium-halberd-shaving-brush-handle, titanium-min-guo-shaving-brush-handle,
+  titanium-palace-shaving-brush-handle,
+  titanium-special-version-shaving-brush-handle, titanium-tomahawk.
+  "Titanium shaving brush" in the page is the COLLECTION title only
+  (og:title / H1), not a product — no product slug "titanium-shaving-brush"
+  exists in either capture. Prices seen: $90/$105/$110/$120/$150/$200/$300.
+- 2025-01-18 13:08:50 (coll_ti_20250118.html, 336,273 bytes, HTTP 200):
+  12 product slugs, ALL handle-only (adds Chubby, Classic L, Clock to the
+  Oct 2024 set). Prices seen: $110/$120/$150/$160/$200/$300.
+VERDICT (1375) RESOLVED: complete titanium shaving brushes were retailing
+2022-04-04 and were GONE by 2024-10-13. Delist bracket 2022-04-04 ->
+2024-10-13. The collection has been handle-only since at least Oct 2024.
+
+================================================================
+2. (1370) — Wayback replay reads, Smoking Monster Bonfire Leather
+================================================================
+Method: curl, web.archive.org/web/<ts>id_/https://arnoshavingbrush.com/products/smoking-monster-tallow-base-shaving-soap-bonfire-leather.
+- 2025-01-18 12:49:07 (bonfire_20250118.html, 260,252 bytes, HTTP 200):
+  price $20.90 (JSON "price":"20.90", "2090"; page $20.90).
+- 2025-04-19 17:01:28: FAILED — 3 attempts, all HTTP 000. Unread.
+- 2025-07-18 16:06:41: FAILED — HTTP 302 then 000 across 3 attempts. Unread.
+- 2025-10-08 09:20:25 (bonfire_20251008.html, 247,128 bytes, HTTP 200):
+  price $100.00 (JSON "price":"100.00", "10000"; page $100.00).
+- 2026-06-07 10:20:46 (bonfire_20260607.html, 250,557 bytes, HTTP 200):
+  price $100.00; handle confirmed
+  smoking-monster-tallow-base-shaving-soap-bonfire-leather.
+VERDICT (1370) RESOLVED (narrowed): Bonfire Leather $20.90 on 2025-01-18
+-> $100.00 by 2025-10-08 (still $100.00 on 2026-06-07 and live).
+Bracket narrowed from "Oct 2024 -> live" to 2025-01-18 -> 2025-10-08.
+Residual: the 2025-04-19 / 2025-07-18 captures would narrow it further
+(retry on a later run or live-browser); new lead (1378).
+Line-wide caveat: CDX exact-URL query for the Zen Tea handle returns ZERO
+captures — Bonfire Leather is the ONLY SM scent with replayable captures,
+so the other four scents' $100 jump date is unpinned; the Bonfire bracket
+is the proxy for the line.
+
+================================================================
+3. (1372) — titan.vip retry
+================================================================
+- DNS: titan.vip still resolves, 47.111.249.151 (dns.google DoH, TTL 600).
+- HTTPS https://titan.vip/ : HTTP 000 (curl -m 20). HTTP http://titan.vip/ :
+  HTTP 000. arnoshavingbrush.com control: HTTP 200.
+VERDICT: stays open — live-browser job only.
+
+================================================================
+4. Standing watches — live Shopify feeds (c1377_fetch.py, 14 targets)
+================================================================
+All 14 fetched HTTP 200, first pass (no sandbox 429s this run — first clean
+first pass in the recent sequence): B&M 98, CL 12, WWBW 118, Urkunet 19,
+Arno 151 (was 152), TRC TwoFace 17, TRC SM 0 products, Stirling 846
+(250+250+250+96), Oumo alt 516 (250+250+16, was 517).
+Diff vs c1375 (09:06) baselines (c1377_watchdiff.py, full output
+c1377_watchdiff.txt):
+- B&M: 98 -> 98, zero flips; all updated_at bulk-touched ~2h (recurring
+  Shopify bulk touch). Leviathan EdT still $59.99.
+- CL: 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW: 118 -> 118. Urkunet: 19 -> 19, zero Strix.
+- Arno: 152 -> 151 — REMOVED 'arno-shaving-brush-silvery-fangcun-mountain-012'
+  ("ARNO  Shaving brush Silvery Fangcun Mountain-012", created
+  2026-12-16T22:15:18-08:00, $40.00, was available:true). Delisted between
+  the 09:06 and 11:06 pulls. Scarab still 4 live; Titan.VIP still 6 live.
+  New lead (1379): does ARNO unpublish sold-out numbered brushes like
+  Oumo, or was this a pull?
+- Oumo alt: 517 -> 516 — REMOVED 'Ming - ZhanJiao - Glaze X Foil Gilding
+  ‘灵络’ shaving brush handle' (created 2026-12-22T03:33:49-08:00,
+  published 2026-12-24T07:01:08-08:00, $120.00). First Ming-vessel handle
+  to leave the feed; default reading sold out per the (1335) unpublish
+  rule (new case). New lead (1380): watch Ming sell-through pace.
+  Cerberus 28; TWOFACE 31; Suzhou Garden same 10 numbers live
+  (6, 7, 15, 18, 19, 20, 21, 22, 23, 24); ChiTu Seal No.4/No.6 only
+  (Inscribed still no listing); Exceed-7 still unlisted; Elixir-2 still
+  no listing; Dynasty Shang&Zhou gone handles still gone.
+- Stirling: 846 -> 846, zero price changes, zero availability flips.
+  Eggnog splash $7.38 only; Yue EdT sold out; Executive Man Body Butter
+  sold out; BF2026 balms all 9 still $8.95.
+- TRC TwoFace 17 -> 17, identical titles. TRC SM products.json still
+  returns {"products":[]}.
+- B&M .js re-sweep (c1377_bm_js.py, 16 targets, 0 fails; new baseline
+  c1377_bm_js_resweep.json): First Snow -44 -> -45; Fougère Gothique
+  -66 -> -67; Bay Rum -41 -> -42; package protection Tier 2 -1687 -> -1688
+  (Tier 5 -388 SAME); all else SAME (Seville -107, Waves -40, Cheshire
+  -36, Spice -47, Leviathan soap -45, Lavender AS -3, Leviathan EdT -6,
+  Leviathan balm -13, 42 LE -12 deny). None qty>0. Backorder trickle
+  continues, slowly.
+- Oumo DNS: STILL DEAD — dns.google DoH returns SERVFAIL, "Name servers
+  refused query (lame delegation?)" for the same three nameservers
+  (109.237.143.8, 109.237.142.8, 148.251.254.105). oumoshavingbrush.com
+  resolves fine.
+- LG 2026 winner: STILL UNPINNED — web search: podcast still at Episode 4
+  (Oct 27, 2026); no winner announcement anywhere.
+- Script note: the first sed pass built paths ".../c1377_titanium_2027-01-01/"
+  (c1375 -> c1377 inside "c1375_titanium_2027-01-01") instead of this run's
+  ".../c1377_titanium_replay_2027-01-01/"; feeds + resweep briefly lived in
+  a stray sibling dir and were moved into this dir by hand; scripts fixed
+  in place. No data was lost; the diff compared the right files.
+
+================================================================
+5. Dataset
+================================================================
+No new pull (sotd_2026_full.json re-verified: 18,991 records, max
+thread_date 2026-12-20). Dec 21–31 now ELEVEN days missing.
+
+================================================================
+6. New narrow leads this run
+================================================================
+- (1377) Titan.VIP handle price history — the Oct 2024 / Jan 2025
+  collection captures show a $300 variant, but the six live Titan.VIP
+  handles are $250/$270. Which handle was $300, and when did the price
+  drop? (Replay reads of the individual handle captures or the May 2025
+  collection capture would pin it.)
+- (1378) SM repricing, residual — retry the Bonfire Leather 2025-04-19
+  and 2025-07-18 captures (both failed all retries this run, 000/302)
+  to narrow the $20.90 -> $100.00 bracket further.
+- (1379) ARNO Silvery Fangcun Mountain-012 — delisted 2027-01-01 between
+  09:06 and 11:06 (created Dec 16, $40, was available). Sold out or
+  pulled? Does ARNO unpublish sold-out numbered brushes like Oumo?
+- (1380) Ming ZhanJiao ‘灵络’ — first Ming-vessel handle to leave the Oumo
+  alt feed (sold-out reading per (1335)); watch whether more Ming handles
+  follow and at what pace (Dec 24 wave sell-through).
+
+Files: c1377_fetch.py/.txt, c1377_watchdiff.py/.txt, c1377_bm_js.py/.txt,
+c1377_bm_js_resweep.json, c1377_replay.py/.txt, coll_ti_20220404.html,
+coll_ti_20241013.html, coll_ti_20250118.html, bonfire_20250118.html,
+bonfire_20251008.html, bonfire_20260607.html, bonfire_20250419.html (0
+bytes, failed), bonfire_20250718.html (0 bytes, failed),
+watches/bm_products.json + cl_products.json + wwbw_products.json +
+urkunet_products.json + arno_products.json + trc_twoface.json + trc_sm.json
++ st_p1.json … st_p4.json + oumo_alt_p1.json … oumo_alt_p3.json.

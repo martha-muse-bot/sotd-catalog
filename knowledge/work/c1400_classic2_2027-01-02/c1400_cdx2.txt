@@ -1,0 +1,4 @@
+generic_engraving 3 rows
+    ['com,arnoshavingbrush)/products/titanium-special-version-shaving-brush-handle', '20241016080159', 'https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle', 'text/html']
+    ['com,arnoshavingbrush)/products/titanium-special-version-shaving-brush-handle', '20250118143104', 'https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle', 'text/html']
+    ['com,arnoshavingbrush)/products/titanium-special-version-shaving-brush-handle', '20250326050714', 'https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle', 'text/html']

@@ -1,0 +1,120 @@
+{
+ "palace_lunar": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008104900",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-palace-lunar-surface-brush-handle-only-handle",
+   "200",
+   "MIT7LXVG5CA52EC3UVZLPLCRVXXVHPFA"
+  ],
+  [
+   "20260607113829",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-palace-lunar-surface-brush-handle-only-handle",
+   "200",
+   "K2T7O4Z7RLPMC5X77IO6DME5YONUML6W"
+  ]
+ ],
+ "classicL_lunar": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008105405",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-classic-l-lunar-surface-brush-handle-only-handle",
+   "200",
+   "N5V6AARE5TPVJ7VNYCLFOMLTSQI42TEI"
+  ]
+ ],
+ "fc_lunar": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008105650",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-forbidden-city-lunar-surface-brush-handle-only-handle",
+   "200",
+   "2MRJBJOQ42OT5WDVFTVDHUI2VBNOEZWA"
+  ]
+ ],
+ "tomahawk_lunar": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008092640",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-tomahawk-lunar-surface-brush-handle-only-handle",
+   "200",
+   "VJW55TGALGFUGPLNRQ4UDIUKJKIRLWJM"
+  ]
+ ],
+ "classicM_craters": [],
+ "fc_craters": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008090406",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-forbidden-city-colored-craters-brush-handle-only-handle",
+   "200",
+   "KZP7H5UWPCXNZKFWLTGERXCCI2RWYTBS"
+  ]
+ ],
+ "palace_craters": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20251008105439",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-palace-colored-craters-brush-handle-only-handle",
+   "200",
+   "RVV24S7KYYOWWK5KMBJIOW5CGX2YPUZV"
+  ]
+ ],
+ "minguo_plain": [],
+ "special_plain": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20241016080159",
+   "https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle",
+   "200",
+   "D534YRS3YADJQJH4LTJDSDVASKA3ELSK"
+  ],
+  [
+   "20250118143104",
+   "https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle",
+   "200",
+   "YDUOQCFGDYNHXDXD53FNU4YZTIAIQZYY"
+  ],
+  [
+   "20250326050714",
+   "https://arnoshavingbrush.com/products/titanium-special-version-shaving-brush-handle",
+   "200",
+   "AHUQVDILO4AHBFCEJURRLH3O7DJ3IL2I"
+  ]
+ ]
+}

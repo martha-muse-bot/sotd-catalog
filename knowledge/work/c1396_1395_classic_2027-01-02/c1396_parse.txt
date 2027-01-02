@@ -1,0 +1,53 @@
+FOUND products array, n = 5
+{
+ "id": 7444380090626,
+ "title": null,
+ "handle": null,
+ "type": "\u5243\u987b\u5237",
+ "featured_image": null,
+ "images": []
+}
+{
+ "id": 7444329169154,
+ "title": null,
+ "handle": null,
+ "type": "Forbidden City",
+ "featured_image": null,
+ "images": []
+}
+{
+ "id": 7444328513794,
+ "title": null,
+ "handle": null,
+ "type": "Candied haws",
+ "featured_image": null,
+ "images": []
+}
+{
+ "id": 7444322025730,
+ "title": null,
+ "handle": null,
+ "type": "Palace",
+ "featured_image": null,
+ "images": []
+}
+{
+ "id": 7444073873666,
+ "title": null,
+ "handle": null,
+ "type": "Chubby",
+ "featured_image": null,
+ "images": []
+}
+CARDS: 11
+'titanium-color-engraving-brush-handle-only-handle' | Titanium color engraving brush
+'arno-28mm-palace-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | Special customized version Titanium shaving brush
+'arno-28mm-palace-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | Special customized version Titanium shaving brush
+'arno-28mm-candied-haws-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | ARNO 28mm Forbidden City Titanium shaving brush
+'arno-28mm-candied-haws-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | ARNO 28mm Forbidden City Titanium shaving brush
+'arno-28mm-candied-haws-titanium-shaving-brush' | ARNO 28mm Classic Titanium shaving brush
+'arno-28mm-candied-haws-titanium-shaving-brush' | ARNO 28mm Classic Titanium shaving brush
+'arno-28mm-chubby-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | ARNO 28mm Palace Titanium shaving brush
+'arno-28mm-chubby-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC' | ARNO 28mm Palace Titanium shaving brush
+'arno-28mm-chubby-titanium-shaving-brush' | ARNO 28mm Chubby Titanium shaving brush
+'arno-28mm-chubby-titanium-shaving-brush' | ARNO 28mm Chubby Titanium shaving brush

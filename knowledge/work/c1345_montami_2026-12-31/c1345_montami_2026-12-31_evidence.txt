@@ -1,0 +1,43 @@
+# Evidence note — Run 2026-12-31 ~17:06 CST — (1341) Chen Meng RESOLVED; (1336) MONTAMI negative check; (1338) Palace of Bliss spreadsheet-only; watches
+
+## Thread pulled
+Backlog (1336) MONTAMI identity; (1338) "Palace of Bliss"; (1341) Chen Meng corroboration; standing watches (478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/(1292)/(1309)/(1092)/(1322)/(1323)/(1326)/(1327)/(1328)/(1298).
+
+## (1341) Chen Meng — RESOLVED, ESTABLISHED
+- Second independent source: Wenhui Daily (文汇报) e-paper, 2018-11-06, by 蔡娴, "I MUSE Barber Shop：复古是一种生活态度" — http://www.why.com.cn/epaper/webpc/shzk/images/2018-11/06/A06/20181106A06_pdf.pdf
+  - Names "老板陈萌" (boss Chen Meng); biography: grew up in an art-steeped family (美术世家), studied in Japan during the retro boom, studied image design / hairdressing (主攻美发) there, then worked as a fashion-magazine consultant and freelance stylist before opening the retro barbershop. Also confirms the Shanghai store ("最早在京津等地火起来的TWOFACE双面理发馆也把分店开到了上海").
+- Third corroboration: Oumo blog "Welcome! Twoface! Welcome! Mr. Chen!", Apr 8, 2024, Carry — "Mr. Chen is a master I hold in the highest regard. Known as China's chief barber, he personally founded the TWOFACE barbershop" — https://oumoshavingbrush.com/blogs/carry-says/welcome-twoface-collection-welcome-mr-chen
+- First source (already on file): Bendibao 2018 vintage-barbershop map, sh.bendibao.com/tour/2018319/191462.shtm — "创始人陈萌", Shanghai branch 189 Changshou Road.
+- NON-CONFLATION WARNING: USPTO TTAB documents (ttabvue.uspto.gov, proceedings 91230470 / 91230561) name a "Chen, Meng" as defendant in the Oakley, Inc. vs Too Faced Cosmetics TWOFACE eyewear opposition (2016) — a different person/matter (Oakley's TWOFACE sunglasses line). Never cite for the barber.
+
+## (1336) MONTAMI — negative check, STAYS LEAD
+- Searches (browser.search, 2026-12-31 ~17:10 CST):
+  1. EN "MONTAMI shaving soap Smoking Monster brand" — only TRC collection page.
+  2. ZH "MONTAMI 剃须皂 品牌" — only TRC collection page (+ noise: WIPO Madrid Monitor generic pages, Mountaineer Brand, MONAT).
+  3. EN "\"MONTAMI\" trademark soap cosmetics brand" — only TRC page + unrelated WIPO/IPO trademark journal noise (no MONTAMI mark).
+  4. Exact "\"MONTAMI\" \"Smoking Monster\"" — only TRC collection page.
+- Live read of TRC collection page (browser.open, crawled 2026-12-31 23:09 UTC): https://www.therazorcompany.com/collections/smoking-monster — "Smoking Monster, also associated with the MONTAMI name, is a shaving soap brand..." (repeated verbatim in the FAQ: "Smoking Monster is a line of traditional wet shaving soaps associated with the MONTAMI name."). The page reads as SEO-generated collection copy (generic formulation/FAQ sections), so the association is a single weak retail source.
+- No trademark record, no Chinese source, no second retailer, no maker/IG attestation found anywhere.
+- Remaining routes: Smoking Monster tub label photo (does the tub read MONTAMI?) or @smoking.monster Instagram bio — live-browser/IG job. New lead (1345).
+
+## (1338) "Palace of Bliss" — spreadsheet-only, STAYS LEAD
+- Search "\"Smoking Monster\" \"Palace of Bliss\" shaving soap" — sole hit is the community "Soaps" Google Sheet: https://docs.google.com/spreadsheets/d/14lQSHp9KrIlHzl1lKB-TiH9QgEjLKmwm6i6hz62f5nE/edit?gid=0#gid=0 — rows "Oumo/Smoking Monster | Palace of Bliss" and "Oumo/Smoking Monster | Zen Tea".
+- No B&B post, no TRC listing, no other retailer. TRC collection page (live read above) lists only Clear Breeze, Misty Mountain Green Tea, Citrus Blossom, Swift Wind.
+- Zero Smoking Monster products in the Oumo alt feed re-pulled this run (525 products) — the sheet's "Oumo/Smoking Monster" pairing is not an Oumo listing (already established 13:06 run; re-confirmed).
+
+## Watches (feeds via c1345_fetch.py, 8s spacing; diff via c1345_watchdiff.py vs c1336 baselines)
+- Fetch: 8/13 first attempts hit the sandbox local rate limiter (429, body "local_rate_limited"); all recovered on retry. Final: B&M 98, CL 12, WWBW 118, Urkunet 19, Arno 152, TRC TwoFace 17, Stirling 846 (250+250+250+96), Oumo alt 525 (250+250+25).
+- B&M 98 → 98, zero flips; all "changed" are a Shopify bulk updated_at touch (all 98 share 2026-12-31T18:07:37-05:00). (1223) Leviathan EdT still $59.99.
+- CL 12 → 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain, Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite Prairie $75. Bulk touch only.
+- WWBW 118 → 118, bulk touch only.
+- Urkunet 19 → 19, zero Strix.
+- Arno 152 → 152; (1298) Scarab still 4 live (#015, #9, ironwood #001, #4).
+- Stirling 846 → 846, zero price changes, zero availability flips. (1289) Eggnog: splash $7.38 only. (1292) BF2026 balms: all 9 still $8.95.
+- Oumo alt 525 → 525, zero adds/removes. Cerberus 29. (1327) Suzhou same 13 numbers live (3, 6, 7, 11, 15, 16, 18, 19, 20, 21, 22, 23, 24); missing 1–24 unchanged (1, 2, 4, 5, 8, 9, 10, 12, 13, 14, 17). (1323) ChiTu Inscribed STILL NO LISTING (Seal No.4 + No.6 live). (1328) Dynasty: the two gone handles still gone; three other 2025-11-27 Dynasty handles live. (1322) Exceed-7 still unlisted. (1326) Elixir-2 STILL NO LISTING (word-boundary check clean). TWOFACE 31. Smoking Monster products in Oumo feed: 0.
+- (1155) B&M .js re-sweep BLOCKED 16/16 — tenth consecutive blocked run (curl 52 empty reply / 403); no quantity claim; baseline NOT overwritten (script crashed on a stale WD path before writing — WD/OLD paths fixed in c1345_bm_js.py for the next run; last good baseline remains c1322's c1316_bm_js_resweep.json, Bay Rum −33).
+- (1309) Oumo DNS STILL DEAD — dns.google DoH 2026-12-31 ~23:15 UTC: "Name servers refused query (lame delegation?)", all four nameservers REFUSED (148.251.254.105, 2a02:2b80:101:5000::8, 109.237.142.8, 109.237.143.8). oumoshavingbrush.com resolves fine (23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED — podcast still Episode 4 (Oct 27, 2026) as latest on Spotify for Creators; no winner announcement found.
+
+## Files in this run dir
+- c1345_fetch.py / c1345_fetch.txt / c1345_watchdiff.py / c1345_watchdiff.txt / c1345_bm_js.py / c1345_bm_js.txt / c1345_montami_2026-12-31_evidence.txt
+- watches/: bm_products.json, cl_products.json, wwbw_products.json, urkunet_products.json, arno_products.json, trc_twoface.json, st_p1.json … st_p4.json, oumo_alt_p1.json … oumo_alt_p3.json

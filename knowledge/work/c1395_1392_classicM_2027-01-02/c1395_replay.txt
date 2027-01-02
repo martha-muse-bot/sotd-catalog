@@ -1,0 +1,7 @@
+classicM_copy_20250419 attempt 1 000 0 size 0
+classicM_copy_20250419 attempt 2 200 257022 size 257022
+minguo_20250419 attempt 1 000 0 size 0
+minguo_20250419 attempt 2 000 0 size 0
+minguo_20250419 attempt 3 200 252000 size 252000
+special_20250419 attempt 1 000 0 size 0
+special_20250419 attempt 2 200 250323 size 250323

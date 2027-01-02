@@ -1,0 +1,119 @@
+# Run 2027-01-01 ~21:06 CST — (1384) engraving-line split RESOLVED; watches
+
+## Thread pulled
+Backlog (1384): engraving-line restructure — confirm the split with a Wayback
+capture; pin whether the old single 84-variant engraving product was delisted
+at the split or lingered. Standing watches (478)/(e)/WWBW/(756)/(1304)/(1155)/
+(1223)/(1259)/(1263)/(1289)/(1292)/(1309)/(1092)/(1322)/(1323)/(1326)/(1327)/
+(1328)/(1298)/(1335)/(1337)/(1349)/(1354)/(1368)/(1380)/(1389)/(1390); (1372)
+titan.vip retry.
+
+## Sources used
+- Wayback CDX via urllib (titanium collection exact-URL; engraving wildcard 503/closed).
+- Wayback replay reads via curl (id_ URLs): collection 2025-05-18 (HTTP 200,
+  322,915 bytes, 2nd attempt) and 2025-10-08 (HTTP 200 first attempt, 333,277 bytes).
+- Live Shopify feeds via c1391_fetch.py (14 targets; first-attempt 429s recovered)
+  + c1391_watchdiff.py vs c1389 baselines; B&M .js re-sweep c1391_bm_js.py
+  (16 targets, 1 fail Sunny Lane AS 429, recovered on single-target retry, -5).
+- dns.google DoH (oumo.com NS/A, www.oumo.com A, titan.vip A); curl titan.vip
+  (/ + /products.json, both 000; arnoshavingbrush.com control 200).
+- Web search x1 (Lather Games 2026 winner).
+
+## (1384) RESOLVED — split confirmed; old single product delisted by 2025-05-18 [catalog]
+No capture exists inside the (2025-01-18, 2025-03-31] split window (CDX: exactly
+6 collection captures — 2022-04-04, 2024-10-13, 2025-01-18, 2025-05-18,
+2025-10-08, and a NEW 2026-06-07 capture the earlier 5-capture list missed).
+The 2025-05-18 capture is the first post-split capture and it settles the lead:
+- 14 products: 10 plain handles + 3 per-shape lunar engraving products
+  (Classic-M lunar "-复制", MINGUO lunar, Special version lunar — all $250,
+  3 variants 25/27/29mm, hole-mapping titles "25*20mm For23/24 kont" etc.)
+  + Van Gogh Starry Night standalone ($300, 3 variants).
+- The old single 84-variant engraving product
+  (titanium-color-engraving-brush-handle-only-handle) is GONE: zero exact
+  occurrences in the May capture (all 3 substring hits are the "-1" Van Gogh
+  handle) and zero in the Oct capture and in the live feed. Delisted at the
+  split or before 2025-05-18 — it did NOT linger.
+- Lunar $250 in May (rose $230 -> $250 at the split, per the 15:06 run).
+- The 2025-03-31 published pair (live feed) = MINGUO + Special version lunar.
+  The Classic-M lunar "-复制" product is a THIRD lunar listing live by May 18
+  but NOT in the live 6 — it was delisted between 2025-05-18 and now.
+  "-复制" (copy) marks a Shopify-duplicated listing; its original is unpinned
+  (new lead (1392)).
+
+## BONUS — the engraving line PEAKED at 13 products (Oct 2025), then contracted [catalog]
+2025-10-08 capture: 16 products — only 3 plain handles left (Clock, Classic
+Narrow, Classic L) and 13 engraving products: 7 lunar (Palace, Classic L,
+Tomahawk, Forbidden City, Classic-M "-复制", MINGUO, Special version) + 5
+colored craters (Forbidden City, Classic-M, Palace, Special version, MINGUO)
++ Van Gogh standalone ($300, still live). So between May and Oct 2025 the line
+grew from 4 to 13 engraving products while plain handles fell 10 -> 3.
+Live (2027-01-01): only the 6 Titan.VIP handles (Palace/Classic L/Forbidden
+City lunar $250 + Forbidden City colored craters $270 + MINGUO/Special version
+lunar $250). Gone since Oct 2025: Tomahawk lunar, Classic-M lunar "-复制",
+Classic-M colored craters, Palace colored craters, Special version colored
+craters, MINGUO colored craters, Van Gogh standalone. The 2026-06-07
+collection capture can bracket the contraction (new lead (1391)).
+
+## BONUS — handle genealogy: the Van Gogh product is a duplicate chain [catalog]
+- Van Gogh standalone (handle ...-brush-handle-only-handle-1) = duplicate of
+  the OLD single engraving product (handle + "-1"); it was live alongside the
+  old product in Jan 2025 and survived it (May + Oct 2025 captures).
+- MINGUO colored craters (Oct 2025 title) links to handle
+  titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-1 —
+  i.e. it IS a duplicate of the Van Gogh product, title renamed, handle fossil
+  kept. (Grid href/title order mismatch in the Oct capture is what exposes it:
+  16 hrefs vs 16 unique titles, position 15 = MINGUO colored craters title on
+  the van-gogh handle.)
+- Live feed: "ARNOxOUMO Collaborative Custom Brass Sandblasted Narwhal Shaving
+  Brush Handle" (created 2025-08-10, $180, 3 variants) carries handle
+  titanium-color-engraving-van-gogh-starry-night-brush-handle-only-handle-副本
+  ("副本" = copy) — a SECOND duplicate of the Van Gogh product, repurposed
+  for a brass Narwhal handle. Never read a handle's fossil words as the
+  product: the Van Gogh handle now sells a Narwhal.
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk touch only). (1155) .js re-sweep 16/16
+  (Sunny Lane AS 429 on sweep pass, recovered on retry, -5 consistent — full
+  baseline restored): ALL 16 SAME vs the 19:06 resweep — second flat window
+  in a row (Seville -113, FG -69, Bay Rum -43, Waves -45, First Snow -48,
+  Ubrique -23, Leviathan EdT -7, balm -14, package protection T2 -1690,
+  T4 -840, T5 -390, T6 -86; none qty>0). (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite
+  Prairie $75. WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price
+  or availability changes; (1354) Executive Man Body Butter STILL sold out;
+  (1368) Yue EdT STILL sold out. (1289) Eggnog NO CHANGE (splash $7.38 only).
+  (1292) BF2026 balms NO CHANGE (all 9 $8.95). (1259)/(1263) Urkunet 19 -> 19,
+  zero Strix. Arno 151 -> 151; (1298) Scarab 4 live; Titan.VIP 6 live.
+  Oumo alt 514 -> 514, zero churn; Cerberus 27; Suzhou same 10 numbers
+  (6,7,15,18-24); (1323) ChiTu Inscribed STILL NO LISTING (Seal Nos 4+6 only);
+  (1322) Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty gone handles
+  still gone. (1337) TRC SM products.json STILL empty. TRC TwoFace 17 -> 17,
+  identical titles. TWOFACE 31.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL on oumo.com NS/A and
+  www.oumo.com A). (1092) LG 2026 winner STILL UNPINNED (web search: podcast
+  still Episode 4 "S Gritty", Oct 27, 2026; no winner announcement surfaced).
+- (1372) titan.vip RETRIED, stays open: still resolves (47.111.249.151) but
+  HTTPS and HTTP both 000 from this sandbox (arnoshavingbrush.com control 200)
+  — live-browser job only.
+- (1389)/(1390) rechecked: Oumo alt 514 -> 514, no further Ming or Cerberus
+  removals; Cerberus still 27.
+
+## Script notes
+- c1391_bm_js.py OLD path bug (sed left it pointing at c1383_bm_js_resweep.json
+  in the c1389 dir): caught by the grep before running, fixed to
+  c1389_bm_js_resweep.json; the sweep then compared cleanly (16/16 SAME).
+- c1391_parse.py's first JSON match is a section/search JSON without
+  title/handle/created_at keys — grid hrefs + h3 titles + the predictive-search
+  JSON (untranslatedTitle) carry the product identities instead. Grid "From"
+  prices in the May capture misalign (10 froms for 14 products) — variant
+  prices are authoritative.
+
+## Files in this dir
+c1391_1384_split_2027-01-01_evidence.txt (this file), c1391_cdx.py/.txt,
+c1391_replay.py/.txt, coll_ti_20250518.html, coll_ti_20251008.html,
+c1391_parse.py/.txt, c1391_parse2.py/.txt, c1391_fetch.py/.txt,
+c1391_watchdiff.py/.txt, c1391_bm_js.py/.txt, c1391_bm_js_resweep.json,
+watches/bm_products.json + cl_products.json + wwbw_products.json +
+st_p1.json … st_p4.json + urkunet_products.json + arno_products.json +
+oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json + trc_sm.json

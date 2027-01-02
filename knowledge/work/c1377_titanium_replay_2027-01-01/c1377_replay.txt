@@ -1,0 +1,27 @@
+coll_ti_20241013.html: HTTP 000 0 size=0
+  retry in 10s (attempt 1)
+coll_ti_20241013.html: HTTP 200 323260 size=323260
+coll_ti_20250118.html: HTTP 000 0 size=0
+  retry in 10s (attempt 1)
+coll_ti_20250118.html: HTTP 200 336273 size=336273
+bonfire_20250118.html: HTTP 000 0 size=0
+  retry in 10s (attempt 1)
+bonfire_20250118.html: HTTP 000 0 size=0
+  retry in 10s (attempt 2)
+bonfire_20250118.html: HTTP 200 260252 size=260252
+bonfire_20250419.html: HTTP 000 0 size=0
+  retry in 10s (attempt 1)
+bonfire_20250419.html: HTTP 000 0 size=0
+  retry in 10s (attempt 2)
+bonfire_20250419.html: HTTP 000 0 size=0
+  retry in 10s (attempt 3)
+bonfire_20250718.html: HTTP 302 0 size=0
+  retry in 10s (attempt 1)
+bonfire_20250718.html: HTTP 000 0 size=0
+  retry in 10s (attempt 2)
+bonfire_20250718.html: HTTP 302 0 size=0
+  retry in 10s (attempt 3)
+bonfire_20251008.html: HTTP 200 247128 size=247128
+bonfire_20260607.html: HTTP 000 0 size=0
+  retry in 10s (attempt 1)
+bonfire_20260607.html: HTTP 200 250557 size=250557

@@ -1,0 +1,22 @@
+bm_products.json: attempt 1 HTTP 429 9124 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="utf-8" />\n    <meta n'
+bm_products.json: HTTP 200 335202 products=98
+cl_products.json: attempt 1 HTTP 429 10497 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="utf-8" />\n    <meta n'
+cl_products.json: HTTP 200 29443 products=12
+wwbw_products.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+wwbw_products.json: HTTP 200 636518 products=118
+urkunet_products.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+urkunet_products.json: HTTP 200 151171 products=19
+arno_products.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+arno_products.json: HTTP 200 1280689 products=151
+trc_twoface.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+trc_twoface.json: HTTP 200 93816 products=17
+trc_sm.json: HTTP 200 15 products=0
+st_p1.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+st_p1.json: HTTP 200 806279 products=250
+st_p2.json: HTTP 200 773652 products=250
+st_p3.json: HTTP 200 784495 products=250
+st_p4.json: HTTP 200 340473 products=96
+oumo_alt_p1.json: attempt 1 HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+oumo_alt_p1.json: HTTP 200 2725214 products=250
+oumo_alt_p2.json: HTTP 200 6789306 products=250
+oumo_alt_p3.json: HTTP 200 147643 products=14

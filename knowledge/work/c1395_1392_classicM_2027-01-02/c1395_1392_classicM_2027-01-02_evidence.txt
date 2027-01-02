@@ -1,0 +1,131 @@
+# Run 2027-01-02 ~01:06 CST — (1392) Classic-M lunar "-复制" duplicate original RESOLVED; watches
+
+Thread pulled: backlog (1392) — which product was duplicated to create the ARNO
+Classic-M lunar surface product (handle ...classic-m-lunar-surface...-%E5%A4%8D%E5%88%B6,
+"复制" = "copy")? No clean-handle Classic-M lunar exists in any capture.
+
+## Sources
+- Wayback CDX (urllib, exact-URL, collapsed digest): 5 product pages + .js endpoints
+  (c1395_cdx.py/.txt/.json); round 2: 9 more product pages (c1395_cdx2.py/.txt/.json);
+  round 3 retries for minguo_plain + classicM_craters (c1395_cdx3.py/.txt).
+- Wayback replay reads (curl id_ URLs): classicM copy 2025-04-19 18:48:49,
+  MINGUO lunar 2025-04-19 17:16:38, Special lunar 2025-04-19 17:35:19
+  (c1395_replay.py/.txt); Classic-M craters 2025-10-08 09:56:24, Palace lunar
+  2025-10-08 10:49:00, Special plain 2025-03-26 05:07:14 (c1395_replay2.py/.txt);
+  MINGUO plain 2025-04-19 18:12:13 (curl, inline).
+- Live maker feed arnoshavingbrush.com/products.json?limit=250 (c1395_fetch.py):
+  157 products (was 151) — created_at for the two surviving March-31 lunar products.
+- Maker CDN images viewed: DSC3498 (Classic-M lunar og), DSC3504 (MINGUO lunar og),
+  DSC3501 (Special lunar og) — all HTTP 200 live.
+
+## CDX results
+- classicM_lunar_copy: exactly 1 capture ever — 2025-04-19 18:48:49. .js: 0.
+- minguo_lunar: 2 captures — 2025-04-19 17:16:38, 2025-07-18 16:17:37. .js: 0.
+- special_lunar: 3 captures — 2025-04-19 17:35:19, 2025-10-08 09:55:04,
+  2026-06-07 10:53:37. .js: ERROR (remote closed; not retried — .js endpoints
+  have 0 captures everywhere checked so far).
+- classicM_craters: 1 capture — 2025-10-08 09:56:24. .js: 0.
+- palace_vangogh (handle-2): 0 captures — confirms (1393) "zero product-page
+  captures ever" still holds.
+- Round 2: palace_lunar 2 (2025-10-08, 2026-06-07); classicL_lunar 1 (2025-10-08);
+  fc_lunar 1 (2025-10-08); tomahawk_lunar 1 (2025-10-08); fc_craters 1 (2025-10-08);
+  palace_craters 1 (2025-10-08); special_plain 3 (2024-10-16, 2025-01-18, 2025-03-26);
+  minguo_plain 3 (2024-10-13, 2025-01-18, 2025-04-19 18:12:13).
+
+## Finding — (1392) RESOLVED: duplicated from the MINGUO lunar product [catalog]
+- The Classic-M lunar "-复制" product (id 8980153499906) was created by duplicating
+  the MINGUO lunar surface product (id 8980152975618, created 2025-03-31T02:34:16-07:00).
+- Evidence, four strands:
+  1. DESCRIPTION BYTE-IDENTITY: the full 15-line description of the Classic-M copy
+     capture (2025-04-19) is IDENTICAL to MINGUO's (diff = zero lines), including the
+     fossil size line "'Special version': Size:42*60mm". Special version's own
+     description differs in exactly one line: "'Special version': Size:42*65mm"
+     (c1395_diff.py/.txt, c1395_descs.json).
+  2. CREATION ORDER: live feed created_at — Special lunar 2025-03-31T02:32:55-07:00,
+     MINGUO lunar 2025-03-31T02:34:16-07:00 (81 s later). Classic-M copy is delisted
+     (no feed created_at), but its product id (8980153499906) is HIGHER than MINGUO's
+     (8980152975618), which is higher than Special's (8980152123650); image-upload
+     timestamps (CDN v=) run the same way: Special 1743413591, MINGUO 1743413678
+     (+87 s), Classic-M 1743413773 (+95 s after MINGUO) — a rapid duplicate-create
+     sequence, Special -> MINGUO -> Classic-M.
+  3. HANDLE FINGERPRINT: "-复制" (fùzhì, "copy") is Shopify's duplicate-action suffix
+     (Chinese admin locale), left uncleaned — the product WAS created by Duplicate;
+     the other two have clean handles (cleaned after duplication, or created fresh).
+  4. ZERO-EDIT ECONOMY: duplicating MINGUO required NO description edits — MINGUO's
+     42*60 is also the size the maker lists for Classic-M (Aug 2025 craters product:
+     "'Classic M': Size:42*60mm"). Duplicating Special instead would have required the
+     42*65 -> 42*60 edit and produced a byte-identical description to MINGUO's only by
+     coincidence. The alternative reading is uneconomical and unsupported.
+- COROLLARY — the photos are per-shape, not duplicated: viewed og-images show three
+  DISTINCT handle silhouettes under the same cratered + colored-dot surface treatment:
+  DSC3498 Classic-M = gourd/double-bulb with pinched waist ring; DSC3504 MINGUO =
+  tapered vase (wide flat top, narrow waist, flared base); DSC3501 Special = straight-
+  sided cylinder with a mid ring. The duplication was template-only (description +
+  3-variant menu), not photo reuse. Side note: all three "lunar surface" og-images
+  show colored inlaid dots — the lunar artwork is cratered WITH colored dots, visually
+  close to "colored craters"; do not distinguish the two artworks by "dots vs no dots"
+  from these photos alone.
+- TEMPLATE CLEAN-UP (Aug 2025): the 2025-08-25 engraving products carry their OWN
+  shape name in the size line — Classic-M craters: "'Classic M': Size:42*60mm"
+  (hole 25-29mm, vs 25-30mm on the March trio); Palace lunar: "'Palace': Size:42*65mm".
+  The March trio's "'Special version'" label is a fossil of the shared template.
+- SIZE-LINE CAUTION: engraving "Size:42*XXmm" does NOT match the plain handles'
+  Height/Max-Diameter (Special plain: Height 62mm, Max Diameter 43mm, 151g;
+  MINGUO plain: Height 60mm, Max Diameter 43mm, 160g — replayed 2025-04-19 capture;
+  both GR5/TC4). Never cite an engraving size line as a plain handle's dimensions.
+  MINGUO's 60mm height matches its engraving "42*60"; Classic-M has NO plain handle
+  in any capture (see below) — its 42*60 rests on the two engraving listings only.
+- Classic-M is ENGRAVING-ONLY: no plain "Classic-M" handle appears in any collection
+  capture (2022 five complete brushes are Special customized version / Forbidden City /
+  Classic / Palace / Chubby — see new lead (1395) re "Classic" vs "Classic-M") nor in
+  the live feed. Classic-M exists only as lunar (Mar 2025, delisted Oct 2025–Jun 2026)
+  + colored craters (Aug 2025, delisted Jun 2026–Jan 2027).
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only; all 98 "changed" on
+  updated_at alone). (1155) .js re-sweep 16/16, 0 fails, ALL 16 SAME vs c1393 resweep
+  (Seville -113, FG -69, Bay Rum -43, Waves -46, First Snow -48, Ubrique -23,
+  Leviathan EdT -7, balm -14, package protection T2 -1690, T4 -840, T5 -390, T6 -86;
+  none qty>0) — fourth flat window. (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite
+  Prairie $75. WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes;
+  ONE availability flip: 'Barbershop - Bath Soap' True -> False (non-shaving).
+  (1354) Executive Man Body Butter STILL sold out; (1368) Yue EdT STILL sold out.
+  (1289) Eggnog NO CHANGE (splash $7.38 only). (1292) BF2026 balms NO CHANGE (all 9
+  $8.95). (1259)/(1263) Urkunet 19 -> 19, zero Strix.
+- Arno 151 -> 157: SEVEN ADDED, all created Dec 28–30, 2026 (numbered resin brushes):
+  Chubby-3 #12 Resin ($45, created 2026-12-28), Lighthouse #33 Resin ($40, 12-28),
+  Shark-2 #072 Resin ($45, 12-28), Silvery Fangcun Mountain-014 ($40, 12-28),
+  Silvery Flame Mountain-019 Resin ($40, 12-28), Silvery Flame Mountain-020 Resin
+  ($40, 2026-12-30), ARNOxOUMO Glaze Silvery Chubby 10 (副本) ($60, 12-28 — another
+  "-副本" duplicate handle, same fingerprint family as the Narwhal brass handle).
+  ONE REMOVED: 'Arno Scarab shaving brush #015 Resin' (created 2026-12-15; avail True
+  on all 4 variants at last sighting, inventory_quantity null/untracked) — Scarab
+  live 4 -> 3 (#9 Resin, #001 ironwood, #4 Resin remain). Removal is NOT sell-out-
+  evidenced (untracked quantities) — pattern break per (1335), same class as Destiny
+  'Mysterious Night'. (1298) Scarab 4 -> 3. Titan.VIP 6 live (unchanged).
+- Oumo alt 513 -> 513, zero churn; Cerberus 27; Suzhou same 10 numbers
+  (6, 7, 15, 18–24); (1323) ChiTu Inscribed STILL NO LISTING (Seal Edition No.4/No.6
+  only); (1322) Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty Shang&Zhou
+  present (3); TWOFACE 31 in alt feed. (1337) TRC SM products.json STILL empty (0).
+  TRC TwoFace 17 -> 17, identical titles.
+- (1309) Oumo DNS STILL DEAD (dns.google: Status 2 SERVFAIL, "Name servers refused
+  query (lame delegation?)" — same three nameservers refusing). (1372) titan.vip
+  retried: still 000 from this sandbox (/, /products.json; arnoshavingbrush.com
+  control 200) — live-browser job only.
+- (1092) LG 2026 winner NOT rechecked this run — browser.search rate-limited
+  (quota exceeded) on the single attempt; do not retry until a later run.
+
+## Files in this directory
+c1395_cdx.py/.txt/.json, c1395_cdx2.py/.txt/.json, c1395_cdx3.py/.txt,
+c1395_replay.py/.txt, classicM_copy_20250419.html, minguo_20250419.html,
+special_20250419.html, c1395_parse.py/.txt, c1395_diff.py/.txt, c1395_descs.json,
+c1395_replay2.py/.txt, classicM_craters_20251008.html, palace_lunar_20251008.html,
+special_plain_20250326.html, c1395_parse2.py/.txt, minguo_plain_20250419.html,
+titan_shape_live.html, DSC3498_2f1e837b-658c-45ea-ae34-73a3203c45ac.jpg,
+DSC3504.jpg, DSC3501_e56b3185-6a8d-4186-bdcd-787a6e6263da.jpg, c1395_fetch.py/.txt,
+c1395_watchdiff.py/.txt, c1395_bm_js.py/.txt, c1395_bm_js_resweep.json,
+watches/bm_products.json + cl_products.json + wwbw_products.json + st_p1.json …
+st_p4.json + urkunet_products.json + arno_products.json + oumo_alt_p1.json …
+oumo_alt_p3.json + trc_twoface.json + trc_sm.json.

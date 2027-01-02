@@ -1,0 +1,143 @@
+# Evidence note — Run 2027-01-02 ~05:06 CST
+## Thread pulled
+Backlog (1400) Classic-2 resin shape dimensions / relation to the Classic family;
+(1399) Special engraving size-line anomaly (42*65 vs 62mm diagram height);
+(1401) "M = Medium" letter-expansion check (web search); standing watches
+(478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/(1292)/(1309)/
+(1092)/(1322)/(1323)/(1326)/(1327)/(1328)/(1298)/(1335)/(1337)/(1349)/(1354)/
+(1368)/(1380)/(1389)/(1390)/(1393)/(1394)/(1396)/(1397)/(1398).
+
+## Sources used
+- Live Shopify feeds via c1400_fetch.py (14 targets, 0 fails) + c1400_watchdiff.py
+  vs c1395 (01:06) baselines; B&M .js re-sweep c1400_bm_js.py (16 targets).
+- Live ARNO feed body_html read for the 3 Classic-2 products + all 6 titanium
+  engraving products (c1400_classic2_baseline.txt, c1400_engraving_sizes.txt).
+- Wayback CDX via urllib (titan.vip wildcard — error/empty; titan.vip root —
+  exactly 1 capture ever, 2021-12-25; Special lunar product page — 3 captures:
+  2025-04-19, 2025-10-08, 2026-06-07; generic engraving product page —
+  3 captures: 2024-10-16, 2025-01-18, 2025-03-26).
+- Wayback replay reads via curl (id_ URLs): generic engraving page 2024-10-16
+  (HTTP 200, 3rd attempt) and 2025-03-26 (HTTP 200, 1st attempt); Special lunar
+  page 2026-06-07 (HTTP 200, 2nd attempt).
+- dns.google DoH (oumo.com NS, titan.vip A).
+- Web searches x2 (ARNO "Classic-M" — no maker hit; Lather Games 2026 winner).
+- Full-corpus dataset census (sotd_2016–2026_full.json, 242,991 rows;
+  c1400_census.txt/c1400_census2.txt).
+
+## Findings
+### (1400) RESOLVED — Classic-2 is a second-generation Classic, 42x64mm [catalog]
+All three Classic-2 listings carry the identical maker description (live feed):
+"Classic-2 style renewed. Completely redesigned handle shape with refined lines
+and improved ergonomics for a more comfortable grip. --- Classic-2 Size:
+42*64mm (+-0.5mm) Hole Size: 23/24mm-27/28mm Hole Depth: 18mm (+-0.5mm)".
+Listings: ARNOxOUMO Glaze Silvery Classic-2-005 ($60, created 2026-09-03),
+Arno Classic-2 #18 Resin ($40, created 2026-09-09), Arno Artisan
+ironwood-Classic-2 #001 ($52, created 2026-09-18; handle "Classic", vendor ARNO).
+Classic family footprint table now complete:
+- Classic-Narrow 38 x 65 (maker diagram; 2022 Classic continuation)
+- Classic-M ~42 x 60 (engraving size line; engraving-only)
+- Classic L 42 x 65 (resin + engraving size lines; diagram 65 tall)
+- Classic-2 42 x 64 (resin size line; "completely redesigned")
+Classic-2 is 1mm shorter than Classic L at the same 42 diameter — outside the
+maker's own +-0.5mm tolerance, so a genuinely different height, and the maker
+calls it a redesign, not a size variant: Classic-2 is a distinct shape, closest
+in footprint to Classic L but not a Classic L variant. Zero dataset strings for
+ARNO Classic-2 (full-corpus field-scoped census: every "classic-2"/"classic 2"
+hit is a false positive — Chisel & Hound Classic 26mm (34 rows), Trotter
+Nocturnal Classic 26mm (8), Wickham Classic 24 (soap/AS), T+S Classic 2 (1),
+Fine Classic 20mm, Envy classic 25mm, Wilkinson Classic 2-piece) — no entry
+owed on dataset evidence. New narrow leads: (1402) engraving-blank diameter
+42 vs 43; (1403) Classic-2 vs Classic L visual-distinctness check.
+
+### (1399) RESOLVED — split-time copy error, NOT a taller blank [catalog]
+The 42*65 size line was introduced at the March 31, 2025 per-shape split and
+contradicts the maker's own spec of the SAME handle from 5 days earlier:
+- 2024-10-16 capture, generic engraving product ("Titanium - Special version
+  shaving brush handle", id 8018226020610): meta description "Material: GR5/TC4
+  Height: 62mm Maximum Diameter: 43mm Weight: 151g" — exactly the maker
+  diagram (Special 62/43/151g).
+- 2025-03-26 capture, same product: STILL "Height: 62mm Maximum Diameter:
+  43mm Weight: 151g".
+- 2025-03-31, per-shape Special lunar product (id 8980152123650, created
+  02:32:55): "'Special version': Size:42*65mm" — BOTH numbers changed at once
+  (62 -> 65, 43 -> 42) with no product change.
+- Stable since: 2025-04-19 capture, 2026-06-07 capture, and the live feed all
+  read 42*65.
+Corroborating mechanism: the split-time descriptions are copy templates with
+fossil labels — MINGUO's product (created 81s after Special's) keeps the label
+"'Special version'" with MINGUO's own size 42*60; the Aug 2025 Classic L lunar
+product keeps the label "'Tomahawk'" with 42*65. In both fossil cases the SIZE
+number is correct for the product's own shape (MINGUO 60, Classic L 65), i.e.
+the editor entered per-shape heights but left stale labels — so Special's 65
+was entered deliberately-but-wrong at split time, most plausibly from a 65-tall
+shape's template (Tomahawk/Palace/Classic L all 65). The full live-feed
+size-line audit: Palace 42*65 (height 65 = diagram ✓), Classic L 42*65
+(label "Tomahawk" fossil; height 65 ✓ for both), Forbidden City 43*55
+(BOTH numbers exact vs diagram — the only 43-diameter line), MINGUO 42*60
+(label "Special version" fossil; height 60 ✓), Special 42*65 (height 65 vs
+diagram 62 ✗ — sole height mismatch). Catalog rule CONFIRMED with mechanism:
+never cite an engraving size line as a plain handle's dimensions without the
+diagram check; the (1395) refined rule stands. New narrow lead (1402):
+engraving-blank diameter — Forbidden City reads 43 (exact) while Palace /
+MINGUO / Classic L / Special read 42 against a 43 diagram diameter; is 42 a
+systematic typo or a real 1mm-under blank? Physical measurement or a
+Titan.VIP live read would settle it.
+
+### (1401) STILL OPEN — no maker-side "M = Medium" expansion found
+Web search for ARNO "Classic-M" returns nothing maker-side (one AI-generated
+AliExpress article, no Classic-M); the maker shape page ("Classic Works
+Previous Series", Classic-Narrow diagram) carries no M/L text; the resin
+Classic L description gives no expansion. The circumstantial case is unchanged
+(M 60 < L 65 tall, both 42 dia; Classic-2 at 64 sits between). Remaining
+routes: ARNO IG / Titan.VIP (live-browser job).
+
+### (1396) UPDATE — resin drop stable; Fangcun Mountain-012 confirmed in feed
+ARNO feed 158 products, no adds/removes vs the c1396 (03:06) pull; the
+Fangcun Mountain-012 first surfaced at 03:06 is confirmed present in this
+run's fresh fetch (created 2026-12-16, $40, avail True). No further
+staggered-publication surfacing this run. (1397) Scarab still 3 live, no
+further removals.
+
+### Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk touch only). (1155) .js re-sweep 16/16,
+  0 fails, ALL SAME vs c1396 resweep — sixth flat window (Seville -113,
+  FG -70, Bay Rum -43, Waves -46, First Snow -48, Ubrique -23, Leviathan
+  EdT -7, balm -15, package protection T2 -1690, T4 -841, T5 -390, T6 -86;
+  none qty>0). (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all available:true, $70/2 oz.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes,
+  zero availability flips. (1354) Executive Man Body Butter STILL sold out;
+  (1368) Yue EdT STILL sold out. (1289) Eggnog NO CHANGE (splash $7.38
+  only). (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix. Arno 158 (see (1396) above);
+  Titan.VIP 6 live (in ARNO feed). Oumo alt 512 -> 512, zero churn;
+  Cerberus 27; Suzhou same 10 numbers; (1323) ChiTu Inscribed STILL NO
+  LISTING; (1322) Exceed-7 absent; (1326) Elixir-2 absent; (1328) Dynasty
+  Shang&Zhou present (3). (1337) TRC SM products.json STILL empty. TRC
+  TwoFace 17 -> 17, identical titles. TWOFACE 31.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, lame delegation, same
+  three nameservers refusing). (1372) titan.vip DNS resolves
+  (A 47.111.249.151) but curl still 000 from this sandbox — live-browser
+  job only.
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4
+  "S Gritty", Oct 27, 2026; search this run surfaced no winner
+  announcement).
+- (1389)/(1390) rechecked: no further Ming or Cerberus removals.
+  (1380) Ming ZhanJiao '灵络' STILL gone, no further Ming removals.
+  (1335) Destiny STILL gone. (1393) Van Gogh creation date still unpinned
+  (no new capture route; the Special lunar page's 2026-06-07 capture read
+  this run is the lunar product, not Van Gogh). (1394) Oct 2025 page-2
+  products still unidentified, no new capture.
+
+## Dataset
+No new pull (sotd_2026_full.json: 18,991 records, max thread_date 2026-12-20).
+Dec 21–31 now ELEVEN days missing.
+
+## Reporting
+Routine learning — no report (two resolved narrow leads + watch movements are
+catalog guidance recorded in the knowledge files, not a lineage/merge
+emergency, brand closure, or named-mystery solution; Classic-2 has zero
+dataset strings, so no catalog entry changes follow from it; the Special
+size-line resolution confirms an existing catalog rule rather than changing
+one).

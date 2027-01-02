@@ -1,0 +1,197 @@
+# Evidence note — Run 2027-01-01 ~15:06 CST
+## (1381) Oct 2024 / Jan 2025 plain-handle variant menus RESOLVED
+## (1382) generic engraving handle launch price — still open, routes narrowed
+## + engraving-line restructure find + standing watches
+
+## Sources
+- Saved Wayback captures (c1377 dir), re-parsed this run with
+  knowledge/work/c1383_1381_variants_2027-01-01/c1383_parse.py:
+  coll_ti_20241013.html, coll_ti_20250118.html, coll_ti_20220404.html
+  (embedded `{"products":[...]}` JSON + grid regular-price sequence).
+- Wayback CDX via urllib: engraving product page (2 captures ever);
+  .js endpoint (0 captures); collection wildcard (HTTP 503, retryable).
+- Live Shopify feeds via c1383_fetch.py (14 targets, first-attempt 429s
+  recovered on retry) + c1383_watchdiff.py vs c1381 baselines;
+  B&M .js re-sweep c1383_bm_js.py (16 targets, 1 fail then recovered
+  on single-target retry x3, consistent -5) vs c1381 resweep.
+- dns.google DoH (oumo.com NS, titan.vip A); web search x1 (LG 2026 winner).
+
+## (1381) RESOLVED — the variant menus [catalog]
+
+Method: the captures' embedded products-JSON carries NO title/handle
+fields — only id/gid/vendor/variants (variant `name` carries the product
+title prefix). Pairing to grid cards is by ORDER (JSON array order =
+grid order, verified: 9/9 handles in 2024, 12/12 in 2025) and CONFIRMED
+by the grid regular-price sequence, which in document order equals each
+product's MINIMUM variant price exactly (2024: 200/150/300/150/105/
+105/110/90/120; 2025: 200/150/150/150/160/300/150/120/120/120/110/120).
+The single "Sold out" hit in each capture is a JS UI string, not a
+product state — no card is sold out.
+
+RULE ESTABLISHED: grid "From $X" appears ONLY on price-RANGE products
+(min variant price); single-price products show the bare price with no
+"From". So a grid "From" always names the cheapest variant, never the
+only variant.
+
+### 2024-10-13 — 9 products, all handle-only
+1. Titanium color engraving brush handle (only handle) [ARNO x Titan.VIP]
+   — 84 variants = 7 shapes (Special version, Classic-Narrow version,
+   Clock, Chubby, MIN GUO, Tomahawk, Halberd) x 3 sizes (27/29/31 x20mm)
+   x 4 artworks: Stone $200 / lunar surface $230 / colored craters $270 /
+   Van Gogh starry sky $300. Grid From $200 (= Stone).
+2. Titanium Special version shaving brush handle [ARNO] — 4 variants,
+   Polishing only, 25/27/29/31mm, all $150. Grid $150 (no From).
+3. Titanium color engraving brush handle (only handle)-1 [ARNO x Titan.VIP]
+   — 4 variants, size-only titles 25/27/29/31mm, all $300 (the Van Gogh
+   standalone). Grid $300.
+4. Titanium Palace shaving brush handle [ARNO] — 3 variants, Polishing
+   only, 25/27/29mm, all $150. Grid $150.
+5. Titanium Forbidden City [ARNO] — 8 variants: Ice flowers 25/27/29/31
+   $105; Polishing $145. Grid From $105.
+6. Titanium MIN GUO [ARNO] — same menu as (5): $105 / $145.
+7. Titanium Tomahawk [ARNO] — Ice flowers $110; Polishing $150.
+8. Titanium Classic-Narrow version [ARNO] — Ice flowers $90; Polishing
+   $130.
+9. Titanium Halberd [ARNO] — Ice flowers $120; Polishing $160.
+
+Cheaper variants behind the grid "From" prices: the "Ice flowers"
+finish on the five two-finish plain handles; the "Stone" artwork on
+the engraving handle. CORRECTION to the (1381) lead's parenthetical
+("capture JSON carries only the Polishing variant"): WRONG — the JSON
+carries BOTH finishes; the earlier read only surfaced Polishing because
+it read grid From prices, not the variant JSON.
+
+### 2025-01-18 — 12 products, all handle-only
+1. Engraving — SAME 84 variants, SAME prices ($200/$230/$270/$300).
+2. Clock — 3 variants, Polishing 25/27/29, $150. (new)
+3. Special version — 3 variants, Polishing 25/27/29, $150. (31mm gone)
+4. Classic L — 3 variants, Polishing 25/27/29, $150. (new)
+5. Chubby — 3 variants, Polishing 25/27/29, $160. (new)
+6. Engraving-1 — 4 variants, $300, 25/27/29/31 KEPT.
+7. Palace — 3 variants, Polishing 25/27/29, $150.
+8. Forbidden City — 6 variants: Ice flowers $120 (+$15), Polishing
+   $150 (+$5). (31mm gone)
+9. MIN GUO — same as (8): $120 / $150.
+10. Tomahawk — Ice flowers $120 (+$10), Polishing $150 (same).
+11. Classic Narrow — Ice flowers $110 (+$20), Polishing $150 (+$20).
+12. Halberd — Ice flowers $120 (same), Polishing $160 (same).
+
+Changes Oct 2024 -> Jan 2025: 31mm DROPPED from every plain handle
+(4 sizes -> 3: 25/27/29); engraving kept 27/29/31, engraving-1 kept
+25/27/29/31. Price rises on Forbidden City, MIN GUO, Tomahawk,
+Classic Narrow (Ice flowers +$10..$20); Halberd / Palace / Special /
+engraving menu unchanged. New shapes Clock, Classic L, Chubby — all
+Polishing-only. "Ice flowers" exists only on Forbidden City, MIN GUO,
+Tomahawk, Classic Narrow, Halberd; Special/Palace/Clock/Classic L/
+Chubby are Polishing-only in both captures.
+
+### 2022-04-04 — pairing correction (confirms the 13:06 finding)
+The collection JSON has exactly 5 products, ALL complete 28mm brushes
+with the IDENTICAL 5-variant menu: None/None $160; SHD Class C-1
+Bulb/Fan $244.20; Extreme density Class C-1 Bulb/Fan $249.70. The 6th
+/products/ link in the file (titanium-color-engraving-brush-handle-
+only-handle) is NAV-only (header + drawer menus), NOT a grid card —
+the engraving handle was NOT in the 2022-04-04 collection product
+list. Announcement bar: "Titanium color engraving will be available
+at 2022.4.1 08:00 PST."
+
+## (1382) STILL OPEN — generic engraving handle launch price [catalog]
+CDX: exactly TWO captures ever of the engraving product page
+(2024-10-13, 2025-01-18); ZERO captures of the .js endpoint;
+collection-wildcard CDX query HTTP 503 (retryable, not a negative).
+No 2022 price evidence exists in Wayback. Remaining routes: ARNO IG
+around Apr 1, 2022 (image read — live-browser job) or an ARNO/
+Titan.VIP announcement post. Do NOT cite $200 (the 2024 Stone price)
+as the launch price — the launch predates the earliest menu by 2.5
+years and the line repriced at least once since (see restructure).
+
+## BONUS FIND — engraving-line restructure, bracket (2025-01-18, 2025-03-31] [catalog]
+Live ARNO feed this run: the single 84-variant engraving product is
+GONE; replaced by 6 per-shape products, all "Titanium color
+engraving-<shape> <artwork> brush handle (only handle)":
+- MINGUO lunar surface, published 2025-03-31T02:35:06-07:00, $250 x3
+  (25/27/29mm)
+- Special version lunar surface, published 2025-03-31T02:33:51-07:00,
+  $250 x3
+- Palace lunar surface, published 2025-08-25T02:48:15-07:00, $250 x3
+- Classic L lunar surface, published 2025-08-25T02:46:12-07:00, $250 x3
+- Forbidden City lunar surface, published 2025-08-25T02:40:18-07:00,
+  $250 x3
+- Forbidden City colored craters, published 2025-08-25T02:37:43-07:00,
+  $270 x2 (25/27mm only — NO 29mm variant)
+Variant titles carry a knot-size mapping: "25*20mm For23/24 kont",
+"27*20mm For25/26 kont", "29*20mm For27/28 kont" (hole diameter ->
+knot diameter). Consequences: (a) the split happened between the
+2025-01-18 capture (one mega-product) and 2025-03-31 (first per-shape
+listings); (b) lunar surface ROSE $230 -> $250 in the same window
+(colored craters held $270); (c) Palace / Classic L / Forbidden City
+JOINED the engraving menu at the split — they were plain-handle-only
+in the 2024/2025 captures; (d) the 31mm size is gone from the
+engraving line too (25/27/29 only; Forbidden City colored craters
+25/27 only). New lead (1384): confirm the split with a Wayback
+capture inside (2025-01-18, 2025-03-31] and pin whether the old
+single product was delisted at the split or lingered.
+
+## New narrow leads
+- (1383) "Ice flowers" finish — what is it physically (frosted /
+  textured titanium)? Maker description or photo wanted; the captures
+  carry no description.
+- (1384) engraving-line restructure (see above) — Wayback capture
+  inside (2025-01-18, 2025-03-31]; old single-product delist timing.
+- (1385) 31mm cull — plain handles lost 31mm Oct 2024 -> Jan 2025,
+  engraving lost it by Mar 2025; was any 31mm titanium handle ever
+  sold (later capture, or dataset strings naming a 31mm titanium
+  handle)? Low priority.
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only:
+  all 98 share updated_at 2027-01-01T16:11:44-05:00).
+- (1155) B&M .js re-sweep 16/16 (Sunny Lane AS 429 on the sweep pass,
+  recovered on single-target retry x3, consistent -5 — baseline
+  RESTORED, next run has a full 16-key baseline again): Seville
+  -108 -> -109, Waves -42 -> -43, Cheshire -36 -> -37 (one order
+  each, presumably); all else SAME (First Snow -46, Fougere Gothique
+  -68, Bay Rum -42, Spice -47, Leviathan soap -45, Lavender AS -3,
+  Leviathan EdT -6, Leviathan balm -13, 42 LE -12 deny, Ubrique -22,
+  Sunny Lane soap -18, Sunny Lane AS -5, package-protection tiers
+  unchanged: T2 -1690, T3 -1198, T5 -389); none qty>0.
+- (1223) Leviathan EdT still $59.99.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand
+  the Rain, Sunrise on LaSalle), all available $70; Confluence $75,
+  La Petite Prairie $75.
+- WWBW 118 -> 118.
+- (756)/(1304) Stirling 846 -> 846, zero changes; (1354) Executive
+  Man Body Butter STILL sold out; (1368) Yue EdT STILL sold out.
+- (1289) Eggnog NO CHANGE (splash $7.38 only).
+- (1292) BF2026 balms NO CHANGE (all 9 $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix.
+- Arno 151 -> 151, zero churn; (1298) Scarab 4 live; Titan.VIP 6 live
+  (see restructure find above).
+- Oumo alt 516 -> 516, zero churn; Cerberus 28; Suzhou same 10
+  numbers (6,7,15,18,19,20,21,22,23,24); (1323) ChiTu Inscribed
+  STILL NO LISTING (Seal Edition No.4/No.6 only); (1322) Exceed-7
+  absent; (1326) Elixir-2 absent; (1328) Dynasty gone handles still
+  gone; TWOFACE 31.
+- TRC TwoFace 17 -> 17, identical titles. (1337) TRC SM
+  products.json STILL returns {"products":[]} (0 products).
+- (1335)/(1380) Ming ZhanJiao '灵络' STILL gone, no further Ming
+  removals.
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, lame delegation,
+  same three nameservers refusing).
+- (1092) LG 2026 winner STILL UNPINNED (web search: podcast still
+  Episode 4 "S Gritty"; no winner announcement surfaced).
+- (1372) NOT retried this run (titan.vip DNS still resolves
+  47.111.249.151 per DoH; HTTPS/HTTP 000 from sandbox per 13:06 —
+  live-browser job only, unchanged).
+- Fetch note: 8 of 14 feeds 429'd on first attempt (sandbox
+  local_rate_limited / Shopify 429 pages), all recovered on retry;
+  no feed failed.
+
+## Files in this run dir
+- c1383_1381_variants_2027-01-01_evidence.txt (this file)
+- c1383_parse.py/.txt (variant-menu parse of the three captures)
+- c1383_fetch.py/.txt, c1383_watchdiff.py/.txt, c1383_bm_js.py/.txt,
+  c1383_bm_js_resweep.json (Sunny Lane AS patched in post-retry)
+- watches/bm_products.json + cl_products.json + wwbw_products.json +
+  st_p1.json … st_p4.json + urkunet_products.json + arno_products.json
+  + oumo_alt_p1.json … oumo_alt_p3.json + trc_twoface.json + trc_sm.json

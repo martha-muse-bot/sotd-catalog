@@ -1,0 +1,167 @@
+Run 2026-12-31 ~23:06 CST — (1355) Smoking Monster IG scent census RESOLVED;
+(1351) ARNO's own IG handle RESOLVED (@arnobrush.angel); (1353) lathering bowl
+advanced; (1335) new unpublish case (Cerberus Beacon Tower #15); watches [catalog].
+Worker: sotd-world-learner. Baseline for watch diffs: c1351 (21:06 run).
+
+THREADS
+- (1355) Smoking Monster IG scent census — RESOLVED [catalog].
+  All 15 @smoking.monster posts pulled via instagram-cli (account jimmoore262,
+  user_fbid 17841400715140247): page 1 = 10 posts, page 2 (cursor) = 5, has_next
+  False. Profile re-verified this run: business account, name "Smoking monster",
+  country China, 500 followers / 921 following, 15 posts, website
+  http://arnoshavingbrush.com/, no bio text. Full census (chronological):
+   1. 2022-01-31 video "新年好！" (New Year greeting, no product)
+   2. 2022-01-31 video "新年放烟花" (fireworks, no product)
+   3. 2022-04-06 image "每个漂亮的封面都对应了不同的气味" (each beautiful cover
+      = a different scent; a lineup photo — the scents are IN THE IMAGE, not the
+      caption; new lead 1359, image route only)
+   4. 2022-04-20 image: silk soap ("使用蚕丝制作一款特别的肥皂…" — lather,
+      moisturising, whitening, anti-acne claims); no scent name
+   5. 2022-05-05 carousel: a "凝聚剃须皂" (condensed shaving soap) made to
+      commemorate a friendship, thanking 蜜芽女士 (Ms. Miya) — see new lead 1357
+   6. 2022-06-16 carousel: 雪山剑客 (Snow Mountain Swordsman) — dry vetiver like
+      an old swordsman, neroli/orange blossom + a hint of mint. SCENT NAME PINNED.
+   7. 2022-10-30 carousel: "Imitate the smell of marijuana." — the
+      marijuana-imitating scent; no product name given
+   8. 2023-01-22 image: new substrate/base announcement — "more abundant oil,
+      more dense foam", ~147g net content, formula with snake oil, hemp seed
+      oil, deep-sea fish oil, mango fat, shea butter; scent described only
+      poetically (autumn rain, a woman in the woods). NOTE: 147g vs the ARNO
+      listings' 120g — base/weight change; new lead 1361
+   9. 2023-01-29 carousel: EMPTY caption — content unknown, image route only
+  10. 2023-02-01 carousel: "Arthur Morgan，我们不常提起你，但是我们经常想念
+      你" (Red Dead Redemption 2 protagonist tribute) — a possible RDR2-themed
+      soap; new lead 1360
+  11. 2023-12-03 carousel: "新的产品——剃须皂起泡碗，象牙白的底色搭配古老的水墨
+      青花风格" (NEW PRODUCT — shaving-soap lathering bowl, ivory white +
+      ink blue-and-white) — see (1353) below
+  12. 2024-02-19 image: "Soap from the new base of the smoking monster.
+      smoother shaving experience, excellent aftershave feel" — no scent name
+  13. 2024-04-26 carousel: "The new base achieves a perfect aftershave.
+      Cheaper prices are more cost-effective." — no scent name
+  14. 2025-03-23 carousel: "新制作的剃须皂…美食一样的气味让人忍不住想吃了它"
+      (newly made shaving soap, food-like scent you want to eat) — an unnamed
+      food-scented soap
+  15. 2025-03-23 carousel: "经典的薄荷剃须皂" (classic mint shaving soap)
+  Scent census vs the catalog: the catalog holds exactly ONE Smoking Monster
+  entry — soap/smoking-monster-charmed-orange (verified) — and the dataset
+  holds exactly 9 SM rows, ALL Charmed Orange (Oct 23, 2021 – Jan 12, 2022,
+  3 authors; incl. the "Charm Oranges" misspelling, wallygator88). NONE of the
+  IG-named scents (Snow Mountain Swordsman, marijuana-imitating, classic mint,
+  food-scented) and NONE of the five ARNO-listed scents (Zen Tea, Temptation
+  Orange, My Old Man, Walnut Cookies, Bonfire Leather) appear in the dataset
+  or the catalog. The IG feed names NO Charmed Orange and NO Gale post exists
+  — Gale's only attestation is still the YouTube SOTD (1348). Catalog guidance:
+  the IG feed is maker-side evidence for Snow Mountain Swordsman as a real SM
+  scent (named in the maker's own caption); the marijuana-imitating, mint, and
+  food-scented soaps are real products with unnamed scents — do NOT create
+  entries on scent alone; the five ARNO scents are the entry backlog (Zen Tea
+  already B&B-attested).
+  Raw pulls saved: sm_profile.json, sm_posts.json (10), sm_posts_p2.json (5).
+- (1351) ARNO's own IG handle — RESOLVED, ESTABLISHED [catalog].
+  account-search "arnoshavingbrush" = zero users (re-confirmed this run);
+  "arno shaving" = zero users; "arnobrush.angel" = one user, profile read:
+  display name "Angel", bio "Arno is a large-scale supplier, and our products
+  are purely handmade with 15 years of work experience. We have over 50
+  experienced craftsmen and over…" (truncated by the API), bio link titled
+  "Arnoshavingbrush" → http://arnoshavingbrush.com, 1,529 followers /
+  2,431 following, 726 posts, China, personal account, unverified. The bio
+  ("Arno is…") + the store link make this ARNO's own account. Cite
+  @arnobrush.angel as ARNO's Instagram. New lead (1358): is "Angel" Abby Sun
+  Nuo's English name? The bio's "15 years of work experience / 50 craftsmen"
+  reads as the FAMILY FACTORY's voice (founded 2020 brand vs 15-year craft
+  history) — consistent with the established Abby/family-factory story, but do
+  NOT cite Angel = Abby until a source links the names.
+  Raw: arno_angel_search.json, arno_angel_profile.json.
+- (1353) Smoking Monster lathering bowl — ADVANCED, still open [catalog].
+  The bowl is a real SM product: IG post 2023-12-03 announces it as a new
+  product ("新的产品——剃须皂起泡碗", ivory white + ink blue-and-white).
+  Sold anywhere? NOT on ARNO's store (152 products, zero bowls — re-pulled
+  this run) and NOT findable at TRC (suggest "smoking monster bowl" returns
+  only generic bowls; see the TRC-suggest caveat below). Catalog treatment is
+  SETTLED: a lathering bowl is hardware, never a soap entry; if it ever gets a
+  catalog home it is a hardware/accessory question, not a soap scent. What
+  remains open is only whether it was ever sold (vs announced and never
+  retailed) — the TRC collection grid (1350, live-browser route) is the last
+  check.
+- (1356) NEW LEAD — "Smoked Pineapple" handle fossil [catalog].
+  ARNO's Temptation Orange listing carries handle
+  smoking-monster-tallow-base-shaving-soap-smoked-pineapple-的副本 ("copy of
+  Smoked Pineapple"). A sixth SM scent was once listed on ARNO's store and
+  overwritten into Temptation Orange — or "Smoked Pineapple" was a working
+  title. Either way the handle is evidence a Smoked-Pineapple listing existed.
+  Route: Wayback captures of arnoshavingbrush.com SM listings. Do NOT create
+  an entry on the handle alone.
+- (1357) NEW LEAD — 蜜芽 / Miya: one person or two? [catalog].
+  SM's 2022-05-05 post thanks 蜜芽女士 (Ms. Miya) for long support and made a
+  soap to commemorate the friendship. Separately, (1295) "Miya" is on the ARNO
+  team per Abby's About page ("a general in my cousin's company", ~10 years
+  experience). Same name, same small Chinese wetshaving circle, same era. If
+  one person, it ties SM's soapmaker to ARNO's circle personally, beyond the
+  retail channel. Route: @arnobrush.angel's posts/follows for Miya; do NOT
+  assert identity on the name alone (蜜芽 is plausibly a nickname/handle).
+- (1352) Smoking Monster founder/operator — STILL OPEN [catalog]. The full IG
+  census names no founder and no operator; 蜜芽 is a thanked friend, not the
+  maker. No new route opened this run.
+- (1348) "Gale" — no change: no Gale post in the 15-post census; single
+  attestation still the YouTube SOTD (2026-11-14, bought at TRC).
+- (1349) Charmed Orange — no change: no Charmed Orange post in the census;
+  retired reading stands as default, unproven.
+- (1338) "Palace of Bliss" — re-verified: Oumo alt feed re-pulled (520
+  products) holds ZERO Smoking Monster products; the spreadsheet pairing is
+  not an Oumo listing, re-confirmed.
+- TRC suggest caveat [catalog]: TRC's suggest API for "smoking monster"
+  returns ZERO Smoking Monster products — all hits are stem-matched false
+  positives (Happy Chap Smoke + Caramel, Chicago Grooming Co. Smoke on the
+  Water, TwoFace Brothers, Happy Chap Fire + Hickory). Yet the live TRC
+  collection page (read 2026-12-31 17:06) lists four SM scents. TRC suggest
+  NEVER returns SM products — do not use suggest absence as evidence an SM
+  product is delisted. The collection grid (1350) remains the authority and
+  still needs a live-browser read. (Saved: /tmp/trc_sm.json, /tmp/trc_bowl.json
+  — temp files, not in the work dir.)
+- (1335) Oumo unpublish-on-sellout — FIFTH CASE FAMILY, this window [catalog]:
+  Oumo alt 521 → 520; removed = 'OUMO Lab - Cerberus - Beacon Tower Shaving
+  Brush#15'. At the 21:06 baseline #15 had 42 knot variants with ONE
+  available=False (index 30) — a variant had sold out — and the listing is now
+  unpublished. Cerberus listings 29 → 28; Beacon Tower live 17 → 16
+  (#1,2,4,5,6,7,8,10,12,13,14,16,17,18,19,20). Caveat: Cerberus inventory is
+  untracked in the feed (all inventory_quantity None), so the "sold out"
+  reading rests on variant availability + the (1335) pattern, not a qty-0
+  sighting. Default reading for a missing Cerberus/LE listing last seen with
+  a sold-out variant = sold out, unpublished.
+
+WATCHES (all 13 feeds re-pulled this run; first pass hit the sandbox local rate
+limiter 429 on 7/13 feeds; all recovered on retry with 8s spacing)
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only, all 98 now
+  2027-01-01T00:08:47-05:00). (1223) Leviathan EdT still $59.99, no repricing
+  wave. Orderable-zero-stock still 14 by the Dec 28–29 census (quantities
+  uncheckable while the .js route is blocked).
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available:true, $70/2 oz; Confluence $75, La Petite
+  Prairie $75.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes, zero
+  availability flips. (1354) Executive Man Body Butter STILL sold out — no
+  restock; stays open. (1289) Eggnog NO CHANGE (splash $7.38 only). (1292)
+  BF2026 balms NO CHANGE (all 9 still $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; standard Assassin still 316L only.
+- Arno 152 -> 152; (1298) Scarab 4 live (#015/#9/#4 Resin + ironwood #001).
+  Five SM soaps still live, all available, $100.00, 120g.
+- (1155) B&M .js re-sweep BLOCKED 16/16 — THIRTEENTH consecutive blocked run
+  (403/curl 52); no quantity claim; all-fail guard WORKED (no file written);
+  per-handle lines print NO-BASELINE (bay-rum UNFETCHED, in baseline).
+  Last good baseline remains c1322 (Bay Rum −33).
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, Status 2, ~05:30 UTC Jan 1;
+  oumoshavingbrush.com resolves fine, 23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27, 2026;
+  web search returns no winner announcement).
+- (1322) Exceed-7 still unlisted. (1323) ChiTu Inscribed STILL NO LISTING
+  (Seal No.4 + No.6 live). (1326) Elixir-2 STILL NO LISTING (word-boundary
+  check clean). (1327) Suzhou same 12 numbers live (6,7,11,15,16,18–24);
+  missing 1–24 unchanged. (1328) Dynasty gone handles still gone (three other
+  2025-11-27 Dynasty handles live). Cerberus 28 (above); TWOFACE 31; Oumo alt
+  521 -> 520, the one removal is the (1335) case above.
+- (1335) no other new unpublish cases this window.
+
+DATASET: no new pull (242,991 rows in sotd_*_full.json + 410 in the duplicate
+week slice = 243,401 counted last run; max 2026-12-20). Dec 21–30 still missing
+— TEN days (Dec 31 keeper failed all 10 in its window; HTTP 500 mode back).

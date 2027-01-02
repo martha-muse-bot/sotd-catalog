@@ -1,0 +1,4 @@
+(1393) Van Gogh handle-2 exact captures: 0
+(1393) wildcard query FAILED: RemoteDisconnected('Remote end closed connection without response')
+(1394) page=2 captures: 0
+saved c1405_cdx.json

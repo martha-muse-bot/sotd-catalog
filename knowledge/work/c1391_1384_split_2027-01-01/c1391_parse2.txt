@@ -1,0 +1,46 @@
+title=None handle=None vendor='ARNO' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO x Titan.VIP' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO x Titan.VIP' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO x Titan.VIP' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO x Titan.VIP' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=3 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=6 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=6 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=6 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=6 created=None published=None
+    body: 
+title=None handle=None vendor='ARNO' variants=6 created=None published=None
+    body: 
+
+--- exact old-handle check ---
+exact handle in JSON handles: False
+occurrences of old+'"' in file: 0
+occurrences of old+'-1' in file: 3
+occurrences of old followed by non-dash char: 0
+
+--- Van Gogh contexts ---
+  ... 'tle":"Polishing / 25*20mm"},{"price":{"amount":300.0,"currencyCode":"USD"},"product":{"title":"Titanium color engraving-Van Gogh Starry Night brush handle（only handle）","vendor":"ARNO x Titan.VIP","id":"8804810981634","untranslatedTitle":"T'
+  ... 'ush handle（only handle）","vendor":"ARNO x Titan.VIP","id":"8804810981634","untranslatedTitle":"Titanium color engraving-Van Gogh Starry Night brush handle（only handle）","url":"/products/titanium-color-engraving-brush-handle-only-handle-1","'
+  ... 'r":"ARNO x Titan.VIP","type":"Titanium","variants":[{"id":45504259817730,"price":30000,"name":"Titanium color engraving-Van Gogh Starry Night brush handle（only handle） - 25*20mm For23\\/24 kont","public_title":"25*20mm For23\\/24 kont","sku":'
+  ... '","public_title":"25*20mm For23\\/24 kont","sku":""},{"id":45504211058946,"price":30000,"name":"Titanium color engraving-Van Gogh Starry Night brush handle（only handle） - 27*20mm For25\\/26 kont","public_title":"27*20mm For25\\/26 kont","sku":'
+  ... '"public_title":"27*20mm For25\\/26 kont","sku":null},{"id":45504211091714,"price":30000,"name":"Titanium color engraving-Van Gogh Starry Night brush handle（only handle） - 29*20mm For27\\/28 kont","public_title":"29*20mm For27\\/28 kont","sku":'
+  ... ', (min-width: 750px) calc((100vw - 120px) / 3), calc((100vw - 35px) / 2)"                 alt="Titanium color engraving-Van Gogh Starry Night brush handle（only handle）"                 class="motion-reduce"                                  '
+  ... 'e--16573071655170__main-collection-product-grid-8804810981634"               >                 Titanium color engraving-Van Gogh Starry Night brush handle（only handle）               </a>             </h3>           </div>           <div cla'
+  ... 'plate--16573071655170__main-collection-product-grid-8804810981634"             >               Titanium color engraving-Van Gogh Starry Night brush handle（only handle）             </a>           </h3>           <div class="card-information"'
+
+--- '复制' (copy) contexts ---

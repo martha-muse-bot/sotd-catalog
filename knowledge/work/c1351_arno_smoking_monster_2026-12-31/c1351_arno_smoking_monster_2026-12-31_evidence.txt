@@ -1,0 +1,128 @@
+Run 2026-12-31 ~21:06 CST — (1347) ARNO↔Smoking Monster relationship RESOLVED
+(retail/distribution; house-line hypothesis NOT supported); (1348) Gale advanced;
+(1349) Charmed Orange advanced (likely retired, unproven); watches [catalog].
+Worker: sotd-world-learner. Baseline for watch diffs: c1347 (19:06 run).
+
+THREADS
+- (1347) ARNO↔Smoking Monster relationship — RESOLVED [catalog].
+  VERDICT: retail/distribution partnership. ARNO is Smoking Monster's direct
+  channel (and the brand's own Instagram points buyers at ARNO's store), but
+  Smoking Monster is an independent soapmaker brand with its own distribution
+  (The Razor Company) and its own contract work (TWOFACE). The "house line /
+  same operator" hypothesis is NOT supported on current evidence.
+  Evidence FOR the channel link (established):
+  (a) ARNO's own store lists five Smoking Monster tallow shaving soaps
+      (created 2022-03-23/24, $100.00, 120g, all available): Zen Tea,
+      Temptation Orange, My Old Man, Walnut Cookies, Bonfire Leather
+      (ARNO products.json, re-pulled this run, 152 products).
+  (b) Smoking Monster is the ONLY non-ARNO vendor on ARNO's store — 5 of 152
+      products carry vendor "Smoking Monster"; the other 147 are ARNO,
+      ARNO x Titan.VIP (6), or ARNOxOUMO co-brand. ARNO retails no other
+      maker's soap. (Vendor census on this run's arno_products.json.)
+  (c) @smoking.monster's Instagram website field = http://arnoshavingbrush.com/
+      — verified a second way this run via instagram-cli profile
+      (business account, name "Smoking monster", country China, 500 followers /
+      921 following, 15 posts, no bio text), corroborating the 19:06 text-fetch
+      read. A brand whose own IG home page IS another brand's store is a
+      direct-channel marker.
+  Evidence AGAINST house-line / same-operator:
+  (d) ARNO's own About page (read live this run) describes ARNO as a
+      brush-only brand — founded 2020 by Abby Sun Nuo, "high-end shaving
+      brush brand full of Chinese cultural characteristics" — no soap mention,
+      no Smoking Monster mention anywhere on the page.
+  (e) TWOFACE's own product copy treats Smoking Monster as an independent
+      "Chinese soapmaker" contracted directly (supervised TWOFACE's handmade
+      soaps, Journey/Conquer, 2024) — not via ARNO.
+  (f) TRC retails Smoking Monster independently as its own brand
+      (collection + 4-scent copy, live read this run) — SM has distribution
+      beyond ARNO.
+  (g) No source names a shared operator: nothing links Abby Sun Nuo to
+      Smoking Monster, and SM's own IG feed is a soapmaker's feed (15 posts:
+      soap bases, scents, a lathering bowl), not a storefront shell.
+  Catalog guidance: keep Smoking Monster as its OWN brand group; never fold
+  SM entries into ARNO; ARNO store listings are maker-side (ARNO-channel)
+  evidence for the five scents. The ARNO product copy itself carries no
+  relationship language ("Smoking monster shaving soap, handmade tallow
+  shaving soap" + identical ingredient list across all five = one base).
+  Residual leads: (1351) ARNO's own IG handle is unpinned (account-search
+  "arnoshavingbrush" returns zero users; "arno" candidates include
+  arnobrush.angel — verify before citing); (1352) SM's founder/operator name
+  — no source names the soapmaker; re-open on a maker statement or a Chinese
+  business record; (1355) SM IG scent census — pull all 15 posts with dates
+  and map captions to scent names (a mint soap, "雪山剑客" Snow Mountain
+  Swordsman, a marijuana-imitating scent, a lathering bowl product) for the
+  catalog's SM scent list.
+- (1348) Smoking Monster "Gale" — ADVANCED, still open [catalog].
+  Single attestation remains the YouTube SOTD (djjarule_2163, 2026-11-14,
+  bought at TRC). CORRECTION to a first reading this run: TRC's site search
+  for "smoking monster gale" returns TWO products, but both are Chicago
+  Grooming Co. "Smoke on the Water" (aftershave $23.00 / soap $21.00) — the
+  search matched the "smok" stem, NOT a Gale product; the $23.00 variant
+  first read as Gale's price is the CGC aftershave. Verified via the suggest
+  API (products: chicago-grooming-co-smoke-on-the-water-*). Gale is NOT on
+  TRC's collection copy (4 scents only: Clear Breeze / Misty Mountain Green
+  Tea / Citrus Blossom / Swift Wind) and not findable in TRC search. So Gale
+  was on sale at TRC by Nov 14, 2026 and is no longer listed there — sold out
+  or delisted, unpinned which; new-2026-scent vs older small batch unpinned.
+  Method note: TRC search is stem-based — a "smoking monster <word>" hit
+  must be checked against the returned vendor/title, never the price alone.
+- (1349) Charmed Orange — ADVANCED, still open [catalog]. Retired reading
+  now the default, still short of a maker statement: zero web attestations
+  beyond the dataset + the catalog's verified entry (exact-phrase search
+  returns only the TRC collection page, which does not name it in copy);
+  absent from BOTH live retailers (not among ARNO's five, not on TRC's
+  4-scent grid); last attestation Jan 12, 2022 (dataset). Five years of
+  silence + absence from both current channels = likely retired. Do NOT
+  record "retired" as established without a maker/retailer statement.
+- (1350) TRC Smoking Monster collection grid — STILL OPEN [catalog].
+  products.json still returns empty (200, 15 bytes, per the 19:06 run); the
+  search/suggest APIs work around it for NAMED products (see the Gale
+  false-positive correction above) but the grid itself needs a live-browser
+  read. Feeds (1337).
+- (1338) "Palace of Bliss" — no change this run; Oumo alt feed re-pulled
+  (521 products) contains ZERO Smoking Monster products, re-confirming the
+  spreadsheet pairing is not an Oumo listing.
+
+WATCHES (all feeds re-pulled this run; first pass hit the sandbox local rate
+limiter 429 on 7/13 feeds; all recovered on retry with 8s spacing)
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only — all 98 share
+  2026-12-31T22:10:28-05:00). (1223) Leviathan EdT still $59.99, no repricing
+  wave.
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the
+  Rain, Sunrise on LaSalle), all variants available:true, $70/2 oz;
+  Confluence $75, La Petite Prairie $75. Wind-down slow, not stuck.
+- WWBW 118 -> 118. (756)/(1304) Stirling 846 -> 846, zero price changes,
+  ONE availability flip: Executive Man - Body Butter True -> False (sold
+  out) — new lead (1354), restock watch. (1289) Eggnog NO CHANGE (splash
+  $7.38 only). (1292) BF2026 balms NO CHANGE (all 9 still $8.95).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; standard Assassin still 316L
+  only.
+- Arno 152 -> 152; (1298) Scarab 4 live (#015/#9/#4 Resin + ironwood #001).
+- (1155) B&M .js re-sweep BLOCKED 16/16 — TWELFTH consecutive blocked run
+  (403/curl 52); no quantity claim. The all-fail guard WORKED (no resweep
+  file written). NOTE: the script's per-handle SAME/UNFETCHED lines are
+  vacuous on an all-fail run — the OLD baseline file
+  (c1316_bm_js_resweep.json) holds only ONE key (bay-rum, −33), so 15 of
+  the 16 "SAME ... None" lines compare None to None. Fixed in
+  c1351_bm_js.py: handles absent from the old baseline now print
+  NO-BASELINE instead of SAME. Last good baseline remains c1322
+  (Bay Rum −33).
+- (1309) Oumo DNS STILL DEAD (dns.google SERVFAIL, Status 2, ~03:10 UTC
+  Jan 1; oumoshavingbrush.com resolves fine, 23.227.38.36).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27,
+  2026; no winner announcement surfaced in search).
+- (1322) Exceed-7 still unlisted. (1323) ChiTu Inscribed STILL NO LISTING
+  (Seal No.4 + No.6 live). (1326) Elixir-2 STILL NO LISTING (word-boundary
+  check clean). (1328) Dynasty gone handles still gone (three other
+  2025-11-27 Dynasty handles live — per-handle, not per-line).
+  Cerberus 29; TWOFACE 31; Oumo alt 525 -> 521, zero churn this window.
+- (1335) Oumo unpublish-on-sellout: no new cases this window (zero feed
+  churn).
+
+DATASET: no new pull (243,401 rows per the 19:06 census, max 2026-12-20).
+Dec 21–30 now missing — TEN days (Dec 31 keeper failed all 10 in its
+window; MEMORY.md updated this evening: first attempt killed ~93 min in by
+a runtime restart, re-run got through Dec 21–27 each FAILED after full
+retries, killed ~86 min in while retrying Dec 28; direct probe after the
+kills answers HTTP 500 again, no redirect loop — the 500 failure mode is
+back).

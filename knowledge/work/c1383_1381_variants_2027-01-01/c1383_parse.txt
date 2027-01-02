@@ -1,0 +1,125 @@
+=== coll_ti_20241013.html: json_products=9 grid_links=9 grid_titles=0 grid_froms=12 ===
+  handles: ['titanium-color-engraving-brush-handle-only-handle', 'titanium-special-version-shaving-brush-handle', 'titanium-color-engraving-brush-handle-only-handle-1', 'titanium-palace-shaving-brush-handle', 'titanium-forbidden-city-shaving-brush-handle', 'titanium-min-guo-shaving-brush-handle', 'titanium-tomahawk', 'titanium-classic-narrow-version-shaving-brush-handle', 'titanium-halberd-shaving-brush-handle']
+  titles: []
+  froms: ['200.00', '200.00', '105.00', '105.00', '105.00', '105.00', '110.00', '110.00', '90.00', '90.00', '120.00', '120.00']
+
+[1] grid title='?' handle=titanium-color-engraving-brush-handle-only-handle grid_From=$200.00 vendor='ARNO x Titan.VIP'
+    $200.00 x21: ['Special version / Stone / 27*20mm', 'Special version / Stone / 29*20mm', 'Special version / Stone / 31*20mm', 'Classic-Narrow version / Stone / 27*20mm', 'Classic-Narrow version / Stone / 29*20mm', 'Classic-Narrow version / Stone / 31*20mm', 'Clock / Stone / 27*20mm', 'Clock / Stone / 29*20mm', 'Clock / Stone / 31*20mm', 'Chubby / Stone / 27*20mm', 'Chubby / Stone / 29*20mm', 'Chubby / Stone / 31*20mm', 'MIN GUO / Stone / 27*20mm', 'MIN GUO / Stone / 29*20mm', 'MIN GUO / Stone / 31*20mm', 'Tomahawk / Stone / 27*20mm', 'Tomahawk / Stone / 29*20mm', 'Tomahawk / Stone / 31*20mm', 'Halberd / Stone / 27*20mm', 'Halberd / Stone / 29*20mm', 'Halberd / Stone / 31*20mm']
+    $230.00 x21: ['Special version / lunar surface / 27*20mm', 'Special version / lunar surface / 29*20mm', 'Special version / lunar surface / 31*20mm', 'Classic-Narrow version / lunar surface / 27*20mm', 'Classic-Narrow version / lunar surface / 29*20mm', 'Classic-Narrow version / lunar surface / 31*20mm', 'Clock / lunar surface / 27*20mm', 'Clock / lunar surface / 29*20mm', 'Clock / lunar surface / 31*20mm', 'Chubby / lunar surface / 27*20mm', 'Chubby / lunar surface / 29*20mm', 'Chubby / lunar surface / 31*20mm', 'MIN GUO / lunar surface / 27*20mm', 'MIN GUO / lunar surface / 29*20mm', 'MIN GUO / lunar surface / 31*20mm', 'Tomahawk / lunar surface / 27*20mm', 'Tomahawk / lunar surface / 29*20mm', 'Tomahawk / lunar surface / 31*20mm', 'Halberd / lunar surface / 27*20mm', 'Halberd / lunar surface / 29*20mm', 'Halberd / lunar surface / 31*20mm']
+    $270.00 x21: ['Special version / colored craters / 27*20mm', 'Special version / colored craters / 29*20mm', 'Special version / colored craters / 31*20mm', 'Classic-Narrow version / colored craters / 27*20mm', 'Classic-Narrow version / colored craters / 29*20mm', 'Classic-Narrow version / colored craters / 31*20mm', 'Clock / colored craters / 27*20mm', 'Clock / colored craters / 29*20mm', 'Clock / colored craters / 31*20mm', 'Chubby / colored craters / 27*20mm', 'Chubby / colored craters / 29*20mm', 'Chubby / colored craters / 31*20mm', 'MIN GUO / colored craters / 27*20mm', 'MIN GUO / colored craters / 29*20mm', 'MIN GUO / colored craters / 31*20mm', 'Tomahawk / colored craters / 27*20mm', 'Tomahawk / colored craters / 29*20mm', 'Tomahawk / colored craters / 31*20mm', 'Halberd / colored craters / 27*20mm', 'Halberd / colored craters / 29*20mm', 'Halberd / colored craters / 31*20mm']
+    $300.00 x21: ['Special version / Van Gogh starry sky / 27*20mm', 'Special version / Van Gogh starry sky / 29*20mm', 'Special version / Van Gogh starry sky / 31*20mm', 'Classic-Narrow version / Van Gogh starry sky / 27*20mm', 'Classic-Narrow version / Van Gogh starry sky / 29*20mm', 'Classic-Narrow version / Van Gogh starry sky / 31*20mm', 'Clock / Van Gogh starry sky / 27*20mm', 'Clock / Van Gogh starry sky / 29*20mm', 'Clock / Van Gogh starry sky / 31*20mm', 'Chubby / Van Gogh starry sky / 27*20mm', 'Chubby / Van Gogh starry sky / 29*20mm', 'Chubby / Van Gogh starry sky / 31*20mm', 'MIN GUO / Van Gogh starry sky / 27*20mm', 'MIN GUO / Van Gogh starry sky / 29*20mm', 'MIN GUO / Van Gogh starry sky / 31*20mm', 'Tomahawk / Van Gogh starry sky / 27*20mm', 'Tomahawk / Van Gogh starry sky / 29*20mm', 'Tomahawk / Van Gogh starry sky / 31*20mm', 'Halberd / Van Gogh starry sky / 27*20mm', 'Halberd / Van Gogh starry sky / 29*20mm', 'Halberd / Van Gogh starry sky / 31*20mm']
+
+[2] grid title='?' handle=titanium-special-version-shaving-brush-handle grid_From=$200.00 vendor='ARNO'
+    $150.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+
+[3] grid title='?' handle=titanium-color-engraving-brush-handle-only-handle-1 grid_From=$105.00 vendor='ARNO x Titan.VIP'
+    $300.00 x4: ['25*20mm', '27*20mm', '29*20mm', '31*20mm']
+
+[4] grid title='?' handle=titanium-palace-shaving-brush-handle grid_From=$105.00 vendor='ARNO'
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[5] grid title='?' handle=titanium-forbidden-city-shaving-brush-handle grid_From=$105.00 vendor='ARNO'
+    $105.00 x4: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm', 'Ice flowers / 31*20mm']
+    $145.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+
+[6] grid title='?' handle=titanium-min-guo-shaving-brush-handle grid_From=$105.00 vendor='ARNO'
+    $105.00 x4: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm', 'Ice flowers / 31*20mm']
+    $145.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+
+[7] grid title='?' handle=titanium-tomahawk grid_From=$110.00 vendor='ARNO'
+    $110.00 x4: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm', 'Ice flowers / 31*20mm']
+    $150.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+
+[8] grid title='?' handle=titanium-classic-narrow-version-shaving-brush-handle grid_From=$110.00 vendor='ARNO'
+    $90.00 x4: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm', 'Ice flowers / 31*20mm']
+    $130.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+
+[9] grid title='?' handle=titanium-halberd-shaving-brush-handle grid_From=$90.00 vendor='ARNO'
+    $120.00 x4: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm', 'Ice flowers / 31*20mm']
+    $160.00 x4: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm', 'Polishing / 31*20mm']
+=== coll_ti_20250118.html: json_products=12 grid_links=12 grid_titles=0 grid_froms=12 ===
+  handles: ['titanium-color-engraving-brush-handle-only-handle', 'titanium-clock-shaving-brush-handle', 'titanium-special-version-shaving-brush-handle', 'titanium-classic-l-shaving-brush-handle', 'titanium-chubby-shaving-brush-handle', 'titanium-color-engraving-brush-handle-only-handle-1', 'titanium-palace-shaving-brush-handle', 'titanium-forbidden-city-shaving-brush-handle', 'titanium-min-guo-shaving-brush-handle', 'titanium-tomahawk', 'titanium-classic-narrow-version-shaving-brush-handle', 'titanium-halberd-shaving-brush-handle']
+  titles: []
+  froms: ['200.00', '200.00', '120.00', '120.00', '120.00', '120.00', '120.00', '120.00', '110.00', '110.00', '120.00', '120.00']
+
+[1] grid title='?' handle=titanium-color-engraving-brush-handle-only-handle grid_From=$200.00 vendor='ARNO x Titan.VIP'
+    $200.00 x21: ['Special version / Stone / 27*20mm', 'Special version / Stone / 29*20mm', 'Special version / Stone / 31*20mm', 'Classic-Narrow version / Stone / 27*20mm', 'Classic-Narrow version / Stone / 29*20mm', 'Classic-Narrow version / Stone / 31*20mm', 'Clock / Stone / 27*20mm', 'Clock / Stone / 29*20mm', 'Clock / Stone / 31*20mm', 'Chubby / Stone / 27*20mm', 'Chubby / Stone / 29*20mm', 'Chubby / Stone / 31*20mm', 'MIN GUO / Stone / 27*20mm', 'MIN GUO / Stone / 29*20mm', 'MIN GUO / Stone / 31*20mm', 'Tomahawk / Stone / 27*20mm', 'Tomahawk / Stone / 29*20mm', 'Tomahawk / Stone / 31*20mm', 'Halberd / Stone / 27*20mm', 'Halberd / Stone / 29*20mm', 'Halberd / Stone / 31*20mm']
+    $230.00 x21: ['Special version / lunar surface / 27*20mm', 'Special version / lunar surface / 29*20mm', 'Special version / lunar surface / 31*20mm', 'Classic-Narrow version / lunar surface / 27*20mm', 'Classic-Narrow version / lunar surface / 29*20mm', 'Classic-Narrow version / lunar surface / 31*20mm', 'Clock / lunar surface / 27*20mm', 'Clock / lunar surface / 29*20mm', 'Clock / lunar surface / 31*20mm', 'Chubby / lunar surface / 27*20mm', 'Chubby / lunar surface / 29*20mm', 'Chubby / lunar surface / 31*20mm', 'MIN GUO / lunar surface / 27*20mm', 'MIN GUO / lunar surface / 29*20mm', 'MIN GUO / lunar surface / 31*20mm', 'Tomahawk / lunar surface / 27*20mm', 'Tomahawk / lunar surface / 29*20mm', 'Tomahawk / lunar surface / 31*20mm', 'Halberd / lunar surface / 27*20mm', 'Halberd / lunar surface / 29*20mm', 'Halberd / lunar surface / 31*20mm']
+    $270.00 x21: ['Special version / colored craters / 27*20mm', 'Special version / colored craters / 29*20mm', 'Special version / colored craters / 31*20mm', 'Classic-Narrow version / colored craters / 27*20mm', 'Classic-Narrow version / colored craters / 29*20mm', 'Classic-Narrow version / colored craters / 31*20mm', 'Clock / colored craters / 27*20mm', 'Clock / colored craters / 29*20mm', 'Clock / colored craters / 31*20mm', 'Chubby / colored craters / 27*20mm', 'Chubby / colored craters / 29*20mm', 'Chubby / colored craters / 31*20mm', 'MIN GUO / colored craters / 27*20mm', 'MIN GUO / colored craters / 29*20mm', 'MIN GUO / colored craters / 31*20mm', 'Tomahawk / colored craters / 27*20mm', 'Tomahawk / colored craters / 29*20mm', 'Tomahawk / colored craters / 31*20mm', 'Halberd / colored craters / 27*20mm', 'Halberd / colored craters / 29*20mm', 'Halberd / colored craters / 31*20mm']
+    $300.00 x21: ['Special version / Van Gogh starry sky / 27*20mm', 'Special version / Van Gogh starry sky / 29*20mm', 'Special version / Van Gogh starry sky / 31*20mm', 'Classic-Narrow version / Van Gogh starry sky / 27*20mm', 'Classic-Narrow version / Van Gogh starry sky / 29*20mm', 'Classic-Narrow version / Van Gogh starry sky / 31*20mm', 'Clock / Van Gogh starry sky / 27*20mm', 'Clock / Van Gogh starry sky / 29*20mm', 'Clock / Van Gogh starry sky / 31*20mm', 'Chubby / Van Gogh starry sky / 27*20mm', 'Chubby / Van Gogh starry sky / 29*20mm', 'Chubby / Van Gogh starry sky / 31*20mm', 'MIN GUO / Van Gogh starry sky / 27*20mm', 'MIN GUO / Van Gogh starry sky / 29*20mm', 'MIN GUO / Van Gogh starry sky / 31*20mm', 'Tomahawk / Van Gogh starry sky / 27*20mm', 'Tomahawk / Van Gogh starry sky / 29*20mm', 'Tomahawk / Van Gogh starry sky / 31*20mm', 'Halberd / Van Gogh starry sky / 27*20mm', 'Halberd / Van Gogh starry sky / 29*20mm', 'Halberd / Van Gogh starry sky / 31*20mm']
+
+[2] grid title='?' handle=titanium-clock-shaving-brush-handle grid_From=$200.00 vendor='ARNO'
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[3] grid title='?' handle=titanium-special-version-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[4] grid title='?' handle=titanium-classic-l-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[5] grid title='?' handle=titanium-chubby-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $160.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[6] grid title='?' handle=titanium-color-engraving-brush-handle-only-handle-1 grid_From=$120.00 vendor='ARNO x Titan.VIP'
+    $300.00 x4: ['25*20mm', '27*20mm', '29*20mm', '31*20mm']
+
+[7] grid title='?' handle=titanium-palace-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[8] grid title='?' handle=titanium-forbidden-city-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[9] grid title='?' handle=titanium-min-guo-shaving-brush-handle grid_From=$110.00 vendor='ARNO'
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[10] grid title='?' handle=titanium-tomahawk grid_From=$110.00 vendor='ARNO'
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[11] grid title='?' handle=titanium-classic-narrow-version-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $110.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $150.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+[12] grid title='?' handle=titanium-halberd-shaving-brush-handle grid_From=$120.00 vendor='ARNO'
+    $120.00 x3: ['Ice flowers / 25*20mm', 'Ice flowers / 27*20mm', 'Ice flowers / 29*20mm']
+    $160.00 x3: ['Polishing / 25*20mm', 'Polishing / 27*20mm', 'Polishing / 29*20mm']
+
+=== coll_ti_20220404.html: json_products=5 grid_links=6 titles=0 froms=10 ===
+  handles: ['titanium-color-engraving-brush-handle-only-handle', 'arno-28mm-palace-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC', 'arno-28mm-candied-haws-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC', 'arno-28mm-candied-haws-titanium-shaving-brush', 'arno-28mm-chubby-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC', 'arno-28mm-chubby-titanium-shaving-brush']
+  titles: []
+  froms: ['160.00', '160.00', '160.00', '160.00', '160.00', '160.00', '160.00', '160.00', '160.00', '160.00']
+
+[1] grid title=? handle=titanium-color-engraving-brush-handle-only-handle
+    $160.00 x1: ['28mm / None / None']
+    $244.20 x2: ['28mm / SHD Class C-1 / Bulb', '28mm / SHD Class C-1 / Fan']
+    $249.70 x2: ['28mm / Extreme density Class C-1 / Bulb', '28mm / Extreme density Class C-1 / Fan']
+
+[2] grid title=? handle=arno-28mm-palace-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC
+    $160.00 x1: ['28mm / None / None']
+    $244.20 x2: ['28mm / SHD Class C-1 / Bulb', '28mm / SHD Class C-1 / Fan']
+    $249.70 x2: ['28mm / Extreme density Class C-1 / Bulb', '28mm / Extreme density Class C-1 / Fan']
+
+[3] grid title=? handle=arno-28mm-candied-haws-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC
+    $160.00 x1: ['28mm / None / None']
+    $244.20 x2: ['28mm / SHD Class C-1 / Bulb', '28mm / SHD Class C-1 / Fan']
+    $249.70 x2: ['28mm / Extreme density Class C-1 / Bulb', '28mm / Extreme density Class C-1 / Fan']
+
+[4] grid title=? handle=arno-28mm-candied-haws-titanium-shaving-brush
+    $160.00 x1: ['28mm / None / None']
+    $244.20 x2: ['28mm / SHD Class C-1 / Bulb', '28mm / SHD Class C-1 / Fan']
+    $249.70 x2: ['28mm / Extreme density Class C-1 / Bulb', '28mm / Extreme density Class C-1 / Fan']
+
+[5] grid title=? handle=arno-28mm-chubby-titanium-shaving-brush-%E7%9A%84%E5%89%AF%E6%9C%AC
+    $160.00 x1: ['28mm / None / None']
+    $244.20 x2: ['28mm / SHD Class C-1 / Bulb', '28mm / SHD Class C-1 / Fan']
+    $249.70 x2: ['28mm / Extreme density Class C-1 / Bulb', '28mm / Extreme density Class C-1 / Fan']
+
+--- 2022 announcement-bar / engraving mentions ---
+   'announcement-bar__message h5">\n                Titanium color engraving will be available at 2022.4.1 08:00 PST.\n</p></div>\n</div>\n    <div id="shopify-section-header" class="shopify-section section-header"><link rel="stylesheet" href="//cd'
+   'ement" ><p class="announcement-bar__message h5">\n                Titanium color engraving will be available at 2022.4.1 08:00 PST.\n</p></div>\n</div>\n    <div id="shopify-section-header" class="shopify-section section-header"><link rel="styl'
+   '  Home\n                          </a></li><li><a href="/products/titanium-color-engraving-brush-handle-only-handle" class="menu-drawer__menu-item list-menu__item link link--text focus-inset">\n                            Titanium color engra'
+   '__item link link--text focus-inset">\n                            Titanium color engraving brush\n                          </a></li><li><a href="/collections/shaving-brush-knot" class="menu-drawer__menu-item list-menu__item link link--text f'
+   'span>Home</span>\n                </a></li><li><a href="/products/titanium-color-engraving-brush-handle-only-handle" class="header__menu-item header__menu-item list-menu__item link link--text focus-inset">\n                  <span>Titanium co'
+   'menu__item link link--text focus-inset">\n                  <span>Titanium color engraving brush</span>\n                </a></li><li><a href="/collections/shaving-brush-knot" class="header__menu-item header__menu-item list-menu__item link li'

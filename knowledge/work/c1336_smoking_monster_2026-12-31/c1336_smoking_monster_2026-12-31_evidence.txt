@@ -1,0 +1,125 @@
+# Run 2026-12-31 ~13:06 CST — (1331) Smoking Monster identity RESOLVED; watches
+## c1336_smoking_monster_2026-12-31_evidence.txt
+
+Thread pulled: backlog (1331) — "Smoking Monster" identity: the soapmaker behind
+TWOFACE's handmade soaps — own brand, or a person? Standing watches
+(478)/(e)/WWBW/(756)/(1304)/(1155)/(1223)/(1259)/(1263)/(1289)/(1292)/(1298)/
+(1309)/(1092)/(1322)/(1323)/(1326)/(1327)/(1328).
+
+## (1331) RESOLVED — Smoking Monster is a Chinese shaving-soap BRAND (own line + TWOFACE contract maker) [catalog]
+
+### The TWOFACE link (maker copy, Oumo store)
+TWOFACE handmade-soap body copy (saved c1331_bodies.txt, read verbatim 2026-12-31
+~11:06): "The first handmade shaving soaps of TWOFACE, 'Journey' and 'Conquer',
+are an amazing design attempt. On the 14th anniversary of the brand's
+establishment, we used the Chinese registered trademark '雙面' for the first time.
+The art director of TWOFACE independently formulated the scents, and the soap was
+supervised and completed by the Chinese soapmaker Smoking Monster."
+- Journey (征程) / Conquer (破虏): TWOFACE's first handmade soaps, 14th-anniversary
+  2024 (products created Aug 2024). Scents = TWOFACE art director; soapmaking =
+  Smoking Monster. So Smoking Monster is TWOFACE's contract soapmaker AND a brand
+  in its own right — the same name in both roles, not two entities.
+- TWOFACE founded ~2010 (14th anniversary 2024); Smoking Monster's own founding
+  date unpinned.
+
+### Own brand, US retail
+- The Razor Company collection page (browser.open, crawled 2026-12-31 19:07 UTC):
+  "Smoking Monster, also associated with the MONTAMI name, is a shaving soap brand
+  offering fragrance-focused products for traditional wet shaving." SEO-style copy;
+  the MONTAMI association appears ONLY here — no independent source found (lead
+  1336). No founder name, no founding date, no own storefront found.
+- Instagram handle @smoking.monster (tagged in the YouTube "Smoking Monster Gale"
+  review description, SOTD 2026-11-14, bought at TRC).
+- TRC products.json returns {"products":[]} via BOTH curl (HTTP 200) and
+  browser.open this run — the collection endpoint is empty, so no maker-side scent
+  list could be pulled; the product grid needs a live-browser read (lead 1337).
+  The collection page itself names four scents in its SEO copy: Clear Breeze,
+  Misty Mountain Green Tea, Citrus Blossom, Swift Wind (Aventus-inspired).
+
+### Scent list attested (B&B firsthand posts, 2024–2026)
+- Phoenix Mountain (also spelled "Phoenix Mountains"); Phoenix Mountain Pomelo
+  Blossom Dan Cong (tallow); Red Dragon (tallow); Golden Dragon (tallow,
+  unscented); Zen Tea; Gale (SOTD 2026-11-14, TRC purchase).
+- Community "Soaps" Google Sheet lists "Oumo/Smoking Monster | Palace of Bliss"
+  and "Oumo/Smoking Monster | Zen Tea" — BUT zero Smoking Monster products appear
+  in the saved Oumo feeds (Dec 29 full feed, 592 products; alt-domain feed, 525
+  products, re-pulled this run). The spreadsheet pairing is NOT an Oumo listing;
+  treat as unverified attribution, never a retail channel. "Palace of Bliss" has
+  no B&B/TRC attestation found (lead 1338).
+
+### Dataset census (sotd_*.json, 243,401 rows, max 2026-12-20) — c1336_census.py/.txt
+- Exactly 9 rows, ALL "Charmed Orange(s)", Oct 23, 2021 – Jan 12, 2022, 3 authors:
+  wallygator88 5, wyze0ne 3, _walden_ 1. Zero later rows — the brand's 2024–2026
+  life (B&B/TRC) has NO r/Wetshaving SOTD footprint.
+- Provenance (wyze0ne, 2021-10-26): "u/undream22 received a couple of these from
+  the vendor in China and wanted some opinions on it" — a 2021 pass-around sample.
+- Scent read as a (bad) Terre d'Hermes dupe by both wallygator88 and wyze0ne;
+  performance praised as top-tier ("as good as some of the top performing bases
+  I've used", "dense, creamy, and slick"). wallygator88 "finally killed this
+  sample" Jan 12, 2022 (note misdated Jan 12, 2021 in the post text).
+- matched_*.json repeats only the same 2021–2022 Charmed Orange rows.
+
+### Catalog state
+- Exactly ONE Smoking Monster entry: verified soap/smoking-monster-charmed-orange
+  (1 use, 2022, photo evidence — tub label reads "Smoking Monster Charmed Orange",
+  imgur NQWJh99, source post reddit s1zyc5). All other scents unfiled — entries
+  owed on maker/retailer evidence, not on B&B posts alone.
+- Spelling cluster: poster "Charm Orange(s)" (2021 strings) vs label "Charmed
+  Orange" (verified entry). "Phoenix Mountain" vs "Phoenix Mountains" (B&B both).
+
+### Verdict
+Smoking Monster = Chinese artisan shaving-soap brand; contract soapmaker for
+TWOFACE's first handmade soaps (Journey/Conquer, 2024); US retail via The Razor
+Company; Instagram @smoking.monster. MONTAMI = lead only (single TRC-copy
+mention). No founder name or founding date pinned.
+
+## Watches [catalog]
+- (478) B&M 98 -> 98, zero flips (bulk updated_at touch only; all 98 share
+  updated_at 2026-12-31T14:10:06-05:00).
+- (e) CL 12 -> 12, same four TBD titles (Admiral, Envoi, Can't Stand the Rain,
+  Sunrise on LaSalle), all available $70/2 oz; Confluence $75, La Petite Prairie
+  $75. Bulk touch only.
+- WWBW 118 -> 118, zero changes (bulk touch only).
+- (756)/(1304) Stirling 846 -> 846, zero price changes; availability flips:
+  Deep Blue Sea Post-Shave Balm sold out (True -> False); Duchess / Witchy Woman /
+  Sharp Dressed Man Body Lotions restocked (False -> True). Cull paused.
+- (1155) B&M .js re-sweep BLOCKED 16/16 — EIGHTH consecutive blocked run
+  (403s + one curl 52); no quantity claim. BASELINE NOTE: the c1324 run overwrote
+  its resweep file with {} after an all-fail run; last good baseline is c1322
+  (07:06), Bay Rum -33 only. Do NOT diff against c1324's empty file.
+- (1223) Leviathan EdT still $59.99 (50 ml).
+- (1259)/(1263) Urkunet 19 -> 19, zero Strix; standard Assassin still 316L only.
+- Arno 152 -> 152, zero changes; (1298) Scarab 4 listings live, unchanged.
+- (1289) Eggnog NO CHANGE (splash $7.38 only).
+- (1292) BF2026 balms NO CHANGE (all 9 still $8.95).
+- (1309) Oumo DNS STILL DEAD (dns.google DoH, 2026-12-31 19:12 UTC: SERVFAIL,
+  same three nameservers refusing — 109.237.142.8, 148.251.254.105,
+  109.237.143.8).
+- (1092) LG 2026 winner STILL UNPINNED (podcast still Episode 4, Oct 27, 2026).
+- (1323) ChiTu Inscribed STILL NO LISTING (Seal No.4 + No.6 live).
+- (1322) Exceed-7 still unlisted.
+- (1326) Elixir-2 STILL NO LISTING — CORRECTION: this run's first "present:
+  True" was a FALSE POSITIVE on "Elixir-1 Finest Two-band shaving brush knot"
+  (created 2025-11-27, $112.32, 4 variants). Always require a word boundary
+  after "Elixir-2".
+- (1327) Suzhou Garden: same 13 numbers live (#3, #6, #7, #11, #15, #16,
+  #18–#24); missing 1–24 unchanged (1, 2, 4, 5, 8, 9, 10, 12, 13, 14, 17).
+- (1328) Dynasty: the two gone handles (灵宝大法师, 赤精子) still gone; three
+  OTHER 2025-11-27 Dynasty handles live (普贤真人, 文殊广法天尊, 广成子) — the
+  delist is per-handle, not per-line.
+- Cerberus 29; TWOFACE 31; Oumo alt 525 -> 525, zero changes.
+- (1332)/(1333) TWOFACE direct channel / US retail scope — not pulled this run.
+- Fetch note: first pass hit the sandbox local rate limiter (HTTP 429,
+  "local_rate_limited") on 6/12 feeds (B&M, CL, WWBW, Urkunet, Stirling p1,
+  Oumo alt p1); all recovered on retry with 8s spacing. Pattern for future runs:
+  retry rate-limited feeds once with spacing before declaring a block.
+
+## Files in this run dir
+- c1336_census.py/.txt — Smoking Monster dataset census
+- c1336_fetch.py/.txt — live feed fetch (first pass 6x 429, retry recovered)
+- c1336_watchdiff.py/.txt — watch diff vs c1331 (11:06) baselines
+- c1336_bm_js.py/.txt, c1336_bm_js_resweep.json, c1336_bm_js_diff.py — .js
+  re-sweep (16/16 fails) + baseline note
+- trc_sm.json, trc_sm2.json — TRC Smoking Monster products.json ({"products":[]})
+- watches/ — bm_products.json, cl_products.json, wwbw_products.json,
+  urkunet_products.json, arno_products.json, st_p1..p4.json, oumo_alt_p1..p3.json

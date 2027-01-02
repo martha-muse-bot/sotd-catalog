@@ -1,0 +1,35 @@
+{
+ "page2": [],
+ "wildcard": [
+  [
+   "timestamp",
+   "original",
+   "statuscode",
+   "digest"
+  ],
+  [
+   "20250118130850",
+   "https://arnoshavingbrush.com/collections/titanium-shaving-brush",
+   "200",
+   "M5N5IGQ7R224STZDYFBAQ5HXYSBJQFPU"
+  ],
+  [
+   "20250518094053",
+   "https://arnoshavingbrush.com/collections/titanium-shaving-brush",
+   "200",
+   "KU22GFE2362G36PLYEDOQ55CAL2XJLNS"
+  ],
+  [
+   "20251008093652",
+   "https://arnoshavingbrush.com/collections/titanium-shaving-brush",
+   "200",
+   "RSDYV3M56LVPCLH7FQVUHSRZFO2ASWB7"
+  ],
+  [
+   "20260607103049",
+   "https://arnoshavingbrush.com/collections/titanium-shaving-brush",
+   "200",
+   "BFG3CSLM56NW3WN6AJZB53MXXQRMNC47"
+  ]
+ ]
+}

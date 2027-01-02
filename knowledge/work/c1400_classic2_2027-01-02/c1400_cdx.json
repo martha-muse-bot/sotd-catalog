@@ -1,0 +1,62 @@
+{
+ "titan_vip_wildcard": [],
+ "titan_vip_root": [
+  [
+   "urlkey",
+   "timestamp",
+   "original",
+   "mimetype",
+   "statuscode",
+   "digest",
+   "length"
+  ],
+  [
+   "vip,titan)/",
+   "20211225201847",
+   "http://titan.vip/",
+   "text/html",
+   "200",
+   "44JXBKOARW2RAALNU7XOQR5T6LIW56JS",
+   "6431"
+  ]
+ ],
+ "arno_special_complete": [],
+ "arno_engraving_special": [
+  [
+   "urlkey",
+   "timestamp",
+   "original",
+   "mimetype",
+   "statuscode",
+   "digest",
+   "length"
+  ],
+  [
+   "com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "20250419173519",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "text/html",
+   "200",
+   "WLQO7MMMT2E63RBBPDKNHHNP2RWKCFBF",
+   "37755"
+  ],
+  [
+   "com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "20251008095504",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "text/html",
+   "200",
+   "YKYQJVZ2KEKACEVVOBN545I2X4MJFX7R",
+   "38379"
+  ],
+  [
+   "com,arnoshavingbrush)/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "20260607105337",
+   "https://arnoshavingbrush.com/products/titanium-color-engraving-special-version-lunar-surface-brush-handle-only-handle",
+   "text/html",
+   "200",
+   "OAMU63TQ4SVIDJDDZ6QECI266CWOQ5JW",
+   "39139"
+  ]
+ ]
+}

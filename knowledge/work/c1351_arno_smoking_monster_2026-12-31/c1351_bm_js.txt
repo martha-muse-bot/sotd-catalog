@@ -1,0 +1,43 @@
+FAIL sunny-lane-aftershave-splash http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL sunny-lane-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL ubrique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL barristers-reserve-lavender-aftershave-splash http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL first-snow-shaving-soap http 000 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (52) Empty reply from server
+
+FAIL leviathan-eau-de-toilette-30-ml http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL leviathan-aftershave-balm-seasonal http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL savedby-package-protection http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL fougere-gothique-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL barristers-reserve-waves-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL cheshire-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL barristers-reserve-spice-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL leviathan-shaving-soap-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') 
+FAIL seville-shaving-soap http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+FAIL bay-rum-shaving-soap-essential-oil-fragrance-oil http 403 JSONDecodeError('Expecting value: line 1 column 1 (char 0)') curl: (18) transfer closed with outstanding read data remaining
+
+fails: 16 targets: 0 — ALL-FAIL, baseline NOT written (guard)
+SAME sunny-lane-aftershave-splash: None
+SAME sunny-lane-shaving-soap: None
+SAME ubrique-shaving-soap: None
+SAME barristers-reserve-lavender-aftershave-splash: None
+SAME 42-limited-edition-tallow-shaving-soap-essential-oil-fragrance-oil: None
+SAME first-snow-shaving-soap: None
+SAME leviathan-eau-de-toilette-30-ml: None
+SAME leviathan-aftershave-balm-seasonal: None
+SAME savedby-package-protection: None
+SAME fougere-gothique-shaving-soap: None
+SAME barristers-reserve-waves-shaving-soap: None
+SAME cheshire-shaving-soap: None
+SAME barristers-reserve-spice-shaving-soap: None
+SAME leviathan-shaving-soap-fragrance-oil: None
+SAME seville-shaving-soap: None
+UNFETCHED bay-rum-shaving-soap-essential-oil-fragrance-oil: None
+any qty>0: []

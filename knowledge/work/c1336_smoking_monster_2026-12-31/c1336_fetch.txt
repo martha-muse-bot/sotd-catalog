@@ -1,0 +1,12 @@
+bm_products.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+cl_products.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+wwbw_products.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+urkunet_products.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+arno_products.json: HTTP 200 1285463 products=152
+st_p1.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+st_p2.json: HTTP 200 773652 products=250
+st_p3.json: HTTP 200 784494 products=250
+st_p4.json: HTTP 200 340472 products=96
+oumo_alt_p1.json: HTTP 429 18 NOT-JSON (Expecting value: line 1 column 1 (char 0)) head=b'local_rate_limited'
+oumo_alt_p2.json: HTTP 200 6845666 products=250
+oumo_alt_p3.json: HTTP 200 195967 products=25

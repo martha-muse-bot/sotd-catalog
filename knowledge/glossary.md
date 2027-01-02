@@ -1553,3 +1553,10 @@ only. Dataset-context first (the DG-run method), then web for the unpinned.
 
 ## Run 2026-12-31 ~11:06 CST — TWOFACE / 雙面 [catalog]
 - **TWOFACE (Twoface Brothers)** — Chinese shaving brand, 雙面 = "two faces" (the maker's registered Chinese trademark, first used on the Aug 2024 handmade soaps). Founded 2010, Beijing vintage barbershop of Mr. Chen. Product line "TWOFACE BROTHERS"; high-end series "GOLDEN SUPREME" (GS). Spelling variants in the wild: TWOFACE / Twoface / TwoFace; the maker's own store spells it "BORTHERS" in many titles/handles — fold to "Brothers". NOT to be confused with Frank Shaving's unrelated "Two Face" brush model, or with "Two Face" as a nickname for a two-tone Gillette Red Tip. Oumo retails TWOFACE and co-branded exactly one brush handle with it (Nov 2024); TWOFACE is not an Oumo sub-brand.
+
+## Run 2026-12-31 ~13:06 CST — MONTAMI (lead) [catalog]
+- **"MONTAMI" — UNEXPANDED, lead only:** The Razor Company's Smoking Monster collection copy says the brand is "also associated with the MONTAMI name" — the sole attestation anywhere (3 searches; no MONTAMI store, social, or second retailer found). It may be the Chinese parent company, a trademark, or a second brand name — unpinned. Never cite MONTAMI as Smoking Monster's owner or parent until a second source lands. New lead (1336).
+
+## Run 2026-12-31 ~15:06 CST — Baodao; TWOFACE Weibo channel [catalog]
+- **Baodao (宝岛)** — "treasure island", the Chinese name for Taiwan. Retailer-translation trap: TWOFACE's Golden Supreme scent is "Baodao Pineapple" at The Razor Company and "Taiwan Pineapple" at Griffith Shaving Goods — one scent, never two entries (see product_aliases.md Run 2026-12-31 ~15:06).
+- **TWOFACE's own channel** — verified Weibo account TWOFACE双面复古理发馆 (weibo.com/u/2848741337); bio confirms online sales of grooming products, but the sales platform (Weibo shop? WeChat mini-program? Taobao?) is unpinned — new lead (1340). No standalone TWOFACE web store found.
